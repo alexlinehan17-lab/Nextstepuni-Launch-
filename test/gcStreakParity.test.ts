@@ -16,6 +16,7 @@ import { lastActiveDateFrom } from '../utils/weekDates';
 import { getStudentStatus } from '../utils/studentStatus';
 import { type GCStudentFullData } from '../components/gc/gcTypes';
 import { type SessionUser } from '../utils/authUtils';
+import { applyJourneyEvent, irishDay, streakView, type JourneyState } from '../functions/src/journeyRules';
 
 const USER: SessionUser = { uid: 'u1', name: 'Cian', avatar: 'a' };
 
@@ -113,4 +114,26 @@ describe('student status classification', () => {
     });
     expect(getStudentStatus(s, [])).toBe('at-risk');
   });
+
+  it('reads the one streak from the server copy once a student has one (Journey Points)', () => {
+    // A student who studied 25 minutes today, with a 6-day planner streak carried over.
+    const now = Date.now();
+    const start = now - 30 * 60_000;
+    let state: JourneyState | null = null;
+    for (const [kind, ref, data, at] of [
+      ['session-start', 's1', {}, start],
+      ['session', 's1', { startedAt: start, endedAt: start + 25 * 60_000, minutes: 25 }, now],
+    ] as const) {
+      state = applyJourneyEvent({
+        nowMs: at, state, paid: {},
+        progress: { restDays: [], timetableStreak: { currentStreak: 6, longestStreak: 6, lastActiveDate: irishDay(now - 86_400_000) }, earned: 0, spent: 0 },
+        event: { kind, ref, data },
+      }).state;
+    }
+    const studentSide = streakView(state!, irishDay(now));
+    const gcSide = mapProgressDocToStudent(USER, { journey: state, timetableCompletions: {}, subjectProfile: emptyProfile });
+    expect(studentSide.current).toBe(7);
+    expect(gcSide.streak?.currentStreak).toBe(studentSide.current);
+  });
 });
+

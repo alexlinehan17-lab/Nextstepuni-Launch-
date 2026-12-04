@@ -89,8 +89,11 @@ export const onJourneyEvent = onDocumentCreated(
           jp: outcome.earned,
           spent: outcome.spent,
         });
+        // The streak state also sits on progress/{uid}.journey, so the counsellor's
+        // dashboard (which reads only that doc) shows the streak the student sees.
+        const progressUpdate: Record<string, unknown> = { journey: outcome.state };
         if (outcome.earned > 0 || outcome.spent > 0) {
-          tx.update(progressRef, {
+          Object.assign(progressUpdate, {
             "pointsData.totalEarned": FieldValue.increment(outcome.earned),
             "pointsData.totalSpent": FieldValue.increment(outcome.spent),
             // Mirrors journey/state jt and js, so the app can reconcile its total.
@@ -98,6 +101,7 @@ export const onJourneyEvent = onDocumentCreated(
             "pointsData.journeySpent": FieldValue.increment(outcome.spent),
           });
         }
+        tx.update(progressRef, progressUpdate);
       });
     } catch (err) {
       logger.error(`onJourneyEvent: ${kind} failed`, err);

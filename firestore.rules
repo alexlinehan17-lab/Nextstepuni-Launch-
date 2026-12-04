@@ -224,13 +224,15 @@ service cloud.firestore {
       allow create: if request.auth != null && request.auth.uid == userId
                    && hasActiveSession()
                    && validInitialPoints()
-                   && !('paperIsland' in request.resource.data);
+                   && !('paperIsland' in request.resource.data)
+                   // The streak copy is server-written (functions/src/journeyLedger.ts).
+                   && !('journey' in request.resource.data);
 
       // Update: self + field validation on critical gamification fields
       allow update: if request.auth != null && request.auth.uid == userId
         && hasActiveSession()
         && validPointsMutation()
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paperIsland'])
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paperIsland', 'journey'])
         // Achievements can only be appended, never removed
         && (!('gamification' in resource.data)
             || !('unlockedAchievements' in resource.data.gamification)
