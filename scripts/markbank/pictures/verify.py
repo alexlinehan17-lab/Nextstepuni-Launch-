@@ -23,9 +23,15 @@ IMAGE_FILE = re.compile(r'\.(?:png|jpe?g|webp|gif)$', re.I)
 QUESTION_PAGE = re.compile(r'question page|\b(?:english|irish) question\b|original question', re.I)
 
 
-# A line inside a drawing that opens with a label and is this short is a label on the drawing. A longer one is a
-# part's own sentence that the drawing's frame happens to enclose, and is read like any other line.
-LABEL_ON_FIGURE = 24
+# A line inside a drawing that is a marker and nothing else ("(a)", "3.", "1.  2.", "(60)") is a label on the drawing.
+# One that carries words ("7. Map Skills", "(i) Define ability.") is a question's heading or a part's sentence that
+# the drawing's frame happens to enclose, and is read like any other line.
+MARKER_TOKEN = re.compile(r'\(?\b[A-Za-z0-9]{1,4}\b[).]+')
+A_WORD = re.compile(r'[^\W\d_]{3,}')
+
+
+def bare_label(said):
+    return not A_WORD.search(MARKER_TOKEN.sub(' ', said))
 
 
 def ranged(ref):
@@ -104,8 +110,8 @@ def neighbours_in(card, path, cuts):
             if not any(b[0] - 2 <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
                 continue
             said = re.sub(r'\s+', ' ', ev['text']).strip()
-            if len(said) <= LABEL_ON_FIGURE and any(f[0] - 2 <= x <= f[2] + 2 and f[1] - 2 <= y <= f[3] + 2 for f in drawn):
-                continue                                   # a label printed on a figure ("(a) Before"), not a part's sentence
+            if bare_label(said) and any(f[0] - 2 <= x <= f[2] + 2 and f[1] - 2 <= y <= f[3] + 2 for f in drawn):
+                continue                                   # a bare label printed on a figure ("(a)"), not a part's sentence
             if not any(related(ev, want) for want in paths):
                 return 'page %d holds "%s"' % (page, re.sub(r'\s+', ' ', ev['text']).strip()[:70])
     return None

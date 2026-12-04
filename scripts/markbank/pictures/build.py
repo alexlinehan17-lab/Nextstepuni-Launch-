@@ -60,9 +60,11 @@ def cut_card(card, fault):
     Never for a source that comes from the marking scheme: nothing of the scheme is drawn before the reveal.
     """
     import geography_blocks, question_blocks, sheets
+    from choices import PAGE_CHOICES
     from layout import is_scheme
     made, done = [], set()
-    if card['subjectId'] == 'geography':
+    # A cut read off the paper by hand (page-choices.json) is taken as written: the Geography reader does not stand in for it.
+    if card['subjectId'] == 'geography' and not (PAGE_CHOICES.get(card['id']) or {}).get('regions'):
         for index, regions, info in geography_blocks.cuts_for_card(card, fault):
             regions, beside = question_blocks.side_figures(info['path'], regions, several=question_blocks.names_several(card))      # a photograph set beside the parts follows whole
             info = question_blocks.measure(card, regions, info)
@@ -151,6 +153,12 @@ def find_printed_question(card, fault):
     path = corpus_path(card['year'], card['paperFileid'], 'Deferred' in (card.get('questionRef') or ''), False)
     if not path or not os.path.exists(path) or not path.lower().endswith('.pdf'):
         return None, 'the paper is not in the corpus'
+    from choices import PAGE_CHOICES
+    choice = PAGE_CHOICES.get(card['id']) or {}
+    if choice.get('regions'):                              # read off the paper by hand
+        regions = [(r[0], list(r[1:])) for r in choice['regions']]
+        info = question_blocks.measure(card, regions, dict(path=path, mode='printed question added: read off the paper', own=choice['why'][:60]))
+        return regions, info
     scored = []
     for p in range(1, page_count(path) + 1):
         text = ' '.join(l['text'] for l in content_lines(page_layout(path, p)))
@@ -225,7 +233,8 @@ def build_subject(job):
                 modes[info['mode']] += 1
                 rows.append(row)
                 continue
-            if not flagged and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
+            chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions'))      # read off the paper by hand: always made
+            if not flagged and not chosen and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue
             if not flagged and info.get('path') and c['id'] not in PAGE_CHOICES and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
@@ -249,7 +258,7 @@ def build_subject(job):
         if entry:
             out[c['id']] = entry
             if flagged and fault.get('kind') in ('picture', 'table') and not any(
-                    r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper') for r in rows if 'fail' not in r):
+                    r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper', 'printed question added: read off the paper') for r in rows if 'fail' not in r):
                 doubt[c['id']] = fault.get('match') or ''
         elif nothing:
             nothing_left[c['id']] = '; '.join(sorted(set(reasons)))
