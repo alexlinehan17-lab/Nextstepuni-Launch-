@@ -51,6 +51,8 @@ const found = {
   faults: new Map<string, string>(),             // card id -> the fault it still has after its cut
   changed: [] as string[],                       // a cut changed something other than a source
   scheme: [] as string[],                        // a marking-scheme source drawn on a card before the reveal
+  printedWords: 0,                               // cards whose printed extract stands in place of their typed words
+  printedWordsWrong: [] as string[],             // ... where that would hide a recording's parts or the choices
   badEntries: [] as string[],                    // an entry that names no real source of its card
   seen: new Map<string, Set<string>>(),          // subject -> ids of its cards that have an entry
   measuredFrom: new Map<string, Map<string, SecCard>>(),
@@ -86,6 +88,11 @@ beforeAll(async () => {
         for (const source of sourcesOf(after)) {
           if (source?.onCardCut && isScheme(source)) found.scheme.push(before.id);
         }
+        if (sourcesOf(after).some(source => source?.printedWords)) {
+          found.printedWords += 1;
+          if (before.audioMaterial || ('questionChoices' in before && before.questionChoices)) found.printedWordsWrong.push(before.id);
+          if (!sourcesOf(after).some(source => source?.printedWords && source.onCardCut && source.regions?.length)) found.printedWordsWrong.push(`${before.id}: no cut`);
+        }
       }
       const fault = pictureFault(after);
       if (fault) found.faults.set(after.id, `${fault.fault}: ${fault.why}`);
@@ -118,6 +125,16 @@ describe('Mark Bank: what a question points at is on the card', () => {
       expect(y1 - y0).toBeLessThan(0.8);
     }
     expect(card?.questionText).toContain('photographs above');
+    // Its printed extract holds every word it types, so the extract stands in place of the words.
+    expect(card?.sourceMaterial?.printedWords).toBe(true);
+  });
+
+  test('a printed extract stands in place of the typed words only where it prints them all', () => {
+    // The build checks word by word (build.py printed_words); the receipt holds those cards' words, so a change to
+    // them means measuring again. A recording's parts and a card's choices are never hidden.
+    expect(found.printedWordsWrong).toEqual([]);
+    // A floor: 4,036 cards on 4 December 2026.
+    expect(found.printedWords).toBeGreaterThanOrEqual(3800);
   });
 
   test('the fix stays in place across the bank', () => {

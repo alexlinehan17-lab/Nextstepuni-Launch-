@@ -504,6 +504,13 @@ is never behind a button, never redrawn or retyped, and never includes a neighbo
   unnumbered lead-in at the top of a page that belongs to the parts after it, a figure printed beside the opening
   lines and sliced by a full-width cut. After a rebuild, draw a sample with `scripts/markbank/pictures/render.py` and
   look at it.
+- **Where the printed extract holds the card's words, it stands in place of them** (Alex, 4 December 2026, evening:
+  "There is no need to show the text AND the Pic - just the pic is perfect"). The build checks word by word
+  (`build.py` `printed_words`: every word of four letters or more in the lead-in and question printed inside the cut,
+  bar retelling words) and lists those cards in the file's `printedWords`; the loader marks their cut sources
+  `printedWords`; the session screen leaves the typed words out (they stay for a screen reader). A card whose words
+  carry more than the cut prints, a listening card and a multiple-choice card keep their words. The receipt holds
+  these cards' words, so editing them fails the test until the subject is rebuilt.
 - **A test that compares a deck's cards with its authored list** loads them with `loadAuthoredCards`; `loadCards` is
   what the student sees, pictures included.
 

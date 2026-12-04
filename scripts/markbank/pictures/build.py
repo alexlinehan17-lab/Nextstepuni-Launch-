@@ -184,6 +184,43 @@ def find_printed_question(card, fault):
     return None, reason
 
 
+# Words a card may retell that the printed page need not hold ("Read the infographic in the question paper").
+RETELLING = frozenset("""paper papers question questions this that these those part parts printed print blank blanks task
+    practice above below following shown shows show using write draw answer answers from with then your their there here
+    page pages section read space provided boxes tick circle match statement statements columns rows list word words note
+    only both each every which what when where give gives name state explain describe identify study look examine refer
+    referring label labelled diagram figure image picture photo photograph graph chart extract text exam choice table
+    box""".split())
+
+
+def words_of(text):
+    import unicodedata
+    t = unicodedata.normalize('NFKC', text or '').lower().replace('\u2019', "'").replace('\u2018', "'")
+    return {w for w in re.findall(r'[^\W_]+', t) if len(w) >= 4 and not w.isdigit()}   # an answer line's underscores are not part of a word
+
+
+def printed_words(card, pieces):
+    """The card's cut prints every word the card types (its lead-in and its question), bar retelling words: the
+    printed extract then stands in place of the typed words (Alex, 4 December 2026: "just the pic is perfect").
+    pieces: [(PDF path, [[page, x0, y0, x1, y1], ...])]. A word counts only when it is printed inside a cut."""
+    if not pieces or card.get('audioMaterial') or card.get('questionChoices'):
+        return False                                       # the typed words carry a recording's parts or the choices
+    import fitz
+    got = set()
+    for path, cuts in pieces:
+        doc = fitz.open(path)
+        for page, x0, y0, x1, y1 in cuts:
+            pg = doc[page - 1]
+            w, h = pg.rect.width, pg.rect.height
+            for word in pg.get_text('words'):
+                cx, cy = (word[0] + word[2]) / 2 / w, (word[1] + word[3]) / 2 / h
+                if x0 <= cx <= x1 and y0 <= cy <= y1:
+                    got |= words_of(word[4])
+        doc.close()
+    want = words_of(card.get('questionText')) | words_of(card.get('stem'))
+    return bool(want & got) and not (want - got - RETELLING)
+
+
 def area(r):
     return max(0, r[2] - r[0]) * max(0, r[3] - r[1])
 
@@ -202,6 +239,7 @@ def build_subject(job):
     cuts, index, out, modes, detail = [], {}, {}, collections.Counter(), {}
     previews, preview_index = [], {}
     left, unknown, doubt, nothing_left = {}, 0, {}, {}
+    words_on_print = []
     for c in cards:
         c['subjectId'] = subject
         fault = faults.get(c['id'])
@@ -216,7 +254,7 @@ def build_subject(job):
                 made = cut_card(c, fault if flagged else None)
         except Exception as e:                              # one unreadable paper must not lose the subject
             made = [(0, None, dict(fail='cutter error: %s' % (str(e)[:80] or type(e).__name__)))]
-        entry, reasons, rows = [], [], []
+        entry, reasons, rows, pieces = [], [], [], []
         for source_index, regions, info in made:
             row = dict(source=source_index, **{k: v for k, v in info.items() if k != 'path'})
             if info.get('path'):
@@ -281,9 +319,13 @@ def build_subject(job):
             modes[('' if flagged else 'net: ') + info.get('mode', '?')] += 1
             row['regions'] = [[p] + list(r) for p, r in regions]
             row['net'] = not flagged
+            if pdf:
+                pieces.append((sheet_file, row['regions']))
             rows.append(row)
         if entry:
             out[c['id']] = entry
+            if printed_words(c, pieces):
+                words_on_print.append(c['id'])
             if flagged and fault.get('kind') in ('picture', 'table') and not any(
                     r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper', 'printed question added: read off the paper') for r in rows if 'fail' not in r):
                 doubt[c['id']] = fault.get('match') or ''
@@ -302,12 +344,14 @@ def build_subject(job):
             'generatedBy': 'scripts/markbank/pictures/build.py',
             'cuts': 'each is [PDF page, x0, y0, x1, y1] as fractions of the page from its top-left corner',
             'cards': 'card id -> [[source index (0 = sourceMaterial, 1.. = additionalSourceMaterials, -1 = the printed question added to a card that attached nothing), [cut indexes], {PDF page: preview index}?]]; an empty list of cut indexes draws that source on the card as it stands',
-            'previews': 'each is [path, width, height]: a light picture of one page of a heavy picture sheet, drawn on the card in place of the file itself',
+            'previews': 'each is [path, width, height]: a light picture of one page, drawn on the card in place of the paper itself',
+            'printedWords': 'cards whose cut prints every word the card types: the printed extract stands in place of the typed words',
             'cardCount': len(out), 'cutCount': len(cuts), 'previewCount': len(previews),
         },
         'cuts': cuts,
         'previews': previews,
         'cards': dict(sorted(out.items())),
+        'printedWords': sorted(words_on_print),
     }
     path = os.path.join(OUT, subject + '.json')
     if not dry:

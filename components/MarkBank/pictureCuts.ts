@@ -38,6 +38,8 @@ export interface PictureCuts {
    * means: draw this source on the card as it stands.
    */
   cards: Record<string, Array<[number, number[]] | [number, number[], Record<string, number>]>>;
+  /** Cards whose cut prints every word the card types: the printed extract stands in place of the typed words. */
+  printedWords?: string[];
 }
 
 // One loader per subject that has measured cuts; the list is written by the build with the files themselves.
@@ -49,8 +51,8 @@ export async function loadPictureCuts(subjectId: string): Promise<PictureCuts | 
   return load ? (await load()).default as PictureCuts : null;
 }
 
-function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages?: CardSourceMaterial['previewImages']): CardSourceMaterial {
-  const light = previewImages ? { previewImages } : {};
+function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages?: CardSourceMaterial['previewImages'], printedWords = false): CardSourceMaterial {
+  const light = { ...(previewImages ? { previewImages } : {}), ...(printedWords && cuts.length ? { printedWords: true } : {}) };
   // No cut listed: the source is already exactly the card's own material (its author gave it its own
   // regions, or it is one whole picture sheet). It only moves from behind the button onto the card.
   if (!cuts.length) return { ...source, ...light, displayInline: true, onCardCut: true };
@@ -89,10 +91,12 @@ const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === '
 
 export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts | null): T[] {
   if (!data) return cards;
+  const printed = new Set(data.printedWords ?? []);
   return cards.map(card => {
     const entry = data.cards[card.id];
     if (!entry) return card;
     const next = { ...card };
+    const words = printed.has(card.id);
     for (const [index, cutIndexes, lightPages] of entry) {
       const cuts = cutIndexes.map(i => data.cuts[i]).filter(Boolean);
       if (cuts.length !== cutIndexes.length) continue;
@@ -106,14 +110,14 @@ export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts
       if (target && isSchemeSource(target)) continue;
       if (index === ADDED_SOURCE) {
         if (!cuts.length || !card.paperFileid) continue;
-        const added = cutSource(printedQuestion(card), cuts, previewImages);
+        const added = cutSource(printedQuestion(card), cuts, previewImages, words);
         if (next.sourceMaterial) next.additionalSourceMaterials = [...(next.additionalSourceMaterials ?? []), added];
         else next.sourceMaterial = added;
       } else if (index === 0) {
-        if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts, previewImages);
+        if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts, previewImages, words);
       } else if (next.additionalSourceMaterials?.[index - 1]) {
         const list = [...next.additionalSourceMaterials];
-        list[index - 1] = cutSource(list[index - 1], cuts, previewImages);
+        list[index - 1] = cutSource(list[index - 1], cuts, previewImages, words);
         next.additionalSourceMaterials = list;
       }
     }

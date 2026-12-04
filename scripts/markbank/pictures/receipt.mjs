@@ -8,7 +8,9 @@
 //   node scripts/markbank/pictures/receipt.mjs --stamp <authored runtime.json> [subject ...]
 //
 // The words and the marks of a card are deliberately not in the receipt: a spelling correction does not move a
-// question on its page.
+// question on its page. The one exception is a card in the file's printedWords, which shows its printed extract in
+// place of its typed words: the build checked that the print holds every word, so a change to the words means
+// measuring again, or a new word would be hidden.
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -17,22 +19,24 @@ import { fileURLToPath } from 'node:url';
 const sourcesOf = card => [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])];
 
 /** What one card's cut was measured from. */
-export function cardKey(card, entries) {
+export function cardKey(card, entries, printedWords = false) {
   const sources = entries.map(([index]) => {
     if (index < 0) return 'added';
     const source = sourcesOf(card)[index];
     if (!source) return 'missing';
     return [source.kind, source.sourceFileid ?? '', source.sourceYear ?? '', (source.pages ?? []).join(','), JSON.stringify(source.regions ?? null)].join(';');
   });
-  return [card.id, card.questionRef ?? '', card.paperFileid ?? '', card.year ?? '', ...sources].join('|');
+  const words = printedWords ? [createHash('sha256').update(`${card.stem ?? ''}\n${card.questionText ?? ''}`).digest('hex').slice(0, 12)] : [];
+  return [card.id, card.questionRef ?? '', card.paperFileid ?? '', card.year ?? '', ...sources, ...words].join('|');
 }
 
 /** The receipt for one subject file, from that subject's cards before cuts (id -> card). */
 export function receiptFor(cardsById, file) {
   const hash = createHash('sha256');
+  const printed = new Set(file.printedWords ?? []);
   for (const id of Object.keys(file.cards).sort()) {
     const card = cardsById.get(id);
-    hash.update(card ? cardKey(card, file.cards[id]) : `${id}|gone`);
+    hash.update(card ? cardKey(card, file.cards[id], printed.has(id)) : `${id}|gone`);
     hash.update('\n');
   }
   return hash.digest('hex').slice(0, 16);

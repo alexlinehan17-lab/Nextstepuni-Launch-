@@ -3062,7 +3062,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     // A measured cut moved onto the card sits under the card's own words; it does not replace them.
     && !sourceMaterial.onCardCut
     ? sourceMaterial : undefined;
-  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
+  // A cut that prints every word the card types stands in place of those words (Alex, 4 December 2026: "just the
+  // pic is perfect"); the build checked it word by word, and a card whose words carry more keeps them.
+  const printedWordsOnCut = !questionFigure && !assessmentCard.audioMaterial && !assessmentCard.questionChoices
+    && sourceMaterials.some(source => source.onCardCut && source.printedWords && source.displayInline && !isSchemeSource(source));
+  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource || printedWordsOnCut);
   const questionSources = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source));
   const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
@@ -3405,6 +3409,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               paperFileid={printedPaperFileid} embedded
             />}
 
+            {/* The printed extract in place of the typed words; the words stay for a screen reader. */}
+            {printedWordsOnCut && <>
+              <p className="sr-only">{[assessmentCard.stem, assessmentCard.questionText].filter(Boolean).join(' ')}</p>
+              {onCardSourceReaders}
+            </>}
+
             {questionFigure && (
               /* The SEC's own print of the question — setup, notation and
                  diagram exactly as the paper sets them. It replaces the text
@@ -3454,7 +3464,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             </p>}
 
             {/* Listening cards place their readers beside the recording, above. */}
-            {!readersSitWithRecording && onCardSourceReaders}
+            {!readersSitWithRecording && !printedWordsOnCut && onCardSourceReaders}
 
             {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
               /* The crop sits directly on the sheet — no third box competing
