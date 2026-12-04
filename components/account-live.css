@@ -479,7 +479,7 @@
   font-size: 14px !important;
 }
 .auth-live-secondary:hover:not(:disabled) {
-  background: var(--al-soft);
+  background-image: linear-gradient(var(--hover-tint), var(--hover-tint));
 }
 .auth-live-welcome-actions {
   display: grid;
@@ -490,9 +490,17 @@
   width: 100%;
   margin-top: 12px;
 }
+/* Apple's own button: its black one on a light sheet and its white one on a dark sheet, as Apple's guidance
+   asks (Alex, 3 Dec 2026). The same two values, swapped; the logo takes the words' colour. */
 .auth-live-provider.auth-live-apple {
-  background: #000;
-  color: #fff;
+  --apple-button: #000;
+  --apple-mark: #fff;
+  background: var(--apple-button);
+  color: var(--apple-mark);
+}
+.dark .auth-live .auth-live-provider.auth-live-apple {
+  background: var(--apple-mark);
+  color: var(--apple-button);
 }
 .auth-live-divider {
   display: flex;
@@ -673,25 +681,12 @@
   font-size: 12px;
   margin-top: 10px;
 }
-.auth-live-role {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-}
-.auth-live-role > label {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  border: 1px solid var(--al-line);
-  border-radius: 9px;
-  padding: 10px;
-  font-size: 13px;
-  cursor: pointer;
-  min-height: 48px;
-}
-.auth-live-role input {
-  accent-color: #222;
-}
+/* The role: two choices with the ink outline and the tick (the shared ChoiceGroup). */
+.auth-live-role.ui-choices-group { display: block; }
+.auth-live-role .ui-choices-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.auth-live-role .ui-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.auth-live-role .ui-choice { min-height: 64px; padding: 10px 12px; }
+.auth-live-role .ui-choice-label { font-size: 15px; line-height: 20px; }
 .auth-live-footer {
   text-align: center;
 }
@@ -925,7 +920,7 @@
   .auth-live .welcome-character-papers {
     transform: scale(0.4);
   }
-  .auth-live-role {
+  .auth-live-role .ui-choices {
     grid-template-columns: 1fr;
   }
 }

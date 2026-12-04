@@ -6,7 +6,8 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { AnimatePresence, useReducedMotion } from 'framer-motion';
 import { MotionButton, MotionDiv } from './Motion';
-import { ArrowLeft, Eye, EyeOff, GraduationCap, ArrowRight, Check, LockKeyhole, UserRound, BarChart3, ExternalLink, X } from 'lucide-react';
+import { ArrowLeft, Eye, EyeOff, GraduationCap, ArrowRight, Check, LockKeyhole, UserRound, BarChart3, X } from 'lucide-react';
+import { Arrow } from './ui/Button';
 import { Capacitor } from '@capacitor/core';
 import { classifySignInError, reportSignInFailure, signInFailureMessage, SIGN_IN_LOCKOUT_MS, strongestFailure, type SignInFailureKind } from '../utils/signInFailure';
 import { authorizeWithApple } from '../utils/appleAuth';
@@ -41,6 +42,7 @@ import { useModal } from '../hooks/useModal';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import AccountCard from './AccountCard';
 import AccountSchoolPicker from './AccountSchoolPicker';
+import { ChoiceGroup } from './ui/Choice';
 import SchoolCrest from './SchoolCrest';
 import AccountCrewPicker from './AccountCrewPicker';
 import { Checkbox } from './account-ui-runtime';
@@ -122,7 +124,7 @@ const GoogleIcon: React.FC<{ size?: number }> = ({ size = 18 }) => (
 // ── Apple logo glyph (white, for the black "Continue with Apple" button) ──
 const AppleIcon: React.FC<{ size?: number }> = ({ size = 18 }) => (
   <svg width={size} height={size} viewBox="0 0 17 21" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
-    <path d="M14.07 11.17c-.02-2.18 1.78-3.23 1.86-3.28-1.01-1.48-2.59-1.69-3.15-1.71-1.34-.14-2.61.79-3.29.79-.68 0-1.72-.77-2.83-.75-1.46.02-2.8.85-3.55 2.16-1.51 2.62-.39 6.5 1.09 8.62.72 1.04 1.58 2.21 2.71 2.17 1.09-.04 1.5-.7 2.82-.7 1.31 0 1.69.7 2.83.68 1.17-.02 1.91-1.06 2.62-2.1.83-1.21 1.17-2.38 1.19-2.44-.03-.01-2.28-.88-2.3-3.47zM11.9 4.56c.6-.73 1.01-1.74.9-2.75-.87.04-1.92.58-2.54 1.3-.55.64-1.04 1.67-.91 2.66.97.08 1.96-.49 2.55-1.21z" fill="#FFFFFF" />
+    <path d="M14.07 11.17c-.02-2.18 1.78-3.23 1.86-3.28-1.01-1.48-2.59-1.69-3.15-1.71-1.34-.14-2.61.79-3.29.79-.68 0-1.72-.77-2.83-.75-1.46.02-2.8.85-3.55 2.16-1.51 2.62-.39 6.5 1.09 8.62.72 1.04 1.58 2.21 2.71 2.17 1.09-.04 1.5-.7 2.82-.7 1.31 0 1.69.7 2.83.68 1.17-.02 1.91-1.06 2.62-2.1.83-1.21 1.17-2.38 1.19-2.44-.03-.01-2.28-.88-2.3-3.47zM11.9 4.56c.6-.73 1.01-1.74.9-2.75-.87.04-1.92.58-2.54 1.3-.55.64-1.04 1.67-.91 2.66.97.08 1.96-.49 2.55-1.21z" fill="currentColor" />
   </svg>
 );
 
@@ -216,6 +218,9 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   const [gcSchool, setGcSchool] = useState('');
   // One school door, two shared logins: the counsellor's and the staff room's.
   const [schoolRole, setSchoolRole] = useState<'gc' | 'staff'>('gc');
+  // For schools has one Back, beside Sign in: it returns to the student
+  // sign-in the person came from (r5-sign-in, agreed 26 Nov 2026).
+  const [schoolFrom, setSchoolFrom] = useState<'welcome' | 'login' | 'register' | 'forgot'>('welcome');
   const [avatar, setAvatar] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   // Firebase pauses an account after repeated wrong passwords; trying again
@@ -299,8 +304,15 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
     // the previous screen instead of the new screen's header.
     const settledReset = window.setTimeout(() => {
       resetAuthScroll();
-      // Keep the form and its controls in view after changing steps.
+      // Keep the form and its controls in view after changing steps: bring the form to the top only when the
+      // screen cuts something off. When all that lies below the glass is the page's own bottom padding there
+      // is nothing to bring into view, and scrolling anyway hides the wordmark and "For schools" (in the
+      // iPhone app the insets make this page 64pt taller than the screen, so it always did: 3 Dec 2026).
       const scrollTarget = view === 'register' ? authViewRef.current?.closest('.auth-live-card') : authViewRef.current;
+      const scrollRoot = document.scrollingElement ?? document.documentElement;
+      const page = authViewRef.current?.closest('.auth-live');
+      const ownBottomPadding = page ? Number.parseFloat(getComputedStyle(page).paddingBottom) || 0 : 0;
+      if (scrollRoot.scrollHeight - scrollRoot.clientHeight <= ownBottomPadding + 1) return;
       if (typeof scrollTarget?.scrollIntoView === 'function') {
         scrollTarget.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'auto' });
       }
@@ -817,12 +829,11 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   // Arrived from its "Open the app": the link reads as the way back.
   const fromLanding = FROM_LANDING;
   const landingButton = !Capacitor.isNativePlatform() ? (
-    <a
-      href="/landing"
-      className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#1A1A1A] bg-white px-5 text-xs font-bold tracking-[0.01em] text-[#1A1A1A] shadow-sm transition-colors hover:bg-[#F4F4F5]"
-    >
-      {fromLanding ? <ArrowLeft size={15} aria-hidden="true" /> : <ExternalLink size={15} aria-hidden="true" />}
-      {fromLanding ? 'Back to the landing page' : 'See the landing page'}
+    // The shared lined button (area 9): the label in the regular weight, the arrow up-right after it,
+    // since the landing page is outside the app. Hidden in the native apps, as ruled.
+    <a href="/landing" className="ui-part ui-btn mt-5">
+      <span>{fromLanding ? 'Back to the landing page' : 'See the landing page'}</span>
+      <Arrow meaning="leaves" />
     </a>
   ) : null;
   const devButtons = landingButton || demoButton ? (
@@ -835,6 +846,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   const navigate = (next: typeof view) => {
     if (isLoading) return;
     if (view === 'gc' || next === 'gc') setPassword('');
+    if (next === 'gc' && view !== 'gc') setSchoolFrom(view);
     setShowPassword(false);
     setError(''); setFieldErrors({});
     setView(next);
@@ -1025,6 +1037,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
       >
         <MotionDiv
           ref={authViewRef}
+          className="frame-scroll-stop"
           key={view === 'register' ? `register-${registerStep}` : view}
           custom={view === 'register' ? stepDirection : viewDirection}
           variants={slideVariants}
@@ -1467,42 +1480,20 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                 }}
               >
                 <fieldset className="auth-live-fields" disabled={isLoading}>
-                  <div
+                  <ChoiceGroup
                     className="auth-live-role"
-                    role="group"
-                    aria-label="School role"
-                  >
-                    <label htmlFor="school-role-gc">
-                      <input
-                        id="school-role-gc"
-                        type="radio"
-                        name="school-role"
-                        value="gc"
-                        checked={schoolRole === 'gc'}
-                        onChange={() => {
-                          setSchoolRole('gc');
-                          setError(''); setFieldErrors({});
-                          setPassword('');
-                        }}
-                      />
-                      Guidance counsellor
-                    </label>
-                    <label htmlFor="school-role-staff">
-                      <input
-                        id="school-role-staff"
-                        type="radio"
-                        name="school-role"
-                        value="staff"
-                        checked={schoolRole === 'staff'}
-                        onChange={() => {
-                          setSchoolRole('staff');
-                          setError(''); setFieldErrors({});
-                          setPassword('');
-                        }}
-                      />
-                      Staff room
-                    </label>
-                  </div>
+                    legend={<span className="sr-only">School role</span>}
+                    value={schoolRole}
+                    onChange={(role) => {
+                      setSchoolRole(role);
+                      setError(''); setFieldErrors({});
+                      setPassword('');
+                    }}
+                    options={[
+                      { value: 'gc', label: 'Guidance counsellor' },
+                      { value: 'staff', label: 'Staff room' },
+                    ]}
+                  />
                   <div className="auth-live-field">
                     <label htmlFor="gc-school">School</label>
                     <AccountSchoolPicker id="gc-school" value={gcSchool} disabled={isLoading} onChange={value => { setGcSchool(value); setError(''); setFieldErrors({}); }} />
@@ -1516,7 +1507,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                     className="auth-live-quiet"
                     disabled={isLoading}
                     data-account-sound="skip"
-                    onClick={() => navigate('welcome')}
+                    onClick={() => navigate(schoolFrom)}
                   >
                     <ArrowLeft size={17} aria-hidden="true" />
                     Back

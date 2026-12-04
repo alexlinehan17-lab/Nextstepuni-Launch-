@@ -1,0 +1,3 @@
+/* The year change (YearTransitionFlow, area 15): its question line, ink, over the explanation. */
+.ytf-sheet .ui-sheet-body :is(p) { margin: 0; }
+.ytf-sheet .ytf-ask { color: var(--ink-primary); }

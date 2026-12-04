@@ -58,13 +58,13 @@ describe('The animal tiles in the island shop', () => {
     for (const tile of everyAnimal) expect(groupFor(tile.id)).toBe('Animals');
     expect(buildable.filter(tile => groupFor(tile.id) === 'Animals')).toHaveLength(26);
     const setGroup = vi.fn();
-    const { rerender } = render(<TileShelf balance={300} credits={0} chosen="meadow" onChoose={vi.fn()} group="Little places" setGroup={setGroup} orientation="row" />);
+    const { rerender } = render(<TileShelf title="A little more of your world." line="Choose a tile, tap an open corner, then confirm." balance={300} credits={0} chosen="meadow" onChoose={vi.fn()} group="Little places" setGroup={setGroup} />);
     expect(screen.queryByRole('button', { name: 'Choose The unhurried cow' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Choose The quiet capybara' })).toBeNull();
     fireEvent.click(within(screen.getByRole('navigation', { name: 'Tile categories' })).getByRole('button', { name: /^Animals/ }));
     expect(setGroup).toHaveBeenCalledWith('Animals');
     const choose = vi.fn();
-    rerender(<TileShelf balance={300} credits={0} chosen="meadow" onChoose={choose} group="Animals" setGroup={setGroup} orientation="row" />);
+    rerender(<TileShelf title="A little more of your world." line="Choose a tile, tap an open corner, then confirm." balance={300} credits={0} chosen="meadow" onChoose={choose} group="Animals" setGroup={setGroup} />);
     const shown = screen.getAllByRole('button', { name: /^Choose / });
     expect(shown.map(button => button.getAttribute('aria-label'))).toEqual(
       ['capybara', ...animals.map(tile => tile.id)].map(id => `Choose ${tileById[id].name}`),
@@ -72,7 +72,7 @@ describe('The animal tiles in the island shop', () => {
     for (const button of shown) expect(button).toHaveTextContent('120 JP');
     fireEvent.click(screen.getByRole('button', { name: 'Choose The pouncing black cat' }));
     expect(choose).toHaveBeenCalledWith('blackcat');
-    rerender(<TileShelf balance={300} credits={0} chosen="meadow" onChoose={choose} group="All tiles" setGroup={setGroup} orientation="row" />);
+    rerender(<TileShelf title="A little more of your world." line="Choose a tile, tap an open corner, then confirm." balance={300} credits={0} chosen="meadow" onChoose={choose} group="All tiles" setGroup={setGroup} />);
     expect(screen.getByRole('button', { name: 'Choose The unhurried cow' })).toBeInTheDocument();
   });
 
