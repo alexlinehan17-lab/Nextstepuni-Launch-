@@ -34,15 +34,9 @@ export function ToolArtwork({
   dark?: boolean;
   className?: string;
 }) {
-  const asset =
-    tool === 'topic-atlas'
-      ? 'paper-trail'
-      // Listening Studio is Mark Bank's listening side and has no art of its own yet.
-      : tool === 'listening-studio'
-        ? 'mark-bank'
-      : tool === 'cao-simulator'
-        ? 'points-passport'
-        : tool;
+  // Listening Studio (the cassette) and Topic Atlas (the desk globe) have their own drawings since
+  // 4 Dec 2026 (Alex's picks, design references/decisions.md); only the old CAO Simulator address borrows one.
+  const asset = tool === 'cao-simulator' ? 'points-passport' : tool;
   return (
     <svg
       className={`lp-artwork theme-filled-art ${dark ? 'filled-art-on-dark' : ''} ${className}`}
