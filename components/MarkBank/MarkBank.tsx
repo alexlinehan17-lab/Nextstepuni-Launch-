@@ -346,6 +346,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const journey = useOptionalProgress();
   const sendJourneyEvent = journey?.sendJourneyEvent;
   const gradeNotes = useRef(new Map<string, string>());
+  const cardTimings = useRef(new Map<string, { shownAt: number; revealedAt: number }>());
   const dueClearedSent = useRef(false);
   /** Cards due when this deck was first opened today: clearing them all pays once. */
   const dueAtStart = useMemo(() => {
@@ -370,12 +371,14 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     setDeck(nextDeck);
     const card = cards.find(candidate => candidate.id === r.cardId);
     // Only a practice card carries its think time; Listening Studio and the starting-point check earn their own way.
-    if (sendJourneyEvent && card && r.shownAt && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+    const timing = cardTimings.current.get(r.cardId);
+    cardTimings.current.delete(r.cardId);
+    if (sendJourneyEvent && card && timing && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
       const marks = r.marksAvailable || card.totalMarks || 0;
       const outcome = sendJourneyEvent('card', r.cardId, {
         marks,
-        shownAt: r.shownAt ?? t,
-        revealedAt: r.revealedAt ?? t,
+        shownAt: timing.shownAt,
+        revealedAt: timing.revealedAt,
         due: Boolean(memories[r.cardId]) && isDue(r.cardId, before, t, retention),
         fresh: !memories[r.cardId],
       });
@@ -427,6 +430,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         reviewPoolLabel={reviewPoolLabel}
         onGrade={handleGrade}
         gradeNote={cardId => gradeNotes.current.get(cardId)}
+        onCardTiming={(cardId, timing) => cardTimings.current.set(cardId, timing)}
         onExit={() => { if (screen.byLink && nav) nav.goBack(); else setScreen({ name: 'board' }); }}
         onFinish={results => setScreen({ name: 'close', results, topicId: screen.topicId })}
         away={away}

@@ -278,9 +278,6 @@ export interface SessionCardResult {
   grade: MarkBankGrade;
   marksClaimed: number;
   marksAvailable: number;
-  /** When the card came on screen and when its answer was shown (Journey Points' think time). */
-  shownAt?: number;
-  revealedAt?: number;
 }
 
 /** One embedded card's running result: what a commit would record for it now,
@@ -346,6 +343,9 @@ export interface SessionScreenProps {
   onGrade: (result: SessionCardResult) => string | void;
   /** A short line added to the note after grading, e.g. the card's points. */
   gradeNote?: (cardId: string) => string | undefined;
+  /** When each graded card came on screen and when its answer was shown (Journey Points'
+   *  think time), told just before onGrade for that card. */
+  onCardTiming?: (cardId: string, timing: { shownAt: number; revealedAt: number }) => void;
   onExit: () => void;
   onFinish: (results: SessionCardResult[]) => void;
   /**
@@ -2545,7 +2545,7 @@ const useSidebarEdge = (active: boolean) => {
 };
 
 const SessionScreen: React.FC<SessionScreenProps> = ({
-  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, gradeNote, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
+  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, gradeNote, onCardTiming, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
   isSaved, onToggleSaved,
 }) => {
   // The card's links to the paper and the Topic Atlas open in place inside the app (openInPlace.ts).
@@ -2962,12 +2962,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         grade,
         marksClaimed: assessmentPending ? 0 : memberGot,
         marksAvailable: assessmentPending ? 0 : reportableTotal(member),
-        shownAt: shownAtRef.current,
-        revealedAt: revealedAtRef.current || Date.now(),
       } satisfies SessionCardResult;
     });
     let words: string | void;
-    for (const result of gradedResults) words = onGrade(result) || words;
+    const timing = { shownAt: shownAtRef.current, revealedAt: revealedAtRef.current || Date.now() };
+    for (const result of gradedResults) {
+      onCardTiming?.(result.cardId, timing);
+      words = onGrade(result) || words;
+    }
     const note = gradeNote?.(card.id);
     const nextResults = [...results, ...gradedResults];
     setResults(nextResults);
@@ -3015,7 +3017,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards, assessmentPending,
-    rubricScores, onGrade, gradeNote, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
+    rubricScores, onGrade, gradeNote, onCardTiming, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
   useEffect(() => {
