@@ -119,7 +119,8 @@ describe('conditional assessment controls and callbacks', () => {
     const card = conditional[0], { onGrade } = setup(card, false, study);
     award(1, 8); award(2, 5);
     fireEvent.click(screen.getByRole('button', { name: study ? 'See review summary' : 'Shaky' }));
-    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'shaky', marksClaimed: 13, marksAvailable: 50 });
+    // The result also carries when the card was shown and answered (Journey Points' think time).
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith(expect.objectContaining({ cardId: card.id, grade: 'shaky', marksClaimed: 13, marksAvailable: 50 }));
   });
 
   it('a completed answer needs reassessment when a part is unconfirmed before manual commit', () => {
@@ -129,7 +130,8 @@ describe('conditional assessment controls and callbacks', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Select full marks' }));
     fireEvent.click(checks[1]);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
-    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 0, marksAvailable: 0 });
+    // The result also carries when the card was shown and answered (Journey Points' think time).
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith(expect.objectContaining({ cardId: card.id, grade: 'got', marksClaimed: 0, marksAvailable: 0 }));
   });
 });
 

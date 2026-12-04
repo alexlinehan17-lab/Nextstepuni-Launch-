@@ -22,6 +22,20 @@ import { migrateTopicMastery } from '../services/topicMasteryMigration';
 import { reconcileMockResults } from '../services/mockResultsRepository';
 import { DEMO_STUDENT_UID, persistDemoStudentProgress } from '../data/devStudent';
 import { flushPendingStudySessions, withPendingStudySessions } from '../services/studySessionStore';
+import { doc, onSnapshot } from 'firebase/firestore';
+import { db } from '../firebase';
+import { isSchoolStaff } from '../utils/authUtils';
+import {
+  addDays,
+  applyJourneyEvent,
+  irishDay,
+  streakView,
+  type JourneyOutcome,
+  type JourneyState,
+  type StreakView,
+} from '../functions/src/journeyRules';
+import { writeJourneyEvent, type JourneyEventData, type JourneyEventKind } from '../services/journeyEvents';
+import { getStreak as getPaperTrailStreak } from '../components/PaperTrail/streakStore';
 
 // ─── Types ──────────────────────────────────────────────────
 
@@ -58,6 +72,18 @@ interface ProgressContextValue {
   // Points & streak (derived from rawProgressDoc)
   pointsData: PointsData;
   streak: StreakData;
+
+  /** Journey Points (Alex, 4 Dec 2026): the server's streak and today's counts
+   *  (progress/{uid}/journey/state), with this tab's predictions laid on top
+   *  until the server confirms them. Null for the demo account and for staff. */
+  journey: JourneyState | null;
+  journeyView: StreakView | null;
+  /** Tell the server what happened. Returns the predicted lines for the screen;
+   *  the server applies the same rules and has the last word. Null when the
+   *  account does not earn (demo, staff, admin). */
+  sendJourneyEvent: (kind: JourneyEventKind, ref: string, data?: JourneyEventData) => JourneyOutcome | null;
+  /** The same prediction, without sending anything. */
+  previewJourneyEvent: (kind: JourneyEventKind, ref: string, data?: JourneyEventData) => JourneyOutcome | null;
 
   // Cosmetic unlocks
   unlockedAvatarSeeds: string[];
@@ -144,17 +170,95 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   // notes). Loaded once on user-change and on reloadProgress().
   const [sessionsFromSubcollection, setSessionsFromSubcollection] = useState<StudySessionRecord[]>([]);
 
-  // Derive points from raw doc
+  // ─── Journey Points: the server's ledger state, and this tab's predictions ───
+  const earnsJourneyPoints = Boolean(user?.uid) && user?.uid !== DEMO_STUDENT_UID && !user?.isAdmin && !isSchoolStaff(user?.role);
+  const [journey, setJourney] = useState<{ uid: string; state: JourneyState | null } | null>(null);
+  const journeyRef = useRef<{ uid: string; state: JourneyState | null } | null>(null);
+  const journeyStartSentRef = useRef<string | null>(null);
+  useEffect(() => {
+    journeyRef.current = null;
+    setJourney(null);
+    if (!earnsJourneyPoints || !user?.uid) return;
+    const uid = user.uid;
+    return onSnapshot(doc(db, 'progress', uid, 'journey', 'state'), snapshot => {
+      const next = { uid, state: snapshot.exists() ? (snapshot.data() as JourneyState) : null };
+      journeyRef.current = next;
+      setJourney(next);
+      // The first time: carry over Paper Trail's own streak, which lived only on this device.
+      if (!next.state && journeyStartSentRef.current !== uid) {
+        journeyStartSentRef.current = uid;
+        const now = Date.now();
+        const paperTrail = getPaperTrailStreak(uid, now);
+        if (paperTrail.current > 0) {
+          const today = irishDay(now);
+          void writeJourneyEvent(uid, 'start', '', {
+            paperTrail: paperTrail.current,
+            paperTrailLast: paperTrail.activeToday ? today : addDays(today, -1),
+          });
+        }
+      }
+    }, error => {
+      console.warn('[journey] streak state could not be read', error);
+    });
+  }, [earnsJourneyPoints, user?.uid]);
+  const journeyState = journey && journey.uid === user?.uid ? journey.state : null;
+  const journeyView = useMemo(
+    () => (journeyState ? streakView(journeyState, irishDay(Date.now())) : null),
+    [journeyState],
+  );
+
+  // Derive points from raw doc. The server adds Journey Points after this tab
+  // loaded the doc; journeyEarned/journeySpent say how much of the ledger the
+  // loaded doc already holds, so the rest is added here (and the predictions).
   const pointsData: PointsData = useMemo(() => {
-    const earned = rawProgressDoc.pointsData?.totalEarned ?? 0;
-    const spent = rawProgressDoc.pointsData?.totalSpent ?? 0;
+    const loadedEarned = rawProgressDoc.pointsData?.journeyEarned ?? 0;
+    const loadedSpent = rawProgressDoc.pointsData?.journeySpent ?? 0;
+    const earned = (rawProgressDoc.pointsData?.totalEarned ?? 0) + Math.max(0, (journeyState?.jt ?? loadedEarned) - loadedEarned);
+    const spent = (rawProgressDoc.pointsData?.totalSpent ?? 0) + Math.max(0, (journeyState?.js ?? loadedSpent) - loadedSpent);
     return {
       totalEarned: earned,
       totalSpent: spent,
       balance: earned - spent,
       reload: () => setReloadVersion(v => v + 1),
     };
-  }, [rawProgressDoc.pointsData?.totalEarned, rawProgressDoc.pointsData?.totalSpent]);
+  }, [rawProgressDoc.pointsData?.totalEarned, rawProgressDoc.pointsData?.totalSpent, rawProgressDoc.pointsData?.journeyEarned, rawProgressDoc.pointsData?.journeySpent, journeyState?.jt, journeyState?.js]);
+  const pointsDataRef = useRef(pointsData);
+  pointsDataRef.current = pointsData;
+
+  const runJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData, send: boolean): JourneyOutcome | null => {
+    const uid = user?.uid;
+    if (!uid || !earnsJourneyPoints) return null;
+    const raw = rawProgressDocRef.current;
+    const current = journeyRef.current?.uid === uid ? journeyRef.current.state : null;
+    let outcome: JourneyOutcome | null = null;
+    try {
+      outcome = applyJourneyEvent({
+        nowMs: Date.now(),
+        state: current,
+        paid: {},
+        progress: {
+          restDays: raw.subjectProfile?.restDays,
+          timetableStreak: raw.timetableStreak,
+          earned: pointsDataRef.current.totalEarned,
+          spent: pointsDataRef.current.totalSpent,
+        },
+        event: { kind, ref, data },
+      });
+    } catch (error) {
+      logError('journey.predict', error);
+    }
+    if (send) {
+      if (outcome) {
+        journeyRef.current = { uid, state: outcome.state };
+        setJourney(journeyRef.current);
+      }
+      void writeJourneyEvent(uid, kind, ref, data);
+    }
+    return outcome;
+  }, [user?.uid, earnsJourneyPoints]);
+  const sendJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, true), [runJourneyEvent]);
+  const previewJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, false), [runJourneyEvent]);
+
 
   // Derive streak from raw doc
   const streak: StreakData = useMemo(() => {
@@ -165,6 +269,16 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     // all three agree for a student who bought a rest-day pass.
     const restDayPasses = (rawProgressDoc.earnedRest?.restDayPasses as string[] | undefined) ?? [];
     const computed = computeStreak(completions, restDays, new Date(), restDayPasses);
+    // The one streak (4 Dec 2026) comes from the server once a student has a
+    // Journey Points state; before their first event, the planner streak stands.
+    if (journeyView) {
+      const lastKept = [...journeyView.recent].reverse().find(day => day.status === 'kept' || day.status === 'winback');
+      return {
+        currentStreak: journeyView.current,
+        longestStreak: Math.max(journeyView.longest, saved?.longestStreak ?? 0),
+        lastActiveDate: lastKept?.day ?? saved?.lastActiveDate ?? '',
+      };
+    }
     return {
       currentStreak: computed.currentStreak,
       longestStreak: Math.max(computed.currentStreak, saved?.longestStreak ?? 0),
@@ -174,7 +288,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       // read as active today. The GC loader derives it the same way.
       lastActiveDate: lastActiveDateFrom(completions) ?? saved?.lastActiveDate ?? '',
     };
-  }, [rawProgressDoc, timetableCompletions, studentProfile?.restDays]);
+  }, [rawProgressDoc, timetableCompletions, studentProfile?.restDays, journeyView]);
 
   const reloadProgress = useCallback(() => {
     setReloadVersion(v => v + 1);
@@ -387,6 +501,10 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     setTimetableCompletions,
     pointsData,
     streak,
+    journey: journeyState,
+    journeyView,
+    sendJourneyEvent,
+    previewJourneyEvent,
     unlockedAvatarSeeds,
     setUnlockedAvatarSeeds,
     unlockedThemes,

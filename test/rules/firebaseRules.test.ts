@@ -9,7 +9,7 @@ import {
   initializeTestEnvironment,
   type RulesTestEnvironment,
 } from '@firebase/rules-unit-testing';
-import { collection, deleteDoc, doc, getDoc, getDocs, increment, query, setDoc, updateDoc, where } from 'firebase/firestore';
+import { addDoc, collection, deleteDoc, doc, getDoc, getDocs, increment, query, serverTimestamp, setDoc, updateDoc, where } from 'firebase/firestore';
 import { getBytes, ref, uploadBytes } from 'firebase/storage';
 import { ADMIN_EMAIL } from '../../utils/adminIdentity';
 
@@ -477,5 +477,43 @@ describe('Private saved study plans',()=>{
     const db=environment.authenticatedContext('alice',{auth_time:200}).firestore();
     await assertFails(getDoc(doc(db,path)));
     await assertFails(setDoc(doc(db,path),{version:1,tasks:{}}));
+  });
+});
+
+describe('Journey Points: events in, ledger out', () => {
+  const event = (extra: Record<string, unknown> = {}) => ({
+    kind: 'card', ref: 'bio-2025-hl-q1-b', data: { marks: 4, shownAt: 1, revealedAt: 2 }, createdAt: serverTimestamp(), v: 1, ...extra,
+  });
+  it('lets a student add a known event of the right shape, and nothing more', async () => {
+    const alice = environment.authenticatedContext('alice', { auth_time: 1 }).firestore();
+    const added = await assertSucceeds(addDoc(collection(alice, 'progress/alice/journeyEvents'), event()));
+    await assertFails(updateDoc(added, { ref: 'other' }));
+    await assertFails(deleteDoc(added));
+    await assertFails(getDoc(added));
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'bonus' })));
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ jp: 500 })));
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ createdAt: 1 })));
+    const bob = environment.authenticatedContext('bob', { auth_time: 1 }).firestore();
+    await assertFails(addDoc(collection(bob, 'progress/alice/journeyEvents'), event()));
+  });
+  it('keeps the ledger, the streak and the paid-once records server-written and private', async () => {
+    await environment.withSecurityRulesDisabled(async context => {
+      const db = context.firestore();
+      await setDoc(doc(db, 'progress/alice/journeyLedger/e1'), { lines: [{ label: 'Mark Bank card', jp: 2 }], jp: 2 });
+      await setDoc(doc(db, 'progress/alice/journey/state'), { v: 1 });
+      await setDoc(doc(db, 'progress/alice/journeyPaid/atlas'), { entries: {} });
+    });
+    const alice = environment.authenticatedContext('alice', { auth_time: 1 }).firestore();
+    for (const path of ['progress/alice/journeyLedger/e1', 'progress/alice/journey/state', 'progress/alice/journeyPaid/atlas']) {
+      await assertSucceeds(getDoc(doc(alice, path)));
+      await assertFails(setDoc(doc(alice, path), { jp: 500 }));
+      await assertFails(deleteDoc(doc(alice, path)));
+      for (const other of [
+        environment.authenticatedContext('bob', { auth_time: 1 }).firestore(),
+        environment.unauthenticatedContext().firestore(),
+      ]) {
+        await assertFails(getDoc(doc(other, path)));
+      }
+    }
   });
 });

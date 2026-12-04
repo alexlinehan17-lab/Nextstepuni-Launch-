@@ -34,8 +34,10 @@ import StartingPointCheck from './StartingPointCheck';
 import { useSubjectAccess } from '../launchpad/SubjectAccess';
 import SessionScreen, { type SessionCardResult } from './SessionScreen';
 import {
-  NEW_CARD, grade as gradeCard, intervalWords, retentionFor,
+  NEW_CARD, grade as gradeCard, intervalWords, isDue, retentionFor,
 } from './scheduler';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
+import { irishDay } from '../../functions/src/journeyRules';
 import {
   listeningExerciseKey,
   nextSessionActionLabel,
@@ -339,12 +341,52 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     }, 180);
   };
 
+  // Journey Points (4 Dec 2026): each card tried pays by its size, whatever the
+  // grade, once its think time has passed; the server checks and adds it.
+  const journey = useOptionalProgress();
+  const sendJourneyEvent = journey?.sendJourneyEvent;
+  const gradeNotes = useRef(new Map<string, string>());
+  const dueClearedSent = useRef(false);
+  /** Cards due when this deck was first opened today: clearing them all pays once. */
+  const dueAtStart = useMemo(() => {
+    const day = irishDay(now());
+    const key = `nextstepuni:mb-due-start:v1:${uid ?? 'anon'}:${deckId}:${day}`;
+    try {
+      const saved = Number(localStorage.getItem(key));
+      if (saved > 0) return saved;
+    } catch { /* storage unavailable: count afresh */ }
+    const t = now();
+    const count = reviewCards.filter(card => memories[card.id] && isDue(card.id, memories[card.id], t, retention)).length;
+    try { localStorage.setItem(key, String(count)); } catch { /* not kept */ }
+    return count;
+    // Counted once per deck and day (kept in storage), so later grades do not move it.
+  }, [uid, deckId, reviewCards.length]);
+
   const handleGrade = useCallback((r: SessionCardResult): string => {
     const t = now();
     const before = memories[r.cardId] ?? NEW_CARD;
     const after = gradeCard(before, r.grade, t, retention);
-    setDeck(commitReview(uid, deckId, r.cardId, after, t));
+    const nextDeck = commitReview(uid, deckId, r.cardId, after, t);
+    setDeck(nextDeck);
     const card = cards.find(candidate => candidate.id === r.cardId);
+    // Only a practice card carries its think time; Listening Studio and the starting-point check earn their own way.
+    if (sendJourneyEvent && card && r.shownAt && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+      const marks = r.marksAvailable || card.totalMarks || 0;
+      const outcome = sendJourneyEvent('card', r.cardId, {
+        marks,
+        shownAt: r.shownAt ?? t,
+        revealedAt: r.revealedAt ?? t,
+        due: Boolean(memories[r.cardId]) && isDue(r.cardId, before, t, retention),
+        fresh: !memories[r.cardId],
+      });
+      const line = outcome?.lines[0];
+      if (line) gradeNotes.current.set(r.cardId, line.jp > 0 ? `+${line.jp} JP.` : line.reason?.startsWith('Answer shown') ? 'Take the full think time to earn points.' : '');
+      const stillDue = reviewCards.filter(c => nextDeck.cards[c.id] && isDue(c.id, nextDeck.cards[c.id], t, retention)).length;
+      if (dueAtStart >= 5 && stillDue === 0 && !dueClearedSent.current) {
+        dueClearedSent.current = true;
+        sendJourneyEvent('due-cleared', deckId, { due: dueAtStart });
+      }
+    }
     // A confidence review has no mark total, and a section-total card (CARD-STANDARD 10i)
     // has no marks of its own, so neither is an assessed zero: they record no accuracy at all.
     if (uid && uid !== DEMO_STUDENT_UID && card && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
@@ -358,7 +400,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       });
     }
     return intervalWords(r.cardId, after, t, retention);
-  }, [cards, memories, uid, deckId, retention, now]);
+  }, [cards, memories, uid, deckId, retention, now, sendJourneyEvent, reviewCards, dueAtStart]);
 
   /* ------------------------------------------------------------ session ---- */
 
@@ -384,6 +426,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         reviewPoolTotal={reviewPool.length}
         reviewPoolLabel={reviewPoolLabel}
         onGrade={handleGrade}
+        gradeNote={cardId => gradeNotes.current.get(cardId)}
         onExit={() => { if (screen.byLink && nav) nav.goBack(); else setScreen({ name: 'board' }); }}
         onFinish={results => setScreen({ name: 'close', results, topicId: screen.topicId })}
         away={away}
