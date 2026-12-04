@@ -496,6 +496,11 @@ describe('Journey Points: events in, ledger out', () => {
     const bob = environment.authenticatedContext('bob', { auth_time: 1 }).firestore();
     await assertFails(addDoc(collection(bob, 'progress/alice/journeyEvents'), event()));
   });
+  it('never lets a student write the streak copy on their progress doc', async () => {
+    const alice = environment.authenticatedContext('alice', { auth_time: 1 }).firestore();
+    await assertFails(setDoc(doc(alice, 'progress/alice'), { journey: { cp: { current: 365 } } }, { merge: true }));
+    await assertSucceeds(setDoc(doc(alice, 'progress/alice'), { dismissedGuides: { home: '2026-12-05' } }, { merge: true }));
+  });
   it('keeps the ledger, the streak and the paid-once records server-written and private', async () => {
     await environment.withSecurityRulesDisabled(async context => {
       const db = context.firestore();
