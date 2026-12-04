@@ -7,7 +7,8 @@ import { configureStudyFocus, setStudyFocusEnabled } from '../../services/studyF
 /** App blocking while you study. Only the iPhone and iPad app can offer it (Apple's Screen Time, iOS 16 and
  *  later), so the website never draws it and no browser picture of the design showed it.
  *
- *  It is the setup screen's own switch row (.sset-switch, the row "Offer me questions when I finish" uses):
+ *  It is the setup screen's own switch row (.sset-switch, the row "Offer me questions when I finish" uses),
+ *  inside the session box under that row:
  *  the name, a line of help, the shared Switch, and one lined button under the words that opens Apple's
  *  picker. While Screen Time is opening, the button says so and a second press does nothing; neither control
  *  is greyed out, by the design system's rule that an unavailable control says why (3 Dec 2026). */
@@ -16,7 +17,7 @@ export default function StudyFocusChoice() {
   const id = useId();
   if (!focus.available) return null;
   const busy = focus.busy || undefined;
-  return <div className="sset-switch sset-switch--page sset-focus">
+  return <div className="sset-switch sset-focus">
     <div>
       <label htmlFor={id} className="t-row">Block distracting apps</label>
       <p id={`${id}-help`} className="t-meta">Choose apps and websites to block while studying. Pausing or finishing releases them. Keep your notes available.</p>

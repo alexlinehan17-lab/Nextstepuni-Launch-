@@ -269,6 +269,9 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
               aria-label="Offer me questions when I finish" aria-describedby={`${id}-quiz-help`} />
           </div>
         )}
+        {/* App blocking (the iPhone and iPad app only) sits in the box, under the questions switch: nothing is
+            drawn below the box (Alex, 24 Nov 2026: "everything below the your session box can go"). */}
+        <StudyFocusChoice />
         {!phone && (
           <div className="sset-start">
             {canStart && <p className="sset-ready">{ready}</p>}
@@ -279,9 +282,11 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
     </section>
   );
 
-  // Today's quieter extras, kept in the look below the box: the timer's colour
-  // (the "more colour" room stays), app blocking on iOS, today's total, the
-  // plan's rows and the strategies list (none of them is on the agreed board).
+  // Today's quieter extras below the box: the timer's colour (the "more colour"
+  // room stays), today's total, the plan's rows and the strategies list (none of
+  // them is on the agreed board). All are off, so nothing is drawn below the box.
+  // App blocking, which only the iPhone and iPad app has, is a working control
+  // and sits in the box under the questions switch.
   // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button." Today's
   // total, "On your plan today" and "Your study strategies" are no longer shown, on a phone or a laptop (area 15,
   // 2 Dec 2026; no agreed board, phone or laptop, draws them). Their code and data stay. The quiz switch (in the box)
@@ -290,7 +295,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
   // is put to him instead. A student's saved choice stays as it is; SHOW_COLOUR_SWITCH puts the switch back.
   const SHOW_BELOW_BOX_INFO = false;
   const SHOW_COLOUR_SWITCH = false;
-  const extras = (
+  const extras = (SHOW_BELOW_BOX_INFO || SHOW_COLOUR_SWITCH) && (
     <div className="sset-extras">
       {SHOW_COLOUR_SWITCH && props.onColourfulTimerChange && (
         <div className="sset-switch sset-switch--page">
@@ -306,7 +311,6 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
             aria-label="I want my timer to have more colour!" aria-describedby={`${id}-appearance-help`} />
         </div>
       )}
-      <StudyFocusChoice />
       {SHOW_BELOW_BOX_INFO && <p className="t-meta sset-today">
         {sessionCount
           ? `${sessionCount} session${sessionCount === 1 ? '' : 's'} today · ${todayMinutes} min total`
