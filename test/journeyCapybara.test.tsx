@@ -17,9 +17,9 @@ describe('The quiet capybara in Journey', () => {
     else Reflect.deleteProperty(HTMLElement.prototype, 'scrollTo');
   });
 
-  it('can be selected from Little places with the shared price', () => {
+  it('can be selected from Animals with the shared price', () => {
     const choose = vi.fn();
-    render(<TileShelf title="A little more of your world." line="Choose a tile, tap an open corner, then confirm." balance={300} credits={0} chosen="meadow" onChoose={choose} group="Little places" setGroup={vi.fn()} />);
+    render(<TileShelf title="A little more of your world." line="Choose a tile, tap an open corner, then confirm." balance={300} credits={0} chosen="meadow" onChoose={choose} group="Animals" setGroup={vi.fn()} />);
     const capybara = screen.getByRole('button', { name: 'Choose The quiet capybara' });
     expect(capybara).toHaveTextContent('120 JP');
     fireEvent.click(capybara);
