@@ -883,7 +883,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
       // openable for old links, but never advertise a duplicate product tile.
       if (t.id === 'syllabus-xray') return false;
       if (WIP_TOOL_IDS.has(t.id)) return false;
-      // Four tools have left the app for now: no door on the list, in its categories, in
+      // Tools that have left the app for now (leavingTools.ts): no door on the list, in its categories, in
       // Meet the tools or Help me choose. Each still opens from its own address.
       if (isLeavingTool(t.id)) return false;
       const tag = t.curriculum ?? 'senior';

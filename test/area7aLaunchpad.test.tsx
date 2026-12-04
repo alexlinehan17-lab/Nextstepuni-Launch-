@@ -2,10 +2,14 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  *
- * Area 7a: the Launchpad's list of tools, the four tools leaving the app, and no black card.
- * The list keeps today's order with twelve tools; the categories menu filters as the tray did;
- * no door in the interface reaches Catch-Up Lane, War Room, Your Possible Life or the Academic
- * Journey Simulator, while each one's own address still opens it; no tool shows a black card.
+ * Area 7a: the Launchpad's list of tools, the three tools leaving the app, and no black card.
+ * The list keeps today's order with thirteen tools; the categories menu filters as the tray did;
+ * no door in the interface reaches Catch-Up Lane, Your Possible Life or the Academic Journey
+ * Simulator, while each one's own address still opens it; no tool shows a black card.
+ *
+ * War Room was a fourth leaving tool and came back on 4 December 2026, before the new design went
+ * live (Alex: "let's keep war room for now - Let's not get rid in case students have stuff uploaded
+ * there"): it keeps every door it has today, and the checks below hold them open.
  */
 import React from 'react';
 import { readFileSync } from 'node:fs';
@@ -53,10 +57,10 @@ import { LEAVING_TOOL_IDS, isLeavingTool } from '@/components/launchpad/leavingT
 import WipTools from '@/components/WipTools';
 import { createDevStudentProfile, createDevStudentSession } from '@/data/devStudent';
 
-const LEAVING_TITLES = ['Catch-Up Lane', 'War Room', 'Your Possible Life', 'Academic Journey Simulator'];
+const LEAVING_TITLES = ['Catch-Up Lane', 'Your Possible Life', 'Academic Journey Simulator'];
 const TODAY_ORDER = [
   'Coursework Studio', 'Planner & Study', 'Paper Trail', 'Future Finder', 'Mark Bank', 'Listening Studio',
-  'Comeback Engine', 'Points Passport', 'College Compass', 'Topic Atlas', 'Command-Word Reflex', 'How They Did It',
+  'War Room', 'Comeback Engine', 'Points Passport', 'College Compass', 'Topic Atlas', 'Command-Word Reflex', 'How They Did It',
 ];
 
 function renderLaunchpad(cycle: 'senior' | 'junior' = 'senior') {
@@ -80,7 +84,7 @@ beforeEach(() => { navigation.activeTool = null; device.mobile = false; vi.clear
 afterEach(() => cleanup());
 
 describe('the Launchpad list', () => {
-  test.each([false, true])('lists exactly twelve tools in today\'s order (phone design: %s)', mobile => {
+  test.each([false, true])('lists exactly thirteen tools in today\'s order (phone design: %s)', mobile => {
     device.mobile = mobile;
     renderLaunchpad();
     expect(toolNames()).toEqual(TODAY_ORDER);
@@ -92,7 +96,7 @@ describe('the Launchpad list', () => {
     expect(menu).toHaveTextContent('All tools');
     fireEvent.click(menu);
     fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Plan' }));
-    expect(toolNames()).toEqual(['Planner & Study', 'Comeback Engine', 'College Compass']);
+    expect(toolNames()).toEqual(['Planner & Study', 'War Room', 'Comeback Engine', 'College Compass']);
     fireEvent.click(screen.getByRole('button', { name: /Launchpad categories/ }));
     fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Track' }));
     expect(toolNames()).toEqual(['Points Passport']);
@@ -152,7 +156,7 @@ describe('the Launchpad list', () => {
       expect(document.querySelector(`main[data-tool="${tool}"]`)).toHaveClass('frame-laptop-page');
       cleanup();
     }
-    // War Room is leaving the app and keeps its own column.
+    // War Room has not been moved onto the laptop page and keeps its own column.
     navigation.activeTool = 'war-room';
     renderLaunchpad();
     expect(document.querySelector('.lp-navigation-column')).not.toHaveClass('frame-laptop-page');
@@ -160,11 +164,11 @@ describe('the Launchpad list', () => {
   });
 });
 
-describe('the four tools that are leaving have no door', () => {
+describe('the three tools that are leaving have no door', () => {
   test('not on the list, in any category or search', () => {
     renderLaunchpad();
     for (const title of LEAVING_TITLES) expect(screen.queryByRole('button', { name: `Open ${title}` })).not.toBeInTheDocument();
-    for (const word of ['War Room', 'Catch-Up', 'Possible Life', 'Journey Simulator', 'syllabus']) {
+    for (const word of ['Catch-Up', 'Possible Life', 'Journey Simulator']) {
       fireEvent.change(screen.getByRole('searchbox', { name: 'Find a tool or task' }), { target: { value: word } });
       for (const title of LEAVING_TITLES) expect(screen.queryByRole('button', { name: `Open ${title}` })).not.toBeInTheDocument();
     }
@@ -196,7 +200,7 @@ describe('the four tools that are leaving have no door', () => {
   });
 
   test('not on Home\'s "Pick up where you left off" (a visit saved before they left is skipped)', () => {
-    for (const id of ['war-room', 'catch-up-lane', 'your-possible-life', 'journey']) {
+    for (const id of ['catch-up-lane', 'your-possible-life', 'journey']) {
       recordVisit('student-a', { kind: 'tool', id, label: id });
       expect(getLastVisit('student-a')).toBeNull();
     }
@@ -205,7 +209,7 @@ describe('the four tools that are leaving have no door', () => {
   });
 
   test('not in a module: the shared tool card shows nothing for a leaving tool', () => {
-    const { container } = render(<ToolJumpCard toolId="war-room" title="Map your syllabus in the War Room" description="…" ctaLabel="Open the War Room" />);
+    const { container } = render(<ToolJumpCard toolId="journey" title="Play the Academic Journey Simulator" description="…" ctaLabel="Open the simulator" />);
     expect(container).toBeEmptyDOMElement();
     render(<ToolJumpCard toolId="planner" title="Plan your week" description="…" />);
     expect(screen.getByText('Plan your week')).toBeInTheDocument();
@@ -217,13 +221,11 @@ describe('the four tools that are leaving have no door', () => {
     const shell = readFileSync(join(process.cwd(), 'components/InnovationZone.tsx'), 'utf8');
     expect(shell).not.toMatch(/onOpenCareerPaths=/);
     expect([...LEAVING_TOOL_IDS].sort()).toEqual(['answer-architect', 'career-paths', 'catch-up-lane', 'definition-drill', 'diagram-vault',
-      'examiners-chair', 'future-finder', 'journey', 'oral-trainer', 'syllabus-xray', 'war-room', 'your-possible-life']);
+      'examiners-chair', 'future-finder', 'journey', 'oral-trainer', 'your-possible-life']);
     expect(isLeavingTool('planner')).toBe(false);
   });
 
   test.each([
-    ['war-room', 'War Room'],
-    ['syllabus-xray', 'War Room · Subject Coverage'],
     ['catch-up-lane', 'Catch-Up Lane'],
     ['your-possible-life', 'Your Possible Life'],
     ['journey', 'Academic Journey Simulator'],
@@ -238,6 +240,46 @@ describe('the four tools that are leaving have no door', () => {
     navigation.activeTool = 'career-paths';
     renderLaunchpad();
     expect(navigation.setActiveTool).toHaveBeenCalledWith('your-possible-life');
+  });
+});
+
+/* War Room stays (Alex, 4 Dec 2026: "let's keep war room for now - Let's not get rid in case students have
+   stuff uploaded there"). Every door it has today is open in the new design. */
+describe('War Room keeps its doors', () => {
+  test('on the list, in its category and in search', async () => {
+    renderLaunchpad();
+    expect(screen.getByRole('button', { name: 'Open War Room' })).toBeInTheDocument();
+    fireEvent.change(screen.getByRole('searchbox', { name: 'Find a tool or task' }), { target: { value: 'War Room' } });
+    expect(toolNames()).toContain('War Room');
+  });
+
+  test('on Home\'s "Pick up where you left off", under its own name and its old one', () => {
+    for (const id of ['war-room', 'syllabus-xray']) {
+      recordVisit('student-c', { kind: 'tool', id, label: 'War Room' });
+      expect(getLastVisit('student-c')?.id).toBe(id);
+    }
+  });
+
+  test('in a module: the shared tool card draws for War Room', () => {
+    render(<ToolJumpCard toolId="war-room" title="Map your syllabus in the War Room" description="…" ctaLabel="Open the War Room" />);
+    expect(screen.getByText('Map your syllabus in the War Room')).toBeInTheDocument();
+  });
+
+  test('in the command palette (the list of leaving tools does not name it)', () => {
+    expect(isLeavingTool('war-room')).toBe(false);
+    expect(isLeavingTool('syllabus-xray')).toBe(false);
+    const palette = readFileSync(join(process.cwd(), 'components/CommandPalette.tsx'), 'utf8');
+    expect(palette).toMatch(/'war-room': 'War Room · Subject Coverage'/);
+  });
+
+  test.each([
+    ['war-room', 'War Room'],
+    ['syllabus-xray', 'War Room · Subject Coverage'],
+  ])('its address opens it: %s', (id, title) => {
+    navigation.activeTool = id;
+    renderLaunchpad();
+    expect(document.querySelector(`main[data-tool="${id}"]`)).not.toBeNull();
+    expect(screen.getByRole('heading', { level: 1, name: title })).toBeInTheDocument();
   });
 });
 

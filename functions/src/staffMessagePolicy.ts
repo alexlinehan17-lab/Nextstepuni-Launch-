@@ -55,11 +55,12 @@ export const RECOMMENDATION_NOTE_IDS = ["sr1", "sr2", "sr3", "sr4", "sr5"];
  */
 export const BROADCAST_IDS = ["sb1", "sb2", "sb3", "sb4", "sb5", "sb6"];
 
-/** Tool identifiers a recommendation may navigate to. War Room and the Academic Journey Simulator
- *  ("war-room", "journey") have left the Launchpad and are no longer recommended (29 Nov 2026); a
- *  recommendation already sent is untouched and still reads in the student's Updates. */
+/** Tool identifiers a recommendation may navigate to. The Academic Journey Simulator ("journey") has
+ *  left the Launchpad and is no longer recommended (29 Nov 2026); a recommendation already sent is
+ *  untouched and still reads in the student's Updates. War Room stays (Alex, 4 Dec 2026: "let's keep
+ *  war room for now"). */
 export const RECOMMENDABLE_TOOL_IDS = [
-  "cao-simulator", "flashcards", "planner",
+  "cao-simulator", "flashcards", "planner", "war-room",
   "comeback", "future-finder", "learning-dna", "first-gen-intel",
 ] as const;
 

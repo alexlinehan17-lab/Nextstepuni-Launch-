@@ -89,7 +89,7 @@ export default function NextStepUniSidebar(props: Props) {
   // and nothing scrolls on a 1280 x 800 laptop. What left the list lives under
   // the student's name (Year Plans, Study Passport, Your setup, Insights, My
   // Direction, Account), on Home (Learning paths) or in the Launchpad (Future
-  // Finder; War Room has left the app for now); References stays in Help.
+  // Finder and War Room); References stays in Help.
   const current = sidebarItemFor(nav.state);
   const groups: { title?: string; items: Item[] }[] = [
     { items: [
