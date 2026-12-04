@@ -47,7 +47,7 @@ function Harness() {
   const [got, setGot] = useState(41);
   const [gap, setGap] = useState<GapKind | null>('process');
   const [open, setOpen] = useState(part === 'sheet');
-  return <main style={{ maxWidth: 760, margin: '0 auto', padding: '24px 16px 120px', display: 'flex', flexDirection: 'column', gap: 32, background: 'var(--surface-canvas)', color: 'var(--ink-primary)', minHeight: '100vh' }}>
+  return <main style={{ maxWidth: 760, margin: '0 auto', padding: '24px 16px 120px', display: 'flex', flexDirection: 'column', gap: 32, background: 'var(--surface-canvas)', color: 'var(--ink-primary)', minHeight: '100dvh' }}>
     <section className="home-next-step home-today" aria-label="Home streak">
       <h2 className="t-heading">Today’s plan</h2>
       <StreakRow view={view({})} />
