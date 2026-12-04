@@ -84,6 +84,8 @@ import {
 import { type WeeklyChallengeState } from '../hooks/useWeeklyChallenge';
 import { type CurriculumLevel } from '../utils/authUtils';
 import { type DashboardSection } from '../contexts/NavigationContext';
+import LogSessionSheet from './study/LogSessionSheet';
+import { isLoggedSession } from '../utils/loggedSession';
 
 type UserProgress = Record<string, { unlockedSection: number }>;
 type DashboardTab = DashboardSection;
@@ -207,6 +209,9 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   const mobileAppDesign = useMobileAppDesign();
   const pointsGoal = useMemo(() => caoGoalStanding(studentProfile, mockResults, curriculumLevel), [studentProfile, mockResults, curriculumLevel]);
   const [localTab, setLocalTab] = useState<DashboardTab>('overview');
+  // "Log a session" beside the study graph's headline (Already studied? Log it; 4 Dec 2026).
+  const [logging, setLogging] = useState(false);
+  const [logMounted, setLogMounted] = useState(false);
   const tab = activeTab ?? localTab;
   const [range, setRange] = useState<DashboardRange>('week');
   const [metric, setMetric] = useState<ActivityMetric>('sessions');
@@ -398,6 +403,8 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     { name: 'Confidence', value: avgConfidence === null ? '–' : avgConfidence.toFixed(1), unit: avgConfidence === null ? undefined : '/ 5', description: avgConfidence === null ? 'Awaiting your first check-in' : 'Your check-in, out of 5. This is not a grade prediction.' },
     { name: 'Study streak', value: streak.currentStreak, unit: 'days', description: 'Consecutive days · all subjects. It is independent of the selected subjects and period.' },
   ];
+  // Logged sessions count in every total; say how much of the period's time was logged afterwards.
+  const loggedMinutes = Math.round(sessionsInRange.filter(isLoggedSession).reduce((sum, session) => sum + Math.max(0, session.actualSeconds), 0) / 60);
   const figuresStudy: Figure[] = [
     { name: 'Time in total', value: <Duration minutes={activityMinutes} /> },
     { name: range === 'year' ? 'Best month' : 'Best day', value: activityMinutes ? <Duration minutes={bestBucket} /> : '–' },
@@ -493,7 +500,8 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   );
 
   const studyGraph = (
-    <Section ruled={false} label={`${periodLabel} · Study activity`} title={metric === 'sessions' ? `Your ${rangeWord} in focus.` : 'The time you made.'} big className="mp-activity">
+    <Section ruled={false} label={`${periodLabel} · Study activity`} title={metric === 'sessions' ? `Your ${rangeWord} in focus.` : 'The time you made.'} big className="mp-activity"
+      aside={<TextButton arrow="forward" className="mp-log-link" onClick={() => { setLogMounted(true); setLogging(true); }}>Log a session</TextButton>}>
       <p className="mp-bigline"><span className="mp-big">{metric === 'sessions' ? activityTotal : <Duration minutes={activityTotal} />}</span>
         <span className="t-sub">{`${metric === 'sessions' ? (activityTotal === 1 ? 'session' : 'sessions') : 'of study'} across ${activityDays} active ${range === 'year' ? 'months' : 'days'}`}</span></p>
       {activityTotal === 0 ? <div className="mp-empty"><p className="t-body">No study sessions in this period.</p><p className="t-meta">Your next completed session will update this graph.</p>
@@ -502,6 +510,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
           <tbody>{activityBuckets.map(day => <tr key={day.key}><th scope="row">{day.accessibleLabel}</th><td>{day.sessions}</td><td>{day.minutes}</td></tr>)}</tbody></table>
         : <div role="img" aria-label={`Study activity chart showing ${metric}`}><ProgressGraph buckets={activityBuckets} metric={metric} height={mobileAppDesign ? 168 : 230} average={average} /></div>}
       <Figures items={figuresStudy} />
+      {loggedMinutes > 0 && <p className="t-meta mp-logged">{`Logged sessions count in every total. ${loggedMinutes} of these ${activityMinutes} minutes were logged afterwards.`}</p>}
       {STUDY_GRAPH_BUTTONS && <div className="mp-graph-actions">
         <TextButton tone="quiet" onClick={() => setMetric(metric === 'sessions' ? 'minutes' : 'sessions')}>{metric === 'sessions' ? 'Show minutes' : 'Show sessions'}</TextButton>
         <TextButton tone="quiet" onClick={() => setReadNumbers(value => !value)}>{readNumbers ? 'Show graph' : 'Read the numbers'}</TextButton>
@@ -646,6 +655,8 @@ const DashboardView: React.FC<DashboardViewProps> = ({
         </main>
       </div>
       {insightSheet}
+      {logMounted && <LogSessionSheet open={logging} onClose={() => setLogging(false)} from="progress"
+        subjects={studentProfile?.subjects.map(item => item.subjectName) ?? []} />}
     </div></KobraScope>
   );
 };

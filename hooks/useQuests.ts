@@ -21,6 +21,8 @@ import {
 } from '../questData';
 import { normaliseDailyQuestJP } from '../journeyEconomyConfig';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
+// A session logged afterwards counts in every total but not towards quests (Already studied? Log it, 4 Dec 2026).
+import { isLoggedSession } from '../utils/loggedSession';
 
 // ── Types ──────────────────────────────────────────────────
 
@@ -180,11 +182,11 @@ export function useQuests(
     let current = 0;
     switch (quest.metric) {
       case 'study-session': {
-        current = sessions.filter(s => s.date === todayKey).length;
+        current = sessions.filter(s => s.date === todayKey && !isLoggedSession(s)).length;
         break;
       }
       case 'subject-session': {
-        current = sessions.filter(s => s.date === todayKey && s.subject === quest.subjectName).length;
+        current = sessions.filter(s => s.date === todayKey && s.subject === quest.subjectName && !isLoggedSession(s)).length;
         break;
       }
       case 'debrief': {

@@ -204,6 +204,23 @@ service cloud.firestore {
                   && gcUid == request.auth.uid;
     }
 
+    // A session logged afterwards ("Already studied? Log it", Alex 4 Dec 2026), written by
+    // services/awardLoggedSession.ts: studied within the last 7 days (8 here, for time zones),
+    // 5 to 120 minutes, not ending after now, at most 30 JP (the first hour at 5 JP per
+    // 10 minutes), no debrief, and stamped with the server's time of saving. A timed session
+    // (no source) is not checked here. The daily ceiling and the overlap check are the app's.
+    function validLoggedSession() {
+      let s = request.resource.data;
+      return !('source' in s) || s.source != 'logged' || (
+        s.actualSeconds is int && s.actualSeconds >= 300 && s.actualSeconds <= 7200
+        && s.pointsEarned is int && s.pointsEarned >= 0 && s.pointsEarned <= 30
+        && s.startedAt is number && s.startedAt >= request.time.toMillis() - 8 * 86400000
+        && s.completedAt is number && s.completedAt <= request.time.toMillis() + 300000
+        && s.loggedAt == request.time
+        && s.hadReflection == false
+      );
+    }
+
     // Progress collection: self read + validated writes
     match /progress/{userId} {
       // Self-read
@@ -251,9 +268,12 @@ service cloud.firestore {
       // silently breaking the streak/mastery/insights/quests pipeline.
       // (Audit 2026-06-01, blocker B3.)
       match /sessions/{sessionId} {
-        // Self read + write
-        allow read, write: if request.auth != null && request.auth.uid == userId
+        // Self read + delete; a write must pass validLoggedSession (true for a timed session).
+        allow read, delete: if request.auth != null && request.auth.uid == userId
                            && hasActiveSession();
+        allow create, update: if request.auth != null && request.auth.uid == userId
+                           && hasActiveSession()
+                           && validLoggedSession();
         // Admin read (AdminDashboard)
         allow read: if isAdmin();
         // GC of the same school can read (mirrors the parent /progress read above)
