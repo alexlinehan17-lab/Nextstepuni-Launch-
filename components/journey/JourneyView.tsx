@@ -35,7 +35,7 @@ import {
   defaultCamera,
 } from "./paper/MapControls";
 import { piece } from "./paper/studioModel";
-import { tileById, type TileKind } from "./paper/catalogue";
+import { tileBase, tileById, type TileKind } from "./paper/catalogue";
 import {
   discoveries,
   visibleDiscoveries,
@@ -216,7 +216,7 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
         setNotice({id:crypto.randomUUID(),title:`${crewById[chosenWonder].wonder} ${island.tiles.some(tile=>tile.wonderId===chosenWonder)?"moved":"added"}.`,detail:"A gift from a wanderer, now part of your world."});
         return;
       }
-      const nextTiles=[...island.tiles,{q,r,kind:chosen==="capybara"?"water" as const:chosen}];
+      const nextTiles=[...island.tiles,{q,r,kind:tileBase(chosen)}];
       const readyVisitor=journeyCrew.find(crew=>(island.metVisitors??[]).includes(crew.id)&&!claimedVisitors.includes(crew.id)&&!visitorWishFulfilled(island.tiles,crew.id)&&visitorWishFulfilled(nextTiles,crew.id));
       const found = visibleDiscoveries([...placed, piece(q, r, chosen)])
         .find(d => !seen.some(previous => previous.id === d.id));
