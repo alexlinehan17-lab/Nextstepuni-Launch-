@@ -59,7 +59,7 @@
 .rd-reader .mr-prose > * + * { margin-top: 18px; }
 .rd-reader .mr-prose :is(b, strong) { font-weight: 700; }
 .rd-reader .mr-prose em { font-weight: 700; }
-/* a toast ("Reading checkpoint saved.") rises above the pinned footer, never over Continue */
+/* a toast rises above the pinned footer, never over Continue */
 .rd-reader > .nsuk-fixed[aria-live] { bottom: calc(var(--safe-bottom, 0px) + 128px); }
 .rd-reader--desk > .nsuk-fixed[aria-live] { bottom: 96px; }
 .rd-reader .mr-term { text-align: left; }
