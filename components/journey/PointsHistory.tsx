@@ -47,7 +47,8 @@ export default function PointsHistory() {
   }, [uid]);
   useEffect(() => { load(); }, [load]);
 
-  if (!send || !uid) return null;
+  // Only a student whose points the server keeps: never the sample account or staff, which earn nothing.
+  if (!send || !uid || !view) return null;
   const today = irishDay(Date.now());
   const { shieldPrice } = JOURNEY_RATES.streak;
   const shields = view?.shields ?? 0;

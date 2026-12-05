@@ -139,8 +139,12 @@ export function useQuests(
       const streakActive = streak.currentStreak > 0;
 
       // Filter eligible templates (also gated by curriculum — Phase 5).
+      // The practice-tool quests count from the server's tally of today, so only a student
+      // whose points the server keeps gets them (never the sample account, which earns nothing).
+      const PRACTICE_METRICS = ['markbank-cards', 'markbank-due', 'atlas-question', 'daily10'];
       const eligible = PERSONALIZED_TEMPLATES.filter(t => {
         if (!passesCurriculum(t.curriculum)) return false;
+        if (!journey && PRACTICE_METRICS.includes(t.metric)) return false;
         switch (t.condition) {
           case 'has-shaky-topics': return hasShaky;
           case 'has-in-progress-module': return !!inProgressModule;
