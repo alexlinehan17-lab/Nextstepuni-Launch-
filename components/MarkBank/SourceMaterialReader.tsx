@@ -131,6 +131,10 @@ function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNo
  */
 // An SEC paper page is A4: its width in points, portrait or landscape, for the same size cap the paper drawing uses.
 const A4_POINTS = { portrait: 595.28, landscape: 841.89 };
+// A piece's box clips its page and can never be scrolled, not even by a script, by find-in-page or by VoiceOver moving
+// focus to the picture: with overflow hidden, any of these could slide the page inside the box (seen in the iPhone
+// simulator, 5 December 2026, when a script scrolled a picture into view). Where clip is not known, hidden as before.
+const PIECE_OVERFLOW = typeof CSS !== 'undefined' && CSS.supports?.('overflow', 'clip') ? 'clip' : 'hidden';
 
 const PreviewCuts: React.FC<{
   preview: { src: string; w: number; h: number };
@@ -149,7 +153,7 @@ const PreviewCuts: React.FC<{
       const maxWidth = maxScale ? `${Math.round(width * pagePoints * maxScale)}px` : undefined;
       return (
         <div key={index} className="mb-printed-source-preview"
-          style={{ position: 'relative', overflow: 'hidden', width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
+          style={{ position: 'relative', overflow: PIECE_OVERFLOW, width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
           {/* Loaded at once, at its full size from the start. Lazy loading left a piece low on its page blank in
               Safari and the iPhone app (5 December 2026): before it loads the picture has no height, its empty box
               sits above the clip, and WebKit never counts it as visible, so it never fetches it. */}
