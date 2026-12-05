@@ -20,7 +20,12 @@ def region_image(path, page, r, width=900):
     clip = fitz.Rect(rect.x0 + r[0] * rect.width, rect.y0 + r[1] * rect.height, rect.x0 + r[2] * rect.width, rect.y0 + r[3] * rect.height)
     zoom = width / max(1, clip.width)
     pix = pg.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
-    return Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+    im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+    draw = ImageDraw.Draw(im)
+    for h in (r[4] if len(r) > 4 else []):              # a part of the cut left blank, as the card leaves it
+        draw.rectangle([(h[0] - r[0]) * rect.width * zoom, (h[1] - r[1]) * rect.height * zoom,
+                        (h[2] - r[0]) * rect.width * zoom, (h[3] - r[1]) * rect.height * zoom], fill='white')
+    return im
 
 
 def card_image(entries, width=900, caption=None):

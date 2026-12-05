@@ -1,5 +1,5 @@
 {
-  "_what": "The few cards whose own picture the rules cannot reach, each read off the paper. See choices.py for the three forms.",
+  "_what": "The few cards whose own picture the rules cannot reach, each read off the paper. See choices.py for the forms.",
   "de-2012-ol-at-b": {
     "pages": [
       11
@@ -13,6 +13,25 @@
     ],
     "whole": true,
     "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2022-ol-at-b": {
+    "regions": [
+      [
+        15,
+        0.506,
+        0.089,
+        0.94,
+        0.392
+      ],
+      [
+        15,
+        0.09,
+        0.402,
+        0.785,
+        0.532
+      ]
+    ],
+    "why": "Part (b) in English with its points, then the advertisement and the email's address and subject line printed above the lines to write on. The rules cut only the advertisement, and their top edge sliced the last line of the Irish version printed beside the English."
   },
   "de-2023-ol-at-b": {
     "pages": [
@@ -1251,7 +1270,15 @@
         0.535,
         0.1415,
         0.9733,
-        0.351
+        0.351,
+        [
+          [
+            0.535,
+            0.1712,
+            0.5612,
+            0.1895
+          ]
+        ]
       ],
       [
         2,
@@ -1261,7 +1288,7 @@
         0.4545
       ]
     ],
-    "why": "The diagram is printed to the right of part (a). The cut is the question's opening line, the diagram whole with its Price and Quantity labels, and this card's part. The cut made by the rules clipped the Price label and sliced the line of part (b)(i) under the diagram. The last two characters of part (a)'s line (\"3?\") are printed under the Price label and cannot be left out without clipping it."
+    "why": "The diagram is printed to the right of part (a). The cut is the question's opening line, the diagram whole with its Price and Quantity labels, and this card's part. The cut made by the rules clipped the Price label and sliced the line of part (b)(i) under the diagram. The last two characters of part (a)'s line (\"3?\") are printed under the Price label, inside the diagram's box: that small patch is left blank."
   },
   "maths-2019-fl-q3-c": {
     "regions": [
@@ -1698,13 +1725,21 @@
     "regions": [
       [
         8,
-        0.596,
+        0.545,
         0.075,
         0.94,
-        0.252
+        0.252,
+        [
+          [
+            0.545,
+            0.075,
+            0.5985,
+            0.15
+          ]
+        ]
       ]
     ],
-    "why": "The Model Off-Road Sand Car, printed beside parts (a)(i) and (a)(ii). The card's own words are part (a)(i)'s, so the cut is the picture alone; it starts just right of those words, so its label reads \"bracket\" with its arrow. The rules took the whole page, which holds all of question 7."
+    "why": "The Model Off-Road Sand Car, printed beside parts (a)(i) and (a)(ii). The card's own words are part (a)(i)'s, so the cut is the picture alone, with its label \"axle bracket\" whole: the ends of part (a)(i)'s lines, printed in the corner of the picture's box, are left blank. The rules took the whole page, which holds all of question 7."
   },
   "maths-2016-fl-p1-q4-b-ii-iii-iv": {
     "regions": [
@@ -1829,5 +1864,100 @@
     ],
     "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
     "source": 1
+  },
+  "geography-2024-hl-deferred-p1-q1": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.7355
+      ]
+    ],
+    "why": "Part (i) and its table under the diagram. \"Answer the questions below by ticking the correct box for each.\", printed under the table, is the lead-in of parts (ii) and (iii); the Geography reader cut it with part (i)."
+  },
+  "geography-2024-hl-deferred-p1-q1-ii": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.5439
+      ],
+      [
+        3,
+        0.0834,
+        0.7375,
+        0.9242,
+        0.81
+      ]
+    ],
+    "why": "The diagram, then the lead-in \"Answer the questions below by ticking the correct box for each.\" that opens parts (ii) and (iii), then this card's part with its boxes. The Geography reader cut the lead-in with part (i)."
+  },
+  "geography-2024-hl-deferred-p1-q1-iii": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.5439
+      ],
+      [
+        3,
+        0.0834,
+        0.7375,
+        0.9242,
+        0.7605
+      ],
+      [
+        3,
+        0.0834,
+        0.81,
+        0.9242,
+        0.881
+      ]
+    ],
+    "why": "The diagram, then the lead-in \"Answer the questions below by ticking the correct box for each.\" that opens parts (ii) and (iii), then this card's part with its boxes. The Geography reader cut the lead-in with part (i) and ran this part on into the page footer."
+  },
+  "am-2026-hl-1-a-ii": {
+    "regions": [
+      [
+        3,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.1985
+      ],
+      [
+        4,
+        0.0827,
+        0.0626,
+        0.9175,
+        0.4481
+      ]
+    ],
+    "why": "The opening words of part (a), then the lead-in printed at the top of the next page for part (ii) (\"The caretaker finishes his check at classroom L. … The network is redrawn below.\"), the network as redrawn there, and this card's part. The rules left that lead-in out; the network as first printed is part (i)'s."
+  },
+  "am-2026-hl-10-iv": {
+    "regions": [
+      [
+        38,
+        0.0791,
+        0.0666,
+        0.9326,
+        0.5982
+      ],
+      [
+        40,
+        0.0827,
+        0.0654,
+        0.9175,
+        0.1677
+      ]
+    ],
+    "why": "The question's opening lines and network, then the lead-in printed at the top of page 40 (\"The hotel manager must ensure that there is an adequate number of workers available to complete this project on time.\") with this card's part. The rules left that lead-in out."
   }
 }

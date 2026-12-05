@@ -131,10 +131,14 @@ function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNo
  */
 // An SEC paper page is A4: its width in points, portrait or landscape, for the same size cap the paper drawing uses.
 const A4_POINTS = { portrait: 595.28, landscape: 841.89 };
+// A piece's box clips its page and can never be scrolled, not even by a script, by find-in-page or by VoiceOver moving
+// focus to the picture: with overflow hidden, any of these could slide the page inside the box (seen in the iPhone
+// simulator, 5 December 2026, when a script scrolled a picture into view). Where clip is not known, hidden as before.
+const PIECE_OVERFLOW = typeof CSS !== 'undefined' && CSS.supports?.('overflow', 'clip') ? 'clip' : 'hidden';
 
 const PreviewCuts: React.FC<{
   preview: { src: string; w: number; h: number };
-  regions: Array<{ p: number; r?: [number, number, number, number] }>;
+  regions: Array<{ p: number; r?: [number, number, number, number]; h?: Array<[number, number, number, number]> }>;
   alt: string;
   /** As CropView's maxScale: no piece is drawn wider than its printed width times this, so a narrow piece (a
    *  picture set beside the words, one word) is not blown up to the card's width. */
@@ -149,9 +153,18 @@ const PreviewCuts: React.FC<{
       const maxWidth = maxScale ? `${Math.round(width * pagePoints * maxScale)}px` : undefined;
       return (
         <div key={index} className="mb-printed-source-preview"
-          style={{ position: 'relative', overflow: 'hidden', width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
-          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} loading="lazy" decoding="async" draggable={false}
-            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: 'auto', left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
+          style={{ position: 'relative', overflow: PIECE_OVERFLOW, width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
+          {/* Loaded at once, at its full size from the start. Lazy loading left a piece low on its page blank in
+              Safari and the iPhone app (5 December 2026): before it loads the picture has no height, its empty box
+              sits above the clip, and WebKit never counts it as visible, so it never fetches it. */}
+          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} decoding="async" draggable={false}
+            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: `${100 / height}%`, left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
+          {/* A part of the cut left blank: the print there belongs to another part. Blank paper, as on the page. */}
+          {region.h?.map(([hx0, hy0, hx1, hy1], hole) => (
+            <span key={hole} aria-hidden="true" className="bg-white"
+              style={{ position: 'absolute', left: `${((hx0 - x0) / width) * 100}%`, top: `${((hy0 - y0) / height) * 100}%`,
+                width: `${((hx1 - hx0) / width) * 100}%`, height: `${((hy1 - hy0) / height) * 100}%` }} />
+          ))}
         </div>
       );
     })}
@@ -212,7 +225,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
       const crop = source.regions?.[index];
       if (!source.regions?.length) return [{ p: page }];
       if (Array.isArray(source.regions[0])) return [{ p: page, r: Array.isArray(crop) ? crop : undefined }];
-      return source.regions.filter((region): region is { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 } => !Array.isArray(region) && region.p === page);
+      return source.regions.filter((region): region is { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270; h?: Array<[number, number, number, number]> } => !Array.isArray(region) && region.p === page);
     }),
     [source.pages, source.regions],
   );

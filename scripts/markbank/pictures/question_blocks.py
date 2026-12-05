@@ -14,7 +14,7 @@ import collections, functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page_layout, corpus_path, page_count, IMAGE, is_scheme
 from choices import PAGE_CHOICES
-from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts
+from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts, blank_grids, writing_boxes
 
 ROMANS = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii']
 NUMBER = [re.compile(r'^(\d{1,2})\.(?=\s|$|\()'), re.compile(r'^Question\s+(\d{1,2})\b\.?', re.I), re.compile(r'^Q\.?\s?(\d{1,2})\b[.:]?'),
@@ -289,6 +289,120 @@ def spans_to_regions(path, pages, spans, trim=True):
     return merged
 
 
+YOUR_ANSWER = re.compile(r'\b(?:explain|justify|give (?:a )?reasons? for)\s+your\s+(?:answer|choice)\b', re.I)   # an ask ("Show your work on the diagram." may close a lead-in)
+LEAD_IN_KEEP = 0.8         # share of a lead-in's words the card types for the card to keep it (one printed before an earlier part)
+LEAD_IN_NEAR = 24          # points: the widest gap between a lead-in (or the figure under it) and the label it opens
+LEAD_IN_LEADING = 6        # points: lines further apart than this are two paragraphs
+
+
+def lead_in_above(path, pages, ev, k):
+    """An unlabelled lead-in printed directly above the label ev[k] opens: (order, y0, y1, text), or None.
+
+    "Another student carried out this experiment but she measured …" printed between part (v) and part (vi): it has
+    no label of its own, so read by the labels alone it is the tail of part (v), and part (vi), which it introduces,
+    loses it (2021 Physics; 2026 Applied Maths; Economics, Maths). It is a lead-in when it is one paragraph that
+      * ends at most LEAD_IN_NEAR points above the label, or above a figure that ends that near the label (the
+        paragraph introduces the figure: "The relationship … is shown in the graph below." over the graph);
+      * starts at or left of the label's own column (a part's own words, wrapped, are set further in);
+      * stands apart from what is above it: the top of the page, a space to write in, a figure, or a gap wider than
+        the paragraph's own leading. A paragraph that runs straight up into a labelled line is that part's words.
+    """
+    if not ev[k]['stack'] or 1 in ev[k]['opened']:
+        return None                                        # a question's own number: what is above it is the question before
+    p, top = ev[k]['page'], ev[k]['y0']
+    L = page_layout(path, p)
+    # The label's own line ("top" is the top of its row, set a few points higher): a line printed just above it,
+    # inside those few points ("Answer (b) or (c)"), is above the label too.
+    at = min([l['y0'] for l in L['lines'] if abs(l['y1'] - ev[k]['y1']) < 1 and abs(l['x0'] - ev[k]['x0']) < 2] or [top])
+    marked = [e for e in ev if e['page'] == p]
+    is_marker = lambda l: any(min(l['y1'], e['y1']) - max(l['y0'], e['y0']) > 0.3 * (l['y1'] - l['y0']) and l['x0'] >= e['x0'] - 3 for e in marked)
+    space = list(blank_grids(L)) + [g for g in writing_boxes(L) if g[3] - g[1] >= 24]
+    figs = [f for f in figures(L) if not (f[1] <= top <= f[3]) and f[2] - f[0] < 0.9 * L['w']]
+    # Something to look at: a photograph, or a drawing or table with labels of its own. A box to write in that holds a
+    # word or two ("Explanation:") is the end of the part before, never what a lead-in introduces.
+    shown = [f for f, fact in zip(figures(L), figure_facts(L))
+             if fact['image'] or not fact['boxy'] or len(re.findall(r'[A-Za-zÀ-ÿ]{2,}|\d+', fact['words'])) >= 6]
+    rows = []                                              # lines grouped into rows: [y0, y1, x0, text]
+    for l in sorted(content_lines(L), key=lambda l: (l['y0'], l['x0'])):
+        if l['y1'] > at + 2 or RULE_ONLY.match(l['text']) or not l['text'].strip():
+            continue
+        cx, cy = (l['x0'] + l['x1']) / 2, (l['y0'] + l['y1']) / 2
+        if not is_marker(l) and any(f[0] - 2 <= cx <= f[2] + 2 and f[1] - 2 <= cy <= f[3] + 2 for f in figs + space):
+            continue                                       # a label inside a figure, a word in a box to write in
+        if rows and min(l['y1'], rows[-1][1]) - max(l['y0'], rows[-1][0]) > 0.3 * (l['y1'] - l['y0']):
+            r = rows[-1]
+            rows[-1] = [min(r[0], l['y0']), max(r[1], l['y1']), min(r[2], l['x0']), r[3] + ' ' + l['text'], r[4] or is_marker(l)]
+        else:
+            rows.append([l['y0'], l['y1'], l['x0'], l['text'], is_marker(l)])
+    if not rows:
+        return None
+    # A formula set on a line of its own, further in ("d(x) = 2 × 0·2ˣ"), has more air round it than the lines of
+    # the paragraph it belongs to.
+    display = lambda r: r[2] >= ev[k]['x0'] + 40 and len(r[3].strip()) <= 60
+
+    def figure_over(y):
+        """(figure, words printed beside it) for the figure that ends just above y, or None."""
+        near = [f for f in figs if f[3] <= y + 3 and y - f[3] <= LEAD_IN_NEAR]
+        if not near:
+            return None
+        f = max(near, key=lambda f: f[3])
+        if f not in shown or any(r[0] >= f[3] - 2 and r[1] <= y + 2 for r in rows):
+            return None                                    # a box to write in, or a line printed between it and y
+        return f, any(r[1] > f[1] + 2 and r[0] < f[3] - 2 for r in rows)
+
+    def paragraph_over(y):
+        """(top, text) of the paragraph that ends just above y, if it is a lead-in's: up line by line while the lines
+        are set as one paragraph, to a wider gap (a space to write in or a figure leaves one, as rows inside them
+        are not counted) or the top of the page."""
+        above = [r for r in rows if r[1] <= y + 2]
+        if not above or y - above[-1][1] > LEAD_IN_NEAR:
+            return None
+        para = [above[-1]]
+        for r in reversed(above[:-1]):
+            if para[0][0] - r[1] > (2.3 * LEAD_IN_LEADING if display(r) or display(para[0]) else LEAD_IN_LEADING):
+                break
+            para.insert(0, r)
+        text = ' '.join(r[3] for r in para)
+        if any(x[4] for x in para):
+            return None                                    # it runs up into a labelled line: that part's own words
+        if para[0][2] > ev[k]['x0'] + 6:
+            return None                                    # set in from the label: a part's own words, wrapped
+        if len({w for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}', text)}) < 4:
+            return None                                    # "(25)", "Adapted from rte.ie": not a lead-in on its own
+        if text.rstrip().endswith('?') or YOUR_ANSWER.search(text):
+            return None                                    # "What does A.I. stand for?", "… and explain your answer.": an ask
+        return para[0][0], text
+
+    under = figure_over(at)                                # the figure the paragraph introduces, if the label sits under one
+    if under and under[1]:
+        # A paragraph printed beside a figure that ends right over the label ("The circuit diagram shows …" beside
+        # the circuit): the paragraph and the figure. A labelled part set beside its picture runs up into its label
+        # and is refused there.
+        f = under[0]
+        found = paragraph_over(at)
+        if not found:
+            return None
+        y0, text = found
+        if f[1] < y0 and not any(f[1] - 2 <= r[0] < y0 - 1 for r in rows):
+            y0 = f[1]                                      # the figure starts higher than the words beside it
+    else:
+        found = paragraph_over(under[0][1] if under else at)
+        if not found:
+            return None
+        y0, text = found
+    # "The details of a customer's Job No. 482 are as follows: [table] You are required to calculate:": a lead-in
+    # printed as two paragraphs round a table is one lead-in.
+    while True:
+        f = figure_over(y0)
+        more = paragraph_over(f[0][1]) if f and not f[1] else None
+        if not more:
+            break
+        y0, text = more[0], more[1] + ' ' + text
+    if any(e is not ev[k] and y0 - 2 < e['y0'] < top - 2 for e in marked):
+        return None                                        # a lead-in never holds a labelled line (one a figure's frame ran over)
+    return ev[k]['order'], y0 - 1, top - 1, text
+
+
 def source_path(card, source):
     fileid = source.get('sourceFileid') or card.get('paperFileid') or ''
     if not fileid or IMAGE.search(fileid):
@@ -338,6 +452,16 @@ def cut_for(card, source, want=None, last=None, wants_picture=False, look_back=T
         else:
             continue
         break
+    typed = ' '.join(str(card.get(k) or '') for k in ('stem', 'questionText'))
+    # A lead-in printed after this part, for the part that follows ("Another student carried out this experiment…"
+    # over (vi)), is that part's: this one ends above it, unless the card's own words carry it.
+    ceilings = {}
+    if stop is not None:
+        nxt = lead_in_above(path, pages, ev, stop)
+        if nxt and (nxt[0], nxt[1]) > (ev[final]['order'], ev[final]['y1']) and (nxt[0], nxt[1]) < (own_span[2], own_span[3]) \
+                and recall(nxt[3], typed) < LEAD_IN_KEEP:
+            own_span = (own_span[0], own_span[1], nxt[0], nxt[1])
+            ceilings[pages[nxt[0]]] = nxt[1] + 1
     # Heads: for each level above, from that level's marker to its first deeper marker.
     spans = []
     for d in range(1, depth):
@@ -348,9 +472,25 @@ def cut_for(card, source, want=None, last=None, wants_picture=False, look_back=T
         if child is None or child == top:
             continue                                       # "3. (a) …": the number has no words of its own
         spans.append((ev[top]['order'], ev[top]['y0'], ev[child]['order'], ev[child]['y0'] - 1))
+    # A lead-in above this part's label, or above a label it sits under ((c) over (c)(ii)), is this card's; one above
+    # an earlier part at the same level ((vi), for (vii)) is this card's too when the card's own words carry it.
+    leads, mine = [], labels(ev[own]['stack'])
+    for i in range(own, -1, -1):
+        if ev[i]['stack'][0] != ev[own]['stack'][0]:
+            break                                          # another question
+        lab = labels(ev[i]['stack'])
+        line = lab == mine[:len(lab)]
+        if not line and not (len(lab) <= len(mine) and lab[:-1] == mine[:len(lab) - 1]):
+            continue
+        lead = lead_in_above(path, pages, ev, i)
+        if lead and (line or recall(lead[3], typed) >= LEAD_IN_KEEP):
+            leads.append((lead[0], lead[1], lead[0], lead[2]))
+        if 1 in ev[i]['opened']:
+            break                                          # the question's own number
+    heads, spans = bool(spans), spans + leads
     # What stands above the first marker on the first page belongs to the question only if it holds the card's stem
     # (a question that began on the page before); otherwise it is the tail of somebody else's part.
-    info = dict(path=path, mode='head+own' if spans else 'own', own=ev[own]['text'][:60])
+    info = dict(path=path, mode=('head+own' if heads else 'own') + ('+lead-in' if leads else ''), own=ev[own]['text'][:60])
     first = ev[0]
     if (first['order'], first['y0']) <= (ev[own]['order'], ev[own]['y0']):
         L0 = page_layout(path, pages[0])
@@ -374,7 +514,7 @@ def cut_for(card, source, want=None, last=None, wants_picture=False, look_back=T
     regions = spans_to_regions(path, pages, joined)
     if not regions:
         return None, 'empty band'
-    regions, beside = side_figures(path, regions, several=names_several(card))
+    regions, beside = side_figures(path, regions, several=names_several(card), ceilings=ceilings)
     if beside:
         info['mode'] += '+beside'
     if wants_picture and not holds_picture(path, regions):
@@ -511,12 +651,13 @@ def names_several(card):
     return bool(SEVERAL_PICTURES.search(' '.join(filter(None, [card.get('stem'), card.get('questionText')]))))
 
 
-def side_figures(path, regions, several=False):
+def side_figures(path, regions, several=False, ceilings=None):
     """Figures set BESIDE the text that run on past the cut: the text keeps its own column, the figure follows whole.
 
     A paper often sets a diagram to the right of parts (i), (ii) and (iii). A band cut at part (i)'s end would slice
     the diagram, and a band stretched to the diagram's foot would bring parts (ii) and (iii) with it.
     `several`: the card names pictures in the plural, so pictures stacked with the one beside the cut come too.
+    `ceilings`: {page: y in points} the cut never grows past: the top of the next part's lead-in (lead_in_above).
     """
     out, any_beside = [], False
     for p, r in regions:
@@ -555,7 +696,7 @@ def side_figures(path, regions, several=False):
                         through = [l['y0'] for l in prints if l['y0'] < edge < l['y1'] and not within(l, f)]
                         piece[1] = min([edge] + [y - 1.5 for y in through])
                 elif f[1] >= piece[1] - 2 and f[3] > piece[3] and f[3] - piece[3] < 0.25 * h:
-                    piece[3] = min(f[3] + 3, page_floor(L) - 1)
+                    piece[3] = min(f[3] + 3, page_floor(L) - 1, (ceilings or {}).get(p, h))
                 continue
             if f[0] >= max(l['x1'] for l in beside) - 4:
                 cut = ('right', f[0] - 5)
@@ -577,6 +718,8 @@ def side_figures(path, regions, several=False):
                     row = [m for m in prints if min(m['y1'], l['y1']) - max(m['y0'], l['y0']) > 0.5 * (l['y1'] - l['y0']) and m['x0'] <= l['x0']]
                     if l['y0'] - edge > 5 or ANSWER_LINE.match(l['text']) or any(PART_START.match(m['text']) for m in row):
                         break                              # a gap, a line to write on, or the next part (its label may be set apart)
+                    if l['y0'] >= (ceilings or {}).get(p, h) - 1:
+                        break                              # the next part's lead-in
                     edge = max(edge, l['y1'] + 1.5)
                 last[3] = edge
                 beside = [l for l in prints if l['y1'] > max(f[1], y0) and l['y0'] < min(f[3], max(y1, edge)) and not within(l, f)]

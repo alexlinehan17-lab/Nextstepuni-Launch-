@@ -377,7 +377,7 @@ export interface CardSourceMaterial {
    * portrait page. Applied to the PDF viewport, preserving the source bytes. */
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
-  regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270; h?: Array<[number, number, number, number]> }>;
   /** Source-reviewed text for these exact crops, keyed by PDF page. Use when
    * column order or PDF glyphs corrupt extraction; never include neighbouring
    * questions or replace the original printed figures. */

@@ -27,6 +27,7 @@ import argparse, collections, json, multiprocessing, os, re, subprocess, sys, te
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
+from blocks import holes_of
 OUT = os.path.join(ROOT, 'components', 'MarkBank', 'cards', 'pictures')
 NET_HEIGHT = 0.62          # rule 2 stops here: a taller cut is a page to read, and stays behind its button
 SHEET_MODES = ('sheet', 'pictures of the sheet', 'named picture', 'pictures of the attached page')
@@ -202,23 +203,53 @@ def words_of(text):
 def printed_words(card, pieces):
     """The card's cut prints every word the card types (its lead-in and its question), bar retelling words: the
     printed extract then stands in place of the typed words (Alex, 4 December 2026: "just the pic is perfect").
-    pieces: [(PDF path, [[page, x0, y0, x1, y1], ...])]. A word counts only when it is printed inside a cut."""
+    pieces: [(PDF path, [[page, x0, y0, x1, y1, holes?], ...])]. A word counts only when it is printed inside a cut,
+    and not in one of its holes."""
     if not pieces or card.get('audioMaterial') or card.get('questionChoices'):
         return False                                       # the typed words carry a recording's parts or the choices
     import fitz
+    from blocks import in_cut
     got = set()
     for path, cuts in pieces:
         doc = fitz.open(path)
-        for page, x0, y0, x1, y1 in cuts:
-            pg = doc[page - 1]
+        for cut in cuts:
+            pg = doc[cut[0] - 1]
             w, h = pg.rect.width, pg.rect.height
             for word in pg.get_text('words'):
                 cx, cy = (word[0] + word[2]) / 2 / w, (word[1] + word[3]) / 2 / h
-                if x0 <= cx <= x1 and y0 <= cy <= y1:
+                if in_cut(cut[1:], cx, cy):
                     got |= words_of(word[4])
         doc.close()
     want = words_of(card.get('questionText')) | words_of(card.get('stem'))
     return bool(want & got) and not (want - got - RETELLING)
+
+
+def clear_turn_over(path, regions):
+    """A cut the rules made that still holds a line printed for the candidate to turn over ("This question continues on
+    the next page."): a cut run to the foot of a page by a frame drawn round it. The cut ends above the line when
+    nothing is printed under it in the cut (a frame's sides may run on); otherwise the line is left blank."""
+    from layout import page_layout
+    from blocks import CONTINUES, content_lines, figures
+    out = []
+    for p, r in regions:
+        L = page_layout(path, p)
+        w, h = L['w'], L['h']
+        r = list(r)
+        for l in L['lines']:
+            cx, cy = (l['x0'] + l['x1']) / 2 / w, (l['y0'] + l['y1']) / 2 / h
+            if not (CONTINUES.match(' '.join(l['text'].split())) and r[0] <= cx <= r[2] and r[1] <= cy <= r[3]):
+                continue
+            inside = lambda b: b[0] >= r[0] * w - 2 and b[2] <= r[2] * w + 2 and b[1] > l['y1'] - 1 and b[3] <= r[3] * h + 2
+            under = [m for m in content_lines(L) if inside((m['x0'], m['y0'], m['x1'], m['y1']))] + \
+                    [b for b in list(L['images']) + list(figures(L)) if inside(b)]
+            if not under:
+                r[3] = min(r[3], round((l['y0'] - 2) / h, 4))
+            else:
+                hole = [round(max(r[0], (l['x0'] - 2) / w), 4), round(max(r[1], (l['y0'] - 1.5) / h), 4),
+                        round(min(r[2], (l['x1'] + 2) / w), 4), round(min(r[3], (l['y1'] + 1.5) / h), 4)]
+                r = r[:4] + [holes_of(r) + [hole]]
+        out.append((p, r))
+    return out
 
 
 def area(r):
@@ -290,6 +321,8 @@ def build_subject(job):
                 rows.append(row)
                 continue
             chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions'))      # read off the paper by hand: always made
+            if pdf and not chosen:
+                regions = clear_turn_over(sheet_file, regions)
             if not flagged and not chosen and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue
@@ -310,10 +343,12 @@ def build_subject(job):
                 make_light()
             ids = []
             for page, r in regions:
-                key = (page, source_key(c, source_index) if source_index >= 0 else (c['year'], c.get('paperFileid'), 'Deferred' in c.get('questionRef', ''))) + tuple(round(v, 4) for v in r)
+                box = [round(v, 4) for v in r[:4]]
+                holes = [[round(v, 4) for v in h] for h in holes_of(r)]     # a cut read off the paper by hand may leave parts blank
+                key = (page, source_key(c, source_index) if source_index >= 0 else (c['year'], c.get('paperFileid'), 'Deferred' in c.get('questionRef', ''))) + tuple(box) + (json.dumps(holes),)
                 if key not in index:
                     index[key] = len(cuts)
-                    cuts.append([page] + [round(v, 4) for v in r])
+                    cuts.append([page] + box + ([holes] if holes else []))
                 ids.append(index[key])
             entry.append([source_index, ids] + ([light] if light else []))
             modes[('' if flagged else 'net: ') + info.get('mode', '?')] += 1
@@ -342,7 +377,7 @@ def build_subject(job):
         'meta': {
             'what': 'Picture cuts: the part of each card\'s attached printed page that is drawn on the card. Generated; do not edit.',
             'generatedBy': 'scripts/markbank/pictures/build.py',
-            'cuts': 'each is [PDF page, x0, y0, x1, y1] as fractions of the page from its top-left corner',
+            'cuts': 'each is [PDF page, x0, y0, x1, y1] as fractions of the page from its top-left corner, and for a few cuts read off the paper by hand a sixth item, [[x0, y0, x1, y1], ...]: parts of the box left blank because the print there belongs to another part',
             'cards': 'card id -> [[source index (0 = sourceMaterial, 1.. = additionalSourceMaterials, -1 = the printed question added to a card that attached nothing), [cut indexes], {PDF page: preview index}?]]; an empty list of cut indexes draws that source on the card as it stands',
             'previews': 'each is [path, width, height]: a light picture of one page, drawn on the card in place of the paper itself',
             'printedWords': 'cards whose cut prints every word the card types: the printed extract stands in place of the typed words',
