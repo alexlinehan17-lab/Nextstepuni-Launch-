@@ -132,7 +132,7 @@
 .ta-done-stepper .ui-icon-btn[aria-disabled='true'] { color: var(--ink-muted); }
 .ta-done-figure { min-width: 5ch; text-align: center; font-size: 28px; line-height: 34px; color: var(--ink-primary); }
 .ta-done-gaps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
-@media (min-width: 768px) { .ta-done-gaps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 768px) { :where(:root:not(.app-phone-design)) .ta-done-gaps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1024px) {
   .ta-card-head { order: 0; }
   .ta-card > .ta-acts { order: 1; display: flex; }
@@ -140,7 +140,7 @@
   .ta-card > .ta-crop, .ta-card > .ta-skeleton { order: 2; }
   .ta-card > .ta-scheme { order: 3; }
   .ta-card > .ta-lens { order: 4; }
-  .ta-card > .ta-done, .ta-card > .ta-done-line { order: 3; }
+  :where(:root:not(.app-phone-design)) .ta-card > .ta-done, :where(:root:not(.app-phone-design)) .ta-card > .ta-done-line { order: 3; }
 }
 /* The parts of a printed question filed under this topic (area 6c): on the page, the system's type;
    citations and marks in the mono; other topics as links; Practise as a box you press. */

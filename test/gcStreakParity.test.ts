@@ -9,7 +9,7 @@
  * "Study Now" had a real 9-day streak and a GC-visible 0, and a student who
  * stopped a fortnight ago still showed 12 to their counsellor.
  */
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { computeStreak } from '../components/timetableAlgorithm';
 import { mapProgressDocToStudent } from '../components/GCDashboard';
 import { lastActiveDateFrom } from '../utils/weekDates';
@@ -117,6 +117,9 @@ describe('student status classification', () => {
 
   it('reads the one streak from the server copy once a student has one (Journey Points)', () => {
     // A student who studied 25 minutes today, with a 6-day planner streak carried over.
+    // Noon on a fixed day: a session started before midnight would count for the day before.
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-12-09T12:00:00Z'));
     const now = Date.now();
     const start = now - 30 * 60_000;
     let state: JourneyState | null = null;
@@ -132,6 +135,7 @@ describe('student status classification', () => {
     }
     const studentSide = streakView(state!, irishDay(now));
     const gcSide = mapProgressDocToStudent(USER, { journey: state, timetableCompletions: {}, subjectProfile: emptyProfile });
+    vi.useRealTimers();
     expect(studentSide.current).toBe(7);
     expect(gcSide.streak?.currentStreak).toBe(studentSide.current);
   });
