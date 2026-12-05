@@ -202,7 +202,7 @@ describe('Mark Bank: the picture cut files', () => {
         // (Alex, 4 December 2026: "All pages").
         for (const [page] of pieces) expect(light?.[String(page)], `${id}: page ${page} has no light picture`).toBeDefined();
         // No piece is drawn twice: none lies (four fifths or more) inside another piece of the same cut.
-        const area = ([, x0, y0, x1, y1]: number[]) => Math.max(0, x1 - x0) * Math.max(0, y1 - y0);
+        const area = ([, x0, y0, x1, y1]: PictureCuts['cuts'][number]) => Math.max(0, x1 - x0) * Math.max(0, y1 - y0);
         pieces.forEach((piece, i) => {
           const repeated = pieces.some((other, j) => j !== i && other[0] === piece[0] && area(other) >= area(piece)
             && Math.max(0, Math.min(piece[3], other[3]) - Math.max(piece[1], other[1]))
