@@ -35,7 +35,7 @@ vi.mock('../components/PaperTrail/PaperCover', () => ({ default: ({ url }: { url
 vi.mock('../components/PaperTrail/archiveHealth', () => ({ archiveHealth: () => Promise.resolve('ok') }));
 vi.mock('../contexts/AuthContext', () => ({ useAuth: () => ({ user: { uid: 'student-1' }, authResolved: true }) }));
 vi.mock('../firebase', () => ({ db: {} }));
-vi.mock('../contexts/ProgressContext', () => ({ useProgress: () => ({ updateDemoProgress: () => {} }) }));
+vi.mock('../contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ updateDemoProgress: () => {} }) }));
 vi.mock('../hooks/useFreshProgress', () => ({ useFreshProgress: () => ({ loaded: true, doc: null }) }));
 vi.mock('../components/PaperTrail/topics', () => ({ taggedSubjects: () => ['mathematics'], topicsForPaper: () => null }));
 vi.mock('../paperTrailData', () => {

@@ -129,8 +129,17 @@ export default function LogSessionSheet({ open, onClose, subjects, from, prefill
         pointsData: { ...current.pointsData, totalEarned: (current.pointsData?.totalEarned ?? 0) + award.points },
       }));
     } else if (uid) {
-      progress?.addStudySession(award.record);
-      void awardLoggedSession(uid, award).then(ok => { if (ok) progress?.reloadProgress(); });
+      // Journey Points (4 Dec 2026): the server pays for the log (half the timer's rate, its own
+      // daily limit, the streak rules) from what was studied; the record itself carries no award.
+      // Sent only now, when the log is kept, so Undo never has anything to take back.
+      const outcome = progress?.sendJourneyEvent?.('logged', award.record.id, {
+        studiedOn: award.record.studiedOn ?? award.record.date,
+        startAt: award.record.startedAt,
+        minutes: award.record.minutes ?? Math.round(award.record.actualSeconds / 60),
+      });
+      const kept = outcome ? { record: { ...award.record, pointsEarned: Math.min((LOGGED_SESSION.MAX_EARNING_MINUTES_PER_LOG / 10) * LOGGED_SESSION.PER_10_MINUTES, outcome.earned) }, points: 0 } : award;
+      progress?.addStudySession(kept.record);
+      void awardLoggedSession(uid, kept).then(ok => { if (ok) progress?.reloadProgress(); });
     }
     onLogged?.(award.record);
   };

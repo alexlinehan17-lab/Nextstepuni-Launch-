@@ -40,6 +40,8 @@ export interface ActiveStudySession {
   extendedMinutes?: number;
   /** Stopwatch session with no planned end. */
   openEnded?: boolean;
+  /** The session's id from its first second (Journey Points' session-start). */
+  sessionKey?: string;
 }
 
 export interface PendingStudySession {

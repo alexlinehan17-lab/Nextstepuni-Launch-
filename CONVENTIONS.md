@@ -273,8 +273,15 @@ uses exactly this to rebuild the map and skip namespaced fields.
 atomic dot-path delta. Write only your own key: `setDoc(doc(db,'progress',uid), { catchUpLane: next }, { merge:true })`.
 Writes are **optimistic + fire-and-forget**: update React state first, then unawaited `setDoc` with
 `.catch(reportSaveError('hook.save', e))`. For counters/lists use server-side `increment()` / `arrayUnion()`, not
-computed numbers. Points are awarded via `pointsData:{ totalEarned: increment(n) }`, spent via dot-path
-`'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`. Points + streak are **derived read-only**
+computed numbers. **New Journey Points awards go through the ledger (4 Dec 2026):** call the context's
+`sendJourneyEvent(kind, ref, data)`; it writes `progress/{uid}/journeyEvents/{id}` saying what happened (never a
+points figure), the `onJourneyEvent` function applies `functions/src/journeyRules.ts` (think times, pay-once, daily
+ceilings, the one streak) and adds the points, and the same pure rules predict the outcome for the screen. A new
+earning kind is a case in `applyJourneyEvent`, a name in the rules' kind list and in `firestore.rules`, and a test in
+`test/journeyRules.test.ts`. Older awards (modules, quests, weekly challenge, achievements) still use
+`pointsData:{ totalEarned: increment(n) }`, spent via dot-path
+`'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`; they move to the ledger when old app
+builds have gone, and then the client loses the power to raise `totalEarned`. Points + streak are **derived read-only**
 from `ProgressContext` (`usePoints`/`useStreak` are thin wrappers) — never store or recompute them in a feature.
 
 **The staleness rule (a real bug class).** A tool hook that **reads-and-writes** its own field must read fresh per mount
@@ -290,8 +297,9 @@ Never persist points/streak/achievement/unlock state to localStorage.
 **Security-rule gotchas (`firestore.rules`).** `request.resource.data` exists **only on writes** — referencing it in an
 `allow read` silently denies all reads (split read/write rules). Guard missing map fields with `('field' in
 resource.data)` or `.get(field,null)` before comparing (indexed access to a missing field throws in CEL). Each
-subcollection must be declared explicitly. Server-enforced invariants a feature must respect: `pointsData.totalEarned`
-only increases and by ≤ +1000/write, `totalSpent` is monotone (no refunds), `unlockedAchievements` is append-only. Any
+subcollection must be declared explicitly, and added to the erasure and export in `functions/src/dataRights.ts`.
+Server-enforced invariants a feature must respect: `pointsData.totalEarned`
+only increases and by ≤ +500/write, `totalSpent` is monotone (no refunds), `unlockedAchievements` is append-only. Any
 new validated field/collection needs matching rules.
 
 ---

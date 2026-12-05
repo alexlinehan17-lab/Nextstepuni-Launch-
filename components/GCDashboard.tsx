@@ -44,6 +44,7 @@ import { OverScreen } from './ui/OverScreen';
 import { FramePortal } from './ui/Frame';
 import { MessageHost, showMessage } from './ui/Message';
 import { useWide } from './gc/gcView';
+import { irishDay, streakView, type JourneyState } from '../functions/src/journeyRules';
 
 interface GCDashboardProps {
   school: string;
@@ -117,7 +118,18 @@ export function mapProgressDocToStudent(
   const computedStreak = progressDoc
     ? computeStreak(timetableCompletions ?? {}, subjectProfile?.restDays ?? [], new Date(), restDayPasses)
     : null;
-  const streak: TimetableStreak | null = computedStreak
+  // The one streak (Journey Points, 4 Dec 2026): once the server keeps a student's
+  // streak it copies it onto the progress doc; read it the way the student's own app does.
+  const journeyState = progressDoc?.journey as JourneyState | undefined;
+  const journeyView = journeyState?.cp ? streakView(journeyState, irishDay(Date.now())) : null;
+  const lastKept = journeyView ? [...journeyView.recent].reverse().find(day => day.status === 'kept' || day.status === 'winback')?.day : undefined;
+  const streak: TimetableStreak | null = journeyView
+    ? {
+        currentStreak: journeyView.current,
+        longestStreak: Math.max(journeyView.longest, savedStreak?.longestStreak ?? 0),
+        lastActiveDate: lastKept ?? lastActiveDateFrom(timetableCompletions) ?? '',
+      }
+    : computedStreak
     ? {
         currentStreak: computedStreak.currentStreak,
         longestStreak: Math.max(computedStreak.currentStreak, savedStreak?.longestStreak ?? 0),

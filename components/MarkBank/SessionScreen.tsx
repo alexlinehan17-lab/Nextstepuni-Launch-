@@ -341,6 +341,11 @@ export interface SessionScreenProps {
    * rather than a generic reassurance.
    */
   onGrade: (result: SessionCardResult) => string | void;
+  /** A short line added to the note after grading, e.g. the card's points. */
+  gradeNote?: (cardId: string) => string | undefined;
+  /** When each graded card came on screen and when its answer was shown (Journey Points'
+   *  think time), told just before onGrade for that card. */
+  onCardTiming?: (cardId: string, timing: { shownAt: number; revealedAt: number }) => void;
   onExit: () => void;
   onFinish: (results: SessionCardResult[]) => void;
   /**
@@ -2540,7 +2545,7 @@ const useSidebarEdge = (active: boolean) => {
 };
 
 const SessionScreen: React.FC<SessionScreenProps> = ({
-  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
+  cards, subjectLabel, reviewPoolTotal, reviewPoolLabel, onGrade, gradeNote, onCardTiming, onExit, onFinish, paperLayout = false, studyReview, embedded, away = false,
   isSaved, onToggleSaved,
 }) => {
   // The card's links to the paper and the Topic Atlas open in place inside the app (openInPlace.ts).
@@ -2608,6 +2613,13 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const byId = useMemo(() => new Map(cards.map(c => [c.id, c])), [cards]);
 
   const card = byId.get(queue[position]);
+  // When this card came on screen and when its answer was shown: the think time.
+  const shownAtRef = useRef(0);
+  const revealedAtRef = useRef(0);
+  useEffect(() => {
+    shownAtRef.current = Date.now();
+    revealedAtRef.current = 0;
+  }, [card?.id, position]);
   const isStudyReview = Boolean(studyReview);
   useEffect(() => {
     if (!isStudyReview) return;
@@ -2953,7 +2965,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       } satisfies SessionCardResult;
     });
     let words: string | void;
-    for (const result of gradedResults) words = onGrade(result) || words;
+    const timing = { shownAt: shownAtRef.current, revealedAt: revealedAtRef.current || Date.now() };
+    for (const result of gradedResults) {
+      onCardTiming?.(result.cardId, timing);
+      words = onGrade(result) || words;
+    }
+    const note = gradeNote?.(card.id);
     const nextResults = [...results, ...gradedResults];
     setResults(nextResults);
 
@@ -2975,6 +2992,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         : grade === 'shaky' ? 'Good — that one comes back soon.'
         : "No bother. It'll come back before you finish today.",
     );
+    if (note) setWhisper(current => (current ? `${current} ${note}` : note));
 
     // "Missed it" re-serves the card at the end of the sitting, so the number of
     // presentations exceeds the session size while the number of DISTINCT cards
@@ -2999,7 +3017,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards, assessmentPending,
-    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
+    rubricScores, onGrade, gradeNote, onCardTiming, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
   useEffect(() => {
@@ -3954,6 +3972,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   setWaysInFocusMode(false);
                   setSchemeInteracted(false);
                   studyReview?.onCue('complete');
+                  revealedAtRef.current = Date.now();
                   setRevealed(true);
                 }}
                 style={{

@@ -35,6 +35,10 @@ interface Props {
   character?: string; strategies: string[]; basePoints: number; isSaving: boolean;
   /** JP for finishing the time added with "Keep going". */
   extensionBonus?: number;
+  /** Finished as planned (Journey Points, 4 Dec 2026). */
+  finishBonus?: number;
+  /** The streak's lines if saving keeps today. */
+  streakBonus?: number;
   mode: 'quick' | 'full'; onModeChange: (mode: 'quick' | 'full') => void;
   topicSelection?: StudyTopicSelection;
   onSave: (reflection: string, allocations?: StudyTopicAllocation[]) => Promise<void>; onSkip: (allocations?: StudyTopicAllocation[]) => Promise<void>;
@@ -42,7 +46,7 @@ interface Props {
 
 const CONFIDENCE = ['Lost', 'Shaky', 'Okay', 'Good', 'Confident'];
 
-export default function StudySessionFinish({ subject, elapsedSeconds, plannedSeconds, practice, character, strategies, basePoints, extensionBonus = 0, isSaving, mode, onModeChange, onSave, onSkip, topicSelection }: Props) {
+export default function StudySessionFinish({ subject, elapsedSeconds, plannedSeconds, practice, character, strategies, basePoints, extensionBonus = 0, finishBonus = 0, streakBonus = 0, isSaving, mode, onModeChange, onSave, onSkip, topicSelection }: Props) {
   const id = useId();
   const formId = useId();
   const feelRef = useRef<HTMLDivElement>(null);
@@ -125,7 +129,7 @@ export default function StudySessionFinish({ subject, elapsedSeconds, plannedSec
           <div><dt className="t-label">Subject</dt><dd className="t-row">{subject}</dd></div>
           <div><dt className="t-label">Time studied</dt><dd className="t-readout study-receipt-fig">{formatStudyTime(elapsedSeconds)}</dd></div>
           <div><dt className="t-label">Practice</dt><dd className="t-row">{practice}</dd></div>
-          <div><dt className="t-label">JP on saving</dt><dd className="t-readout study-receipt-fig">{basePoints}{extensionBonus > 0 && <> + {extensionBonus} kept going</>}{valid && <> + {bonus} debrief</>}</dd></div>
+          <div><dt className="t-label">JP on saving</dt><dd className="t-readout study-receipt-fig">{basePoints}{finishBonus > 0 && <> + {finishBonus} finished as planned</>}{extensionBonus > 0 && <> + {extensionBonus} kept going</>}{valid && <> + {bonus} debrief</>}{streakBonus > 0 && <> + {streakBonus} streak</>}</dd></div>
           {chosen && <div><dt className="t-label">Feeling</dt><dd className="t-row">{chosen}</dd></div>}
           {strategies.length > 0 && <div className="study-receipt-wide"><dt className="t-label">Strategies</dt><dd className="t-row">{strategies.join(', ')}</dd></div>}
           {allocations.length > 0 && <div className="study-receipt-wide"><dt className="t-label">Topic time</dt><dd><ul className="study-receipt-topics">{allocations.map(item => <li key={item.topicId}><span className="t-body">{topicNames.get(item.topicId) ?? item.topicId}</span><span className="t-readout">{formatStudyTime(item.seconds)}</span></li>)}</ul></dd></div>}

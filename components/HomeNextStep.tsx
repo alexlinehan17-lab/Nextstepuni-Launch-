@@ -6,6 +6,8 @@ import { EmptyState } from './ui/States';
 import { getAvatarUrl } from '../utils/authUtils';
 import { getBlockId, type StudyBlock } from './subjectData';
 import { generateWeeklyGoals, getWeekNumber, type GamificationState } from '../gamificationConfig';
+import { useOptionalProgress } from '../contexts/ProgressContext';
+import StreakRow from './journey/StreakRow';
 import './home-next-step.css';
 
 interface Props {
@@ -35,6 +37,8 @@ export interface HomeQuest {
 }
 
 export default function HomeNextStep({ blocks, completions, hasProfile, ready = true, error = false, gamification, onStudy, onPlannedStudy, onPlan, onProgress, part = 'both', quest, onClaimQuest }: Props) {
+  // The one streak (Journey Points, 4 Dec 2026), from the server, under the daily quest.
+  const streakView = useOptionalProgress()?.journeyView ?? null;
   const goal = gamification ? generateWeeklyGoals(gamification.currentRank.id, getWeekNumber()).find(item => item.metric === 'sessions') : undefined;
   const current = gamification?.weeklyGoalProgress.sessions ?? 0;
   const remaining = goal ? Math.max(0, goal.target - current) : 0;
@@ -67,6 +71,7 @@ export default function HomeNextStep({ blocks, completions, hasProfile, ready = 
         meta={quest.isCompleted ? (quest.isClaimed ? 'Completed · points claimed' : 'Completed') : `${Math.min(quest.current, quest.quest.target)} of ${quest.quest.target}`}
         trailing={quest.isCompleted && !quest.isClaimed && onClaimQuest ? <Button size="sm" onClick={onClaimQuest}>{`Claim ${quest.quest.rewardPoints} JP`}</Button> : undefined} />
     </List> : null}
+    {streakView ? <StreakRow view={streakView} /> : null}
   </section>;
   const week = goal ? <section className="home-week" aria-label="Weekly study goal">
     <p className="t-label home-eyebrow">This week’s goal</p>

@@ -21,7 +21,7 @@ const mocks = LABELS.map((label, i) => ({
 })).reverse(); // newest first, as the store keeps them
 
 vi.mock('@/components/Toast', () => ({ useToast: () => ({ showToast: vi.fn() }) }));
-vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => ({ rawProgressDoc: {}, updateDemoProgress: vi.fn() }) }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ rawProgressDoc: {}, updateDemoProgress: vi.fn() }) }));
 vi.mock('@/contexts/InnovationDataContext', () => ({
   useInnovationData: () => ({
     mockResults: { isLoaded: true, mocks, addMockResult: vi.fn(), removeMockResult: vi.fn() },

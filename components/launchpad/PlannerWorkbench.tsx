@@ -16,6 +16,7 @@ import { PressBox } from '../ui/List';
 import { Sheet } from '../ui/Sheet';
 import { AreaField } from '../ui/Field';
 import './planner.css';
+import { pickRestDays } from '../../functions/src/journeyRules';
 
 /** A to-do of the next small step (the shape the Kobra PlanCard used: a label, done or not). */
 export interface PlanStep { label: string; done?: boolean }
@@ -70,6 +71,14 @@ function BlockCue({ subject, saved, onSave }: { subject: string; saved?: PlanCue
     <p className="pl7-cue-why">{PLAN_WHY.text}<br />{PLAN_WHY.source}</p>
   </details>;
 }
+
+/** The streak rests on two days a week (Journey Points, Alex, 4 Dec 2026); say which, when more are chosen. */
+function streakRestLine(chosen: string[]): string {
+  const counted = pickRestDays(chosen).map(index => STREAK_DAY_NAMES[index]);
+  if (chosen.length <= counted.length) return 'Your streak rests on these days too. A change counts from tomorrow.';
+  return `Your streak rests on two days a week: ${counted.join(' and ')}. On the others, 20 minutes of study keeps it.`;
+}
+const STREAK_DAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, weekOffset, onWeekChange, restDays, duration, onSettings, onPlanSettingsChange, isComplete, isSkipped, isDeferred, onComplete, onSkip, onStudy, schoolEvents, hints, cues, onCueSave, explanation }: {
   uid: string; timetable: WeeklyTimetable; subjects: string[]; weekStart: Date; weekOffset: number; onWeekChange: (offset: number) => void;
@@ -212,6 +221,7 @@ export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, 
       <p className="t-sub">Choose the days that work for you and a manageable block length.</p>
       <fieldset className="pl7-rest"><legend className="t-label">Rest days</legend>
         <div className="pl7-rest-days">{days.map(day => <ChoiceTile key={day} kind="several" compact chosen={draftRest.includes(day)} label={day} onClick={() => setDraftRest(previous => previous.includes(day) ? previous.filter(item => item !== day) : [...previous, day])} />)}</div>
+        <p className="t-meta">{streakRestLine(draftRest)}</p>
       </fieldset>
       <label className="pl7-duration"><span className="t-body">Minutes per block</span><select className="ui-field-input pl7-select" value={draftDuration} onChange={event => setDraftDuration(Number(event.target.value))}>{[...new Set([25, 30, 45, 60, 90, duration])].sort((a, b) => a - b).map(minutes => <option key={minutes} value={minutes}>{minutes} minutes</option>)}</select></label>
       <TextButton arrow="forward" onClick={() => { setSettings(false); onSettings(); }}>Edit subjects and grades</TextButton>

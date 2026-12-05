@@ -295,7 +295,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   };
 
   /** JP this session earns on saving, before any debrief bonus. */
-  const sessionPoints = session.basePointsEarned + (session.extensionBonus ?? 0);
+  const sessionPoints = session.basePointsEarned + (session.extensionBonus ?? 0) + (session.finishBonus ?? 0) + (session.streakBonus ?? 0);
   const rememberSaved = (debriefBonus: number) => setSavedSummary({
     subject: session.subject, seconds: session.elapsedSeconds, points: sessionPoints + debriefBonus,
     topicSelection: session.topicSelection ?? undefined,
@@ -640,6 +640,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
       subject={session.subject} elapsedSeconds={session.elapsedSeconds}
       plannedSeconds={session.openEnded ? session.elapsedSeconds : (session.plannedSeconds ?? session.totalDuration)} practice={SESSION_TYPE_CONFIG[session.sessionType].label}
       character={user.avatar} basePoints={session.basePointsEarned} extensionBonus={session.extensionBonus ?? 0}
+      finishBonus={session.finishBonus ?? 0} streakBonus={session.streakBonus ?? 0}
       strategies={[...new Set([...session.getTrackedStrategies(), ...selectedStrategies])].map(id => STRATEGY_REGISTRY.find(strategy => strategy.moduleId === id)?.strategyName ?? id)}
       isSaving={isSaving} mode={reflectionMode} onModeChange={setReflectionMode}
       onSave={handleSaveWithReflection} onSkip={handleSkipReflection}

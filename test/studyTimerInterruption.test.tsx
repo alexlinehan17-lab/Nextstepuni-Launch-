@@ -6,7 +6,7 @@ import { OPEN_ENDED_CAP_MINUTES } from '@/studySessionData';
 
 const env = vi.hoisted(() => ({ native: false, sessions: [], add: vi.fn() }));
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => env.native, getPlatform: () => env.native ? 'ios' : 'web' } }));
-vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => ({ studySessions: env.sessions, progressLoaded: true, updateDemoProgress: vi.fn(), addStudySession: env.add, reloadProgress: vi.fn() }) }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ studySessions: env.sessions, progressLoaded: true, updateDemoProgress: vi.fn(), addStudySession: env.add, reloadProgress: vi.fn() }) }));
 vi.mock('@/utils/programmeAnalytics', () => ({ trackProgrammeEvent: vi.fn(), analyticsDurationBucket: vi.fn() }));
 const NOW = new Date('2026-11-10T12:00:00Z').getTime();
 const MIN = 60_000;

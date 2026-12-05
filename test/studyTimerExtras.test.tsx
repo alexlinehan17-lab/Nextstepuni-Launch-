@@ -35,7 +35,7 @@ vi.mock('firebase/firestore', async original => ({
   increment: (n: number) => ({ increment: n }),
   writeBatch: () => ({ set: mocks.batchSet, commit: mocks.commit }),
 }));
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({
     studySessions: mocks.studySessions,
     progressLoaded: true,
