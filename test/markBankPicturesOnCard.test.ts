@@ -149,6 +149,16 @@ describe('Mark Bank: what a question points at is on the card', () => {
     expect(german?.sourceMaterial?.printedWords).toBe(true);
   });
 
+  test('a light picture loads at once, at its full size', () => {
+    // Lazy loading left pieces low on their page blank in Safari and the iPhone app (5 December 2026): before it loads
+    // the picture has no height, its empty box sits above the clip, and WebKit never fetches it.
+    const reader = readFileSync(join(ROOT, 'components/MarkBank/SourceMaterialReader.tsx'), 'utf8');
+    const previewCuts = reader.slice(reader.indexOf('const PreviewCuts'), reader.indexOf('const SourceMaterialReader'));
+    expect(previewCuts).toContain('<img');
+    expect(previewCuts).not.toMatch(/loading=["{]/);
+    expect(previewCuts).toContain('height: `${100 / height}%`');
+  });
+
   test('a printed extract stands in place of the typed words only where it prints them all', () => {
     // The build checks word by word (build.py printed_words); the receipt holds those cards' words, so a change to
     // them means measuring again. A recording's parts and a card's choices are never hidden.

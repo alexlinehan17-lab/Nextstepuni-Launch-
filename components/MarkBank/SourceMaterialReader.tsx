@@ -150,8 +150,11 @@ const PreviewCuts: React.FC<{
       return (
         <div key={index} className="mb-printed-source-preview"
           style={{ position: 'relative', overflow: 'hidden', width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
-          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} loading="lazy" decoding="async" draggable={false}
-            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: 'auto', left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
+          {/* Loaded at once, at its full size from the start. Lazy loading left a piece low on its page blank in
+              Safari and the iPhone app (5 December 2026): before it loads the picture has no height, its empty box
+              sits above the clip, and WebKit never counts it as visible, so it never fetches it. */}
+          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} decoding="async" draggable={false}
+            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: `${100 / height}%`, left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
           {/* A part of the cut left blank: the print there belongs to another part. Blank paper, as on the page. */}
           {region.h?.map(([hx0, hy0, hx1, hy1], hole) => (
             <span key={hole} aria-hidden="true" className="bg-white"
