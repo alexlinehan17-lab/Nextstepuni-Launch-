@@ -33,6 +33,10 @@
 .mp-sec-head { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .mp-sec-headrow { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-3); }
 .mp-sec-headrow > .mp-sec-head { flex: 1; }
+/* The study graph's "Log a session" (Already studied? Log it, 4 Dec 2026): beside the headline when there is room,
+   under it on a phone, so the headline never breaks to fit it. */
+.mp-activity > .mp-sec-headrow { flex-wrap: wrap; row-gap: var(--space-1); }
+.mp-activity > .mp-sec-headrow > .mp-sec-head { flex: 1 0 auto; }
 .mp-label { margin: 0; color: var(--ink-muted); }
 .mp-title, .mp-heading { margin: 0; color: var(--ink-primary); }
 .mp-sec .t-sub, .mp-sec .t-meta, .mp-sec .t-body { margin: 0; }
