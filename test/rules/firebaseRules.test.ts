@@ -251,6 +251,28 @@ describe('Firestore ownership and staff boundaries', () => {
     await assertSucceeds(getDoc(doc(environment.authenticatedContext('gc-a', { auth_time: 1 }).firestore(), 'progress/alice/sessions/session-1')));
     await assertFails(getDoc(doc(environment.authenticatedContext('bob', { auth_time: 1 }).firestore(), 'progress/alice/sessions/session-1')));
   });
+
+  it('accepts a logged session inside the limits and refuses one outside them', async () => {
+    const db = environment.authenticatedContext('alice', { auth_time: 1 }).firestore();
+    const now = Date.now();
+    const logged = (changes: Record<string, unknown> = {}) => ({
+      id: 'ss_log_1', date: '2026-12-04', subject: 'Spanish', sessionType: 'practice', plannedMinutes: 25,
+      actualSeconds: 1500, startedAt: now - 2 * 3600_000, completedAt: now - 2 * 3600_000 + 1500_000,
+      pointsEarned: 10, hadReflection: false, source: 'logged', studiedOn: '2026-12-04', startTime: '16:00', minutes: 25,
+      loggedAt: serverTimestamp(), ...changes,
+    });
+    await assertSucceeds(setDoc(doc(db, 'progress/alice/sessions/ok'), logged()));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/too-many-points'), logged({ pointsEarned: 40 })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/too-long'), logged({ actualSeconds: 7260 })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/too-short'), logged({ actualSeconds: 120 })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/too-old'), logged({ startedAt: now - 10 * 86400_000, completedAt: now - 10 * 86400_000 + 1500_000 })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/in-the-future'), logged({ startedAt: now + 3600_000, completedAt: now + 3600_000 + 1500_000 })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/own-clock'), logged({ loggedAt: now })));
+    await assertFails(setDoc(doc(db, 'progress/alice/sessions/with-debrief'), logged({ hadReflection: true })));
+    // A timed session is not checked by this rule.
+    await assertSucceeds(setDoc(doc(db, 'progress/alice/sessions/timed'), { ...logged({ pointsEarned: 60 }), source: 'timer' }));
+    await assertFails(setDoc(doc(environment.authenticatedContext('bob', { auth_time: 1 }).firestore(), 'progress/alice/sessions/other'), logged()));
+  });
 });
 
 describe('Anonymous feedback boundary', () => {

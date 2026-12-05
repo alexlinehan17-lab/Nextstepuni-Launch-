@@ -25,6 +25,7 @@ import StudySubjectPicker, { StudySubjectArtwork } from './StudySubjectPicker';
 import { SessionTodos } from './SessionTodos';
 import StudyTopicPicker from './StudyTopicPicker';
 import StudyFocusChoice from './StudyFocusChoice';
+import LogSessionSheet, { LogSessionLink } from './LogSessionSheet';
 import StudyRule, { cardMarks } from './StudyRule';
 import { StudyTodoDot } from './StudyTodoDot';
 import { ClockFigures, formatTime } from './StudySessionTimer';
@@ -78,6 +79,8 @@ interface StudySessionSetupProps {
   onStart: () => void;
   canStart: boolean;
   startHint: string | null;
+  /** My Island, for the logged session's "Spend them on your island". */
+  onIsland?: () => void;
 }
 
 function words(list: string[]) {
@@ -115,6 +118,12 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
   const muted = useSoundMuted();
   const [editing, setEditing] = useState(false);
   const [saved, setSaved] = useState(false);
+  // "Already studied? Log it" (Alex, 4 Dec 2026): a line under the opening words, the same on a
+  // phone and a laptop, so nothing is added below the Your session box.
+  const [logging, setLogging] = useState(false);
+  // Mounted the first time it opens, then kept, so it can leave with its own motion.
+  const [logMounted, setLogMounted] = useState(false);
+  const logLink = <LogSessionLink onPress={() => { setLogMounted(true); setLogging(true); }} />;
   const [localTodos, setLocalTodos] = useState<PlanStep[] | null>(null);
   // The custom field shows its own number; a preset leaves it empty, as drawn.
   const [typing, setTyping] = useState(false);
@@ -195,6 +204,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
       <header className="sset-head">
         <h1 className="t-display">Study session.</h1>
         <p className="t-sub">Choose what to work on. Give it your attention.</p>
+        {logLink}
       </header>
     </>
   ) : (
@@ -203,6 +213,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
         <p className="t-label">The Study Room</p>
         <h1 className="t-display">Study session.</h1>
         <p className="t-sub">Choose what to work on. Give it your attention.</p>
+        {logLink}
       </div>
       <div className="sset-acts">
         <TextButton tone="quiet" onClick={onReflections} aria-label={reflectionsLabel}>
@@ -461,6 +472,8 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
           </PinnedFooter>
         )}
       </div>
+      {logMounted && <LogSessionSheet open={logging} onClose={() => setLogging(false)} from="study" onIsland={props.onIsland}
+        subjects={subjects.map((subject) => subject.subjectName)} />}
       {editing && (
         <SessionTodos
           steps={steps}

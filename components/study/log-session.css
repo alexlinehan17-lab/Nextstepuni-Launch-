@@ -1,0 +1,122 @@
+/* "Already studied? Log it" (LogSessionSheet.tsx): the form in the shared Sheet,
+   as drawn on the proposal page (4 Dec 2026). Questions under small labels, a
+   hairline above the points and the note, the saved record with its figures in
+   a line, centred. Everything you press is the shared parts' own box. */
+
+.lsn-form { display: flex; flex-direction: column; padding-bottom: var(--space-6); }
+.lsn-form :is(h3, p), .lsn-saved :is(h3, p, dl, dd) { margin: 0; }
+.lsn-intro { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); }
+.lsn-intro .t-sub { margin-top: var(--space-2); }
+.lsn-face { flex: none; width: 76px; height: 76px; margin: -6px -4px 0 0; }
+.lsn-face .ks-subject-art { display: block; width: 76px; height: 76px; object-fit: contain; }
+
+.lsn-q { display: flex; flex-direction: column; padding-top: var(--space-5); }
+.lsn-ql { margin: 0 0 var(--space-2); color: var(--ink-primary); font-size: 13px; line-height: 18px; }
+/* pressing the main button early: one ink line round the missing question, held a moment */
+.lsn-q[data-ui-nudge], .lsn-how[data-ui-nudge] { outline: 1.5px solid var(--ink-primary); outline-offset: 6px; border-radius: var(--r-sm); }
+
+/* the subject: the student's own, each with its character */
+.lsn-subject-btn.ui-menu-btn { height: 52px; padding-left: var(--space-3); font-weight: 400; font-size: 16px; }
+.lsn-subject-btn .ui-menu-btn-text { display: inline-flex; align-items: center; gap: var(--space-3); min-width: 0; }
+.lsn-subject-art, .lsn-subject-art .ks-subject-art { display: block; width: 30px; height: 30px; object-fit: contain; }
+.lsn-subject-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lsn-subject-name--empty { color: var(--ink-muted); }
+.ui-menu.lsn-subject-menu { width: var(--anchor-width, 380px); }
+.ui-menu.lsn-subject-menu .ui-menu-item-art .ks-subject-art { display: block; width: 30px; height: 30px; object-fit: contain; }
+
+/* when: the day (a menu of the last 7) and the start */
+.lsn-when { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.lsn-when .lsn-day { flex: 1 1 100%; height: 48px; font-weight: 400; font-size: 16px; }
+.lsn-time {
+  display: flex;
+  flex: 1 1 100%;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-sm);
+  background: var(--surface-paper);
+  cursor: text;
+}
+.lsn-time > span { flex: none; color: var(--ink-secondary); font-size: 15px; white-space: nowrap; }
+.lsn-time input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 10px 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ink-primary);
+  font: inherit;
+  font-size: 16px;
+  text-align: right;
+}
+.lsn-time:focus-within { border-color: var(--nsu-focus-edge); box-shadow: inset 0 0 0 1px var(--nsu-focus-edge); }
+.lsn-time[data-wrong] { border-color: var(--ink-primary); }
+
+/* an error is a plain ink sentence under the part that needs changing */
+.lsn-err { margin-top: var(--space-2) !important; color: var(--ink-primary); font-size: 13px; line-height: 18px; }
+.lsn-err::before { content: ''; display: inline-block; width: 6px; height: 6px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--ink-primary); }
+
+/* how long: three presets and Other */
+.lsn-lens { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); }
+.lsn-lens .ui-choice--compact { min-height: 48px; }
+.lsn-other {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-sm);
+  background: var(--surface-paper);
+  color: var(--ink-muted);
+  font-size: 14px;
+  cursor: text;
+}
+.lsn-other input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ink-primary);
+  font: inherit;
+  font-size: 16px;
+  text-align: center;
+}
+.lsn-other input::placeholder { color: var(--ink-muted); }
+.lsn-other input:placeholder-shown + span { display: none; }
+.lsn-other[data-chosen] { border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
+.lsn-other:focus-within { border-color: var(--nsu-focus-edge); box-shadow: inset 0 0 0 1px var(--nsu-focus-edge); }
+
+.lsn-how { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.lsn-onsave { margin-top: var(--space-6); padding-top: var(--space-3); border-top: 1px solid var(--hairline); }
+.lsn-onrow { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); padding: 6px 0 4px; }
+.lsn-onrow b { font-weight: 400; font-size: 21px; letter-spacing: -0.03em; white-space: nowrap; }
+.lsn-note { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--hairline); }
+.lsn-onsave .t-meta, .lsn-note .t-meta { margin-top: 6px; }
+
+.lsn-sum { color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
+
+/* logged: the record */
+.lsn-saved { display: flex; flex-direction: column; align-items: center; padding: var(--space-2) 0 var(--space-4); text-align: center; }
+.lsn-saved-art .ks-subject-art { display: block; width: 104px; height: 104px; margin: 0 auto var(--space-2); object-fit: contain; }
+.lsn-saved .t-title { margin: 6px 0 var(--space-2); outline: none; }
+.lsn-saved .lsn-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; margin: var(--space-5) 0 var(--space-3); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.lsn-figs > div { display: flex; flex-direction: column-reverse; padding: var(--space-4) var(--space-1); }
+.lsn-figs > div + div { border-left: 1px solid var(--hairline); }
+.lsn-figs dd { font-size: 30px; line-height: 1; letter-spacing: -0.055em; white-space: nowrap; }
+.lsn-figs dd small { margin-left: 3px; color: var(--ink-secondary); font-size: 13px; letter-spacing: 0; }
+.lsn-figs dt { margin-top: var(--space-2); color: var(--ink-secondary); font-size: 13px; line-height: 17px; }
+.lsn-undo { display: inline-flex; align-items: center; gap: 6px; }
+.lsn-undo .lsn-undo-btn { font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* the way in, under Study's opening words */
+.lsn-link.ui-link { align-self: flex-start; }

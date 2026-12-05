@@ -16,7 +16,7 @@ import { FileSearch,
     CalendarDays, Calculator, GitBranch,
     Map, Milestone, Highlighter, Users, Sunrise, Mic, Stamp, Images, ListChecks, SpellCheck, FolderCheck, Waypoints, Headphones, Search
 } from 'lucide-react';
-import { doc, setDoc, getDoc, increment, deleteField } from 'firebase/firestore';
+import { doc, setDoc, getDoc, deleteField } from 'firebase/firestore';
 import { saveInBackground } from '../utils/firestoreWrite';
 import { db } from '../firebase';
 import { type StudentSubjectProfile, type TimetableCompletions, type TimetableStreak, type YearGroup } from './subjectData';
@@ -275,7 +275,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const [timetableCompletions, setTimetableCompletions] = useState<TimetableCompletions>({});
     const [timetableStreak, setTimetableStreak] = useState<TimetableStreak>({ currentStreak: 0, lastActiveDate: '', longestStreak: 0 });
     const [reflections, setReflections] = useState<StudyReflection[]>([]);
-    const [pointsData, setPointsData] = useState<PointsData>({ totalEarned: 0, totalSpent: 0 });
+    const [, setPointsData] = useState<PointsData>({ totalEarned: 0, totalSpent: 0 });
     const [cosmeticUnlocks, setCosmeticUnlocks] = useState<CosmeticUnlocks>({ avatarSeeds: [], themeColors: [], cardStyles: [] });
     const [plannerSkippedBlocks, setPlannerSkippedBlocks] = useState<string[]>([]);
     const [earnedRest, setEarnedRest] = useState<EarnedRest>({ skippedSessions: [], restDayPasses: [] });
@@ -512,41 +512,16 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     }, [subjectProfile?.restDays, timetableStreak.longestStreak, user?.uid, earnedRest.restDayPasses, isDemo, updateDemoProgress]);
 
     const handleToggleCompletion = useCallback(async (dateKey: string, blockId: string, completed: boolean) => {
-        if (completed) {
-            // "Already Studied" flow: 5 pts flat, no reflection.
-            //
-            // Award ONCE PER BLOCK. Un-ticking deducts nothing, so without this
-            // guard a student could tick/un-tick the same block repeatedly and
-            // farm points indefinitely. That was previously harmless because
-            // the award went to a dead root field and local state reset on
-            // reload — fixing the write path makes it permanent and spendable
-            // (rest-day passes feed computeStreak), so it has to be idempotent
-            // now. executeToggle is already idempotent about the completion.
-            const alreadyCredited = (timetableCompletions[dateKey] ?? []).includes(blockId);
-            if (alreadyCredited) {
-                executeToggle(dateKey, blockId, true);
-                return;
-            }
-            if (!isDemo) trackProgrammeEvent('plan_activity_completed', { source: 'timetable' });
-            const ALREADY_STUDIED_POINTS = 5;
-            setPointsData(prev => ({
-                ...prev,
-                totalEarned: prev.totalEarned + ALREADY_STUDIED_POINTS,
-            }));
-            // A dotted key inside setDoc is NOT a field path — setDoc treats it
-            // as one literal segment, so this used to create a root field
-            // called "pointsData.totalEarned" and the real total never moved.
-            // Every timetable tick's points were lost. (Dotted paths only work
-            // in updateDoc, which can't be used here: the progress doc may not
-            // exist yet.) merge:true deep-merges maps, so the sibling
-            // pointsData.totalSpent written elsewhere is preserved.
-            executeToggle(dateKey, blockId, true, {
-                pointsData: { totalEarned: increment(ALREADY_STUDIED_POINTS) },
-            }, ALREADY_STUDIED_POINTS);
-        } else {
-            executeToggle(dateKey, blockId, false);
+        // "Already studied" now logs the block's session (components/study/LogSessionSheet.tsx;
+        // Alex, 4 Dec 2026): the log carries the Journey Points, at half the timer's rate, and
+        // this only marks the block done, which keeps the planner streak as it was. The flat
+        // 5 JP a tick is gone, so there is nothing to farm by ticking and un-ticking.
+        // executeToggle is idempotent about the completion.
+        if (completed && !(timetableCompletions[dateKey] ?? []).includes(blockId) && !isDemo) {
+            trackProgrammeEvent('plan_activity_completed', { source: 'timetable' });
         }
-    }, [executeToggle, isDemo, pointsData, timetableCompletions]);
+        executeToggle(dateKey, blockId, completed);
+    }, [executeToggle, isDemo, timetableCompletions]);
 
     const handleSkipPlannerBlock = (dateKey: string, blockId: string, skipped: boolean) => {
         const key = `${dateKey}|${blockId}`;

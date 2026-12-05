@@ -518,6 +518,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
           onStart={handleStart}
           canStart={canStart}
           startHint={startHint}
+          onIsland={onGoToIsland}
         />
 
         {/* Points Explainer (first visit) */}

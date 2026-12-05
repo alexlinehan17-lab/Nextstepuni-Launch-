@@ -1,6 +1,6 @@
 import React from 'react';
 import { afterEach, expect, test, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, within, waitFor } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, within, waitFor } from '@testing-library/react';
 import SpacedRepetitionTimetable from '@/components/SpacedRepetitionTimetable';
 import { DEMO_STUDENT_UID } from '@/data/devStudent';
 import type { StudentSubjectProfile } from '@/components/subjectData';
@@ -43,16 +43,29 @@ test('a fresh profile uses the existing planner and settings without an availabi
   expect(onSettings).toHaveBeenCalledWith(['Sunday'], 90);
 });
 
-test('the original completion and undo controls update the shared task identity', async () => {
-  const onToggleCompletion = vi.fn();
-  render(<SpacedRepetitionTimetable profile={profile} uid="original-planner-completion" onOpenSettings={vi.fn()} onToggleCompletion={onToggleCompletion} />);
-  fireEvent.click(screen.getAllByRole('button', { name: /(Geography|Irish) (Practice|Revision|New learning)/ })[0]);
-  fireEvent.click(screen.getByRole('button', { name: 'Already studied' }));
-  const [date, id] = onToggleCompletion.mock.calls[0];
-  expect(readStudyPlan('original-planner-completion')!.plan.tasks.find(task => task.id === id)).toMatchObject({date, status: 'completed'});
-  fireEvent.click(await screen.findByRole('button', { name: 'Undo' }));
-  expect(readStudyPlan('original-planner-completion')!.plan.tasks.find(task => task.id === id)?.status).toBe('planned');
-  expect(onToggleCompletion).toHaveBeenLastCalledWith(date, id, false);
+test('Already studied logs the block in the log sheet, then marks it done; Undo un-marks it', async () => {
+  // Midday, so the log's offered start (ending about now) is always today. Only the clock is faked.
+  vi.useFakeTimers({ toFake: ['Date'], now: new Date(2026, 10, 25, 12) });
+  try {
+    const onToggleCompletion = vi.fn();
+    render(<SpacedRepetitionTimetable profile={profile} uid="original-planner-completion" onOpenSettings={vi.fn()} onToggleCompletion={onToggleCompletion} />);
+    fireEvent.click(screen.getAllByRole('button', { name: /(Geography|Irish) (Practice|Revision|New learning)/ })[0]);
+    fireEvent.click(screen.getByRole('button', { name: 'Already studied' }));
+    // The sheet opens filled in from the block; nothing is marked until the log is written.
+    const sheet = await screen.findByRole('dialog', { name: 'Log a session' });
+    expect(onToggleCompletion).not.toHaveBeenCalled();
+    fireEvent.click(within(sheet).getByRole('button', { name: /^Log \d+ minutes$/ }));
+    fireEvent.click(within(sheet).getByRole('button', { name: 'Back to Planner' }));
+    const [date, id, done] = onToggleCompletion.mock.calls[0];
+    expect(done).toBe(true);
+    expect(readStudyPlan('original-planner-completion')!.plan.tasks.find(task => task.id === id)).toMatchObject({date, status: 'completed'});
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 400)); });
+    fireEvent.click(await screen.findByRole('button', { name: 'Undo' }));
+    expect(readStudyPlan('original-planner-completion')!.plan.tasks.find(task => task.id === id)?.status).toBe('planned');
+    expect(onToggleCompletion).toHaveBeenLastCalledWith(date, id, false);
+  } finally {
+    vi.useRealTimers();
+  }
 });
 
 test('existing week navigation can launch a task beyond the stored fortnight', async () => {
