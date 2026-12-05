@@ -6,7 +6,10 @@ It answers, for the whole bank, the three things the wording check cannot see:
   does not load    a card attaches a file the paper store does not hold, or a page past the file's last page;
   wrong page       a card's attached page did not hold what it points at, so its cut stands on another page
                    (these are repaired by the cut; the count says how many there were);
-  a neighbour      a cut that holds the opening line of a question or part that is not the card's own.
+  a neighbour      a cut that holds the opening line of a question or part that is not the card's own;
+  a turn-over line a cut that draws "This question continues on the next page." (page furniture, never on a card);
+  a lead-in        an unlabelled lead-in on the wrong card: left out of the part it opens, or drawn on the part
+                   before it (question_blocks.lead_in_above).
 It writes scripts/markbank/pictures/verify-receipt.json, which names the cut files it read (by hash) so
 test/markBankPicturesOnCard.test.ts can tell a check that was run on these files from one that was not. Cuts that
 are flagged, looked at and right are listed with why in verify-reviewed.json.
@@ -99,7 +102,7 @@ def neighbours_in(card, path, cuts):
     """The first line inside the cut that opens a question or part which is not the card's own, or None."""
     import question_blocks as qb
     from layout import page_layout
-    from blocks import figures, figure_facts, content_lines
+    from blocks import figures, figure_facts, content_lines, holes_of
     paths = want_paths(card.get('questionRef') or '')
     if not paths:
         return 'unread'
@@ -112,22 +115,73 @@ def neighbours_in(card, path, cuts):
         boxes = [(c[1] * w, c[2] * h, c[3] * w, c[4] * h) for c in cuts if c[0] == page]
         if not boxes:
             continue
+        # A hole (a part of the box left blank, read off the paper by hand) is not drawn: what is printed there is not on the card.
+        holes = [(hx0 * w, hy0 * h, hx1 * w, hy1 * h) for c in cuts if c[0] == page for hx0, hy0, hx1, hy1 in holes_of(c[1:])]
+        shown = lambda x, y: not any(g[0] <= x <= g[2] and g[1] <= y <= g[3] for g in holes)
         if own_section:
             for line in content_lines(L):
                 heading = SECTION_HEADING.match(line['text'].replace('\xa0', ' '))
                 x, y = (line['x0'] + line['x1']) / 2, (line['y0'] + line['y1']) / 2
-                if heading and heading.group(1).upper() != own_section.group(1) and any(b[0] <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
+                if heading and heading.group(1).upper() != own_section.group(1) and shown(x, y) and any(b[0] <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
                     return 'page %d holds the heading "%s"' % (page, line['text'].replace('\xa0', ' ').strip()[:40])
         drawn = [f for f, fact in zip(figures(L), figure_facts(L)) if not fact['prose']]
         for ev in qb.events(path, [page], qb.number_column(path), dotted_letters=dotted):
             x, y = ev['x0'] + 2, (ev['y0'] + ev['y1']) / 2
-            if not any(b[0] - 2 <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
+            if not shown(x, y) or not any(b[0] - 2 <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
                 continue
             said = re.sub(r'\s+', ' ', ev['text']).strip()
             if bare_label(said) and any(f[0] - 2 <= x <= f[2] + 2 and f[1] - 2 <= y <= f[3] + 2 for f in drawn):
                 continue                                   # a bare label printed on a figure ("(a)"), not a part's sentence
             if not any(related(ev, want) for want in paths):
                 return 'page %d holds "%s"' % (page, re.sub(r'\s+', ' ', ev['text']).strip()[:70])
+    return None
+
+
+def stray_furniture(path, cuts):
+    """A line the paper prints for the candidate to turn over ("This question continues on the next page.") drawn
+    on the card by the cut, or None. The cutter reads it as page furniture (blocks.is_footer)."""
+    from layout import page_layout
+    from blocks import CONTINUES, in_cut
+    for c in cuts:
+        L = page_layout(path, c[0])
+        for l in L['lines']:
+            if CONTINUES.match(' '.join(l['text'].split())) and in_cut(c[1:], (l['x0'] + l['x1']) / 2 / L['w'], (l['y0'] + l['y1']) / 2 / L['h']):
+                return 'page %d: "%s"' % (c[0], ' '.join(l['text'].split())[:60])
+    return None
+
+
+def lead_in_wrong(card, path, pages, cuts):
+    """An unlabelled lead-in (question_blocks.lead_in_above) on the wrong card, or None: one printed directly above
+    the card's own label that its cut leaves out, or one printed above the label that ends the card's part (the next
+    part's) that its cut draws though the card's words do not carry it."""
+    import question_blocks as qb
+    from layout import page_layout
+    from blocks import in_cut, recall
+    paths = qb.ref_paths(card.get('questionRef') or '')
+    if not paths or not pages:
+        return None
+    ev = qb.events(path, pages, qb.number_column(path), dotted_letters=bool(re.search(r'\bQ\.?\s?\d{1,2}[A-E]\b(?!\))', card.get('questionRef') or '')))
+    own = next((i for i, e in enumerate(ev) if qb.path_matches(e['stack'], paths[0])), None)
+    if own is None or len(ev[own]['stack']) < 2:
+        return None
+    final = own
+    if len(paths) > 1:
+        final = next((i for i in range(own, len(ev)) if qb.path_matches(ev[i]['stack'], paths[-1])), own)
+    depth = min(len(ev[own]['stack']), len(ev[final]['stack']))
+    stop = next((j for j in range(final + 1, len(ev)) if min(ev[j]['opened']) <= depth), None)
+    typed = ' '.join(str(card.get(k) or '') for k in ('stem', 'questionText'))
+
+    def drawn(k, lead):
+        L = page_layout(path, ev[k]['page'])
+        x, y = (ev[k]['x0'] + 12) / L['w'], (lead[1] + 8) / L['h']
+        return any(c[0] == ev[k]['page'] and in_cut(c[1:], x, y) for c in cuts)
+    lead = qb.lead_in_above(path, pages, ev, own)
+    if lead and not drawn(own, lead):
+        return 'leaves out its lead-in "%s"' % lead[3][:60]
+    if stop is not None:
+        lead = qb.lead_in_above(path, pages, ev, stop)
+        if lead and (lead[0], lead[1]) > (ev[final]['order'], ev[final]['y1']) and drawn(stop, lead) and recall(lead[3], typed) < qb.LEAD_IN_KEEP:
+            return 'draws the next part\'s lead-in "%s"' % lead[3][:60]
     return None
 
 
@@ -141,6 +195,7 @@ def main():
         subprocess.run(['node', os.path.join('scripts', 'markbank', 'pictures', 'dump-runtime.mjs'), runtime, 'authored'], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     import sheets
     from layout import corpus_path, page_count
+    from choices import PAGE_CHOICES
     cards = {}
     for deck in json.load(open(runtime)):
         for c in deck['cards']:
@@ -172,6 +227,7 @@ def main():
 
     # 2. Every cut: a page that exists, the card's own question and no other.
     files, neighbours, unreadable, unread = {}, {}, {}, 0
+    furniture, lead_ins = {}, {}
     moved = collections.Counter()
     checked = 0
     for name in sorted(f for f in os.listdir(OUT) if f.endswith('.json')):
@@ -206,18 +262,27 @@ def main():
                 if source.get('kind') == 'source-illustration' and not QUESTION_PAGE.search('%s %s' % (source.get('label'), source.get('title'))):
                     continue                               # a picture sheet: no question is printed on it
                 checked += 1
+                stray = stray_furniture(path, cuts)
+                if stray:
+                    furniture[cid] = stray
+                if cid not in PAGE_CHOICES:                # a cut read off the paper by hand is taken as written
+                    wrong = lead_in_wrong(card, path, sorted(set(source.get('pages') or []) | {c[0] for c in cuts}), cuts)
+                    if wrong:
+                        lead_ins[cid] = wrong
                 found = neighbours_in(card, path, cuts)
                 if found == 'unread':
                     unread += 1
                 elif found:
                     neighbours[cid] = found
     receipt = dict(files=files, attached=dict(sources=attached, missing=missing), cuts=dict(checked=checked, reference_not_read=unread),
-                   wrong_page_repaired=dict(sorted(moved.items())), neighbours=neighbours, unreadable=unreadable)
+                   wrong_page_repaired=dict(sorted(moved.items())), neighbours=neighbours, unreadable=unreadable,
+                   furniture=furniture, lead_ins=lead_ins)
     with open(os.path.join(HERE, 'verify-receipt.json'), 'w') as f:
         json.dump(receipt, f, indent=1, ensure_ascii=False, sort_keys=True)
         f.write('\n')
     print('attached sources %d, not loadable %d | cuts checked %d (reference not read %d) | wrong page repaired %d | neighbour %d | unreadable %d'
-          % (attached, len(missing), checked, unread, sum(moved.values()), len(neighbours), len(unreadable)))
+          ' | turn-over line %d | lead-in on the wrong card %d'
+          % (attached, len(missing), checked, unread, sum(moved.values()), len(neighbours), len(unreadable), len(furniture), len(lead_ins)))
     if a.report:
         json.dump(receipt, open(a.report, 'w'))
 

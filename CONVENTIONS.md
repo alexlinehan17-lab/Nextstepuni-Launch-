@@ -493,9 +493,21 @@ is never behind a button, never redrawn or retyped, and never includes a neighbo
   and commit what they write. `test/markBankPicturesOnCard.test.ts` fails until you do: it names the card, or says
   the subject's cuts were measured from cards that have since changed.
 - **The two checks.** The test reads the decks the app loads (`pointsAt.mjs` is the wording check). `verify.py` reads
-  the printed pages: every attached page is in the paper store, every cut is on a page that exists, and no cut holds
-  the opening line of a question or part that is not the card's own. Its result is pinned by a receipt
+  the printed pages: every attached page is in the paper store, every cut is on a page that exists, no cut holds
+  the opening line of a question or part that is not the card's own, no cut draws "This question continues on the
+  next page.", and no unlabelled lead-in sits on the wrong card. Its result is pinned by a receipt
   (`verify-receipt.json`) that names the cut files it read.
+- **An unlabelled lead-in goes with the part it opens** (5 December 2026). "Another student carried out this
+  experiment…" printed between part (v) and part (vi) has no label, so read by the labels alone it is the tail of
+  part (v). `question_blocks.lead_in_above` finds such a paragraph (with the figure under it, and through a table
+  printed between two of its paragraphs): it starts the cut of the part it opens, and ends the part before. A later
+  part at the same level gets it too when the card's own words carry it. A paragraph ending in "?" is a question,
+  not a lead-in. "This question continues on the next page." is page furniture (`blocks.is_footer`).
+- **A cut read off the paper by hand may leave a small part of its box blank** (`page-choices.json`: a sixth item,
+  `[[x0, y0, x1, y1], …]`). Use it only where print that belongs to another part sits inside the box of a picture the
+  card needs ("3?", the end of part (a)'s line, under a diagram's Price label). The card draws blank paper there
+  (`PreviewCuts` and `CropView`); nothing is redrawn. The build uses the same for a turn-over line it cannot end a
+  cut above (a whole-page cut whose page has a frame drawn round it).
 - **When the rules cannot reach a card's picture**, read it off the paper and say so in
   `scripts/markbank/pictures/page-choices.json` (page, regions, why). A card that reads as pointing at a picture but
   is owed none goes in `residue.json` with its reason; a cut the paper check flags that is right as it is goes in

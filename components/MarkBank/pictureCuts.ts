@@ -24,8 +24,13 @@
  */
 import type { CardSourceMaterial, SecCard } from '../../types/markBank';
 
-/** One measured cut: [PDF page (one-based), x0, y0, x1, y1] as fractions of the page, top-left origin. */
-export type PictureCut = [number, number, number, number, number];
+/**
+ * One measured cut: [PDF page (one-based), x0, y0, x1, y1] as fractions of the page, top-left origin. A cut may
+ * add a sixth item, the parts of its box left blank ([x0, y0, x1, y1] each): print inside the box that belongs to
+ * another part ("3?", the end of part (a)'s line, under a diagram's label), or a line printed for the candidate to
+ * turn over.
+ */
+export type PictureCut = [number, number, number, number, number] | [number, number, number, number, number, Array<[number, number, number, number]>];
 
 export interface PictureCuts {
   /** Every distinct cut in the subject; cards point into this list. */
@@ -61,7 +66,7 @@ function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages
     ...source,
     ...light,
     pages,
-    regions: cuts.map(([p, x0, y0, x1, y1]) => ({ p, r: [x0, y0, x1, y1] })),
+    regions: cuts.map(([p, x0, y0, x1, y1, h]) => ({ p, r: [x0, y0, x1, y1] as [number, number, number, number], ...(h?.length ? { h } : {}) })),
     displayInline: true,
     onCardCut: true,
   };

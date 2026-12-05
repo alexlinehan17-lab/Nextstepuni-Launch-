@@ -58,7 +58,8 @@ const found = {
   measuredFrom: new Map<string, Map<string, SecCard>>(),
   shown: new Map<string, SecCard>(),             // the named cards, as the app shows them
 };
-const NAMED = ['geography-2010-hl-p1-q1'];
+// The card the report started from, and the three blemishes Alex asked to have fixed (5 December 2026: "(2) Yes").
+const NAMED = ['geography-2010-hl-p1-q1', 'econ-2016-hl-sa-q1-b-ii', 'eng-2025-ol-q7-a-i', 'de-2022-ol-at-b'];
 
 beforeAll(async () => {
   for (const { subjectId, level } of builtDecks()) {
@@ -129,6 +130,25 @@ describe('Mark Bank: what a question points at is on the card', () => {
     expect(card?.sourceMaterial?.printedWords).toBe(true);
   });
 
+  test('a cut leaves blank the print inside its box that belongs to another part', () => {
+    type Piece = { p: number; r: [number, number, number, number]; h?: Array<[number, number, number, number]> };
+    const regionsOf = (id: string): Piece[] => (found.shown.get(id)?.sourceMaterial?.regions ?? [])
+      .filter((region): region is Piece => !Array.isArray(region));
+    // Economics 2016 HL Q1(b)(ii): "3?", the end of part (a)'s line, is printed under the diagram's Price label.
+    const econ = regionsOf('econ-2016-hl-sa-q1-b-ii');
+    expect(econ.filter(region => region.h?.length).length).toBe(1);
+    // Engineering 2025 OL Q7(a)(i): the label "axle bracket" whole, the ends of part (a)(i)'s lines left blank.
+    const eng = regionsOf('eng-2025-ol-q7-a-i');
+    expect(eng.length).toBe(1);
+    expect(eng[0].h?.length).toBe(1);
+    // German 2022 OL part (b): the English part with its points, then the advertisement; the Irish version beside it
+    // is not cut through. Every word the card types is printed in it, so the extract stands in place of the words.
+    const german = found.shown.get('de-2022-ol-at-b');
+    const pieces = (german?.sourceMaterial?.regions ?? []).filter(region => !Array.isArray(region));
+    expect(pieces.length).toBe(2);
+    expect(german?.sourceMaterial?.printedWords).toBe(true);
+  });
+
   test('a printed extract stands in place of the typed words only where it prints them all', () => {
     // The build checks word by word (build.py printed_words); the receipt holds those cards' words, so a change to
     // them means measuring again. A recording's parts and a card's choices are never hidden.
@@ -151,9 +171,14 @@ describe('Mark Bank: the picture cut files', () => {
 
   test.each(subjectsOnDisk)('%s: cuts are well formed and belong to real cards', subject => {
     const file = files.get(subject)!;
-    for (const [page, x0, y0, x1, y1] of file.cuts) {
+    for (const [page, x0, y0, x1, y1, holes] of file.cuts) {
       expect(Number.isInteger(page) && page >= 1).toBe(true);
       expect(x0 >= 0 && y0 >= 0 && x1 <= 1 && y1 <= 1 && x1 - x0 > 0.01 && y1 - y0 > 0.004).toBe(true);
+      // A part of the cut left blank lies inside it and leaves most of it drawn.
+      for (const [hx0, hy0, hx1, hy1] of holes ?? []) {
+        expect(hx0 >= x0 && hy0 >= y0 && hx1 <= x1 && hy1 <= y1 && hx1 > hx0 && hy1 > hy0).toBe(true);
+        expect((hx1 - hx0) * (hy1 - hy0)).toBeLessThan(0.25 * (x1 - x0) * (y1 - y0));
+      }
     }
     const seen = found.seen.get(subject) ?? new Set<string>();
     expect(Object.keys(file.cards).filter(id => !seen.has(id))).toEqual([]);
@@ -217,7 +242,8 @@ describe('Mark Bank: the picture cut files', () => {
 describe('Mark Bank: the cuts checked against the papers', () => {
   // scripts/markbank/pictures/verify.py reads every cut on the printed page itself (it needs the paper corpus, so it
   // runs where the papers are) and writes verify-receipt.json. The receipt names the files it read.
-  const receipt = readJson<{ files: Record<string, string>; neighbours: Record<string, string>; unreadable: Record<string, string> }>(join(TOOLS, 'verify-receipt.json'));
+  const receipt = readJson<{ files: Record<string, string>; neighbours: Record<string, string>; unreadable: Record<string, string>;
+    furniture: Record<string, string>; lead_ins: Record<string, string> }>(join(TOOLS, 'verify-receipt.json'));
   // Cuts the paper check flags that were looked at and are right, each with why.
   const reviewed = readJson<{ cards: Record<string, string> }>(join(TOOLS, 'verify-reviewed.json')).cards;
 
@@ -232,5 +258,16 @@ describe('Mark Bank: the cuts checked against the papers', () => {
     expect(Object.keys(reviewed).filter(id => !(id in receipt.neighbours))).toEqual([]);
     for (const why of Object.values(reviewed)) expect(why.length).toBeGreaterThan(20);
     expect(receipt.unreadable).toEqual({});
+  });
+
+  test('no cut draws a line printed for the candidate to turn over', () => {
+    // "This question continues on the next page." was a strip of its own on 65 cards until 5 December 2026.
+    expect(receipt.furniture).toEqual({});
+  });
+
+  test('an unlabelled lead-in goes with the part it opens, not with the part before', () => {
+    // "Another student carried out this experiment…" printed between part (v) and part (vi) (2021 Physics HL Q2): the
+    // labels alone give it to part (v). question_blocks.lead_in_above finds it; the check reads every cut for it.
+    expect(receipt.lead_ins).toEqual({});
   });
 });

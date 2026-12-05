@@ -7,12 +7,33 @@ import re
 from layout import page_layout
 
 FOOTER = re.compile(r'^(?:page\s+\d+\s+of\s+\d+|\d{1,2}|leathanach\s+\d+.*|\[?turn over\]?|over\s*→?|p\.?t\.?o\.?|blank page|leathanach bán)$', re.I)
+# "This question continues on the next page.": printed under the last part on a page, wherever that part ends. It
+# tells the candidate to turn over; on a card it is a stray line (found on 65 cuts, 5 December 2026, most of them a
+# strip holding nothing else).
+CONTINUES = re.compile(r'^\(?(?:this\s+question|question\s+\d{1,2}|the\s+question)\s+(?:is\s+)?continue[sd]?\s+'
+                       r'(?:on\s+(?:the\s+)?(?:next|following)\s+page|overleaf)\.?\)?$', re.I)
 
 
 def is_footer(line, layout):
     if line.get('furniture'):
         return True
-    return bool(FOOTER.match(line['text'].strip()) and (line['y0'] > layout['h'] * 0.9 or line['y1'] < layout['h'] * 0.06))
+    text = ' '.join(line['text'].split())
+    if CONTINUES.match(text):
+        return True
+    return bool(FOOTER.match(text) and (line['y0'] > layout['h'] * 0.9 or line['y1'] < layout['h'] * 0.06))
+
+
+def holes_of(r):
+    """The parts of a cut left blank, as page fractions [x0, y0, x1, y1]: print inside the cut's box that belongs to
+    another part ("3?", the end of part (a)'s line, printed under a diagram's Price label). r is [x0, y0, x1, y1] or
+    [x0, y0, x1, y1, holes]. A cut read off the paper by hand may have holes, and the build leaves a turn-over line
+    blank where it cannot end the cut above it (build.clear_turn_over)."""
+    return r[4] if len(r) > 4 else []
+
+
+def in_cut(r, fx, fy):
+    """A point (page fractions) is drawn on the card by the cut r: inside its box and in none of its holes."""
+    return r[0] <= fx <= r[2] and r[1] <= fy <= r[3] and not any(h[0] <= fx <= h[2] and h[1] <= fy <= h[3] for h in holes_of(r))
 
 
 def content_lines(layout):
