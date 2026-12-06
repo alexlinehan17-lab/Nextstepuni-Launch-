@@ -178,6 +178,16 @@ describe('Listening Studio (the survey\'s section 20)', () => {
     expect(ruleIn(read('components/ListeningStudio/listening-studio.css'), '.ls7-host:not(.mobile-editorial) > main.launchpad-approved'))
       .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
   });
+
+  test('the charcoal ground fills the room beside the sidebar in light, so no white strip shows either side', () => {
+    // Alex, 6 Dec 2026: "Listening studio looks good on Dark mode - but awful on light mode": the charcoal stopped
+    // at the column and the white page showed at its left and right.
+    const css = read('components/ListeningStudio/listening-studio.css');
+    const laptop = css.slice(css.indexOf('.ls7-host .lp-navigation-header { display: none; }'));
+    const ground = ruleIn(laptop, ':where(:root:not(.app-phone-design)) .ls7-host.launchpad-shell::before');
+    expect(ground).toMatch(/position:\s*absolute;\s*inset:\s*0;\s*z-index:\s*0;\s*background:\s*var\(--action\)/);
+    expect(ruleIn(laptop, ':where(:root:not(.app-phone-design)).dark .ls7-host.launchpad-shell::before')).toMatch(/background:\s*var\(--surface-canvas\)/);
+  });
 });
 
 describe('Settings (the survey\'s sections 27 and 35)', () => {

@@ -74,6 +74,14 @@
 @media (min-width: 1024px) {
   .ls7-host .lp-navigation-header { display: none; }
   .ls7-host.launchpad-shell { padding-top: 0; padding-bottom: 0; }
+  /* The studio's ground fills the whole room beside the sidebar, edge to edge and top to bottom (board
+     r5-listening-studio, laptop): the two panels sit in today's column, but the white page never shows as a
+     strip either side of the charcoal (Alex, 6 Dec 2026: "looks good on Dark mode - but awful on light mode").
+     In dark the ground is the page, as before. Its own layer under the column (main is z-index 10), so it goes
+     the moment the studio closes instead of fading out with the shell's colour. A laptop's only (the phone-design
+     scope, test/phoneDesignScope.guard.test.ts). */
+  :where(:root:not(.app-phone-design)) .ls7-host.launchpad-shell::before { content: ''; position: absolute; inset: 0; z-index: 0; background: var(--action); pointer-events: none; }
+  :where(:root:not(.app-phone-design)).dark .ls7-host.launchpad-shell::before { background: var(--surface-canvas); }
 }
 /* On a laptop, the laptop page (the survey's section 20): today's layout is kept (Alex, 26 Nov 2026), so with the
    sidebar open the studio is as today (today's 1140px, the whole room on a narrower window); with the sidebar closed
