@@ -150,6 +150,32 @@ export const useOptionalProgress = (): ProgressContextValue | null => useContext
 
 // ─── Provider ───────────────────────────────────────────────
 
+// One empty value each, so a field the doc lacks does not hand every reader a
+// new [] or {} on each render (build 18, 6 Dec 2026: re-renders made taps slow).
+// Nothing mutates these; keep it that way.
+const NO_SESSIONS: StudySessionRecord[] = [];
+const NO_DEBRIEFS: DebriefEntry[] = [];
+const NO_REFLECTIONS: StudyReflection[] = [];
+const NO_QUEST_REWARDS: Record<string, string> = {};
+
+type ShownJourney = { uid: string; state: JourneyState | null };
+
+/** What the screens show from the Journey Points state: the totals (points),
+ *  today's counts (the daily quests) and the streak view (Home, Paper Trail,
+ *  Milestones, the planner). Two states with the same key look the same, so the
+ *  server's copy of a state this tab already predicted needs no re-render. A
+ *  screen that starts reading another field of `journey` must add it here. */
+function journeyShownKey(state: JourneyState | null, today: string): string {
+  if (!state) return '';
+  return JSON.stringify([state.jt, state.js, state.days?.[today] ?? null, streakView(state, today)]);
+}
+
+function sameShownJourney(a: ShownJourney | null, b: ShownJourney): boolean {
+  if (!a || a.uid !== b.uid || !a.state || !b.state) return false;
+  const today = irishDay(Date.now());
+  return journeyShownKey(a.state, today) === journeyShownKey(b.state, today);
+}
+
 export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { user, isLoadingAuth, loadedData, loadedDataUid, loadedDataStatus } = useAuth();
 
@@ -175,18 +201,27 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   // ─── Journey Points: the server's ledger state, and this tab's predictions ───
   const earnsJourneyPoints = Boolean(user?.uid) && user?.uid !== DEMO_STUDENT_UID && !user?.isAdmin && !isSchoolStaff(user?.role);
-  const [journey, setJourney] = useState<{ uid: string; state: JourneyState | null } | null>(null);
-  const journeyRef = useRef<{ uid: string; state: JourneyState | null } | null>(null);
+  // journeyRef is the latest state (the server's, or this tab's prediction on
+  // top of it) and feeds the next prediction; `journey` is what the screens were
+  // last given. They differ only when the difference cannot be seen.
+  const [journey, setJourney] = useState<ShownJourney | null>(null);
+  const journeyRef = useRef<ShownJourney | null>(null);
+  const journeyShownRef = useRef<ShownJourney | null>(null);
+  const showJourney = useCallback((next: ShownJourney | null) => {
+    journeyRef.current = next;
+    if (next && sameShownJourney(journeyShownRef.current, next)) return;
+    journeyShownRef.current = next;
+    setJourney(next);
+  }, []);
   const journeyStartSentRef = useRef<string | null>(null);
   useEffect(() => {
-    journeyRef.current = null;
-    setJourney(null);
+    showJourney(null);
     if (!earnsJourneyPoints || !user?.uid) return;
     const uid = user.uid;
     return onSnapshot(doc(db, 'progress', uid, 'journey', 'state'), snapshot => {
       const next = { uid, state: snapshot.exists() ? (snapshot.data() as JourneyState) : null };
-      journeyRef.current = next;
-      setJourney(next);
+      // Usually the state this tab already predicted: then nothing re-renders.
+      showJourney(next);
       // The first time: carry over Paper Trail's own streak, which lived only on this device.
       if (!next.state && journeyStartSentRef.current !== uid) {
         journeyStartSentRef.current = uid;
@@ -203,7 +238,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }, error => {
       console.warn('[journey] streak state could not be read', error);
     });
-  }, [earnsJourneyPoints, user?.uid]);
+  }, [earnsJourneyPoints, user?.uid, showJourney]);
   // What has paid once (past questions, papers, listenings): read so the screen's prediction matches the server's.
   const journeyPaidRef = useRef<{ uid: string; buckets: Record<string, Record<string, PaidEntry>> } | null>(null);
   useEffect(() => {
@@ -268,14 +303,14 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }
     if (send) {
       if (outcome) {
-        journeyRef.current = { uid, state: outcome.state };
-        setJourney(journeyRef.current);
+        // A session start changes nothing on screen, so it re-renders nothing.
+        showJourney({ uid, state: outcome.state });
         if (bucket && outcome.paid && paidBuckets) paidBuckets[bucket] = { ...(paidBuckets[bucket] ?? {}), ...outcome.paid };
       }
       void writeJourneyEvent(uid, kind, ref, data);
     }
     return outcome;
-  }, [user?.uid, earnsJourneyPoints]);
+  }, [user?.uid, earnsJourneyPoints, showJourney]);
   const sendJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, true), [runJourneyEvent]);
   const previewJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, false), [runJourneyEvent]);
 
@@ -493,10 +528,10 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   // (loaded by the effect above). The legacy rawProgressDoc.studySessions
   // array is no longer written to and is ignored here.
   const studySessions = user?.uid === DEMO_STUDENT_UID
-    ? rawProgressDoc.studySessions ?? []
+    ? rawProgressDoc.studySessions ?? NO_SESSIONS
     : sessionsFromSubcollection;
-  const studyDebriefs: DebriefEntry[] = rawProgressDoc.studyDebriefs ?? [];
-  const studyReflections: StudyReflection[] = rawProgressDoc.reflections ?? [];
+  const studyDebriefs: DebriefEntry[] = rawProgressDoc.studyDebriefs ?? NO_DEBRIEFS;
+  const studyReflections: StudyReflection[] = rawProgressDoc.reflections ?? NO_REFLECTIONS;
   const topicMastery: TopicMasteryMap | undefined = rawProgressDoc.topicMastery ?? undefined;
   const topicMasteryV2 = useMemo(
     () => rawProgressDoc.topicMasteryV2?.schemaVersion === 2
@@ -508,9 +543,12 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     () => reconcileMockResults(rawProgressDoc),
     [rawProgressDoc],
   );
-  const questRewards: Record<string, string> = rawProgressDoc.questRewards ?? {};
+  const questRewards: Record<string, string> = rawProgressDoc.questRewards ?? NO_QUEST_REWARDS;
 
-  const value: ProgressContextValue = {
+  // One value object per real change. Built fresh on every render, it made each
+  // provider render (a points prediction, the server's reply) re-render every
+  // screen and the open tool. The setters from useState are stable.
+  const value: ProgressContextValue = useMemo(() => ({
     userProgress,
     setUserProgress,
     studentProfile,
@@ -547,7 +585,36 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     rawProgressDoc,
     updateDemoProgress,
     reloadProgress,
-  };
+  }), [
+    userProgress,
+    studentProfile,
+    northStar,
+    timetableCompletions,
+    pointsData,
+    streak,
+    journeyState,
+    journeyView,
+    sendJourneyEvent,
+    previewJourneyEvent,
+    unlockedAvatarSeeds,
+    unlockedThemes,
+    unlockedCardStyles,
+    dismissedGuides,
+    progressLoaded,
+    progressDataUid,
+    progressDataStatus,
+    studySessions,
+    addStudySession,
+    studyDebriefs,
+    studyReflections,
+    topicMastery,
+    topicMasteryV2,
+    unifiedMockResults,
+    questRewards,
+    rawProgressDoc,
+    updateDemoProgress,
+    reloadProgress,
+  ]);
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 };
