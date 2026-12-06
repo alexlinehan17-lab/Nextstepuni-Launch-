@@ -281,7 +281,10 @@ earning kind is a case in `applyJourneyEvent`, a name in the rules' kind list an
 `test/journeyRules.test.ts`. The context re-renders for the points state only when what the screens show changes
 (`journeyShownKey` in ProgressContext: the totals, today's counts, the streak view), so the server's echo of a
 prediction costs nothing (build 18, 6 Dec 2026); a screen that starts reading another field of `journey` adds it
-there. The provider's value is memoised; keep any new field in its dependency list. Older awards (modules, quests, weekly challenge, achievements) still use
+there. The provider's value is memoised; keep any new field in its dependency list. A refusal for rushing (an answer
+shown before its think time, too many too quickly, a clock or recording cut short) is built with `rushed()`, not
+`zero()`: it counts toward the week's `wk.rf`, which with `wk.jp` (and last week's `pw`) feeds the admin's "Points to
+check" page (`components/AdminPointsCheck.tsx`, 6 Dec 2026). Older awards (modules, quests, weekly challenge, achievements) still use
 `pointsData:{ totalEarned: increment(n) }`, spent via dot-path
 `'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`; they move to the ledger when old app
 builds have gone, and then the client loses the power to raise `totalEarned`. Points + streak are **derived read-only**

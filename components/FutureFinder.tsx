@@ -31,6 +31,7 @@ import {
   type AssessmentQuestion,
 } from './futureFinderAlgorithm';
 import { useAuth } from '../contexts/AuthContext';
+import { useOptionalProgress } from '../contexts/ProgressContext';
 import { runSubjectExplorerMatch, type ClusterMatchResult } from './subjectExplorerData';
 import { reportSaveError } from '../utils/logError';
 import { LoadingState, StatePanel } from './ui/SystemState';
@@ -124,6 +125,7 @@ function getMatchLabel(pct: number): string {
 // ─── Component ──────────────────────────────────────────────────────────────
 
 const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerPaths }) => {
+  const progress = useOptionalProgress();
   // ─── Curriculum flag (Phase 2 JC support) ──────────────────────────────
   // For JC users this tool is rebranded as "Subject Explorer" — same 10-q
   // intent quiz (Q1-Q7 only; Q8-Q10 about study duration / region are CAO-
@@ -223,6 +225,8 @@ const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerP
   // Finder). Both paths land in the same 'results' phase, but the render
   // branches on isJunior.
   const handleAssessmentComplete = useCallback(() => {
+    // Journey Points: finishing the questions is this tool's set-up (+15, once ever).
+    if (uid) progress?.sendJourneyEvent?.('setup', 'future-finder');
     if (isJunior) {
       const clusters = runSubjectExplorerMatch(answers);
       setClusterResults(clusters);
@@ -252,7 +256,7 @@ const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerP
       savedComparisons: [],
     };
     saveToFirestore(data);
-  }, [isJunior, answers, profile, autoPoints, saveToFirestore]);
+  }, [isJunior, answers, profile, autoPoints, saveToFirestore, uid, progress]);
 
   // Toggle a saved pick
   const toggleSavedPick = useCallback((code: string) => {

@@ -180,6 +180,8 @@ const ComebackEngineV2: React.FC<ComebackEngineProps> = ({
 
   const createPlan = () => {
     void savePlan(draftPlan);
+    // Journey Points: the first plan built is this tool's set-up (+15, once ever).
+    if (!isDemo) progress?.sendJourneyEvent?.('setup', 'comeback-engine');
     setStage('plan');
   };
 
