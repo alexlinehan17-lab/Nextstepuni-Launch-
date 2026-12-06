@@ -80,6 +80,9 @@ export interface TimetableBlockContext {
   blockId: string;
 }
 
+/** No blocks supplied: one shared empty list, so the today-blocks memo is not recomputed every render. */
+const NO_BLOCKS: TimetableBlockContext[] = [];
+
 interface StudySessionViewProps {
   user: SessionUser;
   studentProfile: StudentSubjectProfile | null;
@@ -121,7 +124,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   weeklyChallenge,
   timetableBlock: suppliedTimetableBlock,
   onTimetableBlockComplete,
-  todayBlocks = [],
+  todayBlocks = NO_BLOCKS,
   onStudyBlock,
   onSetUpProfile,
   onMinimise,

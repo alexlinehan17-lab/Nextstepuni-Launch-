@@ -258,11 +258,25 @@ export function commitReview(
   return next;
 }
 
+/** Each canonical card's legacy ids, in the table's order, built once: memoryFor is called for
+ *  every remembered card when the study plan is rebuilt, and scanning all the aliases per card
+ *  made that rebuild (on every grade) cost hundreds of thousands of comparisons. */
+let legacyIdsByCanonical: Map<string, string[]> | null = null;
+const legacyIdsFor = (cardId: string): readonly string[] => {
+  if (!legacyIdsByCanonical) {
+    legacyIdsByCanonical = new Map();
+    for (const [legacyId, canonicalId] of Object.entries(CARD_ID_ALIASES)) {
+      const list = legacyIdsByCanonical.get(canonicalId);
+      if (list) list.push(legacyId);
+      else legacyIdsByCanonical.set(canonicalId, [legacyId]);
+    }
+  }
+  return legacyIdsByCanonical.get(cardId) ?? [];
+};
+
 export function memoryFor(deck: DeckState, cardId: string): CardMemory {
   const candidates = [deck.cards[cardId]];
-  for (const [legacyId, canonicalId] of Object.entries(CARD_ID_ALIASES)) {
-    if (canonicalId === cardId) candidates.push(deck.cards[legacyId]);
-  }
+  for (const legacyId of legacyIdsFor(cardId)) candidates.push(deck.cards[legacyId]);
   return candidates
     .filter((memory): memory is CardMemory => Boolean(memory))
     .reduce<CardMemory | undefined>((latest, memory) => (
