@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { createContext, useContext, useReducer, useCallback, useEffect, useRef } from 'react';
+import React, { createContext, useContext, useReducer, useCallback, useEffect, useMemo, useRef } from 'react';
 import { type CategoryType } from '../components/KnowledgeTree';
 import { useAuth } from './AuthContext';
 import { isAuthActionRequest } from '../utils/authActionLink';
@@ -500,7 +500,9 @@ export const NavigationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     return () => { backStepsRef.current = backStepsRef.current.filter(step => step !== back); };
   }, []);
 
-  const value: NavigationContextValue = {
+  // Memoised: every callback above is stable, so the value changes only with the state and
+  // consumers are not re-rendered each time the provider renders.
+  const value: NavigationContextValue = useMemo(() => ({
     state,
     dispatch,
     navigateToTree,
@@ -527,7 +529,7 @@ export const NavigationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     goBack,
     canGoBack,
     registerBackStep,
-  };
+  }), [state, dispatch, navigateToTree, navigateToModules, navigateToCategory, navigateToModule, navigateToInnovationZone, navigateToDashboard, navigateToLearningPaths, navigateToJourney, navigateToDirection, navigateToStudySession, navigateToInsights, navigateToOnboarding, navigateToJCComingSoon, navigateToCutContent, navigateToAccreditation, navigateToYearPlans, navigateToYourSetup, navigateToWipTools, navigateToSettings, setDashboardSection, setActiveTool, goBack, canGoBack, registerBackStep]);
 
   return <NavigationContext.Provider value={value}>{children}</NavigationContext.Provider>;
 };

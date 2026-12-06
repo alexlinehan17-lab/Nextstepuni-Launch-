@@ -1,4 +1,4 @@
-import React, { useEffect, useId, useRef, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useId, useRef, useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
@@ -25,7 +25,9 @@ import StudySubjectPicker, { StudySubjectArtwork } from './StudySubjectPicker';
 import { SessionTodos } from './SessionTodos';
 import StudyTopicPicker from './StudyTopicPicker';
 import StudyFocusChoice from './StudyFocusChoice';
-import LogSessionSheet, { LogSessionLink } from './LogSessionSheet';
+import { LogSessionLink } from './LogSessionLink';
+// Loaded on the first tap of "Already studied? Log it" (it mounts only then), not with Study.
+const LogSessionSheet = lazy(() => import('./LogSessionSheet'));
 import StudyRule, { cardMarks } from './StudyRule';
 import { StudyTodoDot } from './StudyTodoDot';
 import { ClockFigures, formatTime } from './StudySessionTimer';
@@ -472,8 +474,8 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
           </PinnedFooter>
         )}
       </div>
-      {logMounted && <LogSessionSheet open={logging} onClose={() => setLogging(false)} from="study" onIsland={props.onIsland}
-        subjects={subjects.map((subject) => subject.subjectName)} />}
+      {logMounted && <Suspense fallback={null}><LogSessionSheet open={logging} onClose={() => setLogging(false)} from="study" onIsland={props.onIsland}
+        subjects={subjects.map((subject) => subject.subjectName)} /></Suspense>}
       {editing && (
         <SessionTodos
           steps={steps}

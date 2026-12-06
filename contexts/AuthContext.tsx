@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { auth } from '../firebase';
 import { onAuthStateChanged, signOut, type User as FirebaseUser } from 'firebase/auth';
 import { type SessionUser, yearGroupToCurriculumLevel, type CurriculumLevel, isSchoolStaff } from '../utils/authUtils';
@@ -385,7 +385,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser(prev => (prev ? { ...prev, ...patch } : prev));
   }, []);
 
-  const value: AuthContextValue = {
+  // Memoised, so an AuthProvider render that changes none of these does not re-render every
+  // consumer (the navigation and progress providers among them).
+  const value: AuthContextValue = useMemo(() => ({
     user,
     isLoadingAuth,
     authResolved,
@@ -399,7 +401,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     markOnboardingComplete,
     markOnboardingNeeded,
     patchUser,
-  };
+  }), [user, isLoadingAuth, authResolved, userResolved, loadedData, loadedDataUid, loadedDataStatus, handleLoginSuccess, handleLogout, markOnboardingComplete, markOnboardingNeeded, patchUser]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };

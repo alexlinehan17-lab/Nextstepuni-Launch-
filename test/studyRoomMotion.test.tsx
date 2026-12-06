@@ -128,16 +128,24 @@ describe('the study room bloom and breathing guide', () => {
 
   it('prepares the completion audio silently in the Start gesture', async () => {
     const volumes: number[] = [];
-    play.mockImplementation(function (this: HTMLAudioElement) { volumes.push(this.volume); return Promise.resolve(); });
+    const muted: boolean[] = [];
+    const tracks: HTMLAudioElement[] = [];
+    play.mockImplementation(function (this: HTMLAudioElement) { volumes.push(this.volume); muted.push(this.muted); tracks.push(this); return Promise.resolve(); });
     function Start() {
       const sound = useStudyTransitionSound();
-      return <button onClick={sound.prepare}>Start study</button>;
+      return <><button onClick={sound.prepare}>Start study</button><button onClick={() => sound.play('pause')}>Pause</button></>;
     }
     render(<Start />);
     await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Start study' })); });
     expect(volumes).toEqual([0, 0]);
+    // iOS ignores volume, so the warm-up is muted too; it is unmuted once it settles.
+    expect(muted).toEqual([true, true]);
+    expect(tracks.map(track => track.muted)).toEqual([false, false]);
     fireEvent.click(screen.getByRole('button', { name: 'Start study' }));
     expect(volumes).toHaveLength(2);
+    fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
+    expect(muted.at(-1)).toBe(false);
+    expect(volumes.at(-1)).toBeGreaterThan(0);
   });
 
   it.each([false, true])('animates the optional invitation once, respecting reduced motion: %s', async reduced => {
