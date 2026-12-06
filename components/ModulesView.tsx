@@ -51,7 +51,10 @@ interface ModulesViewProps {
 /* ── Motion: the board's timings (site/src/js/c-modules.js), real speed ─────── */
 const EASE = 'cubic-bezier(.23,1,.32,1)';       // --ease-out: arriving, pressing
 const EASE_SHEET = 'cubic-bezier(.32,.72,0,1)'; // --ease-sheet: the door opening, front-loaded
-const T = { stagger: 30, arrive: 180, markGap: 24, mark: 160, open: 360, veil: 80, inGap: 30, inDur: 220, inDelay: 60,
+/* The door opens in 200ms, not the board's 360ms: the world's screen only arrives when the
+   move finishes, and on --ease-sheet the last 160ms moved the door 3%, so a tap waited for
+   nothing. The rest of the opening (veil, the page's lines rising) keeps its proportion. */
+const T = { stagger: 30, arrive: 180, markGap: 24, mark: 160, open: 200, veil: 45, inGap: 17, inDur: 125, inDelay: 35,
   back: 300, out: 120, backFadeAt: 90, backFade: 150, fade: 200, fadeOut: 160 };
 const reducedMotion = () => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 const canAnimate = (el: Element | null | undefined): el is HTMLElement => !!el && typeof (el as HTMLElement).animate === 'function';

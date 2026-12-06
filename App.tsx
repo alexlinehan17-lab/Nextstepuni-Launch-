@@ -124,6 +124,15 @@ if (_LoginPageRemoved) { /* never reached */ }
 // (LoginPage code removed — now in components/LoginPage.tsx)
 // The next component below is the inline UserProfile.
 
+/** A handler whose identity never changes but which always runs this render's version, so
+ *  passing it to the memoised AppRouter does not re-render the screen on every App render.
+ *  For event handlers only (the same render-time ref as `openStudyFromNotification`). */
+function useStableHandler<A extends unknown[], R>(handler: (...args: A) => R): (...args: A) => R {
+  const latest = useRef(handler);
+  latest.current = handler;
+  return useCallback((...args: A) => latest.current(...args), []);
+}
+
 const App: React.FC = () => {
   const { showToast } = useToast();
   const nav = useNavigation();
@@ -192,7 +201,7 @@ const App: React.FC = () => {
   const { recommendation } = useTodaysFocus(userProgress, ALL_COURSES);
 
   // Gamification
-  const gamification = useGamification({
+  const gamificationHook = useGamification({
     uid: user?.uid,
     userProgress,
     pointsData,
@@ -200,6 +209,11 @@ const App: React.FC = () => {
     northStar,
     curriculumLevel: user?.curriculumLevel,
   });
+  // The hook returns a new object each render; its parts are stable, so hold one object per change.
+  const gamification = useMemo(() => gamificationHook, [
+    gamificationHook.state, gamificationHook.isLoaded, gamificationHook.checkAndUnlockAchievements,
+    gamificationHook.updateWeeklyGoalProgress, gamificationHook.recordPersonalBest, gamificationHook.reload,
+  ]);
   const [toastQueue, setToastQueue] = useState<AchievementDefinition[]>([]);
   const [currentToast, setCurrentToast] = useState<AchievementDefinition | null>(null);
   const [rankUpModal, setRankUpModal] = useState<AthleteRank | null>(null);
@@ -277,8 +291,14 @@ const App: React.FC = () => {
     [studentProfile, user?.curriculumLevel],
   );
 
-  const strategyMastery = useStrategyMastery(user?.uid, userProgress, studentCourses);
-  const weeklyChallenge = useWeeklyChallenge(user?.uid);
+  const strategyMasteryHook = useStrategyMastery(user?.uid, userProgress, studentCourses);
+  const strategyMastery = useMemo(() => strategyMasteryHook,
+    [strategyMasteryHook.masteryMap, strategyMasteryHook.isLoaded, strategyMasteryHook.recompute]);
+  const weeklyChallengeHook = useWeeklyChallenge(user?.uid);
+  const weeklyChallenge = useMemo(() => weeklyChallengeHook, [
+    weeklyChallengeHook.challenge, weeklyChallengeHook.current, weeklyChallengeHook.isCompleted, weeklyChallengeHook.isClaimed,
+    weeklyChallengeHook.isLoaded, weeklyChallengeHook.claimReward, weeklyChallengeHook.reload,
+  ]);
   const { recommendation: smartRec } = useRecommendation(user?.uid, userProgress, studentCourses, streak, studentProfile, timetableCompletions);
   const { questState, claimReward: claimQuestReward, reload: reloadQuest } = useQuests(user?.uid, userProgress, studentCourses, streak, studentProfile, timetableCompletions);
 
@@ -891,6 +911,35 @@ const App: React.FC = () => {
   const userProgressReady = user !== null
     && isProgressReadyForUser(user.uid, progressLoaded, progressDataUid);
 
+  // AppRouter is memoised: every value below keeps its identity until it really changes, so a
+  // sheet or guide opening here does not re-render the whole screen underneath.
+  const stableProgressUpdate = useStableHandler(handleProgressUpdate);
+  const stableOnboardingComplete = useStableHandler(handleOnboardingComplete);
+  const stableOnboardingSkip = useStableHandler(handleOnboardingSkip);
+  const stableExamDateSave = useStableHandler(handleExamDateSave);
+  const openSiteGuide = useCallback(() => setSiteGuideOpen(true), []);
+  const openFeedback = useCallback(() => setFeedbackOpen(true), []);
+  const openMobileProfile = useCallback(() => setMobileProfileOpen(true), []);
+  const { goBack, navigateToOnboarding } = nav;
+  const settingsPage = useMemo(() => user ? (
+      <SettingsModal
+        isOpen
+        onClose={goBack}
+        settings={settings}
+        updateSetting={updateSetting}
+        userName={user.name}
+        userSchool={user.school}
+        userYearGroup={user.yearGroup ?? studentProfile?.yearGroup}
+        hasStudyProfile={studentProfile !== null}
+        hasNorthStar={northStar !== null}
+        onStartProfileSetup={() => navigateToOnboarding()}
+        onChangeSubjects={studentProfile ? () => setChangeSubjectsOpen(true) : undefined}
+        onResetNorthStar={() => setNorthStarEditOpen(true)}
+        onAdvanceYear={() => setYearTransitionOpen(true)}
+        onLogout={handleLogout}
+      />
+    ) : null, [user, goBack, navigateToOnboarding, settings, updateSetting, studentProfile, northStar, handleLogout]);
+
   const routerProps = {
     studentProfile, userProgress, northStar, timetableCompletions,
     studySessions, studyDebriefs, studyReflections, topicMasteryV2, unifiedMockResults,
@@ -903,37 +952,24 @@ const App: React.FC = () => {
     dismissedGuides, handleDismissGuide,
     timetableBlockContext, setTimetableBlockContext, handleStudyFromTimetable,
     journeyResult, setJourneyResult: handleJourneyComplete,
-    handleOnboardingComplete, handleOnboardingSkip,
+    handleOnboardingComplete: stableOnboardingComplete, handleOnboardingSkip: stableOnboardingSkip,
     transitionToSeniorMode, transitionTargetYear: (transitionToSeniorMode ? (user?.yearGroup === 'TY' ? 'TY' : '5th') : undefined) as 'TY' | '5th' | undefined,
-    handleProgressUpdate,
+    handleProgressUpdate: stableProgressUpdate,
     setSettingsOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
-    handleExamDateSave,
+    handleExamDateSave: stableExamDateSave,
     setUnlockedAvatarSeeds,
     unlockedThemes, setUnlockedThemes,
     setUnlockedCardStyles,
-    onOpenSiteGuide: () => setSiteGuideOpen(true),
-    onOpenFeedback: () => setFeedbackOpen(true),
-    onOpenMobileProfile: () => setMobileProfileOpen(true),
+    onOpenSiteGuide: openSiteGuide,
+    onOpenFeedback: openFeedback,
+    onOpenMobileProfile: openMobileProfile,
     hasUnreadNotifications: unreadNotificationCount > 0,
-    settingsPage: user ? (
-      <SettingsModal
-        isOpen
-        onClose={nav.goBack}
-        settings={settings}
-        updateSetting={updateSetting}
-        userName={user.name}
-        userSchool={user.school}
-        userYearGroup={user.yearGroup ?? studentProfile?.yearGroup}
-        hasStudyProfile={studentProfile !== null}
-        hasNorthStar={northStar !== null}
-        onStartProfileSetup={() => nav.navigateToOnboarding()}
-        onChangeSubjects={studentProfile ? () => setChangeSubjectsOpen(true) : undefined}
-        onResetNorthStar={() => setNorthStarEditOpen(true)}
-        onAdvanceYear={() => setYearTransitionOpen(true)}
-        onLogout={handleLogout}
-      />
-    ) : null,
+    settingsPage,
   };
+  const settingsValue = useMemo(
+    () => ({ settings, updateSetting, unlockedThemes, unlockedCardStyles }),
+    [settings, updateSetting, unlockedThemes, unlockedCardStyles],
+  );
 
   // One study session for the whole app, so the timer keeps counting while a
   // student uses Mark Bank, Paper Trail or the Topic Atlas (mini timer).
@@ -943,7 +979,7 @@ const App: React.FC = () => {
   // the sidebar, the guide, the palette, the sheets and celebrations) stays unmounted: the step is the
   // whole screen and ends by logging out (area 9).
   return (
-    <SettingsContext.Provider value={{ settings, updateSetting, unlockedThemes, unlockedCardStyles }}>
+    <SettingsContext.Provider value={settingsValue}>
     <StudySessionProvider uid={studyUid} userProgress={userProgress} allCourses={studentCourses} roomOpen={viewState === 'study-session'} identityReady={authResolved}>
     <OfflineBanner />
     <div className="min-h-screen bg-white dark:bg-surface-canvas">

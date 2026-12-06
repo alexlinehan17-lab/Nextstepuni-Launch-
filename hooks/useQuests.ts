@@ -93,7 +93,8 @@ export function useQuests(
   useEffect(() => () => { isMountedRef.current = false; }, []);
 
   const [localClaimedIds, setLocalClaimedIds] = useState<Record<string, string>>({});
-  const questRewards = { ...firestoreRewards, ...localClaimedIds };
+  // Memoised: a new object here every render made questState (and claimReward) new every render.
+  const questRewards = useMemo(() => ({ ...firestoreRewards, ...localClaimedIds }), [firestoreRewards, localClaimedIds]);
   const isLoaded = progressLoaded;
 
   const reload = useCallback(() => {

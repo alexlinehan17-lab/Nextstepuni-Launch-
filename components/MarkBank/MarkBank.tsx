@@ -85,6 +85,10 @@ export interface MarkBankProps {
 
 const isListeningSubject = (subjectId: string) => (LISTENING_SUBJECT_IDS as readonly string[]).includes(subjectId);
 
+/** This device's copy of a deck has been synced or graded before. The first open writes the
+ *  merged deck back with the remote's `updatedAt` (ensureDeck stamps it), and a grade adds a card. */
+const heldOnDevice = (held: DeckState) => held.updatedAt > 0 || Object.keys(held.cards).length > 0;
+
 /* ------------------------------------------------------------------ bits ---- */
 
 /**
@@ -234,7 +238,12 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const [libraryPlace, setLibraryPlace] = useState<{ deckId: string; pages: LibraryPage[] }>({ deckId, pages: [{ at: 'home' }] });
   const libraryPages = libraryPlace.deckId === deckId ? libraryPlace.pages : undefined;
   const setLibraryPages = useCallback((pages: LibraryPage[]) => setLibraryPlace({ deckId, pages }), [deckId]);
-  const [loaded, setLoaded] = useState(false);
+  // Ready to schedule as soon as this device holds a copy of the deck (every open writes the
+  // merged deck back, every grade writes here first), so Practise works at once instead of
+  // waiting on the network on every open; the remote copy is merged in when it arrives. A
+  // device that has never opened this deck still waits, so its first queue is not built
+  // from nothing.
+  const [deckReady, setDeckReady] = useState(() => heldOnDevice(deck));
   const [online, setOnline] = useState(() => typeof navigator === 'undefined' ? true : navigator.onLine);
 
   useEffect(() => {
@@ -252,8 +261,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   // snapshot, which is what makes other tools lose state saved this session.
   useEffect(() => {
     let cancelled = false;
-    setLoaded(false);
-    setDeck(readLocal(uid, deckId));
+    const local = readLocal(uid, deckId);
+    setDeck(local);
+    setDeckReady(heldOnDevice(local));
     // The deck document must exist before any per-card updateDoc: updateDoc
     // fails on a missing document, and those writes are fired and never awaited,
     // so without this every single review was silently lost.
@@ -265,7 +275,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       const merged = mergeDecks(readLocal(uid, deckId), remote);
       writeLocal(uid, deckId, merged);
       setDeck(merged);
-      setLoaded(true);
+      setDeckReady(true);
     });
     return () => { cancelled = true; };
   }, [uid, deckId]);
@@ -330,15 +340,15 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     const queue = preparedQueue
       ?? resolveSessionQueue(pool, memories, now(), deck.examTs);
     if (!queue.length) return;
-    // Give the selected row and board time to hand off visually before the
-    // fixed question workspace takes over. This is deliberately brief: it is
-    // navigation continuity, not a loading interstitial.
+    // A few frames for the pressed row to show before the fixed question
+    // workspace takes over: navigation continuity, not a loading interstitial
+    // (it was 180ms, which read as a slow tap).
     setLaunchingTopicId(topicId ?? '__all__');
     launchTimerRef.current = window.setTimeout(() => {
       setScreen({ name: 'session', cards: queue, topicId });
       setLaunchingTopicId(null);
       launchTimerRef.current = null;
-    }, 180);
+    }, 60);
   };
 
   // Journey Points (4 Dec 2026): each card tried pays by its size, whatever the
@@ -555,7 +565,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     pages={libraryPages} onPagesChange={setLibraryPages} mySubjectIds={mySubjectIds}
     chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject}
     onStartingPoint={() => setScreen({ name: 'starting-point' })}
-    onStart={startSession} busy={launchingTopicId!==null} ready={loaded&&!cardsLoading&&!cardsError} savedIds={savedIds}
+    onStart={startSession} busy={launchingTopicId!==null} ready={deckReady&&!cardsLoading&&!cardsError} savedIds={savedIds}
     loading={cardsLoading} error={cardsError} onRetry={()=>setCardsAttempt(value=>value+1)} online={online}/>;
 };
 export default MarkBank;

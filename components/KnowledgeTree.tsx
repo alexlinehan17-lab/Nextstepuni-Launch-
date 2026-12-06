@@ -10,6 +10,7 @@ import type { StudySessionRecord } from '../studySessionData';
 import HomeNextStep from './HomeNextStep';
 import { KnowledgeTree as DesktopKnowledgeTree } from './KnowledgeTree.desktop';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
+import { prefetchMainViews } from '../utils/prefetchViews';
 import { type GamificationState } from '../gamificationConfig';
 import { type CourseData } from './Library';
 import { type UserSettings } from '../types';
@@ -192,5 +193,7 @@ const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ questState, onClaim
 /** Both layouts share the approved Home content and retain their account shell. */
 export const KnowledgeTree: React.FC<KnowledgeTreeProps> = props => {
   const mobile = useMobileAppDesign();
+  // Home has drawn: when the device is idle, load the code of the places opened next from here.
+  useEffect(() => prefetchMainViews(), []);
   return mobile ? <MobileKnowledgeTree {...props} /> : <DesktopKnowledgeTree {...props} />;
 };
