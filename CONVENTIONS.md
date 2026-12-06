@@ -278,7 +278,10 @@ computed numbers. **New Journey Points awards go through the ledger (4 Dec 2026)
 points figure), the `onJourneyEvent` function applies `functions/src/journeyRules.ts` (think times, pay-once, daily
 ceilings, the one streak) and adds the points, and the same pure rules predict the outcome for the screen. A new
 earning kind is a case in `applyJourneyEvent`, a name in the rules' kind list and in `firestore.rules`, and a test in
-`test/journeyRules.test.ts`. Older awards (modules, quests, weekly challenge, achievements) still use
+`test/journeyRules.test.ts`. The context re-renders for the points state only when what the screens show changes
+(`journeyShownKey` in ProgressContext: the totals, today's counts, the streak view), so the server's echo of a
+prediction costs nothing (build 18, 6 Dec 2026); a screen that starts reading another field of `journey` adds it
+there. The provider's value is memoised; keep any new field in its dependency list. Older awards (modules, quests, weekly challenge, achievements) still use
 `pointsData:{ totalEarned: increment(n) }`, spent via dot-path
 `'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`; they move to the ledger when old app
 builds have gone, and then the client loses the power to raise `totalEarned`. Points + streak are **derived read-only**
