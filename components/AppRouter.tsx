@@ -6,7 +6,7 @@ import { askToRecordExam } from '../utils/recordExamAsk';
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { Suspense, lazy, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { Suspense, lazy, memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Eye, EyeOff, Check } from 'lucide-react';
 import { useNavigation } from '../contexts/NavigationContext';
 import { useAuth } from '../contexts/AuthContext';
@@ -1031,4 +1031,6 @@ const FallbackRedirect: React.FC<{ onRedirect: () => void }> = ({ onRedirect }) 
   return null;
 };
 
-export default AppRouter;
+// Memoised: App keeps every prop's identity until it changes (App.tsx, routerProps), so opening a
+// sheet or guide in App does not re-render the screen. The contexts it reads still re-render it.
+export default memo(AppRouter);
