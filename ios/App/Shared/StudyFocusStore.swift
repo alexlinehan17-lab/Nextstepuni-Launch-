@@ -46,7 +46,7 @@ enum StudyFocusStore {
     /// wrong: the app gives up off the main thread, and the extension gives up
     /// and leaves the state for the app to reconcile.
     private static let appWait: TimeInterval = 3
-    private static let extensionWait: TimeInterval = 1
+    private static let extensionWait: TimeInterval = 5
     private static let retryPause: useconds_t = 20_000
 
     // MARK: The file and its lock
@@ -109,6 +109,30 @@ enum StudyFocusStore {
         center.stopMonitoring([DeviceActivityName(lease.activity)])
     }
 
+    /// Lifts everything this app may have put in place. Needs no lock: the
+    /// extension only ever lifts, and the app's own requests run one at a time.
+    private static func liftAll() {
+        settings.clearAllSettings()
+        stopOwnedMonitoring()
+    }
+
+    /// Runs a request that wants nothing shielded; if it fails (for example the
+    /// lock stays busy), everything is lifted anyway before the error is passed on.
+    private static func liftingOnFailure<T>(_ wantsNothing: Bool, _ body: () throws -> T) throws -> T {
+        do { return try body() } catch {
+            if wantsNothing { liftAll() }
+            throw error
+        }
+    }
+
+    /// The shield and its monitoring are really in place, not only on record:
+    /// a lifted shield whose lease removal failed, or one the system dropped,
+    /// must be re-applied rather than reported as active.
+    private static func inPlace(_ lease: StudyFocusLease) -> Bool {
+        (settings.shield.applications != nil || settings.shield.webDomains != nil)
+            && center.activities.contains(DeviceActivityName(lease.activity))
+    }
+
     private static func shield(_ selection: FamilyActivitySelection) {
         settings.shield.applications = selection.applicationTokens.isEmpty ? nil : selection.applicationTokens
         settings.shield.webDomains = selection.webDomainTokens.isEmpty ? nil : selection.webDomainTokens
@@ -144,8 +168,7 @@ enum StudyFocusStore {
     /// lease, so everything is lifted before it is replaced with an empty one.
     static func current() throws -> StudyFocusModel {
         if let model = try locked(waitingUpTo: appWait, load) { return model }
-        settings.clearAllSettings()
-        stopOwnedMonitoring()
+        liftAll()
         return try locked(waitingUpTo: appWait) { directory in
             if let model = load(directory) { return model }
             let fresh = StudyFocusModel()
@@ -187,7 +210,9 @@ enum StudyFocusStore {
     /// Starts, keeps, moves or lifts the session's shield. Returns the status
     /// and the deadline still standing.
     static func sync(owner: String?, deadline: Date?, authorized: Bool) throws -> (status: [String: Any], deadline: Date?) {
-        let stored = try current()
+        // Sign-out, pause, end: nothing may stay shielded even if the file is busy.
+        let wantsNothing = owner == nil || StudyFocusPolicy.validDeadline(deadline, now: Date()) == nil
+        let stored = try liftingOnFailure(wantsNothing) { try current() }
         func settle(_ model: inout StudyFocusModel) {
             if model.owner != owner {
                 model = StudyFocusModel()
@@ -204,12 +229,12 @@ enum StudyFocusStore {
             ? StudyFocusPolicy.validDeadline(deadline, now: Date()) : nil
         guard let end else {
             // No session to block. With nothing on record this asks nothing of Screen Time.
-            let model = try apply({ settle(&$0); $0.lease = nil }, to: stored)
+            let model = try liftingOnFailure(true) { try apply({ settle(&$0); $0.lease = nil }, to: stored) }
             return (status(model, authorized: authorized), nil)
         }
         // This session is already shielded and monitored (pause, resume and a
         // return to the app each send a new deadline; a repeat sends the same).
-        if let lease = stored.lease, abs(lease.deadline.timeIntervalSince(end)) < 0.001 {
+        if let lease = stored.lease, abs(lease.deadline.timeIntervalSince(end)) < 0.001, inPlace(lease) {
             return (status(stored, authorized: authorized), lease.deadline)
         }
         // A new or moved session. Lift the old one first.
@@ -239,11 +264,21 @@ enum StudyFocusStore {
             settings.clearAllSettings()
             return (status(latest, authorized: authorized), latest.lease?.deadline)
         }
+        // The deadline passed before the lease was on record: the extension's
+        // callback then found no lease to release and will not come again.
+        if Date() >= end {
+            lift(lease)
+            var lapsed = model
+            lapsed.lease = nil
+            let recorded = (try? update { if $0.lease == lease { $0.lease = nil } }) != nil
+            // If the lease could not be removed, the expiry timer retries at once.
+            return (status(lapsed, authorized: authorized), recorded ? nil : end)
+        }
         return (status(model, authorized: authorized), end)
     }
 
     static func setEnabled(owner: String?, enabled: Bool, authorized: Bool) throws -> (status: [String: Any], deadline: Date?) {
-        let stored = try current()
+        let stored = try liftingOnFailure(!enabled) { try current() }
         // A late request from another signed-in scope must not disturb the
         // current student's lease.
         guard let owner, owner == stored.owner else { throw Failure.wrongOwner }
@@ -252,10 +287,12 @@ enum StudyFocusStore {
             _ = try? apply({ $0.enabled = false; $0.lease = nil }, to: stored)
             throw authorized ? Failure.noSelection : Failure.unauthorized
         }
-        let model = try apply({ model in
-            if !enabled { model.lease = nil }
-            model.enabled = enabled
-        }, to: stored)
+        let model = try liftingOnFailure(!enabled) {
+            try apply({ model in
+                if !enabled { model.lease = nil }
+                model.enabled = enabled
+            }, to: stored)
+        }
         return (status(model, authorized: authorized), model.lease?.deadline)
     }
 

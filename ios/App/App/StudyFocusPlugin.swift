@@ -28,6 +28,7 @@ public class StudyFocusPlugin: CAPPlugin, CAPBridgedPlugin {
     /// services and on the monitor extension, and the web view must keep
     /// answering taps meanwhile. Only the picker is shown from the main thread.
     private let work = DispatchQueue(label: "com.nextstepuni.app.studyfocus", qos: .userInitiated)
+    private var reconcileRetries = 0 // work queue only
     private static let unavailable: [String: Any] = ["available": false, "authorized": false, "enabled": false, "active": false, "selectionCount": 0]
 
     @available(iOS 16.0, *)
@@ -47,11 +48,17 @@ public class StudyFocusPlugin: CAPPlugin, CAPBridgedPlugin {
         guard #available(iOS 16.0, *) else { return }
         let authorized = Self.authorized
         work.async { [weak self] in
-            guard StudyFocusStore.available else { return }
+            guard let self, StudyFocusStore.available else { return }
             do {
                 let deadline = try StudyFocusStore.reconcile(authorized: authorized, atLaunch: atLaunch)
-                self?.armExpiry(until: deadline)
-            } catch {}
+                self.reconcileRetries = 0
+                self.armExpiry(until: deadline)
+            } catch {
+                // The file stayed busy or a write failed: try again shortly, a few times.
+                guard self.reconcileRetries < 10 else { return }
+                self.reconcileRetries += 1
+                self.armExpiry(until: Date().addingTimeInterval(1))
+            }
         }
     }
 
