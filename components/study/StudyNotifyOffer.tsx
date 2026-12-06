@@ -8,9 +8,9 @@
  * Settings changes it later.
  */
 
-import React, { useEffect, useState } from 'react';
+import React, { memo, useEffect, useState } from 'react';
 import { Bell, Check } from 'lucide-react';
-import { useSharedStudySession } from '../../contexts/StudySessionContext';
+import { useSteadyStudySession } from '../../contexts/StudySessionContext';
 import { useStudyNotifications } from '../../hooks/useStudyNotifications';
 import { Button, TextButton } from '../ui/Button';
 
@@ -18,8 +18,9 @@ const CONFIRMATION_MS = 6000;
 
 const clockTime = (at: number) => new Date(at).toLocaleTimeString('en-IE', { hour: 'numeric', minute: '2-digit' });
 
-export default function StudyNotifyOffer() {
-  const session = useSharedStudySession();
+/** Memoised, on the steady session: nothing here shows the running time, so the room's clock does not re-render it. */
+export default memo(function StudyNotifyOffer() {
+  const session = useSteadyStudySession();
   const notify = useStudyNotifications();
   const [answer, setAnswer] = useState<'asking' | 'on' | 'blocked' | 'done'>('asking');
   const [busy, setBusy] = useState(false);
@@ -75,4 +76,4 @@ export default function StudyNotifyOffer() {
       </div>
     </div>
   );
-}
+});

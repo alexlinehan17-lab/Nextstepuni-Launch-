@@ -12,10 +12,9 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { BookOpen, Target, RotateCcw, type LucideIcon } from 'lucide-react';
 import StudySessionSetup from './StudySessionSetup';
 import type { PlanStep } from '../approved-ui-runtime';
-import StudySessionRoom from './StudySessionRoom';
+import StudyLiveRoom from './StudyLiveRoom';
 import StudySessionFinish from './StudySessionFinish';
 import { useStudyTimerAppearance } from '../../hooks/useStudyTimerAppearance';
-import { getSubjectFill } from '../../utils/subjectColors';
 import PointsExplainer from '../PointsExplainer';
 import { doc, updateDoc, arrayUnion, getDoc, setDoc } from 'firebase/firestore';
 import { db } from '../../firebase';
@@ -27,7 +26,7 @@ import { type CourseData } from '../Library';
 import { STRATEGY_REGISTRY } from '../../studySessionData';
 import { type StreakData } from '../../hooks/useStreak';
 import { MIN_STUDY_SESSION_MINUTES } from '../../hooks/useStudySession';
-import { useSharedStudySession } from '../../contexts/StudySessionContext';
+import { useSteadyStudySession } from '../../contexts/StudySessionContext';
 import StudyTimeUp, { sessionTodosFor } from './StudyTimeUp';
 import { useStudyTransitionSound } from '../../hooks/useStudyTransitionSound';
 import StudySessionCompletion from './StudySessionCompletion';
@@ -46,9 +45,6 @@ import { logError } from '../../utils/logError';
 import { useProgress } from '../../contexts/ProgressContext';
 import { useSettingsContext } from '../../contexts/SettingsContext';
 import { DEMO_STUDENT_UID } from '../../data/devStudent';
-import { Sheet } from '../ui/Sheet';
-import { Button, TextButton } from '../ui/Button';
-import { formatStudyTime } from '../../utils/studyTime';
 
 const CONFIDENCE_SCORE: Record<StudyConfidenceLabel, number> = {
   lost: 1,
@@ -132,7 +128,8 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
 }) => {
   // One running session for the whole app (contexts/StudySessionContext); the
   // default export renders this only once that session exists.
-  const session = useSharedStudySession()!;
+  // Steady: held while only the clock moves, so the clock does not re-render this view every second.
+  const session = useSteadyStudySession()!;
   const [openEndedChoice, setOpenEndedChoice] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const [savedSummary, setSavedSummary] = useState<{
@@ -553,65 +550,18 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
         onFinish={() => setFinishing(true)} /> : null;
 
   // ── ACTIVE / PAUSED PHASE ──
+  // The room reads the live session itself (it shows the time); this view reads the steady one.
   if (session.phase === 'active' || session.phase === 'paused' || timeUp) {
-    const subjectHex = getSubjectFill(session.subject);
-    const typeConfig = SESSION_TYPE_CONFIG[session.sessionType];
-
-    const handleEndEarly = () => {
-      if (!session.canRecordSession) return;
-      session.endSession();
-      setConfirmQuit(false);
-    };
-
-    const handleDiscard = () => {
-      session.cancelSession();
-      setConfirmQuit(false);
-    };
-
     return (
-      <div className={`ss-timer-view${timeUp ? ' ss-timer-complete' : ''}`}>
-        <StudySessionRoom
-          completion={timeUp}
-          sound={transitionSound}
-          appearance={timerAppearance}
-          subject={session.subject}
-          subjectColor={subjectHex}
-          type={typeConfig.label}
-          totalSeconds={session.totalDuration}
-          elapsedSeconds={session.elapsedSeconds}
-          plannedSeconds={session.plannedSeconds}
-          extendedMinutes={session.extendedMinutes}
-          openEnded={session.openEnded}
-          canFinish={session.canRecordSession}
-          onFinish={() => { if (session.canRecordSession) session.endSession(); }}
-          onMinimise={onMinimise}
-          paused={session.phase === 'paused'}
-          onLeave={() => setConfirmQuit(true)}
-          onPause={session.pauseSession}
-          onResume={session.resumeSession}
-          prompt={session.currentPrompt}
-          onCompletePrompt={session.completePrompt}
-          onSkipPrompt={session.dismissPrompt}
-        />
-
-        {/* Finish for now (c-study-pause, agreed 24 Nov 2026): what happens to
-            the time, then three named choices; Discard is red words, clear of
-            the bottom edge. The same three actions as before. */}
-        <Sheet open={confirmQuit} onClose={() => setConfirmQuit(false)} plain title="Finish for now?" className="ss-exit-sheet"
-          footer={<>
-            {session.canRecordSession
-              ? <Button kind="main" size="lg" block arrow="forward" onClick={handleEndEarly}>{`End and keep ${Math.floor(session.elapsedSeconds / 60)} min`}</Button>
-              : <Button size="lg" block unavailable={`Your time is kept from ${MIN_STUDY_SESSION_MINUTES} minutes.`} onClick={handleEndEarly}>{`End early after ${MIN_STUDY_SESSION_MINUTES} min`}</Button>}
-            <Button size="lg" block onClick={() => setConfirmQuit(false)}>Keep studying</Button>
-            <TextButton tone="danger" className="ss-exit-discard" onClick={handleDiscard}>Discard without saving</TextButton>
-          </>}>
-          <p className="t-sub">
-            {session.canRecordSession
-              ? <>Ending keeps your <strong>{formatStudyTime(session.elapsedSeconds)}</strong> of {session.subject} on your record and takes you to a short debrief. Discarding throws that time away.</>
-              : `Study for at least ${MIN_STUDY_SESSION_MINUTES} minutes to record this session. You can keep studying or discard this start.`}
-          </p>
-        </Sheet>
-      </div>
+      <StudyLiveRoom
+        type={SESSION_TYPE_CONFIG[session.sessionType].label}
+        timeUp={timeUp}
+        sound={transitionSound}
+        appearance={timerAppearance}
+        onMinimise={onMinimise}
+        confirmQuit={confirmQuit}
+        setConfirmQuit={setConfirmQuit}
+      />
     );
   }
 

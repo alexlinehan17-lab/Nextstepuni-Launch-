@@ -1,4 +1,4 @@
-import React, { useId } from 'react';
+import React, { memo, useId } from 'react';
 import { Button, TextButton } from '../ui/Button';
 import { Switch } from '../ui/Choice';
 import { useStudyFocus } from '../../hooks/useStudyFocus';
@@ -34,7 +34,7 @@ export default function StudyFocusChoice() {
 
 /** In the running room: the same notice the room uses for "tell me when time is up" (.ss-notify), with the
  *  room's quiet text button to release the apps. */
-export function StudyFocusStatus() {
+export const StudyFocusStatus = memo(function StudyFocusStatus() {
   const focus = useStudyFocus();
   if (!focus.available || (!focus.enabled && !focus.error)) return null;
   return <div className="ss-notify" role="status">
@@ -44,4 +44,4 @@ export function StudyFocusStatus() {
         onClick={() => { if (!focus.busy) void setStudyFocusEnabled(false); }}>Turn off app blocking</TextButton>
     </div>}
   </div>;
-}
+});
