@@ -326,7 +326,5 @@ export default function LogSessionSheet({ open, onClose, subjects, from, prefill
   );
 }
 
-/** "Already studied? Log it": the way in under Study's opening words. */
-export function LogSessionLink({ onPress, className = '' }: { onPress: () => void; className?: string }) {
-  return <TextButton arrow="forward" className={`lsn-link ${className}`.trim()} onClick={onPress}>Already studied? Log it</TextButton>;
-}
+/** "Already studied? Log it" lives in its own file, so a screen can draw it without loading this sheet. */
+export { LogSessionLink } from './LogSessionLink';
