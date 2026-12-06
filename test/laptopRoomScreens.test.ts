@@ -184,9 +184,9 @@ describe('Listening Studio (the survey\'s section 20)', () => {
     // at the column and the white page showed at its left and right.
     const css = read('components/ListeningStudio/listening-studio.css');
     const laptop = css.slice(css.indexOf('.ls7-host .lp-navigation-header { display: none; }'));
-    const ground = ruleIn(laptop, '.ls7-host.launchpad-shell::before');
+    const ground = ruleIn(laptop, ':where(:root:not(.app-phone-design)) .ls7-host.launchpad-shell::before');
     expect(ground).toMatch(/position:\s*absolute;\s*inset:\s*0;\s*z-index:\s*0;\s*background:\s*var\(--action\)/);
-    expect(ruleIn(laptop, '.dark .ls7-host.launchpad-shell::before')).toMatch(/background:\s*var\(--surface-canvas\)/);
+    expect(ruleIn(laptop, ':where(:root:not(.app-phone-design)).dark .ls7-host.launchpad-shell::before')).toMatch(/background:\s*var\(--surface-canvas\)/);
   });
 });
 
