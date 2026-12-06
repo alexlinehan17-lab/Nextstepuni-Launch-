@@ -41,7 +41,7 @@ const PointsPassport = lazy(() => import('./PointsPassport'));
 const CatchUpLane = lazy(() => import('./CatchUpLane'));
 const CommandWordReflex = lazy(() => import('./CommandWordReflex'));
 const PaperTrail = lazy(() => import('./PaperTrail'));
-const MarkBank = lazy(() => import('./MarkBank/MarkBank'));
+const MarkBank = lazy(loadMarkBank);
 const DiagramVault = lazy(() => import('./DiagramVault/DiagramVault'));
 const AnswerArchitect = lazy(() => import('./AnswerArchitect/AnswerArchitect'));
 const DefinitionDrill = lazy(() => import('./DefinitionDrill/DefinitionDrill'));
@@ -51,6 +51,7 @@ const YourPossibleLife = lazy(() => import('./YourPossibleLife'));
 const OralExamTrainer = lazy(() => import('./OralExamTrainer'));
 const ExaminersChair = lazy(() => import('./ExaminersChair'));
 import { InnovationDataProvider } from '../contexts/InnovationDataContext';
+import { loadMarkBank } from './viewLoaders';
 import { getNotifications } from './gc/gcNotifications';
 // ReflectionModal import removed — "Already Studied" flow gives 2 pts, no reflection
 import StudyJournalModal from './StudyJournalModal';

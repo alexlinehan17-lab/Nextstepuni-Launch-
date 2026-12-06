@@ -39,13 +39,15 @@ const LoginPage = lazy(() => import('./LoginPage'));
 const AuthActionPage = lazy(() => import('./AuthActionPage'));
 const AdminDashboard = lazy(() => import('./AdminDashboard').then(m => ({ default: m.AdminDashboard })));
 const GCDashboard = lazy(() => import('./GCDashboard').then(m => ({ default: m.GCDashboard })));
-const DashboardView = lazy(() => import('./DashboardView'));
+const DashboardView = lazy(loadDashboardView);
 const LearningPathsView = lazy(() => import('./LearningPathsView'));
 const YearPlansView = lazy(() => import('./YearPlansView'));
 const YourSetupView = lazy(() => import('./setup/YourSetupView'));
 const WipTools = lazy(() => import('./WipTools'));
 const ModulesView = lazy(() => import('./ModulesView').then(m => ({ default: m.ModulesView })));
 import { moduleComponents, InnovationZone } from '../moduleRegistry';
+// The same import() calls the idle prefetch on Home uses (utils/prefetchViews.ts).
+import { loadDashboardView, loadJourneyView, loadStudySessionView } from './viewLoaders';
 import { ALL_COURSES, categoryTitles } from '../courseData';
 import { ModulePositionProvider, resolveModulePosition } from '../contexts/ModulePositionContext';
 import { moduleAvailability } from '../utils/courseVisibility';
@@ -86,9 +88,9 @@ import {
 const Onboarding = lazy(() => import('./Onboarding'));
 const DiveIn = lazy(() => import('./DiveIn'));
 const JCComingSoon = lazy(() => import('./JCComingSoon'));
-const JourneyView = lazy(() => import('./journey/JourneyView'));
+const JourneyView = lazy(loadJourneyView);
 const MyDirection = lazy(() => import('./MyDirection'));
-const StudySessionView = lazy(() => import('./study/StudySessionView'));
+const StudySessionView = lazy(loadStudySessionView);
 const InsightsView = lazy(() => import('./InsightsView'));
 const CutContentPage = lazy(() => import('./CutContentPage'));
 const AccreditationPage = lazy(() => import('./AccreditationPage'));
