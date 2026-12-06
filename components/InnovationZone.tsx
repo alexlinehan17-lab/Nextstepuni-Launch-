@@ -109,6 +109,11 @@ interface ToolChrome {
  */
 const WIDE_TOOLS = new Set(['mark-bank', 'listening-studio', 'your-possible-life', 'war-room', 'journey', 'planner', 'paper-trail', 'coursework-companion']);
 
+/** Opening a tool or going Back: the old surface leaves at once and the new one fades in
+ *  over 150ms on --ease-out (references/motion.md: entering 150 to 300ms, opacity only). */
+const TOOL_SWAP_ENTER = { duration: 0.15, ease: [0.23, 1, 0.32, 1] } as const;
+const TOOL_SWAP_EXIT = { opacity: 0, transition: { duration: 0 } } as const;
+
 const TOOL_CHROME: Record<string, ToolChrome> = {
   'journey':         { themeColor: '#8B82B8', eyebrow: 'Track · Simulator',           subtitle: 'Navigate the choices of your final school year, then turn the outcome into a practical next step.', showHeader: true },
   // Compatibility alias for old links. It now opens Points Passport directly
@@ -1022,13 +1027,17 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
           question and its marking scheme side by side and needs 1092px. Tools
           listed here also own their top spacing, so `pt-16` comes off. */}
       <main data-tool={activeTool ?? 'catalogue'} className={`${activeTool === 'journey' ? '' : 'launchpad-approved'} ${activeTool && (WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) || activeTool === 'future-finder') ? 'ws7-tool' : ''} relative z-10 w-full flex-grow ${laptopPage || activeTool === 'paper-trail' || activeTool === 'mark-bank' || activeTool === 'listening-studio' ? '' : 'px-4 sm:px-6'} ${toolColumn} ${activeTool === 'paper-trail' || activeTool === 'journey' || activeTool === 'war-room' || activeTool === 'college-compass' || WIDE_TOOLS.has(activeTool ?? '') ? 'pt-0' : 'pt-6 md:pt-16'}`}>
+         {/* The grid and the open tool swap at once and the new one fades in over 150ms
+             (--ease-out). Framer's default 0.3s exit fade ran under mode="wait" before the
+             tool began to load, and again on Back. */}
          <AnimatePresence mode="wait">
             {!activeTool ? (
                 <MotionDiv
                     key="tool-grid"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
+                    exit={TOOL_SWAP_EXIT}
+                    transition={TOOL_SWAP_ENTER}
                 >
                     <div className="lp7-catalogue">
                     {/* Inline points panel — replaces the old PointsExplainer modal */}
@@ -1089,7 +1098,8 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
                     key="active-tool"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
+                    exit={TOOL_SWAP_EXIT}
+                    transition={TOOL_SWAP_ENTER}
                 >
                     {/* No black card when a tool opens, on any device (Alex, 24 Nov 2026): the
                         shell draws no masthead, and a tool's own ToolMasthead draws nothing
