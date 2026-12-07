@@ -24,7 +24,16 @@ export function ToolIntroduction({ tool, title, eyebrow, subtitle, uid }: {
   </section> : null;
 }
 
-/** Original filled tool artwork; dark surfaces add a fine pale silhouette. */
+/** The Launchpad's line drawings (4 Dec 2026): a black line and one orange shape, nothing else. In dark mode
+ * their line turns white and the orange stays as drawn (Alex, 7 Dec 2026: "White line is the best"); any
+ * other picture keeps the fine pale edge. */
+export const LINE_DRAWINGS: ReadonlySet<string> = new Set([
+  'coursework-companion', 'planner', 'paper-trail', 'future-finder-revamped', 'mark-bank', 'listening-studio',
+  'war-room', 'comeback', 'points-passport', 'college-compass', 'topic-atlas', 'command-word-reflex',
+  'how-they-did-it',
+]);
+
+/** A tool's own drawing. Dark mode: white line for the Launchpad line drawings, a fine pale edge otherwise. */
 export function ToolArtwork({
   tool,
   dark = false,
@@ -39,7 +48,7 @@ export function ToolArtwork({
   const asset = tool === 'cao-simulator' ? 'points-passport' : tool;
   return (
     <svg
-      className={`lp-artwork theme-filled-art ${dark ? 'filled-art-on-dark' : ''} ${className}`}
+      className={`lp-artwork theme-filled-art ${LINE_DRAWINGS.has(asset) ? 'tool-line-art' : ''} ${dark ? 'filled-art-on-dark' : ''} ${className}`}
       viewBox="100 100 824 824"
       aria-hidden="true"
     >
