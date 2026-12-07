@@ -270,6 +270,9 @@
 /* These entry experiences own an explicitly light palette, even when a saved
    account preference leaves the document in dark mode. */
 .dark :is(.account-entry, .setup-flow, .landing-page) :is(.theme-filled-art, .theme-ink-art):not(.filled-art-on-dark) { filter: none; }
+/* A Launchpad tool drawing in dark mode: a white line, its orange as drawn (Alex, 7 Dec 2026). Not on the
+   explicitly light entry screens, where the page stays white. */
+.dark .tool-line-art:is(.theme-filled-art, .filled-art-on-dark):not(:is(.account-entry, .setup-flow, .landing-page) *) { filter: url(#nsu-tool-line-art); }
 /* A filled mascot uses its actual alpha silhouette, never a luminance key. */
 .dark img[src*="/assets/landing/starguy-"],
 .dark img[src$="/listener-transparent.png"] { filter: url(#nsu-filled-illustration); mix-blend-mode: normal; }

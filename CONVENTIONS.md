@@ -211,6 +211,14 @@ pages keep `#f26b1f`. **Green `--success-hex` marks done and correct** (a tick, 
 are ink. There is no orange button, fill, border, tint, chip or tab marker, and no coloured stripe down the
 side of anything (callouts included).
 
+**A tool's drawing in dark mode.** The Launchpad's thirteen line drawings (`LINE_DRAWINGS` in
+`components/launchpad/ToolMasthead.tsx`: a black line and one orange shape, nothing else) show a white line in
+dark mode with their orange exactly as drawn (Alex, 7 Dec 2026: "White line is the best"). `ToolArtwork` gives
+them the `tool-line-art` class, and `index.css` points that class at the `nsu-tool-line-art` filter in
+`IllustrationTheme.tsx`. A new tool drawing joins `LINE_DRAWINGS` only if it is drawn the same way (black and
+the drawings' orange only, no white fill); any other picture keeps the fine pale edge (`nsu-filled-illustration`).
+Light mode, and the explicitly light entry screens in dark mode, show every drawing as drawn.
+
 **Type.** One typeface, ABC Diatype, sentence case, through the named styles in `index.css`: `t-title`,
 `t-heading`, `t-row`, `t-body`, `t-sub`, `t-meta`, `t-label` (11px capitals, the only text that small), and
 the mono `t-readout` / `ui-readout` (Departure Mono) for counters, dates and the small times under
