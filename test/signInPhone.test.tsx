@@ -14,6 +14,7 @@ import type * as CapacitorCore from '@capacitor/core';
 import type * as FirebaseAuth from 'firebase/auth';
 import type * as FirebaseFirestore from 'firebase/firestore';
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import LoginPage from '../components/LoginPage';
 import { headlineLines } from '../components/SignInHeadline';
@@ -199,6 +200,41 @@ describe('the other sign-in screens on the iPhone app', () => {
     expect(await screen.findByRole('heading', { name: 'Good to see you.', level: 1 })).toBeInTheDocument();
   });
 
+  it('keeps Privacy Notice and Terms of Use within reach on every Create an account step, before the student agrees', async () => {
+    const { container } = render(<LoginPage handleLoginSuccess={vi.fn()} />);
+    const bothInFooter = () => {
+      const legal = within(foot(container)).getByRole('navigation', { name: 'Legal documents' });
+      expect(within(legal).getByRole('button', { name: 'Privacy Notice' })).toBeInTheDocument();
+      expect(within(legal).getByRole('button', { name: 'Terms of Use' })).toBeInTheDocument();
+    };
+    fireEvent.click(screen.getByRole('button', { name: 'Create an account' }));
+    await screen.findByLabelText('Your name');
+    bothInFooter();
+    fireEvent.click(within(foot(container)).getByRole('button', { name: 'Privacy Notice' }));
+    expect(await screen.findByRole('dialog')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Close legal document' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    fireEvent.change(screen.getByLabelText('Your name'), { target: { value: 'Aoife' } });
+    fireEvent.change(screen.getByLabelText('Email'), { target: { value: 'aoife@example.com' } });
+    fireEvent.click(within(foot(container)).getByRole('button', { name: 'Continue' }));
+    await screen.findByLabelText('School');
+    bothInFooter();
+    await userEvent.click(screen.getByLabelText('School'));
+    await userEvent.click(await screen.findByRole('option', { name: /Marino/ }));
+    fireEvent.change(screen.getByLabelText('School join code'), { target: { value: 'preview-only' } });
+    fireEvent.click(within(foot(container)).getByRole('button', { name: 'Continue' }));
+    await screen.findByLabelText('Password', { selector: 'input' });
+    bothInFooter();
+    fireEvent.change(screen.getByLabelText('Password', { selector: 'input' }), { target: { value: 'A memorable password phrase' } });
+    fireEvent.click(within(foot(container)).getByRole('button', { name: 'Continue' }));
+    // The last step: the consent sentence itself carries both, beside the box the student ticks.
+    await screen.findByRole('radiogroup', { name: 'Choose your Star Crew character' });
+    const consent = container.querySelector<HTMLElement>('.auth-live-consent')!;
+    expect(within(consent).getByRole('button', { name: 'Privacy Notice' })).toBeInTheDocument();
+    expect(within(consent).getByRole('button', { name: 'Terms of Use' })).toBeInTheDocument();
+    expect(within(foot(container)).getByRole('button', { name: 'Create my account' })).toBeDisabled();
+  });
+
   it('Forgot password: one back arrow and "Send reset link" at the foot', async () => {
     const { container } = render(<LoginPage handleLoginSuccess={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: 'Forgot password?' }));
@@ -221,6 +257,8 @@ describe('the other sign-in screens on the iPhone app', () => {
     expect([...heading.querySelectorAll('.auth-phone-headline-line')].map(line => line.textContent)).toEqual(['Hello,', 'school team.']);
     expect(screen.getByRole('radiogroup', { name: 'School role' })).toBeInTheDocument();
     expect(screen.getAllByRole('button', { name: 'Back' })).toHaveLength(1);
+    const legal = within(foot(container)).getByRole('navigation', { name: 'Legal documents' });
+    expect(within(legal).getAllByRole('button').map(button => button.textContent)).toEqual(['Privacy Notice', 'Terms of Use']);
     fireEvent.click(within(foot(container)).getByRole('button', { name: 'Sign in' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('Please select your school and enter your password.');
     fireEvent.click(screen.getByRole('button', { name: 'Back' }));

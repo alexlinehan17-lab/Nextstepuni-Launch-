@@ -215,6 +215,8 @@
 .auth-live.auth-phone .auth-phone-account { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
 /* The bottom line: For schools (a plain forward arrow: it stays in the app), then the two documents. */
 .auth-live.auth-phone .auth-phone-minor { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 44px; }
+/* Create an account and For schools: the two documents alone, in the same place as on Log in's bottom line. */
+.auth-live.auth-phone .auth-phone-minor--legal { justify-content: flex-end; }
 .auth-live.auth-phone .auth-phone-legal { display: flex; gap: var(--space-4); }
 .auth-live.auth-phone .auth-phone-legal .ui-link { color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
 

@@ -1097,6 +1097,15 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
     setRegisterStep(1);
     navigate('register');
   };
+  // The two documents, where the card had them: Log in, Create an account and For schools (on its last step the
+  // consent sentence carries them). Under the main button, at the right of the bottom line, as on Log in; they
+  // step aside with the rest of the footer while the keyboard is up.
+  const phoneLegal = (
+    <nav className="auth-phone-legal" aria-label="Legal documents">
+      <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('privacy')}>Privacy Notice</TextButton>
+      <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('terms')}>Terms of Use</TextButton>
+    </nav>
+  );
   const phoneLoginFooter = (
     <>
       {loginSubmit}
@@ -1107,18 +1116,21 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
       </p>
       <div className="auth-phone-minor">
         <TextButton arrow="forward" onClick={() => navigate('gc')}>For schools</TextButton>
-        <nav className="auth-phone-legal" aria-label="Legal documents">
-          <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('privacy')}>Privacy Notice</TextButton>
-          <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('terms')}>Terms of Use</TextButton>
-        </nav>
+        {phoneLegal}
       </div>
+    </>
+  );
+  const withLegal = (main: React.ReactNode) => (
+    <>
+      {main}
+      <div className="auth-phone-minor auth-phone-minor--legal">{phoneLegal}</div>
     </>
   );
   const phoneFooter = !phone ? undefined
     : view === 'login' ? phoneLoginFooter
-    : view === 'register' ? registerSubmit
+    : view === 'register' ? (registerStep < 4 ? withLegal(registerSubmit) : registerSubmit)
     : view === 'forgot' ? (resetSent ? resendButton : resetSubmit)
-    : view === 'gc' ? schoolSubmit
+    : view === 'gc' ? withLegal(schoolSubmit)
     : undefined;
 
   return (
