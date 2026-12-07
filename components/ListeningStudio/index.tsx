@@ -111,8 +111,9 @@ const ListeningStudio: React.FC<ListeningStudioProps> = ({
   uid, subjectId, subjectLabel, level, subjects, mySubjectIds, chooseSubject, chooseLevel,
   cards, memories, loading, error, onRetry, onGrade, onLeave,
 }) => {
-  useNativeStatusBarAppearance('dark');
   const beside = useBeside();
+  // Stacked, the charcoal runs under the status bar; side by side the top is the page (7 Dec 2026).
+  useNativeStatusBarAppearance(beside ? null : 'dark');
   const nav = useOptionalNavigation();
   const sendJourneyEvent = useOptionalProgress()?.sendJourneyEvent;
   const returnTo = useRef<HTMLElement | null>(null);
@@ -358,6 +359,7 @@ const ListeningStudio: React.FC<ListeningStudioProps> = ({
           subjectLabel={subjectLabel}
           sittingLabel={openSitting.title}
           section={openSection}
+          beside={beside}
           nextSectionTitle={nextSection?.title}
           onNextSection={nextSection ? () => sit(openSitting, nextSection) : undefined}
           onGrade={onGrade}

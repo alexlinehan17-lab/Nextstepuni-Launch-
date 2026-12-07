@@ -40,6 +40,9 @@ export interface StudioSittingProps {
   /** "2025 Higher". */
   sittingLabel: string;
   section: StudioSection;
+  /** The front page's two panels side by side (from 1024px). In light the player then stands on the
+   *  white page and the answer sheet is charcoal, as the front page's sheet of years (Alex, 7 Dec 2026). */
+  beside?: boolean;
   /** The section that follows on the same paper, offered once this one is saved. */
   nextSectionTitle?: string;
   onNextSection?: () => void;
@@ -135,9 +138,9 @@ const extractSources = (cards: SecCard[]) => {
 };
 
 const StudioSitting: React.FC<StudioSittingProps> = ({
-  subjectLabel, sittingLabel, section, nextSectionTitle, onNextSection, onGrade, onClose, journey,
+  subjectLabel, sittingLabel, section, beside = false, nextSectionTitle, onNextSection, onGrade, onClose, journey,
 }) => {
-  useNativeStatusBarAppearance('dark');
+  useNativeStatusBarAppearance(beside ? null : 'dark');
   const sheetRef = useRef<HTMLElement | null>(null);
   const [mode, setMode] = useState<'sit' | 'mark' | 'saved'>('sit');
   const [index, setIndex] = useState(0);
@@ -435,16 +438,21 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   );
 
   return (
-    <OverScreen label={`Listening Studio: ${subjectLabel} ${sittingLabel}, ${section.title}`} onEscape={requestClose} className="ls7-sit">
+    <OverScreen label={`Listening Studio: ${subjectLabel} ${sittingLabel}, ${section.title}`} onEscape={requestClose} className="ls7-sit"
+      data-beside={beside ? '' : undefined}>
       <div className="ls7-sit-top">
         <TopBar tool leave={{ kind: 'back', onPress: requestClose, label: 'Leave this sitting' }} over="Sit a real listening" title="Listening Studio"
           art={<ToolArtwork tool="listening-studio" />} className="ls7-bar" />
         {player}
       </div>
-      <section className="ls-sheet ls7-qsheet mark-bank-theme" aria-label="Questions" ref={sheetRef}>
-        <div className="ls-col">{mode === 'sit' ? sitting : marking}</div>
-      </section>
-      {foot}
+      {/* Side by side, the answer sheet and its foot are the charcoal: they take the dark set (index.css .dark,
+          Mark Bank's .dark rules) in either theme, so they read exactly as dark mode draws them. */}
+      <div className={beside ? 'ls7-sheetside dark' : 'ls7-sheetside'}>
+        <section className="ls-sheet ls7-qsheet mark-bank-theme" aria-label="Questions" ref={sheetRef}>
+          <div className="ls-col">{mode === 'sit' ? sitting : marking}</div>
+        </section>
+        {foot}
+      </div>
       <Confirm open={confirmLeave} sentence="Leave this sitting?" detail="Your answers here are not kept."
         keepLabel="Stay" onKeep={() => setConfirmLeave(false)} dangerLabel="Leave" onDanger={onClose} />
     </OverScreen>

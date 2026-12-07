@@ -31,7 +31,7 @@
    sidebar's colour, and the sheet of years is the charcoal (Alex, 7 Dec 2026: "the listening studio should blend
    into the colour of the sidebar ... the listening mode card on the right should be charcoal ... In dark mode it
    can stay the same"). In dark, side by side, the panel stands on the page as before. */
-.ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet {
+.ls7-sit:not([data-beside]) .ls7-sit-top, .dark .ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet {
   background: var(--ls7-bg);
   color: var(--ls7-ink);
   --ink-primary: var(--ls7-ink);
@@ -50,6 +50,23 @@
    Crew character drawn in its light line, as dark mode draws it (index.css, .dark .theme-filled-art). */
 :root:not(.dark) .ls7[data-beside] .ls7-sheet { --hover-tint: color-mix(in srgb, var(--ls7-ink) 6%, transparent); --outline-strong: var(--ls7-ink); }
 :root:not(.dark) .ls7[data-beside] .ls7-sheet :is(.theme-filled-art, .theme-ink-art) { filter: url(#nsu-filled-illustration); mix-blend-mode: normal; }
+/* Sitting a section, side by side, in light: the same turn (Alex, 7 Dec 2026, "I think it should match the new
+   front page yep"). The player stands on the white page, its ring, play button and bar in ink; the answer sheet and
+   its foot are the dark part (StudioSitting.tsx, .ls7-sheetside.dark) in the front page's charcoal, with no edge
+   line on white. */
+.ls7-sheetside { display: contents; }
+:root:not(.dark) .ls7-sit[data-beside] { background: var(--surface-canvas); }
+:root:not(.dark) .ls7-sit[data-beside] .ls7-sit-top {
+  --ls7-bg: var(--surface-canvas);
+  --ls7-ink: var(--ink-primary);
+  --ls7-ink2: var(--ink-secondary);
+  --ls7-line: var(--hairline);
+  --ls7-line2: var(--outline-soft);
+  background: var(--surface-canvas);
+  color: var(--ink-primary);
+}
+:root:not(.dark) .ls7-sit[data-beside] .ls7-sheetside { --surface-paper: var(--ls7-bg); }
+:root:not(.dark) .ls7-sit[data-beside] .ls7-qsheet { border: 0; }
 
 /* The Studio's ground starts right under the bar: the Launchpad's own top padding steps aside. */
 .ls7-host > main.launchpad-approved { padding-top: 0 !important; }
