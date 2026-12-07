@@ -20,7 +20,10 @@
   --auth-stop-wait: 110ms;
   display: flex;
   flex-direction: column;
-  /* The height still showing (AccountCard sets it from the visual viewport), so the footer rides the keyboard. */
+  /* The height still showing (AccountCard sets both from the visual viewport), so the footer rides the keyboard,
+     and where it starts, since iOS scrolls the document as the keyboard rises. */
+  position: relative;
+  top: var(--auth-viewport-top, 0px);
   height: var(--auth-viewport, 100dvh);
   min-height: 0;
   padding: 0;
@@ -228,3 +231,5 @@
 .auth-live.auth-phone[data-typing] .auth-phone-headline-line { display: inline; }
 /* Only the main button rides on the keyboard; Apple and the links wait under it until it closes. */
 .auth-live.auth-phone[data-typing] .auth-phone-foot > :not(.auth-live-primary) { display: none; }
+/* On the keyboard there is no home bar to clear: the button sits 12pt above the keys. */
+.auth-live.auth-phone[data-keyboard] .auth-phone-foot { padding-bottom: var(--space-3); }

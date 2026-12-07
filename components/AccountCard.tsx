@@ -46,6 +46,9 @@ interface AccountCardProps {
   footer?: React.ReactNode;
 }
 
+/** Less than this off the view's height is a toolbar coming and going, not a keyboard. */
+const KEYBOARD_MIN_HEIGHT = 120;
+
 /** The sign-in's sounds: the switch the student can turn off, and a cue on every press. */
 function useAccountSound() {
   const [soundEnabled, setSoundEnabled] = useState(() => {
@@ -109,19 +112,31 @@ function PhoneAccountFrame({ children, view, registerStep, onBack, footer }: {
   const page = useRef<HTMLElement>(null);
   const body = useRef<HTMLDivElement>(null);
   // iOS keeps the page its full height behind the keyboard. Take the height that is still showing instead, so
-  // the pinned footer rides up with the keyboard (and back down with it).
+  // the pinned footer rides up with the keyboard (and back down with it). iOS also scrolls the whole document
+  // when the keyboard rises (101pt on an iPhone 17 Pro, measured in the simulator on 7 Dec 2026), which would
+  // carry the bar under the clock: the page follows what is showing, by a relative offset that moves nothing
+  // else. While a keyboard really is up (the view is well short of its full height) the footer no longer keeps
+  // room for the home bar, so the button sits on the keyboard.
   useEffect(() => {
     const viewport = window.visualViewport;
     const node = page.current;
     if (!viewport || !node) return undefined;
+    let tallest = viewport.height;
     const update = () => {
       // A pinch zoom is the student's: leave the page alone while it lasts.
       if (viewport.scale !== 1) return;
+      tallest = Math.max(tallest, viewport.height);
       node.style.setProperty('--auth-viewport', `${viewport.height}px`);
+      node.style.setProperty('--auth-viewport-top', `${Math.max(0, viewport.pageTop)}px`);
+      node.toggleAttribute('data-keyboard', tallest - viewport.height > KEYBOARD_MIN_HEIGHT);
     };
     update();
     viewport.addEventListener('resize', update);
-    return () => viewport.removeEventListener('resize', update);
+    viewport.addEventListener('scroll', update);
+    return () => {
+      viewport.removeEventListener('resize', update);
+      viewport.removeEventListener('scroll', update);
+    };
   }, []);
   // Each screen starts at its top, not where the one before was scrolled to.
   useEffect(() => {

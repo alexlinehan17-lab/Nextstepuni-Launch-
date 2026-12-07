@@ -158,16 +158,31 @@ describe('Log in on the iPhone app', () => {
     await waitFor(() => expect(page).not.toHaveAttribute('data-typing'));
   });
 
-  it('takes the height still showing above the keyboard', () => {
-    const viewport = Object.assign(new EventTarget(), { height: 874, scale: 1, offsetTop: 0 });
+  it('takes the height still showing above the keyboard, and follows iOS when it scrolls the document', () => {
+    // As measured in the iPhone 17 Pro simulator, 7 Dec 2026: 874 tall, then 471 showing, scrolled 101.
+    const viewport = Object.assign(new EventTarget(), { height: 874, scale: 1, offsetTop: 0, pageTop: 0 });
     vi.stubGlobal('visualViewport', viewport);
     try {
       const { container } = render(<LoginPage handleLoginSuccess={vi.fn()} />);
       const page = container.querySelector<HTMLElement>('main.auth-phone')!;
       expect(page.style.getPropertyValue('--auth-viewport')).toBe('874px');
-      viewport.height = 508;
+      expect(page.style.getPropertyValue('--auth-viewport-top')).toBe('0px');
+      expect(page).not.toHaveAttribute('data-keyboard');
+      Object.assign(viewport, { height: 471 });
       act(() => { viewport.dispatchEvent(new Event('resize')); });
-      expect(page.style.getPropertyValue('--auth-viewport')).toBe('508px');
+      Object.assign(viewport, { offsetTop: 101, pageTop: 101 });
+      act(() => { viewport.dispatchEvent(new Event('scroll')); });
+      expect(page.style.getPropertyValue('--auth-viewport')).toBe('471px');
+      expect(page.style.getPropertyValue('--auth-viewport-top')).toBe('101px');
+      expect(page).toHaveAttribute('data-keyboard');
+      Object.assign(viewport, { height: 874, offsetTop: 0, pageTop: 0 });
+      act(() => { viewport.dispatchEvent(new Event('resize')); });
+      expect(page.style.getPropertyValue('--auth-viewport-top')).toBe('0px');
+      expect(page).not.toHaveAttribute('data-keyboard');
+      // A browser toolbar coming and going is not a keyboard.
+      Object.assign(viewport, { height: 820 });
+      act(() => { viewport.dispatchEvent(new Event('resize')); });
+      expect(page).not.toHaveAttribute('data-keyboard');
     } finally {
       vi.unstubAllGlobals();
     }
