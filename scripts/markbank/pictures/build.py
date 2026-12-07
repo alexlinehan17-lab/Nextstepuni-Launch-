@@ -252,6 +252,21 @@ def clear_turn_over(path, regions):
     return out
 
 
+def drop_marks_strips(path, regions):
+    """A piece of a cut the rules made that holds nothing but a marks total ("[10 marks]") and no picture: left out.
+    Each cutter cuts such a strip when the total stands apart under the last part (Alex, 7 December 2026: "yes to
+    removing the thin 75 marks")."""
+    from layout import page_layout
+    from blocks import MARKS_TOTAL, print_in_piece
+    kept = []
+    for p, r in regions:
+        lines, pictured = print_in_piece(page_layout(path, p), r)
+        if lines and all(MARKS_TOTAL.match(t) for t in lines) and not pictured:
+            continue
+        kept.append((p, r))
+    return kept or regions
+
+
 def area(r):
     return max(0, r[2] - r[0]) * max(0, r[3] - r[1])
 
@@ -322,7 +337,7 @@ def build_subject(job):
                 continue
             chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions'))      # read off the paper by hand: always made
             if pdf and not chosen:
-                regions = clear_turn_over(sheet_file, regions)
+                regions = drop_marks_strips(sheet_file, clear_turn_over(sheet_file, regions))
             if not flagged and not chosen and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue

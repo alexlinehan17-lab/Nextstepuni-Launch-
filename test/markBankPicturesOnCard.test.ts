@@ -270,8 +270,9 @@ describe('Mark Bank: the cuts checked against the papers', () => {
     expect(receipt.unreadable).toEqual({});
   });
 
-  test('no cut draws a line printed for the candidate to turn over', () => {
-    // "This question continues on the next page." was a strip of its own on 65 cards until 5 December 2026.
+  test('no cut draws a line printed for the candidate to turn over, or a strip holding only a marks total', () => {
+    // "This question continues on the next page." was a strip of its own on 65 cards until 5 December 2026, and
+    // "75 marks" on 17 Economics cards until 7 December 2026 (Alex: "yes to removing the thin 75 marks").
     expect(receipt.furniture).toEqual({});
   });
 

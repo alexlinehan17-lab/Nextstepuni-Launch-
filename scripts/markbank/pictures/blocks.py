@@ -14,6 +14,24 @@ CONTINUES = re.compile(r'^\(?(?:this\s+question|question\s+\d{1,2}|the\s+questio
                        r'(?:on\s+(?:the\s+)?(?:next|following)\s+page|overleaf)\.?\)?$', re.I)
 
 
+# "75 marks", "(16 marks)", "[8m]": a question's or part's marks total. On a card it is print only beside the words
+# it totals: a strip holding nothing else adds nothing (17 Economics cards ended with one until 7 December 2026;
+# Alex: "yes to removing the thin 75 marks").
+MARKS_TOTAL = re.compile(r'^(?:\(?\d{1,3}\s*marks?\)?|\[\d{1,3}\s*(?:m|marks?)\])\.?$', re.I)   # "138 m" is a length, not marks
+
+
+def print_in_piece(layout, r):
+    """(lines of print whose centre the piece draws, whether it holds a picture or a real drawing). r as holes_of."""
+    w, h = layout['w'], layout['h']
+    x0, y0, x1, y1 = r[0] * w, r[1] * h, r[2] * w, r[3] * h
+    lines = [' '.join(l['text'].split()) for l in layout['lines']
+             if l['text'].strip() and in_cut(r, (l['x0'] + l['x1']) / 2 / w, (l['y0'] + l['y1']) / 2 / h)]
+    drawn = any(b[2] > x0 and b[0] < x1 and b[3] > y0 and b[1] < y1 for b in layout['images']) or any(
+        b[1] >= y0 - 2 and b[3] <= y1 + 2 and b[0] >= x0 - 2 and b[2] <= x1 + 2 and (b[2] - b[0]) > 20 and (b[3] - b[1]) > 20
+        and not (len(b) > 4 and b[4]) for b in layout['drawings'])
+    return lines, drawn
+
+
 def is_footer(line, layout):
     if line.get('furniture'):
         return True

@@ -508,7 +508,8 @@ is never behind a button, never redrawn or retyped, and never includes a neighbo
   part (v). `question_blocks.lead_in_above` finds such a paragraph (with the figure under it, and through a table
   printed between two of its paragraphs): it starts the cut of the part it opens, and ends the part before. A later
   part at the same level gets it too when the card's own words carry it. A paragraph ending in "?" is a question,
-  not a lead-in. "This question continues on the next page." is page furniture (`blocks.is_footer`).
+  not a lead-in. "This question continues on the next page." is page furniture (`blocks.is_footer`), and a band
+  holding nothing but a marks total ("75 marks", `blocks.MARKS_TOTAL`) is not drawn on its own.
 - **A cut read off the paper by hand may leave a small part of its box blank** (`page-choices.json`: a sixth item,
   `[[x0, y0, x1, y1], …]`). Use it only where print that belongs to another part sits inside the box of a picture the
   card needs ("3?", the end of part (a)'s line, under a diagram's Price label). The card draws blank paper there
