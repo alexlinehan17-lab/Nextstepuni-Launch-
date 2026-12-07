@@ -15,7 +15,6 @@ import { ChoiceTile, SelectionBar, useRovingRadios } from './ui/Choice';
 import { Menu } from './ui/Menu';
 import { PaperSheet } from './ui/List';
 import { Confirm, Sheet } from './ui/Sheet';
-import { PinnedFooter } from './ui/Bars';
 import { useFrameTask } from './ui/Frame';
 import { useBackStep } from '../contexts/NavigationContext';
 import { useOptionalProgress } from '../contexts/ProgressContext';
@@ -25,6 +24,9 @@ import './future-finder-7.css';
 
 const interestScale = ['Strongly dislike', 'Dislike', 'Neutral', 'Like', 'Strongly like'];
 const valueScale = ['Not important', 'A little', 'Neutral', 'Important', 'Very important'];
+/** How long a chosen answer stays on screen before the next question: the mark settles in under 300ms
+ *  (motion.md, "The selection mark"), then a beat to see it. A quarter of a second was too quick to see. */
+export const FUTURE_FINDER_ADVANCE_MS = 450;
 type Question = { id: string; kind: 'interest' | 'value'; text: string };
 const ROUTES = [
   { id: 'quick', meta: 'Around 5 minutes · 42 taps', name: 'Quick discovery', line: 'A first look at the things you enjoy.', count: '30 activities' },
@@ -47,7 +49,7 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
   const [responses, setResponses] = useState<Record<string, number>>({});
   const [values, setValues] = useState<Record<string, number>>({});
   const questionHeading = useRef<HTMLHeadingElement>(null);
-  const answersRef = useRef<HTMLDivElement>(null);
+  const advanceTimer = useRef<number | undefined>(undefined);
   const main = useRef<HTMLElement>(null);
   const [saved, setSaved] = useState<string[]>([]);
   const [compares, setCompares] = useState<string[]>([]);
@@ -95,8 +97,11 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
     setPhase(next);
     requestAnimationFrame(() => main.current?.scrollIntoView?.({ block: 'start', behavior: 'instant' }));
   };
-  // Choosing marks the answer; Continue moves on (the agreed question screen: the choice no
-  // longer vanishes after a quarter of a second). The scoring and what is saved are unchanged.
+  // Choosing an answer marks it, and the next question follows by itself once the mark has drawn
+  // (Alex, 7 Dec 2026: "You shouldn't need to click continue every time there is a answer selected
+  // ... you should be able to go back of course to previous questions, but clicking continue is
+  // redundant"). Arrow keys only move the mark, so a keyboard can look through the answers first;
+  // Enter, a tap, a click or keys 1-5 answer. The scoring and what is saved are unchanged.
   const choose = (rating: number) => (q.kind === 'interest' ? setResponses : setValues)(previous => ({ ...previous, [q.id]: rating }));
   const proceed = () => {
     if (current === undefined) return;
@@ -108,16 +113,25 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
       changePhase('results');
     } else setAt(index => index + 1);
   };
+  const proceedLatest = useRef(proceed);
+  useEffect(() => { proceedLatest.current = proceed; });
+  const answer = (rating: number) => {
+    choose(rating);
+    window.clearTimeout(advanceTimer.current);
+    advanceTimer.current = window.setTimeout(() => proceedLatest.current(), FUTURE_FINDER_ADVANCE_MS);
+  };
+  // Back, Pause or leaving while an answer is showing cancels the move on.
+  useEffect(() => () => window.clearTimeout(advanceTimer.current), [at, phase]);
   // The bar's one Back steps back a question, and from the first back to the opening (today's
   // "Previous question" and "Back to introduction"; answers stay for this visit).
   useBackStep(phase === 'quiz', () => { if (at) setAt(index => index - 1); else changePhase('intro'); });
-  // The questions are a task: the tab bar steps aside for the pinned Continue on a phone.
+  // The questions are a task: the tab bar steps aside on a phone.
   useFrameTask(phase === 'quiz');
   const scale = q.kind === 'interest' ? interestScale : valueScale;
   const roving = useRovingRadios(scale.length, current === undefined ? -1 : current - 1, index => choose(index + 1));
   const onQuestionKey = (event: ReactKeyboardEvent) => {
     if (event.metaKey || event.ctrlKey || event.altKey) return;
-    if (/^[1-5]$/.test(event.key)) { event.preventDefault(); choose(Number(event.key)); }
+    if (/^[1-5]$/.test(event.key)) { event.preventDefault(); answer(Number(event.key)); }
     else if (event.key === 'Enter' && current !== undefined && !(event.target as HTMLElement).closest('button')) { event.preventDefault(); proceed(); }
   };
   const reset = () => {
@@ -174,17 +188,14 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
         <PaperSheet className="ff7-card" label="Question">
           <p className="t-label ff7-ask">{q.kind === 'interest' ? 'How much would you enjoy this?' : 'How important is this to you?'}</p>
           <h2 className="ff7-q" ref={questionHeading} tabIndex={-1} key={q.id}>{q.text}.</h2>
-          <div className="ff7-answers" ref={answersRef} role="radiogroup" aria-label={q.kind === 'interest' ? 'Rate this activity' : 'Rate this work value'}>
+          <div className="ff7-answers" role="radiogroup" aria-label={q.kind === 'interest' ? 'Rate this activity' : 'Rate this work value'}>
             {scale.map((label, index) => <ChoiceTile key={`${q.id}-${label}`} ref={element => { roving.refs.current[index] = element; }} className="ff7-answer" chosen={current === index + 1}
-              tabIndex={roving.tabIndexOf(index)} onKeyDown={event => roving.onKeyDown(event, index)} onClick={() => choose(index + 1)} aria-label={label}
+              tabIndex={roving.tabIndexOf(index)} onKeyDown={event => roving.onKeyDown(event, index)} onClick={() => answer(index + 1)} aria-label={label}
               label={<span className="ff7-answer-in"><span className="ff7-answer-num" aria-hidden="true">0{index + 1}</span><span>{label}</span></span>} />)}
           </div>
           <p className="t-meta ff7-keys">You can also use keys 1–5</p>
         </PaperSheet>
         <TextButton tone="quiet" className="ff7-pause" onClick={() => changePhase('intro')}>Pause</TextButton>
-        <div className="ff7-foot-wrap frame-float frame-float-bottom"><PinnedFooter className="ff7-foot-bar" lead={current === undefined ? undefined : `Your answer: ${scale[current - 1]}.`}>
-          <Button kind="main" size="lg" block arrow="forward" missing={current === undefined ? { sentence: 'Choose one to continue.', goTo: answersRef } : undefined} onClick={proceed}>Continue</Button>
-        </PinnedFooter></div>
       </section>
     </div>}
 

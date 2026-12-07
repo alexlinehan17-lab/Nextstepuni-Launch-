@@ -7,7 +7,7 @@ import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { AnimatePresence, useReducedMotion } from 'framer-motion';
 import { MotionButton, MotionDiv } from './Motion';
 import { ArrowLeft, Eye, EyeOff, GraduationCap, ArrowRight, Check, LockKeyhole, UserRound, BarChart3, X } from 'lucide-react';
-import { Arrow } from './ui/Button';
+import { Arrow, TextButton } from './ui/Button';
 import { Capacitor } from '@capacitor/core';
 import { classifySignInError, reportSignInFailure, signInFailureMessage, SIGN_IN_LOCKOUT_MS, strongestFailure, type SignInFailureKind } from '../utils/signInFailure';
 import { authorizeWithApple } from '../utils/appleAuth';
@@ -40,7 +40,9 @@ import { DEFAULT_PERSONAL_STAR_CREW_ID } from '../data/personalStarCrew';
 import { pickLoadingCrew } from '../utils/loadingCrew';
 import { useModal } from '../hooks/useModal';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
+import { useNativePhone } from '../hooks/useNativePhone';
 import AccountCard from './AccountCard';
+import SignInHeadline from './SignInHeadline';
 import AccountSchoolPicker from './AccountSchoolPicker';
 import { ChoiceGroup } from './ui/Choice';
 import SchoolCrest from './SchoolCrest';
@@ -178,6 +180,9 @@ const isUsernameLogin = (value: string) => {
 
 const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   const mobileAppDesign = useMobileAppDesign();
+  // The iPhone app draws sign-in as its own pages (Alex, 7 Dec 2026, decisions.md "Sign-in on the phone"): the
+  // same forms and words, a different frame. The website and the iPad keep the card.
+  const phone = useNativePhone();
   const reducedMotion = useReducedMotion();
   const viewTransition = reducedMotion ? { duration: 0 } : slideTransition;
   // ── Top-level mode ──
@@ -854,8 +859,19 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
   const registrationBack = () => {
     setError(''); setFieldErrors({});
     if (registerStep > 1) setRegisterStep((step) => step - 1);
-    else navigate('welcome');
+    // The phone app opens on Log in and has no welcome: the first step goes back to Log in.
+    else navigate(phone ? 'login' : 'welcome');
   };
+  // Phone: the one back arrow, top left, on every screen but Log in. It does what each screen's Back did, and
+  // rests while something is being sent, as Back did.
+  const phoneBack = view === 'login' || view === 'welcome' ? undefined : () => {
+    if (isLoading) return;
+    if (view === 'register') registrationBack();
+    else if (view === 'gc') navigate(schoolFrom);
+    else navigate('login');
+  };
+  // Phone: the headline set large on two lines, arriving word by word (SignInHeadline). Elsewhere, the words.
+  const headline = (text: string) => (phone ? <SignInHeadline text={text} /> : text);
   const emailSuggestion = view === 'register' && registerStep === 1 ? suggestEmailCorrection(email) : null;
   const selectedSchool = SCHOOLS.find((item) => item.id === school);
   const schoolName = selectedSchool?.name || '';
@@ -997,6 +1013,126 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
         ? LockKeyhole
         : UserRound;
 
+  // Each screen's main button. The website and the iPad show it beside Back at the foot of the form; the phone
+  // pins it under the thumb (AccountCard's footer), tied to its form by `form`, so Enter and the keyboard's Go
+  // key still send that form. One button either way: only where it is drawn changes.
+  const registerSubmit = (
+    <button
+      type="submit"
+      form="auth-register-form"
+      className="auth-live-primary"
+      disabled={
+        isLoading ||
+        (registerStep === 4 && (!avatar || !agreedToTerms))
+      }
+    >
+      {isLoading
+        ? 'Creating your account…'
+        : registerStep === 4
+          ? 'Create my account'
+          : 'Continue'}
+      <ArrowRight size={19} aria-hidden="true" />
+    </button>
+  );
+  const loginSubmit = (
+    <button
+      type="submit"
+      form="auth-login-form"
+      className="auth-live-primary"
+      disabled={isLoading || signInPaused}
+    >
+      {isLoading
+        ? 'Signing in…'
+        : signInPaused
+          ? `Try again in ${Math.ceil((signInPausedUntil - pauseNow) / 1000)}s`
+          : 'Sign in'}
+      <ArrowRight size={19} aria-hidden="true" />
+    </button>
+  );
+  const resendButton = (
+    <button
+      type="button"
+      className="auth-live-primary"
+      disabled={isLoading || resendCountdown > 0}
+      onClick={handleForgotPassword}
+    >
+      {isLoading
+        ? 'Sending…'
+        : resendCountdown > 0
+          ? `Resend in ${resendCountdown}s`
+          : 'Resend email'}
+    </button>
+  );
+  const resetSubmit = (
+    <button
+      type="submit"
+      form="auth-reset-form"
+      className="auth-live-primary"
+      disabled={isLoading || resendCountdown > 0}
+    >
+      {isLoading
+        ? 'Sending…'
+        : resendCountdown > 0
+          ? `Resend in ${resendCountdown}s`
+          : phone ? 'Send reset link' : 'Send Reset Link'}
+      <ArrowRight size={19} aria-hidden="true" />
+    </button>
+  );
+  const schoolSubmit = (
+    <button
+      type="submit"
+      form="auth-school-form"
+      className="auth-live-primary"
+      disabled={isLoading}
+    >
+      {isLoading ? 'Signing in…' : 'Sign in'}
+      <ArrowRight size={19} aria-hidden="true" />
+    </button>
+  );
+  // Phone, Log in: where a new student goes (it stands in for the Create account / Log in switch), then For
+  // schools and the two documents on the bottom line.
+  const startAccount = () => {
+    // After a failed sign-in, a typed username is not an email address; start clean.
+    if (error === LOGIN_FAILED_MESSAGE && !email.includes('@')) setEmail('');
+    setRegisterStep(1);
+    navigate('register');
+  };
+  // The two documents, where the card had them: Log in, Create an account and For schools (on its last step the
+  // consent sentence carries them). Under the main button, at the right of the bottom line, as on Log in; they
+  // step aside with the rest of the footer while the keyboard is up.
+  const phoneLegal = (
+    <nav className="auth-phone-legal" aria-label="Legal documents">
+      <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('privacy')}>Privacy Notice</TextButton>
+      <TextButton className="auth-phone-underline" onClick={() => setLegalDoc('terms')}>Terms of Use</TextButton>
+    </nav>
+  );
+  const phoneLoginFooter = (
+    <>
+      {loginSubmit}
+      {providers}
+      <p className="auth-phone-account">
+        <span>No account yet?</span>{' '}
+        <TextButton className="auth-phone-underline" onClick={startAccount}>Create an account</TextButton>
+      </p>
+      <div className="auth-phone-minor">
+        <TextButton arrow="forward" onClick={() => navigate('gc')}>For schools</TextButton>
+        {phoneLegal}
+      </div>
+    </>
+  );
+  const withLegal = (main: React.ReactNode) => (
+    <>
+      {main}
+      <div className="auth-phone-minor auth-phone-minor--legal">{phoneLegal}</div>
+    </>
+  );
+  const phoneFooter = !phone ? undefined
+    : view === 'login' ? phoneLoginFooter
+    : view === 'register' ? (registerStep < 4 ? withLegal(registerSubmit) : registerSubmit)
+    : view === 'forgot' ? (resetSent ? resendButton : resetSubmit)
+    : view === 'gc' ? withLegal(schoolSubmit)
+    : undefined;
+
   return (
     <AccountCard
       devButton={devButtons}
@@ -1009,8 +1145,12 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
       onAvatarChange={setAvatar}
       onWelcome={() => navigate('welcome')}
       onSchoolAccess={() => navigate(view === 'gc' ? 'login' : 'gc')}
+      phone={phone}
+      onBack={phoneBack}
+      footer={phoneFooter}
     >
-      {(view === 'register' || view === 'login') && (
+      {/* The phone has no switch: Log in carries "No account yet? Create an account" (phoneLoginFooter). */}
+      {!phone && (view === 'register' || view === 'login') && (
         <div className="auth-live-switch" aria-label="Account options">
           <button
             type="button"
@@ -1052,7 +1192,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
             <>
               <div className="auth-live-heading">
                 <h1 ref={characterHeadingRef} tabIndex={-1}>
-                  Your next step.
+                  {headline('Your next step.')}
                 </h1>
                 <p>A place for your subjects, your plans and what’s next.</p>
               </div>
@@ -1090,7 +1230,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
               </div>
               <div className="auth-live-heading">
                 <h1 ref={characterHeadingRef} tabIndex={-1}>
-                  {stepTitles[registerStep - 1]}
+                  {headline(stepTitles[registerStep - 1])}
                 </h1>
                 <p>{stepDescriptions[registerStep - 1]}</p>
               </div>
@@ -1101,6 +1241,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                 <Check size={16} aria-hidden="true" />
               </div>}
               <form
+                id="auth-register-form"
                 noValidate
                 onSubmit={(event) => {
                   event.preventDefault();
@@ -1117,7 +1258,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                   {registerStep === 1 && (
                     <>
                       <div className="auth-live-field">
-                        <label htmlFor="register-name">Your Name</label>
+                        <label htmlFor="register-name">{phone ? 'Your name' : 'Your Name'}</label>
                         <input
                           id="register-name"
                           {...fieldValidation('register-name')}
@@ -1236,33 +1377,21 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                   )}
                 </fieldset>
                 {errorMessage}
-                <div className="auth-live-actions">
-                  <button
-                    type="button"
-                    className="auth-live-quiet"
-                    disabled={isLoading}
-                    data-account-sound="skip"
-                    onClick={registrationBack}
-                  >
-                    <ArrowLeft size={17} aria-hidden="true" />
-                    Back
-                  </button>
-                  <button
-                    type="submit"
-                    className="auth-live-primary"
-                    disabled={
-                      isLoading ||
-                      (registerStep === 4 && (!avatar || !agreedToTerms))
-                    }
-                  >
-                    {isLoading
-                      ? 'Creating your account…'
-                      : registerStep === 4
-                        ? 'Create my account'
-                        : 'Continue'}
-                    <ArrowRight size={19} aria-hidden="true" />
-                  </button>
-                </div>
+                {!phone && (
+                  <div className="auth-live-actions">
+                    <button
+                      type="button"
+                      className="auth-live-quiet"
+                      disabled={isLoading}
+                      data-account-sound="skip"
+                      onClick={registrationBack}
+                    >
+                      <ArrowLeft size={17} aria-hidden="true" />
+                      Back
+                    </button>
+                    {registerSubmit}
+                  </div>
+                )}
                 {registerStep < 4 && (
                   <p className="auth-live-key-hint" aria-hidden="true">
                     ↵ Press Enter to continue
@@ -1275,11 +1404,12 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
             <>
               <div className="auth-live-heading">
                 <h1 ref={characterHeadingRef} tabIndex={-1}>
-                  Good to see you.
+                  {headline('Good to see you.')}
                 </h1>
                 <p>Your space is right where you left it.</p>
               </div>
               <form
+                id="auth-login-form"
                 noValidate
                 onSubmit={(event) => {
                   event.preventDefault();
@@ -1306,58 +1436,46 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                     Forgotten your password? {USERNAME_RESET_HELP}
                   </p>
                 )}
-                {error === LOGIN_FAILED_MESSAGE && (
+                {/* The phone's footer always offers "No account yet? Create an account". */}
+                {!phone && error === LOGIN_FAILED_MESSAGE && (
                   <div className="auth-live-no-account">
                     <span>No account yet?</span>
                     <button
                       type="button"
                       className="auth-live-secondary"
                       disabled={isLoading}
-                      onClick={() => {
-                        // A typed username is not an email address; start clean.
-                        if (!email.includes('@')) setEmail('');
-                        setRegisterStep(1);
-                        navigate('register');
-                      }}
+                      onClick={startAccount}
                     >
                       Create an account
                       <ArrowRight size={18} aria-hidden="true" />
                     </button>
                   </div>
                 )}
-                <div className="auth-live-actions">
-                  <button
-                    type="button"
-                    className="auth-live-quiet"
-                    disabled={isLoading}
-                    data-account-sound="skip"
-                    onClick={() => navigate('welcome')}
-                  >
-                    <ArrowLeft size={17} aria-hidden="true" />
-                    Back
-                  </button>
-                  <button
-                    type="submit"
-                    className="auth-live-primary"
-                    disabled={isLoading || signInPaused}
-                  >
-                    {isLoading
-                      ? 'Signing in…'
-                      : signInPaused
-                        ? `Try again in ${Math.ceil((signInPausedUntil - pauseNow) / 1000)}s`
-                        : 'Sign in'}
-                    <ArrowRight size={19} aria-hidden="true" />
-                  </button>
-                </div>
+                {!phone && (
+                  <div className="auth-live-actions">
+                    <button
+                      type="button"
+                      className="auth-live-quiet"
+                      disabled={isLoading}
+                      data-account-sound="skip"
+                      onClick={() => navigate('welcome')}
+                    >
+                      <ArrowLeft size={17} aria-hidden="true" />
+                      Back
+                    </button>
+                    {loginSubmit}
+                  </div>
+                )}
               </form>
-              {providers}
+              {/* The phone has "or" and Continue with Apple directly under Sign in, in the footer. */}
+              {!phone && providers}
             </>
           )}
           {view === 'forgot' && (
             <>
               <div className="auth-live-heading">
                 <h1 ref={characterHeadingRef} tabIndex={-1}>
-                  {resetSent ? 'Check your inbox.' : 'Let’s get you back in.'}
+                  {headline(resetSent ? 'Check your inbox.' : 'Let’s get you back in.')}
                 </h1>
                 <p>
                   {resetSent
@@ -1393,33 +1511,25 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                     </button>
                   </div>
                   {errorMessage}
-                  <div className="auth-live-actions">
-                    <button
-                      type="button"
-                      className="auth-live-quiet"
-                      disabled={isLoading}
-                      data-account-sound="skip"
-                      onClick={() => navigate('login')}
-                    >
-                      <ArrowLeft size={17} aria-hidden="true" />
-                      Back
-                    </button>
-                    <button
-                      type="button"
-                      className="auth-live-primary"
-                      disabled={isLoading || resendCountdown > 0}
-                      onClick={handleForgotPassword}
-                    >
-                      {isLoading
-                        ? 'Sending…'
-                        : resendCountdown > 0
-                          ? `Resend in ${resendCountdown}s`
-                          : 'Resend email'}
-                    </button>
-                  </div>
+                  {!phone && (
+                    <div className="auth-live-actions">
+                      <button
+                        type="button"
+                        className="auth-live-quiet"
+                        disabled={isLoading}
+                        data-account-sound="skip"
+                        onClick={() => navigate('login')}
+                      >
+                        <ArrowLeft size={17} aria-hidden="true" />
+                        Back
+                      </button>
+                      {resendButton}
+                    </div>
+                  )}
                 </>
               ) : (
                 <form
+                  id="auth-reset-form"
                   noValidate
                   onSubmit={(event) => {
                     event.preventDefault();
@@ -1430,30 +1540,21 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                     {emailField('reset-email')}
                   </fieldset>
                   {errorMessage}
-                  <div className="auth-live-actions">
-                    <button
-                      type="button"
-                      className="auth-live-quiet"
-                      disabled={isLoading}
-                      data-account-sound="skip"
-                      onClick={() => navigate('login')}
-                    >
-                      <ArrowLeft size={17} aria-hidden="true" />
-                      Back
-                    </button>
-                    <button
-                      type="submit"
-                      className="auth-live-primary"
-                      disabled={isLoading || resendCountdown > 0}
-                    >
-                      {isLoading
-                        ? 'Sending…'
-                        : resendCountdown > 0
-                          ? `Resend in ${resendCountdown}s`
-                          : 'Send Reset Link'}
-                      <ArrowRight size={19} aria-hidden="true" />
-                    </button>
-                  </div>
+                  {!phone && (
+                    <div className="auth-live-actions">
+                      <button
+                        type="button"
+                        className="auth-live-quiet"
+                        disabled={isLoading}
+                        data-account-sound="skip"
+                        onClick={() => navigate('login')}
+                      >
+                        <ArrowLeft size={17} aria-hidden="true" />
+                        Back
+                      </button>
+                      {resetSubmit}
+                    </div>
+                  )}
                 </form>
               )}
             </>
@@ -1468,11 +1569,12 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
               </div>
               <div className="auth-live-heading">
                 <h1 ref={characterHeadingRef} tabIndex={-1}>
-                  Hello, school team.
+                  {headline('Hello, school team.')}
                 </h1>
                 <p>Sign in to your school’s shared workspace.</p>
               </div>
               <form
+                id="auth-school-form"
                 noValidate
                 onSubmit={(event) => {
                   event.preventDefault();
@@ -1501,32 +1603,28 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
                   {passwordField('gc-password')}
                 </fieldset>
                 {errorMessage}
-                <div className="auth-live-actions">
-                  <button
-                    type="button"
-                    className="auth-live-quiet"
-                    disabled={isLoading}
-                    data-account-sound="skip"
-                    onClick={() => navigate(schoolFrom)}
-                  >
-                    <ArrowLeft size={17} aria-hidden="true" />
-                    Back
-                  </button>
-                  <button
-                    type="submit"
-                    className="auth-live-primary"
-                    disabled={isLoading}
-                  >
-                    {isLoading ? 'Signing in…' : 'Sign in'}
-                    <ArrowRight size={19} aria-hidden="true" />
-                  </button>
-                </div>
+                {!phone && (
+                  <div className="auth-live-actions">
+                    <button
+                      type="button"
+                      className="auth-live-quiet"
+                      disabled={isLoading}
+                      data-account-sound="skip"
+                      onClick={() => navigate(schoolFrom)}
+                    >
+                      <ArrowLeft size={17} aria-hidden="true" />
+                      Back
+                    </button>
+                    {schoolSubmit}
+                  </div>
+                )}
               </form>
             </>
           )}
         </MotionDiv>
       </AnimatePresence>
-      {(view !== 'register' || registerStep < 4) && <nav className="auth-live-legal" aria-label="Legal documents">
+      {/* The phone keeps the two documents on Log in's bottom line (phoneLoginFooter), as the boards draw it. */}
+      {!phone && (view !== 'register' || registerStep < 4) && <nav className="auth-live-legal" aria-label="Legal documents">
         <button type="button" className="auth-live-link" onClick={() => setLegalDoc('privacy')}>Privacy Notice</button>
         <button type="button" className="auth-live-link" onClick={() => setLegalDoc('terms')}>Terms of Use</button>
       </nav>}
