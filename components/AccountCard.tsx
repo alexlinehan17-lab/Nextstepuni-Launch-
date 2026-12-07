@@ -16,7 +16,10 @@ import AccountCrewPicker from './AccountCrewPicker';
 import { DEFAULT_PERSONAL_STAR_CREW_ID, getPersonalStarCrew } from '../data/personalStarCrew';
 import { useModal } from '../hooks/useModal';
 import { useDeckSound } from './immersiveDeck/useDeckSound';
+import { PinnedFooter, TopBar, useTouchKeyboardOpen } from './ui/Bars';
+import { IconButton } from './ui/Button';
 import './account-live.css';
+import './auth-phone.css';
 
 export const AuthWordmark = () => (
   <span className="auth-live-wordmark">
@@ -35,38 +38,19 @@ interface AccountCardProps {
   onAvatarChange: (avatar: string) => void;
   onWelcome: () => void;
   onSchoolAccess: () => void;
+  /** The iPhone app (hooks/useNativePhone.ts): the page is the paper, with the shared bar and pinned footer. */
+  phone?: boolean;
+  /** Phone: the one back arrow, top left. Left out on Log in, which has the wordmark there instead. */
+  onBack?: () => void;
+  /** Phone: the pinned footer, under the thumb (the main button first). */
+  footer?: React.ReactNode;
 }
-export default function AccountCard({
-  children,
-  devButton,
-  view,
-  registerStep,
-  avatar,
-  name,
-  school,
-  busy,
-  onAvatarChange,
-  onWelcome,
-  onSchoolAccess,
-}: AccountCardProps) {
-  const [pickerOpen, setPickerOpen] = useState(false);
-  const [draftAvatar, setDraftAvatar] = useState(avatar || DEFAULT_PERSONAL_STAR_CREW_ID);
-  const draftCharacter = getPersonalStarCrew(draftAvatar);
-  const reducedMotion = useReducedMotion();
-  const measure = useRef<HTMLDivElement>(null);
-  const [contentHeight, setContentHeight] = useState<number>();
-  useLayoutEffect(() => {
-    const node = measure.current;
-    if (!node || typeof ResizeObserver === 'undefined') return;
-    const update = () => {
-      const height = Math.ceil(node.getBoundingClientRect().height);
-      if (height > 60) setContentHeight(height);
-    };
-    update();
-    const observer = new ResizeObserver(update);
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
+
+/** Less than this off the view's height is a toolbar coming and going, not a keyboard. */
+const KEYBOARD_MIN_HEIGHT = 120;
+
+/** The sign-in's sounds: the switch the student can turn off, and a cue on every press. */
+function useAccountSound() {
   const [soundEnabled, setSoundEnabled] = useState(() => {
     try {
       return localStorage.getItem('nextstepuni:account-sound') !== 'off';
@@ -101,10 +85,165 @@ export default function AccountCard({
       button.matches(':disabled, [aria-disabled="true"], :has([data-disabled])')
     )
       return;
-    const cue = button.dataset.accountSound;
+    // The phone's back arrow is the shared bar's, which takes no cue of its own: it sounds as Back always has.
+    const cue = button.dataset.accountSound ?? (button.closest('.auth-phone-bar .ui-bar-slot:first-child') ? 'skip' : undefined);
     if (cue === 'off') return;
     play(cue === 'save' || cue === 'swipe' || cue === 'skip' ? cue : 'tap');
   };
+  return { soundEnabled, toggleSound, playControlSound };
+}
+
+/**
+ * The sign-in on the iPhone app (Alex, 7 Dec 2026: A's layout, "I love A", with D1's type). No card and no tilted
+ * sheets: the shared top bar (the wordmark and the sound switch on Log in, the one back arrow everywhere else), the
+ * screen's own words on the white page, and the pinned footer with the main button under the thumb. While the
+ * keyboard is up the page takes only the height still showing, so the footer sits on the keyboard, and the
+ * headline tightens (auth-phone.css, [data-typing]).
+ */
+function PhoneAccountFrame({ children, view, registerStep, onBack, footer }: {
+  children: React.ReactNode;
+  view: string;
+  registerStep: number;
+  onBack?: () => void;
+  footer?: React.ReactNode;
+}) {
+  const { soundEnabled, toggleSound, playControlSound } = useAccountSound();
+  const typing = useTouchKeyboardOpen();
+  const page = useRef<HTMLElement>(null);
+  const body = useRef<HTMLDivElement>(null);
+  // iOS keeps the page its full height behind the keyboard. Take the height that is still showing instead, so
+  // the pinned footer rides up with the keyboard (and back down with it). iOS also scrolls the whole document
+  // when the keyboard rises (101pt on an iPhone 17 Pro, measured in the simulator on 7 Dec 2026), which would
+  // carry the bar under the clock: the page follows what is showing, by a relative offset that moves nothing
+  // else. While a keyboard really is up (the view is well short of its full height) the footer no longer keeps
+  // room for the home bar, so the button sits on the keyboard.
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    const node = page.current;
+    if (!viewport || !node) return undefined;
+    let tallest = viewport.height;
+    const update = () => {
+      // A pinch zoom is the student's: leave the page alone while it lasts.
+      if (viewport.scale !== 1) return;
+      tallest = Math.max(tallest, viewport.height);
+      node.style.setProperty('--auth-viewport', `${viewport.height}px`);
+      node.style.setProperty('--auth-viewport-top', `${Math.max(0, viewport.pageTop)}px`);
+      node.toggleAttribute('data-keyboard', tallest - viewport.height > KEYBOARD_MIN_HEIGHT);
+    };
+    update();
+    viewport.addEventListener('resize', update);
+    viewport.addEventListener('scroll', update);
+    return () => {
+      viewport.removeEventListener('resize', update);
+      viewport.removeEventListener('scroll', update);
+    };
+  }, []);
+  // Each screen starts at its top, not where the one before was scrolled to.
+  useEffect(() => {
+    if (body.current) body.current.scrollTop = 0;
+  }, [view, registerStep]);
+  const registering = view === 'register';
+  const SoundGlyph = soundEnabled ? Volume2 : VolumeX;
+  return (
+    <main
+      ref={page}
+      className="auth-live auth-phone theme-compat frame-page-cover"
+      data-view={view}
+      data-typing={typing ? '' : undefined}
+      onClickCapture={playControlSound}
+    >
+      <TopBar
+        className="auth-phone-bar"
+        leave={onBack ? { kind: 'back', onPress: onBack } : undefined}
+        lead={onBack ? undefined : <span className="auth-phone-wordmark"><AuthWordmark /></span>}
+        action={onBack ? (registering ? <span className="ui-readout auth-phone-count" aria-hidden="true">{registerStep} / 4</span> : undefined) : (
+          <IconButton
+            label={soundEnabled ? 'Mute sounds' : 'Turn sounds on'}
+            aria-pressed={soundEnabled}
+            data-account-sound="off"
+            onClick={toggleSound}
+            icon={<SoundGlyph className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" focusable="false" />}
+          />
+        )}
+        below={registering ? (
+          <div className="auth-phone-steps" aria-hidden="true">
+            {[1, 2, 3, 4].map(step => <i key={step} data-done={step <= registerStep ? '' : undefined} />)}
+          </div>
+        ) : undefined}
+      />
+      <div ref={body} className="auth-phone-body">
+        {registering && (
+          <span className="auth-live-sr" role="status" aria-label={`Account creation, step ${registerStep} of 4`}>
+            Step {registerStep} of 4
+          </span>
+        )}
+        {children}
+      </div>
+      {footer ? <PinnedFooter className="auth-phone-foot">{footer}</PinnedFooter> : null}
+    </main>
+  );
+}
+
+export default function AccountCard({
+  children,
+  devButton,
+  view,
+  registerStep,
+  avatar,
+  name,
+  school,
+  busy,
+  onAvatarChange,
+  onWelcome,
+  onSchoolAccess,
+  phone = false,
+  onBack,
+  footer,
+}: AccountCardProps) {
+  if (phone) {
+    return <PhoneAccountFrame view={view} registerStep={registerStep} onBack={onBack} footer={footer}>{children}</PhoneAccountFrame>;
+  }
+  return (
+    <CardAccountFrame devButton={devButton} view={view} registerStep={registerStep} avatar={avatar} name={name} school={school}
+      busy={busy} onAvatarChange={onAvatarChange} onWelcome={onWelcome} onSchoolAccess={onSchoolAccess}>
+      {children}
+    </CardAccountFrame>
+  );
+}
+
+/** The website and the iPad: the card on the page with its two tilted sheets, as it has been. */
+function CardAccountFrame({
+  children,
+  devButton,
+  view,
+  registerStep,
+  avatar,
+  name,
+  school,
+  busy,
+  onAvatarChange,
+  onWelcome,
+  onSchoolAccess,
+}: Omit<AccountCardProps, 'phone' | 'onBack' | 'footer'>) {
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [draftAvatar, setDraftAvatar] = useState(avatar || DEFAULT_PERSONAL_STAR_CREW_ID);
+  const draftCharacter = getPersonalStarCrew(draftAvatar);
+  const reducedMotion = useReducedMotion();
+  const measure = useRef<HTMLDivElement>(null);
+  const [contentHeight, setContentHeight] = useState<number>();
+  useLayoutEffect(() => {
+    const node = measure.current;
+    if (!node || typeof ResizeObserver === 'undefined') return;
+    const update = () => {
+      const height = Math.ceil(node.getBoundingClientRect().height);
+      if (height > 60) setContentHeight(height);
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+  const { soundEnabled, toggleSound, playControlSound } = useAccountSound();
   const picker = useRef<HTMLDivElement>(null);
   useModal(pickerOpen, () => setPickerOpen(false), picker);
   return (

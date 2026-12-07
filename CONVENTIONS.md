@@ -76,6 +76,12 @@ Because an iPad is 768 wide or more, a stylesheet's laptop layout in `@media (mi
 also require "not the mobile app design": `index.tsx` marks `<html>` with `app-phone-design` at boot from the same rule,
 and each selector in such a block starts with `:where(:root:not(.app-phone-design))` (zero specificity). Guard:
 `test/phoneDesignScope.guard.test.ts` (3 Dec 2026; the iPad simulator showed eight screens squeezed without it).
+Narrower still, `useNativePhone` (`hooks/useNativePhone.ts`) is the iPhone app alone: native, not an iPad, at a
+phone's width. A screen the phone app draws differently from BOTH the website and the iPad asks it. The first is
+sign-in (Alex, 7 Dec 2026): on the phone `AccountCard` drops the card for the shared `TopBar` and `PinnedFooter`
+(`components/auth-phone.css`, every rule under `.auth-live.auth-phone`), and `LoginPage` places each screen's one
+main button in that footer, tied to its form by `form="auth-…-form"`, instead of beside Back. The words, checks and
+handlers are the same on both; `test/signInPhone.test.tsx` holds the phone frame and that the iPad and web keep the card.
 
 ---
 
