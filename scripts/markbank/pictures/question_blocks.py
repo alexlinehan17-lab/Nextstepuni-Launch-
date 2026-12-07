@@ -14,7 +14,7 @@ import collections, functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page_layout, corpus_path, page_count, IMAGE, is_scheme
 from choices import PAGE_CHOICES
-from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts, blank_grids, writing_boxes
+from blocks import MARKS_TOTAL, content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts, blank_grids, writing_boxes
 
 ROMANS = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii']
 NUMBER = [re.compile(r'^(\d{1,2})\.(?=\s|$|\()'), re.compile(r'^Question\s+(\d{1,2})\b\.?', re.I), re.compile(r'^Q\.?\s?(\d{1,2})\b[.:]?'),
@@ -244,8 +244,10 @@ def trim_answer_space(L, y0, y1):
 
 
 def band_has_print(L, y0, y1):
-    """Words, a picture or a real drawing in the band: a band left holding only the rim of a box is dropped."""
-    if any(l['y0'] >= y0 - 2 and l['y1'] <= y1 + 2 and not RULE_ONLY.match(l['text']) for l in content_lines(L)):
+    """Words, a picture or a real drawing in the band: a band left holding only the rim of a box, or only a marks
+    total ("75 marks", blocks.MARKS_TOTAL), is dropped."""
+    if any(l['y0'] >= y0 - 2 and l['y1'] <= y1 + 2 and not RULE_ONLY.match(l['text']) and not MARKS_TOTAL.match(' '.join(l['text'].split()))
+           for l in content_lines(L)):
         return True
     if any(b[3] > y0 + 2 and b[1] < y1 - 2 for b in L['images']):
         return True

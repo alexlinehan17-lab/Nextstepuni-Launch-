@@ -139,14 +139,18 @@ def neighbours_in(card, path, cuts):
 
 def stray_furniture(path, cuts):
     """A line the paper prints for the candidate to turn over ("This question continues on the next page.") drawn
-    on the card by the cut, or None. The cutter reads it as page furniture (blocks.is_footer)."""
+    on the card by the cut, or a piece of the cut that holds nothing but a marks total ("75 marks"), or None. The
+    cutter reads the first as page furniture (blocks.is_footer) and drops the second (band_has_print)."""
     from layout import page_layout
-    from blocks import CONTINUES, in_cut
+    from blocks import CONTINUES, MARKS_TOTAL, print_in_piece
     for c in cuts:
         L = page_layout(path, c[0])
-        for l in L['lines']:
-            if CONTINUES.match(' '.join(l['text'].split())) and in_cut(c[1:], (l['x0'] + l['x1']) / 2 / L['w'], (l['y0'] + l['y1']) / 2 / L['h']):
-                return 'page %d: "%s"' % (c[0], ' '.join(l['text'].split())[:60])
+        drawn, pictured = print_in_piece(L, c[1:])
+        for text in drawn:
+            if CONTINUES.match(text):
+                return 'page %d: "%s"' % (c[0], text[:60])
+        if drawn and all(MARKS_TOTAL.match(text) for text in drawn) and not pictured:
+            return 'page %d: a piece holding only "%s"' % (c[0], drawn[0][:30])
     return None
 
 
