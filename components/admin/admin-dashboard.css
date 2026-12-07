@@ -232,3 +232,6 @@
 .adm-ruled { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hairline); }
 .adm-ruled > li { padding: 10px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-primary); font-size: 15px; line-height: 21px; }
 @media (min-width: 1000px) { .adm-cover { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; } }
+
+/* Points to check (AdminPointsCheck.tsx): "1,240 JP" with a normal space; even digits widen the space. */
+.adm-unit-plain { font-variant-numeric: normal; }

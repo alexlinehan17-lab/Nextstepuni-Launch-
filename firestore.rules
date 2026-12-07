@@ -322,7 +322,7 @@ service cloud.firestore {
                'start', 'session-start', 'session', 'logged', 'card', 'due-cleared',
                'daily10', 'atlas', 'atlas-topic', 'paper', 'paper-section',
                'paper-debrief', 'listening', 'listening-section', 'reflex',
-               'week-plan', 'setup', 'shield-buy']
+               'setup', 'shield-buy']
           && request.resource.data.ref is string
           && request.resource.data.ref.size() <= 200
           && request.resource.data.data is map

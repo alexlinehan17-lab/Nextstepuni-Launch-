@@ -7,6 +7,7 @@
  * and "Where your points came from". `npx vite`, then /journey-dev.html.
  *   ?theme=dark      dark mode
  *   ?part=sheet      only the atlas sheet, open
+ *   ?part=admin      the admin's Points to check page, on sample tallies
  * Never part of the production build (vite.config.ts lists its HTML inputs).
  */
 import React, { useState } from 'react';
@@ -15,6 +16,8 @@ import StreakRow from './components/journey/StreakRow';
 import { AtlasDoneSheet } from './components/journey/AtlasDone';
 import { PointsHistoryView, type LedgerEntry } from './components/journey/PointsHistory';
 import { Button } from './components/ui/Button';
+import AdminPointsCheck, { pointsCheck, type PointsCheckRecord } from './components/AdminPointsCheck';
+import { irishDay, mondayOf } from './functions/src/journeyRules';
 import type { StreakView } from './functions/src/journeyRules';
 import type { GapKind } from './components/PaperTrail/attemptStore';
 import './index.css';
@@ -23,6 +26,8 @@ import './components/ui/parts.css';
 import './components/home-next-step.css';
 import './components/PaperTrail/atlas.css';
 import './components/dashboard/progress/my-progress.css';
+import './components/gc/gc-8a.css';
+import './components/admin/admin-dashboard.css';
 
 const params = new URLSearchParams(window.location.search);
 if (params.get('theme') === 'dark') document.documentElement.classList.add('dark');
@@ -65,4 +70,18 @@ function Harness() {
   </main>;
 }
 
-createRoot(document.getElementById('root')!).render(<Harness />);
+/** Sample tallies: a class of ordinary weeks, one far above, one rushing (no real students). */
+function AdminHarness() {
+  const monday = mondayOf(irishDay(Date.now()));
+  const names = ['Aoife', 'Cian', 'Saoirse', 'Darragh', 'Niamh', 'Oisín', 'Ciara', 'Fionn', 'Róisín', 'Tadhg', 'Éabha', 'Seán'];
+  const records: PointsCheckRecord[] = names.map((name, i) => ({
+    uid: `s${i}`, name: `${name} Sample`, school: 'marino',
+    journey: { wk: { w: monday, jp: 90 + i * 15, rf: i === 3 ? 22 : 1 } },
+  }));
+  records.push({ uid: 'far', name: 'Méabh Sample', school: 'marino', journey: { wk: { w: monday, jp: 1240, rf: 2 } } });
+  return <div className="gc8 adm"><aside className="gc8-side frame-page" aria-label="Admin dashboard" /><div className="gc8-col"><main className="gc8-main adm-main">
+    <AdminPointsCheck weeks={pointsCheck(records, Date.now())} loading={false} unavailable={null} schoolLabel={() => 'Marino College'} />
+  </main></div></div>;
+}
+
+createRoot(document.getElementById('root')!).render(part === 'admin' ? <AdminHarness /> : <Harness />);

@@ -43,6 +43,7 @@ import AdminFeedbackInbox, { loadNewFeedback } from './AdminFeedbackInbox';
 import AdminFunnelPanel, { funnelSummary, loadFunnelCounts } from './AdminFunnelPanel';
 import AdminGcAccessPanel from './AdminGcAccessPanel';
 import AdminProgrammePanel from './AdminProgrammePanel';
+import AdminPointsCheck, { pointsCheck } from './AdminPointsCheck';
 import { reauthMethodFor, reauthenticateCurrentUser } from '../utils/reauthenticate';
 import { yearGroupToCurriculumLevel } from '../utils/authUtils';
 import { TopBar, TabBar, type TabBarItem } from './ui/Bars';
@@ -94,6 +95,7 @@ type AdminView =
   | 'schools'
   | 'years'
   | 'funnel'
+  | 'points'
   | 'feedback'
   | 'gc-access';
 
@@ -558,6 +560,15 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
     };
   }), [allCourses, studentData]);
 
+  // Points to check (Alex, 6 Dec 2026): the server's weekly tallies on each progress doc, every school.
+  const pointsWeeks = useMemo(() => pointsCheck(studentData.map(record => ({
+    uid: record.user.uid,
+    name: record.user.name,
+    school: record.user.school,
+    journey: (record.progress as { journey?: unknown }).journey,
+  })), Date.now()), [studentData]);
+  const pointsToCheck = pointsWeeks.thisWeek.flagged.length;
+
   const schoolOptions = useMemo(() => {
     const values = new Set<string>(SCHOOLS.map(school => school.id));
     enrichedData.forEach(record => values.add(record.user.school || NOT_SET));
@@ -646,10 +657,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
   const openStudent = !wide && openStudentUid ? enrichedData.find(record => record.user.uid === openStudentUid) ?? null : null;
 
   const currentPlace: Place = activeView === 'years' ? 'schools'
-    : activeView === 'funnel' ? 'overview'
-      : activeView === 'gc-access' ? (returnView === 'years' ? 'schools' : returnView === 'funnel' || returnView === 'gc-access' ? 'overview' : returnView as Place)
+    : activeView === 'funnel' || activeView === 'points' ? 'overview'
+      : activeView === 'gc-access' ? (returnView === 'years' ? 'schools' : returnView === 'funnel' || returnView === 'points' || returnView === 'gc-access' ? 'overview' : returnView as Place)
         : activeView as Place;
-  const sideCurrent: AdminView = activeView === 'years' ? 'schools' : activeView === 'funnel' ? 'overview' : activeView;
+  const sideCurrent: AdminView = activeView === 'years' ? 'schools' : activeView === 'funnel' || activeView === 'points' ? 'overview' : activeView;
 
   const schoolMenu = (
     <Menu
@@ -696,6 +707,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
             onPress={() => go('feedback')}
           />
         : <Row title="Feedback inbox" meta="Anonymous student voice" onPress={() => go('feedback')} />}
+      <Row
+        title={isLoading || loadError ? 'Points to check' : pointsToCheck > 0 ? `${pointsToCheck} student${pointsToCheck === 1 ? '' : 's'} to check in points` : 'Nothing unusual in points this week'}
+        meta="Journey Points · this week and last"
+        onPress={() => go('points')}
+      />
     </ul>
   );
 
@@ -908,7 +924,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
 
   // ── What fills the page ──
   const leaveTo: { view: AdminView; label: string } | null = openStudent ? { view: 'students', label: 'Students' }
-    : activeView === 'funnel' ? { view: 'overview', label: 'Overview' }
+    : activeView === 'funnel' || activeView === 'points' ? { view: 'overview', label: 'Overview' }
       : activeView === 'gc-access' && !wide ? { view: returnView, label: 'Back' }
         : null;
   const leave = () => {
@@ -940,6 +956,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
               <AdminProgrammePanel schoolFilter={schoolFilter} yearFilter={yearFilter} allCourses={allCourses} wide={roomy} />
             </>
           )
+            : activeView === 'points' ? <AdminPointsCheck weeks={pointsWeeks} loading={isLoading} unavailable={studentsUnavailable} schoolLabel={displaySchool} />
             : activeView === 'funnel' ? <AdminFunnelPanel />
               : activeView === 'feedback' ? <AdminFeedbackInbox />
                 : <AdminGcAccessPanel />;
@@ -1031,7 +1048,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
           <AdminFunnelPanel onBack={() => go('overview')} />
         ) : (
           <main className="gc8-main adm-main">
-            {wide && activeView === 'funnel' && (
+            {wide && (activeView === 'funnel' || activeView === 'points') && (
               <div className="adm-backrow">
                 <TextButton tone="quiet" className="adm-back" aria-label="Back to Overview" onClick={() => go('overview')}>
                   <ChevronLeft className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" />Overview

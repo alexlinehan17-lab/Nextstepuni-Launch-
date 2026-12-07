@@ -156,7 +156,6 @@ export const JOURNEY_RATES = {
   daily10: { jp: 20, thinkPerCard: 20 },
   listening: { whole: 30, wholePerDay: 2, section: 8, sectionsPerDay: 2, againAfterDays: 30, playThrough: 0.9 },
   reflex: { round: 5, perDay: 3, minQuestions: 5 },
-  weekPlan: { jp: 20, minBlocks: 3 },
   setup: {
     jp: 15,
     tools: ['points-passport', 'future-finder', 'college-compass', 'coursework-companion', 'comeback-engine'],
@@ -284,7 +283,11 @@ export interface JourneyState {
   rest: { from: string; days: number[] }[];
   bought: { day: string; n: number }[];
   ms: { m7?: string; m14?: string; m30?: number; m60?: number; m100?: number };
-  wk: { w: string; b5?: number; ball?: number; kinds: string[]; mix?: number; plan?: number };
+  /** This week: bonuses paid, kinds of study, and (for the admin's weekly check)
+   *  JP earned and attempts refused for rushing. */
+  wk: { w: string; b5?: number; ball?: number; kinds: string[]; mix?: number; jp?: number; rf?: number };
+  /** Last week's tallies, kept for the admin's weekly check. */
+  pw?: { w: string; jp: number; rf: number };
   rv: { cur: number; last?: string; p7?: string };
   ss: Record<string, RecentSession>;
   /** JP from logged study, by the day studied (last 8 days). */
@@ -323,6 +326,10 @@ export interface LedgerLine {
   jp: number;
   /** Why a line paid nothing, in the student's words. */
   reason?: string;
+  /** 1 when the attempt was refused for rushing (an answer shown before its think
+   *  time, too many too quickly, a clock or recording cut short). The admin's
+   *  weekly check counts these (Alex, 6 Dec 2026). */
+  rush?: 1;
 }
 
 export interface JourneyOutcome {
@@ -369,7 +376,6 @@ export const JOURNEY_EVENT_KINDS = [
   'listening',
   'listening-section',
   'reflex',
-  'week-plan',
   'setup',
   'shield-buy',
 ] as const;
@@ -612,7 +618,10 @@ function settle(state: JourneyState, today: string): void {
   // Keep the rest-day choice in force on the settled day and every later one.
   const keepFrom = state.rest.reduce((idx, entry, i) => (entry.from <= state.cp.day ? i : idx), 0);
   state.rest = state.rest.slice(keepFrom);
-  if (state.wk.w !== mondayOf(today)) state.wk = { w: mondayOf(today), kinds: [] };
+  if (state.wk.w !== mondayOf(today)) {
+    state.pw = { w: state.wk.w, jp: num(state.wk.jp), rf: num(state.wk.rf) };
+    state.wk = { w: mondayOf(today), kinds: [] };
+  }
 }
 
 /** A change of rest days counts from tomorrow, so a missed day can't be renamed a rest day. */
@@ -733,6 +742,11 @@ function reviewRun(state: JourneyState, day: string, lines: LedgerLine[]): void 
 
 function zero(label: string, reason: string): LedgerLine {
   return { label, jp: 0, reason };
+}
+
+/** A refusal for rushing: pays nothing, and counts toward the admin's weekly check. */
+function rushed(label: string, reason: string): LedgerLine {
+  return { label, jp: 0, reason, rush: 1 };
 }
 
 function str(value: unknown, max = 120): string {
@@ -903,11 +917,11 @@ export function applyJourneyEvent(input: {
         break;
       }
       if (revealedAt - shownAt < think * 1000) {
-        lines.push(zero(label, `Answer shown before the think time (${think} seconds).`));
+        lines.push(rushed(label, `Answer shown before the think time (${think} seconds).`));
         break;
       }
       if (!spendEffort(state, nowMs, think)) {
-        lines.push(zero(label, 'Too many cards too quickly.'));
+        lines.push(rushed(label, 'Too many cards too quickly.'));
         break;
       }
       const log = dayLog(state, today);
@@ -949,7 +963,7 @@ export function applyJourneyEvent(input: {
         break;
       }
       if (cards < 1 || !spendEffort(state, nowMs, Math.min(cards, 10) * R.daily10.thinkPerCard)) {
-        lines.push(zero(label, 'Too quick to count.'));
+        lines.push(rushed(label, 'Too quick to count.'));
         break;
       }
       log.d10 = 1;
@@ -972,11 +986,11 @@ export function applyJourneyEvent(input: {
       }
       const think = thinkSeconds(marks, R.atlas.thinkPerMark, R.atlas.thinkMin, R.atlas.thinkMax);
       if (openedAt < recentStart || !notFuture(doneAt) || doneAt - openedAt < think * 1000) {
-        lines.push(zero(label, `Done too quickly to count (${Math.round(think / 60)} min at least).`));
+        lines.push(rushed(label, `Done too quickly to count (${Math.round(think / 60)} min at least).`));
         break;
       }
       if (!spendEffort(state, nowMs, think)) {
-        lines.push(zero(label, 'Too many questions too quickly.'));
+        lines.push(rushed(label, 'Too many questions too quickly.'));
         break;
       }
       const log = dayLog(state, today);
@@ -1023,7 +1037,7 @@ export function applyJourneyEvent(input: {
         break;
       }
       if (startedAt < recentStart || !notFuture(endedAt) || allowMin <= 0 || endedAt - startedAt < allowMin * 60_000 * R.paper.minClockShare) {
-        lines.push(zero(label, "The clock has to run for at least half the paper's time."));
+        lines.push(rushed(label, "The clock has to run for at least half the paper's time."));
         break;
       }
       const log = dayLog(state, today);
@@ -1061,7 +1075,7 @@ export function applyJourneyEvent(input: {
       const endedAt = num(data.endedAt);
       const audioSec = num(data.audioSec);
       if (!ref || audioSec <= 0 || startedAt < recentStart || !notFuture(endedAt) || endedAt - startedAt < audioSec * 1000 * R.listening.playThrough) {
-        lines.push(zero(label, 'The recording has to play through.'));
+        lines.push(rushed(label, 'The recording has to play through.'));
         break;
       }
       const log = dayLog(state, today);
@@ -1125,21 +1139,13 @@ export function applyJourneyEvent(input: {
       const questions = Math.floor(num(data.questions));
       const log = dayLog(state, today);
       if (questions < R.reflex.minQuestions || !spendEffort(state, nowMs, questions * 5)) {
-        lines.push(zero(label, 'Too quick to count.'));
+        lines.push(rushed(label, 'Too quick to count.'));
       } else if (num(log.rx) >= R.reflex.perDay) {
         lines.push(zero(label, 'Three rounds a day pay.'));
       } else {
         log.rx = num(log.rx) + 1;
         lines.push({ label, jp: R.reflex.round });
       }
-      break;
-    }
-
-    case 'week-plan': {
-      const blocks = Math.floor(num(data.blocks));
-      if (state.wk.plan || blocks < R.weekPlan.minBlocks) break;
-      state.wk.plan = 1;
-      lines.push({ label: 'The week planned', jp: R.weekPlan.jp });
       break;
     }
 
@@ -1174,6 +1180,9 @@ export function applyJourneyEvent(input: {
 
   const earned = lines.reduce((sum, line) => sum + line.jp, 0);
   state.jt = num(state.jt) + earned;
+  state.wk.jp = num(state.wk.jp) + earned;
+  const rush = lines.filter(line => line.rush).length;
+  if (rush) state.wk.rf = num(state.wk.rf) + rush;
   state.js = num(state.js) + spent;
   return {
     state,

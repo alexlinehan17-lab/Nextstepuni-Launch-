@@ -24,6 +24,7 @@ import { PaperSheet, Row, List } from './ui/List';
 import { Sheet } from './ui/Sheet';
 import './college-compass-7.css';
 import { useCollegeCompass } from '../hooks/useCollegeCompass';
+import { useOptionalProgress } from '../contexts/ProgressContext';
 import { ToolJumpCard } from './ModuleShared';
 import { INSTITUTIONS } from './futureFinderData';
 import HearMeter from './collegeCompass/HearMeter';
@@ -212,6 +213,7 @@ const CollegeCompass: React.FC<CollegeCompassProps> = ({ uid, yearGroup, examSta
   const preview = mode === 'orientation';
 
   const { state, cycleItemStatus, setHearIndicators, setDareCategory, setTargetInstitutions } = useCollegeCompass(uid);
+  const progress = useOptionalProgress();
 
   // Resolve dates/statuses once. `new Date()` is the project "today".
   const profileEntryYear = examStartDate ? Number(examStartDate.slice(0, 4)) : undefined;
@@ -271,7 +273,10 @@ const CollegeCompass: React.FC<CollegeCompassProps> = ({ uid, yearGroup, examSta
 
   const targetCodes = state.targetInstitutionCodes ?? [];
   const toggleCollege = (code: string) => {
-    setTargetInstitutions(targetCodes.includes(code) ? targetCodes.filter(c => c !== code) : [...targetCodes, code]);
+    const adding = !targetCodes.includes(code);
+    setTargetInstitutions(adding ? [...targetCodes, code] : targetCodes.filter(c => c !== code));
+    // Journey Points: the first target college is this tool's set-up (+15, once ever).
+    if (adding && uid) progress?.sendJourneyEvent?.('setup', 'college-compass');
   };
 
   const embeddedFor = (stopId: string): React.ReactNode => {

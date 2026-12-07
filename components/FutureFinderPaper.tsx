@@ -18,6 +18,7 @@ import { Confirm, Sheet } from './ui/Sheet';
 import { PinnedFooter } from './ui/Bars';
 import { useFrameTask } from './ui/Frame';
 import { useBackStep } from '../contexts/NavigationContext';
+import { useOptionalProgress } from '../contexts/ProgressContext';
 import './future-finder-paper.css';
 import './future-finder-details.css';
 import './future-finder-7.css';
@@ -37,6 +38,7 @@ function Picker({ label, options, value, onChange }: { label: string; options: s
 
 export default function FutureFinderPaper({uid, profile, resultsOnly = false, onOpenCareerPaths}: {uid?: string; profile: StudentSubjectProfile; studentSubjects?: string[]; resultsOnly?: boolean; onOpenCareerPaths?: (paths: string[])=>void}) {
   const {saved: stored, isLoaded, persist, reset: resetStored} = useFutureFinderRevamped(uid);
+  const progress = useOptionalProgress();
   const points = useMemo(()=>computeTargetCAOPoints(profile),[profile]);
   const subjectNames = useMemo(()=>profile.subjects.map(subject=>subject.subjectName),[profile]);
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'results'>('intro');
@@ -101,6 +103,8 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
     if (at === questions.length - 1) {
       const ranked = computeAnalysis(responses,values,points,subjectNames).shown.slice(0,10).map(item=>item.course.code);
       persist({length,responses,valueResponses:values,picks:saved,compareCodes:compares,topMatches:ranked,rankingVersion:RECOMMENDATION_RANKING_VERSION,completedAt:new Date().toISOString(),updatedAt:new Date().toISOString()});
+      // Journey Points: finishing the questions is this tool's set-up (+15, once ever).
+      if (uid) progress?.sendJourneyEvent?.('setup', 'future-finder');
       changePhase('results');
     } else setAt(index => index + 1);
   };

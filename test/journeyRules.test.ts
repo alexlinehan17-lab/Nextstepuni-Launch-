@@ -7,6 +7,7 @@
  */
 import { describe, expect, it } from 'vitest';
 import {
+  JOURNEY_EVENT_KINDS,
   addDays,
   applyJourneyEvent,
   irishDay,
@@ -33,7 +34,7 @@ class Student {
   earned = 1000;
   spent = 0;
   progress: Omit<ProgressFacts, 'earned' | 'spent'> = { restDays: ['Sunday'] };
-  lines: { day: string; label: string; jp: number; reason?: string }[] = [];
+  lines: { day: string; label: string; jp: number; reason?: string; rush?: 1 }[] = [];
 
   send(nowMs: number, kind: string, ref = '', data: Record<string, unknown> = {}) {
     const event: JourneyEventInput = { kind, ref, data };
@@ -387,3 +388,45 @@ describe('Listening Studio, the Daily 10 and Command-Word Reflex', () => {
   });
 });
 
+
+describe('first set-ups and the admin weekly check (Alex, 6 Dec 2026)', () => {
+  it('pays 15 for the first set-up of each of the five tools, once ever', () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    expect(s.send(t, 'setup', 'points-passport').earned).toBe(15);
+    expect(s.send(t + MIN, 'setup', 'points-passport').earned).toBe(0);
+    expect(s.send(t + 2 * MIN, 'setup', 'some-other-tool').earned).toBe(0);
+    for (const tool of ['future-finder', 'college-compass', 'coursework-companion', 'comeback-engine']) {
+      expect(s.send(t + 3 * MIN, 'setup', tool).earned).toBe(15);
+    }
+    expect(s.state!.setup).toHaveLength(5);
+  });
+
+  it('no longer pays for planning the week', () => {
+    const s = new Student();
+    expect(JOURNEY_EVENT_KINDS as readonly string[]).not.toContain('week-plan');
+    expect(s.send(noon('2026-12-07'), 'week-plan', '', { blocks: 6 }).earned).toBe(0);
+  });
+
+  it("counts the week's JP and the attempts refused for rushing, not the daily limits", () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    expect(s.card(t, 'a').earned).toBe(2);
+    // Already paid today: a limit, not rushing.
+    expect(s.card(t + MIN, 'a').lines[0].rush).toBeUndefined();
+    // The answer shown before its think time: rushing.
+    const early = s.card(t + 2 * MIN, 'b', 10, { shownAt: t + 2 * MIN - 10_000, revealedAt: t + 2 * MIN - 2_000 });
+    expect(early.lines[0].rush).toBe(1);
+    expect(s.state!.wk).toMatchObject({ w: '2026-12-07', jp: 2, rf: 1 });
+  });
+
+  it('moves the week into last week on Monday', () => {
+    const s = new Student();
+    s.card(noon('2026-12-12'), 'a');
+    s.card(noon('2026-12-12') + MIN, 'b', 10, { shownAt: noon('2026-12-12'), revealedAt: noon('2026-12-12') + 5_000 });
+    s.card(noon('2026-12-14'), 'c');
+    expect(s.state!.pw).toEqual({ w: '2026-12-07', jp: 2, rf: 1 });
+    expect(s.state!.wk).toMatchObject({ w: '2026-12-14', jp: 2 });
+    expect(s.state!.wk.rf).toBeUndefined();
+  });
+});

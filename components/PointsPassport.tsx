@@ -93,7 +93,7 @@ const SLOT_META: Record<ScenarioSlot, { label: string; description: string; Icon
 
 const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSettings, onProfileChange, initialTab = 'overview', lockSimulatorOverview = false }) => {
   const { showToast } = useToast();
-  const { rawProgressDoc } = useProgress();
+  const { rawProgressDoc, sendJourneyEvent } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
   // Opened by My Progress's "Add an exam result": straight to the Mock Tracker with the form ready.
   const [recordAsked] = useState(recordExamAsked);
@@ -237,6 +237,8 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
       totalPoints: total,
       resultKind: 'full',
     });
+    // Journey Points: the first mock recorded is this tool's set-up (+15, once ever).
+    if (uid && !isDemo) sendJourneyEvent?.('setup', 'points-passport');
     setShowMockForm(false);
     showToast(`${label} saved — ${total} points`, 'success');
   };

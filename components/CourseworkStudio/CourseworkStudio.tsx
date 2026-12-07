@@ -10,6 +10,7 @@ import { examinationYearFromDate, resolveSubjectId } from '../../curriculumRegis
 import { courseworkBrief, courseworkCatalogue, COURSEWORK_REVIEW_DATE, workflowGuides } from '../../data/curriculum/coursework';
 import { activeEvidence, calendarExport, connectedEvidence, connectionComplete, createProject, download, emptyWorkspace, evidenceKinds, mergeBackup, newId, nextMove, parseBackup, readEvidenceFile, reviewExport, reviewQuestions, safeUrl, today, wordCount, MAX_BACKUP_BYTES, type Connection, type CourseworkFile, type CourseworkProject, type CourseworkWorkspace, type Evidence, type Milestone } from './model';
 import { courseworkStore, type CourseworkStore } from './store';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import CourseworkSupport, { type SupportPanel, type SupportCache } from './CourseworkSupport';
 import { emptySupport } from './supportState';
 import { missingStep, type Need } from './missingLine';
@@ -38,6 +39,7 @@ export default function CourseworkStudio(props: Props) {
 }
 function StudioWorkspace({ uid, studentSubjects = [], examDate, yearGroup, isLca = false, initialWorkspace, storage = courseworkStore }: Props) {
   const owner = uid ?? 'guest';
+  const progress = useOptionalProgress();
   const [workspace, setWorkspace] = useState<CourseworkWorkspace>(emptyWorkspace);
   const [loading, setLoading] = useState(true);
   const [loadFailed, setLoadFailed] = useState(false);
@@ -175,7 +177,7 @@ function StudioWorkspace({ uid, studentSubjects = [], examDate, yearGroup, isLca
     <Sheet open={editor!==null} onClose={()=>{if(!saving)setEditor(null);}} titleSize="small" className="cw7-sheet" title={editor?.kind==='project' ? editor.project ? 'Shape your project.' : 'Begin a project.' : editor?.kind==='evidence' ? 'Keep a piece of the process.' : editor?.kind==='connection' ? 'What does your evidence tell you?' : 'Make the next step manageable.'}>
       <p className="t-sub cw7-sheet-lead">{editor?.kind==='evidence' ? 'Write in your own words. Save source quotations separately.' : editor?.kind==='connection' ? 'The reasoning is yours. The workspace helps you keep it connected.' : 'Keep it specific, useful and easy to return to.'}</p>
       {error && <p className="t-body cw7-form-error" role="alert">{error}</p>}
-      {editor?.kind==='project' && <ProjectForm key={editor.project?.id??'new'} project={editor.project} defaultYear={year} studentSubjects={studentSubjects} busy={saving} onSave={async p=>{const ok=editor.project?await updateProject(p):await persistWorkspace({...workspace,projects:[...workspace.projects,p]});if(ok){setSelectedId(p.id);setView('Overview');setEditor(null);}}}/>}
+      {editor?.kind==='project' && <ProjectForm key={editor.project?.id??'new'} project={editor.project} defaultYear={year} studentSubjects={studentSubjects} busy={saving} onSave={async p=>{const ok=editor.project?await updateProject(p):await persistWorkspace({...workspace,projects:[...workspace.projects,p]});if(ok){if(!editor.project&&uid)progress?.sendJourneyEvent?.('setup','coursework-companion');setSelectedId(p.id);setView('Overview');setEditor(null);}}}/>}
       {editor?.kind==='evidence' && project && <EvidenceForm key={editor.evidence?.id??'new'} evidence={editor.evidence} busy={saving} onSave={async e=>{if(await updateProject({...project,evidence:editor.evidence?project.evidence.map(item=>item.id===e.id?e:item):[...project.evidence,e]}))setEditor(null);}}/>}
       {editor?.kind==='connection' && project && <ConnectionForm key={editor.connection?.id??'new'} connection={editor.connection} project={project} busy={saving} onSave={async c=>{if(await updateProject({...project,connections:editor.connection?project.connections.map(item=>item.id===c.id?c:item):[...project.connections,c]})){setEditor(null);setView('Connections');}}}/>}
       {editor?.kind==='milestone' && project && <MilestoneForm key={editor.milestone?.id??'new'} milestone={editor.milestone} busy={saving} onSave={async m=>{if(await updateProject({...project,milestones:editor.milestone?project.milestones.map(item=>item.id===m.id?m:item):[...project.milestones,m]})){setEditor(null);setView('Plan');}}}/>}
