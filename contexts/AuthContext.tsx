@@ -305,9 +305,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           setLoadedDataUid(DEMO_STUDENT_UID);
           setLoadedDataStatus('loaded');
         } else {
-          // Browser auth uses session persistence, so closing a shared-school
-          // browser ends Firebase sign-in but cannot run our logout handler.
-          // Clear the previous account's device-only drafts on the next
+          // Signed out without our logout handler running (signed out in another
+          // tab, an account revoked or deleted, a browser that lost its storage):
+          // clear the previous account's device-only drafts on the next
           // unauthenticated boot before presenting the login screen. Anonymous
           // CERTLE history belongs to the browser, not the previous account.
           // Later auth transitions and explicit logout still clear everything.

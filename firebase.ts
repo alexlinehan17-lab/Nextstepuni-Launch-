@@ -5,7 +5,7 @@
 */
 
 import { initializeApp } from "firebase/app";
-import { initializeAuth, browserSessionPersistence, indexedDBLocalPersistence } from "firebase/auth";
+import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence } from "firebase/auth";
 import { initializeFirestore, memoryLocalCache } from "firebase/firestore";
 import { Capacitor } from "@capacitor/core";
 import { configureFirebaseAppCheck } from "./firebaseAppCheck";
@@ -41,9 +41,12 @@ configureFirebaseAppCheck(app, appCheckSiteKey);
 // Capacitor's WKWebView the `capacitor://localhost` origin fails CORS against
 // that helper and can leave `onAuthStateChanged` waiting indefinitely.
 export const auth = initializeAuth(app, {
-  // Web sessions end with the browser session, which is safer on shared school
-  // computers. Native apps retain sign-in in their private app sandbox.
-  persistence: Capacitor.isNativePlatform() ? indexedDBLocalPersistence : browserSessionPersistence,
+  // A student stays signed in until they sign out, on the web as in the apps
+  // (Alex, 7 December 2026: "if I sign in in a browser like chrome I SHOULD STAY
+  // SIGNED IN until i sign out"). Web sign-in used to last only for the browser
+  // session, so every new tab and every visit asked for it again. IndexedDB first,
+  // localStorage where IndexedDB is unavailable. Privacy Notice 2026-12-07 says so.
+  persistence: Capacitor.isNativePlatform() ? indexedDBLocalPersistence : [indexedDBLocalPersistence, browserLocalPersistence],
 });
 export const db = initializeFirestore(app, {
   // Do not put student records in a durable browser-wide Firestore cache. The

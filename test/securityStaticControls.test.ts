@@ -55,7 +55,10 @@ describe('security deployment invariants', () => {
 
   it('does not retain account data in web caches or Android backups', () => {
     const firebase = read('firebase.ts');
-    expect(firebase).toContain('browserSessionPersistence');
+    // Sign-in lasts until the student signs out, on the web as in the apps (Alex, 7 December 2026); account data is
+    // still never kept in a durable Firestore cache.
+    expect(firebase).toContain('[indexedDBLocalPersistence, browserLocalPersistence]');
+    expect(firebase).not.toContain('browserSessionPersistence');
     expect(firebase).toContain('memoryLocalCache()');
     const manifest = read('android/app/src/main/AndroidManifest.xml');
     expect(manifest).toContain('android:allowBackup="false"');
