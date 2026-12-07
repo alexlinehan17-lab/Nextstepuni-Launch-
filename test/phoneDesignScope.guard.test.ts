@@ -27,7 +27,7 @@
  *   PHONE_DESIGN_SCOPE_UPDATE=1 npx vitest run test/phoneDesignScope.guard.test.ts
  *
  * which lowers the baseline and never raises it. A rule that goes by width on every device on purpose
- * (Future Finder's Continue, fixed to the screen's foot, which would run under the side menu from 768px)
+ * (Future Finder's compare bar, fixed to the screen's foot, which would run under the side menu from 768px)
  * stays counted, with a comment beside it saying why. In a component, choose laptop markup with
  * useMobileAppDesign(), as the screens it names do.
  */
