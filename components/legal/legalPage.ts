@@ -1,5 +1,18 @@
-import { LEGAL_LAST_UPDATED, LEGAL_TITLES, LEGAL_URL_RE, PRIVACY_POLICY_VERSION, SUPPORT_EMAIL, TERMS_VERSION, COMPANY_NAME, COMPANY_NUMBER, COMPANY_ADDRESS, type LegalDoc } from './legalContent';
-import { ARCHIVED_PRIVACY_NOTICE, ARCHIVED_TERMS_OF_USE } from './legalArchive';
+import { PRIVACY_LAST_UPDATED, TERMS_LAST_UPDATED, LEGAL_TITLES, LEGAL_URL_RE, PRIVACY_POLICY_VERSION, SUPPORT_EMAIL, TERMS_VERSION, COMPANY_NAME, COMPANY_NUMBER, COMPANY_ADDRESS, type LegalDoc } from './legalContent';
+import { ARCHIVED_PRIVACY_NOTICE, ARCHIVED_TERMS_OF_USE, type Section } from './legalArchive';
+import { ARCHIVED_PRIVACY_NOTICE_2026_10_04 } from './legalArchive20261004';
+
+interface ArchivedVersion { version: string; updated: string; supersededOn: string; sections: Section[] }
+/** Earlier published versions of each document, newest first. Each is served at /legal/<version>/<doc>.html. */
+export const LEGAL_ARCHIVE: Record<LegalDoc, ArchivedVersion[]> = {
+  privacy: [
+    { version: '2026-10-04', updated: '4 October 2026', supersededOn: '7 December 2026', sections: ARCHIVED_PRIVACY_NOTICE_2026_10_04 },
+    { version: '2026-09-24', updated: '24 September 2026', supersededOn: '4 October 2026', sections: ARCHIVED_PRIVACY_NOTICE },
+  ],
+  terms: [
+    { version: '2026-09-24', updated: '24 September 2026', supersededOn: '4 October 2026', sections: ARCHIVED_TERMS_OF_USE },
+  ],
+};
 import { LEGAL_DOCUMENT_NOTE, legalBlocks, legalSections, legalSectionId, legalSectionNumber } from './legalPresentation';
 
 const escapeHtml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
@@ -10,12 +23,17 @@ const linkedText = (text: string) => {
     : escapeHtml(part)).join('');
 };
 
-/** Standalone, indexable documents that remain fully usable without JavaScript. */
-export function renderLegalPage(doc: LegalDoc, stylesheet: string, archived = false): string {
-  const sections = archived ? (doc === 'privacy' ? ARCHIVED_PRIVACY_NOTICE : ARCHIVED_TERMS_OF_USE) : legalSections(doc);
-  const version = archived ? '2026-09-24' : doc === 'privacy' ? PRIVACY_POLICY_VERSION : TERMS_VERSION;
-  const updated = archived ? '24 September 2026' : LEGAL_LAST_UPDATED;
-  const note = archived ? 'Archived version · Historical wording, superseded on 4 October 2026. The links above open the current documents.' : LEGAL_DOCUMENT_NOTE;
+/** Standalone, indexable documents that remain fully usable without JavaScript. `archivedVersion` names an earlier
+ *  published version (LEGAL_ARCHIVE); without it, the current document. */
+export function renderLegalPage(doc: LegalDoc, stylesheet: string, archivedVersion?: string): string {
+  const old = archivedVersion ? LEGAL_ARCHIVE[doc].find(entry => entry.version === archivedVersion) : undefined;
+  if (archivedVersion && !old) throw new Error(`No archived ${doc} version ${archivedVersion}`);
+  const archived = Boolean(old);
+  const sections = old ? old.sections : legalSections(doc);
+  const version = old ? old.version : doc === 'privacy' ? PRIVACY_POLICY_VERSION : TERMS_VERSION;
+  const updated = old ? old.updated : doc === 'privacy' ? PRIVACY_LAST_UPDATED : TERMS_LAST_UPDATED;
+  const note = old ? `Archived version · Historical wording, superseded on ${old.supersededOn}. The links above open the current documents.` : LEGAL_DOCUMENT_NOTE;
+  const previous = LEGAL_ARCHIVE[doc].map(entry => `<p><a href="/legal/${entry.version}/${doc}.html">Previous version · ${entry.updated}</a></p>`).join('');
   const contents = `<ol>${sections.map((section, index) => `<li><a href="#${legalSectionId(doc, index)}"><span aria-hidden="true">${legalSectionNumber(index)}</span><span>${escapeHtml(section.heading)}</span></a></li>`).join('')}</ol>`;
   const documentLinks = (className: string) => `<nav class="${className}" aria-label="Legal documents">${(['privacy', 'terms'] as const).map(document => `<a href="/${document}.html"${doc === document ? ' aria-current="page"' : ''}>${LEGAL_TITLES[document]}</a>`).join('')}</nav>`;
 
@@ -62,7 +80,7 @@ export function renderLegalPage(doc: LegalDoc, stylesheet: string, archived = fa
     </main>
     <footer class="legal-footer">
       <div><p>Questions? Contact <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>.</p><p>${COMPANY_NAME} · Company ${COMPANY_NUMBER}</p><p>${COMPANY_ADDRESS}</p></div>
-      <div>${documentLinks('legal-footer-links')}${archived ? '' : `<p><a href="/legal/2026-09-24/${doc}.html">Previous version · 24 September 2026</a></p>`}</div>
+      <div>${documentLinks('legal-footer-links')}${archived ? '' : previous}</div>
     </footer>
   </div>
 </body>
