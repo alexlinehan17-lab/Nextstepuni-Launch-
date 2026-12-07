@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { SHOP_CATALOG } from '@/islandShopData';
 import { getJourneyV2BasePrice } from '@/journeyEconomyConfig';
@@ -26,7 +26,7 @@ import {
   MIN_PASSWORD_LENGTH as CLIENT_MIN_PASSWORD_LENGTH,
   passwordLengthError,
 } from '@/utils/passwordPolicy';
-import { clearLocalSessionData } from '@/utils/sessionPrivacy';
+import { clearLocalSessionData, ORAL_TAKES_CLEAR_WAIT_MS } from '@/utils/sessionPrivacy';
 
 describe('password-reset policy', () => {
   it('keeps the client and callable length policy aligned', () => {
@@ -107,6 +107,23 @@ describe('shared-device privacy', () => {
     // captured by the boot cleanup can resurrect it after a full clear.
     await clearLocalSessionData();
     expect(window.localStorage.length).toBe(0);
+  });
+  it('never holds up start-up when the browser database refuses or never answers', async () => {
+    // Start-up waits for this before it shows the sign-in screen: a database that threw or never answered left the
+    // app blank in Safari (7 December 2026).
+    const real = Object.getOwnPropertyDescriptor(window, 'indexedDB');
+    try {
+      Object.defineProperty(window, 'indexedDB', { configurable: true, value: { deleteDatabase: () => { throw new DOMException('blocked', 'SecurityError'); } } });
+      await expect(clearLocalSessionData()).resolves.toBeUndefined();
+      vi.useFakeTimers();
+      Object.defineProperty(window, 'indexedDB', { configurable: true, value: { deleteDatabase: () => ({}) } });
+      const cleared = clearLocalSessionData();
+      await vi.advanceTimersByTimeAsync(ORAL_TAKES_CLEAR_WAIT_MS);
+      await expect(cleared).resolves.toBeUndefined();
+    } finally {
+      vi.useRealTimers();
+      if (real) Object.defineProperty(window, 'indexedDB', real); else delete (window as { indexedDB?: unknown }).indexedDB;
+    }
   });
   it('removes browser-persistent and tab-persistent account state on exit', async () => {
     window.localStorage.setItem('student-draft', 'private');

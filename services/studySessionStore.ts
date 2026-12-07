@@ -12,10 +12,11 @@
  *      the app uses a memory-only Firestore cache, so a pending write dies
  *      with the page.
  *
- * Both now sit in this tab's storage until they are safe. Web sign-in is
- * already tab-scoped (browserSessionPersistence), so sessionStorage matches it
- * and clearLocalSessionData() wipes both on sign-out. The native shells keep
- * their sign-in across launches, so they use localStorage.
+ * Both now sit in this tab's storage until they are safe. On the web a running
+ * session belongs to the tab it was started in (sessionStorage), so a second tab
+ * never runs the same session twice; clearLocalSessionData() wipes both on
+ * sign-out. Web sign-in itself lasts until sign-out since 7 December 2026. The
+ * native shells keep their sign-in across launches and use localStorage.
  */
 
 import { doc, getDoc, increment, serverTimestamp, writeBatch } from 'firebase/firestore';
