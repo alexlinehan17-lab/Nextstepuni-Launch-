@@ -183,12 +183,29 @@ describe('Listening Studio (the survey\'s section 20)', () => {
     // Alex, 7 Dec 2026: "the listening studio should blend into the colour of the sidebar ... the listening mode
     // card on the right should be charcoal ... In dark mode it can stay the same".
     const css = read('components/ListeningStudio/listening-studio.css');
-    const charcoal = ruleIn(css, '.ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet');
+    const charcoal = ruleIn(css, '.ls7-sit:not([data-beside]) .ls7-sit-top, .dark .ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet');
     expect(charcoal).toMatch(/background:\s*var\(--ls7-bg\)/);
     expect(charcoal).toMatch(/--ink-primary:\s*var\(--ls7-ink\)/);
     expect(css).toMatch(/\.ls7 \{ display: grid;[^}]*background: var\(--surface-canvas\); \}/);
     expect(css).not.toMatch(/launchpad-shell::before/);
     expect(read('components/ListeningStudio/index.tsx')).toMatch(/className="ls7"[^>]*data-beside=\{beside \? '' : undefined\}/);
+  });
+
+  test('sitting a section side by side in light: the player on the white page, the answer sheet charcoal', () => {
+    // Alex, 7 Dec 2026, asked whether the sitting should match the new front page: "I think it should match the
+    // new front page yep".
+    const css = read('components/ListeningStudio/listening-studio.css');
+    expect(ruleIn(css, ':root:not(.dark) .ls7-sit[data-beside]')).toMatch(/background:\s*var\(--surface-canvas\)/);
+    const player = ruleIn(css, ':root:not(.dark) .ls7-sit[data-beside] .ls7-sit-top');
+    expect(player).toMatch(/--ls7-bg:\s*var\(--surface-canvas\)/);
+    expect(player).toMatch(/--ls7-ink:\s*var\(--ink-primary\)/);
+    expect(ruleIn(css, ':root:not(.dark) .ls7-sit[data-beside] .ls7-sheetside')).toMatch(/--surface-paper:\s*var\(--ls7-bg\)/);
+    const sitting = read('components/ListeningStudio/StudioSitting.tsx');
+    expect(sitting).toMatch(/className="ls7-sit"\s*data-beside=\{beside \? '' : undefined\}/);
+    expect(sitting).toMatch(/<div className=\{beside \? 'ls7-sheetside dark' : 'ls7-sheetside'\}>\s*<section className="ls-sheet ls7-qsheet mark-bank-theme"/);
+    // The status bar follows the theme side by side (the top is the page), light text over the charcoal top when stacked.
+    expect(sitting).toMatch(/useNativeStatusBarAppearance\(beside \? null : 'dark'\)/);
+    expect(read('components/ListeningStudio/index.tsx')).toMatch(/useNativeStatusBarAppearance\(beside \? null : 'dark'\)/);
   });
 });
 
