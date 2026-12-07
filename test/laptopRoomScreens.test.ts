@@ -179,14 +179,16 @@ describe('Listening Studio (the survey\'s section 20)', () => {
       .toMatch(/max-width:\s*max\(min\(1140px, 100%\), min\(100% - 36px, var\(--page-cap\) \+ 42px\)\) !important/);
   });
 
-  test('the charcoal ground fills the room beside the sidebar in light, so no white strip shows either side', () => {
-    // Alex, 6 Dec 2026: "Listening studio looks good on Dark mode - but awful on light mode": the charcoal stopped
-    // at the column and the white page showed at its left and right.
+  test('side by side in light: the panel on the white page, the sheet of years charcoal; dark as before', () => {
+    // Alex, 7 Dec 2026: "the listening studio should blend into the colour of the sidebar ... the listening mode
+    // card on the right should be charcoal ... In dark mode it can stay the same".
     const css = read('components/ListeningStudio/listening-studio.css');
-    const laptop = css.slice(css.indexOf('.ls7-host .lp-navigation-header { display: none; }'));
-    const ground = ruleIn(laptop, ':where(:root:not(.app-phone-design)) .ls7-host.launchpad-shell::before');
-    expect(ground).toMatch(/position:\s*absolute;\s*inset:\s*0;\s*z-index:\s*0;\s*background:\s*var\(--action\)/);
-    expect(ruleIn(laptop, ':where(:root:not(.app-phone-design)).dark .ls7-host.launchpad-shell::before')).toMatch(/background:\s*var\(--surface-canvas\)/);
+    const charcoal = ruleIn(css, '.ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet');
+    expect(charcoal).toMatch(/background:\s*var\(--ls7-bg\)/);
+    expect(charcoal).toMatch(/--ink-primary:\s*var\(--ls7-ink\)/);
+    expect(css).toMatch(/\.ls7 \{ display: grid;[^}]*background: var\(--surface-canvas\); \}/);
+    expect(css).not.toMatch(/launchpad-shell::before/);
+    expect(read('components/ListeningStudio/index.tsx')).toMatch(/className="ls7"[^>]*data-beside=\{beside \? '' : undefined\}/);
   });
 });
 

@@ -1,7 +1,7 @@
 import React from 'react';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
-import FutureFinderPaper from '../components/FutureFinderPaper';
+import FutureFinderPaper, { FUTURE_FINDER_ADVANCE_MS } from '../components/FutureFinderPaper';
 import { computeAnalysis } from '../components/futureFinderAnalysis';
 import type { FutureFinderRevampedState } from '../hooks/useFutureFinderRevamped';
 import type { StudentSubjectProfile } from '../components/subjectData';
@@ -12,17 +12,18 @@ beforeEach(()=>{state.saved=null;state.persist.mockClear();Element.prototype.scr
 afterEach(()=>{cleanup();vi.useRealTimers();});
 
 test('the focus flow saves the final answer, values, and actual ranked results', () => {
+  vi.useFakeTimers();
   render(<FutureFinderPaper uid="student-test" profile={profile}/>);
   fireEvent.click(screen.getByRole('radio',{name:/Quick discovery/}));
   fireEvent.click(screen.getByRole('button',{name:'Let’s explore'}));
-  // Area 7a: an answer is chosen (ink outline and tick) and Continue moves on; the answers,
-  // the scoring and what is saved are as before.
+  // An answer is chosen (ink outline and tick) and the next question follows by itself (Alex,
+  // 7 Dec 2026); the answers, the scoring and what is saved are as before.
   for(let i=0;i<42;i++) {
     const scale = document.querySelector('.ff7-answers')!;
     fireEvent.click(within(scale as HTMLElement).getAllByRole('radio')[3]);
     expect(within(scale as HTMLElement).getAllByRole('radio')[3]).toHaveAttribute('aria-checked','true');
     expect(screen.queryByText('Keep this answer')).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button',{name:'Continue'}));
+    act(()=>{vi.advanceTimersByTime(FUTURE_FINDER_ADVANCE_MS);});
   }
   expect(state.persist).toHaveBeenCalledOnce();
   const saved = state.persist.mock.calls[0][0] as FutureFinderRevampedState;

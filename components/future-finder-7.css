@@ -57,13 +57,9 @@
 .ff7-answer[aria-checked='true'] .ff7-answer-num { color: var(--ink-primary); }
 .ff7-keys { display: none; margin: var(--space-3) 0 0; text-align: center; }
 .ff7-pause { align-self: center; }
-/* On a phone the questions are a task: Continue is pinned over the home indicator (the frame's
-   floating layer, from the screen's bottom edge, since the tab bar has stepped aside). */
-/* The frame's floating layer from the screen's foot (the tab bar has stepped aside); the footer inside
-   it is the shared pinned footer, which owns the home-indicator inset. */
-.ff7-foot-wrap { --frame-float-gap: calc(-1 * var(--safe-bottom)); left: 0; right: 0; z-index: var(--z-sticky); }
-.ff7 .ff7-foot-bar.ui-foot { position: static; padding-left: max(var(--space-6), var(--safe-left)); padding-right: max(var(--space-6), var(--safe-right)); background: var(--surface-canvas); }
-.ff7-question-area { padding-bottom: 136px; }
+/* No footer under a question since 7 Dec 2026 (an answer moves on by itself); the tab bar has stepped aside,
+   so the page keeps room for the home indicator. */
+.ff7-question-area { padding-bottom: calc(var(--space-6) + var(--edge-bottom)); }
 
 /* ── Your results ────────────────────────────────────────────────────────── */
 .ff7-results-head { display: flex; flex-direction: column; gap: var(--space-2); }
@@ -188,13 +184,11 @@
   :where(:root:not(.app-phone-design)) .ff7-sheet.ui-sheet { width: min(100%, 720px); }
   :where(:root:not(.app-phone-design)) .ff7-compare.ui-sheet { width: min(100%, 960px); }
 }
-/* Beside the side menu, on any device: Continue and the compare bar are layers fixed to the screen's foot on a
+/* Beside the side menu, on any device: the compare bar is a layer fixed to the screen's foot on a
    phone, and from 768px the side menu takes the left of the screen, which goes by width, not by the device's
-   design. So from there they sit in the page, under the question or the results, on a laptop and an iPad alike
+   design. So from there it sits in the page, under the results, on a laptop and an iPad alike
    (as Command-Word Reflex's and the Comeback Engine's do). */
 @media (min-width: 768px) {
-  .ff7-foot-wrap.frame-float { position: static; }
-  .ff7 .ff7-foot-bar.ui-foot { margin: 0; padding: 0; border: 0; background: none; }
   .ff7-compare-bar { position: static; flex-wrap: nowrap; }
   .ff7-question-area { padding-bottom: 0; }
 }
