@@ -306,7 +306,7 @@ const ListeningStudio: React.FC<ListeningStudioProps> = ({
   ) : null;
 
   return (
-    <section className="ls7" aria-label="Listening Studio" data-view={view}>
+    <section className="ls7" aria-label="Listening Studio" data-view={view} data-beside={beside ? '' : undefined}>
       <section className="ls7-paper" aria-label="The paper you have chosen" ref={paperRef}>
         {beside && (
           <header className="ls7-panel-top">

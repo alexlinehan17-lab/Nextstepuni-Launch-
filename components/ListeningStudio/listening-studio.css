@@ -3,8 +3,9 @@
  * r5-listening-studio). The charcoal studio, the white question sheet and the year tiles with a
  * stroke for each section stay. On a phone the charcoal starts at the very top, the bar included,
  * and everything under it is white (never white, dark, white). On a laptop it keeps today's two
- * panels beside sidebar B: the charcoal panel with the paper you will sit and its sections at the
- * left, the white sheet of years at the right. One typeface; orange only where the recording has
+ * panels beside sidebar B: the paper you will sit and its sections at the left, the sheet of years at
+ * the right. In light the panel stands on the white page like the sidebar and the sheet is charcoal
+ * (Alex, 7 Dec 2026); in dark both stand on the page. One typeface; orange only where the recording has
  * reached. The sheet takes Mark Bank's own tokens (--mb-*), so an embedded marking scheme sits on
  * it without a seam.
  */
@@ -24,9 +25,13 @@
   --ls7-line: var(--hairline);
   --ls7-line2: var(--outline-soft);
 }
-/* What stands on the ground reads light: type, lines, the main button (white on charcoal), the second
-   button. A phone: the paper's label, year and Sit the whole paper; a laptop: the whole panel. */
-.ls7-sit-top, .ls7-sleeve, .ls7-whole {
+/* What stands on the charcoal reads light: type, lines, the main button (white on charcoal), the second
+   button. A phone: the paper's label, year and Sit the whole paper. Side by side (a laptop, an iPad held
+   sideways: [data-beside], the component's own switch to two panels) the light page is the panel's ground, the
+   sidebar's colour, and the sheet of years is the charcoal (Alex, 7 Dec 2026: "the listening studio should blend
+   into the colour of the sidebar ... the listening mode card on the right should be charcoal ... In dark mode it
+   can stay the same"). In dark, side by side, the panel stands on the page as before. */
+.ls7-sit-top, .ls7:not([data-beside]) :is(.ls7-sleeve, .ls7-whole), .dark .ls7[data-beside] .ls7-paper, :root:not(.dark) .ls7[data-beside] .ls7-sheet {
   background: var(--ls7-bg);
   color: var(--ls7-ink);
   --ink-primary: var(--ls7-ink);
@@ -40,24 +45,11 @@
   --action-ink: var(--ls7-bg);
   --action-press: var(--ls7-ink2);
 }
-.dark :is(.ls7-sit-top, .ls7-sleeve, .ls7-whole) { --action: var(--ink-primary); --action-ink: var(--surface-canvas); }
-@media (min-width: 1024px) {
-  .ls7-paper {
-    background: var(--ls7-bg);
-    color: var(--ls7-ink);
-    --ink-primary: var(--ls7-ink);
-    --ink-secondary: var(--ls7-ink2);
-    --ink-muted: var(--ls7-ink2);
-    --hairline: var(--ls7-line);
-    --outline-soft: var(--ls7-line2);
-    --surface-paper: var(--ls7-bg);
-    --surface-soft: var(--ls7-line);
-    --action: var(--ls7-ink);
-    --action-ink: var(--ls7-bg);
-    --action-press: var(--ls7-ink2);
-  }
-  .dark .ls7-paper { --action: var(--ink-primary); --action-ink: var(--surface-canvas); }
-}
+.dark :is(.ls7-sit-top, .ls7-sleeve, .ls7-whole, .ls7-paper) { --action: var(--ink-primary); --action-ink: var(--surface-canvas); }
+/* The charcoal sheet in light: a pressed tile's tint and a focus ring that show on it, and each subject's Star
+   Crew character drawn in its light line, as dark mode draws it (index.css, .dark .theme-filled-art). */
+:root:not(.dark) .ls7[data-beside] .ls7-sheet { --hover-tint: color-mix(in srgb, var(--ls7-ink) 6%, transparent); --outline-strong: var(--ls7-ink); }
+:root:not(.dark) .ls7[data-beside] .ls7-sheet :is(.theme-filled-art, .theme-ink-art) { filter: url(#nsu-filled-illustration); mix-blend-mode: normal; }
 
 /* The Studio's ground starts right under the bar: the Launchpad's own top padding steps aside. */
 .ls7-host > main.launchpad-approved { padding-top: 0 !important; }
@@ -74,14 +66,6 @@
 @media (min-width: 1024px) {
   .ls7-host .lp-navigation-header { display: none; }
   .ls7-host.launchpad-shell { padding-top: 0; padding-bottom: 0; }
-  /* The studio's ground fills the whole room beside the sidebar, edge to edge and top to bottom (board
-     r5-listening-studio, laptop): the two panels sit in today's column, but the white page never shows as a
-     strip either side of the charcoal (Alex, 6 Dec 2026: "looks good on Dark mode - but awful on light mode").
-     In dark the ground is the page, as before. Its own layer under the column (main is z-index 10), so it goes
-     the moment the studio closes instead of fading out with the shell's colour. A laptop's only (the phone-design
-     scope, test/phoneDesignScope.guard.test.ts). */
-  :where(:root:not(.app-phone-design)) .ls7-host.launchpad-shell::before { content: ''; position: absolute; inset: 0; z-index: 0; background: var(--action); pointer-events: none; }
-  :where(:root:not(.app-phone-design)).dark .ls7-host.launchpad-shell::before { background: var(--surface-canvas); }
 }
 /* On a laptop, the laptop page (the survey's section 20): today's layout is kept (Alex, 26 Nov 2026), so with the
    sidebar open the studio is as today (today's 1140px, the whole room on a narrower window); with the sidebar closed
@@ -152,8 +136,7 @@
 .ls7-sit-pill { display: inline-flex; flex: none; align-items: center; gap: 6px; height: 36px; padding: 0 var(--space-3); border: 1px solid var(--outline-soft); border-radius: var(--r-sm); color: var(--ink-primary); font-size: 14px; }
 
 @media (min-width: 1024px) {
-  .ls7 { display: grid; grid-template-columns: 336px minmax(0, 1fr); align-items: stretch; min-height: 100dvh; background: var(--ls7-bg); }
-  .dark .ls7 { background: var(--surface-canvas); }
+  .ls7 { display: grid; grid-template-columns: 336px minmax(0, 1fr); align-items: stretch; min-height: 100dvh; background: var(--surface-canvas); }
   .ls7-paper { display: flex; flex-direction: column; min-height: 0; padding: 0 28px 28px; }
   .ls7-panel-top { display: flex; align-items: center; gap: 6px; height: 76px; flex: none; margin-left: -12px; }
   .ls7-panel-name { font-size: 16px; line-height: 22px; letter-spacing: -0.01em; }
