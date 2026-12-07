@@ -22,6 +22,7 @@ import SetupSelect from "./SetupSelect";
 import SetupSoundToggle from "./SetupSoundToggle";
 import { SelectionMark } from "../ui/Choice";
 import { useFlowDark } from "./useFlowDark";
+import { useNativeBackgroundLayer } from "../../hooks/useNativeBackgroundLayer";
 import { sentenceCase } from "../../utils/sentenceCase";
 
 export default function DesktopSetup(props: OnboardingProps) {
@@ -85,8 +86,12 @@ export default function DesktopSetup(props: OnboardingProps) {
   // appearance the student picks there; the orange pages stay orange.
   const deviceDark = useFlowDark();
   const dark = surface === "ink" || (surface === "paper" && draft.step !== "summary" && deviceDark);
+  // The app's native background (under the keyboard's rounded corners) takes this page's colour.
+  const flowRef = React.useRef<HTMLDivElement>(null);
+  useNativeBackgroundLayer(flowRef, `${surface}:${dark}`);
   return (
     <div
+      ref={flowRef}
       className={`setup-flow desk-flow${dark ? " dark" : ""}`}
       data-step={draft.step}
       data-surface={surface}

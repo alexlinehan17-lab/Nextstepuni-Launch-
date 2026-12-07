@@ -4,6 +4,7 @@ import SubjectAvatar from "../SubjectAvatar";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { SelectionMark } from "../ui/Choice";
 import { useFlowDark } from "./useFlowDark";
+import { useNativeBackgroundLayer } from "../../hooks/useNativeBackgroundLayer";
 import { sentenceCase } from "../../utils/sentenceCase";
 import { DAYS_OF_WEEK, LEVEL_LABELS, SUBJECT_GROUP_LABELS, subjectMatchesQuery } from "../subjectData";
 import { VISION_CARD_ART } from "../../northStarData";
@@ -78,8 +79,12 @@ export default function SetupFlow(props: OnboardingProps) {
   // appearance the student picks there; the orange pages stay orange.
   const phoneDark = useFlowDark();
   const dark = surface === "ink" || (surface === "paper" && draft.step !== "summary" && phoneDark);
+  // The app's native background (under the keyboard's rounded corners) takes this page's colour.
+  const flowRef = React.useRef<HTMLDivElement>(null);
+  useNativeBackgroundLayer(flowRef, `${surface}:${dark}`);
   return (
     <div
+      ref={flowRef}
       className={`setup-flow${dark ? " dark" : ""}`}
       data-step={draft.step}
       data-surface={surface}
