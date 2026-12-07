@@ -57,7 +57,8 @@ describe('security deployment invariants', () => {
     const firebase = read('firebase.ts');
     // Sign-in lasts until the student signs out, on the web as in the apps (Alex, 7 December 2026); account data is
     // still never kept in a durable Firestore cache.
-    expect(firebase).toContain('[indexedDBLocalPersistence, browserLocalPersistence]');
+    // Native keeps exactly IndexedDB; the web keeps localStorage, which never holds up start-up (IndexedDB can stall).
+    expect(firebase).toContain('persistence: Capacitor.isNativePlatform() ? indexedDBLocalPersistence : browserLocalPersistence,');
     expect(firebase).not.toContain('browserSessionPersistence');
     expect(firebase).toContain('memoryLocalCache()');
     const manifest = read('android/app/src/main/AndroidManifest.xml');
