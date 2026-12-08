@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -103,6 +103,8 @@ LANE_SITTINGS = (
     (2019, 'ol'),
     (2018, 'hl'),
     (2018, 'ol'),
+    (2017, 'hl'),
+    (2017, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -149,6 +151,8 @@ _Q10_2019_OL = 'the three choices differ only in their ending vowels, which the 
 HELD_FOR_REVIEW = {
     **{f'ara-2019-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},
     **{f'ara-2018-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},   # the same, 2018 Ordinary
+    # 2017 Ordinary: only (ب) and (هـ) offer three endings of one word; (أ), (ج) and (د) differ in letters.
+    **{f'ara-2017-ol-q10-{x}': _Q10_2019_OL for x in 'be'},
 }
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
