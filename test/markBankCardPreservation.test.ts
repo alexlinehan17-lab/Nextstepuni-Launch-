@@ -3061,7 +3061,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 97, '38915dd7b1f9ce5bfc29fa5ffb3d44d31be8cb6e13c1c4d44e1494c08da51698'],
+  higher: [ARABIC_HIGHER, 122, '3e7713cb5699a9293debe792c964ac5187dfc0bfe881b8142170c87e7c6e0dbd'],
   ordinary: [ARABIC_ORDINARY, 83, 'bcd20d46171368bd8638d0161dcc1672d63563aa8be59e3b6584e27809cca3d4'],
 } as const;
 const dcgAdditions = {
@@ -3228,7 +3228,10 @@ describe('Mark Bank card preservation', () => {
     // names, in the Qur'an verse); 2022 Higher
     // 12 for the 12 its 25 live cards left out; 2022 Ordinary 11 of its 12 (Q6 held, then named by a
     // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse); 2021 Higher 12
-    // for the 12 its 25 live cards left out.
+    // for the 12 its 25 live cards left out. 2020 Higher, the first sitting of the older paper, added: 25 cards
+    // for 25 of its 34 asks (Q7(a)/(b), Q8(a)/(b), Q9(b) held, their grid does not read; Q9(a) held, an
+    // unnamed glyph; Q13(e) held, its scheme page prints an empty box for the answer's last letter;
+    // Q10(b) prints no tariff the reader finds; Q14's parsing table does not read).
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

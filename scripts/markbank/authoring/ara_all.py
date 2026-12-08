@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -98,6 +98,7 @@ LANE_SITTINGS = (
     (2022, 'hl'),
     (2022, 'ol'),
     (2021, 'hl'),
+    (2020, 'hl'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -124,7 +125,6 @@ GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
 # second "4 marks" with the second LINE of ذهبوا's parsing (arabic/livecard-2023hl-q14-proposed.md in
 # the lanes folder; id, conceptId and marks unchanged, rows 8/4/4/4).
 PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
-GRID_CARD_ID = re.compile(r'^ara-\d{4}-(?:hl|ol)-q(?:5|6|[789]-[a-c]|15)$')
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
@@ -258,12 +258,13 @@ class Author:
                     continue
                 self.sitting(P, S, year, level)
         self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
-        # A NEW grid card never ships a damaged word: a glyph neither its font nor the corpus map
-        # names stays U+FFFD (ara_text._glyphs), and only a reviewed repair above (a rendered page
-        # inspected, the PDF's hash recorded) may name it. Until then the ask stays open
-        # (8 Dec 2026: 2023 HL Q7(c) and 2023 OL Q7(a), Qur'anic forms in the question text).
-        held = [c for c in self.cards if GRID_CARD_ID.match(c['id'])
-                and '\ufffd' in json.dumps(c, ensure_ascii=False)]
+        # No card ships a damaged word: a glyph neither its font nor the corpus map names stays
+        # U+FFFD (ara_text._glyphs), and only a reviewed repair above (a rendered page inspected,
+        # the PDF's hash recorded) may name it. Until then the ask stays open (8 Dec 2026: 2022 OL
+        # Q7(a) and 2023 OL Q7(a), Qur'anic forms in the question text; 2020 HL Q13(e), whose scheme
+        # page itself prints an empty box where the answer's last letter should be). Every card,
+        # not only the grid's: a live card that came back damaged fails the preservation test.
+        held = [c for c in self.cards if '\ufffd' in json.dumps(c, ensure_ascii=False)]
         for c in held:
             self.refuse('a glyph neither its font nor the corpus names (U+FFFD), and no '
                         'reviewed repair yet: held', c['questionRef'],

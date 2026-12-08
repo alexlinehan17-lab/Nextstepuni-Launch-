@@ -73,5 +73,14 @@
     "page": 15,
     "sha256": "bb1442e850d4b52b3c2e1f4e502f7ee4c0fd5de8ac9211e2690acf755934dc4e",
     "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Ten (d) prints \"دكاكين\", the kaf-alif ligature); a LIVE answer row with wrong text, repaired under the standing ruling of 20 Nov 2026; replace only the missing glyph."
+  },
+  "ara-2020-hl-q11-a": {
+    "field": "rows",
+    "before": "موظفا: مستثنى منصوب بتنوين الفتح",
+    "after": "موظفاً: مستثنى منصوب بتنوين الفتح",
+    "pdf": "examiner-reports/arabic/schemes/2020-hl.pdf",
+    "page": 11,
+    "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Eleven (a) prints \"موظفاً\", the tanween on the final alif; the text layer carries the mark (U+064B) at the START of the word's span, where the reader drops it); restore only the dropped mark, after the alif as the same page encodes \"فقيراً\"."
   }
 }
