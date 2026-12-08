@@ -143,14 +143,10 @@ LITERATURE_PAIRED_BY_READING = {
 }
 # Asks whose question text the text layer cannot give as printed, held until a reviewed fix
 # (8 Dec 2026). The 2019 Ordinary paper sets each vowel mark of these words as the START of its own
-# span, where the reader drops it: Q7 quotes a vocalised Qur'an verse that comes apart (spaces
-# inside words, "الل َّهِ"; held for Alex with the two verses the U+FFFD guard holds, 2022 OL
-# Q7(a) and 2023 OL Q7(a)); Q10 offers three endings of one word to choose from, "التلميذُ -
+# span, where the reader drops it: Q10 offers three endings of one word to choose from, "التلميذُ -
 # التلميذَ - التلميذِ", and would read as three identical choices.
 _Q10_2019_OL = 'the three choices differ only in their ending vowels, which the text layer drops'
 HELD_FOR_REVIEW = {
-    'ara-2019-ol-q7': 'a vocalised Qur\u2019an verse whose text layer comes apart (spaces inside '
-                      'words, marks out of order): held for review',
     **{f'ara-2019-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},
     **{f'ara-2018-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},   # the same, 2018 Ordinary
 }
@@ -298,9 +294,9 @@ class Author:
         self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
         # No card ships a damaged word: a glyph neither its font nor the corpus map names stays
         # U+FFFD (ara_text._glyphs), and only a reviewed repair above (a rendered page inspected,
-        # the PDF's hash recorded) may name it. Until then the ask stays open (8 Dec 2026: 2022 OL
-        # Q7(a) and 2023 OL Q7(a), Qur'anic forms in the question text; 2020 HL Q13(e), whose scheme
-        # page itself prints an empty box where the answer's last letter should be). Every card,
+        # the PDF's hash recorded) may name it. Until then the ask stays open (8 Dec 2026: 2020 HL
+        # Q13(e), whose scheme page itself prints an empty box where the answer's last letter should
+        # be; the Qur'an verses of 2022 OL Q7(a) and 2023 OL Q7(a) are shown as print). Every card,
         # not only the grid's: a live card that came back damaged fails the preservation test.
         held = [c for c in self.cards if '\ufffd' in json.dumps(c, ensure_ascii=False)]
         for c in [c for c in self.cards if c['id'] in HELD_FOR_REVIEW]:
@@ -695,6 +691,20 @@ class Author:
                 card['questionText'] = self._ask_words(ask)
                 if ask.part == 2:
                     card['stem'] = self._part2_rubric(P)
+            # A quoted vowelled Qur'an verse the text layer cannot carry (its marks come apart and
+            # out of order, a ligature is left unnamed): the card shows the SEC's print of the whole
+            # question in place of its words (Alex, 8 Dec 2026: "Show the three arabic Qur'an verses
+            # as a picture of the printed paper"; ara_crops.PRINTED_QUESTIONS). Its words, for the
+            # library and the Topic Atlas, are the paper's with the verse left out ("…").
+            printed = ara_crops.question_key(year, level, q, ask.letter)
+            if (year, level, q, ask.letter) in ara_crops.PRINTED_QUESTIONS:
+                if printed not in CROPS:
+                    self.refuse('a quoted Qur\u2019an verse with no crop of its printed question yet',
+                                ref, f'{printed} is not in figures-arabic.json')
+                    continue
+                card['questionText'] = ara_crops.verse_elided(self._ask_words(ask))
+                card['questionFigureKey'] = printed
+                card['questionFigureIncludesPrompt'] = True
             card['totalMarks'] = tariff
             card['rubric'] = {
                 'system': 'french',

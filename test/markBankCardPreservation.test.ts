@@ -3062,7 +3062,7 @@ const italianAdditions = {
 } as const;
 const arabicAdditions = {
   higher: [ARABIC_HIGHER, 182, 'dc839eab7590ee2a6b3b4472e415de4711d3b2ab23e5ae96993a6d45bc40796e'],
-  ordinary: [ARABIC_ORDINARY, 131, '9ab4ba890cc1f69dd10379a6b463bcc283048ac636891f4a765d9f427b36c454'],
+  ordinary: [ARABIC_ORDINARY, 134, '5c8faca154ba50af907823cc14ab15c43fe7bbb8fdb89b80dc4dc91e157f55b8'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3225,9 +3225,10 @@ describe('Mark Bank card preservation', () => {
     // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts;
     // 2023 Higher 12 for the 12 its 25 live cards left out (Q7(c) held, then named by a reviewed
     // repair), 2023 Ordinary 11 of its 12 (Q7(a) held: a glyph neither the font nor the corpus
-    // names, in the Qur'an verse); 2022 Higher
+    // names, in the Qur'an verse; since carded, the verse shown as print); 2022 Higher
     // 12 for the 12 its 25 live cards left out; 2022 Ordinary 11 of its 12 (Q6 held, then named by a
-    // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse); 2021 Higher 12
+    // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse; since carded,
+    // the verse shown as print); 2021 Higher 12
     // for the 12 its 25 live cards left out. 2020 Higher, the first sitting of the older paper, added: 25 cards
     // for 25 of its 34 asks (Q7-Q9's six held, its scheme labels them by the 2019 numbering, "Seven" to
     // "Nine د"; five of them since carded by a pairing read from both, Q8(a) held for an unnamed glyph;
@@ -3236,12 +3237,15 @@ describe('Mark Bank card preservation', () => {
     // read). 2019 Higher added: 26 cards for 26 of its 34 asks (Q9(b) held, a 4-point speck welded to
     // its "6 marks"; Q10(b) no tariff; Q12's five held, its scheme prints two answers lettered (ب); Q14).
     // 2019 Ordinary added: 24 cards for 24 of its 34 asks (Q7 held for review, its quoted verse comes apart
-    // in the text layer; Q10's five held, their choices differ only in ending vowels the text layer drops;
+    // in the text layer, since carded with the verse shown as print; Q10's five held, their choices differ only in ending vowels the text layer drops;
     // Q9(b)-(d) held, their scheme renames or recases a grid row; Q14's parsing table does not read).
     // 2018 Higher added: 29 cards for 29 of its 34 asks (Q6 held, its scheme prints "Communication and
     // Content" twice; Q7 and Q8 held, the Allah ligature unnamed in a list line; Q10(e) no tariff; Q14).
     // 2018 Ordinary added: 24 cards for 24 of its 34 asks (Q10's five held, their choices differ only in
     // ending vowels the text layer drops; Q9(b)-(d) and Q15 held, their grid does not read; Q14).
+    // The three Qur'an verses (2019 OL Q7, 2022 OL Q7(a), 2023 OL Q7(a)) added on Alex's ruling of
+    // 8 Dec 2026, "Show the three arabic Qur'an verses as a picture of the printed paper": each card
+    // shows the SEC's print of its question (ara_crops.PRINTED_QUESTIONS) in place of its words.
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

@@ -899,6 +899,74 @@ export const CARDS: SecCard[] = [
     year: 2019, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "ara-2019-ol-q7", topicId: "arabic-6-0", conceptId: "ara-literature-7",
+    section: "2", questionRef: "2019 OL Q7",
+    questionText: "ناقش معنى الآية الكريمة: … ﴿۱۰۳﴾",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• التمسك بدين الله وعدم التفريق.",
+                "• ذكر نعمة الله على الناس فهو يؤلف بين قلوبهم بالإسلام.",
+                "• زوال الأحقاد بين الناس والنجاة من النار.",
+                "• أهمية آيات الله فبواسطتها يهتدي الناس."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 11,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                5,
+                6
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+    questionFigure: {
+          "candId": "ara-2019-ol-q7-printed",
+          "src": "/exam-figures/arabic/ara-2019-ol-q7-printed.png",
+          "srcHash": "1a5e04882228a29f0336b2346c6f9106",
+          "alt": "The printed question 2019 OL Q7, exactly as the examination set it, under the line printed above it, \"أكتب ما يقارب ٧٠ كلمة عن كل من السؤالين (٧) و (٨) التاليين في ظل فهمك للآيات الكريمة:\": \"ناقش معنى الآية الكريمة: … ﴿۱۰۳﴾\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.5 — © State Examinations Commission.",
     id: "ara-2019-ol-q8", topicId: "arabic-6-0", conceptId: "ara-literature-8",
     section: "2", questionRef: "2019 OL Q8",
     questionText: "من هم الذين يخاطبهم رب العالمين في الآيتين ۱۰۳ و١٠٤ أعلاه؟ وما الذي يطلب منهم معرفته والالتزام به؟",
@@ -2008,6 +2076,74 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2022 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2022-ol-q7-a", topicId: "arabic-6-0", conceptId: "ara-literature-7-a",
+    section: "2", questionRef: "2022 OL Q7(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما المقصود بالآية الكريمة: \"…\" ١٠٤؟ اكتب حوالي سبعين كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• أوامر الله تعالى إلى المسلمين بأن يكونوا أمة تدعو إلى الخير وتعمل به.",
+                "• جزاء الله ومكافأته ووعده لتلك الامة بالفلاح والجنة.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+    questionFigure: {
+          "candId": "ara-2022-ol-q7-a-printed",
+          "src": "/exam-figures/arabic/ara-2022-ol-q7-a-printed.png",
+          "srcHash": "360ca9dd221287697ae8f679fb680030",
+          "alt": "The printed question 2022 OL Q7(a), exactly as the examination set it: \"ما المقصود بالآية الكريمة: \"…\" ١٠٤؟ اكتب حوالي سبعين كلمة عن ذلك.\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2022 Ordinary Level, p.7 — © State Examinations Commission.",
     id: "ara-2022-ol-q7-b", topicId: "arabic-6-0", conceptId: "ara-literature-7-b",
     section: "2", questionRef: "2022 OL Q7(b)",
@@ -3091,6 +3227,75 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Arabic 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2023 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2023-ol-q7-a", topicId: "arabic-6-0", conceptId: "ara-literature-7-a",
+    section: "2", questionRef: "2023 OL Q7(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما معنى الآية الكريمة: \"…\" ١٠٣؟ اكتب حوالي ٦٠ كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• التوكل على الله.",
+                "• حمد الله وشكره على نعمه.",
+                "• تذكر حين كنتم أعداءً وأصبحتم إخواناً بفضل الله.",
+                "• النجاة من النار والهلاك بفضل الله.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Arabic 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+    questionFigure: {
+          "candId": "ara-2023-ol-q7-a-printed",
+          "src": "/exam-figures/arabic/ara-2023-ol-q7-a-printed.png",
+          "srcHash": "4f223117fb9c76e311a38f582f3303e4",
+          "alt": "The printed question 2023 OL Q7(a), exactly as the examination set it: \"ما معنى الآية الكريمة: \"…\" ١٠٣؟ اكتب حوالي ٦٠ كلمة عن ذلك.\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": true
     },
   } as SecCard,
   {

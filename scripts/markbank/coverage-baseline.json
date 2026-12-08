@@ -63,19 +63,19 @@
     "sourceTaskLinks": 3067
   },
   "arabic": {
-    "cards": 563,
-    "contentHash": "1bfd24d68b130887",
-    "coveragePct": 49.9,
-    "covered": 563,
+    "cards": 566,
+    "contentHash": "c46c170498e35b76",
+    "coveragePct": 50.1,
+    "covered": 566,
     "excluded": 12,
     "leaves": 1153,
-    "open": 578,
+    "open": 575,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "eb1fc9842013387a"
     },
-    "refsHash": "f4ea9a819cc45ad3"
+    "refsHash": "6f89db66d890f13e"
   },
   "art": {
     "cards": 1870,

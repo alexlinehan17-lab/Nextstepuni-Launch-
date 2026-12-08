@@ -1975,6 +1975,22 @@ for (const c of cards) {
       seenHash.set(rec.srcHash, c.figureKey);
       gridFigure = { ...rec, lettersVisible: [] };
     }
+    /* The SEC's print of the whole question in place of words its text layer cannot carry: an
+     * Arabic literature ask that quotes a vowelled Qur'an verse (Alex, 8 December 2026: "Show the
+     * three arabic Qur'an verses as a picture of the printed paper"). Built as a question card's
+     * question figure is, below; only a card that names a questionFigureKey takes this path. */
+    let gridQuestionFigure = null;
+    if (c.questionFigureKey) {
+      if (c.questionFigureIncludesPrompt !== undefined && typeof c.questionFigureIncludesPrompt !== 'boolean') {
+        throw new Error(`${c.id}: questionFigureIncludesPrompt requires a boolean value`);
+      }
+      const rec = figureRecord(c.questionFigureKey);
+      if (rec.error) { dropped.push(`${c.id}: question figure — ${rec.error}`); continue; }
+      if (rec.solution) { dropped.push(`${c.id}: question figure "${c.questionFigureKey}" is a solution crop`); continue; }
+      gridQuestionFigure = { candId: rec.candId, src: rec.src, srcHash: rec.srcHash,
+        alt: accessibleQuestionFigureAlt(rec.alt, c), lettersVisible: [], attribution: rec.attribution };
+      if (c.questionFigureIncludesPrompt !== undefined) gridQuestionFigure.includesPrompt = c.questionFigureIncludesPrompt;
+    }
     seenId.add(c.id);
     out.push({ id: c.id, level: c.level, code: `  {
     ...base, kind: "rubric",
@@ -1985,7 +2001,7 @@ for (const c of cards) {
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
-    rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
+    rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridQuestionFigure ? `\n    questionFigure: ${JSON.stringify(gridQuestionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
   } as SecCard,` });
     continue;
   }
