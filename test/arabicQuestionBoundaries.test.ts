@@ -39,8 +39,9 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
     const proof = JSON.parse(readFileSync(`${folder}arabic-preservation-proposal.json`, 'utf8'));
     const cards = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
     const byId = new Map(cards.map((card: { id: string }) => [card.id, card]));
-    expect(cards).toHaveLength(372);
-    expect(byId.size).toBe(372);
+    // 372 when this proof was made; later releases only add (2023 grid asks, 8 Dec 2026, #547).
+    expect(cards.length).toBeGreaterThanOrEqual(372);
+    expect(byId.size).toBe(cards.length);
     expect(proof.changes).toHaveLength(71);
     for (const change of proof.changes) {
       expect(byId.get(change.id)).toEqual(change.after);

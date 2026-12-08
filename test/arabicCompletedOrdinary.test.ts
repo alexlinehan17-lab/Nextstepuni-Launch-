@@ -10,15 +10,24 @@ const authored = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json'
 const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([key, val]) => [key, canonical(val)])) : value;
 const additions = CARDS.filter(card => proof.additions.some((expected: { id: string }) => expected.id === card.id));
+/* Later Arabic releases ADD cards (2023 Higher and Ordinary grid asks, 8 Dec 2026, #547) and may
+ * repair a retained object under the standing ruling of 20 Nov 2026 on wrong live answer text. Each
+ * such repair is named here with its evidence; every other retained object must hash exactly. */
+const LATER_REVIEWED_REPAIRS: Record<string, string> = {
+  'ara-2023-hl-q14': 'rows r-2/r-3 read off the parsing table (ara_grid.parsing_rows): the live reader split ذهبوا\'s parsing at a line end; id, conceptId and marks unchanged (#547)',
+};
 
 describe('twelve recovered Arabic2024Ordinary drafts', () => {
   it('retains all360 reviewed authored objects and serves exactly the12 independently reviewed drafts', () => {
-    expect(authored).toHaveLength(372);
-    expect(new Set(authored.map((card: { id: string }) => card.id)).size).toBe(372);
+    expect(authored.length).toBeGreaterThanOrEqual(372);
+    expect(new Set(authored.map((card: { id: string }) => card.id)).size).toBe(authored.length);
     for (const [id, hash] of Object.entries(proof.retainedHashes)) {
       const card = authored.find((c: { id: string }) => c.id === id);
+      expect(card, id).toBeDefined();
+      if (id in LATER_REVIEWED_REPAIRS) continue;
       expect(createHash('sha256').update(JSON.stringify(canonical(card))).digest('hex'), id).toBe(hash);
     }
+    expect(Object.keys(LATER_REVIEWED_REPAIRS).every(id => id in proof.retainedHashes)).toBe(true);
     expect(additions).toHaveLength(12);
     for (const expected of proof.additions) expect(authored.find((c: { id: string }) => c.id === expected.id)).toEqual(expected);
   });

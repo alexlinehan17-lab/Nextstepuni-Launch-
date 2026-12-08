@@ -93,6 +93,8 @@ LANE_SITTINGS = (
     (2025, 'ol'),
     (2024, 'hl'),
     (2024, 'ol'),
+    (2023, 'hl'),
+    (2023, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -114,6 +116,12 @@ CARDED = {1: COMPREHENSION, 2: COMPREHENSION, 3: COMPREHENSION,
           4: COMPREHENSION, 10: GRAMMAR, 11: GRAMMAR, 12: GRAMMAR,
           13: SENTENCE, 14: GRAMMAR}
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
+# Live Q14 cards read off the parsing table instead (ara_grid.parsing_rows), approved under the
+# standing ruling of 20 Nov 2026 on wrong live answer text: ara-2023-hl-q14's live reader paired the
+# second "4 marks" with the second LINE of ذهبوا's parsing (arabic/livecard-2023hl-q14-proposed.md in
+# the lanes folder; id, conceptId and marks unchanged, rows 8/4/4/4).
+PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
+GRID_CARD_ID = re.compile(r'^ara-\d{4}-(?:hl|ol)-q(?:5|6|[789]-[a-c]|15)$')
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
@@ -231,6 +239,18 @@ class Author:
                     continue
                 self.sitting(P, S, year, level)
         self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
+        # A NEW grid card never ships a damaged word: a glyph neither its font nor the corpus map
+        # names stays U+FFFD (ara_text._glyphs), and only a reviewed repair above (a rendered page
+        # inspected, the PDF's hash recorded) may name it. Until then the ask stays open
+        # (8 Dec 2026: 2023 HL Q7(c) and 2023 OL Q7(a), Qur'anic forms in the question text).
+        held = [c for c in self.cards if GRID_CARD_ID.match(c['id'])
+                and '\ufffd' in json.dumps(c, ensure_ascii=False)]
+        for c in held:
+            self.refuse('a glyph neither its font nor the corpus names (U+FFFD), and no '
+                        'reviewed repair yet: held', c['questionRef'],
+                        f"{c['questionRef']}: damaged word in the card text")
+            self.covered.discard(c['questionRef'])
+        self.cards = [c for c in self.cards if c not in held]
 
     def sitting(self, P, S, year, level):
         leaves = P.leaves
@@ -270,7 +290,7 @@ class Author:
                 continue
             if q in (1, 2, 3, 4):
                 self.comprehension(P, S, year, level, asks[0], pairs, topic, src)
-            elif q == 14 and (year, level) not in LIVE:
+            elif q == 14 and ((year, level) not in LIVE or (year, level) in PARSING_TABLE_FIXED):
                 self.parsing_table(P, year, level, asks[0], topic)
             elif q == 14:
                 self.parsing(P, S, year, level, asks[0], topic)
