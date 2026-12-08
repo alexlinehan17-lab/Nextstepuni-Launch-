@@ -102,6 +102,7 @@ LANE_SITTINGS = (
     (2019, 'hl'),
     (2019, 'ol'),
     (2018, 'hl'),
+    (2018, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -146,6 +147,7 @@ HELD_FOR_REVIEW = {
     'ara-2019-ol-q7': 'a vocalised Qur\u2019an verse whose text layer comes apart (spaces inside '
                       'words, marks out of order): held for review',
     **{f'ara-2019-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},
+    **{f'ara-2018-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},   # the same, 2018 Ordinary
 }
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
