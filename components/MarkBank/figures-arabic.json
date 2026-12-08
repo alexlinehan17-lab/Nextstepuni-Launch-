@@ -1,4 +1,34 @@
 {
+ "ara-2020-hl-q11-a-line": {
+  "src": "/exam-figures/arabic/ara-2020-hl-q11-a-line.png",
+  "md5": "6e3ecf2fd52c34d4709b85382f02bd0d",
+  "alt": "The printed line of 2020 HL Q11(a), exactly as the examination set it: \"(أ) لم يحضر إلاّ موظف واحد.\". The paper underlines \"موظف\".",
+  "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2020-hl-q11-b-line": {
+  "src": "/exam-figures/arabic/ara-2020-hl-q11-b-line.png",
+  "md5": "b2fd39489c53373a8f2781ddff9c70fb",
+  "alt": "The printed line of 2020 HL Q11(b), exactly as the examination set it: \"(ب) هل عادت سميرة سعيدة بعد رحلتها إلى لندن؟\". The paper underlines \"سعيدة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2020-hl-q11-c-line": {
+  "src": "/exam-figures/arabic/ara-2020-hl-q11-c-line.png",
+  "md5": "20c0479dcdab2eab52acab43a4197192",
+  "alt": "The printed line of 2020 HL Q11(c), exactly as the examination set it: \"(ج) كان الطباخ فقير.\". The paper underlines \"فقير\".",
+  "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2020-hl-q11-d-line": {
+  "src": "/exam-figures/arabic/ara-2020-hl-q11-d-line.png",
+  "md5": "07d84a8c7ed73de07161a7a4578174f6",
+  "alt": "The printed line of 2020 HL Q11(d), exactly as the examination set it: \"(د) يا ولد اسمع كلام أمك.\". The paper underlines \"ولد\".",
+  "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2020-hl-q11-e-line": {
+  "src": "/exam-figures/arabic/ara-2020-hl-q11-e-line.png",
+  "md5": "4effd42eaba64ae778d9169c11d9dec8",
+  "alt": "The printed line of 2020 HL Q11(e), exactly as the examination set it: \"(ه) التلميذات يكتبن الواجب.\". The paper underlines \"يكتبن\".",
+  "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
+ },
  "ara-2021-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2021-hl-q11-a-line.png",
   "md5": "c7a4d287e5c283b18eec2da2edc755d2",
