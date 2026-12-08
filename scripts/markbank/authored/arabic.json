@@ -2964,6 +2964,1165 @@
   }
  },
  {
+  "id": "ara-2023-hl-q5",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-5",
+  "questionRef": "2023 HL Q5",
+  "questionText": "أين يستخدم الكاتب السخرية ليعبر عن رأيه؟ كيف عرفتم ذلك؟ اكتب حوالي ٧٠ كلمة عن ذلك.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• قول الكاتب ان أستاذ الجامعة يجب أن يسكن في قصر ليستطيع أن يتسع لعدد طلبة الفصل.",
+    "• استخدام إشارة التعجب ليوضح ان ما يقوله ليس جديا.",
+    "• اتباع أسلوب مجازي للتعبير عن عدم إمكانية حصول هذا الأمر.",
+    "(Accept 3)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   4
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q6",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-6",
+  "questionRef": "2023 HL Q6",
+  "questionText": "ما رأي الكاتب في مهمة الجامعة؟ كيف يختلف هذا الرأي عن وجهة نظركم؟ اكتب حوالي ٧٠ كلمة عن ذلك.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• مهمة الجامعة أن تقود التقدم في البلد.",
+    "• منها تخرج النظريات الجديدة والاختراعات المبتكرة والاكتشافات الحديثة.",
+    "• مهام الجامعة أن تخرج كل عام ألف كتاب في كل علم وفن وصناعة.",
+    "• كون الكتب في متناول الناس.",
+    "(Accept any 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   5
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q7-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-a",
+  "questionRef": "2023 HL Q7(a)",
+  "questionText": "ورد في الآيات الكريمة أعلاه عدد من أساليب الأمر والنهي. اذكرها ووضح المقصود منها في حوالي ٧٠ كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• عدم الاشراك با� تعالى وإطاعة الوالدين.",
+    "• عدم قتل الأولاد بسبب الفقر.",
+    "• الابتعاد عن المعاصي الظاهرة والباطنة.",
+    "• عدم القتل إلا للدفاع عن النفس.",
+    "• عدم سرقة مال اليتيم. عدم الغش.",
+    "• الابتعاد عن الظلم والافاء بالوعود.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   6
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q7-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-b",
+  "questionRef": "2023 HL Q7(b)",
+  "questionText": "اشرح في حوالي ٧٠ كلمة كيف يمكن الاستفادة من إرشادات الآيات في تنظيم المجتمع الإنساني؟",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• اتباع وصايا الله.",
+    "• بناء مجتمع سليم.",
+    "• بناء مجتمع بعيد عن الغش والظلم.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   7
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q7-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-c",
+  "questionRef": "2023 HL Q7(c)",
+  "questionText": "بين بأسلوبك الخاص وبما يقارب ٧٠ كلمة سبب ذكر \"اليتيم\" و \"الكيل والميزان\" و\"ذا قر�\" في الآية الثانية.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى أنّ:",
+    "• أكل أموال اليتيم في العصور القديمة.",
+    "• عدم رد أموال اليتيم في العصور القديمة من قبل البالغين.",
+    "• الغش بالميزان.",
+    "• عدم احترام الموازين العادلة.",
+    "(Accept any 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   8
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q8-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-a",
+  "questionRef": "2023 HL Q8(a)",
+  "questionText": "ما هو تحليلك للأبيات من ٥ إلى ٩ من حيث المعنى والتعبير؟ اكتب ما يقارب ٧٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• مدح الشاعر للإسلام وتعاليمه.",
+    "• كيفية اختلاف الحياة والمعايير بعد مجيء الإسلام.",
+    "• أيمان الناس بإله واحد وفعل الحسنات للتقرب من الجنة",
+    "• الابتعاد عن الفواحش والمعاصي لتفادي النار.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   9
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q8-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-b",
+  "questionRef": "2023 HL Q8(b)",
+  "questionText": "قسّم الشاعر أبيات القصيدة إلى ثلاث فقرات. بين ذلك وأعط تعليلك له بما يقارب ٧٠ كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• القسم الأول يتحدث عن النبوة وتعاليم الإسلام.",
+    "• القسم الثاني يتحدث عن الجاهلية وعبادة الأوثان",
+    "• القسم الثالث يتحدث عن تغير الحياة إلى الأفضل بعد نشر الإسلام.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   10
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q8-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-c",
+  "questionRef": "2023 HL Q8(c)",
+  "questionText": "غاية المدح هي أن يجعل الشاعر من الممدوح مثلاً أعلى في الصفات الخلقية بين ذلك بما يقارب ٧٠ كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• صفات المدح في الشعر موجودة في الكتاب.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   11
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q9-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-a",
+  "questionRef": "2023 HL Q9(a)",
+  "questionText": "اكتب حوالي ٧٠ كلمة عن شخصية الحنين التي وصفها الطيب صالح في النص أعلاه.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• الاعتماد على قراءة عرس الزين.",
+    "(Accept 4)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   12
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    8,
+    9
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q9-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-b",
+  "questionRef": "2023 HL Q9(b)",
+  "questionText": "تحدث عن علاقة الزين بالحنين مستندا على أمثلة من النص أعلاه. اكتب حوالي ٧٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• الاعتماد على قراءة عرس الزين.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    8,
+    9
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q9-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-c",
+  "questionRef": "2023 HL Q9(c)",
+  "questionText": "من هم أصدقاء الزين؟ لماذا برأيك يعطف الزين على هؤلاء الأشخاص وكيف تعكس هذه الصداقات شخصيته الفريدة؟ اكتب حوالي ٧٠ كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "• الاعتماد على قراءة عرس الزين.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    8,
+    9
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
   "id": "ara-2023-hl-q10-a",
   "subjectId": "arabic",
   "level": "higher",
@@ -3498,14 +4657,14 @@
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "ذهبوا فعل ماضي مبني على الضمة لاتصاله بواو الجمع. الواو ضمير متصل في",
+    "verbatim": "ذهبوا فعل ماضي مبني على الضمة لاتصاله بواو الجمع. الواو ضمير متصل في محل رفع فاعل. الالف للتفريق",
     "marks": 4,
     "contextNote": ""
    },
    {
     "id": "r-3",
     "kind": "point",
-    "verbatim": "محل رفع فاعل. الالف للتفريق إلى المخبز إلى حرف جر- المخبز: اسم مجرور بالكسرة الظاهرة",
+    "verbatim": "إلى المخبز إلى حرف جر- المخبز: اسم مجرور بالكسرة الظاهرة",
     "marks": 4,
     "contextNote": ""
    },
@@ -3518,6 +4677,170 @@
    }
   ],
   "notes": "The scheme splits this ask’s 20 marks over 4 marking points, at 8/4/4/4. The paper prints it on page 11 of the question booklet."
+ },
+ {
+  "id": "ara-2023-hl-q15",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "4",
+  "topicId": "arabic-4-0",
+  "conceptId": "ara-composition",
+  "questionRef": "2023 HL Q15",
+  "questionText": "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"الأكل النباتي مفيد للصحة\". اكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٢. تلعب الرياضة دوراً مهماً في التقريب بين الثقافات المختلفة وتعزيز العلاقات بين الشعوب. إلى أي مدى تتفق مع هذا الرأي؟\n٣. اكتب عن هوايتك المفضلة واذكر الأسباب التي دفعتك لاختيارها وممارستها.\n٤. صف رحلة قمت بها خارج بلدك وبين ما كان لها من أثر في نفسك.\n٥. \"الشباب قوة تغيير في المجتمع. \" ناقش هذا الموضوع في خطاب تلقيه على زملائك في المدرسة.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
+  "totalMarks": 100,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 60,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 30,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+   ]
+  },
+  "schemePages": [
+   17
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الرابع — PART 4",
+   "title": "Question 15 — answer in Arabic",
+   "pages": [
+    12,
+    13
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+  }
  },
  {
   "id": "ara-2023-ol-q1",
