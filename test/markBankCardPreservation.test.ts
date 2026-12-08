@@ -3061,8 +3061,8 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 72, '849ff1635dbe9529ce71841f3accfabb1a3217fe83e02cb7c00dbc31eb0849c3'],
-  ordinary: [ARABIC_ORDINARY, 72, '1dbaa035556e6bf252a8f079a8b019680a9b9e532bbaa633caed4271dbb12d74'],
+  higher: [ARABIC_HIGHER, 84, 'b85e7ce458867d2297047f45c53298d01d335d45584dbdde96d0882645cc97f1'],
+  ordinary: [ARABIC_ORDINARY, 82, '5c4262696c292601bcf281ad47b51f34d43116ad5096792559593e6bfc0ae140'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3224,7 +3224,9 @@ describe('Mark Bank card preservation', () => {
     // 2025 Ordinary 12 cards for the 12 its 25 live cards left out; 2024 Higher 12 for
     // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts;
     // 2023 Higher 11 of the 12 its 25 live cards left out, 2023 Ordinary 11 of its 12 (Q7(c)
-    // Higher and Q7(a) Ordinary held: a glyph neither the font nor the corpus names).
+    // Higher and Q7(a) Ordinary held: a glyph neither the font nor the corpus names); 2022 Higher
+    // 12 for the 12 its 25 live cards left out; 2022 Ordinary 10 of its 12 (Q6 and Q7(a) held, the same
+    // unnamed-glyph reason).
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
