@@ -4172,7 +4172,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "د�كين",
+    "verbatim": "دكاكين",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -5037,6 +5037,104 @@
   },
   "schemePages": [
    4
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q6",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-6",
+  "questionRef": "2022 OL Q6",
+  "questionText": "هل تعرف شخصًا أو هل قرأت أو سمعت عن شخص ما يعرف بيئته معرفة تامة؟ تحدث عنه بأسلوبك الخاص وبحوالي ثمانين كلمة.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "(Accept any 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+   ]
+  },
+  "schemePages": [
+   5
   ],
   "sourceMaterial": {
    "kind": "source-text",
@@ -7194,6 +7292,114 @@
   },
   "schemePages": [
    7
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Arabic 2023 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2023-hl-q7-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "higher",
+  "year": 2023,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-c",
+  "questionRef": "2023 HL Q7(c)",
+  "questionText": "بين بأسلوبك الخاص وبما يقارب ٧٠ كلمة سبب ذكر \"اليتيم\" و \"الكيل والميزان\" و\"ذا قربى\" في الآية الثانية.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى أنّ:",
+    "• أكل أموال اليتيم في العصور القديمة.",
+    "• عدم رد أموال اليتيم في العصور القديمة من قبل البالغين.",
+    "• الغش بالميزان.",
+    "• عدم احترام الموازين العادلة.",
+    "(Accept any 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   8
   ],
   "sourceMaterial": {
    "kind": "source-text",
