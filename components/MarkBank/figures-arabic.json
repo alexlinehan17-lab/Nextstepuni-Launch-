@@ -119,6 +119,12 @@
   "alt": "The printed line of 2019 OL Q12(e), exactly as the examination set it: \"(ه) أبوه إنسان كريم.\". The paper underlines \"كريم\".",
   "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission"
  },
+ "ara-2019-ol-q7-printed": {
+  "src": "/exam-figures/arabic/ara-2019-ol-q7-printed.png",
+  "md5": "1a5e04882228a29f0336b2346c6f9106",
+  "alt": "The printed question 2019 OL Q7, exactly as the examination set it, under the line printed above it, \"أكتب ما يقارب ٧٠ كلمة عن كل من السؤالين (٧) و (٨) التاليين في ظل فهمك للآيات الكريمة:\": \"ناقش معنى الآية الكريمة: … ﴿۱۰۳﴾\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission"
+ },
  "ara-2020-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2020-hl-q11-a-line.png",
   "md5": "6e3ecf2fd52c34d4709b85382f02bd0d",
@@ -269,6 +275,12 @@
   "alt": "The printed line of 2022 OL Q11(e), exactly as the examination set it: \"(ه) اشتريت جميع هدايا العيد.\". The paper underlines \"جميع\".",
   "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission"
  },
+ "ara-2022-ol-q7-a-printed": {
+  "src": "/exam-figures/arabic/ara-2022-ol-q7-a-printed.png",
+  "md5": "360ca9dd221287697ae8f679fb680030",
+  "alt": "The printed question 2022 OL Q7(a), exactly as the examination set it: \"ما المقصود بالآية الكريمة: \"…\" ١٠٤؟ اكتب حوالي سبعين كلمة عن ذلك.\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
+  "attribution": "SEC Leaving Certificate Arabic 2022 Ordinary Level examination paper — © State Examinations Commission"
+ },
  "ara-2023-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2023-hl-q11-a-line.png",
   "md5": "23741de2f184a23b1886fb3c56d0a35e",
@@ -327,6 +339,12 @@
   "src": "/exam-figures/arabic/ara-2023-ol-q12-e-line.png",
   "md5": "19eb8f943719a03d29ef3fed877f0676",
   "alt": "The printed line of 2023 OL Q12(e), exactly as the examination set it: \"(ه) فضلت القبعة الحمراء.\". The paper underlines \"الحمراء\".",
+  "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2023-ol-q7-a-printed": {
+  "src": "/exam-figures/arabic/ara-2023-ol-q7-a-printed.png",
+  "md5": "4f223117fb9c76e311a38f582f3303e4",
+  "alt": "The printed question 2023 OL Q7(a), exactly as the examination set it: \"ما معنى الآية الكريمة: \"…\" ١٠٣؟ اكتب حوالي ٦٠ كلمة عن ذلك.\", where \"…\" stands for the vowelled Qur’an verse it quotes, printed in full.",
   "attribution": "SEC Leaving Certificate Arabic 2023 Ordinary Level examination paper — © State Examinations Commission"
  },
  "ara-2024-hl-q11-a-line": {
