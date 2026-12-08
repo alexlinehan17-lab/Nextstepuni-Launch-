@@ -166,10 +166,26 @@ _SOURCE_BOUNDARIES = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-source
 def apply_reviewed_source_repairs(card):
     repair = _GRID_TEXT_REPAIRS.get(card['id'])
     if repair:
-        lines = card['rubric']['taskRequirements']
-        if lines.count(repair['before']) != 1:
-            raise ValueError(f"{card['id']}: reviewed scheme line changed")
-        card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+        # Where the repair sits: a scheme list line (the default, the serving review's entries),
+        # the question text (a word in the paper's question), or an answer row's verbatim text
+        # (8 Dec 2026). Each entry names the rendered page it was read from and the PDF's hash.
+        field = repair.get('field', 'taskRequirements')
+        if field == 'taskRequirements':
+            lines = card['rubric']['taskRequirements']
+            if lines.count(repair['before']) != 1:
+                raise ValueError(f"{card['id']}: reviewed scheme line changed")
+            card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+        elif field == 'questionText':
+            if card['questionText'].count(repair['before']) != 1:
+                raise ValueError(f"{card['id']}: reviewed question text changed")
+            card['questionText'] = card['questionText'].replace(repair['before'], repair['after'])
+        elif field == 'rows':
+            hits = [row for row in card['rows'] if row.get('verbatim') == repair['before']]
+            if len(hits) != 1:
+                raise ValueError(f"{card['id']}: reviewed answer row changed")
+            hits[0]['verbatim'] = repair['after']
+        else:
+            raise ValueError(f"{card['id']}: unknown repair field {field}")
     boundary = _SOURCE_BOUNDARIES.get(card['id'])
     if boundary:
         if not card.get('sourceMaterial'):

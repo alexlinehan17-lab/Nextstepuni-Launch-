@@ -46,5 +46,32 @@
     "page": 14,
     "sha256": "6a66abee0fccac988d88de031c42a67a7269e6434f8da0b7cd2fad701d6720c7",
     "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature: the page prints \"إلا بالله.\"); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-ol-q6": {
+    "field": "questionText",
+    "before": "يعرف بي�ته معرفة",
+    "after": "يعرف بيئته معرفة",
+    "pdf": "examiner-reports/arabic/papers/2022-ol-paper.pdf",
+    "page": 5,
+    "sha256": "f6232fe8cfdb3fb91b9e37c3690a2262d2fb7360abb910c19078a5db1e706651",
+    "basis": "Original rendered paper page visually inspected on 8 December 2026 (the question prints \"يعرف بيئته معرفة تامة\", the hamza on its seat); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2023-hl-q7-c": {
+    "field": "questionText",
+    "before": "و\"ذا قر�\" في",
+    "after": "و\"ذا قربى\" في",
+    "pdf": "examiner-reports/arabic/papers/2023-hl-paper.pdf",
+    "page": 6,
+    "sha256": "88b667b2509e9b9d6730dd868b7960104dfb664b6df35e0421a19b266ac1bb39",
+    "basis": "Original rendered paper page visually inspected on 8 December 2026 (the unvocalised question prints \"ذا قربى\", the ba-alif maqsura ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-hl-q10-d": {
+    "field": "rows",
+    "before": "د�كين",
+    "after": "دكاكين",
+    "pdf": "examiner-reports/arabic/schemes/2022-hl.pdf",
+    "page": 15,
+    "sha256": "bb1442e850d4b52b3c2e1f4e502f7ee4c0fd5de8ac9211e2690acf755934dc4e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Ten (d) prints \"دكاكين\", the kaf-alif ligature); a LIVE answer row with wrong text, repaired under the standing ruling of 20 Nov 2026; replace only the missing glyph."
   }
 }

@@ -3061,8 +3061,8 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 96, '7865e4f50d2c430bfa52c9debfc40bad5a9b85cccf8f827e46eb8046638522d5'],
-  ordinary: [ARABIC_ORDINARY, 82, '5c4262696c292601bcf281ad47b51f34d43116ad5096792559593e6bfc0ae140'],
+  higher: [ARABIC_HIGHER, 97, '38915dd7b1f9ce5bfc29fa5ffb3d44d31be8cb6e13c1c4d44e1494c08da51698'],
+  ordinary: [ARABIC_ORDINARY, 83, 'bcd20d46171368bd8638d0161dcc1672d63563aa8be59e3b6584e27809cca3d4'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3223,10 +3223,12 @@ describe('Mark Bank card preservation', () => {
     // the 12 grid asks its 25 live cards left out (Q5, Q6, Q7-9's nine alternatives, Q15);
     // 2025 Ordinary 12 cards for the 12 its 25 live cards left out; 2024 Higher 12 for
     // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts;
-    // 2023 Higher 11 of the 12 its 25 live cards left out, 2023 Ordinary 11 of its 12 (Q7(c)
-    // Higher and Q7(a) Ordinary held: a glyph neither the font nor the corpus names); 2022 Higher
-    // 12 for the 12 its 25 live cards left out; 2022 Ordinary 10 of its 12 (Q6 and Q7(a) held, the same
-    // unnamed-glyph reason); 2021 Higher 12 for the 12 its 25 live cards left out.
+    // 2023 Higher 12 for the 12 its 25 live cards left out (Q7(c) held, then named by a reviewed
+    // repair), 2023 Ordinary 11 of its 12 (Q7(a) held: a glyph neither the font nor the corpus
+    // names, in the Qur'an verse); 2022 Higher
+    // 12 for the 12 its 25 live cards left out; 2022 Ordinary 11 of its 12 (Q6 held, then named by a
+    // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse); 2021 Higher 12
+    // for the 12 its 25 live cards left out.
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

@@ -15,6 +15,7 @@ const additions = CARDS.filter(card => proof.additions.some((expected: { id: str
  * such repair is named here with its evidence; every other retained object must hash exactly. */
 const LATER_REVIEWED_REPAIRS: Record<string, string> = {
   'ara-2023-hl-q14': 'rows r-2/r-3 read off the parsing table (ara_grid.parsing_rows): the live reader split ذهبوا\'s parsing at a line end; id, conceptId and marks unchanged (#547)',
+  'ara-2022-hl-q10-d': 'its answer row carried U+FFFD ("د�كين"); the rendered scheme (2022-hl.pdf p15) prints "دكاكين": named by a reviewed repair (arabic-glyph-repairs.json, field rows), 8 Dec 2026',
 };
 
 describe('twelve recovered Arabic2024Ordinary drafts', () => {
