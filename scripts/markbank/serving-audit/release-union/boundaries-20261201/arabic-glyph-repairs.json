@@ -22,5 +22,13 @@
     "page": 6,
     "sha256": "9c10aaf4b2217e6a9364937624d914a92b99b828b91aede67131c55fa7f52191",
     "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
+  },
+  "ara-2023-hl-q7-a": {
+    "before": "• عدم الاشراك با� تعالى وإطاعة الوالدين.",
+    "after": "• عدم الاشراك بالله تعالى وإطاعة الوالدين.",
+    "pdf": "examiner-reports/arabic/schemes/2023-hl.pdf",
+    "page": 6,
+    "sha256": "447589b424e1a1ab298b313a9b8c9193c592d8dbb51c3b9a9ed84c36ce316cdc",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature, as in the three entries above); replace only the missing glyph in the exact printed word."
   }
 }

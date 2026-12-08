@@ -1163,66 +1163,6 @@ export const CARDS: SecCard[] = [
     ...base, kind: "rubric",
     year: 2023, level: "ordinary",
     paperFileid: "LC059GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2023 Ordinary Level, p.6 — © State Examinations Commission.",
-    id: "ara-2023-ol-q7-a", topicId: "arabic-6-0", conceptId: "ara-literature-7-a",
-    section: "2", questionRef: "2023 OL Q7(a)",
-    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "ما معنى الآية الكريمة: \" واعتصموا بحبل الله جميعاً ولا تفرقوا واذكروا نعمة الله عَليكم إذ كنتم أعْداءً فألف بين قلوبِكم فأصبحتم بنعمته إخواناً وكنتم عَلى شفا حفرة من النار فأنقذكم �منها كذلكِ يبين الله لَكم آياته لعلكم تهتدون\" ١٠٣؟ اكتب حوالي ٦٠ كلمة عن ذلك.",
-    totalMarks: 35,
-    rubric: {
-          "system": "french",
-          "taskRequirements": [
-                "تجدر الإشارة إلى:",
-                "• التوكل على الله.",
-                "• حمد الله وشكره على نعمه.",
-                "• تذكر حين كنتم أعداءً وأصبحتم إخواناً بفضل الله.",
-                "• النجاة من النار والهلاك بفضل الله.",
-                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
-          ],
-          "criteria": [
-                {
-                      "id": "communication",
-                      "label": "Communication and Content",
-                      "maxMarks": 24,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
-                      "guidance": []
-                },
-                {
-                      "id": "knowledge",
-                      "label": "Knowledge and Application of Language",
-                      "maxMarks": 6,
-                      "permittedMarks": [0,1,2,3,4,5,6],
-                      "guidance": []
-                },
-                {
-                      "id": "accuracy",
-                      "label": "Accuracy of Language",
-                      "maxMarks": 5,
-                      "permittedMarks": [0,1,2,3,4,5],
-                      "guidance": []
-                }
-          ],
-          "markingGuideNote": "",
-          "practiceNotes": [
-                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
-                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
-          ]
-    },
-    sourceMaterial: {
-          "kind": "source-text",
-          "label": "الجزء الثاني — PART 2",
-          "title": "Question 7 — answer in Arabic",
-          "pages": [
-                6
-          ],
-          "attribution": "SEC Arabic 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
-    },
-  } as SecCard,
-  {
-    ...base, kind: "rubric",
-    year: 2023, level: "ordinary",
-    paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2023 Ordinary Level, p.7 — © State Examinations Commission.",
     id: "ara-2023-ol-q7-b", topicId: "arabic-6-0", conceptId: "ara-literature-7-b",
     section: "2", questionRef: "2023 OL Q7(b)",
