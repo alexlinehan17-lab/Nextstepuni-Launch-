@@ -3061,8 +3061,8 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 182, 'dc839eab7590ee2a6b3b4472e415de4711d3b2ab23e5ae96993a6d45bc40796e'],
-  ordinary: [ARABIC_ORDINARY, 134, '5c8faca154ba50af907823cc14ab15c43fe7bbb8fdb89b80dc4dc91e157f55b8'],
+  higher: [ARABIC_HIGHER, 210, '0b8a03c042be06486134618d1151b80902e8f488e3117bac25e3685b584e7bae'],
+  ordinary: [ARABIC_ORDINARY, 151, 'b9611eb4ae2a9943f3bf4ae9383093fd85909b239c09ed600d6c803db2520c6b'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3243,6 +3243,15 @@ describe('Mark Bank card preservation', () => {
     // Content" twice; Q7 and Q8 held, the Allah ligature unnamed in a list line; Q10(e) no tariff; Q14).
     // 2018 Ordinary added: 24 cards for 24 of its 34 asks (Q10's five held, their choices differ only in
     // ending vowels the text layer drops; Q9(b)-(d) and Q15 held, their grid does not read; Q14).
+    // 2017 Higher added: 28 cards for 28 of its 34 asks, after the reader learnt the older papers' tags
+    // (a hamza drawn as its own glyph, a lam-alif tagged "ل", a kashida tagged as a space) and their
+    // "Page N of 12" footer (Q8 and Q9(a)-(c) held, the scheme's grid for them is not found; Q9(d) held,
+    // a glyph no font or corpus names; Q14's parsing table does not give one mark per word).
+    // 2017 Ordinary added: 17 cards for 17 of its 34 asks (Q7 held, a glyph no font or corpus names;
+    // Q9(b)-(d) held, the scheme's grid for them is not found; Q10(b) and Q10(e) held, their three
+    // choices differ only in ending vowels the text layer drops; Q11 held, the scheme's side note
+    // reads as two more answers; Q12 held, the scheme prints each word and its reason on two lines;
+    // Q14's parsing table does not give one mark per word).
     // The three Qur'an verses (2019 OL Q7, 2022 OL Q7(a), 2023 OL Q7(a)) added on Alex's ruling of
     // 8 Dec 2026, "Show the three arabic Qur'an verses as a picture of the printed paper": each card
     // shows the SEC's print of its question (ara_crops.PRINTED_QUESTIONS) in place of its words.
