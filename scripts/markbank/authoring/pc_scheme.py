@@ -661,10 +661,33 @@ class Scheme:
                     prev.ordered += [int(m.group(2)) for m in ORDERED_ALL_A.finditer(full)]
                     prev.text += ' ' + full
                     continue
+                if not ordered and prev is not None and prev.note and prev.text.count('[') > prev.text.count(']'):
+                    # A note wrapped onto a second line ("[if 80 km per hour given instead of km per minute, allow
+                    # calculation based on 1.3, 1.33, 1.333," / "to give 3.462, 3.383, 3.376, respectively]",
+                    # 2023 Higher p5): one note.
+                    prev.text += ' ' + full
+                    continue
                 dm = DOT_CELL_A.search(btext)
                 if dm and not ctext and not ordered:
                     ctext = dm.group(0).strip()
                     btext = btext[:dm.start()].strip()
+                if not btext and ctext and not ordered:
+                    # A mark set on a line of its own under its answer, indented like the text ("…6" under
+                    # "force × displacement / ... potential energy", 2023 Higher p7): the line above's cell.
+                    if prev is not None and not prev.note and prev.cell is None and not prev.reprint_like:
+                        prev.cell = ctext
+                        continue
+                if btext.startswith('[') and not ctext and not ordered:
+                    # A bracketed remark in words is a note in this era even where it quotes a formula ("[allow
+                    # …3 for C = εA/d]", 2023 Higher p6); a bracketed QUANTITY ("[H⁺] = ...") is not one.
+                    inner = re.match(r'\[([^\]]*)', btext).group(1)
+                    if len(re.findall(r'[A-Za-z]{3,}', inner)) >= 2:
+                        note = True
+                if not ctext and not note and not ordered and self._in_figure(r.page, box):
+                    # Type inside a drawn graph or table with no mark beside it is the figure's own lettering
+                    # (the axis numbers and titles of the scheme's specimen graph, "2500" ... "Force (N)", 2023
+                    # Higher p8; the question's table reprinted in a ruled grid), never an answer line.
+                    continue
                 if ctext and not btext.startswith('['):
                     # A line with a mark at its end is an answer, never a note, whatever bracket opens it
                     # ("(heat change) when one mole of hydrogen (or of a substance) ...3", 2023 Ordinary p17).
@@ -693,6 +716,23 @@ class Scheme:
         for u in out:
             u.answers = self._stack_fractions(u.answers)
         return out
+
+    def _in_figure(self, page, box):
+        """Whether `box` sits inside a drawn figure on the scheme page: a cluster of eight or more vector
+        drawings at least 60 x 40 points (a graph's grid and axes, a ruled table)."""
+        if not hasattr(self, '_figs'):
+            self._figs = {}
+        if page not in self._figs:
+            pg = self.doc[page - 1]
+            drawings = pg.get_drawings()
+            figs = []
+            for r in pg.cluster_drawings(drawings=drawings):
+                if r.width >= 60 and r.height >= 40 and \
+                        sum(1 for d in drawings if fitz.Rect(d['rect']).intersects(r)) >= 8:
+                    figs.append(r)
+            self._figs[page] = figs
+        cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+        return any(r.x0 - 2 <= cx <= r.x1 + 2 and r.y0 - 2 <= cy <= r.y1 + 2 for r in self._figs[page])
 
     def _further_ask(self, u, lines, tariff):
         """A further ask inside unit u: the reprint-type lines just above it (its opening lines, filed as
@@ -746,6 +786,8 @@ class Scheme:
                                 inside=self.era == 'A')
             rebuilt = [Answer(ln['text'], None, a.page, (x0, ln['y0'], x1, ln['y1']), math=True, stacked=True)
                        for ln in lines if ln['text']]
+            if rebuilt and run[-1].brk:
+                rebuilt[-1].brk = True
             for x in run:
                 if not x.cell:
                     continue

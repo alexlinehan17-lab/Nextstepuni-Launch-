@@ -64,6 +64,42 @@ def addends(cell):
     return out
 
 
+def tariff_total(tariffs):
+    """The marks era A tariffs print, added over the unit's asks: "2×3" 6, "4, 2" 6, "6 or 2×3" 6 (each side
+    of "or" must agree). None when there are none, or one cannot be read or its sides disagree."""
+    if not tariffs:
+        return None
+    total = 0
+    for t in tariffs:
+        sides = set()
+        for side in re.split(r'\s+or\s+', t.strip()):
+            s = 0
+            for term in re.split(r'\s*,\s*', side):
+                m = re.fullmatch(r'(\d{1,2})(?:\s*[×x]\s*(\d{1,2}))?', term.strip())
+                if not m:
+                    return None
+                s += int(m.group(1)) * (int(m.group(2)) if m.group(2) else 1)
+            sides.add(s)
+        if len(sides) != 1:
+            return None
+        total += sides.pop()
+    return total
+
+
+def rows_total(rows):
+    """What drafted rows pay: every row off a route, plus ONE route (None when the routes pay differently)."""
+    common, routes = 0, {}
+    for r in rows:
+        w = sum(r['steps']) if r['kind'] == 'anyN' else (r.get('marks') or 0)
+        if r.get('route'):
+            routes[r['route']] = routes.get(r['route'], 0) + w
+        else:
+            common += w
+    if routes and len(set(routes.values())) > 1:
+        return None
+    return common + (next(iter(routes.values())) if routes else 0)
+
+
 def menu_of(cell, texts):
     """N when the cell or a line says "any N" (a menu), else None."""
     for t in [cell or ''] + list(texts):
@@ -121,7 +157,11 @@ class Draft:
         self.joint = {}       # letter key -> one card for parts one cell prices together
         self.in_joint = {}    # unit key -> its joint letter key
         self._carry_leadins()
+        if self.scheme.era == 'A':
+            self._mark_routes()
         self._price()
+        if self.scheme.era == 'A':
+            self._check_tariffs()
         # A jointly priced letter whose marker opens straight into its first
         # roman ("(a) (i) What is meant by ...") has no unit of its own.
         keys = [u.key for u in self.units]
@@ -158,6 +198,37 @@ class Draft:
     def question_words(self, u):
         return ' '.join(t for _, t in u.reprint)
 
+    def _mark_routes(self):
+        """Era A: an "or or" line ("or" at the left margin and again at the right, 2023 Higher p7) or a lone
+        "or" (2016 Higher p11) between two complete answers to one ask makes each side a ROUTE: a student
+        takes one and is paid for that side only ("2×3 or 6" beside the reprint). Each side's rows carry
+        its letter (A, B, C ...); pc_all checks every route pays the same. Only one run of routes per unit
+        is read: where a further ask of the same part (pc_scheme) follows, or a second run opens, the "or"
+        lines are left as answers and the unit is refused as before."""
+        sep = re.compile(r'(?:or\s*)+', re.I)
+        for u in self.units:
+            ors = [i for i, a in enumerate(u.answers) if not a.note and not a.cell and sep.fullmatch(a.text.strip())]
+            if not ors:
+                continue
+            lo, hi = 0, len(u.answers)
+            for i, a in enumerate(u.answers):
+                if a.brk:
+                    if i < ors[0]:
+                        lo = i + 1
+                    elif i > ors[-1]:
+                        hi = i + 1
+                        break
+            if any(a.brk for a in u.answers[ors[0]:ors[-1]]):
+                continue
+            k = 0
+            for i in range(lo, hi):
+                a = u.answers[i]
+                if i in ors:
+                    k += 1
+                    a.or_sep = True
+                else:
+                    a.route = 'ABCDEFGH'[k]
+
     # -------------------------------------------------------------- pricing --
     def _price(self):
         pending = []          # [(unit, Answer)] since the last cell
@@ -169,6 +240,11 @@ class Draft:
                 pending = []
             parent = par
             for a in u.answers:
+                if getattr(a, 'or_sep', False):
+                    # Between two routes (_mark_routes): nothing priced runs across it.
+                    self._resolve(pending, None)
+                    pending = []
+                    continue
                 if a.note:
                     target = pending[-1][1] if pending else None
                     if target is not None:
@@ -223,6 +299,21 @@ class Draft:
         return True
 
     def _resolve(self, pending, cell, ordered=None, closing=None):
+        """Price the pending lines by `cell` (or the ordered closing), then put each new row on the route
+        its lines were printed under (era A, _mark_routes)."""
+        if not pending:
+            return
+        before = {u.key: len(self.rows.get(u.key, [])) for u, _ in pending}
+        route = {}
+        for u, a in pending:
+            route.setdefault(u.key, getattr(a, 'route', None))
+        self._resolve_lines(pending, cell, ordered, closing)
+        for k, n in before.items():
+            if route.get(k) and k in self.rows:
+                for row in self.rows[k][n:]:
+                    row['route'] = route[k]
+
+    def _resolve_lines(self, pending, cell, ordered=None, closing=None):
         if not pending:
             return
         units = []
@@ -336,6 +427,29 @@ class Draft:
             self.rows.pop(u.key, None)
             self.problems.pop(u.key, None)
             self.in_joint[u.key] = parent
+
+    def _check_tariffs(self):
+        """Era A prints each ask's tariff beside its reprint ("2×3", "4, 2", "2×3 or 6"): a unit's drafted rows
+        must pay exactly that (routes counted once, a menu at the sum of its steps), and a joint card the
+        sum of its parts' tariffs. Any other total means the lines were read wrong; the unit is refused for
+        its ledger rather than carded."""
+        for u in self.units:
+            want = tariff_total(u.tariffs)
+            if want is None or u.key not in self.rows:
+                continue
+            got = rows_total(self.rows[u.key])
+            if got != want:
+                self._refuse([u], f'rows pay {got if got is not None else "unequal routes"} against the printed '
+                                  f'tariff {" + ".join(u.tariffs)}')
+        by_key = {u.key: u for u in self.units}
+        for parent, j in list(self.joint.items()):
+            parts = [by_key[k] for k in j['units'] if k in by_key]
+            want = tariff_total([t for p in parts for t in p.tariffs]) if all(p.tariffs for p in parts) else None
+            if want is not None and want != j['total']:
+                del self.joint[parent]
+                for p in parts:
+                    self.in_joint.pop(p.key, None)
+                self._refuse(parts, f'one cell pays {j["total"]} for parts whose printed tariffs total {want}')
 
     def _refuse(self, units, why):
         for u in units:
