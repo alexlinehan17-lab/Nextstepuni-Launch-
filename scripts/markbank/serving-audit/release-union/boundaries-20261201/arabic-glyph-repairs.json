@@ -30,5 +30,21 @@
     "page": 6,
     "sha256": "447589b424e1a1ab298b313a9b8c9193c592d8dbb51c3b9a9ed84c36ce316cdc",
     "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature, as in the three entries above); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-hl-q7-b": {
+    "before": "• أهمية الجهاد في سبيل الله. أوجه الجهاد في سبيل الله ووعد الله تعالى في كتبه السماوية ل�ين يجاهدون من أجله و مكافأته لهم في الآخرة.",
+    "after": "• أهمية الجهاد في سبيل الله. أوجه الجهاد في سبيل الله ووعد الله تعالى في كتبه السماوية للذين يجاهدون من أجله و مكافأته لهم في الآخرة.",
+    "pdf": "examiner-reports/arabic/schemes/2022-hl.pdf",
+    "page": 7,
+    "sha256": "bb1442e850d4b52b3c2e1f4e502f7ee4c0fd5de8ac9211e2690acf755934dc4e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the lam-dhal ligature: the page prints \"للذين يجاهدون\"); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-ol-q9-c": {
+    "before": "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا با�.\"",
+    "after": "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا بالله.\"",
+    "pdf": "examiner-reports/arabic/schemes/2022-ol.pdf",
+    "page": 14,
+    "sha256": "6a66abee0fccac988d88de031c42a67a7269e6434f8da0b7cd2fad701d6720c7",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature: the page prints \"إلا بالله.\"); replace only the missing glyph in the exact printed word."
   }
 }
