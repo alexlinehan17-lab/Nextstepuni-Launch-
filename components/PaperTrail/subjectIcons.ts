@@ -128,6 +128,8 @@ const SUBJECT_ICONS: Record<string, LucideIcon> = {
   'history-early-modern': ScrollText,
   'home-economics': CookingPot,
   'home-economics-s-and-s': House,
+  // Hebrew Studies reads prescribed Biblical and Mishnaic texts, as Junior Cycle Jewish Studies does: the same glyph.
+  'hebrew-studies': BookMarked,
   'hotel-catering-and-tourism': Hotel,
   'information-and-communication-tech': MonitorCog,
   irish: Clover,

@@ -6,7 +6,8 @@ import { CARDS as biologyHigher } from '../components/MarkBank/cards/biology/hig
 describe('Mark Bank advertised card totals', () => {
   it('counts exactly the cards returned by every available deck', async () => {
     const decks = builtDecks();
-    expect(decks).toHaveLength(95);
+    // 97 since Hebrew Studies' Higher and Ordinary decks (8 Dec 2026).
+    expect(decks).toHaveLength(97);
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
