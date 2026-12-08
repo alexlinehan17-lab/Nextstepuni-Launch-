@@ -47,7 +47,10 @@ GRID_ROWS = ('Communication and Content',
              'Knowledge and Application of Language',
              'Accuracy of Language')
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
-QWORD = re.compile(r'\*?\b(' + '|'.join(WORDS) + r')\b')
+# The label column's question word. 2019 and 2020 set Q8 in lower case ("eight") and Q9(ج) with no
+# space before its letter ("Nineج"): an Arabic letter is a word character, so a closing \b missed
+# it and the next question's grid ran on into this one's block.
+QWORD = re.compile(r'\*?\b(' + '|'.join(WORDS) + r')(?![A-Za-z])', re.IGNORECASE)
 LETTER_CELL = re.compile(r'(?:^|\s)(أ|ا|ب|ج|د|هـ|ه)(?:\s|$)')
 MARKS_LINE = re.compile(r'^(\d{1,3})\s*[Mm]arks?(\s+Total)?$')
 RULE_MIN = 60.0          # a cell edge, not an underline under "5 marks"
@@ -222,7 +225,7 @@ class AraGrid:
                     label = ' '.join(l['text'] for l in cell[ncols - 1])
                     qm = QWORD.search(label)
                     if qm:
-                        q = WORD_NO[qm.group(1)]
+                        q = WORD_NO[qm.group(1).capitalize()]
                         lm = LETTER_CELL.search(QWORD.sub(' ', label))
                         current = Block(q, lm.group(1) if lm else None, pno)
                         self.blocks.append(current)
