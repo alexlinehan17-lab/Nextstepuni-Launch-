@@ -451,11 +451,12 @@ class AraPaper:
                     _older_marks(current, t)
                 continue
             if part == 2 and (re.match(r'^القسم\s+(الأول|الثاني|الثالث)', t)
-                              or t.startswith('أجب عن سؤالي')):
+                              or re.search(r'أجب عن سؤالي\s+القسم', t)):
                 # As in the current paper: a literature section's head, and the printed choice
                 # ("Answer Q9 (a) and Q9 (b) of Section 2, or ...") before it, close the ask
                 # before them. Without this, 2019 Higher's Q8 ran on through the choice and the
-                # whole of Zuhair's poem, which is Q9's (8 Dec 2026).
+                # whole of Zuhair's poem, which is Q9's (8 Dec 2026). 2019 Ordinary prints the choice
+                # after a "٩.", so it is found anywhere on its line.
                 current = None
                 continue
             qm = OLDER_QHEAD.match(t)

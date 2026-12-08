@@ -100,6 +100,7 @@ LANE_SITTINGS = (
     (2021, 'hl'),
     (2020, 'hl'),
     (2019, 'hl'),
+    (2019, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -133,6 +134,18 @@ PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
 # by number would put one question's answer on another's card, so these asks stay open until a
 # reviewed pairing is recorded (8 Dec 2026).
 LITERATURE_NUMBERED_OTHERWISE = frozenset({(2020, 'hl')})
+# Asks whose question text the text layer cannot give as printed, held until a reviewed fix
+# (8 Dec 2026). The 2019 Ordinary paper sets each vowel mark of these words as the START of its own
+# span, where the reader drops it: Q7 quotes a vocalised Qur'an verse that comes apart (spaces
+# inside words, "الل َّهِ"; held for Alex with the two verses the U+FFFD guard holds, 2022 OL
+# Q7(a) and 2023 OL Q7(a)); Q10 offers three endings of one word to choose from, "التلميذُ -
+# التلميذَ - التلميذِ", and would read as three identical choices.
+_Q10_2019_OL = 'the three choices differ only in their ending vowels, which the text layer drops'
+HELD_FOR_REVIEW = {
+    'ara-2019-ol-q7': 'a vocalised Qur\u2019an verse whose text layer comes apart (spaces inside '
+                      'words, marks out of order): held for review',
+    **{f'ara-2019-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},
+}
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
@@ -282,6 +295,11 @@ class Author:
         # page itself prints an empty box where the answer's last letter should be). Every card,
         # not only the grid's: a live card that came back damaged fails the preservation test.
         held = [c for c in self.cards if '\ufffd' in json.dumps(c, ensure_ascii=False)]
+        for c in [c for c in self.cards if c['id'] in HELD_FOR_REVIEW]:
+            self.refuse(HELD_FOR_REVIEW[c['id']], c['questionRef'],
+                        f"{c['questionRef']}: the question text as the text layer gives it")
+            self.covered.discard(c['questionRef'])
+        self.cards = [c for c in self.cards if c['id'] not in HELD_FOR_REVIEW]
         for c in held:
             self.refuse('a glyph neither its font nor the corpus names (U+FFFD), and no '
                         'reviewed repair yet: held', c['questionRef'],

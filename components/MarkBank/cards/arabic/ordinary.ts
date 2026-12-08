@@ -35,6 +35,641 @@ const base = {
 export const CARDS: SecCard[] = [
   {
     ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q1", topicId: "arabic-3-2", conceptId: "ara-comprehension-1",
+    section: "1", questionRef: "2019 OL Q1",
+    questionText: "تشتهر دمشق ...\n(أ) بأسمائها المختلفة.\n(ب) بمطاعمها وحلوياتها الشهية.\n(ج) بأسواقها القديمة.\n(د) بنسبها إلى جيرون.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(ج) بأسواقها القديمة", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) بأسواقها القديمة\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q2", topicId: "arabic-3-2", conceptId: "ara-comprehension-2",
+    section: "1", questionRef: "2019 OL Q2",
+    questionText: "تتمتع دمشق ب ........................... التي ليس لها مثيل.\n(أ) كثرة مدارسها.\n(ب) أسواقها.\n(ج) كثرة أنهارها.\n(د) كنائسها.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(ج) كثرة أنهارها", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) بكثرة أنهارها\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q3", topicId: "arabic-3-2", conceptId: "ara-comprehension-3",
+    section: "1", questionRef: "2019 OL Q3",
+    questionText: "عبد الحميد هو ...\n(أ) رحالة مغربي زار بلاد الشام وإفريقيا.\n(ب) الذي طلب أن يُسمّى السوق باسمه.\n(ج) الذي تم بناء سوق الحميدية في عهده.\n(د) الذي مَوَّل سوق الحميدية بالبضائع.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(ج) الذي تم بناء سوق الحميدية في عهده", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) الذي تم بناء سوق الحميدية في عهده\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q4", topicId: "arabic-3-2", conceptId: "ara-comprehension-4",
+    section: "1", questionRef: "2019 OL Q4",
+    questionText: "في وسط سوق البزورية ...\n(أ) يقع حمام عمره مائتي سنة.\n(ب) يقع حمام تاريخي انتهى استخدامه قبل وقت قريب.\n(ج) توجد بقايا حمّامات بُنيت في القرن الثاني عشر.\n(د) يقع حمام النوري الذي يمتاز بالعطور والأعشاب.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(ب) يقع حمام تاريخي انتهى استخدامه قبل وقت قريب", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ب) يقع حمام تاريخي انتهى استخدامه قبل وقت قريب\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.3 — © State Examinations Commission.",
+    id: "ara-2019-ol-q5", topicId: "arabic-3-6", conceptId: "ara-directed-writing-5",
+    section: "1", questionRef: "2019 OL Q5",
+    questionText: "لماذا تعتبر مدينة دمشق مشهورة وتاريخية؟ اكتب بحوالي ٤۰ كلمة في ذلك.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الاشارة إلى:",
+                "• اعتبارها اقدم عاصمة تاريخية في العالم وملتقى حضارات مختلفة.",
+                "• جمالها الذي تغنى به الشعراء والفلاسفة والرحالة ووصفها بجنة المشرق.",
+                "• أهميتها الحضارية والدينية عبر العصور من العهد الروماني إلى الجاهلية والإسلام مرورا بالعهد الب نيزطي والعثماني.",
+                "• جمال وأهمية أثارها ومبانيها التاريخية العريقة مثل الأسواق والحوانيت والحمامات والكنائس الب نيزطية والمساجد المشهورة كالجامع الأموي."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.4 — © State Examinations Commission.",
+    id: "ara-2019-ol-q6", topicId: "arabic-3-6", conceptId: "ara-directed-writing-6",
+    section: "1", questionRef: "2019 OL Q6",
+    questionText: "أكتب بما يُقارب ٤۰ كلمة عن أهمية الأسواق في دمشق كما جاء في النص.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "عودة تاريخ سوق الحميدية وهو أشهر أسواق دمشق إلى العهد العثماني. نجد في هذا السوق",
+                "جميع أنواع البضائع ولا سيما الأقمشة والألبسة والحلويات والصناعات التقليدية. شهرة سوق",
+                "مدحت باشا بالعباءات الصوفية والكوفيات ووجود العديد من الكنائس الجميلة في نهايته.",
+                "شهرة سوق الحرير ببيع الأقمشة والعطور ولوازم الخياطة النسائية وشهرة سوق البزورية",
+                "بحوانيت العطور والبهارات واللوز والفواكه المجففة والأعشاب الطبية وحلويات الأعراس",
+                "والمناسبات."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                2,
+                3,
+                4
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "ara-2019-ol-q8", topicId: "arabic-6-0", conceptId: "ara-literature-8",
+    section: "2", questionRef: "2019 OL Q8",
+    questionText: "من هم الذين يخاطبهم رب العالمين في الآيتين ۱۰۳ و١٠٤ أعلاه؟ وما الذي يطلب منهم معرفته والالتزام به؟",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "طلب رب العالمين من المؤمنين أن يتمسكوا بحبل الله أن لا يفرقوا وأن يكونوا جماعة تقرب إلى",
+                "الله ترشد الناس إلى دينه وتدعو المنحرفين إلى الاستقامة."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 11,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                5,
+                6
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2019-ol-q9-a", topicId: "arabic-6-1", conceptId: "ara-literature-9-a",
+    section: "2", questionRef: "2019 OL Q9(a)",
+    questionText: "اُكتب بما يُقارب ٨٠ كلمة عن معنى الأبيات أعلاه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "- بدء الشاعر قصيدته بأمنية وهي أن تنجزه حبيبته وعدها فلا يغريها الوشاة ولا تضعفها",
+                "غمزات الجارات الحاسدات.",
+                "- سرد حكايتها مع جاراتها الحواسد فحين سألتهن عن رأيهن في جمالها سخرن منها وما ذلك",
+                "إلا حسد والحسد قديم في الناس.",
+                "- عرض الشاعر لبعض صفاتها الجميلة: ثغر أبيض نقي وهي حوراء.",
+                "- قصة لقائهما الأول وما يلاقيه من عذاب في حبها ثم عرفته بنفسها مفتخرة فهي جميلة",
+                "جدا.",
+                "- طلب الشاعر من حبيبته أن تذكر اسمها ويذكرها بعلاقات الجوار ثم يذكر أن الوشاة نقلوا",
+                "إليه انها تنفث له عقد السحر ليتعلق بها فيعجبه ذلك.",
+                "- طلب الشاعر من هند بتحديد ميعادا رغم تملصها."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q11-a", topicId: "arabic-5-0", conceptId: "ara-grammar-11-a",
+    section: "3", questionRef: "2019 OL Q11(a)",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: كانت ليلى تعمل في شركة لكنها الآن مندوبة مبيعات في لندن. ليلى وزوجها أحمد يستيقظان كل يوم في الساعة السادسة صباحاً ليذهبا إلى العمل. تلبس ليلى ثيابها وتشرب فنجان قهوة أما أحمد فهو لا يشرب إلا العصير في الصباح. استخرج من النص أعلاه ما يلي:\n(أ) ضميراً في محل نصب.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "ها في ثيابها", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q11-b", topicId: "arabic-5-0", conceptId: "ara-grammar-11-b",
+    section: "3", questionRef: "2019 OL Q11(b)",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: كانت ليلى تعمل في شركة لكنها الآن مندوبة مبيعات في لندن. ليلى وزوجها أحمد يستيقظان كل يوم في الساعة السادسة صباحاً ليذهبا إلى العمل. تلبس ليلى ثيابها وتشرب فنجان قهوة أما أحمد فهو لا يشرب إلا العصير في الصباح. استخرج من النص أعلاه ما يلي:\n(ب) مستثنى منصوب.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "العصير", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q11-c", topicId: "arabic-5-0", conceptId: "ara-grammar-11-c",
+    section: "3", questionRef: "2019 OL Q11(c)",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: كانت ليلى تعمل في شركة لكنها الآن مندوبة مبيعات في لندن. ليلى وزوجها أحمد يستيقظان كل يوم في الساعة السادسة صباحاً ليذهبا إلى العمل. تلبس ليلى ثيابها وتشرب فنجان قهوة أما أحمد فهو لا يشرب إلا العصير في الصباح. استخرج من النص أعلاه ما يلي:\n(ج) ظرف زمان.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "صباحاً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q11-d", topicId: "arabic-5-0", conceptId: "ara-grammar-11-d",
+    section: "3", questionRef: "2019 OL Q11(d)",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: كانت ليلى تعمل في شركة لكنها الآن مندوبة مبيعات في لندن. ليلى وزوجها أحمد يستيقظان كل يوم في الساعة السادسة صباحاً ليذهبا إلى العمل. تلبس ليلى ثيابها وتشرب فنجان قهوة أما أحمد فهو لا يشرب إلا العصير في الصباح. استخرج من النص أعلاه ما يلي:\n(د) فعلاً منصوباً بحذف النون.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "يذهبا", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q11-e", topicId: "arabic-5-0", conceptId: "ara-grammar-11-e",
+    section: "3", questionRef: "2019 OL Q11(e)",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: كانت ليلى تعمل في شركة لكنها الآن مندوبة مبيعات في لندن. ليلى وزوجها أحمد يستيقظان كل يوم في الساعة السادسة صباحاً ليذهبا إلى العمل. تلبس ليلى ثيابها وتشرب فنجان قهوة أما أحمد فهو لا يشرب إلا العصير في الصباح. استخرج من النص أعلاه ما يلي:\n(ه) جملة في محل نصب جاءت خبراً لفعل ناقص.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "تعمل في شركة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
+    section: "3", questionRef: "2019 OL Q12(a)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(أ) ليست الزجاجة مكسورة.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "مكسورةً: خبر ليس مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q12-a-line",
+          "src": "/exam-figures/arabic/ara-2019-ol-q12-a-line.png",
+          "srcHash": "b4307b0d2d6b6c181a266512614f13e8",
+          "alt": "The printed line of 2019 OL Q12(a), exactly as the examination set it: \"(أ) ليست الزجاجة مكسورة.\". The paper underlines \"مكسورة\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
+    section: "3", questionRef: "2019 OL Q12(b)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ب) بالمثابرة ينجح الطالب.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "ب_ الطالبُ: فاعل مرفوع بالضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q12-b-line",
+          "src": "/exam-figures/arabic/ara-2019-ol-q12-b-line.png",
+          "srcHash": "9b1f1dd2f0abb481b44691ddd4b044e4",
+          "alt": "The printed line of 2019 OL Q12(b), exactly as the examination set it: \"(ب) بالمثابرة ينجح الطالب.\". The paper underlines \"الطالب\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
+    section: "3", questionRef: "2019 OL Q12(c)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ج) يرضى الله عن فاعل الخير.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "فاعلِ: اسم مجرور وعلامة جره الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q12-c-line",
+          "src": "/exam-figures/arabic/ara-2019-ol-q12-c-line.png",
+          "srcHash": "f0ee83d5977b1fa54c64f2d31c6977cd",
+          "alt": "The printed line of 2019 OL Q12(c), exactly as the examination set it: \"(ج) يرضى الله عن فاعل الخير.\". The paper underlines \"فاعل\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
+    section: "3", questionRef: "2019 OL Q12(d)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) إنَّ الجهد سبب نجاح الإنسان.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الجهدَ: اسم انّ منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q12-d-line",
+          "src": "/exam-figures/arabic/ara-2019-ol-q12-d-line.png",
+          "srcHash": "49d94e8294abd117bd7b6d5bb5abdaa4",
+          "alt": "The printed line of 2019 OL Q12(d), exactly as the examination set it: \"(د) إنَّ الجهد سبب نجاح الإنسان.\". The paper underlines \"الجهد\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
+    section: "3", questionRef: "2019 OL Q12(e)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ه) أبوه إنسان كريم.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "كريمٌ: خبر مرفوع بالضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q12-e-line",
+          "src": "/exam-figures/arabic/ara-2019-ol-q12-e-line.png",
+          "srcHash": "054b3e65c8d0ed5c7df3aecf58412d19",
+          "alt": "The printed line of 2019 OL Q12(e), exactly as the examination set it: \"(ه) أبوه إنسان كريم.\". The paper underlines \"كريم\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q13-a", topicId: "arabic-5-4", conceptId: "ara-grammar-13-a",
+    section: "3", questionRef: "2019 OL Q13(a)",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(أ) فعل مضارع مجزوم.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "لم يقمْ زيد من مكانه : فعل مضارع مجزوم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q13-b", topicId: "arabic-5-4", conceptId: "ara-grammar-13-b",
+    section: "3", questionRef: "2019 OL Q13(b)",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(ب) خبر منصوب.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "اصبح الرمل طيناً: خبر منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q13-c", topicId: "arabic-5-4", conceptId: "ara-grammar-13-c",
+    section: "3", questionRef: "2019 OL Q13(c)",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(ج) فعل من أفعال المقاربة.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "توجهت الى الشركةِ: اسم مجرور بحرف جر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q13-d", topicId: "arabic-5-4", conceptId: "ara-grammar-13-d",
+    section: "3", questionRef: "2019 OL Q13(d)",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(د) عدد مبني على فتح الجزئين.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "زرتك صباحاً: ظرف زمان منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q13-e", topicId: "arabic-5-4", conceptId: "ara-grammar-13-e",
+    section: "3", questionRef: "2019 OL Q13(e)",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(ه) لا الناهية.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "لا ترمِ الاوساخ من النافذة: لا الناهية", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.11 — © State Examinations Commission.",
+    id: "ara-2019-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
+    section: "4", questionRef: "2019 OL Q15",
+    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأني أصدقائي بحفلة يوم عيد ميلادي...\". أكمل القصة.\n٢. الحلويات مُضرّة بالصحة. ما رأيك في ذلك؟\n٣. شاركت في مسابقة علمية أو فنية وحققت فوزا كبيرا. صف الأحداث ومشاعرك قبل الفوز وبعده.\n٤. \"كلام الرجل ميزان عقله\". أكتب قصة تحت هذا العنوان.\n٥. للتعلمّ من خلال استخدام شبكات الإن نترت الحديثة فوائد وسيئات. وضح ذلك.\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا الشخص الذي تراه، والعمل الذي يقوم به. المصدر:pexels.com",
+    totalMarks: 100,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 70,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الرابع — PART 4",
+          "title": "Question 15 — answer in Arabic",
+          "pages": [
+                11,
+                12
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2021, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
