@@ -82,5 +82,32 @@
     "page": 11,
     "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
     "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Eleven (a) prints \"موظفاً\", the tanween on the final alif; the text layer carries the mark (U+064B) at the START of the word's span, where the reader drops it); restore only the dropped mark, after the alif as the same page encodes \"فقيراً\"."
+  },
+  "ara-2017-hl-q10-b": {
+    "field": "rows",
+    "before": "سمُع",
+    "after": "سُمع",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 10,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ب) prints \"سُمع\"); a NEW 2017 answer row whose mark the text layer paints before the one glyph \"سم\" and the reader wrote after it, on the meem; the vowel is the answer the ask names (a verb built for the passive); the damma moved back to the seen, nothing else changed."
+  },
+  "ara-2017-hl-q10-c": {
+    "field": "rows",
+    "before": "مسرعا",
+    "after": "مسرعاً",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 10,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ج) prints \"مسرعاً\"); a NEW 2017 answer row whose mark the text layer paints in a span of its own, where the reader drops it; the vowel is the answer the ask names (an indefinite vocative, accusative); restore only the tanween, after the alif."
+  },
+  "ara-2017-hl-q10-d": {
+    "field": "rows",
+    "before": "تلك",
+    "after": "تلكَ",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 10,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (د) prints \"تلكَ\"); a NEW 2017 answer row whose mark the text layer paints in a span of its own, where the reader drops it; the vowel is the answer the ask names (a demonstrative built on the fatha); restore only the fatha on the kaf."
   }
 }

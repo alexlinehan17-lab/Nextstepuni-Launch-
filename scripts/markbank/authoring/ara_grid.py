@@ -201,7 +201,9 @@ class Block:
         # a rule, not a note, so a run of them at either end of a line is dropped.
         lines = [re.sub(r'^_{3,}\s*|\s*_{3,}$', '', t) for t in lines]
         for t in lines:
-            if not t.strip():
+            # 2017 Higher prints a lone ":" in Q6's marks cell: punctuation with no
+            # word is not a note.
+            if not re.search(r'[A-Za-z0-9]', t):
                 continue
             if out and not re.search(r'[.:)]$', out[-1]):
                 out[-1] = f'{out[-1]} {t}'
