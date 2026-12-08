@@ -3606,6 +3606,976 @@
   }
  },
  {
+  "id": "ara-2022-ol-q5",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "1",
+  "topicId": "arabic-3-6",
+  "conceptId": "ara-directed-writing-5",
+  "questionRef": "2022 OL Q5",
+  "questionText": "ما الذي يدلّ على أن البدوي فعلاً ابن الصحراء. اكتب حوالي ثمانين كلمة عن ذلك مستندًا على أمثلة من النص.",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• معرفة البدوي بطبيعة الصحراء.",
+    "• معرفته بآثار الأقدام وخف الجمال على الرمال.",
+    "• معرفته بآثار العين على الأعشاب.",
+    "• معرفته بحشرات الصحراء وعاداتها.",
+    "• معرفته بتوقيت الظل والشمس.",
+    "(Accept 5)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   4
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الأول — PART 1",
+   "title": "Part 1 reading passage — answer in Arabic",
+   "pages": [
+    3,
+    4,
+    5
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q7-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-b",
+  "questionRef": "2022 OL Q7(b)",
+  "questionText": "ما النصيحة التي يقدمها الإسلام للمسلمين في تعاملهم مع بعضهم البعض حسب ما ورد في الآيات الكريمة أعلاه؟ تكلم عن ذلك بحوالي سبعين كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• العمل الناجح هو العمل الجماعي.",
+    "• قوة الجماعة أقوى من قوة الفرد.",
+    "• ازدياد قوة الفرد في العمل الجماعي.",
+    "• التمسك بالدين الإسلامي وتعليماته.",
+    "• تجنب الفرقة والمحافظة على لم الشمل.",
+    "• عدم نسيان فضل الله في بناء الامة الإسلامية.",
+    "• الدعوة إلى عمل الخير والأمر بالمعروف والنهيي عن المنكر.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   7
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6,
+    7
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q7-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-0",
+  "conceptId": "ara-literature-7-c",
+  "questionRef": "2022 OL Q7(c)",
+  "questionText": "بماذا وعد الله المتقين ولماذا؟ تحدث عن ذلك بما يقارب سبعين كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى أن:",
+    "• وعد الله المؤمنين بالجنة التي عرضها السموات والأرض لأنهم:",
+    "• ينفقون في السراء والضراء.",
+    "• يكظمون الغيظ.",
+    "• يعفون عن الناس.",
+    "• يحسنون في الأرض.",
+    "(Accept any 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   8
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 7 — answer in Arabic",
+   "pages": [
+    6,
+    7
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q8-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-a",
+  "questionRef": "2022 OL Q8(a)",
+  "questionText": "صف بحوالي سبعين كلمة مشاعر الشاعر وتمنياته من خلال ذكرياته إلى الأندلس كما جاء في الأبيات أعلاه. ادعم أجوبتك بأمثلة من القصيدة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• حنين الشاعر إلى الأندلس.",
+    "• ذكريات حياته في الأندلس.",
+    "• أهل الحي الذي عاش معهم.",
+    "• منزلة أهل الحي في قلب الشاعر.",
+    "• إعادة السعادة لقلبه.",
+    "• اشتياقه لحياته في الأندلس.",
+    "• طلبه من أهله أن يتقوا الله ويساعدوه لأنه حبيب مظلوم.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   9
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q8-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-b",
+  "questionRef": "2022 OL Q8(b)",
+  "questionText": "ما الوسائل اللغوية التي استخدمها الشاعر في التعبير عن ذكرياته بالأندلس؟ بينّ ذلك بما يقارب سبعين كلمة.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• المفردات والمعاني المناسبة.",
+    "• الصور البيانية من تشبيه واستعارة.",
+    "• مراعاة الموسيقى في استخدام الالفاظ وت كريب الجمل.",
+    "• كثرة استخدام التشبيهات والصور الفنية.",
+    "• استخدام المحسنات البديعية كالطباق والمقابلة.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   10
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q8-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-1",
+  "conceptId": "ara-literature-8-c",
+  "questionRef": "2022 OL Q8(c)",
+  "questionText": "تتميز لغة الموشحات بخصائص لغوية وأدبية. بينّ تلك الخصائص. اكتب حوالي سبعين كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة إلى:",
+    "• الصور الأدبية من تشبيه واستعارة.",
+    "• القافية.",
+    "• الخيال.",
+    "• ال كتريبات اللغوية السلسة.",
+    "(Accept any 6)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   11
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 8 — answer in Arabic",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q9-a",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-a",
+  "questionRef": "2022 OL Q9(a)",
+  "questionText": "لماذا لم يرد محجوب على التاجر حينما قال له التاجر: \"يا راجل أنت ساكت زي الأبله مالك؟\" اشرح ذلك بأسلوبك بما يقارب سبعين كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة الى:",
+    "• تردد محجوب بسبب وضعه الصعب.",
+    "• تضارب أفكار محجوب بين حاجته للنقود وبين حبه وتعلقه بالنخلة.",
+    "• الصراع الداخلي الذي يبين حزن محجوب على حاله متمثلا بوضعه المادي السيء .",
+    "(Accept 4)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   12
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q9-b",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-b",
+  "questionRef": "2022 OL Q9(b)",
+  "questionText": "لماذا لم يبع محجوب النخلة للتاجر؟ اكتب سبعين كلمة عن ذلك.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة الى:",
+    "• حبه الشديد للنخلة ولمنظرها ولما تجلبه من حظ سعيد له.",
+    "• اعتماده على الله في فتح باب الخير عليه تعويضًا لما كان سيحصل البيع.",
+    "(Accept 4)",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
+  "id": "ara-2022-ol-q9-c",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "2",
+  "topicId": "arabic-6-2",
+  "conceptId": "ara-literature-9-c",
+  "questionRef": "2022 OL Q9(c)",
+  "questionText": "تتميز لغة \"نخلة على الجدول\" بطابع ديني اشرح دور الإسلام في القصة بما يقارب سبعين كلمة. أجب عن أسئلة الجزء الثالث أو أسئلة الجزء الأول.",
+  "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [
+    "تجدر الإشارة الى:",
+    "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا بالله.\"",
+    "• بيان استعداد الناس للعيد وذبح الأضحية والتوجه للصلاة وإيمانهم بالقضاء والقدر.",
+    "• أن القصة تعكس واقع المجتمع السوداني الذي لا يخلو من العادات والتقاليد والأفكار الدينية والعبادات الإسلامية. لمج فالتوكل على الله سبحانه وتعالى والاستعانة به في كل مجالات الحياة هي من طبع وصفات ا تمع السوداني إجمالاً.",
+    "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+   ],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 24,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+   ]
+  },
+  "schemePages": [
+   14
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الثاني — PART 2",
+   "title": "Question 9 — answer in Arabic",
+   "pages": [
+    9
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+  }
+ },
+ {
   "id": "ara-2022-ol-q10-a",
   "subjectId": "arabic",
   "level": "ordinary",
@@ -4160,6 +5130,170 @@
    }
   ],
   "notes": "The scheme splits this ask’s 20 marks over 4 marking points, at 8/4/4/4. The paper prints it on page 11 of the question booklet."
+ },
+ {
+  "id": "ara-2022-ol-q15",
+  "kind": "rubric",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2022,
+  "section": "4",
+  "topicId": "arabic-4-0",
+  "conceptId": "ara-composition",
+  "questionRef": "2022 OL Q15",
+  "questionText": "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"القراءة مفيدة\". اكتب مقالة تحت هذا العنوان لنشره في مجلة المدرسة.\n٢. يلعب الفن دورًا مهمًا في التقريب بين الثقافات المختلفة وتعزيز التفاهم بين الشعوب إلى أي مدى تتفق مع هذا الرأي؟\n٣. التطوع في المنظمات الخيرية ضروري في الحياة. بّين رأيك في ذلك.\n٤. تخيّل أنّك مخترع بارع في مجال العلوم. اكتب رسالة إلى مدير مدرستك تشرح فيها اختراعك وبينّ فوائده.\n٥. اكتب قصة تبدأ بالعبارة: \"قررنا السفر إلى أمريكا\".\n٦. اكتب قصة بالطريقة التي ترغب فيها مستخدمًا عناصر الصورة في الصفحة التالية.",
+  "totalMarks": 100,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "communication",
+     "label": "Communication and Content",
+     "maxMarks": 60,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ],
+     "guidance": []
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowledge and Application of Language",
+     "maxMarks": 30,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "guidance": []
+    },
+    {
+     "id": "accuracy",
+     "label": "Accuracy of Language",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": []
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+   ]
+  },
+  "schemePages": [
+   17
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "الجزء الرابع — PART 4",
+   "title": "Question 15 — answer in Arabic",
+   "pages": [
+    12,
+    13
+   ],
+   "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+  }
  },
  {
   "id": "ara-2023-hl-q1",
