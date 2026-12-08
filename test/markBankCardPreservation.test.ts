@@ -3061,7 +3061,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 148, 'e1677a0d729d5aef6771e771b6fa21e14cc2f3b3a42e25228173dc7ab350fb86'],
+  higher: [ARABIC_HIGHER, 177, '152ecd828719dab159c17ee977676f96be962b62913107ef4f9ac01e98fe430b'],
   ordinary: [ARABIC_ORDINARY, 107, '54e924e0adc7df1ef986924f534e7a76980ac00604c61d609c18d3cc3f0173cc'],
 } as const;
 const dcgAdditions = {
@@ -3237,6 +3237,8 @@ describe('Mark Bank card preservation', () => {
     // 2019 Ordinary added: 24 cards for 24 of its 34 asks (Q7 held for review, its quoted verse comes apart
     // in the text layer; Q10's five held, their choices differ only in ending vowels the text layer drops;
     // Q9(b)-(d) held, their scheme renames or recases a grid row; Q14's parsing table does not read).
+    // 2018 Higher added: 29 cards for 29 of its 34 asks (Q6 held, its scheme prints "Communication and
+    // Content" twice; Q7 and Q8 held, the Allah ligature unnamed in a list line; Q10(e) no tariff; Q14).
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
