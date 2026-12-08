@@ -131,11 +131,16 @@ GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
 PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
 # A scheme whose literature labels do not follow its own paper's numbering. The 2020 Higher paper
 # prints Q7(أ)/(ب), Q8(أ)/(ب), Q9(أ)/(ب); its scheme labels the six grids as the 2019 paper
-# numbered them, "Seven", "eight", "Nine أ" to "Nine د", in the paper's order (its "Nine ب"
-# marks a poem's three sections, the paper's Q8(ب); the paper's Q9(ب) is about al-Zein). Pairing
-# by number would put one question's answer on another's card, so these asks stay open until a
-# reviewed pairing is recorded (8 Dec 2026).
-LITERATURE_NUMBERED_OTHERWISE = frozenset({(2020, 'hl')})
+# numbered them, "Seven", "eight", "Nine أ" to "Nine د", in the paper's order. Pairing by number
+# would put one question's answer on another's card, so each grid is paired with its question by
+# reading both (8 Dec 2026): "Seven" lists the verses' commands and prohibitions (Q7(أ)); "eight"
+# how they build a just society (Q7(ب)); "Nine أ" the poem's meaning (Q8(أ), lines 5-9); "Nine ب"
+# its three sections (Q8(ب)); "Nine ج" the hero's character (Q9(أ)); "Nine د" al-Zein and the
+# village women (Q9(ب)). Keyed (paper question, letter) -> the scheme block's (question, letter).
+LITERATURE_PAIRED_BY_READING = {
+    (2020, 'hl'): {(7, 'a'): (7, None), (7, 'b'): (8, None), (8, 'a'): (9, 'a'),
+                   (8, 'b'): (9, 'b'), (9, 'a'): (9, 'c'), (9, 'b'): (9, 'd')},
+}
 # Asks whose question text the text layer cannot give as printed, held until a reviewed fix
 # (8 Dec 2026). The 2019 Ordinary paper sets each vowel mark of these words as the START of its own
 # span, where the reader drops it: Q7 quotes a vocalised Qur'an verse that comes apart (spaces
@@ -645,13 +650,8 @@ class Author:
         blocks = {b.key: b for b in G.grid_blocks()}
         for ask in asks:
             ref = question_ref(year, level, q, ask.letter)
-            if (year, level) in LITERATURE_NUMBERED_OTHERWISE and q in (7, 8, 9):
-                self.refuse('the scheme labels its literature answers by another numbering than '
-                            'the paper’s, so they cannot be paired by number: held', ref,
-                            f'{year} {level.upper()} scheme: Seven, eight, Nine أ-د against the '
-                            f'paper’s Q7-Q9 (أ)/(ب)')
-                continue
-            block = blocks.get((q, ask.letter))
+            paired = LITERATURE_PAIRED_BY_READING.get((year, level), {})
+            block = blocks.get(paired.get((q, ask.letter), (q, ask.letter)))
             tariff = ask.marks if ask.marks is not None else P.question_marks.get(q)
             criteria = block.criteria() if block else None
             if (block is None or not criteria or tariff is None
