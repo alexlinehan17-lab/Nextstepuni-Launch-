@@ -1,4 +1,34 @@
 {
+ "ara-2018-hl-q11-a-line": {
+  "src": "/exam-figures/arabic/ara-2018-hl-q11-a-line.png",
+  "md5": "3edf0b7175363fbc4748463e42b900e8",
+  "alt": "The printed line of 2018 HL Q11(a), exactly as the examination set it: \"(أ) تجرى السفن بين مصر وأوربا.\". The paper underlines \"مصر\".",
+  "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2018-hl-q11-b-line": {
+  "src": "/exam-figures/arabic/ara-2018-hl-q11-b-line.png",
+  "md5": "36fd8cbcf3d4c69acd68e10e37751086",
+  "alt": "The printed line of 2018 HL Q11(b), exactly as the examination set it: \"(ب) يا رجل لا تمش بسرعة.\". The paper underlines \"رجل\".",
+  "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2018-hl-q11-c-line": {
+  "src": "/exam-figures/arabic/ara-2018-hl-q11-c-line.png",
+  "md5": "d03b4a399edf36bbef05654efa9c2149",
+  "alt": "The printed line of 2018 HL Q11(c), exactly as the examination set it: \"(ج) علمتُ أن المفتاح مفقود.\". The paper underlines \"مفقود\".",
+  "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2018-hl-q11-d-line": {
+  "src": "/exam-figures/arabic/ara-2018-hl-q11-d-line.png",
+  "md5": "5b77b1fc0f92b865da51ecb2b9e90330",
+  "alt": "The printed line of 2018 HL Q11(d), exactly as the examination set it: \"(د) لم تحضر الدرس إلا طالبة.\". The paper underlines \"طالبة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2018-hl-q11-e-line": {
+  "src": "/exam-figures/arabic/ara-2018-hl-q11-e-line.png",
+  "md5": "0012ff87663d6d020463d05b4c714e09",
+  "alt": "The printed line of 2018 HL Q11(e), exactly as the examination set it: \"(ه) أليست الصلاةُ واجبة؟\". The paper underlines \"واجبة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2018 Higher Level examination paper — © State Examinations Commission"
+ },
  "ara-2019-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2019-hl-q11-a-line.png",
   "md5": "50fd6db5db254401fe121a216e0b19c1",

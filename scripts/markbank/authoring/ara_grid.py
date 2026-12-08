@@ -197,7 +197,12 @@ class Block:
         lines = [t for _, t in self.marks if not MARKS_LINE.match(t)] + \
             [t for _, t in self.answer
              if t not in GRID_ROWS and not any(ara_text.is_arabic(c) for c in t)]
+        # 2018 draws the rule over the total as underscores in the text layer ("________"):
+        # a rule, not a note, so a run of them at either end of a line is dropped.
+        lines = [re.sub(r'^_{3,}\s*|\s*_{3,}$', '', t) for t in lines]
         for t in lines:
+            if not t.strip():
+                continue
             if out and not re.search(r'[.:)]$', out[-1]):
                 out[-1] = f'{out[-1]} {t}'
             else:
