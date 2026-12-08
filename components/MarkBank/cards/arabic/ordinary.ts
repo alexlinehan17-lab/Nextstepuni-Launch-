@@ -210,7 +210,7 @@ export const CARDS: SecCard[] = [
           "system": "french",
           "taskRequirements": [
                 "تجدر الإشارة إلى:",
-                "- أن \"الجلة\" تحدث قبل يومين من الزفاف.",
+                "- أنّ \"الجلة\" تحدث قبل يومين من الزفاف.",
                 "- جلوس العروس على كرسي وسط المحتفلات.",
                 "- قيام النسوة بقراءة الأناشيد الدينية.",
                 "- رفع قماش أخضر اللون فوق رأس العروس من قبل أربع نساء وتحريكه إلى الأعلى والأسفل.",
@@ -411,7 +411,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
     id: "ara-2017-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
     section: "3", questionRef: "2017 OL Q10(d)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) عالج الطبيب ..................... (مرضاه - مريضوه- مريضاتُه)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) عالج الطبيب ..................... (مرضاهُ - مريضوهُ- مريضاتُه)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "مرضاه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -453,7 +453,7 @@ export const CARDS: SecCard[] = [
     questionText: "هات جملة مفيدة لكل مما يلي:\n(ج) اسم إشارة منصوب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "قرأت هذين الكتابين", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "قرأتُ هذين الكتابين", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -944,7 +944,7 @@ export const CARDS: SecCard[] = [
     questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: يتوجه الشباب إلى الجامعة طلباً للعلم. ويعملون بجد واجتهاد للحصول على شهادات تؤهلهم للعمل في المستقبل. وعندما يتحقق ذلك لهم يبدأ الإعداد لمواجهة الحياة الصعبة. استخرج من النص أعلاه ما يلي:\n(أ) مفعولا لأجله.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "طلبا", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "طلباً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -1984,10 +1984,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q10-a", topicId: "arabic-5-0", conceptId: "ara-grammar-10-a",
     section: "3", questionRef: "2021 OL Q10(a)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهبَ ......... إلى السوق. (الرجلَ - الرجل - الرجل)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهبَ ......... إلى السوق. (الرجلَ - الرجلُ - الرجلِ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الرجل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "الرجلُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -1997,10 +1997,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
     section: "3", questionRef: "2021 OL Q10(b)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) شبّاكُ.......... كبير. (الغرفةِ- الغرفة- الغرفة)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) شبّاكُ.......... كبير. (الغرفةِ- الغرفةُ- الغرفةَ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الغرفة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "الغرفةِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -2010,7 +2010,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2021 OL Q10(c)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ الولد في الامتحان. (ينجحَ - ينجح - ينجح)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ الولد في الامتحان. (ينجحَ - ينجحُ - ينجحْ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ينجح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2094,10 +2094,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
     section: "3", questionRef: "2021 OL Q10(e)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) سافرَ المهندس بِ ............. (الطائرةُ - الطائرة - الطائرة)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) سافرَ المهندس بِ ............. (الطائرةُ - الطائرةِ - الطائرةَ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "بالطائرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "بالطائرةِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -2175,7 +2175,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(أ) لستُ تعبانة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تعبانة: خبر ليس مرفوع وعلامة رفعه الضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "تعبانةٌ: خبر ليس مرفوع وعلامة رفعه الضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
     questionFigure: {
           "candId": "ara-2021-ol-q12-a-line",
@@ -2219,7 +2219,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ج) أعطاني الكتاب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الكتاب: مفعول به ثاني منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "الكتابَ: مفعول به ثاني منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
     questionFigure: {
           "candId": "ara-2021-ol-q12-c-line",
@@ -2238,10 +2238,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2021 OL Q12(d)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جد وجد.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جدّ وجد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "وجد: فعل ماضي مبني على الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "وجدَ: فعل ماضي مبني على الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
     questionFigure: {
           "candId": "ara-2021-ol-q12-d-line",
@@ -2263,7 +2263,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ه) لن يسافر أبي هذا الأسبوع.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يسافر: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "يسافرَ: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
     questionFigure: {
           "candId": "ara-2021-ol-q12-e-line",
@@ -2720,7 +2720,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "تجدر الإشارة إلى أن:",
+                "تجدر الإشارة إلى أنّ:",
                 "• وعد الله المؤمنين بالجنة التي عرضها السموات والأرض لأنهم:",
                 "• ينفقون في السراء والضراء.",
                 "• يكظمون الغيظ.",
@@ -3168,7 +3168,7 @@ export const CARDS: SecCard[] = [
     questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) اشترى الزبون............ (البرتقالاتِ- البرتقالاتُ- البرتقالاتَ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "البرتقالات", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "البرتقالاتِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -3181,7 +3181,7 @@ export const CARDS: SecCard[] = [
     questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) كانت سميرة................ (تعبانةٌ- تعبانةً- تعبانةٍ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تعبانة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "تعبانةً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -3194,7 +3194,7 @@ export const CARDS: SecCard[] = [
     questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ه) لن...........إلى أمريكا. (نسافرَ- نسافرُ- نسافرْ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "نسافر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "نسافرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -3207,7 +3207,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) إن تدرس تنجح.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تنجح: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "تنجحْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2022-ol-q11-a-line",
@@ -3343,7 +3343,7 @@ export const CARDS: SecCard[] = [
     questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(ج) أبوك صبورٌ. (ليت)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ليت أباك صبور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "ليت أباك صبورٌ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -3562,7 +3562,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2023 Ordinary Level — © State Examinations Commission.",
     id: "ara-2023-ol-q3", topicId: "arabic-3-2", conceptId: "ara-comprehension-3",
     section: "1", questionRef: "2023 OL Q3",
-    questionText: "شُغف...\n(أ) بالمسرح.\n(ب) بالسينما.\n(ج) بالسفر.\n(د) بالترجمة.",
+    questionText: "شُغِف...\n(أ) بالمسرح.\n(ب) بالسينما.\n(ج) بالسفر.\n(د) بالترجمة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(ب) بالسينما", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ب) بالسينما\"." },
@@ -4283,10 +4283,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2023 Ordinary Level — © State Examinations Commission.",
     id: "ara-2023-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
     section: "3", questionRef: "2023 OL Q10(b)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ب) إنّ................مزدحمة. (المدينةُ- المدينة- المدينة)َ",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ب) إنّ................مزدحمة. (المدينةُ- المدينةِ- المدينة)َ",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "المدينة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "المدينةَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -4299,7 +4299,7 @@ export const CARDS: SecCard[] = [
     questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) لا..............الكتاب في المدرسة يا ليلى. (تنسِ- تنسي- تنسين)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تنس", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "تنسِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -4309,10 +4309,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2023 Ordinary Level — © State Examinations Commission.",
     id: "ara-2023-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
     section: "3", questionRef: "2023 OL Q10(d)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) عالج الطبيب.............. (مرضاهُ- مريضوه- مريضيه)ُ",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) عالج الطبيب.............. (مرضاهُ- مريضوهُ- مريضيه)ُ",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "مرضاه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "مرضاهُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -5686,10 +5686,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Ordinary Level — © State Examinations Commission.",
     id: "ara-2024-ol-q10-a", topicId: "arabic-5-0", conceptId: "ara-grammar-10-a",
     section: "3", questionRef: "2024 OL Q10(a)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(أ) لم..............شيئًا. (أقولُ- أقول- أقُل)",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(أ) لم..............شيئًا. (أقولُ- أقولْ- أقُلْ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "أقل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "أقلْ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -5712,10 +5712,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Ordinary Level — © State Examinations Commission.",
     id: "ara-2024-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2024 OL Q10(c)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) لن................قبل غروب الشمس. (يرجعَ- يرجع- يرجع)",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) لن................قبل غروب الشمس. (يرجعَ- يرجعُ- يرجعْ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يرجع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "يرجعَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -5725,10 +5725,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Ordinary Level — © State Examinations Commission.",
     id: "ara-2024-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
     section: "3", questionRef: "2024 OL Q10(d)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) تجمّع...................على الأزهار. (النحلُ- النحل- النحلِ)",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) تجمّع...................على الأزهار. (النحلُ- النحلَ- النحلِ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "النحل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "النحلُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -7073,7 +7073,7 @@ export const CARDS: SecCard[] = [
     questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(أ) لن....................المطر اليوم. (يسقطُ- يسقط- يسقط)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يسقط", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "يسقطَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -7083,7 +7083,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
     section: "3", questionRef: "2025 OL Q10(b)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ب) هذان ..................كتبا الواجب. (الطالبان- الطالبتين- الطالب)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ب) هذان ..................كتبا الواجب. (الطالبان- الطالبتين- الطالبُ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الطالبان", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
@@ -7096,7 +7096,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2025 OL Q10(c)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتاباً- كتاب- كتاب)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتاباً- كتابٍ- كتابٌ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "كتاباً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
@@ -7122,7 +7122,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
     section: "3", questionRef: "2025 OL Q10(e)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنىّ المغني......................جميلة. (أغنيةٍ- أغنية- أغنية)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنىّ المغني......................جميلة. (أغنيةٍ- أغنيةٌ- أغنيةً)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "اغنيةً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
@@ -7138,7 +7138,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(أ) صديقه شاب لطيف.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "لطيف- صفة مرفوعة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "لطيفٌ- صفة مرفوعة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2025-ol-q11-a-line",
@@ -8873,7 +8873,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "لعلَّ حرف مشبه بالفعل ينصب الأول ويرفع الثاني", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     { id: "r-2", kind: "point", verbatim: "اباك اسم لعلَّ منصوب بالألف الكاف جر بالإضافة", marks: 4 },
-    { id: "r-3", kind: "point", verbatim: "نشيط خبر لعل مرفوع", marks: 4 },
+    { id: "r-3", kind: "point", verbatim: "نشيطٌ خبر لعل مرفوع", marks: 4 },
     { id: "r-4", kind: "point", verbatim: "في العمل حرف جر واسم مجرور بالكسرة", marks: 4 },
     ],
   } as SecCard,
