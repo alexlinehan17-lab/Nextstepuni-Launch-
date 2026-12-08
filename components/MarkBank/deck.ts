@@ -2157,6 +2157,12 @@ const DECKS: Record<string, Partial<Record<Level, () => Promise<{ CARDS: SecCard
     higher: () => import('./cards/arabic/higher'),
     ordinary: () => import('./cards/arabic/ordinary'),
   },
+  // Physics and Chemistry (LC023): its own deck, never the Physics or Chemistry
+  // cards (PLAN-2026-11-18, section 4).
+  'physics-and-chemistry': {
+    higher: () => import('./cards/physics-and-chemistry/higher'),
+    ordinary: () => import('./cards/physics-and-chemistry/ordinary'),
+  },
   'physical-education': {
     higher: () => import('./cards/physical-education/higher'),
     ordinary: () => import('./cards/physical-education/ordinary'),

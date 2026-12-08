@@ -152,6 +152,17 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/physics',
     blocked: new Set(),
   },
+  'physics-and-chemistry': {
+    title: 'Physics and Chemistry',
+    /* The combined syllabus these papers were sat under and the one still
+     * examined: its replacement, Chemical and Physical Science, is first
+     * examined in 2029. Its own deck, never the Physics or Chemistry cards
+     * (PLAN-2026-11-18, section 4). */
+    specVersion: 'lc-physics-and-chemistry-syllabus',
+    specNote: 'Cards are tagged to the units of the Leaving Certificate Physics and Chemistry syllabus.\n * One booklet per sitting: Section I Physics (Questions 1-6) and Section II Chemistry (Questions 7-12).',
+    figureDir: 'public/exam-figures/physics-and-chemistry',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is

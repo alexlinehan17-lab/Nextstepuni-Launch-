@@ -28,6 +28,7 @@ export const PICTURE_CUT_FILES: Record<string, () => Promise<{ default: unknown 
   'music': () => import('./music.json'),
   'physical-education': () => import('./physical-education.json'),
   'physics': () => import('./physics.json'),
+  'physics-and-chemistry': () => import('./physics-and-chemistry.json'),
   'polish': () => import('./polish.json'),
   'politics-and-society': () => import('./politics-and-society.json'),
   'portuguese': () => import('./portuguese.json'),
