@@ -3061,7 +3061,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 84, 'b85e7ce458867d2297047f45c53298d01d335d45584dbdde96d0882645cc97f1'],
+  higher: [ARABIC_HIGHER, 96, '7865e4f50d2c430bfa52c9debfc40bad5a9b85cccf8f827e46eb8046638522d5'],
   ordinary: [ARABIC_ORDINARY, 82, '5c4262696c292601bcf281ad47b51f34d43116ad5096792559593e6bfc0ae140'],
 } as const;
 const dcgAdditions = {
@@ -3226,7 +3226,7 @@ describe('Mark Bank card preservation', () => {
     // 2023 Higher 11 of the 12 its 25 live cards left out, 2023 Ordinary 11 of its 12 (Q7(c)
     // Higher and Q7(a) Ordinary held: a glyph neither the font nor the corpus names); 2022 Higher
     // 12 for the 12 its 25 live cards left out; 2022 Ordinary 10 of its 12 (Q6 and Q7(a) held, the same
-    // unnamed-glyph reason).
+    // unnamed-glyph reason); 2021 Higher 12 for the 12 its 25 live cards left out.
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

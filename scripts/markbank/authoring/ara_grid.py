@@ -234,7 +234,15 @@ class AraGrid:
                     current.spans[pno] = (min(a, y0), max(b, y1))
                     # columns, display left to right: answer ... marks, label
                     for l in cell[ncols - 2]:
-                        current.marks.append((pno, l['text']))
+                        t = l['text']
+                        # 2021 sets the total's word on its own line under its
+                        # figure ("30 marks" / "Total"); 2022-2026 print "30
+                        # marks Total" on one line. One printed total either way.
+                        last = MARKS_LINE.match(current.marks[-1][1]) if current.marks else None
+                        if t.strip() == 'Total' and last and not last.group(2):
+                            current.marks[-1] = (current.marks[-1][0], f'{current.marks[-1][1]} Total')
+                            continue
+                        current.marks.append((pno, t))
                     for i in range(ncols - 2):
                         for l in cell[i]:
                             current.answer.append((pno, l['text']))
