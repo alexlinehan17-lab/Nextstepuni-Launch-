@@ -322,6 +322,11 @@ def _fold_hamza(text):
             if out[-1] in HAMZA_BELOW_ON:
                 out[-1] = HAMZA_BELOW_ON[out[-1]]
                 continue
+        # A madda drawn on its own over an alif the font tags "أ" (2017's
+        # "أٓسيا", "أٓخر") is the alif madda the page prints: "آسيا", "آخر".
+        if ch == '\u0653' and out and out[-1] in 'اأ':
+            out[-1] = 'آ'
+            continue
         out.append(ch)
     return ''.join(out)
 

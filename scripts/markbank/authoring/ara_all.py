@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -103,6 +103,7 @@ LANE_SITTINGS = (
     (2019, 'ol'),
     (2018, 'hl'),
     (2018, 'ol'),
+    (2017, 'hl'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
