@@ -1,4 +1,34 @@
 {
+ "ara-2019-hl-q11-a-line": {
+  "src": "/exam-figures/arabic/ara-2019-hl-q11-a-line.png",
+  "md5": "50fd6db5db254401fe121a216e0b19c1",
+  "alt": "The printed line of 2019 HL Q11(a), exactly as the examination set it: \"(أ) لن نذهب إلى السوق في الصباح.\". The paper underlines \"نذهب\".",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2019-hl-q11-b-line": {
+  "src": "/exam-figures/arabic/ara-2019-hl-q11-b-line.png",
+  "md5": "797944a9f51393dc65460f99670b7801",
+  "alt": "The printed line of 2019 HL Q11(b), exactly as the examination set it: \"(ب) من يظلم الناس يظلم.\". The paper underlines \"ظلم\".",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2019-hl-q11-c-line": {
+  "src": "/exam-figures/arabic/ara-2019-hl-q11-c-line.png",
+  "md5": "4f66ea1b2c6f5aff9e5e83f3dbf7fb3b",
+  "alt": "The printed line of 2019 HL Q11(c), exactly as the examination set it: \"(ج) أعتقد أن الشباك مكسور.\". The paper underlines \"مكسور\".",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2019-hl-q11-d-line": {
+  "src": "/exam-figures/arabic/ara-2019-hl-q11-d-line.png",
+  "md5": "b6b576beeea70de2296c8338e1c40270",
+  "alt": "The printed line of 2019 HL Q11(d), exactly as the examination set it: \"(د) لم يحضر الاجتماع إلا موظفة.\". The paper underlines \"موظفة\".",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Higher Level examination paper — © State Examinations Commission"
+ },
+ "ara-2019-hl-q11-e-line": {
+  "src": "/exam-figures/arabic/ara-2019-hl-q11-e-line.png",
+  "md5": "c8988365c4a5ca08cc944319623d8c3e",
+  "alt": "The printed line of 2019 HL Q11(e), exactly as the examination set it: \"(ه) جَلَستُ وضوء القمر.\". The paper underlines \"ضوء\".",
+  "attribution": "SEC Leaving Certificate Arabic 2019 Higher Level examination paper — © State Examinations Commission"
+ },
  "ara-2020-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2020-hl-q11-a-line.png",
   "md5": "6e3ecf2fd52c34d4709b85382f02bd0d",

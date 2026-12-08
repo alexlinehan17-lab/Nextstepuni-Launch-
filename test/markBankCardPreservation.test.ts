@@ -3061,7 +3061,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 122, '3e7713cb5699a9293debe792c964ac5187dfc0bfe881b8142170c87e7c6e0dbd'],
+  higher: [ARABIC_HIGHER, 148, 'e1677a0d729d5aef6771e771b6fa21e14cc2f3b3a42e25228173dc7ab350fb86'],
   ordinary: [ARABIC_ORDINARY, 83, 'bcd20d46171368bd8638d0161dcc1672d63563aa8be59e3b6584e27809cca3d4'],
 } as const;
 const dcgAdditions = {
@@ -3229,9 +3229,11 @@ describe('Mark Bank card preservation', () => {
     // 12 for the 12 its 25 live cards left out; 2022 Ordinary 11 of its 12 (Q6 held, then named by a
     // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse); 2021 Higher 12
     // for the 12 its 25 live cards left out. 2020 Higher, the first sitting of the older paper, added: 25 cards
-    // for 25 of its 34 asks (Q7(a)/(b), Q8(a)/(b), Q9(b) held, their grid does not read; Q9(a) held, an
-    // unnamed glyph; Q13(e) held, its scheme page prints an empty box for the answer's last letter;
-    // Q10(b) prints no tariff the reader finds; Q14's parsing table does not read).
+    // for 25 of its 34 asks (Q7-Q9's six held, its scheme labels them by the 2019 numbering, "Seven" to
+    // "Nine د", so they cannot be paired by number; Q13(e) held, its scheme page prints an empty box for
+    // the answer's last letter; Q10(b) prints no tariff the reader finds; Q14's parsing table does not
+    // read). 2019 Higher added: 26 cards for 26 of its 34 asks (Q9(b) held, a 4-point speck welded to
+    // its "6 marks"; Q10(b) no tariff; Q12's five held, its scheme prints two answers lettered (ب); Q14).
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);

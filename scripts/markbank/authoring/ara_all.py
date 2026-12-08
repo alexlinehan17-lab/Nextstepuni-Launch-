@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2020, 2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -99,6 +99,7 @@ LANE_SITTINGS = (
     (2022, 'ol'),
     (2021, 'hl'),
     (2020, 'hl'),
+    (2019, 'hl'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -125,12 +126,28 @@ GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
 # second "4 marks" with the second LINE of ذهبوا's parsing (arabic/livecard-2023hl-q14-proposed.md in
 # the lanes folder; id, conceptId and marks unchanged, rows 8/4/4/4).
 PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
+# A scheme whose literature labels do not follow its own paper's numbering. The 2020 Higher paper
+# prints Q7(أ)/(ب), Q8(أ)/(ب), Q9(أ)/(ب); its scheme labels the six grids as the 2019 paper
+# numbered them, "Seven", "eight", "Nine أ" to "Nine د", in the paper's order (its "Nine ب"
+# marks a poem's three sections, the paper's Q8(ب); the paper's Q9(ب) is about al-Zein). Pairing
+# by number would put one question's answer on another's card, so these asks stay open until a
+# reviewed pairing is recorded (8 Dec 2026).
+LITERATURE_NUMBERED_OTHERWISE = frozenset({(2020, 'hl')})
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
 # literature sections; Q15 is the composition.
 GRID_TOPIC = {5: 'arabic-3-6', 6: 'arabic-3-6', 7: 'arabic-6-0',
               8: 'arabic-6-1', 9: 'arabic-6-2', 15: 'arabic-4-0'}
+
+
+def grid_topic(year, q, letter):
+    """The older paper (to 2019) sets its literature otherwise: Q7 and Q8 are both on the
+    Qur'an extract, Q9(أ)/(ب) on the classical verse and Q9(ج)/(د) on the modern prose (the
+    paper's section heads, and the Topic Atlas's rows 7-12 for those papers)."""
+    if year <= 2019 and q in (7, 8, 9):
+        return 'arabic-6-0' if q in (7, 8) else 'arabic-6-1' if letter in ('a', 'b') else 'arabic-6-2'
+    return GRID_TOPIC[q]
 # Held on 29 Nov 2026 while the marking-grid panel set Arabic list lines left
 # to right; the coordinator approved the panel's dir="auto" (pull request from
 # claude/rubric-list-dir-auto-20261129, merged before these cards ship), so no
@@ -607,6 +624,12 @@ class Author:
         blocks = {b.key: b for b in G.grid_blocks()}
         for ask in asks:
             ref = question_ref(year, level, q, ask.letter)
+            if (year, level) in LITERATURE_NUMBERED_OTHERWISE and q in (7, 8, 9):
+                self.refuse('the scheme labels its literature answers by another numbering than '
+                            'the paper’s, so they cannot be paired by number: held', ref,
+                            f'{year} {level.upper()} scheme: Seven, eight, Nine أ-د against the '
+                            f'paper’s Q7-Q9 (أ)/(ب)')
+                continue
             block = blocks.get((q, ask.letter))
             tariff = ask.marks if ask.marks is not None else P.question_marks.get(q)
             criteria = block.criteria() if block else None
@@ -637,9 +660,10 @@ class Author:
                 'level': LEVEL_WORD[level],
                 'year': year,
                 'section': str(ask.part),
-                'topicId': GRID_TOPIC[q],
+                'topicId': grid_topic(year, q, ask.letter),
                 'conceptId': (f'ara-literature-{q}-{ask.letter}' if ask.letter
                               else 'ara-composition' if q == 15
+                              else f'ara-literature-{q}' if q in (7, 8, 9)
                               else f'ara-directed-writing-{q}'),
                 'questionRef': ref,
             }
