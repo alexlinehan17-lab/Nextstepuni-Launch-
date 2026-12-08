@@ -556,6 +556,16 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/arabic',
     blocked: new Set(),
   },
+  'hebrew-studies': {
+    title: 'Hebrew Studies',
+    /* The syllabus every sitting on disk was set on (SCSEC19): four sections
+     * of two topics each, every topic examined on a prescribed Old Testament
+     * or Mishnah text. See heb_all.py for how a card is filed under it. */
+    specVersion: 'lc-hebrew-studies-syllabus',
+    specNote: 'Cards are tagged to the eight topics of the Leaving Certificate Hebrew Studies syllabus\n * and their prescribed Old Testament and Mishnah texts. A sitting is ONE booklet of four\n * sections, each setting two passage questions of which a candidate answers one, so an\n * ask is cited by its section: "2019 HL Section A Q1(a)". The passages are vocalised\n * Hebrew the text layer cannot carry, so a card shows them as the SEC printed them.\n * The SEC published a marking scheme for five of the twelve sittings, and it is one\n * marking grid per part, not answers; a card of the other seven says so (R4).',
+    figureDir: 'public/exam-figures/hebrew-studies',
+    blocked: new Set(),
+  },
   'classical-studies': {
     title: 'Classical Studies',
     /* TWO syllabuses, because the corpus straddles the change: 2021 and 2022
@@ -817,7 +827,7 @@ function historyEssayFault(c, scheme) {
 // scheme's three printed rows (Communication and Content, Knowledge and
 // Application of Language, Accuracy of Language), under a list it heads
 // "تجدر الإشارة إلى:" ("it should be noted").
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -838,7 +848,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian or Arabic marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic or Hebrew Studies marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';

@@ -628,9 +628,9 @@
     "name": "Hebrew Studies",
     "artworkSubject": "hebrew-studies",
     "cycle": "lc",
-    "markBankCards": 0,
-    "atlasQuestions": 0,
-    "atlasTopics": 0,
+    "markBankCards": 288,
+    "atlasQuestions": 96,
+    "atlasTopics": 25,
     "paperCount": 35,
     "firstYear": 1996,
     "lastYear": 2019

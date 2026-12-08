@@ -177,6 +177,17 @@ CROSSREF = re.compile(
 # where "(b)" belongs inside Question 15, which filed Q15(b) under a fake Q16
 # and merged the real Q16 into it.
 MISPRINTS = {
+    # 2011 OL Hebrew Studies repeats a part letter twice (read on the page,
+    # 8 Dec 2026). Section B Q1 prints (a), (b), (b): the second (b) is the
+    # 50-mark essay. Section C Q2 prints (a), (a), (b): the second (a) is the
+    # 25-mark comment on a quoted line and the (b) the 50-mark essay. Every
+    # other sitting prints (a) 25, (b) 25, (c) 50, and so does every other
+    # question of this one. Read by heb_paper.py, which matches line starts.
+    ('hebrew-studies', 2011, 'ol'): [
+        ('(b) Write a short essay discussing the stance taken', lambda t: '(c)' + t[3:]),
+        ('(a) In your opinion, why does the author', lambda t: '(b)' + t[3:]),
+        ('(b) Write a short essay outlining the most important religious symbols', lambda t: '(c)' + t[3:]),
+    ],
     ('biology', 2023, 'hl'): [
         ('16. (i) Draw a large diagram', lambda t: '(b) ' + t[4:]),
     ],

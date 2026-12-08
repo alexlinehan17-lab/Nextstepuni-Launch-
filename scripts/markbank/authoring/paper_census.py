@@ -492,6 +492,15 @@ SUBJECTS = {
     # black frames and draws nothing else that way, so the page's own furniture
     # separates a box from the reading passage printed inside one just like it.
     'mandarin-chinese': {'mode': 'sections', 'walker': 'man'},
+    # Hebrew Studies (SEC subject 009): ONE booklet, four sections A to D of
+    # 100 marks, each setting two passage questions "1." and "2." of which a
+    # candidate answers one, each with (a) 25, (b) 25 and (c) 50 in English
+    # under a vocalised Hebrew passage. 24 asks a sitting; numbering restarts
+    # in every section, so the section token is the paper's letter: "2019 HL
+    # Section A Q1(a)". Its own walker because the Hebrew is printed as text
+    # whose marks come apart, as pictures, or as glyph strips, and is never
+    # read: heb_paper.py reads the English around it. See heb_paper.py.
+    'hebrew-studies': {'mode': 'sections', 'walker': 'heb'},
 }
 
 MARKS = re.compile(r'\((\d{1,3})\s*marks?\)', re.I)
@@ -3504,6 +3513,35 @@ def mgr_flags(P, S):
     return flags + faults
 
 
+def census_heb(subject, year, level):
+    """Hebrew Studies: the printed asks of the one booklet.
+
+    THE DENOMINATOR IS THE PAPER: heb_paper.HebPaper reads every sitting on
+    disk, including the seven for which the SEC published no marking scheme,
+    and checks each against the shape every one of them prints (four sections,
+    two questions each, (a) 25, (b) 25, (c) 50). A letter that prints romans
+    under one tariff (2011 OL Section C Q2(a)(i), (ii)) is censused as its
+    romans, which is what the paper prints.
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from heb_paper import HebPaper                             # noqa: E402
+
+    P = HebPaper(year, level, subject)
+    texts = {}
+    for a in P.asks():
+        if a.romans:
+            for r in a.romans:
+                texts[(a.section, a.question, a.letter, r)] = a.text
+        else:
+            texts[a.key] = a.text
+    return set(texts), texts, [P.path], P, None
+
+
+def heb_flags(P, S):
+    """The paper's own shape and tariff checks (heb_paper.HebPaper._check)."""
+    return list(P.flags)
+
+
 def census_man(subject, year, level):
     """Mandarin Chinese: the written booklet and the listening booklet beside it.
 
@@ -4840,6 +4878,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'man':
                     parts, texts, files, P_, S_ = census_man(
                         subject, year, level)
+                elif cfg.get('walker') == 'heb':
+                    parts, texts, files, P_, S_ = census_heb(
+                        subject, year, level)
                 elif cfg.get('walker') == 're':
                     parts, texts, files = census_re(subject, year, level)
                 elif cfg.get('walker') == 'lcvp':
@@ -5020,6 +5061,12 @@ def _census_subject(subject):
                 # topics of eight at 4 — so adding up every printed tariff
                 # counts asks nobody sits. The checksum is the cover total.
                 marks = {(None, 0): P_.cover_marks()}
+            elif cfg.get('walker') == 'heb':
+                flags += heb_flags(P_, S_)
+                # A CHOICE paper: one question of two in each section, so
+                # adding every printed tariff counts asks nobody sits. The
+                # checksum is the 400 marks the cover states.
+                marks = {(None, 0): 400}
             elif cfg.get('walker') == 'man':
                 flags += man_flags(P_, S_)
                 label = 'written + listening'

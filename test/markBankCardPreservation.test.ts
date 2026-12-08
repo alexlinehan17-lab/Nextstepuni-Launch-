@@ -187,6 +187,8 @@ import { CARDS as LATVIAN_HIGHER } from '../components/MarkBank/cards/latvian/hi
 import { CARDS as CZECH_HIGHER } from '../components/MarkBank/cards/czech/higher';
 import { CARDS as ARABIC_HIGHER } from '../components/MarkBank/cards/arabic/higher';
 import { CARDS as ARABIC_ORDINARY } from '../components/MarkBank/cards/arabic/ordinary';
+import { CARDS as HEBREW_STUDIES_HIGHER } from '../components/MarkBank/cards/hebrew-studies/higher';
+import { CARDS as HEBREW_STUDIES_ORDINARY } from '../components/MarkBank/cards/hebrew-studies/ordinary';
 import { CARDS as AGREEK_HIGHER } from '../components/MarkBank/cards/ancient-greek/higher';
 import { CARDS as AGREEK_ORDINARY } from '../components/MarkBank/cards/ancient-greek/ordinary';
 import { CARDS as MGREEK_HIGHER } from '../components/MarkBank/cards/modern-greek/higher';
@@ -1254,6 +1256,16 @@ const decks = [
    * also a claim that the Arabic on it is the Arabic the SEC printed. */
   ['arabic:higher', ARABIC_HIGHER, 125, 'e28afb1be279b23f9180b61cd90115f0633c895049fef70c4e4cbd448366e301'],
   ['arabic:ordinary', ARABIC_ORDINARY, 125, 'e2ae63496b37a0f46053f3b96bffb7bb9a827e223508451dff6d8f62523e0c40'],
+  /* 2026-12-08: Hebrew Studies, first carded. Every card is new; none
+   * replaces anything. 288 cards for the 289 asks its twelve English-version
+   * papers print (2010, 2011, 2014, 2015, 2018, 2019, both levels; 2011 OL
+   * Section C Q2(a) prints (i) and (ii) under one 25 marks, carded as the
+   * letter). The SEC published a scheme for five of the twelve sittings and it
+   * is a marking grid, not answers: those 120 cards carry their own sitting's
+   * grid; the other 168 carry "The SEC published no marking scheme for this
+   * paper." (R4). The Hebrew passages show as pictures of the printed paper. */
+  ['hebrew-studies:higher', HEBREW_STUDIES_HIGHER, 144, 'd8336940135ebeb654ad2b58a8df80755c988089cfe3f519bb75862087f5ce23'],
+  ['hebrew-studies:ordinary', HEBREW_STUDIES_ORDINARY, 144, '5b1b1922efcd96396842f0f77ce4803051fbeae0c1b3e6f33a36e6a35216f913'],
   /* Ancient Greek is Latin's sibling and the deepest corpus in the bank: 27
    * papers over fifteen years, 2010 to 2024. Every card is new; none replaces
    * anything. One thing is true of it and of no deck before it: every sitting
@@ -3931,7 +3943,9 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 170);
+      + appliedMathsDeferredTotal + peDeferredTotal + 170
+      // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
+      + 288);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
         + russianAdditionIds.size + 170 + classicalReviewedAdditionIds.size
@@ -3961,7 +3975,9 @@ describe('Mark Bank card preservation', () => {
         // Physical Education's carded deferred sittings (deferred lane), beside its pinned June additions.
         + peDeferredTotal
         // The small languages (Claude queue 5), Maltese's aside: its deck is not in `decks`.
-        + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length);
+        + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length
+        // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
+        + 288);
     // Maths adds 21 net cards; Engineering adds five and withdraws one invalid card.
     // Physical Education completion adds 652 cards to the previous 19,328.
     // Russian 199, Japanese 600, Classical Studies 516 and Latin 227.
@@ -4384,6 +4400,7 @@ describe('Mark Bank card preservation', () => {
         && !name.startsWith('latin:')
         && !name.startsWith('polish:')
         && !name.startsWith('arabic:')
+        && !name.startsWith('hebrew-studies:')
         && !name.startsWith('portuguese:')
         && !name.startsWith('romanian:')
         && !name.startsWith('dutch:')
