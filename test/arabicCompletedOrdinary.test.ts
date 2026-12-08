@@ -16,6 +16,14 @@ const additions = CARDS.filter(card => proof.additions.some((expected: { id: str
 const LATER_REVIEWED_REPAIRS: Record<string, string> = {
   'ara-2023-hl-q14': 'rows r-2/r-3 read off the parsing table (ara_grid.parsing_rows): the live reader split ذهبوا\'s parsing at a line end; id, conceptId and marks unchanged (#547)',
   'ara-2022-hl-q10-d': 'its answer row carried U+FFFD ("د�كين"); the rendered scheme (2022-hl.pdf p15) prints "دكاكين": named by a reviewed repair (arabic-glyph-repairs.json, field rows), 8 Dec 2026',
+  // ara_text reads a right-to-left glyph by its right edge (8 Dec 2026): a narrow letter kerned into
+  // the left end of a wide ligature had come out in front of it, with a space. Each word read again
+  // on the rendered page; nothing else on the card changes.
+  'ara-2022-hl-q3': 'choice (ج) and its row read "الف نرسية"; the paper prints "الفرنسية"',
+  'ara-2022-ol-q4': 'choice (ب) read "لأن عينه ت كرت"; the paper prints "تركت"',
+  'ara-2022-ol-q10-c': 'the three choices and the row read "ال تبرقالات"; the paper prints "البرتقالاتِ- البرتقالاتُ- البرتقالاتَ"',
+  'ara-2022-ol-q14': 'the sentence and its row read "فط تيرك"; the paper prints "ستأكلُ فطيرتك بعد الدرس."',
+  'ara-2025-hl-q10-d': 'its question read "ف نرسا"; the paper prints "إلى فرنسا"',
 };
 
 describe('twelve recovered Arabic2024Ordinary drafts', () => {

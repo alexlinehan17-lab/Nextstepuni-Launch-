@@ -787,8 +787,8 @@ export const CARDS: SecCard[] = [
                 "تجدر الاشارة إلى:",
                 "• اعتبارها اقدم عاصمة تاريخية في العالم وملتقى حضارات مختلفة.",
                 "• جمالها الذي تغنى به الشعراء والفلاسفة والرحالة ووصفها بجنة المشرق.",
-                "• أهميتها الحضارية والدينية عبر العصور من العهد الروماني إلى الجاهلية والإسلام مرورا بالعهد الب نيزطي والعثماني.",
-                "• جمال وأهمية أثارها ومبانيها التاريخية العريقة مثل الأسواق والحوانيت والحمامات والكنائس الب نيزطية والمساجد المشهورة كالجامع الأموي."
+                "• أهميتها الحضارية والدينية عبر العصور من العهد الروماني إلى الجاهلية والإسلام مرورا بالعهد البيزنطي والعثماني.",
+                "• جمال وأهمية أثارها ومبانيها التاريخية العريقة مثل الأسواق والحوانيت والحمامات والكنائس البيزنطية والمساجد المشهورة كالجامع الأموي."
           ],
           "criteria": [
                 {
@@ -1330,7 +1330,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "ara-2019-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2019 OL Q15",
-    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأني أصدقائي بحفلة يوم عيد ميلادي...\". أكمل القصة.\n٢. الحلويات مُضرّة بالصحة. ما رأيك في ذلك؟\n٣. شاركت في مسابقة علمية أو فنية وحققت فوزا كبيرا. صف الأحداث ومشاعرك قبل الفوز وبعده.\n٤. \"كلام الرجل ميزان عقله\". أكتب قصة تحت هذا العنوان.\n٥. للتعلمّ من خلال استخدام شبكات الإن نترت الحديثة فوائد وسيئات. وضح ذلك.\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا الشخص الذي تراه، والعمل الذي يقوم به. المصدر:pexels.com",
+    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأني أصدقائي بحفلة يوم عيد ميلادي...\". أكمل القصة.\n٢. الحلويات مُضرّة بالصحة. ما رأيك في ذلك؟\n٣. شاركت في مسابقة علمية أو فنية وحققت فوزا كبيرا. صف الأحداث ومشاعرك قبل الفوز وبعده.\n٤. \"كلام الرجل ميزان عقله\". أكتب قصة تحت هذا العنوان.\n٥. للتعلمّ من خلال استخدام شبكات الإنترنت الحديثة فوائد وسيئات. وضح ذلك.\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا الشخص الذي تراه، والعمل الذي يقوم به. المصدر:pexels.com",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -1936,7 +1936,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q4", topicId: "arabic-3-2", conceptId: "ara-comprehension-4",
     section: "1", questionRef: "2022 OL Q4",
-    questionText: "عرف البدوي أن الجمل كان أعور... ل ل\n(أ) لأنه ذهب باتجاه الشام.\n(ب) لأن عينه ت كرت أثرها على الرمال.\n(ج) أكل الأعشاب من الجهة ا يمنى فقط.\n(د) أوقع ا تمر على الأعشاب.",
+    questionText: "عرف البدوي أن الجمل كان أعور... ل ل\n(أ) لأنه ذهب باتجاه الشام.\n(ب) لأن عينه تركت أثرها على الرمال.\n(ج) أكل الأعشاب من الجهة ا يمنى فقط.\n(د) أوقع ا تمر على الأعشاب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(ج) أكل الأعشاب من الجهة ا يمنى فقط", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) أكل الأعشاب من الجهة اليمنى فقط\"." },
@@ -2347,7 +2347,7 @@ export const CARDS: SecCard[] = [
                 "تجدر الإشارة إلى:",
                 "• المفردات والمعاني المناسبة.",
                 "• الصور البيانية من تشبيه واستعارة.",
-                "• مراعاة الموسيقى في استخدام الالفاظ وت كريب الجمل.",
+                "• مراعاة الموسيقى في استخدام الالفاظ وتركيب الجمل.",
                 "• كثرة استخدام التشبيهات والصور الفنية.",
                 "• استخدام المحسنات البديعية كالطباق والمقابلة.",
                 "(Responses require appropriate development or elaboration beyond mere textual transcription)"
@@ -2409,7 +2409,7 @@ export const CARDS: SecCard[] = [
                 "• الصور الأدبية من تشبيه واستعارة.",
                 "• القافية.",
                 "• الخيال.",
-                "• ال كتريبات اللغوية السلسة.",
+                "• التركيبات اللغوية السلسة.",
                 "(Accept any 6)",
                 "(Responses require appropriate development or elaboration beyond mere textual transcription)"
           ],
@@ -2663,10 +2663,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2022 OL Q10(c)",
-    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) اشترى الزبون............ (ال تبرقالاتِ- ال تبرقالاتُ- ال تبرقالاتَ)",
+    questionText: "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) اشترى الزبون............ (البرتقالاتِ- البرتقالاتُ- البرتقالاتَ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ال تبرقالات", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "البرتقالات", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -2942,11 +2942,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2022-ol",
     section: "3", questionRef: "2022 OL Q14",
-    questionText: "أعرب الجملة التالية: \"ستأكلُ فط تيرك بعد الدرس.\"",
+    questionText: "أعرب الجملة التالية: \"ستأكلُ فطيرتك بعد الدرس.\"",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ستأكل س حرف تنفيس مبني على الفتح لا محل له من الاعراب. تأكل: فعل مضارع مرفوع بالضمة الظاهرة على اخره", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
-    { id: "r-2", kind: "point", verbatim: "فط تيرك مفعول به منصوب بالفتحة الظاهرة. الكاف ضمير متصل في محل جر بالإضافة", marks: 4 },
+    { id: "r-2", kind: "point", verbatim: "فطيرتك مفعول به منصوب بالفتحة الظاهرة. الكاف ضمير متصل في محل جر بالإضافة", marks: 4 },
     { id: "r-3", kind: "point", verbatim: "بعد ظرف زمان منصوب على الظرفية", marks: 4 },
     { id: "r-4", kind: "point", verbatim: "الدرس مضاف اليه مجرور بالكسرة الظاهرة على آخره", marks: 4 },
     ],
@@ -4147,7 +4147,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2023 Ordinary Level, p.16 — © State Examinations Commission.",
     id: "ara-2023-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2023 OL Q15",
-    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأتني أمي بحفلة يوم عيد ميلادي...\" أكمل القصة.\n٢. قمت بنشاط ممتع جداً في الصيف الماضي. اكتب مقالاً لجريدة المدرسة تشجع به الناس على القيام بنفس النشاط.\n٣. الأكل الدهني مضرّ بالصحة. ما رأيك في ذلك؟\n٤. ماذا تريد أن تدرس في الجامعة؟ اكتب رسالة إلى صديقك تبين فيها أمنياتك الدراسية وتوضح أسباب اختيارك لهذه المادة.\n٥. شا كرت في حملة لمساعدة فقراء مدينتك. صف ما قمت به ووضح مشاعرك.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
+    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأتني أمي بحفلة يوم عيد ميلادي...\" أكمل القصة.\n٢. قمت بنشاط ممتع جداً في الصيف الماضي. اكتب مقالاً لجريدة المدرسة تشجع به الناس على القيام بنفس النشاط.\n٣. الأكل الدهني مضرّ بالصحة. ما رأيك في ذلك؟\n٤. ماذا تريد أن تدرس في الجامعة؟ اكتب رسالة إلى صديقك تبين فيها أمنياتك الدراسية وتوضح أسباب اختيارك لهذه المادة.\n٥. شاركت في حملة لمساعدة فقراء مدينتك. صف ما قمت به ووضح مشاعرك.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
     totalMarks: 100,
     rubric: {
           "system": "french",

@@ -3566,7 +3566,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Higher Level, p.15 — © State Examinations Commission.",
     id: "ara-2021-hl-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2021 HL Q15",
-    questionText: "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. أكتب قصة تحت عنوان: \"الصديق وقت الضيق\".\n٢. \"كن التغيير الذي تريد أن تراه في العالم\". أكتب مقالة في الصحيفة المدرسية تبدأ بهذا القول.\n٣. أكتب قصة بنت وُلدِت في بيئة فقيرة ولكنهّا كافحت في الحياة ونجحت في تحقيق أحلامها وأهدافها.\n٤. أكتب عن أجمل كتاب قرأته واذكر الأسباب.\n٥. اختر مسلسلاً أو برنامجاً تشاهده على الان نترت أو في التلفاز ثم أذكر مميزاته وعيوبه.\n٦. أكتب قصة بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية.",
+    questionText: "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. أكتب قصة تحت عنوان: \"الصديق وقت الضيق\".\n٢. \"كن التغيير الذي تريد أن تراه في العالم\". أكتب مقالة في الصحيفة المدرسية تبدأ بهذا القول.\n٣. أكتب قصة بنت وُلدِت في بيئة فقيرة ولكنهّا كافحت في الحياة ونجحت في تحقيق أحلامها وأهدافها.\n٤. أكتب عن أجمل كتاب قرأته واذكر الأسباب.\n٥. اختر مسلسلاً أو برنامجاً تشاهده على الانترنت أو في التلفاز ثم أذكر مميزاته وعيوبه.\n٦. أكتب قصة بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية.",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -3668,10 +3668,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Higher Level — © State Examinations Commission.",
     id: "ara-2022-hl-q3", topicId: "arabic-3-2", conceptId: "ara-comprehension-3",
     section: "1", questionRef: "2022 HL Q3",
-    questionText: "كانت الروايات العربية التي صدرت في نهاية القرن التاسع عشر وبداية القرن العشرين...\n(أ) تحاكي شكل الرواية الغربية الأمريكية.\n(ب) تستوحي شكل الرواية الأوروبية وبالتحديد الرواية الاسبانية.\n(ج) تستوحي شكل الرواية الف نرسية.\n(د) تقص أخبار الملوك والأمراء.",
+    questionText: "كانت الروايات العربية التي صدرت في نهاية القرن التاسع عشر وبداية القرن العشرين...\n(أ) تحاكي شكل الرواية الغربية الأمريكية.\n(ب) تستوحي شكل الرواية الأوروبية وبالتحديد الرواية الاسبانية.\n(ج) تستوحي شكل الرواية الفرنسية.\n(د) تقص أخبار الملوك والأمراء.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(ج) تستوحي شكل الرواية الف نرسية", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) تستوحي شكل الرواية الف نرسية\"." },
+    { id: "r-1", kind: "point", verbatim: "(ج) تستوحي شكل الرواية الفرنسية", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(ج) تستوحي شكل الرواية الفرنسية\"." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3725,7 +3725,7 @@ export const CARDS: SecCard[] = [
           "taskRequirements": [
                 "تجدر الإشارة إلى:",
                 "• ادعاء المناهج العلمية للجامعات العربية أن بداية الرواية العربية كانت في أواخر القرن التاسع عشر.",
-                "• تقليد الرواية الأوروبية وبالتحديد الف نرسية من حيث الشكل والمضمون.",
+                "• تقليد الرواية الأوروبية وبالتحديد الفرنسية من حيث الشكل والمضمون.",
                 "• تأسيس الرواية العربية الحديثة على يد نجيب محفوظ.",
                 "• ادعاء الغيطاني أن عمر الرواية العربية يتجاوز ستة عشر قرناً.",
                 "• وجود الرواية في التراث الشفهيي والمكتوب.",
@@ -8345,7 +8345,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Higher Level — © State Examinations Commission.",
     id: "ara-2025-hl-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
     section: "3", questionRef: "2025 HL Q10(d)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(د) يسافر أخي مع........................إلى ف نرسا. (اسم من الأسماء الخمسة)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(د) يسافر أخي مع........................إلى فرنسا. (اسم من الأسماء الخمسة)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "أبي", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
