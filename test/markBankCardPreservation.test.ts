@@ -3062,7 +3062,7 @@ const italianAdditions = {
 } as const;
 const arabicAdditions = {
   higher: [ARABIC_HIGHER, 210, '0b8a03c042be06486134618d1151b80902e8f488e3117bac25e3685b584e7bae'],
-  ordinary: [ARABIC_ORDINARY, 151, 'b9611eb4ae2a9943f3bf4ae9383093fd85909b239c09ed600d6c803db2520c6b'],
+  ordinary: [ARABIC_ORDINARY, 163, '372057d98da2c247d38ddce5b344865e181f375a7606e688a7adcaa4d1731dbb'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3252,6 +3252,9 @@ describe('Mark Bank card preservation', () => {
     // choices differ only in ending vowels the text layer drops; Q11 held, the scheme's side note
     // reads as two more answers; Q12 held, the scheme prints each word and its reason on two lines;
     // Q14's parsing table does not give one mark per word).
+    // The twelve Ordinary Q10 asks held for choices that differ only in their endings (2018 OL Q10,
+    // 2019 OL Q10, 2017 OL Q10(b)/(e)) added on Alex's "Yes" of 8 Dec 2026 to showing them with a
+    // picture of the printed line (ara_crops.CHOICE_LINES); their typed words leave the choices out.
     // The three Qur'an verses (2019 OL Q7, 2022 OL Q7(a), 2023 OL Q7(a)) added on Alex's ruling of
     // 8 Dec 2026, "Show the three arabic Qur'an verses as a picture of the printed paper": each card
     // shows the SEC's print of its question (ara_crops.PRINTED_QUESTIONS) in place of its words.
