@@ -160,11 +160,13 @@ def _glyphs(span, hashes=None):
     gh = (hashes[0] if hashes else {}).get(span['font']) or {}
     blank = (hashes[1] if hashes else {}).get(span['font']) or set()
     table = _glyphmap()
+    gids = []
     for uni, gid, origin, bbox in span['chars']:
         ch = chr(uni)
         if gid == -1 and out:
             out[-1] = (out[-1][0] + ch, out[-1][1], out[-1][2])
             continue
+        gids.append(gid)
         if ara_glyphs.unnamed(ch):
             # A glyph with no outline paints nothing, so it is a space, not a
             # letter the reader failed to read.
@@ -184,6 +186,18 @@ def _glyphs(span, hashes=None):
             # 2026 only). Its OUTLINE is named, as everywhere else, by the
             # corpus map, which names that outline "-" from the 487 places
             # the corpus tags it U+002D; with no single name it stays as read.
+            named = {table.get(f"{span['font']}|{h}")
+                     for h in gh.get(gid, ())}
+            named.discard(None)
+            if len(named) == 1:
+                ch = named.pop()
+        elif ch == ' ' and gid not in blank:
+            # A space tag on a glyph that paints something. 2017 tags the
+            # kashida stroke inside a seen or sheen (gid 785) as a space, so its
+            # width read as a word break, "س يدنا" for "سيدنا" and "ش بكته" for
+            # "شبكته", and tags a vowel mark the same way, which dropped it.
+            # The corpus map names each of these outlines ("ـ", "ً", "ٔ" ...);
+            # with no single name it stays a space.
             named = {table.get(f"{span['font']}|{h}")
                      for h in gh.get(gid, ())}
             named.discard(None)
@@ -209,6 +223,25 @@ def _glyphs(span, hashes=None):
                 if any(ara_glyphs._is_arabic(c) for c in cand):
                     ch = cand
         out.append((ch, bbox, origin))
+    # Two tags the sittings to 2017 get wrong, put right where the corpus names
+    # the outline one way. A zero-width glyph tagged as a whole letter whose
+    # outline is a combining mark is that mark: the hamza of "لأ" and of "أ",
+    # drawn on its own (gid 531, tagged "أ") read "ا ألقواس" for "الأقواس" and
+    # "(أأ)" for "(أ)". A lam-alif drawn as one glyph and tagged only "ل" (gid
+    # 1183-1185) is the lam-alif: the tag dropped the alif, "مقالً" for "مقالاً".
+    for i, (text, bbox, origin) in enumerate(out):
+        if len(text) != 1 or text.isspace():
+            continue
+        named = {table.get(f"{span['font']}|{h}") for h in gh.get(gids[i], ())}
+        named.discard(None)
+        if len(named) != 1:
+            continue
+        name = unicodedata.normalize('NFKC', named.pop())
+        if (bbox[2] - bbox[0] < 0.05 and unicodedata.category(text) != 'Mn' and name
+                and all(unicodedata.category(c) == 'Mn' for c in name)):
+            out[i] = (name, bbox, origin)
+        elif name == text + 'ا' and text == 'ل':
+            out[i] = (name, bbox, origin)
     return out
 
 
@@ -407,7 +440,12 @@ def page_lines(page, clip=None):
     for _y, glyphs in merged:
         glyphs = _drop_overprints(glyphs)
         rtl = any(is_arabic(c) for g in glyphs for c in g['text'])
-        glyphs.sort(key=lambda g: g['rect'].x0, reverse=rtl)
+        # A right-to-left glyph begins at its right edge, so that is the edge it
+        # is read by: a narrow letter kerned into the left end of a wide ligature
+        # sits further left than the ligature in reading, though its left edge is
+        # not ("الإن نتريت" for "الإنترنيت", 2017 Higher p10, where the ن of "نيت"
+        # starts 0.3 pt inside the تر before it).
+        glyphs.sort(key=(lambda g: g['rect'].x1) if rtl else (lambda g: g['rect'].x0), reverse=rtl)
         parts = []
         prev = None
         for g in glyphs:
