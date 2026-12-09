@@ -35,8 +35,8 @@
 .mb-mine-row > .ui-choice--tile .ui-choice-body { padding-right: 0; }
 .mb-mine-row > .ui-choice--tile .ui-choice-label { font-size: 15px; line-height: 19px; overflow-wrap: normal; word-break: normal; hyphens: none; }
 @media (min-width: 1024px) {
-  .mb-mine-row { flex-wrap: wrap; overflow: visible; scroll-snap-type: none; }
-  .mb-mine-row > .ui-choice--tile { flex: 0 0 calc((100% - 3 * var(--space-2)) / 4); }
+  :where(:root:not(.app-phone-design)) .mb-mine-row { flex-wrap: wrap; overflow: visible; scroll-snap-type: none; }
+  :where(:root:not(.app-phone-design)) .mb-mine-row > .ui-choice--tile { flex: 0 0 calc((100% - 3 * var(--space-2)) / 4); }
 }
 
 /* The subject and level, one button: a box you press (a line, no lift). */
