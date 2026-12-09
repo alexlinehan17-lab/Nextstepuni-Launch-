@@ -91,10 +91,30 @@
 .gc8-me.ui-icon-btn:active { background: none; }
 .gc8-me:active > span { background: var(--surface-soft); }
 @media (hover: hover) and (pointer: fine) { .gc8-me.ui-icon-btn:hover { background: none; } }
-/* One student over the page: a page of its own on a phone, the side tray on a laptop. */
+/* One student over the page: a page of its own on a phone; on an iPad or a laptop a card floating at the right,
+   clear of the top, right and bottom edges by the frame's gap, every corner rounded (Alex, 9 Dec 2026: "a rounded
+   rectangle that doesn't touch the edges of the screen"; direction A, "the floating on the right"). The gap is
+   measured from the safe box, so in the iPad app it starts below the clock. */
 .gc8-scrim { z-index: calc(var(--z-takeover) - 1); background: var(--scrim); }
 .gc8-over { overflow-y: auto; overscroll-behavior: contain; }
-.gc8-over.gc8-tray { left: auto !important; width: min(640px, 100vw); border-left: 1px solid var(--outline-soft); background: var(--surface-raised); box-shadow: var(--float); }
+.gc8-over.gc8-tray {
+  top: calc(var(--frame-gap, 16px) + var(--safe-top));
+  right: calc(var(--frame-gap, 16px) + var(--safe-right));
+  bottom: calc(var(--frame-gap, 16px) + var(--safe-bottom));
+  left: auto !important;
+  width: min(640px, calc(100vw - 2 * var(--frame-gap, 16px) - var(--safe-left) - var(--safe-right)));
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-float);
+  background: var(--surface-raised);
+  box-shadow: var(--float);
+  animation: gc8-tray-in var(--t-step) var(--ease-sheet) both;
+}
+/* It slides in from the right as the page behind dims, once, as a pushed page does (motion.md); nothing moves with
+   reduced motion. Switching students keeps the card where it is. */
+.gc8-scrim { animation: gc8-scrim-in var(--t-ui) var(--ease-out) both; }
+@keyframes gc8-tray-in { from { transform: translateX(calc(100% + var(--frame-gap, 16px) + var(--safe-right))); } to { transform: none; } }
+@keyframes gc8-scrim-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .gc8-over.gc8-tray, .gc8-scrim { animation: none; } }
 .gc8 .ui-bar.gc8-placebar { background: var(--surface-canvas); }
 .gc8 .ui-bar.gc8-placebar .ui-bar-label { padding-left: var(--space-6); }
 .gc8-list .ui-row { min-height: 60px; padding: 8px 0; }
@@ -383,7 +403,18 @@
 .gc8-sd :is(h2, h3, p, ul) { margin: 0; }
 .gc8-sd ul { padding: 0; list-style: none; }
 .gc8-sd-body { display: flex; flex: 1; flex-direction: column; gap: var(--space-8); padding: 4px max(var(--space-6), var(--safe-right, 0px)) var(--space-8) max(var(--space-6), var(--safe-left, 0px)); }
-.gc8-tray .gc8-sd-bar.ui-bar { background: var(--surface-raised); }
+/* In the floating card the bar sits inside the card, which already clears the clock, so it adds no inset of its own;
+   the X and the three dots stand 20px in from the card's edges, their marks level with the words 32px in. Once the
+   panel has scrolled, a hairline shows under the bar (where the browser can tie it to the scroll). */
+.gc8-tray .gc8-sd-bar.ui-bar { padding-top: 12px; background: var(--surface-raised); }
+/* Specific enough to beat the laptop bar's row (parts.css: 72px, no side padding, Close pulled 10px out), which
+   put the X half outside the panel's edge. */
+.gc8-tray .gc8-sd-bar .ui-bar-row { height: 52px; padding: 0 20px; }
+.gc8-tray .gc8-sd-bar .ui-bar-row > .ui-bar-slot:first-child { margin-left: 0; }
+@supports (animation-timeline: scroll()) {
+  .gc8-tray .gc8-sd-bar.ui-bar { animation: gc8-bar-rule linear both; animation-timeline: scroll(nearest block); animation-range: 0 24px; }
+  @keyframes gc8-bar-rule { from { box-shadow: 0 1px 0 transparent; } to { box-shadow: 0 1px 0 var(--hairline); } }
+}
 .gc8-tray .gc8-sd-body { padding: 8px 32px 48px; }
 .gc8-sd-head { display: flex; flex-direction: column; gap: 6px; }
 .gc8-sd-who { display: flex; align-items: center; gap: 14px; }

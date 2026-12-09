@@ -166,6 +166,7 @@
   --r-ctl: 12px;  /* buttons; the selection tray */
   --r-box: 14px;  /* boxed row groups, flat cards, menus */
   --r-card: 20px; /* the raised sheet; bottom sheets; dialogs */
+  --r-float: 32px; /* a panel floating at the side of an iPad or laptop screen: the counsellor's student panel (Alex, 9 Dec 2026) */
   /* The one typeface (tokens.md, "Type"); the .t-* styles below spell it out. */
   --font-ui: "ABC Diatype", "DM Sans", system-ui, sans-serif;
   /* Motion (motion.md, "Tokens"): short, ease-out, no overshoot. */
