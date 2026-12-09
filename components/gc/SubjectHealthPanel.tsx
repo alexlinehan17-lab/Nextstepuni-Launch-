@@ -4,8 +4,9 @@
  */
 
 import React, { useMemo, useState } from 'react';
-import { TrendingUp, TrendingDown, Minus } from 'lucide-react';
+import { TrendingUp, TrendingDown, Minus, ChevronRight } from 'lucide-react';
 import { type GCStudentFullData } from './gcTypes';
+import { getGradeBreakdown, gradeForPoints, MOCK_GRADE_POINTS } from './gcUtils';
 import SubjectAvatar from '../SubjectAvatar';
 import { TextButton } from '../ui/Button';
 import { List, Row } from '../ui/List';
@@ -68,6 +69,8 @@ interface SubjectHealth {
 
 export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentData, wide = true }) => {
   const [allOpen, setAllOpen] = useState(false);
+  // One subject opened: how many students are on each grade in their latest mock (Alex, 9 Dec 2026).
+  const [openKey, setOpenKey] = useState<string | null>(null);
   const subjectHealthData = useMemo(() => {
     const now = new Date();
     const thisMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
@@ -179,17 +182,48 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
   };
   const level = (item: SubjectHealth) => (item.isHigherLevel ? 'Higher' : 'Ordinary');
   const students = (n: number) => `${n} ${n === 1 ? 'student' : 'students'}`;
+  const chevron = <ChevronRight className="ui-icon ui-row-chev" width={20} height={20} strokeWidth={1.75} aria-hidden="true" />;
+  const open = (item: SubjectHealth) => { setAllOpen(false); setOpenKey(item.subject); };
   const phoneRow = (item: SubjectHealth) => (
     <Row
       key={item.subject}
       art={<SubjectAvatar bare subject={item.subjectName} className="gc8-art" />}
       title={`${item.subjectName} · ${level(item)}`}
+      label={`${item.subjectName}, ${level(item)}: average ${item.avgGradeLabel}. Open the grade breakdown`}
       meta={`${students(item.studentCount)} · ${item.avgConfidence !== null
         ? `confidence ${item.avgConfidence.toFixed(1)} of 5`
         : item.gradeTrend === 'declining' ? 'down on last month' : item.gradeTrend === 'improving' ? 'up on last month' : 'mock average'}`}
-      trailing={<span className="gc8-g">{item.avgGradeLabel}<TrendIcon trend={item.gradeTrend} /></span>}
+      trailing={<><span className="gc8-g">{item.avgGradeLabel}<TrendIcon trend={item.gradeTrend} /></span>{chevron}</>}
+      onPress={() => open(item)}
     />
   );
+  const laptopRow = (item: SubjectHealth) => (
+    <Row
+      key={item.subject}
+      art={<SubjectAvatar bare subject={item.subjectName} className="gc8-art gc8-art--32" />}
+      title={item.subjectName}
+      label={`${item.subjectName}, ${level(item)}: average ${item.avgGradeLabel}. Open the grade breakdown`}
+      meta={`${level(item)} · ${students(item.studentCount)}`}
+      trailing={<>
+        <span className="gc8-gcol">
+          <span className="gc8-g">{item.avgGradeLabel}<TrendIcon trend={item.gradeTrend} /></span>
+          {item.avgConfidence !== null && (
+            <span className="gc8-meta gc8-trend">{item.avgConfidence.toFixed(1)} of 5{item.confidenceTrend ? <TrendIcon trend={item.confidenceTrend} /> : null}</span>
+          )}
+        </span>
+        {chevron}
+      </>}
+      onPress={() => open(item)}
+    />
+  );
+  const opened = subjectHealthData.find(item => item.subject === openKey) ?? null;
+  const breakdown = opened ? getGradeBreakdown(studentData, opened.subjectName, opened.isHigherLevel) : [];
+  const breakdownTotal = breakdown.reduce((sum, row) => sum + row.count, 0);
+  const breakdownMax = Math.max(1, ...breakdown.map(row => row.count));
+  // The average of the same latest mocks the bars count, so the line and the bars agree.
+  const breakdownAverage = opened && breakdownTotal
+    ? gradeForPoints(breakdown.reduce((sum, row) => sum + row.count * (MOCK_GRADE_POINTS[row.grade] ?? 0), 0) / breakdownTotal, opened.isHigherLevel)
+    : null;
 
   return (
     <section className="gc8-sec" aria-labelledby="gc8-health">
@@ -200,23 +234,7 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
           : `${subjectHealthData.length} subjects`}</span>
       </div>
       {wide ? (
-        <div className="gc8-health">
-          {subjectHealthData.map(item => (
-            <div key={item.subject} className="gc8-hc">
-              <SubjectAvatar bare subject={item.subjectName} className="gc8-art gc8-art--32" />
-              <span className="gc8-hc-copy">
-                <span className="gc8-person">{item.subjectName}</span>
-                <span className="gc8-meta">{level(item)} · {students(item.studentCount)}</span>
-              </span>
-              <span className="gc8-gcol">
-                <span className="gc8-g">{item.avgGradeLabel}<TrendIcon trend={item.gradeTrend} /></span>
-                {item.avgConfidence !== null && (
-                  <span className="gc8-meta gc8-trend">{item.avgConfidence.toFixed(1)} of 5{item.confidenceTrend ? <TrendIcon trend={item.confidenceTrend} /> : null}</span>
-                )}
-              </span>
-            </div>
-          ))}
-        </div>
+        <List className="gc8-list gc8-health">{subjectHealthData.map(laptopRow)}</List>
       ) : (
         <>
           <List className="gc8-list">{subjectHealthData.slice(0, 3).map(phoneRow)}</List>
@@ -228,6 +246,23 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
           </Sheet>
         </>
       )}
+      <Sheet open={opened !== null} title={opened ? `${opened.subjectName} · ${level(opened)}` : 'Subject'} onClose={() => setOpenKey(null)}>
+        {opened && (
+          <div className="gc8-gb">
+            <p className="gc8-meta">{`Each student’s latest mock · ${students(breakdownTotal)}${breakdownAverage ? ` · average ${breakdownAverage}` : ''}`}</p>
+            <div className="gc8-gb-rows" role="table" aria-label={`${opened.subjectName}, ${level(opened)}: students on each grade`}>
+              {breakdown.map(row => (
+                <div key={row.grade} className="gc8-gb-row" role="row">
+                  <span role="cell" className="gc8-g">{row.grade}</span>
+                  <span role="cell" className="gc8-bar" aria-hidden="true"><i style={{ width: `${(row.count / breakdownMax) * 100}%` }} /></span>
+                  <span role="cell" className="gc8-gb-n">{students(row.count)}</span>
+                  <span role="cell" className="gc8-meta gc8-gb-pct">{breakdownTotal ? `${Math.round((row.count / breakdownTotal) * 100)}%` : '–'}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </Sheet>
     </section>
   );
 };
