@@ -292,9 +292,9 @@ export const GCStudentDetail: React.FC<GCStudentDetailProps> = ({ student, allCo
             <div>
               <span className="gc8-figrows-col">
                 <span className="gc8-sub">At Merit+</span>
-                <span className="gc8-meta">Target Merit+ {subjectsCovered ? `${targetMerit}/${subjectsCovered}` : '—'}</span>
+                <span className="gc8-meta">Target {subjectsCovered ? targetMerit : '—'}</span>
               </span>
-              <span className="gc8-num">{subjectsCovered ? `${atMerit}/${subjectsCovered}` : '—'}</span>
+              <span className="gc8-num">{subjectsCovered ? atMerit : '—'}</span>
             </div>
           </>
         );
