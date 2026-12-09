@@ -83,6 +83,12 @@ function isJuniorYear(yg: YearGroup | undefined): boolean {
   return yg === '1st' || yg === '2nd' || yg === '3rd';
 }
 
+// A gap in the student table: the number alone, "+88" when there is ground to
+// make up and a plain "0" when there is none — never "+0" (Alex, 9 Dec 2026).
+function plainGap(gap: number): string {
+  return gap > 0 ? `+${gap}` : String(gap);
+}
+
 // ─── The nine status filters and the status guide (today's words, sentence case) ──
 
 const STATUS_FILTERS: { key: StatusFilter; label: string }[] = [
@@ -377,7 +383,7 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
     const hasJunior = cohortScopedStats.some(s => s.isJunior);
     const hasSenior = cohortScopedStats.some(s => !s.isJunior);
     if (hasJunior && !hasSenior) {
-      return { current: 'At Merit+', target: 'Target Merit+', gap: 'To Gain', hint: 'Subjects at Merit or above, out of subjects taken' };
+      return { current: 'At Merit+', target: 'Target Merit+', gap: 'To Gain', hint: 'Subjects at Merit or above' };
     }
     if (hasSenior && !hasJunior) {
       return { current: 'CAO Current', target: 'CAO Target', gap: 'Gap', hint: 'Best-six CAO points from current and target grades' };
@@ -1289,18 +1295,20 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
                 {/* Per-row, not per-filter: a mixed school shows each
                     student in their own terms — CAO points for senior,
                     Merit+ counts for JC — instead of hiding the column or
-                    printing a JC student's non-existent CAO as 0. */}
+                    printing a JC student's non-existent CAO as 0. Each
+                    cell is the number alone (Alex, 9 Dec 2026): never
+                    "6 / 6", never "+0". */}
                 {row.isJunior ? (
                   <>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `${row.topBandsCount} / ${row.subjectsCovered}` : dash}</span>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `${row.targetTopBandsCount} / ${row.subjectsCovered}` : dash}</span>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `+${Math.max(0, row.targetTopBandsCount - row.topBandsCount)}` : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? row.topBandsCount : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? row.targetTopBandsCount : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? plainGap(Math.max(0, row.targetTopBandsCount - row.topBandsCount)) : dash}</span>
                   </>
                 ) : (
                   <>
                     <span role="cell" className="gc8-n">{row.hasGrades ? row.currentCAO : dash}</span>
                     <span role="cell" className="gc8-n">{row.hasGrades ? row.targetCAO : dash}</span>
-                    <span role="cell" className="gc8-n">{row.hasGrades ? `${gap > 0 ? '+' : ''}${gap}` : dash}</span>
+                    <span role="cell" className="gc8-n">{row.hasGrades ? plainGap(gap) : dash}</span>
                   </>
                 )}
                 <span role="cell" className="gc8-n">
