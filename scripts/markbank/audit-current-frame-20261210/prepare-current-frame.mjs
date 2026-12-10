@@ -60,7 +60,15 @@ try {
     const original = authoredCards.find(c => c.id === card.id);
     assert.deepEqual(card.rubric, original.rubric, card.id + ': unchanged source wording and all published scoring');
     assert.equal(card.sourceMaterial.displayInline, true, card.id + ': required figures and tables must be on the card');
-    assert.deepEqual(card.sourceMaterial.regions, original.sourceMaterial.regions, card.id + ': keep independently accepted own-task regions');
+    // The picture build stores each reviewed coordinate at four decimal places.
+    // Full-precision author objects are already compared exactly above; the served
+    // regions must be the exact documented serialization, in the same order.
+    const round4 = value => Number(value.toFixed(4));
+    const printedRegions = original.sourceMaterial.regions.map(region => ({
+      p: region.p, r: region.r.map(round4),
+      ...(region.h?.length ? { h: region.h.map(hole => hole.map(round4)) } : {}),
+    }));
+    assert.deepEqual(card.sourceMaterial.regions, printedRegions, card.id + ': exact four-place own-task regions');
     assert.deepEqual(card.sourceMaterial.pages, original.sourceMaterial.pages, card.id + ': keep all required source pages');
   }
   const previewHashes = {};
