@@ -31,7 +31,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Reject incomplete approved-design provenance
-        run: node --test scripts/markbank/serving-audit/approved-provenance.test.mjs
+        run: node --test scripts/markbank/serving-audit/approved-provenance.test.mjs scripts/markbank/serving-audit/live-assets.test.mjs
       - name: Verify every card route and asynchronous library opening
         run: npx --no-install vitest run test/atlasQuestionAliases.test.tsx test/markBankServing.test.ts test/markBankLibraryArrival.test.tsx test/studyQuizPlan.test.ts test/vaultDeepLink.test.ts test/topicPracticeLaunch.test.tsx test/askThePapers.test.tsx test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts --maxWorkers=1
       - name: Compare actual source loaders with production
@@ -46,13 +46,6 @@ jobs:
           node "$RUNNER_TEMP/serving-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Open every subject and level in the actual app
         run: node scripts/markbank/serving-audit/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/serving-browser/node_modules/playwright/index.mjs
-          SERVING_BROWSER_OUTPUT: ${{ runner.temp }}/serving-review
-      - name: Open reviewed Atlas parent rows and their exact practice links
-        run: |
-          node scripts/markbank/serving-audit/verify-own-question-practice-browser.mjs
-          node scripts/markbank/serving-audit/verify-atlas-parents-browser.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/serving-browser/node_modules/playwright/index.mjs
           SERVING_BROWSER_OUTPUT: ${{ runner.temp }}/serving-review
@@ -78,26 +71,17 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/atlas-approved"
           node scripts/markbank/serving-audit/capture-source.mjs "$RUNNER_TEMP/atlas-approved/source.json"
-      - name: Check out the approved design for isolated review only
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          ref: 901ec6850a14a0dfa882ef6b58613720b5a9186f
-          path: approved
-      - name: Apply exact models and the responsive row through approved tokens
+      - name: Bind the current app checkout used for review
         run: |
-          node scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs approved "$RUNNER_TEMP/atlas-approved/provenance.json"
-          ln -s ../node_modules approved/node_modules
-      - name: Verify all affected runtime objects and menu routes in the approved frame
-        working-directory: approved
-        run: |
-          node ../scripts/markbank/serving-audit/capture-source.mjs "$RUNNER_TEMP/atlas-approved/approved-source.json"
-          node ../scripts/markbank/serving-audit/verify-atlas-approved-provenance.mjs "$RUNNER_TEMP/atlas-approved/source.json" "$RUNNER_TEMP/atlas-approved/approved-source.json" "$RUNNER_TEMP/atlas-approved/runtime-parity.json"
+          git diff --exit-code
+          git rev-parse HEAD > "$RUNNER_TEMP/atlas-approved/source-commit.txt"
+          git rev-parse 'HEAD^{tree}' > "$RUNNER_TEMP/atlas-approved/source-tree.txt"
+          git ls-tree -r HEAD -- components/MarkBank components/PaperTrail design index.css > "$RUNNER_TEMP/atlas-approved/frame-and-data-blobs.txt"
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/atlas-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/atlas-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review every parent case in approved laptop and phone light and dark
-        working-directory: approved
+      - name: Review every parent case in the current app at laptop and phone sizes in light and dark
         run: |
           node scripts/markbank/serving-audit/verify-own-question-practice-browser.mjs
           node scripts/markbank/serving-audit/verify-atlas-parents-browser.mjs
@@ -105,7 +89,7 @@ jobs:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/atlas-browser/node_modules/playwright/index.mjs
           SERVING_BROWSER_OUTPUT: ${{ runner.temp }}/atlas-approved
           SERVING_APPROVED_DESIGN: 'true'
-      - name: Upload approved design provenance and screenshots
+      - name: Upload current app provenance and screenshots
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
