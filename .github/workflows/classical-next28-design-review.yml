@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 55
     strategy:
-      fail-fast: false
+      fail-fast: true
       max-parallel: 2
       matrix:
         batch: [0, 1, 2, 3, 4, 5, 6]

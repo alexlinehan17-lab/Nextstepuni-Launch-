@@ -32,7 +32,10 @@
     "scripts/atlas-model/filings/classical-studies.json": "fa802e9d26a5316d5c2156da3452f586360c6663aacb01f56c919470ddb56693",
     "data/atlasModel/classical-studies.json": "64c1a3ed1196114149bad4f5776de67ec83d13853d8020a46ac18e33d6b7728b",
     "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/cards.json": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808",
-    "test/classical2011HigherNextBatch.test.tsx": "677a04e755f4f68dbbe89fce345d457f100896bf120e65e2f58432e7416ae2cd"
+    "test/classical2011HigherNextBatch.test.tsx": "677a04e755f4f68dbbe89fce345d457f100896bf120e65e2f58432e7416ae2cd",
+    "components/ui/parts.css": "5bc77da09184e6cfcf1b97960babe27a1849c57d9f8cb8333a827c64629c52e1",
+    "public/fonts/abc-diatype-bold.woff2": "25d0166b87c4ea38e2b41d2afd0784cf9c49cfe69cf7b110e41ec90e9ee593c8",
+    "public/fonts/departure-mono.woff2": "5b4fed1daa90708aa9c6ee1190abca9dc22164a1c1def0020386e46b61038cfb"
   },
   "allowedHarnessPaths": [
     ".github/workflows/classical-next28-design-review.yml",

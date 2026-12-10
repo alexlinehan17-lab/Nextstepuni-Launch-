@@ -167,8 +167,17 @@ try {
     await frame.evaluate(() => document.fonts.ready);
     const loadedFonts = await frame.evaluate(() => [...document.fonts]
       .filter(face => face.status === 'loaded')
-      .map(face => ({ family: face.family.replace(/["']/g, ''), weight: face.weight })));
-    assert.ok(loadedFonts.some(face => face.family === 'ABC Diatype' && ['400', 'normal'].includes(face.weight)), `${name}: approved Regular font actually loaded`);
+      .map(face => ({ family: face.family.replace(/["']/g, ''), weight: face.weight, style: face.style })));
+    // CSS FontFace.weight serializes the declared range, not the glyph's selected weight.
+    // Current ui/parts.css maps the approved Regular file to 400–600.
+    const includesRegularWeight = weight => {
+      if (weight === 'normal') return true;
+      const numbers = weight.trim().split(/\s+/).map(Number);
+      return numbers.every(Number.isFinite) && (numbers.length === 1
+        ? numbers[0] === 400 : numbers.length === 2 && numbers[0] <= 400 && numbers[1] >= 400);
+    };
+    await writeFile(resolve(output, 'font-check.json'), JSON.stringify({ name, loadedFonts }, null, 2));
+    assert.ok(loadedFonts.some(face => face.family === 'ABC Diatype' && face.style === 'normal' && includesRegularWeight(face.weight)), `${name}: approved Regular font actually loaded: ${JSON.stringify(loadedFonts)}`);
     assert.deepEqual(await frame.evaluate(() => JSON.parse(JSON.stringify(window.__conditionalReview.card))), card);
     assert.equal(await frame.evaluate(() => document.documentElement.classList.contains('dark')), theme === 'dark');
     const text = await frame.getByTestId('mark-bank-question-text').innerText();
