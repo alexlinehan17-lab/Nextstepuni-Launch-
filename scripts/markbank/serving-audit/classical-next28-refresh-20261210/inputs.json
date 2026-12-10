@@ -1,10 +1,11 @@
 {
-  "canonicalHead": "b5580ec2cf09fd8c8c0c6952671b9b71a7353e04",
-  "mergeBase": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
-  "main": "dbeb2b009059b23d4794481a8244a79dc902a68d",
+  "canonicalHead": "722787099d10bd287d3133fb72a45241b388502a",
+  "mergeBase": "dbeb2b009059b23d4794481a8244a79dc902a68d",
+  "main": "4fd81dc822bd36437e31c13b0fb951f2af9e9658",
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
   "footerTestMerge": "dbeb2b009059b23d4794481a8244a79dc902a68d",
-  "mergedStatusNoticeSha256": "8c89b95b6c6b32c11a1b7512e31f025df8968bd293280bc5286db62574cb1e30",
-  "state": "ACTIVATED_AFTER572_REQUIRE_ALL_TARGETED_TESTS_PASS",
-  "locallyAvailableMain": "dbeb2b009059b23d4794481a8244a79dc902a68d"
+  "mergedStatusNoticeSha256": "5f0714be1e8fe3635fed9f24fa13cd40a058385055e00b1b943bddce791d791e",
+  "state": "ACTIVATED_AFTER569_PRESERVE_HEBREW_AND_REBUILD_CLASSICAL",
+  "locallyAvailableMain": "dbeb2b009059b23d4794481a8244a79dc902a68d",
+  "hebrewMerge": "4fd81dc822bd36437e31c13b0fb951f2af9e9658"
 }

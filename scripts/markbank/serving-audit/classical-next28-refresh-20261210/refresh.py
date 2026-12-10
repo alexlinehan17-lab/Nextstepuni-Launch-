@@ -29,8 +29,8 @@ repo = 'alexlinehan17-lab/Nextstepuni-Launch-'
 canonical = cfg['canonicalHead']
 main, footer, base = cfg['main'], cfg['footerMerge'], cfg['mergeBase']
 known_main = cfg['locallyAvailableMain']
-assert canonical == 'b5580ec2cf09fd8c8c0c6952671b9b71a7353e04'
-assert base == '8797df1ec5a756900dc3c99cc8d57a3b93d790d4'
+assert canonical == '722787099d10bd287d3133fb72a45241b388502a'
+assert base == 'dbeb2b009059b23d4794481a8244a79dc902a68d'
 assert all(re.fullmatch(r'[0-9a-f]{40}', value) for value in [main, footer, base, canonical, known_main])
 assert re.fullmatch(r'[0-9a-f]{64}', cfg['mergedStatusNoticeSha256'])
 sha = lambda body: hashlib.sha256(body).hexdigest()
@@ -58,6 +58,8 @@ pr = api('pulls/571')
 assert pr['merged'] is True and pr['merge_commit_sha'] == footer
 test_fix = api('pulls/572')
 assert test_fix['merged'] is True and test_fix['merge_commit_sha'] == cfg['footerTestMerge']
+hebrew = api('pulls/569')
+assert hebrew['merged'] is True and hebrew['merge_commit_sha'] == cfg['hebrewMerge']
 assert api('git/ref/heads/main')['object']['sha'] == main, 'Refresh inputs to the new current main'
 assert api('pulls/521')['head']['sha'] == canonical, 'Do not replace an advanced owner branch'
 assert api(f'compare/{footer}...{main}')['status'] in ['ahead', 'identical']
@@ -199,7 +201,7 @@ run('verify-bundle', ['git', 'bundle', 'verify', str(bundle)])
 assert sum(p.stat().st_size for p in out.iterdir() if p.is_file()) < 256 * 1024**2
 receipt = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
     'status': 'REMOTE_MERGE_REBUILD_AND_PRESERVATION_PASS_NOT_UI_OR_RELEASE_ACCEPTANCE',
-    'footerTestMerge': cfg['footerTestMerge'],
+    'footerTestMerge': cfg['footerTestMerge'], 'hebrewMerge': cfg['hebrewMerge'],
     'canonical': canonical, 'main': main, 'locallyAvailableMain': known_main, 'footerMerge': footer, 'mergeBase': base,
     'mergedHead': merged, 'mergedTree': merged_tree, 'conflictsRegenerated': conflicts,
     'productPathsChangedFromMain': sorted(changed), 'authoredCardsPreserved': len(old_cards),
