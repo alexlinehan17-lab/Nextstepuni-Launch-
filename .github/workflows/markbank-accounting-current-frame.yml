@@ -1,0 +1,68 @@
+name: Accounting current production frame review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/serving-accounting-current-qa-20261210]
+concurrency:
+  group: accounting-current-frame-review
+  cancel-in-progress: false
+jobs:
+  card-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        batch: [0, 1, 2, 3, 4, 5]
+    env:
+      ACCOUNTING_SOURCE_HEAD: 38d9d682fb3f49cfc92ee7de7f531d80cbd228a3
+      AUDIT_CARD_BATCH: ${{ matrix.batch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm ci --prefix functions
+      - name: Bind exact current release, production loader and reviewed source objects
+        run: |
+          git fetch origin "$ACCOUNTING_SOURCE_HEAD" --depth=1
+          mkdir -p "$RUNNER_TEMP/accounting-review"
+          node scripts/markbank/audit-current-frame-20261210/prepare-current-frame.mjs
+          cp scripts/markbank/audit-current-frame-20261210/review-cases.json "$RUNNER_TEMP/accounting-review/review-cases.json"
+          node scripts/markbank/audit-current-frame-20261210/materialize-accounting-reviewed-pdfs-20261203.mjs > "$RUNNER_TEMP/accounting-review/original-pdfs.json"
+          node --check scripts/markbank/audit-current-frame-20261210/verify-current-frame.mjs
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Review four Accounting tasks across phone and laptop in both themes
+        run: node scripts/markbank/audit-current-frame-20261210/verify-current-frame.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/accounting-review
+      - name: Prepare bounded lossless native-pixel review sheets
+        run: |
+          python3 -m pip install --quiet Pillow==11.3.0
+          python3 scripts/markbank/audit-current-frame-20261210/prepare-native-review.py --captures "$RUNNER_TEMP/accounting-review" --output "$RUNNER_TEMP/accounting-native"
+      - name: Upload bounded native review pack
+        if: success()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: accounting-current-production-frame-batch-${{ matrix.batch }}-native
+          path: ${{ runner.temp }}/accounting-native
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload source, layout and screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: accounting-current-production-frame-batch-${{ matrix.batch }}
+          path: ${{ runner.temp }}/accounting-review
+          if-no-files-found: warn
+          retention-days: 30
