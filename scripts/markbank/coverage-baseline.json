@@ -392,6 +392,21 @@
     },
     "refsHash": "be1f80ced82a87be"
   },
+  "hebrew-studies": {
+    "cards": 288,
+    "contentHash": "9cc9426304707015",
+    "coveragePct": 100.0,
+    "covered": 289,
+    "excluded": 0,
+    "leaves": 289,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 12,
+      "hash": "b3df0fc11dbda562"
+    },
+    "refsHash": "26e0734d13950181"
+  },
   "history": {
     "cards": 4943,
     "contentHash": "8802fc867bca0910",

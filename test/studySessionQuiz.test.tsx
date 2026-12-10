@@ -154,7 +154,8 @@ describe('the quick check', () => {
 
   test('a subject with no Mark Bank deck steps aside too', async () => {
     const onDone = vi.fn();
-    render(<StudySessionQuiz uid="student-a" subject="Hebrew Studies" profileSubjects={[]} onDone={onDone} onSkip={vi.fn()} />);
+    // A subject no longer examined, so it will never have a deck (Hebrew Studies served here until it was carded).
+    render(<StudySessionQuiz uid="student-a" subject="Agricultural Economics" profileSubjects={[]} onDone={onDone} onSkip={vi.fn()} />);
     await waitFor(() => expect(onDone).toHaveBeenCalledWith([]));
     expect(mocks.loadCards).not.toHaveBeenCalled();
   });

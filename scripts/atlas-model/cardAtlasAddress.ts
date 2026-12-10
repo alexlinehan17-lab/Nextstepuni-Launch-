@@ -337,6 +337,12 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       }
       return { fileid: fid, cands: [String(q >= 10 && q <= 14 ? q + 6 : q === 15 ? 21 : q)], cls: 'inferred' };
     }
+    case 'hebrew-studies': {
+      // Four sections, each restarting at Question 1: the Atlas lists a paper's eight passage questions as "A1" to
+      // "D2", one row per printed question, and a card goes to its own question's row ("2019 HL Section A Q1(a)").
+      const m = /\bSection ([A-D]) Q([12])\b/.exec(ref);
+      return m ? { fileid: fid, cands: [`${m[1]}${m[2]}`], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+    }
     case 'maths': {
       // An option question prints its letter after the number ("Q9A(a)", "Q6B"); the Atlas lists the options as their
       // own rows (9A, 9B) beside the whole question's row (9), so the card opens its option and also counts toward the

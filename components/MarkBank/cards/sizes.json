@@ -207,5 +207,9 @@
  "physics-and-chemistry": {
   "higher": 345,
   "ordinary": 295
+ },
+ "hebrew-studies": {
+  "higher": 144,
+  "ordinary": 144
  }
 }
