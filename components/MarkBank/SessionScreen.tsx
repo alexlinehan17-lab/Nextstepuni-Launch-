@@ -2769,7 +2769,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         // A notice is not something to tick (isNoticeRow).
         if (isNoticeRow(r, assessmentCard.rows)) return false;
         // An anyN group is partially claimable, so it is never simply "unclaimed".
-        if (r.kind === 'anyN') return false;
+        // A published-allocation row is one whole response; its guidance's
+        // examples carry no marks of their own, so none is a missing item
+        // (clas-2011-hl-t2i named "mother of his child…" from a spaced hyphen).
+        if (r.kind === 'anyN' || isPublishedAllocationRow(r)) return false;
         if (r.parts) return partsMarksClaimed(r, rowId(r, i), rowClaims) === 0;
         return (rowClaims[rowId(r, i)] ?? 'no') === 'no';
       })
