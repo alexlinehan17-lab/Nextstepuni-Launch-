@@ -160,11 +160,13 @@ def _glyphs(span, hashes=None):
     gh = (hashes[0] if hashes else {}).get(span['font']) or {}
     blank = (hashes[1] if hashes else {}).get(span['font']) or set()
     table = _glyphmap()
+    gids, recovered = [], set()
     for uni, gid, origin, bbox in span['chars']:
         ch = chr(uni)
         if gid == -1 and out:
             out[-1] = (out[-1][0] + ch, out[-1][1], out[-1][2])
             continue
+        gids.append(gid)
         if ara_glyphs.unnamed(ch):
             # A glyph with no outline paints nothing, so it is a space, not a
             # letter the reader failed to read.
@@ -189,6 +191,22 @@ def _glyphs(span, hashes=None):
             named.discard(None)
             if len(named) == 1:
                 ch = named.pop()
+        elif ch == ' ' and gid not in blank:
+            # A space tag on a glyph that paints something. 2017 tags the
+            # kashida stroke inside a seen or sheen (gid 785) as a space, so its
+            # width read as a word break, "س يدنا" for "سيدنا" and "ش بكته" for
+            # "شبكته". The corpus map names that outline "ـ", and the kashida
+            # joins the word. 2017 tags vowel marks the same way ("آسيا", "الآن",
+            # "مقالاً" lost them); such a mark is flagged, so it is never written
+            # on a glyph with no letter (a hamza so tagged sits in the bracket's
+            # run of 2017 Ordinary's "(أ)"). With no single name it stays a space.
+            named = {table.get(f"{span['font']}|{h}")
+                     for h in gh.get(gid, ())}
+            named.discard(None)
+            if len(named) == 1:
+                ch = named.pop()
+                if all(unicodedata.category(c) == 'Mn' for c in ch):
+                    recovered.add(len(out))
         elif len(ch) == 1 and ch.isascii() and not ch.isspace() \
                 and gid in blank:
             ch = ' '      # the junk form of a glyph that paints nothing
@@ -209,7 +227,26 @@ def _glyphs(span, hashes=None):
                 if any(ara_glyphs._is_arabic(c) for c in cand):
                     ch = cand
         out.append((ch, bbox, origin))
-    return out
+    # Two tags the sittings to 2017 get wrong, put right where the corpus names
+    # the outline one way. A zero-width glyph tagged as a whole letter whose
+    # outline is a combining mark is that mark: the hamza of "لأ" and of "أ",
+    # drawn on its own (gid 531, tagged "أ") read "ا ألقواس" for "الأقواس" and
+    # "(أأ)" for "(أ)". A lam-alif drawn as one glyph and tagged only "ل" (gid
+    # 1183-1185) is the lam-alif: the tag dropped the alif, "مقالً" for "مقالاً".
+    for i, (text, bbox, origin) in enumerate(out):
+        if len(text) != 1 or text.isspace():
+            continue
+        named = {table.get(f"{span['font']}|{h}") for h in gh.get(gids[i], ())}
+        named.discard(None)
+        if len(named) != 1:
+            continue
+        name = unicodedata.normalize('NFKC', named.pop())
+        if (bbox[2] - bbox[0] < 0.05 and unicodedata.category(text) != 'Mn' and name
+                and all(unicodedata.category(c) == 'Mn' for c in name)):
+            out[i] = (name, bbox, origin)
+        elif name == text + 'ا' and text == 'ل':
+            out[i] = (name, bbox, origin)
+    return [g + (True,) if i in recovered else g for i, g in enumerate(out)]
 
 
 def _unreverse_islands(text):
@@ -269,6 +306,9 @@ def _mirror_brackets(text):
 # one. Word gives the base letter its real codepoint AND the mark, so أ comes
 # back as "أٔ" — a doubled hamza, which is not how the word is spelled. On a
 # BARE carrier the mark is the spelling and is composed onto it instead.
+# Seat the marks of a mark-only run (page_lines): on since 8 Dec 2026, when the 49 cards it
+# changed were read against their pages. ARABIC_SEAT_ORPHANS=0 reads as before, for comparison.
+SEAT_ORPHANS = os.environ.get('ARABIC_SEAT_ORPHANS', '1') != '0'
 HAMZA_ON = {'ا': 'أ', 'و': 'ؤ', 'ي': 'ئ', 'ى': 'ئ'}
 HAMZA_BELOW_ON = {'ا': 'إ'}
 CARRIES_HAMZA = 'أإآؤئ'
@@ -289,6 +329,11 @@ def _fold_hamza(text):
             if out[-1] in HAMZA_BELOW_ON:
                 out[-1] = HAMZA_BELOW_ON[out[-1]]
                 continue
+        # A madda drawn on its own over an alif the font tags "أ" (2017's
+        # "أٓسيا", "أٓخر") is the alif madda the page prints: "آسيا", "آخر".
+        if ch == '\u0653' and out and out[-1] in 'اأ':
+            out[-1] = 'آ'
+            continue
         out.append(ch)
     return ''.join(out)
 
@@ -349,14 +394,21 @@ def page_lines(page, clip=None):
     mat = page.rotation_matrix
     hashes = _outline_hashes(page.parent)
     rows = collections.defaultdict(list)
+    orphans = []
     for span in page.get_texttrace():
         if span.get('type') != 0 or not span['chars']:
             continue
         size = span.get('size', 0) or 0
         space = span.get('spacewidth') or size * 0.25
-        placed, pending = [], ''
-        for text, bbox, origin in _glyphs(span, hashes):
+        placed, pending, recovered, pending_at = [], '', '', []
+        for glyph in _glyphs(span, hashes):
+            text, bbox, origin = glyph[:3]
             if not text.strip():
+                continue
+            # A mark read from a glyph tagged as a space (_glyphs) waits like any
+            # other, but only a letter takes it.
+            if len(glyph) > 3:
+                recovered += text
                 continue
             # A vowel sign, a shadda or a tanween is drawn as its own glyph
             # with its own origin, and that origin can sit anywhere near the
@@ -367,17 +419,20 @@ def page_lines(page, clip=None):
             # which is the order Unicode combining marks require anyway.
             if all(unicodedata.category(c) == 'Mn' for c in text):
                 pending += text
+                pending_at.append((text, pymupdf.Rect(bbox) * mat))
                 continue
             r = pymupdf.Rect(bbox) * mat
             if clip is not None and not (clip[0] <= (r.x0 + r.x1) / 2 < clip[1]):
-                pending = ''           # its marks belong to it, outside too
+                pending, recovered, pending_at = '', '', []   # its marks belong to it, outside too
                 continue
             base = pymupdf.Point(origin) * mat
-            placed.append({'text': text + pending, 'rect': r, 'size': size,
-                           'space': space, 'base': base.y})
-            pending = ''
-        if pending and placed:
-            placed[-1]['text'] += pending
+            placed.append({'text': text + pending + _on_letter(text, recovered), 'rect': r,
+                           'size': size, 'space': space, 'base': base.y})
+            pending, recovered, pending_at = '', '', []
+        if (pending or recovered) and placed:
+            placed[-1]['text'] += pending + _on_letter(placed[-1]['text'], recovered)
+        elif pending and SEAT_ORPHANS:
+            orphans.extend(pending_at)
         # Keyed on the BASELINE, not on the ink — and on the SPAN's baseline
         # where a glyph's own is only slightly off it. Arabic Typesetting sets
         # the لمج of المجتمع three points above the line it belongs to, on its
@@ -403,11 +458,38 @@ def page_lines(page, clip=None):
             merged[-1][1].extend(rows[y])
         else:
             merged.append((y, list(rows[y])))
+    # A run that paints only marks (the older schemes set many a final vowel so:
+    # "مسرعاً", "تلكَ") has nothing of its own to sit on. Each such mark goes on
+    # the one single letter it stands over on its line; over a ligature, a bracket
+    # or nothing, it stays unread, as before.
+    for mark, mr in orphans:
+        # Only the short vowels, tanween, shadda and sukun: a hamza or madda belongs
+        # to an alif, which the run's own order places and its x does not
+        # ("الماكٔولات", "الاخٓرين" when seated by x).
+        if not all('\u064b' <= c <= '\u0652' for c in mark):
+            continue
+        mx = (mr.x0 + mr.x1) / 2
+        if clip is not None and not (clip[0] <= mx < clip[1]):
+            continue
+        over = [g for _y, gs in merged for g in gs
+                if g['rect'].x0 - 0.3 <= mx <= g['rect'].x1 + 0.3
+                and min(g['rect'].y1, mr.y1) - max(g['rect'].y0, mr.y0) > 0.3 * g['rect'].height]
+        if len(over) != 1:
+            continue
+        base = [c for c in unicodedata.normalize('NFKC', over[0]['text'])
+                if unicodedata.category(c) != 'Mn']
+        if len(base) == 1 and is_arabic(base[0]):
+            over[0]['text'] += mark
     lines = []
     for _y, glyphs in merged:
         glyphs = _drop_overprints(glyphs)
         rtl = any(is_arabic(c) for g in glyphs for c in g['text'])
-        glyphs.sort(key=lambda g: g['rect'].x0, reverse=rtl)
+        # A right-to-left glyph begins at its right edge, so that is the edge it
+        # is read by: a narrow letter kerned into the left end of a wide ligature
+        # sits further left than the ligature in reading, though its left edge is
+        # not ("الإن نتريت" for "الإنترنيت", 2017 Higher p10, where the ن of "نيت"
+        # starts 0.3 pt inside the تر before it).
+        glyphs.sort(key=(lambda g: g['rect'].x1) if rtl else (lambda g: g['rect'].x0), reverse=rtl)
         parts = []
         prev = None
         for g in glyphs:
@@ -433,6 +515,11 @@ def page_lines(page, clip=None):
         lines.append({'text': text, 'bbox': (x0, y0, x1, y1), 'rtl': rtl,
                       'size': max(g['size'] for g in glyphs)})
     return lines
+
+
+def _on_letter(text, marks):
+    """Marks read from space-tagged glyphs, kept only where the glyph holds a letter."""
+    return marks if any(is_arabic(c) and unicodedata.category(c) != 'Mn' for c in text) else ''
 
 
 def _drop_overprints(glyphs):

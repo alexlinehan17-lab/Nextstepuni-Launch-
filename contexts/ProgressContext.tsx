@@ -22,6 +22,23 @@ import { migrateTopicMastery } from '../services/topicMasteryMigration';
 import { reconcileMockResults } from '../services/mockResultsRepository';
 import { DEMO_STUDENT_UID, persistDemoStudentProgress } from '../data/devStudent';
 import { flushPendingStudySessions, withPendingStudySessions } from '../services/studySessionStore';
+import { doc, onSnapshot } from 'firebase/firestore';
+import { db } from '../firebase';
+import { isSchoolStaff } from '../utils/authUtils';
+import {
+  addDays,
+  applyJourneyEvent,
+  irishDay,
+  normaliseJourneyEvent,
+  paidBucketFor,
+  streakView,
+  type PaidEntry,
+  type JourneyOutcome,
+  type JourneyState,
+  type StreakView,
+} from '../functions/src/journeyRules';
+import { writeJourneyEvent, type JourneyEventData, type JourneyEventKind } from '../services/journeyEvents';
+import { getStreak as getPaperTrailStreak } from '../components/PaperTrail/streakStore';
 
 // ─── Types ──────────────────────────────────────────────────
 
@@ -58,6 +75,18 @@ interface ProgressContextValue {
   // Points & streak (derived from rawProgressDoc)
   pointsData: PointsData;
   streak: StreakData;
+
+  /** Journey Points (Alex, 4 Dec 2026): the server's streak and today's counts
+   *  (progress/{uid}/journey/state), with this tab's predictions laid on top
+   *  until the server confirms them. Null for the demo account and for staff. */
+  journey: JourneyState | null;
+  journeyView: StreakView | null;
+  /** Tell the server what happened. Returns the predicted lines for the screen;
+   *  the server applies the same rules and has the last word. Null when the
+   *  account does not earn (demo, staff, admin). */
+  sendJourneyEvent: (kind: JourneyEventKind, ref: string, data?: JourneyEventData) => JourneyOutcome | null;
+  /** The same prediction, without sending anything. */
+  previewJourneyEvent: (kind: JourneyEventKind, ref: string, data?: JourneyEventData) => JourneyOutcome | null;
 
   // Cosmetic unlocks
   unlockedAvatarSeeds: string[];
@@ -121,6 +150,32 @@ export const useOptionalProgress = (): ProgressContextValue | null => useContext
 
 // ─── Provider ───────────────────────────────────────────────
 
+// One empty value each, so a field the doc lacks does not hand every reader a
+// new [] or {} on each render (build 18, 6 Dec 2026: re-renders made taps slow).
+// Nothing mutates these; keep it that way.
+const NO_SESSIONS: StudySessionRecord[] = [];
+const NO_DEBRIEFS: DebriefEntry[] = [];
+const NO_REFLECTIONS: StudyReflection[] = [];
+const NO_QUEST_REWARDS: Record<string, string> = {};
+
+type ShownJourney = { uid: string; state: JourneyState | null };
+
+/** What the screens show from the Journey Points state: the totals (points),
+ *  today's counts (the daily quests) and the streak view (Home, Paper Trail,
+ *  Milestones, the planner). Two states with the same key look the same, so the
+ *  server's copy of a state this tab already predicted needs no re-render. A
+ *  screen that starts reading another field of `journey` must add it here. */
+function journeyShownKey(state: JourneyState | null, today: string): string {
+  if (!state) return '';
+  return JSON.stringify([state.jt, state.js, state.days?.[today] ?? null, streakView(state, today)]);
+}
+
+function sameShownJourney(a: ShownJourney | null, b: ShownJourney): boolean {
+  if (!a || a.uid !== b.uid || !a.state || !b.state) return false;
+  const today = irishDay(Date.now());
+  return journeyShownKey(a.state, today) === journeyShownKey(b.state, today);
+}
+
 export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { user, isLoadingAuth, loadedData, loadedDataUid, loadedDataStatus } = useAuth();
 
@@ -144,17 +199,121 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   // notes). Loaded once on user-change and on reloadProgress().
   const [sessionsFromSubcollection, setSessionsFromSubcollection] = useState<StudySessionRecord[]>([]);
 
-  // Derive points from raw doc
+  // ─── Journey Points: the server's ledger state, and this tab's predictions ───
+  const earnsJourneyPoints = Boolean(user?.uid) && user?.uid !== DEMO_STUDENT_UID && !user?.isAdmin && !isSchoolStaff(user?.role);
+  // journeyRef is the latest state (the server's, or this tab's prediction on
+  // top of it) and feeds the next prediction; `journey` is what the screens were
+  // last given. They differ only when the difference cannot be seen.
+  const [journey, setJourney] = useState<ShownJourney | null>(null);
+  const journeyRef = useRef<ShownJourney | null>(null);
+  const journeyShownRef = useRef<ShownJourney | null>(null);
+  const showJourney = useCallback((next: ShownJourney | null) => {
+    journeyRef.current = next;
+    if (next && sameShownJourney(journeyShownRef.current, next)) return;
+    journeyShownRef.current = next;
+    setJourney(next);
+  }, []);
+  const journeyStartSentRef = useRef<string | null>(null);
+  useEffect(() => {
+    showJourney(null);
+    if (!earnsJourneyPoints || !user?.uid) return;
+    const uid = user.uid;
+    return onSnapshot(doc(db, 'progress', uid, 'journey', 'state'), snapshot => {
+      const next = { uid, state: snapshot.exists() ? (snapshot.data() as JourneyState) : null };
+      // Usually the state this tab already predicted: then nothing re-renders.
+      showJourney(next);
+      // The first time: carry over Paper Trail's own streak, which lived only on this device.
+      if (!next.state && journeyStartSentRef.current !== uid) {
+        journeyStartSentRef.current = uid;
+        const now = Date.now();
+        const paperTrail = getPaperTrailStreak(uid, now);
+        if (paperTrail.current > 0) {
+          const today = irishDay(now);
+          void writeJourneyEvent(uid, 'start', '', {
+            paperTrail: paperTrail.current,
+            paperTrailLast: paperTrail.activeToday ? today : addDays(today, -1),
+          });
+        }
+      }
+    }, error => {
+      console.warn('[journey] streak state could not be read', error);
+    });
+  }, [earnsJourneyPoints, user?.uid, showJourney]);
+  // What has paid once (past questions, papers, listenings): read so the screen's prediction matches the server's.
+  const journeyPaidRef = useRef<{ uid: string; buckets: Record<string, Record<string, PaidEntry>> } | null>(null);
+  useEffect(() => {
+    journeyPaidRef.current = null;
+    if (!earnsJourneyPoints || !user?.uid) return;
+    const uid = user.uid;
+    journeyPaidRef.current = { uid, buckets: {} };
+    const stops = ['atlas', 'papers', 'listening'].map(bucket => onSnapshot(doc(db, 'progress', uid, 'journeyPaid', bucket), snapshot => {
+      if (journeyPaidRef.current?.uid !== uid) return;
+      journeyPaidRef.current.buckets[bucket] = (snapshot.data()?.entries as Record<string, PaidEntry> | undefined) ?? {};
+    }, () => { /* predictions fall back to "not paid yet"; the server still decides */ }));
+    return () => stops.forEach(stop => stop());
+  }, [earnsJourneyPoints, user?.uid]);
+  const journeyState = journey && journey.uid === user?.uid ? journey.state : null;
+  const journeyView = useMemo(
+    () => (journeyState ? streakView(journeyState, irishDay(Date.now())) : null),
+    [journeyState],
+  );
+
+  // Derive points from raw doc. The server adds Journey Points after this tab
+  // loaded the doc; journeyEarned/journeySpent say how much of the ledger the
+  // loaded doc already holds, so the rest is added here (and the predictions).
   const pointsData: PointsData = useMemo(() => {
-    const earned = rawProgressDoc.pointsData?.totalEarned ?? 0;
-    const spent = rawProgressDoc.pointsData?.totalSpent ?? 0;
+    const loadedEarned = rawProgressDoc.pointsData?.journeyEarned ?? 0;
+    const loadedSpent = rawProgressDoc.pointsData?.journeySpent ?? 0;
+    const earned = (rawProgressDoc.pointsData?.totalEarned ?? 0) + Math.max(0, (journeyState?.jt ?? loadedEarned) - loadedEarned);
+    const spent = (rawProgressDoc.pointsData?.totalSpent ?? 0) + Math.max(0, (journeyState?.js ?? loadedSpent) - loadedSpent);
     return {
       totalEarned: earned,
       totalSpent: spent,
       balance: earned - spent,
       reload: () => setReloadVersion(v => v + 1),
     };
-  }, [rawProgressDoc.pointsData?.totalEarned, rawProgressDoc.pointsData?.totalSpent]);
+  }, [rawProgressDoc.pointsData?.totalEarned, rawProgressDoc.pointsData?.totalSpent, rawProgressDoc.pointsData?.journeyEarned, rawProgressDoc.pointsData?.journeySpent, journeyState?.jt, journeyState?.js]);
+  const pointsDataRef = useRef(pointsData);
+  pointsDataRef.current = pointsData;
+
+  const runJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData, send: boolean): JourneyOutcome | null => {
+    const uid = user?.uid;
+    if (!uid || !earnsJourneyPoints) return null;
+    const raw = rawProgressDocRef.current;
+    const current = journeyRef.current?.uid === uid ? journeyRef.current.state : null;
+    const event = normaliseJourneyEvent({ kind, ref, data });
+    const bucket = paidBucketFor(kind);
+    const paidBuckets = journeyPaidRef.current?.uid === uid ? journeyPaidRef.current.buckets : null;
+    let outcome: JourneyOutcome | null = null;
+    try {
+      outcome = applyJourneyEvent({
+        nowMs: Date.now(),
+        state: current,
+        paid: (bucket && paidBuckets?.[bucket]) || {},
+        progress: {
+          restDays: raw.subjectProfile?.restDays,
+          timetableStreak: raw.timetableStreak,
+          earned: pointsDataRef.current.totalEarned,
+          spent: pointsDataRef.current.totalSpent,
+        },
+        event,
+      });
+    } catch (error) {
+      logError('journey.predict', error);
+    }
+    if (send) {
+      if (outcome) {
+        // A session start changes nothing on screen, so it re-renders nothing.
+        showJourney({ uid, state: outcome.state });
+        if (bucket && outcome.paid && paidBuckets) paidBuckets[bucket] = { ...(paidBuckets[bucket] ?? {}), ...outcome.paid };
+      }
+      void writeJourneyEvent(uid, kind, ref, data);
+    }
+    return outcome;
+  }, [user?.uid, earnsJourneyPoints, showJourney]);
+  const sendJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, true), [runJourneyEvent]);
+  const previewJourneyEvent = useCallback((kind: JourneyEventKind, ref: string, data: JourneyEventData = {}) => runJourneyEvent(kind, ref, data, false), [runJourneyEvent]);
+
 
   // Derive streak from raw doc
   const streak: StreakData = useMemo(() => {
@@ -165,6 +324,16 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     // all three agree for a student who bought a rest-day pass.
     const restDayPasses = (rawProgressDoc.earnedRest?.restDayPasses as string[] | undefined) ?? [];
     const computed = computeStreak(completions, restDays, new Date(), restDayPasses);
+    // The one streak (4 Dec 2026) comes from the server once a student has a
+    // Journey Points state; before their first event, the planner streak stands.
+    if (journeyView) {
+      const lastKept = [...journeyView.recent].reverse().find(day => day.status === 'kept' || day.status === 'winback');
+      return {
+        currentStreak: journeyView.current,
+        longestStreak: Math.max(journeyView.longest, saved?.longestStreak ?? 0),
+        lastActiveDate: lastKept?.day ?? saved?.lastActiveDate ?? '',
+      };
+    }
     return {
       currentStreak: computed.currentStreak,
       longestStreak: Math.max(computed.currentStreak, saved?.longestStreak ?? 0),
@@ -174,7 +343,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       // read as active today. The GC loader derives it the same way.
       lastActiveDate: lastActiveDateFrom(completions) ?? saved?.lastActiveDate ?? '',
     };
-  }, [rawProgressDoc, timetableCompletions, studentProfile?.restDays]);
+  }, [rawProgressDoc, timetableCompletions, studentProfile?.restDays, journeyView]);
 
   const reloadProgress = useCallback(() => {
     setReloadVersion(v => v + 1);
@@ -359,10 +528,10 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   // (loaded by the effect above). The legacy rawProgressDoc.studySessions
   // array is no longer written to and is ignored here.
   const studySessions = user?.uid === DEMO_STUDENT_UID
-    ? rawProgressDoc.studySessions ?? []
+    ? rawProgressDoc.studySessions ?? NO_SESSIONS
     : sessionsFromSubcollection;
-  const studyDebriefs: DebriefEntry[] = rawProgressDoc.studyDebriefs ?? [];
-  const studyReflections: StudyReflection[] = rawProgressDoc.reflections ?? [];
+  const studyDebriefs: DebriefEntry[] = rawProgressDoc.studyDebriefs ?? NO_DEBRIEFS;
+  const studyReflections: StudyReflection[] = rawProgressDoc.reflections ?? NO_REFLECTIONS;
   const topicMastery: TopicMasteryMap | undefined = rawProgressDoc.topicMastery ?? undefined;
   const topicMasteryV2 = useMemo(
     () => rawProgressDoc.topicMasteryV2?.schemaVersion === 2
@@ -374,9 +543,12 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     () => reconcileMockResults(rawProgressDoc),
     [rawProgressDoc],
   );
-  const questRewards: Record<string, string> = rawProgressDoc.questRewards ?? {};
+  const questRewards: Record<string, string> = rawProgressDoc.questRewards ?? NO_QUEST_REWARDS;
 
-  const value: ProgressContextValue = {
+  // One value object per real change. Built fresh on every render, it made each
+  // provider render (a points prediction, the server's reply) re-render every
+  // screen and the open tool. The setters from useState are stable.
+  const value: ProgressContextValue = useMemo(() => ({
     userProgress,
     setUserProgress,
     studentProfile,
@@ -387,6 +559,10 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     setTimetableCompletions,
     pointsData,
     streak,
+    journey: journeyState,
+    journeyView,
+    sendJourneyEvent,
+    previewJourneyEvent,
     unlockedAvatarSeeds,
     setUnlockedAvatarSeeds,
     unlockedThemes,
@@ -409,7 +585,36 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     rawProgressDoc,
     updateDemoProgress,
     reloadProgress,
-  };
+  }), [
+    userProgress,
+    studentProfile,
+    northStar,
+    timetableCompletions,
+    pointsData,
+    streak,
+    journeyState,
+    journeyView,
+    sendJourneyEvent,
+    previewJourneyEvent,
+    unlockedAvatarSeeds,
+    unlockedThemes,
+    unlockedCardStyles,
+    dismissedGuides,
+    progressLoaded,
+    progressDataUid,
+    progressDataStatus,
+    studySessions,
+    addStudySession,
+    studyDebriefs,
+    studyReflections,
+    topicMastery,
+    topicMasteryV2,
+    unifiedMockResults,
+    questRewards,
+    rawProgressDoc,
+    updateDemoProgress,
+    reloadProgress,
+  ]);
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 };

@@ -21,6 +21,7 @@
  */
 
 import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagramCard } from '../../types/markBank';
+import { loadPictureCuts, withPictureCuts } from './pictureCuts';
 import { CURRICULUM } from '../../curriculum';
 import DECK_SIZES from './cards/sizes.json';
 
@@ -36,6 +37,9 @@ export interface StrandRef {
   label: string;
   title: string;
   topics: TopicRef[];
+  /** Mathematics at Higher and Ordinary: the paper this row gathers ("Paper 1"), its topics holding only the
+   *  questions that paper printed (curriculumMenu.ts). A topic inside it is labelled by the paper. */
+  paper?: 1 | 2;
 }
 
 /**
@@ -112,6 +116,8 @@ const latinCurriculum = CURRICULUM.find(subject => subject.id === 'latin');
 if (!latinCurriculum) throw new Error('Canonical Latin curriculum is missing');
 const arabicCurriculum = CURRICULUM.find(subject => subject.id === 'arabic');
 if (!arabicCurriculum) throw new Error('Canonical Arabic curriculum is missing');
+const hebrewStudiesCurriculum = CURRICULUM.find(subject => subject.id === 'hebrew-studies');
+if (!hebrewStudiesCurriculum) throw new Error('Canonical Hebrew Studies curriculum is missing');
 const ancientGreekCurriculum = CURRICULUM.find(subject => subject.id === 'ancient-greek');
 if (!ancientGreekCurriculum) throw new Error('Canonical Ancient Greek curriculum is missing');
 const modernGreekCurriculum = CURRICULUM.find(subject => subject.id === 'modern-greek');
@@ -1404,6 +1410,24 @@ export const ARABIC_STRANDS: StrandRef[] = arabicCurriculum.strands.map((strand,
   })),
 }));
 
+/**
+ * Hebrew Studies: the syllabus's four sections (SCSEC19), each of two topics
+ * and their prescribed Old Testament and Mishnah texts, exactly as the
+ * canonical curriculum lists them. A section is named by its letter and its
+ * two topics. A part (a) or (b) is filed under the texts of its passage, a
+ * part (c) essay under the topic itself (scripts/markbank/authoring/heb_all.py).
+ */
+export const HEBREW_STUDIES_STRANDS: StrandRef[] = hebrewStudiesCurriculum.strands.map((strand, index) => ({
+  id: strand.id,
+  label: strand.name,
+  title: strand.subtopics.filter(topic => !topic.name.includes(':')).map(topic => topic.name).join(' · '),
+  topics: strand.subtopics.map((topic, topicIndex) => ({
+    id: topic.id,
+    code: `${index + 1}.${topicIndex + 1}`,
+    title: topic.name,
+  })),
+}));
+
 export const JAPANESE_STRANDS: StrandRef[] = japaneseCurriculum.strands.map((strand, index) => ({
   id: strand.id,
   label: `Strand ${index + 1}`,
@@ -1760,6 +1784,7 @@ export const SUBJECTS = [
   { id: 'classical-studies', title: 'Classical Studies', strands: CLASSICAL_STUDIES_STRANDS, spec: 'specification examined from 2023, and the ten-topic syllabus examined to 2022' },
   { id: 'latin', title: 'Latin', strands: LATIN_STRANDS, spec: 'Leaving Certificate Latin syllabus — the legacy written paper' },
   { id: 'arabic', title: 'Arabic', strands: ARABIC_STRANDS, spec: 'Leaving Certificate Arabic syllabus examined to June 2026' },
+  { id: 'hebrew-studies', title: 'Hebrew Studies', strands: HEBREW_STUDIES_STRANDS, spec: 'Leaving Certificate Hebrew Studies syllabus' },
   { id: 'ancient-greek', title: 'Ancient Greek', strands: ANCIENT_GREEK_STRANDS, spec: 'Leaving Certificate Ancient Greek syllabus — the legacy written paper' },
   { id: 'modern-greek', title: 'Modern Greek', strands: MODERN_GREEK_STRANDS, spec: 'Leaving Certificate Modern Greek, a non-curricular EU language' },
   { id: 'hungarian', title: 'Hungarian', strands: HUNGARIAN_STRANDS, spec: 'Leaving Certificate Hungarian, a non-curricular EU language' },
@@ -2153,6 +2178,16 @@ const DECKS: Record<string, Partial<Record<Level, () => Promise<{ CARDS: SecCard
     higher: () => import('./cards/arabic/higher'),
     ordinary: () => import('./cards/arabic/ordinary'),
   },
+  'hebrew-studies': {
+    higher: () => import('./cards/hebrew-studies/higher'),
+    ordinary: () => import('./cards/hebrew-studies/ordinary'),
+  },
+  // Physics and Chemistry (LC023): its own deck, never the Physics or Chemistry
+  // cards (PLAN-2026-11-18, section 4).
+  'physics-and-chemistry': {
+    higher: () => import('./cards/physics-and-chemistry/higher'),
+    ordinary: () => import('./cards/physics-and-chemistry/ordinary'),
+  },
   'physical-education': {
     higher: () => import('./cards/physical-education/higher'),
     ordinary: () => import('./cards/physical-education/ordinary'),
@@ -2244,7 +2279,14 @@ export const builtDecks = (): { subjectId: string; level: Level; label: string }
     .filter(l => deckSize(s.id, l) > 0)
     .map(l => ({ subjectId: s.id, level: l, label: `${s.title} ${LEVEL_LABEL[l]}` })));
 
+/** The deck with each card's measured picture cut applied (pictureCuts.ts): what the app shows. */
 export async function loadCards(subjectId: string, level: Level): Promise<SecCard[]> {
+  const [cards, cuts] = await Promise.all([loadAuthoredCards(subjectId, level), loadPictureCuts(subjectId)]);
+  return withPictureCuts(cards, cuts);
+}
+
+/** The deck as its subject authored it, before picture cuts. The picture tools measure from this. */
+export async function loadAuthoredCards(subjectId: string, level: Level): Promise<SecCard[]> {
   const load = DECKS[subjectId]?.[level];
   if (!load) return [];
   const mod = await load();

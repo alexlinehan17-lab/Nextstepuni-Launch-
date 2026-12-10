@@ -152,6 +152,12 @@ LETTER = re.compile(r'[a-hj-m]')
 # read identically either way in all eleven.
 LETTER_RUNS = {('engineering', y, 'hl'): re.compile(r'[a-hj-r]')
                for y in range(2010, 2021)}
+# Physics and Chemistry sets Question 1 (Physics) and Question 7 (Chemistry) as
+# short items "(a)" to "(o)" (2010-2015) or "(r)" (2016-2026), "answer eleven"
+# of them, in every sitting at both levels. Read with the default class the
+# census stopped at "(m)" and filed "(n)" onward under it.
+LETTER_RUNS.update({('physics-and-chemistry', y, lv): re.compile(r'[a-hj-r]')
+                    for y in range(2010, 2027) for lv in ('hl', 'ol')})
 # The marker patterns below stop at (l) or (m) for the same reason; a sitting in
 # LETTER_RUNS reads them to (r) as well (see _wide_marker).
 _WIDE_LETTERS = 'a-hj-r'
@@ -177,6 +183,17 @@ CROSSREF = re.compile(
 # where "(b)" belongs inside Question 15, which filed Q15(b) under a fake Q16
 # and merged the real Q16 into it.
 MISPRINTS = {
+    # 2011 OL Hebrew Studies repeats a part letter twice (read on the page,
+    # 8 Dec 2026). Section B Q1 prints (a), (b), (b): the second (b) is the
+    # 50-mark essay. Section C Q2 prints (a), (a), (b): the second (a) is the
+    # 25-mark comment on a quoted line and the (b) the 50-mark essay. Every
+    # other sitting prints (a) 25, (b) 25, (c) 50, and so does every other
+    # question of this one. Read by heb_paper.py, which matches line starts.
+    ('hebrew-studies', 2011, 'ol'): [
+        ('(b) Write a short essay discussing the stance taken', lambda t: '(c)' + t[3:]),
+        ('(a) In your opinion, why does the author', lambda t: '(b)' + t[3:]),
+        ('(b) Write a short essay outlining the most important religious symbols', lambda t: '(c)' + t[3:]),
+    ],
     ('biology', 2023, 'hl'): [
         ('16. (i) Draw a large diagram', lambda t: '(b) ' + t[4:]),
     ],
@@ -1077,6 +1094,13 @@ def _i_is_letter(blocks, index, letters=None):
     to technology? (i) Steve Jobs (ii) John Logie Baird (iii) John P. Holland."
     and the old test, meeting the (ii), filed Q1(i)-(r) under (h).
     """
+    # The same test inside the block the "(i)" opens: Physics and Chemistry
+    # 2026 Higher Q7(i) reads "(i) Identify from the following list (i) a basic
+    # oxide and" / "(ii) a covalent hydride." -- the second "(i)" is the first
+    # roman, so the first was the letter, and (j) to (r) follow. Wide-run
+    # sittings only (LETTER_RUNS), like the rule below.
+    if letters is not None and index < len(blocks) and re.search(r'\S\s*\(i\)\s', blocks[index].strip()[3:]):
+        return True
     for text in blocks[index + 1:index + 10]:
         t = text.strip()
         if letters is not None and re.match(r'^\(i\)', t):

@@ -7,7 +7,7 @@
  * the existing island renderer draws.
  */
 import { getSchoolName } from "../../../schoolData";
-import { knownLandmarks } from "../../../functions/src/paperIslandModel";
+import { knownLandmarks, paperTileKind } from "../../../functions/src/paperIslandModel";
 import {
   isPeerYearGroup,
   MAX_PUBLIC_TILES,
@@ -15,7 +15,7 @@ import {
   type YearIslandTile,
 } from "../../../functions/src/islandProjection";
 import { isPaperVisitorId } from "../../../functions/src/paperVisitors";
-import { tileById, type TileKind } from "../paper/catalogue";
+import { isAnimalKind, tileBase, tileById, type TileKind } from "../paper/catalogue";
 import { piece, type StudioPiece } from "../paper/studioModel";
 import type { IslandState } from "../paper/model";
 
@@ -49,7 +49,7 @@ export function parseYearIsland(uid: string, data: Record<string, unknown> | und
     const edge = tile.edge as { variant?: unknown; seed?: unknown } | undefined;
     if (edge && typeof edge.variant === "string" && EDGE_VARIANTS.has(edge.variant) && Number.isSafeInteger(edge.seed))
       next.edge = { variant: edge.variant as NonNullable<YearIslandTile["edge"]>["variant"], seed: edge.seed as number };
-    if (tile.appearance === "capybara" && next.kind === "water") next.appearance = "capybara";
+    if (isAnimalKind(tile.appearance) && tileBase(tile.appearance) === next.kind) next.appearance = tile.appearance;
     if (isPaperVisitorId(tile.wonderId)) next.wonderId = tile.wonderId;
     tiles.push(next);
   }
@@ -93,7 +93,7 @@ export function cohortLabel(school: string | undefined, yearGroup: string | unde
 export function islandPieces(tiles: YearIslandTile[]): StudioPiece[] {
   const ground = tiles.map(t => ({ q: t.q, r: t.r }));
   return [
-    ...tiles.map(t => piece(t.q, t.r, t.kind === "water" && t.appearance === "capybara" ? "capybara" : t.kind, t.edge, t.wonderId)),
+    ...tiles.map(t => piece(t.q, t.r, paperTileKind(t), t.edge, t.wonderId)),
     ...knownLandmarks(ground).map(t => piece(t.q, t.r, t.kind)),
   ];
 }

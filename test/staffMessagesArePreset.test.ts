@@ -28,8 +28,10 @@ import {
 import {
   BROADCAST_IDS,
   ENCOURAGEMENT_IDS,
+  RECOMMENDABLE_TOOL_IDS,
   RECOMMENDATION_NOTE_IDS,
   checkStaffMessage,
+  isRecommendableToolId,
 } from '@/functions/src/staffMessagePolicy';
 
 const root = resolve(__dirname, '..');
@@ -122,6 +124,21 @@ describe('the control is enforced on the server, not the renderer', () => {
       expect(read(file), `${file} still has a free-text field aimed at students`)
         .not.toMatch(/<textarea/);
     }
+  });
+
+  it('the Academic Journey Simulator is no longer recommended (29 Nov 2026), and one already sent still reads; War Room stays (4 Dec 2026)', () => {
+    // The server refuses the simulator and the counsellor's list no longer offers it. War Room is as before
+    // (Alex, 4 Dec 2026: "let's keep war room for now"); the rest are as before.
+    expect(isRecommendableToolId('war-room')).toBe(true);
+    expect(isRecommendableToolId('journey')).toBe(false);
+    expect([...RECOMMENDABLE_TOOL_IDS]).toEqual(['cao-simulator', 'flashcards', 'planner', 'war-room', 'comeback', 'future-finder', 'learning-dna', 'first-gen-intel']);
+    const list = read('components/gc/GCStudentDetail.tsx');
+    expect(list).not.toMatch(/id: 'journey'/);
+    for (const id of RECOMMENDABLE_TOOL_IDS) expect(list).toContain(`id: '${id}'`);
+    // A recommendation already in a student's Updates is drawn from its type and preset note, never its tool.
+    const bell = read('components/NotificationBell.tsx');
+    expect(bell).toContain("'gc-recommendation': 'A tool your school suggests'");
+    expect(staffMessageText(STAFF_RECOMMENDATION_NOTES[0].id)).toBe(STAFF_RECOMMENDATION_NOTES[0].text);
   });
 
   it('renders the title from a fixed table for staff-originated types', () => {

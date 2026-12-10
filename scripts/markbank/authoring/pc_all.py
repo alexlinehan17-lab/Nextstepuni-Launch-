@@ -1,0 +1,709 @@
+#!/usr/bin/env python3
+"""Physics and Chemistry (LC023): card one sitting, or check it.
+
+    python3 scripts/markbank/authoring/pc_all.py 2026 hl            # check: report, write nothing
+    python3 scripts/markbank/authoring/pc_all.py 2026 hl --units    # every unit with its numbered answer lines
+    python3 scripts/markbank/authoring/pc_all.py 2026 hl --write    # replace this sitting's cards
+
+Cards are drafted by pc_cards (the scheme's own cells price the rows) and the
+sitting's ledger, pc_<year>_<level>.py, settles every unit the cells do not:
+its LEDGER maps a printed address ("Q2(c)(i)") to the rows the scheme prints
+there, each a SLICE of one of that unit's answer lines (named by its number in
+--units, or by words only that line holds), with the marks the scheme's cell
+gives it. Nothing in a ledger is a question or an answer: the words are always
+the scheme's or the paper's own.
+
+Refuses (exit 1, writes nothing) when any census leaf of the sitting has no
+card, any unit with answers has no rows, a card's question cannot be found in
+the paper, or a letter's cards do not add up to the total the paper prints.
+"""
+import argparse
+import importlib
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import pc_cards as PCC  # noqa: E402
+import pc_topics as PT  # noqa: E402
+import paper_census as CEN  # noqa: E402
+
+ROOT = PCC.PS.ROOT
+SUBJECT = 'physics-and-chemistry'
+AUTHORED = os.path.join(ROOT, 'scripts', 'markbank', 'authored', f'{SUBJECT}.json')
+POINTS_AT = re.compile(r'\b(?:shown|diagram|figure|graph|table|below|above|right|left|circuit|following|labelled [A-Z]\b|'
+                       r'list|equation:|structure[s]? [A-Z]\b|compounds? [A-Z]\b|[A-Z] and [A-Z]\b)', re.I)
+RUBRIC = re.compile(r'^(?:Answer|Any)\b')
+# Mirrors isContentFreeRow in types/markBank.ts: a line that names how marks are
+# earned but no answer ("any correct example").
+CONTENT_FREE = re.compile(r'^(named piece of apparatus( used)?|control named( and setup described)?|safety precaution '
+                          r'described|correct (sketch|matching result)|correct position(?! of )|suitable (time|temperature|'
+                          r'volume)|left for a (suitable )?time|any correct|the description earns|description how|'
+                          r'matching result)')
+
+
+def ledger_for(year, level, deferred=False):
+    name = f'pc_{year}_{level}{"_deferred" if deferred else ""}'
+    try:
+        return importlib.import_module(name)
+    except ModuleNotFoundError:
+        return None
+
+
+def census_leaves(year, level, deferred=False):
+    # A deferred sitting is its own paper: never checked against June's census.
+    files = [PCC.PS.paper_path(year, level, deferred)] if deferred else None
+    parts, texts, _ = CEN.census_merged(SUBJECT, year, level, files=files)
+    return CEN.leaves_of(parts), texts
+
+
+def _line(u, sel):
+    """The unit's answer line named by number or by words only it holds."""
+    lines = [a for a in u.answers if not a.note]
+    if isinstance(sel, int):
+        return lines[sel].text
+    hits = [a.text for a in lines if sel in a.text]
+    if len(hits) != 1:
+        raise ValueError(f'{u.label}: "{sel}" is in {len(hits)} answer lines')
+    return hits[0]
+
+
+def _piece(text, opts):
+    if 'piece' in opts:
+        parts = [p.strip() for p in re.split(r'\s*' + re.escape(opts.get('sep', '//')) + r'\s*', text)]
+        return parts[opts['piece'] - 1]
+    return text
+
+
+def ledger_rows(u, spec):
+    """Rows for a unit from its ledger entry (see the module docstring)."""
+    rows = []
+    for item in spec['rows']:
+        kind = item[0]
+        opts = item[-1] if isinstance(item[-1], dict) else {}
+        if kind in ('pt', 'crit'):
+            sel, marks = item[1], item[2]
+            if isinstance(sel, (list, tuple)):
+                text = ' '.join(_line(u, x) for x in sel)
+            else:
+                text = _line(u, sel)
+            r = {'kind': 'point' if kind == 'pt' else 'criterion', 'text': _piece(text, opts), 'marks': marks}
+            if 'route' in opts:
+                r['route'] = opts['route']
+            if 'note' in opts:
+                r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
+                              [a for a in u.answers if a.note][opts['note']].text]
+            rows.append(r)
+        elif kind == 'any':
+            sels, claim, steps = item[1], item[2], item[3]
+            lines = [' '.join(_line(u, y) for y in x) if isinstance(x, (list, tuple)) else _line(u, x) for x in sels]
+            if opts.get('sep'):
+                opt_list = []
+                for t in lines:
+                    opt_list += [o.strip(' /') for o in re.split(r'\s*' + re.escape(opts['sep']) + r'\s*', PCC.strip_any(t))
+                                 if o.strip(' /')]
+            else:
+                opt_list = PCC.options_of(lines)
+            r = {'kind': 'anyN', 'options': opt_list, 'claim': claim, 'steps': steps, 'lines': lines}
+            if 'route' in opts:
+                r['route'] = opts['route']
+            rows.append(r)
+        elif kind == 'rp':
+            # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
+            r = {'kind': 'point', 'text': _piece(u.reprint[item[1]][1], opts), 'marks': item[2]}
+            if 'note' in opts:
+                r['notes'] = [opts['note']]
+            rows.append(r)
+        elif kind == 'rpwords':
+            # Words the scheme fills into its reprint of a "copy and complete" statement: a menu, the
+            # first correct word earning STEPS[0] (named as (reprint line, word number from 1)).
+            words = []
+            for li, wi in item[1]:
+                w = u.reprint[li][1].split()[wi - 1].strip('“”".,;:')
+                words.append(w)
+            rows.append({'kind': 'anyN', 'options': words, 'claim': item[2], 'steps': item[3], 'lines': words})
+        elif kind == 'ask':
+            # The scheme answers with a DRAWING and prints no words: the row restates the ask and the
+            # answer is the scheme's print, shown as a solution figure (spec 'solution').
+            r = {'kind': 'ask', 'marks': item[1]}
+            if 'note' in opts:
+                r['notes'] = [opts['note']]
+            rows.append(r)
+        elif kind == 'unprinted':
+            rows.append({'kind': 'unprinted', 'marks': item[1], 'note': item[2]})
+        else:
+            raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
+    return rows
+
+
+class Sitting:
+    def __init__(self, year, level, deferred=False):
+        self.year, self.level, self.deferred = year, level, deferred
+        self.mod = ledger_for(year, level, deferred)
+        self.ledger = getattr(self.mod, 'LEDGER', {}) if self.mod else {}
+        self.draft = PCC.Draft(year, level, deferred)
+        d = self.draft
+        for parent, j in list(d.joint.items()):
+            labels = [x.label for x in d.units if x.key in j['units'] or x.key == parent]
+            if any(l in self.ledger and set(self.ledger[l]) - {'drop', 'topic', 'note', 'picture'} for l in labels):
+                del d.joint[parent]
+                for k in [k for k, v in d.in_joint.items() if v == parent] + j['units']:
+                    d.in_joint.pop(k, None)
+                    if not any(x.key == k and x.label in self.ledger for x in d.units):
+                        d.problems[k] = 'a jointly priced part: its ledger must settle every part'
+        for u in d.units:
+            if u.label in self.ledger and not (u.key in d.joint and not set(self.ledger[u.label]) - {'drop', 'topic', 'note', 'picture'}):
+                spec = self.ledger[u.label]
+                d.problems.pop(u.key, None)
+                if spec.get('skip'):
+                    # Not an ask: a fragment of a reprint or figure the reader filed as an answer line.
+                    d.rows.pop(u.key, None)
+                    d.in_joint[u.key] = None
+                    continue
+                if 'rows' in spec:
+                    d.rows[u.key] = ledger_rows(u, spec)
+        self.problems = []
+        self.cards = []
+        self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
+        self.figures = {}     # figure key -> catalogue entry
+        self.where = {}       # reprint text -> the paper token it was lifted from
+        self.merged_words = {}  # letter key -> roman units whose rows (and words) its card carries
+        self.leaves, self.leaf_texts = census_leaves(year, level, deferred)
+        self._merge_into_leaves()
+        self._merge_inline_romans()
+        self._cards()
+
+    def _merge_inline_romans(self):
+        """Parts asked INSIDE their letter's sentence ("Write the chemical formulae for: (i) copper(I) oxide
+        and (ii) iron(III) oxide.") have no words of their own: a card for one of them would show its sibling's
+        question too (CARD-STANDARD 11). They are one card at the letter, each part's answer a row with its
+        marks; a card citing the letter covers its parts in the ledger."""
+        d = self.draft
+        for L in d.units:
+            q, a, r, s = L.key
+            if a is None or r is not None or not re.search(r'\(i\)', ' '.join(t for _, t in L.reprint)):
+                continue
+            kids = [u for u in d.units if u.key[:2] == (q, a) and u.key[2] is not None]
+            if not kids or any(u.reprint or u.label in self.ledger or u.key not in d.rows for u in kids):
+                continue
+            if L.label in self.ledger or d.joint.get(L.key):
+                continue
+            d.rows[L.key] = d.rows.get(L.key, []) + [row for u in kids for row in d.rows.pop(u.key)]
+            d.problems.pop(L.key, None)
+            for u in kids:
+                d.in_joint[u.key] = L.key
+
+    def _merge_into_leaves(self):
+        """One card per printed ask as the census counts it. Where the scheme
+        prices romans the paper prints INLINE in its letter ("How many (i)
+        protons and (ii) electrons ...?", which the census holds as Q7(a)), the
+        romans' rows are that letter's card's rows, in order."""
+        d = self.draft
+        leaf3 = {tuple(k[-3:]) for k in self.leaves}
+        anc = {(q, a, None) for q, a, r in leaf3 if r} | {(q, None, None) for q, a, r in leaf3}
+        for u in d.units:
+            q, a, r, s = u.key
+            if r is None or (q, a, r) in leaf3 or (q, a, r) in anc or u.label in self.ledger:
+                continue
+            if (q, a, None) in leaf3 and u.key in d.rows:
+                parent = next((x for x in d.units if x.key == (q, a, None, None)), None)
+                if parent is None:
+                    continue
+                d.rows[parent.key] = d.rows.get(parent.key, []) + d.rows.pop(u.key)
+                d.problems.pop(parent.key, None)
+                d.in_joint[u.key] = parent.key
+                if u.reprint:
+                    # Its own printed words go on the letter's card, under its marker.
+                    self.merged_words.setdefault(parent.key, []).append(u)
+
+    def lift(self, text, after):
+        hit = self.draft.paper.lift(text, after=after)
+        if not hit or hit[1] < 0.85:
+            return None, after
+        self.where[text] = hit[2]
+        return hit[0], hit[3]
+
+    def _cards(self):
+        d = self.draft
+        by_key = {u.key: u for u in d.units}
+        after = 0
+        lifted = {}
+        for u in d.units:
+            text = ' '.join(t for _, t in u.reprint)
+            if text and not RUBRIC.match(text):
+                got, pos = self.lift(text, after)
+                if got:
+                    lifted[u.key] = got
+                    after = pos
+                else:
+                    lifted[u.key] = None
+            lead = d.lead.get(u.key)
+            if lead:
+                got, _ = self.lift(' '.join(lead), max(0, after - 400))
+                lifted[('lead',) + u.key] = got
+        for u in d.units:
+            rows = d.rows.get(u.key)
+            if u.key in d.problems:
+                self.problems.append(f'{u.label}: {d.problems[u.key]}')
+                continue
+            if u.key in d.in_joint:
+                continue
+            if rows is None:
+                if u.key in d.joint:
+                    rows = []
+                elif any(not a.note for a in u.answers):
+                    self.problems.append(f'{u.label}: answer lines but no rows')
+                    continue
+                else:
+                    continue
+            spec = self.ledger.get(u.label, {})
+            q, a, r, s = u.key
+            # The ask's own words, and every lead-in above it: the letter's, the roman's.
+            ask = lifted.get(u.key)
+            if spec.get('question'):
+                got = self.draft.paper.lift(spec['question'])
+                if not got or got[1] < 0.95:
+                    self.problems.append(f'{u.label}: the ledger\'s question is not the paper\'s words')
+                    continue
+                ask = got[0]
+            if u.reprint and not ask:
+                self.problems.append(f'{u.label}: its reprint is not found in the paper')
+                continue
+            stems = []
+            for k in [(q, None, None, None), (q, a, None, None), (q, a, r, None)]:
+                if k == u.key or k not in by_key:
+                    continue
+                if lifted.get(('lead',) + k):
+                    stems.append(lifted[('lead',) + k])
+                if lifted.get(k):
+                    stems.append(lifted[k])
+            if lifted.get(('lead',) + u.key):
+                stems.append(lifted[('lead',) + u.key])
+            for words in spec.get('lead', []):
+                # A lead-in the reader filed among the answers above: lifted from the paper.
+                got = self.draft.paper.lift(words)
+                if not got or got[1] < 0.95:
+                    self.problems.append(f'{u.label}: the ledger\'s lead-in is not the paper\'s words')
+                    break
+                stems.append(got[0])
+            if not ask and not d.joint.get(u.key):
+                # A part printed inline in its lead-in ("(i) protons and (ii) electrons"): the lead-in is the ask.
+                if stems:
+                    ask = stems.pop()
+                else:
+                    self.problems.append(f'{u.label}: no words to ask')
+                    continue
+            # A part that completes its lead-in's sentence ("Define" / "(i) velocity,"; "Explain why graphite is" /
+            # "(i) a good electrical conductor,") is asked in the lead-in's words and its own, as printed.
+            if ask and stems and not d.joint.get(u.key) and (re.match(r'^[a-z]', ask) or len(ask) < 25):
+                last = stems[-1]
+                tail = re.split(r'(?<=[.?!:])\s+', last)
+                if tail and not re.search(r'[.?!]$', tail[-1].strip()):
+                    ask = tail[-1].strip() + ' ' + ask
+                    rest = ' '.join(tail[:-1]).strip()
+                    if rest:
+                        stems[-1] = rest
+                    else:
+                        stems.pop()
+            elif ask and stems and re.match(r'^[A-Z]', ask):
+                # ... and a dangling lead-in phrase ("Define") belongs to those parts only, never to a full question.
+                tail = re.split(r'(?<=[.?!:])\s+', stems[-1])
+                if tail and len(tail[-1].split()) <= 6 and not re.search(r'[.?!:]$', tail[-1].strip()):
+                    rest = ' '.join(tail[:-1]).strip()
+                    if rest:
+                        stems[-1] = rest
+                    else:
+                        stems.pop()
+            for kid in self.merged_words.get(u.key, []):
+                words = lifted.get(kid.key)
+                if words and PCC.PP.fold(words).strip() not in PCC.PP.fold(ask):
+                    ask = f'{ask}\n({kid.key[2]}) {words}'
+            joint = d.joint.get(u.key)
+            if joint:
+                # The parts one cell priced: each asked in its own printed words, under its marker.
+                asks = []
+                for k in joint['units']:
+                    words = lifted.get(k)
+                    if not words:
+                        self.problems.append(f'{u.label}: part {k} of a jointly priced letter has no words')
+                        break
+                    asks.append(f'({k[2]}) {words}' if k[2] else words)
+                else:
+                    if ask and ask not in stems:
+                        stems.append(ask)
+                    ask = '\n'.join(asks)
+                    for k in joint['units']:
+                        if k != u.key and lifted.get(('lead',) + k):
+                            ask = ask.replace(f'({k[2]}) ', f'{lifted[("lead",) + k]}\n({k[2]}) ', 1)
+                if any(p.startswith(f'{u.label}: part') for p in self.problems):
+                    continue
+                drop = set(spec.get('drop', []))
+                card_rows = [{'id': f'r{i}', 'kind': 'point', 'verbatim': r['text'], 'marks': None,
+                              **({'contextNote': '; '.join(r['notes'])} if r.get('notes') else {})}
+                             for i, r in enumerate([x for x in joint['rows'] if x['text'] not in drop], 1)]
+                card_rows[0]['contextNote'] = (
+                    f'The scheme prices these parts together with one cell, {joint["cell"]}, and prints no mark '
+                    f'beside each part or line: the card is scored on its total, {joint["total"]}.'
+                    + (' ' + card_rows[0]['contextNote'] if card_rows[0].get('contextNote') else ''))
+                total = joint['total']
+            else:
+                card_rows, total = self._rows(u, rows)
+                if card_rows is None:
+                    continue
+            for x in card_rows:
+                if x.get('verbatim') == '__ASK__':
+                    x['verbatim'] = ask
+            answer_words = ' '.join(x.get('verbatim', '') for x in card_rows)
+            topic = spec.get('topic') or PT.topic_for(q, ask, ' '.join(stems), answer_words, self.year, self.level)
+            cid = PCC.card_id(self.year, self.level, u.key, self.deferred)
+            card = {
+                'id': cid, 'subjectId': SUBJECT, 'topicId': topic, 'conceptId': cid[len('pc-'):],
+                'section': 'I' if q <= 6 else 'II',
+                'questionRef': PCC.ref_of(self.year, self.level, u.key, self.deferred),
+                **({'stem': ' '.join(stems)} if stems else {}),
+                'questionText': ask,
+                'tariffModel': {'kind': 'questionTotal' if joint else 'fixed'}, 'totalMarks': total, 'rows': card_rows,
+                'year': self.year, 'level': PCC.LEVEL_WORD[self.level],
+            }
+            if spec.get('note'):
+                card['notes'] = spec['note']
+            for which in ('solution', 'qfigure'):
+                if spec.get(which):
+                    self._figure(card, spec, which)
+            page = self._page_of(u)
+            if page is None and joint:
+                # A jointly priced letter with no words of its own: the page its first part is printed on.
+                first = next((x for x in d.units if x.key == joint['units'][0]), None)
+                page = self._page_of(first) if first else None
+            if page and spec.get('picture') is not False and (POINTS_AT.search(ask + ' ' + ' '.join(stems))
+                                                             or spec.get('picture')):
+                card['sourceMaterial'] = {
+                    'kind': 'source-illustration', 'label': 'OFFICIAL QUESTION PAGE', 'title': 'Official question page',
+                    'pages': [page],
+                    'attribution': f'SEC Physics and Chemistry {self.year} {PCC.LEVEL_WORD[self.level].title()} Level '
+                                   'examination paper — © State Examinations Commission.',
+                    'presentationNote': 'Open the exact examination page to use its published chart, table, '
+                                        'photograph or diagram.'}
+            card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
+            self.cards.append(card)
+        # Each ask's topic, read with the rest of its printed letter as context.
+        letters = {}
+        for c in self.cards:
+            q, a = c['_ctx'][:2]
+            letters.setdefault((q, a), []).append(' '.join(c['_ctx'][2:5]))
+        for c in self.cards:
+            q, a, ask, stem, answer, fixed = c.pop('_ctx')
+            if not fixed:
+                ctx = ' '.join(letters[(q, a)]) if a else ''
+                c['topicId'] = PT.topic_for(q, ask, stem, answer, self.year, self.level, context=ctx)
+
+    def _figure(self, card, spec, which):
+        """Crop a region of the scheme (a solution) or the paper (the question's own figure) to a PNG,
+        catalogued with the alt text the ledger wrote after the crop was opened and looked at."""
+        import hashlib
+        import fitz
+        f = spec[which]
+        solution = which == 'solution'
+        path = PCC.PS.scheme_path(self.year, self.level, self.deferred) if solution else \
+            PCC.PS.paper_path(self.year, self.level, self.deferred)
+        doc = fitz.open(path)
+        key = f'physics-and-chemistry-{card["id"][3:]}-{"scheme" if solution else "paper"}'
+        rel = f'/exam-figures/physics-and-chemistry/markbank/{key}.png'
+        out = os.path.join(ROOT, 'public', rel.lstrip('/'))
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        doc[f['page'] - 1].get_pixmap(dpi=144, clip=fitz.Rect(*f['rect'])).save(out)
+        md5 = hashlib.md5(open(out, 'rb').read()).hexdigest()
+        level = PCC.LEVEL_WORD[self.level].title()
+        self.figures[key] = {
+            'src': rel, 'md5': md5, 'alt': f['alt'], 'lettersVisible': [l[0] for l in f.get('labels', [])],
+            'labelMeanings': [], 'questionRef': card['questionRef'], 'year': self.year,
+            'level': PCC.LEVEL_WORD[self.level],
+            'attribution': f'SEC Leaving Certificate Physics and Chemistry {self.year} {level} Level '
+                           f'{"marking scheme" if solution else "examination paper"} — © State Examinations Commission',
+            'sourceDocument': os.path.basename(os.path.realpath(path)), 'sourcePage': f['page'],
+            'sourceRect': [round(v) for v in f['rect']], **({'solution': True} if solution else {})}
+        if solution:
+            card['figureKey'] = key
+        else:
+            card['questionFigureKey'] = key
+            if f.get('labels'):
+                card['labelKey'] = [{'letter': a, 'meaning': b, 'askedInThisQuestion': c} for a, b, c in f['labels']]
+
+    def _page_of(self, u):
+        """The paper page the card's own words were lifted from (in paper order, so a part worded like an
+        earlier one, "Identify A and B.", is found on its own page)."""
+        text = ' '.join(t for _, t in u.reprint)
+        if text in self.where:
+            return self.draft.paper.page_of(self.where[text])
+        hit = self.draft.paper.lift(text) if text else None
+        return self.draft.paper.page_of(hit[2]) if hit and hit[1] >= 0.85 else None
+
+    def _rows(self, u, rows):
+        out = []
+        total = 0
+        routes = {}
+        for i, r in enumerate(rows, 1):
+            note = '; '.join(r.get('notes') or []) or None
+            if r['kind'] == 'anyN':
+                steps = r['steps']
+                opts = [o for o in r['options'] if o]
+                if len(opts) < r['claim']:
+                    self.problems.append(f'{u.label}: menu with {len(opts)} options for {r["claim"]} marks')
+                    return None, 0
+                group = {'claimMax': r['claim'], 'perOption': max(steps), 'options': opts}
+                if len(set(steps)) > 1:
+                    group['perOptionSteps'] = steps
+                row = {'id': f'r{i}', 'kind': 'anyN', 'verbatim': ' / '.join(opts), 'marks': None, 'group': group}
+                worth = sum(steps)
+            elif r['kind'] == 'ask':
+                row = {'id': f'r{i}', 'kind': 'criterion', 'verbatim': '__ASK__', 'marks': r['marks'], 'ask': True}
+                worth = r['marks']
+            elif r['kind'] == 'unprinted':
+                row = {'id': f'r{i}', 'kind': 'criterion', 'verbatim': 'The scheme prints no answer for this part.',
+                       'marks': r['marks'], 'contextNote': r['note'], 'unprinted': True}
+                worth = r['marks']
+            else:
+                text = r['text'].strip()
+                if not text:
+                    self.problems.append(f'{u.label}: an empty row')
+                    return None, 0
+                row = {'id': f'r{i}', 'kind': r['kind'], 'verbatim': text, 'marks': r['marks']}
+                worth = r['marks']
+                if CONTENT_FREE.match(text.lower()):
+                    eg = re.search(r'\be\.?g\.?,?\s+(.+)$', text)
+                    if eg and not CONTENT_FREE.match(eg.group(1).lower()):
+                        # "any correct use e.g. magnification": the example is the answer the scheme prints.
+                        row['verbatim'] = eg.group(1).strip()
+                        note = (note + ' ' if note else '') + f'The scheme\'s line reads "{text}".'
+                    elif i == len(rows):
+                        row = {'id': f'r{i}', 'kind': 'criterion', 'verbatim': 'The scheme prints no answer for this part.',
+                               'marks': r['marks'], 'unprinted': True}
+                        note = (note + ' ' if note else '') + f'The scheme prints only "{text}" for this part.'
+                    else:
+                        self.problems.append(f'{u.label}: "{text}" names no answer and is not the last row')
+                        return None, 0
+            if note:
+                row['contextNote'] = note
+            if r.get('route'):
+                row['route'] = r['route']
+                routes[r['route']] = routes.get(r['route'], 0) + worth
+            else:
+                total += worth
+            out.append(row)
+        if routes:
+            vals = set(routes.values())
+            if len(vals) != 1:
+                self.problems.append(f'{u.label}: routes pay {routes}')
+                return None, 0
+            total += vals.pop()
+        return out, total
+
+    def check_census(self):
+        leaves, texts = self.leaves, self.leaf_texts
+        keys = set()
+        for c in self.cards:
+            m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)((?:\([^)]+\))*)', c['questionRef'])
+            toks = re.findall(r'\(([^)]+)\)', m.group(2))
+            keys.add((int(m.group(1)),) + tuple(toks))
+        missing = []
+        for leaf in leaves:
+            q, letter, roman = leaf[-3], leaf[-2], leaf[-1]
+            want = tuple(x for x in (letter, roman) if x)
+            if not any(k[0] == q and (k[1:1 + len(want)] == want or want[:len(k) - 1] == k[1:]) for k in keys):
+                missing.append('Q' + str(q) + ''.join(f'({x})' for x in want))
+        # Printed letter totals: "(27)" at the end of a letter's last part.
+        totals = {}
+        for leaf in leaves:
+            t = ' '.join(texts.get(leaf, []) if isinstance(texts.get(leaf), list) else [texts.get(leaf) or ''])
+            m = re.search(r'\((\d{1,3})\)\s*$', t)
+            if m:
+                # The older papers print a subtotal after each group of asks in a letter ((6), (12), (6)): add them.
+                totals[(leaf[-3], leaf[-2])] = totals.get((leaf[-3], leaf[-2]), 0) + int(m.group(1))
+        sums = {}
+        for c in self.cards:
+            m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)(?:\(([a-r])\))?', c['questionRef'])
+            sums[(int(m.group(1)), m.group(2))] = sums.get((int(m.group(1)), m.group(2)), 0) + c['totalMarks']
+        bad_totals = [f'Q{q}({a}): cards {sums.get((q, a))} vs printed {v}' for (q, a), v in totals.items()
+                      if sums.get((q, a)) != v]
+        return leaves, missing, bad_totals
+
+    def write(self):
+        cards = json.load(open(AUTHORED, encoding='utf-8')) if os.path.exists(AUTHORED) else []
+        prefix = f'pc-{self.year}-{self.level}{"-deferred" if self.deferred else ""}-'
+        keep = [c for c in cards if not (c['id'].startswith(prefix) and
+                                         (self.deferred or not c['id'][len(prefix):].startswith('deferred-')))]
+        keep += self.cards
+        keep.sort(key=lambda c: (-c['year'], c['level'], c['id']))
+        man_path = os.path.join(ROOT, 'components', 'MarkBank', f'figures-{SUBJECT}.json')
+        man = json.load(open(man_path, encoding='utf-8')) if os.path.exists(man_path) else {}
+        stem = f'physics-and-chemistry-{self.year}-{self.level}{"-deferred" if self.deferred else ""}-'
+        man = {k: v for k, v in man.items() if not (k.startswith(stem) and
+                                                    (self.deferred or not k[len(stem):].startswith('deferred-')))}
+        man.update(self.figures)
+        with open(man_path, 'w', encoding='utf-8') as fh:
+            json.dump(dict(sorted(man.items())), fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+        with open(AUTHORED, 'w', encoding='utf-8') as fh:
+            json.dump(keep, fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('year', type=int)
+    ap.add_argument('level')
+    ap.add_argument('--deferred', action='store_true')
+    ap.add_argument('--units', action='store_true')
+    ap.add_argument('--write', action='store_true')
+    ap.add_argument('--force', action='store_true', help='write despite problems (local trial builds only)')
+    args = ap.parse_args()
+    s = Sitting(args.year, args.level, args.deferred)
+    if args.units:
+        for u in s.draft.units:
+            mark = 'REFUSED ' + s.draft.problems[u.key] if u.key in s.draft.problems else (
+                'ok' if u.key in s.draft.rows else '')
+            print(f'{u.label:14} {mark}')
+            k = 0
+            for a in u.answers:
+                if a.note:
+                    print(f'      N  {a.text[:100]}')
+                else:
+                    print(f'   {k:3d}  {a.text[:100]}  || {a.cell or ""}')
+                    k += 1
+    leaves, missing, bad_totals = s.check_census()
+    marks = sum(c['totalMarks'] for c in s.cards)
+    print(f'{args.year} {args.level}: {len(s.cards)} cards, {marks} marks; census {len(leaves)} leaves, '
+          f'{len(leaves) - len(missing)} covered')
+    for p in s.problems:
+        print('  PROBLEM', p)
+    for m in missing:
+        print('  UNCOVERED', m)
+    for b in bad_totals:
+        print('  TOTAL', b)
+    if args.write:
+        if (s.problems or missing or bad_totals) and not args.force:
+            print('refused: nothing written')
+            sys.exit(1)
+        s.write()
+        import subprocess
+        pdf = PCC.PS.scheme_path(args.year, args.level, args.deferred)
+        md = PCC.PS.md_path(args.year, args.level, args.deferred)
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'markbank', 'extract-scheme.py'), pdf, '-o', md],
+                       check=True, stdout=subprocess.DEVNULL)
+        PCC.PS.append_md(s.draft.scheme, s.md_extra)
+        print(f'wrote {len(s.cards)} cards to {os.path.relpath(AUTHORED, ROOT)} and {os.path.relpath(md, ROOT)}')
+
+
+if __name__ == '__main__':
+    main()
+
+
+# Where one syllabus topic sits under several exam-topic headings, the words of each heading.
+HEADING_VOCAB = {
+    'c-acids-and-bases': r'acid|\bbase|alkali|\bph\b|indicator|titrat|neutralis|volumetric|burette|pipette|molar|'
+                         r'concentration|standard solution|br.nsted|\bsalt',
+    'c-atomic-theory': r'\batom|electron configuration|energy level|orbital|sublevel|isotope|relative atomic mass|'
+                       r'mass spectrometer|emission spectrum|flame test|bohr|proton|neutron|nucleus|ionisation energy|'
+                       r'quantum',
+    'c-bonding-and-molecular-theory': r'\bbond|ionic|covalent|polar|intermolecular|van der waals|lattice|shape|'
+                                      r'electronegativity|dot and cross|allotrope|graphite|diamond|crystal|valency',
+    'c-chemical-equations': r'equation|balance|\bmoles?\b|molar mass|relative molecular mass|percentage by mass|'
+                            r'empirical formula|s\.t\.p|formula',
+    'c-chlorides': r'chloride|hydrochloric|chlorine',
+    'c-electrochemistry-and-the-activity-series': r'electroly|electrode|anode|cathode|activity series|'
+                                                  r'electrochemical series|faraday|electroplat|displace|liberate',
+    'c-hydrides': r'hydride|ammonia',
+    'c-organic-chemistry': r'organic|hydrocarbon|alkane|alkene|alkyne|benzene|aromatic|homologous|isomer|'
+                           r'functional group|alcohol|carboxylic|ester|polymer|cracking',
+    'c-oxidation-and-reduction': r'oxidi[sz]|reduc|redox|oxidation number',
+    'c-oxides': r'oxide',
+    'c-the-elements': r'periodic table|\bgroup\b|\bperiod\b|alkali metal|halogen|noble gas|transition metal|'
+                      r'\belements?\b|non-metal',
+    'c-thermochemistry': r'heat of|exothermic|endothermic|enthalpy|δh|∆h|calorimeter|combustion|fuel|kj',
+    'p-acceleration': r'accelerat|velocity-time|v = u \+ at|s = ut',
+    'p-force-mass-momentum': r'\bforce|newton.s|momentum|inertia|f = ma|collision',
+    'p-gravitation': r'gravitation|universal|\borbit|satellite|\bmoon|\bplanet',
+    'p-pressure-moments-gravity': r'weight|pressure|moment|centre of gravity|density|equilibrium',
+    'p-speed-displacement-velocity': r'speed|displacement|velocity|distance',
+    'p-conductors-insulators-and-electric-fields': r'electric field|charge|electroscope|conductor|insulator',
+    'p-current-electricity': r'current|resist|ohm|circuit|fuse|potential difference|voltage',
+    'p-electromagnetic-induction-ac-dc-transformers': r'induc|transformer|alternating|a\.c\.|generator|dynamo',
+    'p-light-waves-and-particles': r'wave|light|photo|interference|diffraction|spectrum|colour|electromagnetic',
+    'p-radioactivity': r'radioactiv|alpha|beta|gamma|half-life|nucle|fission|fusion|isotope',
+    'p-reflection-and-mirrors': r'reflect|mirror',
+    'p-refraction-and-lenses': r'refract|lens|critical angle|snell',
+    'p-work-energy-power': r'work|energy|power|joule|watt',
+}
+
+
+def write_filing():
+    """scripts/atlas-model/filings/physics-and-chemistry.json from the shipped deck: one heading per ask.
+
+    The heading list is the Topic Atlas's own 28 exam-topic headings for this subject (data/examTopics/
+    physics-and-chemistry.json, "P | Heat", "C | Acids and Bases"...), the list the Atlas already shows
+    (PLAN section 5, M2: the Atlas's exam-topic headings where they exist). Each card's syllabus topic is
+    carried to a heading by the subject's own crosswalk (physics-and-chemistry-local-crosswalk.json):
+      x  - the topic belongs to one heading;
+      xa - to several, narrowed to one by the headings the Atlas lists for the card's printed question;
+      r1 - a topic no heading's crosswalk names (sound, the Doppler effect, circular motion, simple harmonic
+           motion, the electron, particle physics): the heading in GAP, which the Atlas question lists.
+    """
+    base = os.path.join(ROOT, 'data', 'examTopics')
+    taxonomy = json.load(open(os.path.join(base, f'{SUBJECT}.json'), encoding='utf-8'))
+    cw = json.load(open(os.path.join(base, f'{SUBJECT}-local-crosswalk.json'), encoding='utf-8'))
+    topics = [t['id'] for t in taxonomy['levels']['common']['topics']]
+    label = {t['id']: t['label'] for t in taxonomy['levels']['common']['topics']}
+    holds = {}
+    for heading, nodes in cw['curriculumCrosswalk'].items():
+        for n in nodes:
+            holds.setdefault(n, []).append(heading)
+    listed = {}
+    for m in cw['localQuestionMappings']:
+        if m['lang'] == 'ev':
+            listed[(m['year'], m['level'], m['n'])] = set(m['topicIds'])
+    H = 'physics-and-chemistry-common-'
+    gap = {'4': H + 'p-light-waves-and-particles', '3-2': H + 'p-light-waves-and-particles',
+           '0-11': H + 'p-force-mass-momentum', '0-12': H + 'p-force-mass-momentum',
+           '7-0': H + 'p-light-waves-and-particles', '7-9': H + 'p-radioactivity'}
+    cards = json.load(open(AUTHORED, encoding='utf-8'))
+    shipped = set()
+    for level in ('higher', 'ordinary'):
+        deck = os.path.join(ROOT, 'components', 'MarkBank', 'cards', SUBJECT, f'{level}.ts')
+        if os.path.exists(deck):
+            shipped |= set(re.findall(r'\bid: "(pc-[^"]+)"', open(deck, encoding='utf-8').read()))
+    asks = {}
+    for c in sorted((c for c in cards if c['id'] in shipped), key=lambda c: c['id']):
+        node = c['topicId']
+        q = re.match(r'^\d{4} (?:HL|OL) Q(\d+)', c['questionRef']).group(1)
+        atlas = listed.get((c['year'], c['level'], q), set())
+        cands = holds.get(node, [])
+        if len(cands) == 1:
+            asks[c['id']] = [cands, 'x']
+            continue
+        if not cands:
+            key = node[len(SUBJECT) + 1:]
+            cands = [gap.get(key) or gap.get(key.split('-')[0])]
+            asks[c['id']] = [cands, 'xa' if cands[0] in atlas else 'r1']
+            continue
+        # Several headings hold the topic: the ask's own words choose among them, the Atlas listing breaking ties.
+        text = ' '.join([c['questionText']] * 3 + [c.get('stem', '')] + [
+            r.get('verbatim', '') for r in c['rows']])
+        def score(h):
+            v = HEADING_VOCAB.get(h[len(H):])
+            return (len(re.findall(v, text, re.I)) if v else 0, h in atlas)
+        pick = max(cands, key=score)
+        asks[c['id']] = [[pick], 'xa' if pick in atlas else 'r1']
+    filing = {'v': 1, 'subject': SUBJECT,
+              'headingSource': 'Topic Atlas exam-topic headings (the 28 the Atlas lists for this subject)',
+              'groups': [{'id': f'{SUBJECT}-physics', 'level': 'common', 'label': 'Section I: Physics',
+                          'topics': [t for t in topics if label[t].startswith('P |')]},
+                         {'id': f'{SUBJECT}-chemistry', 'level': 'common', 'label': 'Section II: Chemistry',
+                          'topics': [t for t in topics if label[t].startswith('C |')]}],
+              'asks': asks}
+    path = os.path.join(ROOT, 'scripts', 'atlas-model', 'filings', f'{SUBJECT}.json')
+    with open(path, 'w', encoding='utf-8') as fh:
+        json.dump(filing, fh, ensure_ascii=False, separators=(',', ':'))
+        fh.write('\n')
+    return path

@@ -24,7 +24,16 @@ export function ToolIntroduction({ tool, title, eyebrow, subtitle, uid }: {
   </section> : null;
 }
 
-/** Original filled tool artwork; dark surfaces add a fine pale silhouette. */
+/** The Launchpad's line drawings (4 Dec 2026): a black line and one orange shape, nothing else. In dark mode
+ * their line turns white and the orange stays as drawn (Alex, 7 Dec 2026: "White line is the best"); any
+ * other picture keeps the fine pale edge. */
+export const LINE_DRAWINGS: ReadonlySet<string> = new Set([
+  'coursework-companion', 'planner', 'paper-trail', 'future-finder-revamped', 'mark-bank', 'listening-studio',
+  'war-room', 'comeback', 'points-passport', 'college-compass', 'topic-atlas', 'command-word-reflex',
+  'how-they-did-it',
+]);
+
+/** A tool's own drawing. Dark mode: white line for the Launchpad line drawings, a fine pale edge otherwise. */
 export function ToolArtwork({
   tool,
   dark = false,
@@ -34,18 +43,12 @@ export function ToolArtwork({
   dark?: boolean;
   className?: string;
 }) {
-  const asset =
-    tool === 'topic-atlas'
-      ? 'paper-trail'
-      // Listening Studio is Mark Bank's listening side and has no art of its own yet.
-      : tool === 'listening-studio'
-        ? 'mark-bank'
-      : tool === 'cao-simulator'
-        ? 'points-passport'
-        : tool;
+  // Listening Studio (the cassette) and Topic Atlas (the desk globe) have their own drawings since
+  // 4 Dec 2026 (Alex's picks, design references/decisions.md); only the old CAO Simulator address borrows one.
+  const asset = tool === 'cao-simulator' ? 'points-passport' : tool;
   return (
     <svg
-      className={`lp-artwork theme-filled-art ${dark ? 'filled-art-on-dark' : ''} ${className}`}
+      className={`lp-artwork theme-filled-art ${LINE_DRAWINGS.has(asset) ? 'tool-line-art' : ''} ${dark ? 'filled-art-on-dark' : ''} ${className}`}
       viewBox="100 100 824 824"
       aria-hidden="true"
     >

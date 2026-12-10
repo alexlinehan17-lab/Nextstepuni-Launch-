@@ -41,6 +41,9 @@ export { adminResetGcPassword } from "./gcPasswordReset";
 // firestore.rules denies direct staff writes. See ./staffMessagePolicy.
 export { sendStaffNotification } from "./staffMessage";
 export { sendKudos, sendGift, placeGift } from "./peerInteractions";
+// Journey Points: the app says what happened; this applies the rules and adds
+// the points (Alex, 4 Dec 2026). See ./journeyLedger.ts and ./journeyRules.ts.
+export { onJourneyEvent } from "./journeyLedger";
 export {
   getSchoolAccessStatus,
   rotateStaffAccessCode,

@@ -27,6 +27,19 @@ export default function IllustrationTheme() {
         <feComposite in="edgeColour" in2="silhouette" operator="in" result="paleEdge" />
         <feMerge><feMergeNode in="paleEdge" /><feMergeNode in="SourceGraphic" /></feMerge>
       </filter>
+      {/* A Launchpad tool drawing in dark mode: its black line turns white (0.9608 = 245 of 255, the dark
+          --ink-primary) and its one orange shape keeps its own colour exactly (Alex, 7 Dec 2026). The drawings
+          hold only black (red 11 to 21) and orange (red 212 to 216), so the red channel tells them apart: the
+          orange pixels are kept as drawn, the black ones are replaced by white, each keeping its edge softness. */}
+      <filter id="nsu-tool-line-art" colorInterpolationFilters="sRGB">
+        <feColorMatrix in="SourceGraphic" type="matrix"
+          values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -1.5" result="orangeMask" />
+        <feComposite in="SourceGraphic" in2="orangeMask" operator="in" result="orange" />
+        <feColorMatrix in="SourceGraphic" type="matrix"
+          values="0 0 0 0 0.9608  0 0 0 0 0.9608  0 0 0 0 0.9608  -4 0 0 0 2.5" result="whiteLine" />
+        <feComposite in="whiteLine" in2="SourceAlpha" operator="in" result="line" />
+        <feMerge><feMergeNode in="line" /><feMergeNode in="orange" /></feMerge>
+      </filter>
     </defs>
   </svg>;
 }

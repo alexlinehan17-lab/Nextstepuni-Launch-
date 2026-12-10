@@ -35,7 +35,7 @@ vi.mock('firebase/firestore', async original => ({
   increment: (n: number) => ({ increment: n }),
   writeBatch: () => ({ set: mocks.batchSet, commit: mocks.commit }),
 }));
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({
     studySessions: mocks.studySessions,
     progressLoaded: true,
@@ -283,6 +283,6 @@ describe('Time’s up, then the island', () => {
     fireEvent.click(screen.getByRole('button', { name: /Spend them on your island/ }));
     expect(onGoToIsland).toHaveBeenCalledTimes(1);
     fireEvent.click(screen.getByRole('button', { name: 'Back to the study room' }));
-    expect(screen.getByRole('button', { name: 'Start Session' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Start session' })).toBeInTheDocument();
   });
 });

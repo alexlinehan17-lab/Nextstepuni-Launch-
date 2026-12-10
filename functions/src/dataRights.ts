@@ -31,6 +31,7 @@ interface CascadeReport {
   progressDeleted: number;
   sessionsDeleted: number;
   srsDeleted: number;
+  journeyDeleted: number;
   studyPlansDeleted: number;
   settingsDeleted: number;
   responsesDeleted: number;
@@ -123,7 +124,7 @@ async function cascadeDeleteUser(
   uid: string,
 ): Promise<CascadeReport> {
   const r: CascadeReport = {
-    legalAgreementRecordsDeleted: 0, usersDeleted: 0, progressDeleted: 0, sessionsDeleted: 0, srsDeleted: 0, studyPlansDeleted: 0, settingsDeleted: 0,
+    legalAgreementRecordsDeleted: 0, usersDeleted: 0, progressDeleted: 0, sessionsDeleted: 0, srsDeleted: 0, journeyDeleted: 0, studyPlansDeleted: 0, settingsDeleted: 0,
     responsesDeleted: 0, notificationsDeleted: 0, kudosDeleted: 0, giftsDeleted: 0,
     gcFlagsDeleted: 0, islandPublicDeleted: 0, staffMembershipsDeleted: 0,
     accessRecordsDeleted: 0, rateLimitsDeleted: 0, analyticsEventsDeleted: 0,
@@ -168,6 +169,12 @@ async function cascadeDeleteUser(
   r.srsDeleted = await deleteAll(db, db.collection("progress").doc(uid).collection("srs"));
 
   r.studyPlansDeleted = await deleteAll(db, db.collection("progress").doc(uid).collection("studyPlans"));
+
+  // Journey Points (4 Dec 2026): the events the app sent, the ledger the student
+  // reads, the streak state and what has paid once. See ./journeyLedger.ts.
+  for (const sub of ["journeyEvents", "journeyLedger", "journey", "journeyPaid"]) {
+    r.journeyDeleted += await deleteAll(db, db.collection("progress").doc(uid).collection(sub));
+  }
 
   // Single docs keyed by uid.
   const singles: Array<[string, keyof CascadeReport]> = [
@@ -447,6 +454,16 @@ export const exportMyData = onCall(CALLABLE_OPTIONS, async (request) => {
   data.studyPlans = (await db.collection("progress").doc(targetUid).collection("studyPlans").get()).docs.map(d => ({ planId: d.id, ...d.data() }));
   data.markBankMemory = (await db.collection("progress").doc(targetUid).collection("srs").get())
     .docs.map((d) => ({ deckId: d.id, ...d.data() }));
+  // Journey Points: every line of "Where your points came from", the streak, and
+  // what has paid once. Subcollections, so data.progress above holds none of it.
+  const journeyDocs = async (sub: string) =>
+    (await db.collection("progress").doc(targetUid).collection(sub).get()).docs.map((d) => ({ id: d.id, ...d.data() }));
+  data.journeyPoints = {
+    ledger: await journeyDocs("journeyLedger"),
+    state: await journeyDocs("journey"),
+    paidOnce: await journeyDocs("journeyPaid"),
+    pendingEvents: await journeyDocs("journeyEvents"),
+  };
 
   const analyticsSubject = await db.collection("analyticsSubjects").doc(targetUid).get();
   const analyticsId = analyticsSubject.data()?.analyticsId;

@@ -1,0 +1,235 @@
+/**
+ * The sign-in on the iPhone app (Alex, 7 Dec 2026; decisions.md, "Sign-in on the phone": "I love A", then "Direction
+ * D1 is the best"). Only the phone app wears it (hooks/useNativePhone.ts); the website and the iPad keep
+ * account-live.css as it is. Every rule starts .auth-live.auth-phone, so it outranks that file's phone-width rules.
+ *
+ * The page is the paper: no card and no tilted sheets, the form straight on the white page at the page margin. The
+ * headline is set large on two lines (the display style's laptop size, 60 / 62, on the phone for sign-in only),
+ * its words arriving one after another once when the screen opens and ending in the wordmark's orange full stop;
+ * while the keyboard is up it tightens to the usual headline (35 / 39) on one line. The main button is full width
+ * in the shared pinned footer and sits on the keyboard while typing. The boxes are sign-in's own, here only:
+ * labels 15, typing 17, boxes 52 tall (the shared Field is not changed).
+ */
+
+/* ── The page ────────────────────────────────────────────────────────────── */
+
+.auth-live.auth-phone {
+  /* The headline's arrival: each word a beat after the one before, the full stop just after the last word,
+     about half a second in all, no bounce. */
+  --auth-word-gap: 70ms;
+  --auth-stop-wait: 110ms;
+  display: flex;
+  flex-direction: column;
+  /* The height still showing (AccountCard sets both from the visual viewport), so the footer rides the keyboard,
+     and where it starts, since iOS scrolls the document as the keyboard rises. */
+  position: relative;
+  top: var(--auth-viewport-top, 0px);
+  height: var(--auth-viewport, 100dvh);
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--surface-canvas);
+  color: var(--ink-primary);
+}
+
+/* The shared top bar: the wordmark and the sound switch on Log in, the one back arrow everywhere else. */
+.auth-live.auth-phone .auth-phone-bar { flex: none; }
+.auth-live.auth-phone .auth-phone-wordmark { display: block; padding-left: var(--space-4); }
+.auth-live.auth-phone .auth-phone-wordmark .auth-live-wordmark { display: block; font-size: 25px; line-height: 30px; letter-spacing: -1.1px; color: var(--ink-primary); }
+.auth-live.auth-phone .auth-phone-count { padding-right: var(--space-4); color: var(--ink-muted); }
+/* Creating an account: four marks under the bar, done and current in ink. */
+.auth-live.auth-phone .auth-phone-bar .ui-bar-below { display: block; padding: 2px var(--space-6) 0; }
+.auth-live.auth-phone .auth-phone-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.auth-live.auth-phone .auth-phone-steps > i { height: var(--space-1); border-radius: 2px; background: var(--hairline); }
+.auth-live.auth-phone .auth-phone-steps > i[data-done] { background: var(--ink-primary); }
+
+/* The one scroll area between the bar and the footer. */
+.auth-live.auth-phone .auth-phone-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: var(--space-3) var(--space-6) var(--space-6);
+}
+
+/* ── The headline ────────────────────────────────────────────────────────── */
+
+.auth-live.auth-phone .auth-live-heading { display: flex; flex-direction: column; gap: var(--space-2); margin: 0; }
+.auth-live.auth-phone .auth-live-heading :is(h1, h2) {
+  margin: 0;
+  color: var(--ink-primary);
+  font-family: var(--font-ui);
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 62px;
+  letter-spacing: -0.045em;
+  text-wrap: wrap;
+}
+.auth-live.auth-phone .auth-phone-headline-line { display: block; }
+.auth-live.auth-phone :is(.auth-phone-word, .auth-phone-stop) { display: inline-block; }
+.auth-live.auth-phone .auth-phone-word-end { white-space: nowrap; }
+.auth-live.auth-phone .auth-phone-stop { color: var(--nsu-orange); }
+.auth-live.auth-phone .auth-phone-word {
+  animation: auth-phone-word-in var(--t-step) var(--ease-out) both;
+  animation-delay: calc(var(--auth-word, 0) * var(--auth-word-gap));
+}
+.auth-live.auth-phone .auth-phone-stop {
+  animation: auth-phone-stop-land var(--t-ui) var(--ease-out) both;
+  animation-delay: calc(var(--auth-word, 0) * var(--auth-word-gap) + var(--auth-stop-wait));
+}
+@keyframes auth-phone-word-in { from { opacity: 0; transform: translateY(0.3em); } }
+@keyframes auth-phone-stop-land { from { opacity: 0; transform: translateY(-0.3em); } }
+@media (prefers-reduced-motion: reduce) {
+  .auth-live.auth-phone :is(.auth-phone-word, .auth-phone-stop) { animation: none; }
+}
+.auth-live.auth-phone .auth-live-heading > p {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 15px;
+  line-height: 21px;
+  text-wrap: pretty;
+}
+/* The small capitals label over a headline ("Your details", "School access"): the label alone, no drawing in a box. */
+.auth-live.auth-phone .auth-live-context {
+  gap: 0;
+  margin: 0 0 var(--space-2);
+  color: var(--ink-muted);
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.auth-live.auth-phone .auth-live-context > span:first-child { display: none; }
+
+/* ── The form ────────────────────────────────────────────────────────────── */
+
+.auth-live.auth-phone .auth-live-fields { gap: var(--space-4); margin-top: var(--space-6); }
+.auth-live.auth-phone .auth-live-field > label { color: var(--ink-primary); font-size: 15px; line-height: 21px; }
+.auth-live.auth-phone .auth-live-field :is(input:not([type='checkbox']):not([type='radio'])) {
+  height: 52px;
+  min-height: 52px;
+  padding: 0 var(--space-4);
+  border-color: var(--outline-soft);
+  border-radius: var(--r-sm);
+  background: var(--surface-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-ui);
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.01em;
+}
+.auth-live.auth-phone .auth-live-field .auth-live-password input { padding-right: 56px; }
+.auth-live.auth-phone .auth-live-password > button { top: var(--space-1); right: var(--space-1); color: var(--ink-muted); }
+.auth-live.auth-phone .auth-live-password > button > svg { width: 20px; height: 20px; }
+.auth-live.auth-phone .auth-live-field small { font-size: 13px; line-height: 18px; }
+/* The school: the same line and corner as the other boxes. */
+.auth-live.auth-phone .account-school-trigger {
+  min-height: 64px;
+  gap: var(--space-3);
+  padding: 0 var(--space-4);
+  border-color: var(--outline-soft);
+  border-radius: var(--r-sm);
+  font-size: 17px;
+}
+.auth-live.auth-phone .account-school-trigger small { font-size: 13px; }
+/* The role: the two choices stacked, so neither breaks onto two lines. */
+.auth-live.auth-phone .auth-live-role .ui-choices { grid-template-columns: minmax(0, 1fr); }
+.auth-live.auth-phone .auth-live-role .ui-choice { min-height: 56px; padding: 0 var(--space-4); }
+.auth-live.auth-phone .auth-live-role .ui-choice-label { font-size: 17px; line-height: 22px; letter-spacing: -0.01em; }
+/* What a step carries forward (your name, your school), on the page under a hairline. */
+.auth-live.auth-phone .auth-live-carry { margin: var(--space-6) 0 0; padding-bottom: var(--space-4); border-bottom-color: var(--hairline); font-size: 15px; }
+
+/* Links in the form ("Forgot password?", "Where do I find my join code?", "Still waiting?"): ink, underlined. */
+.auth-live.auth-phone .auth-live-link {
+  min-height: 44px;
+  padding: 0;
+  color: var(--ink-primary);
+  font-size: 15px !important;
+  line-height: 21px;
+  text-decoration: underline;
+  text-decoration-color: var(--ink-muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.auth-live.auth-phone .auth-live-forgot { justify-self: start; margin-top: calc(var(--space-1) - var(--space-4)); }
+.auth-live.auth-phone :is(.auth-live-error, .auth-live-help-note) { margin: var(--space-4) 0 0; font-size: 15px; line-height: 21px; }
+.auth-live.auth-phone .auth-live-error { color: var(--ink-primary); }
+.auth-live.auth-phone .auth-live-help-note { color: var(--ink-secondary); }
+.auth-live.auth-phone .auth-live-welcome-actions { gap: var(--space-2); margin-top: var(--space-6); }
+.auth-live.auth-phone .auth-live-secondary {
+  min-height: 52px;
+  padding: 0 18px;
+  border-color: var(--outline-soft);
+  border-radius: var(--r-ctl);
+  font-size: 17px !important;
+}
+
+/* ── The pinned footer ───────────────────────────────────────────────────── */
+
+.auth-live.auth-phone .auth-phone-foot { flex: none; }
+.auth-live.auth-phone .auth-phone-foot > * { flex: none; }
+/* The main button: charcoal, full width, the words at the left and the arrow at the right (near-white in dark). */
+.auth-live.auth-phone button.auth-live-primary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-width: 0;
+  height: 52px;
+  min-height: 52px;
+  padding: 0 18px;
+  border: 1px solid var(--action);
+  border-radius: var(--r-ctl);
+  background: var(--action);
+  color: var(--action-ink);
+  font-family: var(--font-ui);
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.01em;
+  transition: transform var(--t-press) var(--ease-out), background-color var(--t-ui) var(--ease-out);
+}
+.auth-live.auth-phone button.auth-live-primary > svg { width: 20px; height: 20px; }
+.auth-live.auth-phone button.auth-live-primary:active:not(:disabled) { transform: scale(0.98); border-color: var(--action-press); background: var(--action-press); }
+.auth-live.auth-phone button.auth-live-primary:disabled { opacity: 1; border-color: var(--hairline); background: var(--surface-soft); color: var(--ink-muted); }
+/* "or", then Continue with Apple directly under Sign in: Apple's black button on light, its white one on dark. */
+.auth-live.auth-phone .auth-live-divider { margin: 0; gap: var(--space-3); color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+.auth-live.auth-phone .auth-live-divider::before,
+.auth-live.auth-phone .auth-live-divider::after { background: var(--hairline); }
+.auth-live.auth-phone .auth-live-provider {
+  height: 52px;
+  min-height: 52px;
+  margin: 0;
+  gap: 9px;
+  border-color: transparent;
+  border-radius: var(--r-ctl);
+  font-size: 17px !important;
+  line-height: 22px;
+}
+/* The shared text buttons keep their own type inside the page's `button { font: inherit }`. */
+.auth-live.auth-phone .ui-link { font-family: var(--font-ui); font-size: 15px; font-weight: 400; line-height: 21px; }
+.auth-live.auth-phone .auth-phone-underline {
+  text-decoration: underline;
+  text-decoration-color: var(--ink-muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.auth-live.auth-phone .auth-phone-account { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+/* The bottom line: For schools (a plain forward arrow: it stays in the app), then the two documents. */
+.auth-live.auth-phone .auth-phone-minor { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 44px; }
+/* Create an account and For schools: the two documents alone, in the same place as on Log in's bottom line. */
+.auth-live.auth-phone .auth-phone-minor--legal { justify-content: flex-end; }
+.auth-live.auth-phone .auth-phone-legal { display: flex; gap: var(--space-4); }
+.auth-live.auth-phone .auth-phone-legal .ui-link { color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
+
+/* ── While the keyboard is up ────────────────────────────────────────────── */
+
+/* The headline tightens to the usual headline size on one line, so both boxes and the button stay in view. */
+.auth-live.auth-phone[data-typing] .auth-phone-body { padding-top: var(--space-1); }
+.auth-live.auth-phone[data-typing] .auth-live-heading :is(h1, h2) { font-size: 35px; line-height: 39px; }
+.auth-live.auth-phone[data-typing] .auth-phone-headline-line { display: inline; }
+/* Only the main button rides on the keyboard; Apple and the links wait under it until it closes. */
+.auth-live.auth-phone[data-typing] .auth-phone-foot > :not(.auth-live-primary) { display: none; }
+/* On the keyboard there is no home bar to clear: the button sits 12pt above the keys. */
+.auth-live.auth-phone[data-keyboard] .auth-phone-foot { padding-bottom: var(--space-3); }

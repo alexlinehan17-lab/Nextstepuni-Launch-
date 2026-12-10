@@ -49,6 +49,10 @@ export interface PaperAnswerSeg {
   r?: [number, number, number, number];
   /** Additional clockwise display rotation for sideways source tables. */
   rotate?: 0 | 90 | 180 | 270;
+  /** Parts of `r` left blank, as page fractions: print inside the crop's box
+   *  that belongs to another part (a Mark Bank picture cut read off the paper
+   *  by hand). Blank paper is drawn there; nothing is redrawn. */
+  h?: Array<[number, number, number, number]>;
 }
 
 /** One question's anchor: where it sits on the paper, and where its answer lives

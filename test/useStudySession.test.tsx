@@ -15,7 +15,7 @@ const mocks = vi.hoisted(() => ({
   updateDemoProgress: vi.fn(),
 }));
 
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({
     studySessions: mocks.studySessions,
     progressLoaded: true,
