@@ -1,0 +1,60 @@
+name: Classical2012 Ordinary whole31 proposal component checks
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2012-source-review-20261210]
+    paths:
+      - .github/workflows/classical-2012-whole31-components.yml
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/whole31-components.test.tsx
+jobs:
+  actual-components:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: source
+          sparse-checkout: scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: b303024a12345a8244d1d40bf96eee719386dbc8
+          path: product
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22.23.5
+      - name: Pin source proposals and stage only isolated tests
+        shell: python
+        run: |
+          import pathlib,hashlib,json,shutil,os
+          source=pathlib.Path('source/scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210')
+          product=pathlib.Path('product')
+          expected={
+            'ordinary-history-art-whole31-cards-proposal.json':'cdddad4126f97135191f09158590e02eba45a3bda8138afab3d4215c4f554b1d',
+          }
+          dest=product/'test/classical2012-whole31-inputs';dest.mkdir(exist_ok=True)
+          for name,sha in expected.items():
+            data=(source/name).read_bytes();assert hashlib.sha256(data).hexdigest()==sha
+            (dest/name).write_bytes(data)
+          shutil.copyfile(source/'whole31-components.test.tsx',product/'test/classical2012Whole31Proposals.test.tsx')
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'classical2012-whole31-components';out.mkdir()
+          receipt={'sourceHead':os.environ['GITHUB_SHA'],'productMain':'b303024a12345a8244d1d40bf96eee719386dbc8','proposalBindings':expected,'testSha256':hashlib.sha256((source/'whole31-components.test.tsx').read_bytes()).hexdigest(),'scope':'Actual SessionScreen components with mocked PDF drawing. No source pixels, hosted source availability, visual design, runtime import or release acceptance.','mutations':'Runner-only test inputs; no authored or shared product edits.'}
+          (out/'bindings.json').write_text(json.dumps(receipt,indent=2)+'\n')
+      - run: npm ci
+        working-directory: product
+      - name: Check complete guidance, eight whole identifications, 23 references and callbacks
+        working-directory: product
+        run: npx vitest run test/classical2012Whole31Proposals.test.tsx --maxWorkers=2 --reporter=json --outputFile="$RUNNER_TEMP/classical2012-whole31-components/results.json"
+      - name: Enforce small diagnostic artifact
+        if: always()
+        shell: python
+        run: |
+          import pathlib,os
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'classical2012-whole31-components'
+          assert sum(f.stat().st_size for f in p.rglob('*') if f.is_file())<8*1024*1024
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: classical2012-whole31-components
+          path: ${{ runner.temp }}/classical2012-whole31-components
+          retention-days: 14

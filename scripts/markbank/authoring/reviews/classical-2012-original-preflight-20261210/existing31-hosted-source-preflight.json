@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-10T22:11:29.123628+00:00",
+  "method": "HEAD only; no PDF download",
+  "documents": [
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008ALP000EV.pdf",
+      "status": 200,
+      "bytes": 159336,
+      "contentType": "application/pdf",
+      "generation": "1781206767143526"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008ALP004EV.pdf",
+      "status": 200,
+      "bytes": 4446915,
+      "contentType": "application/pdf",
+      "generation": "1781206789904375"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008GLP000EV.pdf",
+      "status": 200,
+      "bytes": 146409,
+      "contentType": "application/pdf",
+      "generation": "1781206767628641"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/scheme/LC008ALP000EV.pdf",
+      "status": 200,
+      "bytes": 865338,
+      "contentType": "application/pdf",
+      "generation": "1781206770042861"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/scheme/LC008GLP000EV.pdf",
+      "status": 200,
+      "bytes": 527023,
+      "contentType": "application/pdf",
+      "generation": "1781206767571182"
+    }
+  ],
+  "scope": "Existence and metadata only; actual hosted bytes and canvas content still require runner QA."
+}

@@ -1,0 +1,629 @@
+{
+  "at": "2026-12-10T22:18:18.776950+00:00",
+  "status": "SOURCE_BOUND_WHOLE_RESPONSE_PROPOSALS_PENDING_INDEPENDENT_AND_MODEL_REVIEW",
+  "inputBindings": {
+    "ordinary-history-source-contracts.json": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+    "ordinary-art-philosophy-source-contracts-guardians-v2.json": "47f5f2a65c1a490c8534c5eab882ae08607463a458e12c601a4e1d2a15e6dcbf",
+    "ordinary-history-source-regions-corrected.json": "975bf77891c57d8d61d0b6c1355392286a96c492dab9f41ec896d0e906d20345",
+    "ordinary-art-philosophy-source-regions-guardians-v2.json": "cd749d1e80589536a7e180fe93f982b29dea4711d4e2f6783d8c1e9ee94b0320",
+    "ordinary-history-filings-and25-source-categories.json": "f49e42819c5ef7ba19d526e6adec6da8a16aaa3e2292769db694e3088ed66df6",
+    "ordinary-art-philosophy-filings-and25-source-categories.json": "69cc920125eee294ef0b96adddc152989692bd966295296bc348e8e5bb37574f",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "independentSourceReceipts": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical2012-ordinary-history31-independent-20261210/independent-source-review.json": "bfd5dfb88ea441de86533fb79f70e98294ff1010c465d157f4c1968531c97022",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical2012-ordinary-art-philosophy34-independent-20261210/independent-guardians-successor-acceptance.json": "f6c51a6ced23b0690f2e8f5dcd4530d43b2144607cfc9acf551d25fe9b6450cb"
+  },
+  "candidateCount": 31,
+  "wholeReferenceCandidates": 23,
+  "wholeIdentificationCandidates": 8,
+  "filingReady": 29,
+  "headingHeld": [
+    "clas-2012-ol-t3iva",
+    "clas-2012-ol-t3ivb"
+  ],
+  "sourceChecks": [
+    {
+      "id": "clas-2012-ol-t1iia",
+      "sourceKey": "t1iia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Any one point defining the Hermae suffices; no extra prices for statue, location and purpose."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t1iiic",
+      "sourceKey": "t1iiic",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10-mark outcome; no published component split."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t2ia",
+      "sourceKey": "t2ia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "History of the knot is explicitly not required. Whole15 marks."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t2ib",
+      "sourceKey": "t2ib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Both possible methods in Arrian Book2 paragraph3 are required for high marks; no invented numeric split of25."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t2iia",
+      "sourceKey": "t2iia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole20-mark deception/crossing account; examples are not separately priced."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t2iic",
+      "sourceKey": "t2iic",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "One10-mark point with some knowledge of the meeting."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: the Hydaspes river.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t3ia",
+      "sourceKey": "t3ia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "One10-mark point: Roman general who led the Spanish revolt."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t3ic",
+      "sourceKey": "t3ic",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "One10-mark point: murdered by his own party; names explicitly not required."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t3iva",
+      "sourceKey": "t3iva",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Impression40; the affair must run from ecstatic happiness in The Effects of Love to bitterness in A Prayer. No invented stages with marks."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": false,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t3ivb",
+      "sourceKey": "t3ivb",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10 for an opinion with one valid explanation showing knowledge of the poems."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: Catullus’ love affair with Lesbia in the poems on your course.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": false,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t4ib",
+      "sourceKey": "t4ib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole15 for one opinion supported by reference to the text."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: Julia, Augustus’ only daughter.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t4iiib",
+      "sourceKey": "t4iiib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Impression15 on Livia life and/or character; no requirement to cover both or invented priced subpoints."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8ia",
+      "sourceKey": "t8ia",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Doric: whole identification10. FigureA includes all original vector labels and arrows."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8iia",
+      "sourceKey": "t8iia",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Kouros: whole identification10. Do not reveal identification in necessary context."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8iiib",
+      "sourceKey": "t8iiib",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Praxiteles: whole10. FigureC/shared stem supplies the referent without revealing identities."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8iiic",
+      "sourceKey": "t8iiic",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Whole10: 4th Century, including original superscript th in the PDF."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8iva",
+      "sourceKey": "t8iva",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Whole15: Gaul killing himself and his wife. Retain both figures in full, including the raised blade and fallen wife."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t8ivc",
+      "sourceKey": "t8ivc",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10 for an informed explanation of personal response. No required positive opinion."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9ia",
+      "sourceKey": "t9ia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole25 impression; all elements of the Magnificent Myth required, but no substantive narrative is published locally."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9ic",
+      "sourceKey": "t9ic",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10 for any one informed reason; no required choice of class."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9iia",
+      "sourceKey": "t9iia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole40 impression; adequate treatment of food, housing AND private property required. No invented split."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9iib",
+      "sourceKey": "t9iib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10: one reason. Neutral context restores that the food, housing and private property rules apply to the Guardians, without borrowing the sibling command or marks."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: Socrates’ rules for his Guardians about food, housing and private property.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9iiia",
+      "sourceKey": "t9iiia",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole35 for a clear Cave account including all important elements. Do not invent priced narrative steps."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9iiib",
+      "sourceKey": "t9iiib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole15 for a clear understanding. Neutral Cave context required; no substantive model answer published locally."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: Plato’s Simile of the Cave.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t9iva",
+      "sourceKey": "t9iva",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole25 for a clear explanation of the origin of society; no substantive model answer published locally."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10ia",
+      "sourceKey": "t10ia",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Pont du Gard: whole10. Include whole FigureE; its central dark fold seam belongs to the original photograph."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10ib",
+      "sourceKey": "t10ib",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole30 impression: comprehensive description, all three levels, roadway, conduit dimensions2m by1m, local limestone and protruding maintenance blocks retained. No inferred feature split."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: the aqueduct shown in Photograph E on Paper X.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10ic",
+      "sourceKey": "t10ic",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10. Practical OR aesthetic points allowed, not both mandatory. Neutral aqueduct context and FigureE retained."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: the aqueduct shown in Photograph E on Paper X.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10iia",
+      "sourceKey": "t10iia",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Trajan’s Column: whole10. Include entire FigureF."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10iib",
+      "sourceKey": "t10iib",
+      "assessmentProposal": "one whole identification with the published total",
+      "sourceRequirements": [
+        "Dacian campaign: whole10. Neutral monument context and FigureF retained without revealing the identification."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": "Context: the monument shown in Photograph F on Paper X.",
+      "neutralContextRequiresIndependentComparison": true,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t10ivc",
+      "sourceKey": "t10ivc",
+      "assessmentProposal": "whole guidance without invented child prices or descriptive bands",
+      "sourceRequirements": [
+        "Whole10 for one point about the canvas awning; corbels may also earn marks. Not separate compulsory points or an invented split."
+      ],
+      "sourceQuestionNormalizedExact": true,
+      "guidanceWordsAndParagraphsExactExceptLocalPartLabel": true,
+      "context": null,
+      "neutralContextRequiresIndependentComparison": false,
+      "allOriginalRegionInputsRetained": true,
+      "ordinaryCumulativeCreditRetained": true,
+      "headingReady": true,
+      "modelAccepted": false,
+      "componentAccepted": false,
+      "actualUIAccepted": false,
+      "releaseAccepted": false
+    }
+  ],
+  "outputs": {
+    "ordinary-history-art-whole31-cards-proposal.json": "cdddad4126f97135191f09158590e02eba45a3bda8138afab3d4215c4f554b1d",
+    "ordinary-history-art-whole31-filings-proposal.json": "6e9e33add4b16ac45d35de0b7c882c98cbdffa7ff6f8b345c5529a5bfde7c785"
+  },
+  "scriptSha256": "75a6ef8b5d97725d96d32ebb5e2de8a15bb1518e74b226e9ea4d04434bce1cea",
+  "sharedCodeEdits": false,
+  "productImported": false,
+  "limits": [
+    "The eight identifications retain one whole published tariff; no invented child marks or half marks.",
+    "The other 23 retain full unpriced guidance and the paper total; reference callbacks must remain 0/0.",
+    "No generic 2012 allocation, finite-pool, conflict, exclusive-route or conditional-cap task is converted here.",
+    "Source-to-card comparison, named context readability, model/component/current UI and import/release acceptance are still required."
+  ]
+}
