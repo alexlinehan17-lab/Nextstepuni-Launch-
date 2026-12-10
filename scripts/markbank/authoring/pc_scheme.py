@@ -55,6 +55,8 @@ ORDERED_ALL = re.compile(r'(first|second|third|fourth|fifth|sixth|next|1st|2nd|3
 # The closing line as the older schemes also word it (era A only): "first part correct...4, second part correct
 # …2" (2016 Higher p19), "= 50 (J) first correct …4, second …2" (2023 Ordinary p5, the answer before it on the
 # same line), "first correct from either …6" over "second correct from other …3" (2023 Higher p16).
+ANY_CLOSE_A = re.compile(r'\bany\s+(one|two|three|four|five|six|\d)(?:\s+correct)?\s*(?:…\.?|\.{2,4})\s*'
+                         r'(?:\d\s*[×x]\s*)?(\d{1,2})$', re.I)
 ORDERED_A = re.compile(r'\b(first|1st)(?:\s+part)?\s+correct\b[^…\d]{0,25}?(?:…|\.{2,4})\s*(\d{1,2})', re.I)
 ORDERED_ALL_A = re.compile(r'\b(first|second|third|fourth|fifth|sixth|next|1st|2nd|3rd|4th|other|each other|remaining)'
                            r'(?:\s+(?:two|three))?(?:\s+part)?(?:\s+correct\b)?[^…\d]{0,25}?(?:…|\.{2,4})\s*(\d{1,2})',
@@ -317,6 +319,7 @@ class Unit:
     tariffs: list = field(default_factory=list)   # era A: every ask's tariff, a further ask's included
     further: list = field(default_factory=list)   # era A: (reprint index, answers before, tariff) per further ask
     lead_tariff: str = None         # era A: a tariff printed on the lead-in above this part (and its siblings)
+    repeated: bool = False          # era A: its roman is printed again under the same letter (a second run)
     answers: list = field(default_factory=list)
     pages: set = field(default_factory=set)
 
@@ -485,11 +488,30 @@ class Scheme:
         # A bare tariff ("2×3", "4, 2", "6") stands alone in the far-right marks
         # column, and only in the older era; a row holding several numbers is a
         # TABLE row ("r (degrees) 20 26 33 38 42 44"), never a cell.
-        if self.era_hint == 'A' and TARIFF.match(t) and s.x0 >= 0.8 * self.width:
+        if self.era_hint == 'A' and (TARIFF.match(t) or TARIFF_A.match(t)) and s.x0 >= 0.5 * self.width:
             if row is not None and sum(1 for o in row.segs if re.fullmatch(r'[\d.,\s×x]+', o.text.strip())) > 1:
                 return False
-            return True
+            if s.x0 >= 0.8 * self.width:
+                return True
+            # A page set in two columns, a figure on the right, puts the marks column mid-page ("3×3" at
+            # x 345 beside "Identify pieces of apparatus A, B and C.", 2023 Ordinary p22): a bold tariff
+            # standing clear of the words before it is still the tariff.
+            before = [o for o in (row.segs if row is not None else []) if o.x1 <= s.x0 and o.text.strip()]
+            return s.bold and bool(before) and s.x0 - max(o.x1 for o in before) >= 30
         return False
+
+    def _in_image(self, s):
+        """Whether a segment's centre lies on a picture embedded in the scheme page (a figure's own labels,
+        "C" on the wash-bottle drawing of 2023 Ordinary p22). A picture covering half the page or more (a
+        scanned page) holds no labels this way."""
+        if not hasattr(self, '_imgs'):
+            self._imgs = {}
+        if s.page not in self._imgs:
+            pg = self.doc[s.page - 1]
+            self._imgs[s.page] = [fitz.Rect(i['bbox']) for i in pg.get_image_info()
+                                  if abs(fitz.Rect(i['bbox'])) < 0.5 * abs(pg.rect)]
+        cx, cy = (s.x0 + s.x1) / 2, (s.y0 + s.y1) / 2
+        return any(r.x0 <= cx <= r.x1 and r.y0 <= cy <= r.y1 for r in self._imgs[s.page])
 
     # ---------------------------------------------------------------- units --
     def _units(self):
@@ -519,9 +541,19 @@ class Scheme:
                     break
         if first is None:
             raise ValueError(f'{self.path}: no Question 1 found')
-        for r in self.rows[first:]:
+        rows = self.rows[first:]
+        for idx, r in enumerate(rows):
             segs = list(r.segs)
             text = r.text
+            nxt = rows[idx + 1] if idx + 1 < len(rows) else None
+            if self.era == 'A' and nxt is not None and nxt.page == r.page and 0 < nxt.base - r.base < 10 \
+                    and len(text) <= 12 and r.x0 > nxt.x0 + 20 \
+                    and (MARKER.match(nxt.segs[0].text.strip()) or nxt.segs[0].text.strip().startswith('[')) \
+                    and not any(self._is_cell_seg(s, r) for s in segs):
+                # The numerator of a fraction in the next part's reprint, set above its line ("GM" over
+                # "(c) In the equation g = d² what does G represent?", 2013 Ordinary p4), or in a note ("W" over
+                # "[Allow P = ₜ for …(3) ...]", 2021 Higher p5): not this part's answer.
+                continue
             # A question head: "QUESTION 1", "Question 1", "1.", "3. (a) (i)".
             m = QHEAD.match(segs[0].text.strip()) if segs else None
             if m and segs[0].x0 < 0.2 * self.width:
@@ -546,6 +578,7 @@ class Scheme:
             if not started:
                 continue
             # Part markers at the start of the row (each may be its own segment).
+            restart = None
             while segs:
                 head = segs[0].text.strip()
                 if BARE_MARKER.match(head) and segs[0].x0 < 0.2 * self.width:
@@ -556,12 +589,21 @@ class Scheme:
                 tok = mm.group(1)
                 is_roman = re.fullmatch(ROMAN_RE, tok) is not None
                 is_letter = re.fullmatch(LETTER_RE, tok) is not None
-                if is_roman and is_letter:          # "(i)": letter i or roman i
+                if is_roman and is_letter and self.era == 'A' and letter == 'h':
+                    # Older era: the census (read here, not passed in) says. Romans never run backwards, so
+                    # an "(i)" after (h)'s "(ii)" is the letter (2023 Higher Q7: "(h) Identify (i) the
+                    # conjugate acid, (ii) the conjugate base" then "(i) Copy, complete and balance", p21).
+                    leaves = self._leaves()
+                    is_roman = roman is None and not ((q, 'i', None) in leaves and (q, 'h', 'i') not in leaves)
+                elif is_roman and is_letter:          # "(i)": letter i or roman i
                     is_roman = not (letter == 'h' and roman is None and (q, 'h', 'i') not in self.census) \
                         and not (letter == 'h' and (q, 'i', None) in self.census and (q, 'h', 'i') not in self.census)
                 if is_roman and letter is not None or (is_roman and letter is None and tok != 'i'):
                     if roman is not None and tok == 'a':
                         pass
+                    if self.era == 'A' and roman in ROMANS and tok in ROMANS \
+                            and ROMANS.index(tok) <= ROMANS.index(roman) and (q, letter, tok, None) in units:
+                        restart = tok
                     roman, sub = tok, None
                     roman_x = segs[0].x0
                 elif tok in 'abcd' and roman is not None and roman_x is not None and segs[0].x0 > roman_x + 5 \
@@ -582,6 +624,25 @@ class Scheme:
                     segs = segs[1:]
             if not segs:
                 continue
+            if self.era == 'A':
+                # A figure's own lettering, bold or not: on an embedded picture, or (on a row with no mark)
+                # inside a drawn graph, diagram or ruled table ("W", "Z  Y", "Figure 18" on the reaction scheme
+                # reprinted in 2021 Higher p29; the axis numbers of a specimen graph).
+                priced = any(self._is_cell_seg(s, r) for s in segs) or DOT_CELL_A.search(text)
+                segs = [s for s in segs if not self._in_image(s)
+                        and (priced or not self._in_figure(r.page, (s.x0, s.y0, s.x1, s.y1)))]
+                if not segs:
+                    continue
+                if restart and segs[0].bold:
+                    # The romans start again under the same letter with NEW asks in the reprint's type ("(i) is
+                    # used to define the ampere, (ii) causes a filament bulb to produce incandescent light?" then
+                    # "(i) a 100 W filament bulb, (ii) a 25 W CFL", 2016 Higher Q6(c), p17): the second run has no
+                    # address of its own and its lines would be read into the first. Every roman of the letter
+                    # from that one on is marked; pc_cards refuses them. (A roman repeated before its ANSWER, in
+                    # regular type, is the scheme labelling the answer, and is read into its unit as before.)
+                    for k in [k for k in order if k[:2] == (q, letter) and k[2] in ROMANS
+                              and ROMANS.index(k[2]) >= ROMANS.index(restart)]:
+                        units[k].repeated = True
             u = unit()
             u.pages.add(r.page)
             body = [s for s in segs if not self._is_cell_seg(s, r)]
@@ -615,6 +676,16 @@ class Scheme:
             # A reprint line may open on a bracket in the older era, where its bold type alone tells it from
             # the answers ("(converging) lens.", 2023 Higher scheme p13).
             if reprint and not u.answers and not re.match(r'^\[' if self.era == 'A' else r'^[\[(]', btext):
+                inline = re.search(r'\s\(i\)\s', btext) if self.era == 'A' and roman is None else None
+                if inline and '(ii)' not in btext and (q, letter, 'i') in self._leaves():
+                    # A lead-in that runs into its first roman on the same line ("Define (i) force," over
+                    # "(ii) work.", 2023 Higher p7) where the paper's census counts each roman an ask: the
+                    # words before "(i)" are the letter's lead-in, the rest roman (i)'s own ask.
+                    u.reprint.append((r.page, btext[:inline.start()].strip()))
+                    roman, sub, roman_x = 'i', None, None
+                    u = unit()
+                    u.pages.add(r.page)
+                    btext = btext[inline.end():].strip()
                 u.reprint.append((r.page, btext))
                 if ctext:
                     u.tariff = ctext
@@ -644,6 +715,17 @@ class Scheme:
                 full = btext + (' ' + ctext if ctext else '')
                 first = ORDERED_A.search(full)
                 prev = u.answers[-1] if u.answers else None
+                anyk = ANY_CLOSE_A.search(full)
+                if anyk:
+                    # "any two… 6" closing a list of accepted answers (2013 Ordinary p13, tariff "2×6"; also
+                    # "any two…. 2×6" and, at the end of the list's last line, "..., etc any one…. 6"): a menu of
+                    # the lines above, each of the correct ones earning the price, as an ordered closing does.
+                    k = anyk.group(1).lower()
+                    ordered = [int(anyk.group(2))] * (int(k) if k.isdigit() else WORD[k])
+                    if full[:anyk.start()].strip():
+                        u.answers.append(Answer(full[:anyk.start()].strip(), None, r.page, box))
+                    u.answers.append(Answer(full[anyk.start():], None, r.page, box, ordered=ordered))
+                    continue
                 if first:
                     ordered = [int(m.group(2)) for m in ORDERED_ALL_A.finditer(full[first.start():])]
                     note = False
@@ -683,6 +765,12 @@ class Scheme:
                     inner = re.match(r'\[([^\]]*)', btext).group(1)
                     if len(re.findall(r'[A-Za-z]{3,}', inner)) >= 2:
                         note = True
+                    elif btext.endswith(']') and (re.search(r'(?:…|\.{2,})\s*\(?\s*\d', inner)
+                                                  or re.search(r'\(\s*[–−-]\s*\d\s*\)', inner)):
+                        # ... and so is a bracketed alternative with the marks it earns ("[15 ÷ 2.2 = 6.8……3]",
+                        # "[6 (kW h) …5]", 2013 Ordinary p4; "[4F ….(3)]", 2021 Higher p6) or loses ("[9 × 10²²
+                        # (–1)]", 2021 Higher p19).
+                        note = True
                 if not ctext and not note and not ordered and self._in_figure(r.page, box):
                     # Type inside a drawn graph or table with no mark beside it is the figure's own lettering
                     # (the axis numbers and titles of the scheme's specimen graph, "2500" ... "Force (N)", 2023
@@ -715,7 +803,29 @@ class Scheme:
                         out[n + 1].lead_tariff = tariff
         for u in out:
             u.answers = self._stack_fractions(u.answers)
+            if self.era != 'A':
+                continue
+            for a in u.answers:
+                closing = (ORDERED_A.search(a.text) or ANY_CLOSE_A.search(a.text)) if a.stacked else None
+                if closing:
+                    # A re-read line that also took in the list's closing words beside it on the page.
+                    a.text = a.text[:closing.start()].strip()
+                    continue
+                # A line re-read with its stacked fractions (or printed with its dots typed twice) still ends
+                # in its mark ("1/R = ... / 1/R = 4/9 …4", 2023 Higher p6): the mark is the cell, not words.
+                m = DOT_CELL_A.search(a.text) if a.text and not a.note and not a.ordered else None
+                if m and (a.cell is None or re.sub(r'\D', '', a.cell) == re.sub(r'\D', '', m.group(0))):
+                    a.cell = a.cell or m.group(0).strip()
+                    a.text = a.text[:m.start()].strip()
         return out
+
+    def _leaves(self):
+        """The paper census's leaves as (q, letter, roman), read once (older era only)."""
+        if not hasattr(self, '_leaf3'):
+            import paper_census as CEN
+            parts, _, _ = CEN.census_merged(SUBJECT, self.year, self.level)
+            self._leaf3 = {tuple(k[-3:]) for k in CEN.leaves_of(parts)}
+        return self._leaf3
 
     def _in_figure(self, page, box):
         """Whether `box` sits inside a drawn figure on the scheme page: a cluster of eight or more vector
@@ -724,7 +834,8 @@ class Scheme:
             self._figs = {}
         if page not in self._figs:
             pg = self.doc[page - 1]
-            drawings = pg.get_drawings()
+            # A page-sized background fill (2013 Ordinary p13) is not a figure.
+            drawings = [d for d in pg.get_drawings() if abs(fitz.Rect(d['rect'])) < 0.5 * abs(pg.rect)]
             figs = []
             for r in pg.cluster_drawings(drawings=drawings):
                 if r.width >= 60 and r.height >= 40 and \

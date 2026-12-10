@@ -52,8 +52,10 @@ def ledger_for(year, level, deferred=False):
         return None
 
 
-def census_leaves(year, level):
-    parts, texts, _ = CEN.census_merged(SUBJECT, year, level)
+def census_leaves(year, level, deferred=False):
+    # A deferred sitting is its own paper: never checked against June's census.
+    files = [PCC.PS.paper_path(year, level, deferred)] if deferred else None
+    parts, texts, _ = CEN.census_merged(SUBJECT, year, level, files=files)
     return CEN.leaves_of(parts), texts
 
 
@@ -167,7 +169,8 @@ class Sitting:
         self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
         self.figures = {}     # figure key -> catalogue entry
         self.where = {}       # reprint text -> the paper token it was lifted from
-        self.leaves, self.leaf_texts = census_leaves(year, level)
+        self.merged_words = {}  # letter key -> roman units whose rows (and words) its card carries
+        self.leaves, self.leaf_texts = census_leaves(year, level, deferred)
         self._merge_into_leaves()
         self._merge_inline_romans()
         self._cards()
@@ -211,6 +214,9 @@ class Sitting:
                 d.rows[parent.key] = d.rows.get(parent.key, []) + d.rows.pop(u.key)
                 d.problems.pop(parent.key, None)
                 d.in_joint[u.key] = parent.key
+                if u.reprint:
+                    # Its own printed words go on the letter's card, under its marker.
+                    self.merged_words.setdefault(parent.key, []).append(u)
 
     def lift(self, text, after):
         hit = self.draft.paper.lift(text, after=after)
@@ -310,6 +316,10 @@ class Sitting:
                         stems[-1] = rest
                     else:
                         stems.pop()
+            for kid in self.merged_words.get(u.key, []):
+                words = lifted.get(kid.key)
+                if words and PCC.PP.fold(words).strip() not in PCC.PP.fold(ask):
+                    ask = f'{ask}\n({kid.key[2]}) {words}'
             joint = d.joint.get(u.key)
             if joint:
                 # The parts one cell priced: each asked in its own printed words, under its marker.
@@ -509,7 +519,8 @@ class Sitting:
             t = ' '.join(texts.get(leaf, []) if isinstance(texts.get(leaf), list) else [texts.get(leaf) or ''])
             m = re.search(r'\((\d{1,3})\)\s*$', t)
             if m:
-                totals[(leaf[-3], leaf[-2])] = int(m.group(1))
+                # The older papers print a subtotal after each group of asks in a letter ((6), (12), (6)): add them.
+                totals[(leaf[-3], leaf[-2])] = totals.get((leaf[-3], leaf[-2]), 0) + int(m.group(1))
         sums = {}
         for c in self.cards:
             m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)(?:\(([a-r])\))?', c['questionRef'])

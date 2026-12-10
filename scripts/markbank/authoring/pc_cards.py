@@ -162,6 +162,16 @@ class Draft:
         self._price()
         if self.scheme.era == 'A':
             self._check_tariffs()
+            self._check_further()
+            again = [u for u in self.units if u.repeated]
+            if again:
+                self._refuse(again, 'its roman is printed twice under this letter (a second run of romans): the '
+                                    'two asks were read as one')
+                for parent, j in list(self.joint.items()):
+                    if any(k in {u.key for u in again} for k in j['units']):
+                        del self.joint[parent]
+                        for k in j['units']:
+                            self.in_joint.pop(k, None)
         # A jointly priced letter whose marker opens straight into its first
         # roman ("(a) (i) What is meant by ...") has no unit of its own.
         keys = [u.key for u in self.units]
@@ -330,6 +340,18 @@ class Draft:
                 return self._joint(units, pending, closing, sum(ordered))
             if len(units) != 1:
                 return self._refuse(units, f'ordered list across {len(units)} addresses')
+            # A list of accepted answers wrapped across lines ("large number of particles ..., in constant" /
+            # "motion, in rapid motion, ...", 2013 Ordinary p12): a line running to the right margin whose next
+            # line opens in lower case goes on in that line; each other line is an item of its own.
+            merged = []
+            for i, (_, a) in enumerate(pending):
+                prev = pending[i - 1][1] if i else None
+                if merged and prev.bbox and prev.page == a.page and prev.bbox[2] >= 0.8 * self.scheme.width \
+                        and re.match(r'^[a-z(]', a.text):
+                    merged[-1] += ' ' + a.text
+                else:
+                    merged.append(a.text)
+            texts = merged
             if len(options_of(texts)) < len(ordered):
                 # A single line of accepted answers cut at its own separators: "/" where no "//" is printed,
                 # else "," ("same size as object, same distance behind mirror ..., laterally inverted",
@@ -428,19 +450,61 @@ class Draft:
             self.problems.pop(u.key, None)
             self.in_joint[u.key] = parent
 
+    def _check_further(self):
+        """Era A: a further ask the scheme prints after a part's answers (pc_scheme) belongs to that part only
+        where the PAPER prints it before the part's mark total. Where a total stands between them ("(iii) the
+        electrical energy used by this circuit in 30 seconds. (21)", then "The phone's battery can be recharged
+        ... Explain the operation of a transformer. (15)", 2010 Higher paper p4), the ask opens a new group the
+        paper gives no address, and the unit is refused for its ledger rather than carded with it. Only a
+        ROMAN's further asks are checked: a letter of these papers prints several asks each with its own total
+        ("(a) ... Give an example of a thermometric property. (6) What are the two reference temperatures ...?
+        (12)", 2010 Higher p4), all of them the letter's."""
+        total = re.compile(r'\(\s*\d{1,3}\s*\)\s*$')
+        for u in self.units:
+            if not u.further or u.key in self.problems or u.key[2] is None:
+                continue
+            own = ' '.join(t for _, t in u.reprint[:u.further[0][0]])
+            hit = self.paper.lift(own) if len(PP.tokens(own)) >= 2 else None
+            if not hit or hit[1] < 0.85:
+                continue
+            for start, _, _ in u.further:
+                nxt = [t for _, t in u.reprint[start:]]
+                more = self.paper.lift(' '.join(nxt[:2]), after=hit[3]) if nxt else None
+                if not more or more[1] < 0.85 or more[2] <= hit[3]:
+                    continue
+                segs = range(self.paper.owner[hit[3]], self.paper.owner[more[2]] + 1)
+                printed = [self.paper.segs[i].text for i in segs if total.search(self.paper.segs[i].text)]
+                if printed:
+                    self._refuse([u], f'a further ask printed after this part\'s total '
+                                      f'{total.search(printed[0]).group(0).strip()} in the paper has no address')
+                    break
+
     def _check_tariffs(self):
         """Era A prints each ask's tariff beside its reprint ("2×3", "4, 2", "2×3 or 6"): a unit's drafted rows
         must pay exactly that (routes counted once, a menu at the sum of its steps), and a joint card the
         sum of its parts' tariffs. Any other total means the lines were read wrong; the unit is refused for
         its ledger rather than carded."""
-        for u in self.units:
-            want = tariff_total(u.tariffs)
+        for i, u in enumerate(self.units):
+            tariffs = ([u.lead_tariff] if u.lead_tariff else []) + u.tariffs
+            want = tariff_total(tariffs)
             if want is None or u.key not in self.rows:
                 continue
             got = rows_total(self.rows[u.key])
-            if got != want:
+            if got == want:
+                continue
+            # One tariff may price this part with the romans after it that print none of their own ("Identify
+            # (i) the conjugate acid,  2×3" over "(ii) the conjugate base", 2023 Higher p21; "State whether a
+            # change occurs in  3×3" over (iv), (v), (vi), p13): their rows are added in until the sum is met.
+            total = got
+            for v in self.units[i + 1:]:
+                if total is None or total >= want or v.key[:2] != u.key[:2] or v.key[2] is None \
+                        or v.tariffs or v.lead_tariff or v.key not in self.rows:
+                    break
+                more = rows_total(self.rows[v.key])
+                total = None if more is None else total + more
+            if total != want:
                 self._refuse([u], f'rows pay {got if got is not None else "unequal routes"} against the printed '
-                                  f'tariff {" + ".join(u.tariffs)}')
+                                  f'tariff {" + ".join(tariffs)}')
         by_key = {u.key: u for u in self.units}
         for parent, j in list(self.joint.items()):
             parts = [by_key[k] for k in j['units'] if k in by_key]

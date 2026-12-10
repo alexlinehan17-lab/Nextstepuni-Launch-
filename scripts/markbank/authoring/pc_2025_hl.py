@@ -318,3 +318,8 @@ LEDGER.update({
 # 'any' can now join two lines (8 Dec 2026, coordinator): the two wrapped menus.
 LEDGER['Q7(g)'] = {**LEDGER.get('Q7(g)', {}), 'rows': [('any', [[0, 1]], 2, [4, 2], {'sep': '/'})]}
 LEDGER['Q9(a)(iii)'] = {**LEDGER.get('Q9(a)(iii)', {}), 'rows': [('any', [[0, 1]], 2, [4, 2], {'sep': '/'})]}
+
+# 9 Dec 2026 (coordinator): the long-distance transmission of electrical energy at high voltage and as
+# alternating current is alternating current's topic (the reader filed it under potential difference); the
+# Atlas's StudyClix heading for this part agrees (test/studyclixQuestionParity).
+LEDGER['Q1(m)'] = {**LEDGER.get('Q1(m)', {}), 'topic': 'physics-and-chemistry-6-17'}

@@ -38,6 +38,8 @@ def fold(text):
 
 
 def tokens(text):
+    # (A rewording such as the scheme's "SI" for the paper's "S.I." is settled in the sitting's ledger with
+    # 'question': folding full stops here would shift the token-to-text mapping _text cuts by.)
     return re.findall(r'[a-z0-9]+', fold(text))
 
 
@@ -70,7 +72,9 @@ class Paper:
         best = None
         n = len(want)
         # Candidate windows: every place the first or second rarest word occurs.
-        anchors = sorted(set(want), key=lambda w: self.toks.count(w))[:3]
+        # Rarest words first, ties in the reprint's own order: never the order of a Python set, so the lift
+        # does not depend on the hash seed (it did: 2026 OL drafted 147 or 148 cards from run to run).
+        anchors = sorted(set(want), key=lambda w: (self.toks.count(w), want.index(w)))[:3]
         starts = set()
         for a in anchors:
             off = want.index(a)
