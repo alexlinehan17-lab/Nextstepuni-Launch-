@@ -59,7 +59,9 @@ def rebuild():
     assert reconciliation['open'] == 0
     assert all(not reconciliation[k] for k in ('orphans', 'unparsed', 'staleExclusions'))
     baseline_path = 'scripts/markbank/coverage-baseline.json'
-    main = json.loads(subprocess.check_output(['git', 'show', '929a84a548a4de9d10409a2990a4013a7ba4cb3e:' + baseline_path]))
+    # The independent checkout is pinned by the workflow; no historical fetch
+    # is needed in this QA branch to read the main baseline.
+    main = json.loads((ROOT / '.serving-main-baseline' / baseline_path).read_text())
     actual = json.loads((ROOT / baseline_path).read_text())
     assert actual.keys() == main.keys()
     assert all(actual[k] == main[k] for k in main if k != 'accounting')
