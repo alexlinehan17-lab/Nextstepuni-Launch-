@@ -4,8 +4,8 @@
   "sources": 52470
  },
  "cuts": {
-  "checked": 5003,
-  "reference_not_read": 75
+  "checked": 5067,
+  "reference_not_read": 139
  },
  "files": {
   "accounting": "c5392dcb79ac531f",
@@ -16,7 +16,7 @@
   "biology": "fdd063efac04f08a",
   "business": "b4802a14f32ec589",
   "chemistry": "04742ddc9021ea2a",
-  "classical-studies": "99e53a0053940f8f",
+  "classical-studies": "d68d40bbe58b05ed",
   "computer-science": "e59398ce5c3e40c4",
   "economics": "ede3bd34963b283c",
   "engineering": "3702792cfb251093",
@@ -26,6 +26,7 @@
   "german": "d6562064e6547d52",
   "history": "47ef11124ac090ab",
   "home-economics": "e89e28941b8624c0",
+  "irish": "a2a68d6bc218dc0c",
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "latin": "6e4193c71d104f9b",
