@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-10T18:24:23.100236+00:00",
+  "status": "25_ORDINARY_2012_LITERATURE_SOURCE_CONTRACTS_AND_CROPS_OWNER_REVIEWED_PENDING_INDEPENDENT_ACCEPTANCE",
+  "files": {
+    "ordinary-literature-source-contracts.json": "3a5b38374315aae5095212111db6673a74f48e0351cdb9a186d95f5a947abcc9",
+    "ordinary-literature-source-regions-prepared.json": "4894c6812dab25020a80608422d85c4fb6fb4f73f78c810d552c491d50174968",
+    "ordinary-literature-original-freeze-review.json": "f3480683f577f19920641d7a7d851f61cbd375e515ad274b619deed094cad56b",
+    "ordinary-literature-actual-crop-review.json": "76dfe409a5976682472a4ce5b7571d5c68d3d86b91b1e037196a00e5572f5ab8",
+    "ordinary-literature-filings-and25-source-categories.json": "868afb10c89f6f7a2b53efcdfd1d85029abae38539e330a528060ad80f261ed5",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "tasks": 25,
+  "optionalMarks": 600,
+  "uniqueCropImagesActuallyViewed": 62,
+  "regionReferences": 67,
+  "auditCategories": 25,
+  "criticalRequirements": [
+    "T7iii andT7iv whole50 impressions each cap at35 if either named required area omitted; no inferred25/25.",
+    "T7ib published guidance only15marks Impression; no substantive model answer published.",
+    "T5iv at leastthreecharacters remains one whole50 analytical response.",
+    "T6ia bothwarningpoints required within whole15, no invented split.",
+    "T6ivc source13/12 retains both hisownfuture and descendants.",
+    "Complete Ordinary general guidance including cumulativecredit remains applicable."
+  ],
+  "headingGaps": [
+    "t7iii",
+    "t7iv"
+  ],
+  "remaining": [
+    "Independent original-first source/crop/filing comparison",
+    "Concrete card proposals with faithful controls/caps and honest limited-guidance presentation",
+    "Current approved-frame normal/Study phone/laptop light/dark QA",
+    "Preservation/latest-head required checks/serialized merge/live verification"
+  ],
+  "productImported": false,
+  "releaseAccepted": false
+}
