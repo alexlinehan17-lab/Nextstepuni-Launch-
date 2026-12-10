@@ -25,7 +25,7 @@ import { beforeAll, describe, expect, test } from 'vitest';
 import { builtDecks, loadAuthoredCards } from '../components/MarkBank/deck';
 import { ADDED_SOURCE, PICTURE_CUT_FILES, withPictureCuts, type PictureCuts } from '../components/MarkBank/pictureCuts';
 import type { CardSourceMaterial, SecCard } from '../types/markBank';
-import { pictureFault } from '../scripts/markbank/pictures/pointsAt.mjs';
+import { pictureFault, showsBeforeAnswer } from '../scripts/markbank/pictures/pointsAt.mjs';
 import { receiptFor } from '../scripts/markbank/pictures/receipt.mjs';
 
 const ROOT = join(__dirname, '..');
@@ -57,6 +57,20 @@ const found = {
   seen: new Map<string, Set<string>>(),          // subject -> ids of its cards that have an entry
   measuredFrom: new Map<string, Map<string, SecCard>>(),
   shown: new Map<string, SecCard>(),             // the named cards, as the app shows them
+  ownFiguresLeft: [] as string[],                // figures and tables cut by their author, left behind the button (rule 4)
+};
+
+// build.py rule 4 (own_regions.own_figure_cuts): the figures and tables a question works from, cut by the source's
+// author to the question's own regions, go on the card as cut, whether or not the card's words say "the table"
+// (finding 3ac98797: an Accounting part (b) that asks for advice "using relevant ratios").
+const ownFigureRegions = (card: SecCard) => {
+  const source = card.sourceMaterial;
+  if (!source || source.kind !== 'source-table' || isScheme(source) || source.displayInline || source.sourceFileid) return null;
+  const regions = source.regions ?? [];
+  if (!regions.length || regions.some(region => !Array.isArray(region) && region.rotate)) return null;
+  const shows = showsBeforeAnswer(card);
+  if (shows.printedQuestion || shows.picture || shows.onCard.length) return null;
+  return regions.map((region, i) => Array.isArray(region) ? [source.pages[i], ...region] : [region.p, ...region.r]);
 };
 // The card the report started from, and the three blemishes Alex asked to have fixed (5 December 2026: "(2) Yes").
 const NAMED = ['geography-2010-hl-p1-q1', 'econ-2016-hl-sa-q1-b-ii', 'eng-2025-ol-q7-a-i', 'de-2022-ol-at-b'];
@@ -95,6 +109,14 @@ beforeAll(async () => {
           if (!sourcesOf(after).some(source => source?.printedWords && source.onCardCut && source.regions?.length)) found.printedWordsWrong.push(`${before.id}: no cut`);
         }
       }
+      const own = ownFigureRegions(before);
+      if (own) {
+        const drawn = after.sourceMaterial;
+        const pieces = (drawn?.regions ?? []).map(region => Array.isArray(region) ? null : [region.p, ...region.r]);
+        const same = pieces.length === own.length && pieces.every((piece, i) => piece !== null
+          && piece.every((value, j) => Math.abs(value - own[i][j]) <= 1e-4));
+        if (!(drawn?.displayInline && drawn.onCardCut && same)) found.ownFiguresLeft.push(before.id);
+      }
       const fault = pictureFault(after);
       if (fault) found.faults.set(after.id, `${fault.fault}: ${fault.why}`);
       if (NAMED.includes(after.id)) found.shown.set(after.id, after);
@@ -111,6 +133,12 @@ describe('Mark Bank: what a question points at is on the card', () => {
     // A card that no longer has the fault comes off the list.
     expect(stale).toEqual([]);
     for (const reason of Object.values(residue)) expect(reason.length).toBeGreaterThan(20);
+  });
+
+  test('the figures and tables a question works from are on the card as their author cut them', () => {
+    // A card here was authored after its subject's cuts were measured:
+    // python3 scripts/markbank/pictures/build.py --subject <subject>, then verify.py (test/markBankPicturesOwnFigures.test.ts).
+    expect(found.ownFiguresLeft).toEqual([]);
   });
 
   test('the card the report started from shows its photographs on the card', () => {
