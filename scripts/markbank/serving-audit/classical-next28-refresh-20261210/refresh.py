@@ -29,8 +29,8 @@ repo = 'alexlinehan17-lab/Nextstepuni-Launch-'
 canonical = cfg['canonicalHead']
 main, footer, base = cfg['main'], cfg['footerMerge'], cfg['mergeBase']
 known_main = cfg['locallyAvailableMain']
-assert canonical == 'c0c5d96d78f66e44a05bce18692164020e5ee6a7'
-assert base == '4fd81dc822bd36437e31c13b0fb951f2af9e9658'
+assert canonical == 'ac3e50e0d95dff9828e0a9ae44c3eda8fc85b867'
+assert base == 'b303024a12345a8244d1d40bf96eee719386dbc8'
 assert all(re.fullmatch(r'[0-9a-f]{40}', value) for value in [main, footer, base, canonical, known_main])
 assert re.fullmatch(r'[0-9a-f]{64}', cfg['mergedStatusNoticeSha256'])
 sha = lambda body: hashlib.sha256(body).hexdigest()
@@ -62,6 +62,8 @@ hebrew = api('pulls/569')
 assert hebrew['merged'] is True and hebrew['merge_commit_sha'] == cfg['hebrewMerge']
 picture_gate = api('pulls/573')
 assert picture_gate['merged'] is True and picture_gate['merge_commit_sha'] == cfg['pictureGateMerge']
+picture_dupes = api('pulls/574')
+assert picture_dupes['merged'] is True and picture_dupes['merge_commit_sha'] == cfg['pictureDuplicateMerge']
 assert api('git/ref/heads/main')['object']['sha'] == main, 'Refresh inputs to the new current main'
 assert api('pulls/521')['head']['sha'] == canonical, 'Do not replace an advanced owner branch'
 assert api(f'compare/{footer}...{main}')['status'] in ['ahead', 'identical']
@@ -117,6 +119,8 @@ generated = [
     'data/atlasModel/classical-studies.json',
     'scripts/markbank/coverage-baseline.json',
     'test/fixtures/atlasModelKnownMisses.json',
+    'components/MarkBank/cards/pictures/classical-studies.json',
+    'scripts/markbank/pictures/verify-receipt.json',
 ]
 assert set(conflicts) <= set(generated), f'Unreviewed non-generated conflict: {conflicts}'
 run('materialize-native-merge-tree', ['git', 'read-tree', '--reset', '-u', tree])
@@ -155,7 +159,39 @@ run('regenerate-atlas-presence', ['npx', '--no-install', 'vitest', 'run',
     'test/atlasModelChecks.test.ts', '-t', 'runs both checks across every subject', '--maxWorkers=1'],
     env={'ATLAS_MISSES_WRITE': '1'})
 
+# All supplementary source downloads stay on this ephemeral runner, never the Mac.
+import urllib.request, urllib.parse
+extra = out.parent / 'classical574-picture-extra'
+extra.mkdir(exist_ok=False)
+extra_receipt = []
+for item in cfg['extraPapers']:
+    assert item['bytes'] < 24 * 1024**2
+    target = extra / item['path']
+    target.parent.mkdir(parents=True, exist_ok=True)
+    url = 'https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/' + urllib.parse.quote(item['storagePath'], safe='') + '?alt=media'
+    with urllib.request.urlopen(url, timeout=90) as response:
+        assert response.status == 200
+        body = response.read(item['bytes'] + 1)
+    assert len(body) == item['bytes'] and sha(body) == item['sha256'], item['path']
+    target.write_bytes(body)
+    extra_receipt.append(item)
+(out / 'picture-extra-source-receipt.json').write_text(json.dumps(extra_receipt, indent=2) + '\n')
+picture_env = {'MARKBANK_PICTURES_EXTRA': str(extra), 'MARKBANK_PICTURES_CACHE': str(out.parent / 'classical574-layout-cache')}
+run('regenerate-classical-pictures', ['python3', 'scripts/markbank/pictures/build.py', '--subject', 'classical-studies', '--jobs', '2'], env=picture_env)
+# No new task in the reviewed28 needs a picture: rebuilding must retain exactly main's corrected214 entries.
+picture_path = 'components/MarkBank/cards/pictures/classical-studies.json'
+assert json.loads((root / picture_path).read_text()) == json.loads(git('show', main + ':' + picture_path))
+run('verify-whole-bank-pictures', ['python3', 'scripts/markbank/pictures/verify.py'], env=picture_env)
+verification_path = 'scripts/markbank/pictures/verify-receipt.json'
+verification = json.loads((root / verification_path).read_text())
+old_verification = json.loads(git('show', main + ':' + verification_path))
+assert not verification['attached']['missing'] and not verification['unreadable']
+for key in ['furniture', 'lead_ins', 'neighbours', 'wrong_page_repaired', 'files', 'cuts']:
+    assert verification[key] == old_verification[key], ('Unexpected picture verification change', key)
+(out / 'picture-verification.json').write_text(json.dumps(verification, indent=2) + '\n')
+
 owned = set(git('diff', '--name-only', base, canonical).splitlines())
+owned.add('scripts/markbank/pictures/verify-receipt.json')
 # The generated delta must remain inside the original #521 scope.
 changed = set(git('diff', '--name-only', main).splitlines())
 assert changed <= owned, f'Unexpected generated/product changes: {sorted(changed - owned)}'
@@ -205,7 +241,7 @@ assert sum(p.stat().st_size for p in out.iterdir() if p.is_file()) < 256 * 1024*
 receipt = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
     'status': 'REMOTE_MERGE_REBUILD_AND_PRESERVATION_PASS_NOT_UI_OR_RELEASE_ACCEPTANCE',
     'footerTestMerge': cfg['footerTestMerge'], 'hebrewMerge': cfg['hebrewMerge'],
-    'pictureGateMerge': cfg['pictureGateMerge'],
+    'pictureGateMerge': cfg['pictureGateMerge'], 'pictureDuplicateMerge': cfg['pictureDuplicateMerge'],
     'canonical': canonical, 'main': main, 'locallyAvailableMain': known_main, 'footerMerge': footer, 'mergeBase': base,
     'mergedHead': merged, 'mergedTree': merged_tree, 'conflictsRegenerated': conflicts,
     'productPathsChangedFromMain': sorted(changed), 'authoredCardsPreserved': len(old_cards),

@@ -1,12 +1,57 @@
 {
-  "canonicalHead": "c0c5d96d78f66e44a05bce18692164020e5ee6a7",
-  "mergeBase": "4fd81dc822bd36437e31c13b0fb951f2af9e9658",
-  "main": "b303024a12345a8244d1d40bf96eee719386dbc8",
+  "canonicalHead": "ac3e50e0d95dff9828e0a9ae44c3eda8fc85b867",
+  "mergeBase": "b303024a12345a8244d1d40bf96eee719386dbc8",
+  "main": "1809e8c9e4875bae03e33c6baacab3bb43168ed1",
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
   "footerTestMerge": "dbeb2b009059b23d4794481a8244a79dc902a68d",
-  "mergedStatusNoticeSha256": "ec45e0e0fb0eba5a021c88a94e7cb7fed3ab4bbf23d80b3ca3c2f90c6250f5c0",
-  "state": "ACTIVATED_AFTER573_PRESERVE_SHARED_PICTURE_GATE_AND_REBUILD_CLASSICAL",
+  "mergedStatusNoticeSha256": "163dde9898674e34c2edf064702e53239dfd1c39c25055cab636a81f27ca9f18",
+  "state": "AFTER574_REBUILD_CLASSICAL_PICTURES_VERIFY_WHOLE_BANK_AND_PRESERVE",
   "locallyAvailableMain": "b303024a12345a8244d1d40bf96eee719386dbc8",
   "hebrewMerge": "4fd81dc822bd36437e31c13b0fb951f2af9e9658",
-  "pictureGateMerge": "b303024a12345a8244d1d40bf96eee719386dbc8"
+  "pictureGateMerge": "b303024a12345a8244d1d40bf96eee719386dbc8",
+  "pictureDuplicateMerge": "1809e8c9e4875bae03e33c6baacab3bb43168ed1",
+  "extraPapers": [
+    {
+      "path": "exampapers/2015/LC014ALPC00EV.pdf",
+      "storagePath": "papers/lc/art/2015/paper/LC014ALPC00EV.pdf",
+      "bytes": 13812576,
+      "sha256": "bcaee12fed15aa7e71acae3c1f018aa3ab88f948e3451682c95541b109345fbf"
+    },
+    {
+      "path": "exampapers/2016/LC014ALPC00EV.pdf",
+      "storagePath": "papers/lc/art/2016/paper/LC014ALPC00EV.pdf",
+      "bytes": 11658380,
+      "sha256": "5f4427c475bfcae3cc62e3d71b190170f40ee5be82c000387297d7e81cc1fc77"
+    },
+    {
+      "path": "exampapers/2015/LC014GLPC00EV.pdf",
+      "storagePath": "papers/lc/art/2015/paper/LC014GLPC00EV.pdf",
+      "bytes": 12546039,
+      "sha256": "f8e34bd14e171a620bae72c02ff24dbfccd7c53b52a7b968c0bd7e04250af666"
+    },
+    {
+      "path": "exampapers/2016/LC014GLPC00EV.pdf",
+      "storagePath": "papers/lc/art/2016/paper/LC014GLPC00EV.pdf",
+      "bytes": 13940107,
+      "sha256": "63be2688adc3767dc72a05f091b4cfae9614a7bea9f91ae878e587eb4ea952ac"
+    },
+    {
+      "path": "exampapers/2017/LC014GLPC00EV.pdf",
+      "storagePath": "papers/lc/art/2017/paper/LC014GLPC00EV.pdf",
+      "bytes": 15670502,
+      "sha256": "29b96adf76702b09ee819d1f9704b2b63ecc9b3fb33a880a475831bb9e2cc81b"
+    },
+    {
+      "path": "exampapers/2024/LC005CLP003EV.pdf",
+      "storagePath": "papers/lc/geography/2024/paper/LC005CLP003EV.pdf",
+      "bytes": 14358379,
+      "sha256": "b7f80dfe3f1042c6c1d21ec6af4b14f212cd183149b2d1d8829c756cd8338298"
+    },
+    {
+      "path": "exampapers/2025/LC005CLP003EV.pdf",
+      "storagePath": "papers/lc/geography/2025/paper/LC005CLP003EV.pdf",
+      "bytes": 19789910,
+      "sha256": "b50427795ae9007aba9d8cdc6ad71c59d6ef9f06ff995718a080e044f84456fe"
+    }
+  ]
 }

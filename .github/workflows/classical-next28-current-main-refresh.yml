@@ -11,7 +11,7 @@ on:
 jobs:
   merge-rebuild-preserve:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           path: app
-          ref: c0c5d96d78f66e44a05bce18692164020e5ee6a7
+          ref: ac3e50e0d95dff9828e0a9ae44c3eda8fc85b867
           filter: blob:none
           fetch-depth: 1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
