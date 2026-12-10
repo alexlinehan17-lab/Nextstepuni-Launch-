@@ -11,7 +11,7 @@ on:
 jobs:
   merge-rebuild-preserve:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
     steps:

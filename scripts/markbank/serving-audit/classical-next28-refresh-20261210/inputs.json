@@ -5,7 +5,7 @@
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
   "footerTestMerge": "dbeb2b009059b23d4794481a8244a79dc902a68d",
   "mergedStatusNoticeSha256": "163dde9898674e34c2edf064702e53239dfd1c39c25055cab636a81f27ca9f18",
-  "state": "AFTER574_REBUILD_CLASSICAL_PICTURES_VERIFY_WHOLE_BANK_AND_PRESERVE",
+  "state": "AFTER574_STAGE_PINNED_ORIGINALS_ON_RUNNER_REBUILD_AND_VERIFY",
   "locallyAvailableMain": "b303024a12345a8244d1d40bf96eee719386dbc8",
   "hebrewMerge": "4fd81dc822bd36437e31c13b0fb951f2af9e9658",
   "pictureGateMerge": "b303024a12345a8244d1d40bf96eee719386dbc8",
@@ -53,5 +53,6 @@
       "bytes": 19789910,
       "sha256": "b50427795ae9007aba9d8cdc6ad71c59d6ef9f06ff995718a080e044f84456fe"
     }
-  ]
+  ],
+  "pictureCorpusManifestSha256": "243403a7753330898495879f822fb481308819826321c5df1ad2a57c9b8d9dee"
 }

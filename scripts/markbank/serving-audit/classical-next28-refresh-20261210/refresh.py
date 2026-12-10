@@ -159,27 +159,20 @@ run('regenerate-atlas-presence', ['npx', '--no-install', 'vitest', 'run',
     'test/atlasModelChecks.test.ts', '-t', 'runs both checks across every subject', '--maxWorkers=1'],
     env={'ATLAS_MISSES_WRITE': '1'})
 
-# All supplementary source downloads stay on this ephemeral runner, never the Mac.
-import urllib.request, urllib.parse
-extra = out.parent / 'classical574-picture-extra'
-extra.mkdir(exist_ok=False)
-extra_receipt = []
-for item in cfg['extraPapers']:
-    assert item['bytes'] < 24 * 1024**2
-    target = extra / item['path']
-    target.parent.mkdir(parents=True, exist_ok=True)
-    url = 'https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/' + urllib.parse.quote(item['storagePath'], safe='') + '?alt=media'
-    with urllib.request.urlopen(url, timeout=90) as response:
-        assert response.status == 200
-        body = response.read(item['bytes'] + 1)
-    assert len(body) == item['bytes'] and sha(body) == item['sha256'], item['path']
-    target.write_bytes(body)
-    extra_receipt.append(item)
-(out / 'picture-extra-source-receipt.json').write_text(json.dumps(extra_receipt, indent=2) + '\n')
-picture_env = {'MARKBANK_PICTURES_EXTRA': str(extra), 'MARKBANK_PICTURES_CACHE': str(out.parent / 'classical574-layout-cache')}
+# Stage the ignored original corpus only on this ephemeral runner. The manifest
+# pins existing source bytes; the staging helper derives needed files from the
+# exact current authored runtime and picture indexes. Originals never enter the
+# returned artifact or the Mac.
+assert sha((helpers / 'picture-corpus-manifest.json').read_bytes()) == cfg['pictureCorpusManifestSha256']
+run('stage-required-picture-originals', ['python3', str(helpers / 'stage-picture-corpus.py'),
+    '--checkout', str(root), '--helpers', str(helpers),
+    '--receipt', str(out / 'picture-corpus-receipt.json')])
+picture_env = {'MARKBANK_PICTURES_CACHE': str(out.parent / 'classical574-layout-cache')}
 run('regenerate-classical-pictures', ['python3', 'scripts/markbank/pictures/build.py', '--subject', 'classical-studies', '--jobs', '2'], env=picture_env)
 # No new task in the reviewed28 needs a picture: rebuilding must retain exactly main's corrected214 entries.
 picture_path = 'components/MarkBank/cards/pictures/classical-studies.json'
+(out / 'rebuilt-classical-pictures.json').write_bytes((root / picture_path).read_bytes())
+(out / 'main-classical-pictures.json').write_text(git('show', main + ':' + picture_path) + '\n')
 assert json.loads((root / picture_path).read_text()) == json.loads(git('show', main + ':' + picture_path))
 run('verify-whole-bank-pictures', ['python3', 'scripts/markbank/pictures/verify.py'], env=picture_env)
 verification_path = 'scripts/markbank/pictures/verify-receipt.json'
