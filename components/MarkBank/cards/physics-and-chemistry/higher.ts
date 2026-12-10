@@ -3442,7 +3442,7 @@ export const CARDS: SecCard[] = [
     year: 2025, level: "higher",
     paperFileid: "LC023ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
-    id: "pc-2025-hl-q1-m", topicId: "physics-and-chemistry-6-6", conceptId: "2025-hl-q1-m",
+    id: "pc-2025-hl-q1-m", topicId: "physics-and-chemistry-6-17", conceptId: "2025-hl-q1-m",
     section: "I", questionRef: "2025 HL Q1(m)",
     questionText: "State one advantage of using (i) high voltages (ii) alternating current in the long-distance transmission of electrical energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
