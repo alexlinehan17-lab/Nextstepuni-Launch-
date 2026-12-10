@@ -1,0 +1,42 @@
+name: Classical2012 existing13 model diagnostic
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2012-source-review-20261210]
+    paths:
+      - .github/workflows/classical-2012-existing13-model.yml
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/higher-existing-shapes13-*.json
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-higher-existing-shapes13.mjs
+jobs:
+  current-model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: source
+          sparse-checkout: scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 8797df1ec5a756900dc3c99cc8d57a3b93d790d4
+          path: model
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /types/markBank.ts
+            /utils/markBankPublishedAllocations.mjs
+            /utils/markBankConditionalMarks.mjs
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22.23.5
+      - name: Reconcile exact candidates against unchanged pinned main
+        run: node --experimental-strip-types source/scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-higher-existing-shapes13.mjs
+        env:
+          MODEL_ROOT: ${{ github.workspace }}/model
+          DIAGNOSTIC_OUTPUT: ${{ runner.temp }}/existing13-model
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: classical2012-existing13-model
+          path: ${{ runner.temp }}/existing13-model
+          retention-days: 14
