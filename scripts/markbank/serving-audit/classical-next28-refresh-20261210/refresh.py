@@ -52,6 +52,7 @@ def run(name, command, allowed=(0,), env=None):
     (out / 'steps.json').write_text(json.dumps(steps, indent=2) + '\n')
     print(name, result.returncode, flush=True)
     assert result.returncode in allowed, f'{name} failed; see retained log'
+    return result.returncode
 
 pr = api('pulls/571')
 assert pr['merged'] is True and pr['merge_commit_sha'] == footer
@@ -166,13 +167,35 @@ merged = subprocess.check_output(['git', 'commit-tree', merged_tree, '-p', canon
 subprocess.run(['git', 'update-ref', 'HEAD', merged, main], cwd=root, check=True)
 assert not git('status', '--porcelain', '-uno')
 assert git('rev-list', '--parents', '-n', '1', merged).split() == [merged, canonical, main]
+(out / 'candidate-merge-receipt.json').write_text(json.dumps({
+    'canonical': canonical, 'main': main, 'mergedHead': merged, 'mergedTree': merged_tree,
+    'status': 'UNACCEPTED_CANDIDATE_BEFORE_REQUIRED_CHECKS'}, indent=2) + '\n')
 
-run('required-targeted-tests', ['npx', '--no-install', 'vitest', 'run',
+test_exit = run('required-targeted-tests', ['npx', '--no-install', 'vitest', 'run',
     'test/classical2011HigherNextBatch.test.tsx', 'test/markBankCardPreservation.test.ts',
     'test/curriculumRegistry.test.ts', 'test/markBankDeck.test.ts',
     'test/markBankPublishedAllocationFooter.test.tsx', 'test/markBankPublishedAllocations2011.test.tsx',
     'test/classicalStudiesExamTopics.test.ts', 'test/studyclixQuestionParity.test.ts',
-    'test/classicalNumericAssessmentCompleteness.test.tsx', '--maxWorkers=1'])
+    'test/classicalNumericAssessmentCompleteness.test.tsx', '--maxWorkers=1'], allowed=(0, 1))
+known_shared_failure = None
+if test_exit:
+    # Preserve the exact observed failure and continue only to produce a reviewable
+    # candidate. This is not a pass, suppression, or permission to release.
+    finding_bytes = (helpers / 'published-allocation-footer-live-fixture-finding.json').read_bytes()
+    assert sha(finding_bytes) == cfg['knownSharedTestFindingSha256']
+    finding = json.loads(finding_bytes)
+    assert sha((root / finding['sourceTestPath']).read_bytes()) == finding['sourceTestSha256']
+    log = re.sub(r'\x1b\[[0-9;]*m', '', (out / 'required-targeted-tests.log').read_text())
+    failures = re.findall(r'^\s*FAIL\s+([^\n]+)', log, flags=re.M)
+    assert len(failures) == 1 and failures[0] == (
+        'test/markBankPublishedAllocationFooter.test.tsx > a published allocation is never named as a missing item > finds the live published-allocation cards in the decks')
+    assert 'AssertionError: expected 29 to be greater than 29' in log
+    assert re.search(r'Tests\s+1 failed\s*\|\s*687 passed\s*\(688\)', log)
+    assert 'Unhandled Errors' not in log and 'Unhandled Rejection' not in log
+    known_shared_failure = {'findingSha256': sha(finding_bytes), 'passed': 687, 'failed': 1,
+                            'owner': 'Claude', 'releaseAccepted': False}
+    (out / 'known-shared-test-failure.json').write_bytes(finding_bytes)
+    print('KNOWN_SHARED_TEST_FAILURE_RETAINED_NOT_A_RELEASE_PASS', flush=True)
 run('application-types', ['npm', 'run', 'typecheck'], env={'NODE_OPTIONS': '--max-old-space-size=6144'})
 run('test-types', ['npm', 'run', 'typecheck:test'], env={'NODE_OPTIONS': '--max-old-space-size=6144'})
 run('own-tests-lint', ['npx', '--no-install', 'eslint', 'test/classical2011HigherNextBatch.test.tsx',
@@ -192,7 +215,9 @@ assert bundle.stat().st_size <= 32 * 1024**2, 'Never download an unexpectedly la
 run('verify-bundle', ['git', 'bundle', 'verify', str(bundle)])
 assert sum(p.stat().st_size for p in out.iterdir() if p.is_file()) < 256 * 1024**2
 receipt = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
-    'status': 'REMOTE_MERGE_REBUILD_AND_PRESERVATION_PASS_NOT_UI_OR_RELEASE_ACCEPTANCE',
+    'status': ('REMOTE_CANDIDATE_KNOWN_SHARED_TEST_FAILURE_NOT_RELEASE_ACCEPTED' if known_shared_failure
+               else 'REMOTE_MERGE_REBUILD_AND_PRESERVATION_PASS_NOT_UI_OR_RELEASE_ACCEPTANCE'),
+    'knownSharedTestFailure': known_shared_failure,
     'canonical': canonical, 'main': main, 'locallyAvailableMain': known_main, 'footerMerge': footer, 'mergeBase': base,
     'mergedHead': merged, 'mergedTree': merged_tree, 'conflictsRegenerated': conflicts,
     'productPathsChangedFromMain': sorted(changed), 'authoredCardsPreserved': len(old_cards),
