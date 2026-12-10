@@ -1,0 +1,143 @@
+{
+  "status": "WHOLE_SOURCE_PAGES_REVIEWED_REGIONS_PREPARED_NOT_CROP_ACCEPTANCE",
+  "pages": [
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 2,
+      "image": "exampapers-LC008ALP004EV/page-2.png",
+      "sha256": "680b91d88916d9f3d11e0222808f677165b55955b25f334e4e6f878e10b718ec",
+      "actuallyViewed": false,
+      "actuallyViewedAgain": true,
+      "viewedAt": "2026-12-10T17:09:49.574809+00:00"
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 3,
+      "image": "exampapers-LC008ALP004EV/page-3.png",
+      "sha256": "e272694abaa2d0af81a17a436c8708109e149a48b1ccfd7217c692383811f790",
+      "actuallyViewed": false,
+      "actuallyViewedAgain": true,
+      "viewedAt": "2026-12-10T17:09:49.576978+00:00"
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 1,
+      "image": "exampapers-LC008ALP004EV/page-1.png",
+      "sha256": "c0b3a4f644e086235109bb99d0a60a56fd46a8fe73dc2ba25f20d61db2b8dd52",
+      "actuallyViewed": false,
+      "actuallyViewedAgain": true,
+      "viewedAt": "2026-12-10T17:10:40.139522+00:00"
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 4,
+      "image": "exampapers-LC008ALP004EV/page-4.png",
+      "sha256": "b843fa5c5271dcebfbd4c0c886e5eb7e0745e1c22202ad1cf7457aaf629b67ae",
+      "actuallyViewed": false,
+      "actuallyViewedAgain": true,
+      "viewedAt": "2026-12-10T17:10:40.142809+00:00"
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 5,
+      "image": "exampapers-LC008ALP004EV/page-5.png",
+      "sha256": "a760a6e37a544f8516747111a8b82ac8ab745bb297f80917f6926bfe9c73ff07",
+      "actuallyViewed": false,
+      "actuallyViewedAgain": true,
+      "viewedAt": "2026-12-10T17:11:27.598695+00:00"
+    }
+  ],
+  "figures": {
+    "B": {
+      "page": 2,
+      "rectPdfPoints": [
+        161.7,
+        53.1,
+        316.26,
+        401.28
+      ],
+      "note": "Full temple plan, entrance and0–20m scale. Exclude neighbouring C photograph. Original B identifier carried by explicit source metadata."
+    },
+    "C": {
+      "page": 2,
+      "rectPdfPoints": [
+        143.22,
+        416.1,
+        346.14,
+        773.7
+      ],
+      "note": "Whole statue, raised arm, drapery and dolphin; exclude B plan and page footer."
+    },
+    "D": {
+      "page": 3,
+      "rectPdfPoints": [
+        132.72,
+        87.3,
+        448.14,
+        318.6
+      ],
+      "note": "Complete original Parthenon frieze photo; no E plan."
+    },
+    "E": {
+      "page": 3,
+      "rectPdfPoints": [
+        67,
+        370,
+        503,
+        650
+      ],
+      "note": "Complete plan including its frame, north arrow, harbour, scale, c/f/g and overlaid vector a/a/k labels. Render the original PDF; extracting only the embedded bitmap would lose the added a/a/k."
+    },
+    "A": {
+      "page": 1,
+      "rectPdfPoints": [
+        84.18,
+        183.9,
+        477.72,
+        720.36
+      ],
+      "note": "Whole krater, both handles, both funeral-scene bands, all geometric ornament and full foot; no cover banner/footer."
+    },
+    "F": {
+      "page": 4,
+      "rectPdfPoints": [
+        69.66,
+        53.7,
+        507.18,
+        323.46
+      ],
+      "note": "Complete basilica interior reconstruction, including statue,arches,vaults,columns,windows,niches; no G figure."
+    },
+    "G": {
+      "page": 4,
+      "rectPdfPoints": [
+        165,
+        366.42,
+        466.5,
+        770.7
+      ],
+      "note": "Complete togatus statue and both ancestor portraits, full drapery and base with original frame; no F image or footer."
+    },
+    "H": {
+      "page": 5,
+      "rectPdfPoints": [
+        74.22,
+        63.295,
+        545.1,
+        288.24
+      ],
+      "note": "Whole colour wall painting, including birds,fruit,plants,garden fence and source scan’s original vertical light seam. No repainting/retouching; omit unrelated footer but preserve attribution metadata."
+    }
+  },
+  "sourceDiscrepancy": "HigherT8ii(c) scheme says The one shown is the Golden Apples of the Hesperides..., but actual B is only a temple plan. Retain the complete published guidance and record this source wording; do not invent a missing photograph or mandatory unseen illustration.",
+  "credits": {
+    "A-D": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press.",
+    "E-H": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson.",
+    "page": 5
+  }
+}
