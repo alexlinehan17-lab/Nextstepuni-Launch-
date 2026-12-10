@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-10T16:16:35.985238+00:00",
+  "status": "READ_ONLY_AFTER_ORIGINAL_ONLY_BOUNDARY_FREEZE",
+  "sourceContractSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+  "firstCurrent2012AuthoredReadAt": "2026-12-10T16:16:35.985448+00:00",
+  "observedCheckout": "/Users/alexlinehan/nsu-design-work/mb-footer",
+  "observedHead": "b7e5c421fe54db0cb404f984b026be65af2f2070",
+  "main": "929a84a548a4de9d10409a2990a4013a7ba4cb3e",
+  "authoredBlob": "5aa69cf29ead12f21d10726d1b7d6bac24d4e3bc",
+  "sameBlobAsMain": true,
+  "authoredFileSha256": "781745806e52e55f9c36c698bb1f2fda5ddfeb879532cde6c7861fcdd86b288e",
+  "allExistingCards": 737,
+  "existing2012Cards": 0,
+  "existing2012Records": [],
+  "matching29Ids": [],
+  "currentFilingsRead": false,
+  "productChanges": 0,
+  "limit": "Source ID match only. Existing paper-address/content matches must also be assessed before final import; no authored output or release acceptance."
+}

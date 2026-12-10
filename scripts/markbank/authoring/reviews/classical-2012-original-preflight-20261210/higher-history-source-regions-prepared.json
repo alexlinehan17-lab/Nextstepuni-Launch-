@@ -1,0 +1,1874 @@
+{
+  "at": "2026-12-10T16:20:49.694776+00:00",
+  "status": "TEXT_AND_GEOMETRY_PREPARATION_ONLY_CROPS_NOT_YET_VIEWED",
+  "sourceContractSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+  "scriptSha256": "fc3651d59662ced6af08e870cd647699604e93009be82093886a847c6147e0f4",
+  "coordinates": "Normalized x0,y0,x1,y1 endpoints, physical PDF pages one-based.",
+  "tasks": [
+    {
+      "sourceKey": "t1ia",
+      "paper": [
+        {
+          "label": "t1ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.13132629938193568,
+            "x1": 0.9579987210938709,
+            "y1": 0.164360463194496
+          },
+          "expectedText": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the\nAthenian Assembly.",
+          "originalRows": [
+            "(i) In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the",
+            "Athenian Assembly."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.1764328836545242,
+            "x1": 0.9579987210938709,
+            "y1": 0.19443151333552924
+          },
+          "expectedText": "(a)  Summarise the arguments made by Cleon and Diodotus in the debate.                                (40)",
+          "originalRows": [
+            "(a) Summarise the arguments made by Cleon and Diodotus in the debate. (40)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.14499999855004442,
+            "x1": 0.9580026744585923,
+            "y1": 0.45771628661155966
+          },
+          "expectedText": "(a) 40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.\nCleon, responsible for putting forward the original motion to kill the Mytilenians\nwas very violent  in his speech and very  influential.   His arguments include:\ndemocracy  is incapable of ruling  others; compassion  is a form of weakness;\nleadership depends on strength, not goodwill;  allies will try to get away with\nanything  if you show weakness; you must be consistent in enforcing laws and\nreprisal must be immediate; stop listening to fancy speeches and conserve your fine\nfeelings for friends, not your enemies; Mytilene committed an act of calculated\naggression they became greed and arrogant because we treated them too well; need\nto make an example of them so that other allies won’t act up; if you are not prepared\nto make tough decisions, you should give up the empire.\nDiodotus’ arguments against include: discussion  is crucial to big decisions, the\nwhole point of debate is to find what is right; the death penalty is not the right\ndecision for Athens as it is clearly not a deterrent; we may make potential rebels\ndesperate and with nothing to lose, they won’t listen to reason; the only way to\nprevent revolt is to treat people fairly; we should use force as sparingly as possible;\nby killing the Mytilenians you would be proving the Oligarchs right; try the guilty\nmen, don’t kill the innocent; the wise are always most feared by their enemies.",
+          "originalRows": [
+            "(i) (a) 40 marks  ex 20 (10, 10)/20 (10, 10).  Two developed points on each speech.",
+            "Cleon, responsible for putting forward the original motion to kill the Mytilenians",
+            "was very violent in his speech and very influential.  His arguments include:",
+            "democracy is incapable of ruling others; compassion is a form of weakness;",
+            "leadership depends on strength, not goodwill; allies will try to get away with",
+            "anything if you show weakness; you must be consistent in enforcing laws and",
+            "reprisal must be immediate; stop listening to fancy speeches and conserve your fine",
+            "feelings for friends, not your enemies; Mytilene committed an act of calculated",
+            "aggression they became greed and arrogant because we treated them too well; need",
+            "to make an example of them so that other allies won’t act up; if you are not prepared",
+            "to make tough decisions, you should give up the empire.",
+            "Diodotus’ arguments against include: discussion is crucial to big decisions, the",
+            "whole point of debate is to find what is right; the death penalty is not the right",
+            "decision for Athens as it is clearly not a deterrent; we may make potential rebels",
+            "desperate and with nothing to lose, they won’t listen to reason; the only way to",
+            "prevent revolt is to treat people fairly; we should use force as sparingly as possible;",
+            "by killing the Mytilenians you would be proving the Oligarchs right; try the guilty",
+            "men, don’t kill the innocent; the wise are always most feared by their enemies."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1ib",
+      "paper": [
+        {
+          "label": "t1ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.13132629938193568,
+            "x1": 0.9579987210938709,
+            "y1": 0.164360463194496
+          },
+          "expectedText": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the\nAthenian Assembly.",
+          "originalRows": [
+            "(i) In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the",
+            "Athenian Assembly."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.20643224285787187,
+            "x1": 0.9579987210938709,
+            "y1": 0.22443087253887692
+          },
+          "expectedText": "(b)  At the end of the debate, what did the Assembly decide?                                             (10)",
+          "originalRows": [
+            "(b) At the end of the debate, what did the Assembly decide? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.4670915181513414,
+            "x1": 0.9580026744585923,
+            "y1": 0.5344144057146809
+          },
+          "expectedText": "(b) Impression out of 10 marks\nDiodotus’ argument narrowly won the vote and a second ship was sent, arriving just\nin time to prevent a massacre of the Mytilenians.",
+          "originalRows": [
+            "(b)  Impression out of 10 marks",
+            "Diodotus’ argument narrowly won the vote and a second ship was sent, arriving just",
+            "in time to prevent a massacre of the Mytilenians."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1ii",
+      "paper": [
+        {
+          "label": "t1ii-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.24334502956363196,
+            "x1": 0.9579987210938709,
+            "y1": 0.26134365924463704
+          },
+          "expectedText": "Discuss the importance of naval power in the Peloponnesian War.                                        (50)",
+          "originalRows": [
+            "(ii) Discuss the importance of naval power in the Peloponnesian War. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.5591826194404534,
+            "x1": 0.9580026744585923,
+            "y1": 0.7799017452100355
+          },
+          "expectedText": "50 marks. Four developed points: 13, 13, 12, 12. This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main point here  is Pericles’ strategy of fighting a land war by sea.  The\nAthenians’ main strength was their navy and they saw that they could contain the\nSpartans and even attack their territory very successfully from land.  It also meant\nthat they could not be deprived of supplies themselves. The Long Walls meant that\nthey always had access to Pireaus. The Pylos/Sphacteria episode is a good example\nof how the navy gave Athens an advantage over Sparta (not a sea-going power),\ncapturing the prisoners there gave them much leverage over the Spartans. The use of\nnaval power by the Corinthians and Syracusans may be mentioned too.  Finally,\nSparta managed to defeat Athens only with the help of the Persians’ naval strength –\na measure of the significance of naval power in the war.",
+          "originalRows": [
+            "(ii) 50 marks. Four developed points: 13, 13, 12, 12.  This question calls for a",
+            "‘discussion’.  Candidates must engage with that aspect of the question for full",
+            "marks.",
+            "The main point here is Pericles’ strategy of fighting a land war by sea.  The",
+            "Athenians’ main strength was their navy and they saw that they could contain the",
+            "Spartans and even attack their territory very successfully from land.  It also meant",
+            "that they could not be deprived of supplies themselves.  The Long Walls meant that",
+            "they always had access to Pireaus.  The Pylos/Sphacteria episode is a good example",
+            "of how the navy gave Athens an advantage over Sparta (not a sea-going power),",
+            "capturing the prisoners there gave them much leverage over the Spartans.  The use of",
+            "naval power by the Corinthians and Syracusans may be mentioned too.  Finally,",
+            "Sparta managed to defeat Athens only with the help of the Persians’ naval strength –",
+            "a measure of the significance of naval power in the war."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iii",
+      "paper": [
+        {
+          "label": "t1iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.28431882880928966,
+            "x1": 0.9579987210938709,
+            "y1": 0.3173529835608113
+          },
+          "expectedText": "Alcibiades was a fine example of “restless and undisciplined ambition.” (Meiggs)\nDiscuss this opinion of Alcibiades with reference to the prescribed text.                                  (50)",
+          "originalRows": [
+            "(iii) Alcibiades was a fine example of “restless and undisciplined ambition.” (Meiggs)",
+            "Discuss this opinion of Alcibiades with reference to the prescribed text.                                                         (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.7892770129987068,
+            "x1": 0.9580026744585923,
+            "y1": 0.9026320753663711
+          },
+          "expectedText": "50 marks. Four developed points:  13, 13, 12, 12.  This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main aspect which the candidate must deal with here is a discussion of the\nrestlessness and undisciplined nature of Alcibiades’ ambition, rather than just telling\nthe story of Alcibiades. The main theme is the capricious and utterly undependable",
+          "originalRows": [
+            "(iii) 50 marks. Four developed points:  13, 13, 12, 12.  This question calls for a",
+            "‘discussion’.  Candidates must engage with that aspect of the question for full",
+            "marks.",
+            "The main aspect which the candidate must deal with here is a discussion of the",
+            "restlessness and undisciplined nature of Alcibiades’ ambition, rather than just telling",
+            "the story of Alcibiades.  The main theme is the capricious and utterly undependable"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.38104488294001115
+          },
+          "expectedText": "nature of the man and how, at every turn, he pursues his own interests with no\nloyalty to anyone except his own self. Points which could be included are:\nHis reaching a position of inordinate power and influence at a very young age; his\nswift abandonment of his family’s traditional attachment to Sparta over a perceived\nslight; his devious tricking of the Spartan deputies; Nicias’ speech describing him as\nselfish, flamboyant and that he would “endanger the state to live a brilliant life of his\nown”; he began to scare people as he seemed not entirely normal and was thought to\nbe aiming for dictatorship; he used his money to pursue glory through chariot teams\nat the Olympics and the sponsorship of choruses; he denied the smashing of the\nHermae, but the wild nature of his private life caught up with him and he was\nsentenced to death in his absence; his brazen defection to Sparta where he tried to\nsell out his own city; his taking refuge with Tissaphernes where he then tried to harm\nSparta and his later attempt, through using the army at Samos to overthrow the\ndemocracy and get back into Athens. He was obviously a very gifted speaker for so\nmany people to have accepted his astonishing switches of allegiance. Key thing is\nthis combination of brilliance and ambition with utter lack of consistency.",
+          "originalRows": [
+            "nature of the man and how, at every turn, he pursues his own interests with no",
+            "loyalty to anyone except his own self.  Points which could be included are:",
+            "His reaching a position of inordinate power and influence at a very young age; his",
+            "swift abandonment of his family’s traditional attachment to Sparta over a perceived",
+            "slight; his devious tricking of the Spartan deputies; Nicias’ speech describing him as",
+            "selfish, flamboyant and that he would “endanger the state to live a brilliant life of his",
+            "own”; he began to scare people as he seemed not entirely normal and was thought to",
+            "be aiming for dictatorship; he used his money to pursue glory through chariot teams",
+            "at the Olympics and the sponsorship of choruses; he denied the smashing of the",
+            "Hermae, but the wild nature of his private life caught up with him and he was",
+            "sentenced to death in his absence; his brazen defection to Sparta where he tried to",
+            "sell out his own city; his taking refuge with Tissaphernes where he then tried to harm",
+            "Sparta and his later attempt, through using the army at Samos to overthrow the",
+            "democracy and get back into Athens.  He was obviously a very gifted speaker for so",
+            "many people to have accepted his astonishing switches of allegiance.  Key thing is",
+            "this combination of brilliance and ambition with utter lack of consistency."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iva",
+      "paper": [
+        {
+          "label": "t1iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.34438923815367056,
+            "x1": 0.9579987210938709,
+            "y1": 0.3774233929051922
+          },
+          "expectedText": "In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts\nthemselves, one will see that this was the greatest war of all.”",
+          "originalRows": [
+            "(iv) In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts",
+            "themselves, one will see that this was the greatest war of all.”"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.38931328780294316,
+            "x1": 0.9579987210938709,
+            "y1": 0.4224583134232111
+          },
+          "expectedText": "(a) What reasons does Thucydides give to justify his view that the Peloponnesian War was the greatest war of\nall?                                                                                                (30)",
+          "originalRows": [
+            "(a) What reasons does Thucydides give to justify his view that the Peloponnesian War was the greatest war of",
+            "all?                                                                                                                                                                (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.3904200782309034,
+            "x1": 0.9580026744585923,
+            "y1": 0.5804732959505785
+          },
+          "expectedText": "(a) 30 marks. Three reasons: 10, 10, 10.\nThe reasons given by Thucydides are as follows:\nThe previous greatest war was the Persian War, but its outcome was resolved by\ntwo naval and two land battles. But the Peloponnesian War lasted for much lo9nger\nand brought with it unprecedented suffering for Hellas.\nNever before had so many cities been captured and destroyed, never so many exiles\nor such loss of life.\nOld stories which had seemed exaggerated now seemed possible. There were many\nearthquakes, more eclipses and droughts, famines and of course the plague which\ndestroyed more life than almost any other factor.",
+          "originalRows": [
+            "(iv) (a)   30 marks. Three reasons: 10, 10, 10.",
+            "The reasons given by Thucydides are as follows:",
+            "The previous greatest war was the Persian War, but its outcome was resolved by",
+            "two naval and two land battles.  But the Peloponnesian War lasted for much lo9nger",
+            "and brought with it unprecedented suffering for Hellas.",
+            "Never before had so many cities been captured and destroyed, never so many exiles",
+            "or such loss of life.",
+            "Old stories which had seemed exaggerated now seemed possible.  There were many",
+            "earthquakes, more eclipses and droughts, famines and of course the plague which",
+            "destroyed more life than almost any other factor."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1ivb",
+      "paper": [
+        {
+          "label": "t1ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.34438923815367056,
+            "x1": 0.9579987210938709,
+            "y1": 0.3774233929051922
+          },
+          "expectedText": "In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts\nthemselves, one will see that this was the greatest war of all.”",
+          "originalRows": [
+            "(iv) In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts",
+            "themselves, one will see that this was the greatest war of all.”"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.43434824456511656,
+            "x1": 0.9579987210938709,
+            "y1": 0.45252943605255347
+          },
+          "expectedText": "(b) Do you agree with his assessment? Give reasons for your answer.                                     (20)",
+          "originalRows": [
+            "(b) Do you agree with his assessment? Give reasons for your answer.                                                             (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.5898485274903603,
+            "x1": 0.9580026744585923,
+            "y1": 0.7032036623558038
+          },
+          "expectedText": "(b) 20 marks. Two developed points: 10, 10. Candidates must agree or disagree\nfrom the perspective of Thucydides or from their own perspective based on\ntheir knowledge of Thucydides.\nCandidates  could  agree  using  the  parameters  of  Thucydides’ argument and\nexpanding on the greatness of the battles and other events of the War.  It would also\nbe acceptable to argue against the statement using modern examples of warfare.",
+          "originalRows": [
+            "(b) 20 marks. Two developed points: 10, 10. Candidates must agree or disagree",
+            "from the perspective of Thucydides or from their own perspective based on",
+            "their knowledge of Thucydides.",
+            "Candidates could agree using the parameters of Thucydides’ argument and",
+            "expanding on the greatness of the battles and other events of the War.  It would also",
+            "be acceptable to argue against the statement using modern examples of warfare."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ia",
+      "paper": [
+        {
+          "label": "t2ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.5426330203964704,
+            "x1": 0.9579987210938709,
+            "y1": 0.5606316500774755
+          },
+          "expectedText": "After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism.",
+          "originalRows": [
+            "(i) After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t2ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.5725215812193809,
+            "x1": 0.9579987210938709,
+            "y1": 0.5907027727068178
+          },
+          "expectedText": "(a)   What forms did this orientalism take?                                                            (20)",
+          "originalRows": [
+            "(a)  What forms did this orientalism take? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.7586243720423624,
+            "x1": 0.9580026744585923,
+            "y1": 0.8873058273859781
+          },
+          "expectedText": "(a) 20 marks. Three examples explained: 7, 7, 6.\nThe two main aspects which would have to be described are his adoption of Persian\ndress and his attempt to introduce ‘proskynesis’ among the Macedonians. Other\nvalid points would be his excessive punishments (eg. Bessus); the extravagant\nPersian marriages  at Susa; ever  increasing luxury and extravagance and  the\nintegration of Persian troops into the command structures of the army (especially the\nappointment of the 30,000 epigoni).",
+          "originalRows": [
+            "(i) (a) 20 marks.   Three examples explained: 7, 7, 6.",
+            "The two main aspects which would have to be described are his adoption of Persian",
+            "dress and his attempt to introduce ‘proskynesis’ among the Macedonians. Other",
+            "valid points would be his excessive punishments (eg. Bessus); the extravagant",
+            "Persian marriages at Susa; ever increasing luxury and extravagance and the",
+            "integration of Persian troops into the command structures of the army (especially the",
+            "appointment of the 30,000 epigoni)."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ib",
+      "paper": [
+        {
+          "label": "t2ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.5426330203964704,
+            "x1": 0.9579987210938709,
+            "y1": 0.5606316500774755
+          },
+          "expectedText": "After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism.",
+          "originalRows": [
+            "(i) After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t2ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.6025927038487233,
+            "x1": 0.9579987210938709,
+            "y1": 0.6207739315803147
+          },
+          "expectedText": "(b)   Describe how the Macedonians reacted against Alexander’s orientalism.                           (30)",
+          "originalRows": [
+            "(b)  Describe how the Macedonians reacted against Alexander’s orientalism. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.12968709016099292,
+            "x1": 0.9580026744585923,
+            "y1": 0.2736144296969462
+          },
+          "expectedText": "(b) Three developed points: 10, 10, 10.\nTwo main events are relevant here: the first is the story of Callisthenes’ opposition\nto the introduction of ‘proskynesis’ and the connected Pages’ Plot. The second is\nthe mutiny at Opis where the Macedonians objected to being sent home and\nsupplanted by Persians in Alexander’s affections.\nCleitus makes reference to Alexander’s new habits in the row with the King which\nled to the former’s death.\nInitially, although the Macedonians did not like it, they did not object.",
+          "originalRows": [
+            "(b) Three developed points: 10, 10, 10.",
+            "Two main events are relevant here: the first is the story of Callisthenes’ opposition",
+            "to the introduction of ‘proskynesis’ and the connected Pages’ Plot.  The second is",
+            "the mutiny at Opis where the Macedonians objected to being sent home and",
+            "supplanted by Persians in Alexander’s affections.",
+            "Cleitus makes reference to Alexander’s new habits in the row with the King which",
+            "led to the former’s death.",
+            "Initially, although the Macedonians did not like it, they did not object."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iia",
+      "paper": [
+        {
+          "label": "t2iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.6437383728752227,
+            "x1": 0.9579987210938709,
+            "y1": 0.6630780362743097
+          },
+          "expectedText": "(a)   Explain why the city of Tyre was so difficult to capture.                                          (15)",
+          "originalRows": [
+            "(ii) (a) Explain why the city of Tyre was so difficult to capture. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.28298958873894897,
+            "x1": 0.9580026744585923,
+            "y1": 0.38101820375732787
+          },
+          "expectedText": "(a) 15 marks. Two reasons: 8, 7.\nIts geographical situation – an island half a mile from the coast with massive walls\nand a strong navy. Alexander had disbanded his fleet as he was pursuing his coastal\npolicy. Also  its  inhabitants were very determined not  to surrender and very\nresourceful.",
+          "originalRows": [
+            "(ii) (a) 15 marks. Two reasons: 8, 7.",
+            "Its geographical situation – an island half a mile from the coast with massive walls",
+            "and a strong navy. Alexander had disbanded his fleet as he was pursuing his coastal",
+            "policy. Also its inhabitants were very determined not to surrender and very",
+            "resourceful."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iib",
+      "paper": [
+        {
+          "label": "t2iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.6751026144503415,
+            "x1": 0.9579987210938709,
+            "y1": 0.6931013166196556
+          },
+          "expectedText": "(b)  How did Alexander overcome the difficulties presented by Tyre and its defenders?                 (25)",
+          "originalRows": [
+            "(b) How did Alexander overcome the difficulties presented by Tyre and its defenders? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.3903933990482202,
+            "x1": 0.9580026744585923,
+            "y1": 0.4730425708408423
+          },
+          "expectedText": "(b) 25 marks. Three developed points: 9, 8, 8.\nThe building of the mole (twice) with siege tower; fetching ships from Cyprus and\nSidon; replacing ships’ ropes with chains; shifting boulders underwater; ships with\nsiege ladders attached; many-sided attack.",
+          "originalRows": [
+            "(b) 25 marks. Three developed points: 9, 8, 8.",
+            "The building of the mole (twice) with siege tower; fetching ships from Cyprus and",
+            "Sidon; replacing ships’ ropes with chains; shifting boulders underwater; ships with",
+            "siege ladders attached; many-sided attack."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iic",
+      "paper": [
+        {
+          "label": "t2iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.7049912840057155,
+            "x1": 0.9579987210938709,
+            "y1": 0.7382080368078237
+          },
+          "expectedText": "(c)   What do you learn about Alexander’s character from Arrian’s account of the siege and capture\nof Tyre?                                                                                        (10)",
+          "originalRows": [
+            "(c) What do you learn about Alexander’s character from Arrian’s account of the siege and capture",
+            "of Tyre? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.48248450033733215,
+            "x1": 0.9580026744585923,
+            "y1": 0.595772900997178
+          },
+          "expectedText": "(c) 10 marks. Two aspects of Alexander’s character: 5, 5.\nThe siege and capture must be covered here. Superstition (dream of Heracles);\ndetermination;  self-belief;  resourcefulness and  clever  military  strategist; quick\nresponse (eg. surprise attack on the harbour); stamina and ability to inspire his men\n(rebuilding of the mole); ruthlessness (treatment of the inhabitants). His leniency to\nsome.",
+          "originalRows": [
+            "(c) 10 marks. Two aspects of Alexander’s character: 5, 5.",
+            "The siege and capture must be covered here. Superstition (dream of Heracles);",
+            "determination; self-belief; resourcefulness and clever military strategist; quick",
+            "response (eg. surprise attack on the harbour); stamina and ability to inspire his men",
+            "(rebuilding of the mole); ruthlessness (treatment of the inhabitants). His leniency to",
+            "some."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iiia",
+      "paper": [
+        {
+          "label": "t2iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.765244291400683,
+            "x1": 0.9579987210938709,
+            "y1": 0.783242993569997
+          },
+          "expectedText": "(a)   Give an account of the burning of Persepolis by Alexander as described by Plutarch.               (25)",
+          "originalRows": [
+            "(iii) (a)  Give an account of the burning of Persepolis by Alexander as described by Plutarch. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.6205411147229505,
+            "x1": 0.9580026744585923,
+            "y1": 0.7798750660273522
+          },
+          "expectedText": "(a) Impression out of 25 marks.\nPlutarch’s account of this episode is the more colourful, tabloid version.  It involves\na drunken feast, the courtesan Thais persuading Alexander to burn down the palace.\nA brief outline of what she said in her speech; all the hardships of wandering\nthrough Asia had been rewarded by revelling luxuriously in the palace of the\nPersians. But it would be even sweeter a pleasure by ending the party by setting it\non fire. Alexander was urged on by his companions. He picked up a firebrand and\nwas followed by Macedonians who helped in setting fire to the palace. He quickly\nrepented and ordered the fire to be put out.",
+          "originalRows": [
+            "(iii)(a) Impression out of 25 marks.",
+            "Plutarch’s account of this episode is the more colourful, tabloid version.  It involves",
+            "a drunken feast, the courtesan Thais persuading Alexander to burn down the palace.",
+            "A brief outline of what she said in her speech; all the hardships of wandering",
+            "through Asia had been rewarded by revelling luxuriously in the palace of the",
+            "Persians. But it would be even sweeter a pleasure by ending the party by setting it",
+            "on fire. Alexander was urged on by his companions. He picked up a firebrand and",
+            "was followed by Macedonians who helped in setting fire to the palace. He quickly",
+            "repented and ordered the fire to be put out."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iiib",
+      "paper": [
+        {
+          "label": "t2iiib-event-context",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.3017353213938682,
+            "y0": 0.7658381156287114,
+            "x1": 0.781563386861721,
+            "y1": 0.7826491693419685
+          },
+          "expectedText": "the burning of Persepolis by Alexander as described by Plutarch.",
+          "originalRows": [
+            "the burning of Persepolis by Alexander as described by Plutarch."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.7953154140300253,
+            "x1": 0.9579987210938709,
+            "y1": 0.8133141161993394
+          },
+          "expectedText": "(b)   In what ways does Arrian’s account differ from Plutarch’s account?                               (15)",
+          "originalRows": [
+            "(b)     In what ways does Arrian’s account differ from Plutarch’s account?                                                    (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.7892503338160235,
+            "x1": 0.9580026744585923,
+            "y1": 0.902605396183688
+          },
+          "expectedText": "(b) 15 marks. Two developed points: 8, 7.\nArrian’s account is quite different. It is shorter.  It says that (against the advice of\nParmenio, who pointed out that he was burning down his own property), Alexander\ndecided as a matter of strategy, to burn down the palace at Persepolis. His act was\nretribution for the destruction the destruction of Athens. Arrian condemns it as a bad\npolicy. Plutarch describes it as an impulsive act.",
+          "originalRows": [
+            "(b) 15 marks.  Two developed points: 8, 7.",
+            "Arrian’s account is quite different. It is shorter.  It says that (against the advice of",
+            "Parmenio, who pointed out that he was burning down his own property), Alexander",
+            "decided as a matter of strategy, to burn down the palace at Persepolis. His act was",
+            "retribution for the destruction the destruction of Athens. Arrian condemns it as a bad",
+            "policy. Plutarch describes it as an impulsive act."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iiic",
+      "paper": [
+        {
+          "label": "t2iiic-event-context",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.3017353213938682,
+            "y0": 0.7658381156287114,
+            "x1": 0.781563386861721,
+            "y1": 0.7826491693419685
+          },
+          "expectedText": "the burning of Persepolis by Alexander as described by Plutarch.",
+          "originalRows": [
+            "the burning of Persepolis by Alexander as described by Plutarch."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iiic-other-account-context",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.2959023886586703,
+            "y0": 0.7959092382580537,
+            "x1": 0.42024287321561216,
+            "y1": 0.8127202919713109
+          },
+          "expectedText": "Arrian’s account",
+          "originalRows": [
+            "Arrian’s account"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iiic-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.8252040110970903,
+            "x1": 0.9579987210938709,
+            "y1": 0.8433852388286817
+          },
+          "expectedText": "(c)    In your opinion, which is the more believable account? Give reasons for your answer.              (10)",
+          "originalRows": [
+            "(c)     In your opinion, which is the more believable account? Give reasons for your answer.                       (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iiic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.12968709016099292,
+            "x1": 0.9580026744585923,
+            "y1": 0.2429752733275016
+          },
+          "expectedText": "(c) 10 marks: 7, 3. The question calls for an opinion and ‘reasons’; there must\nalso be reference to both texts for full marks.\nCandidates may find either way, as long as their opinion is backed up by some\ncontextual information eg. other examples of Alexander’s behaviour or other\nexamples from the writing  style of Plutarch and Arrian which suggest  their\nreliability (or otherwise).",
+          "originalRows": [
+            "(c) 10 marks: 7, 3.  The question calls for an opinion and ‘reasons’; there must",
+            "also be  reference to both texts for full marks.",
+            "Candidates may find either way, as long as their opinion is backed up by some",
+            "contextual information eg. other examples of Alexander’s behaviour or other",
+            "examples from the writing style of Plutarch and Arrian which suggest their",
+            "reliability (or otherwise)."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iv",
+      "paper": [
+        {
+          "label": "t2iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.870421493421541,
+            "x1": 0.9579987210938709,
+            "y1": 0.9034557206613717
+          },
+          "expectedText": "Alexander was one of the most successful military commanders of all time. In your view, what qualities\nmade him so successful? Refer to the prescribed texts in your answer.                                   (50)",
+          "originalRows": [
+            "(iv) Alexander was one of the most successful military commanders of all time.  In your view, what qualities",
+            "made him so successful?  Refer to the prescribed texts in your answer. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.26766334075855586,
+            "x1": 0.9580026744585923,
+            "y1": 0.5651470117212959
+          },
+          "expectedText": "50 marks. Four developed points: 13,13,12,12. This question asks candidates\nto refer to the ‘texts’ therefore this will be required for full marks. However,\nthere is no need to refer to both texts at equal length.\nCandidates will be expected to engage with the aspect of the question which\ncalls for ‘your view’ for full marks.\nThis is a broad question and candidates may limit the number of examples they use\nfor his military brilliance. Four qualities, developed and supported by examples, will\nsuffice. However, candidates may also present a longer list with less development\nfor high marks – still requiring support from examples. Examples include: strategy\n– his clever formation and tactics at Gaugamela or his use of cavalry at the\nHydaspes; determination – his taking of Tyre; innovator - his tactics against the\nThracians (getting his men to lie down under the carts) or his building of the\nscaffolding to reach the Rock of Aornos; personal bravery – the Mallian siege;\nrapport with and inspiration to his men – his speech before the Battle of Issus and\ntheir devastation when they think he is dead after the Mallian siege; ability to use\ngeographical and weather conditions – using the current  at the Granicus and\ncrossing the Hydaspes. A good strategist; the coastal policy. Making the decision\nto secure potential trouble spots in Greece before embarking on his Asian campaign.",
+          "originalRows": [
+            "(iii) 50 marks.  Four developed points: 13,13,12,12.  This question asks candidates",
+            "to refer to the ‘texts’ therefore this will be required for full marks.  However,",
+            "there is no need to refer to both texts at equal length.",
+            "Candidates will be expected to engage with the aspect of the question which",
+            "calls for ‘your view’ for full marks.",
+            "This is a broad question and candidates may limit the number of examples they use",
+            "for his military brilliance. Four qualities, developed and supported by examples, will",
+            "suffice.  However, candidates may also present a longer list with less development",
+            "for high marks – still requiring support from examples.  Examples include: strategy",
+            "– his clever formation and tactics at Gaugamela or his use of cavalry at the",
+            "Hydaspes; determination – his taking of Tyre; innovator - his tactics against the",
+            "Thracians (getting his men to lie down under the carts) or his building of the",
+            "scaffolding to reach the Rock of Aornos; personal bravery – the Mallian siege;",
+            "rapport with and inspiration to his men – his speech before the Battle of Issus and",
+            "their devastation when they think he is dead after the Mallian siege; ability to use",
+            "geographical and weather conditions – using the current at the Granicus and",
+            "crossing the Hydaspes.   A good strategist; the coastal policy. Making the decision",
+            "to secure potential trouble spots in Greece before embarking on his Asian campaign."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ia",
+      "paper": [
+        {
+          "label": "t3ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.11888574704421671,
+            "x1": 0.9579987210938709,
+            "y1": 0.1521024817242475
+          },
+          "expectedText": "“At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.”\n(Sallust, The Greatness and Decline of Rome )",
+          "originalRows": [
+            "(i) “At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.”",
+            "(Sallust, The Greatness and Decline of Rome )"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.16410320218555152,
+            "x1": 0.9579987210938709,
+            "y1": 0.18210183186655657
+          },
+          "expectedText": "(a)  According to Sallust, what qualities had made Rome great in its earlier history?                    (20)",
+          "originalRows": [
+            "(a)   According to Sallust, what qualities had made Rome great in its earlier history?                                 (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.6358940418860268,
+            "x1": 0.9580026744585923,
+            "y1": 0.6878107164187025
+          },
+          "expectedText": "(a) 20 marks. Three qualities: 7, 7, 6.\nA preference for action rather than talk; cultivation of good morals at home and at\nwar; respect for the gods; “boldness in warfare and justice when peace came.”",
+          "originalRows": [
+            "(i)   (a) 20 marks. Three qualities: 7, 7, 6.",
+            "A preference for action rather than talk; cultivation of good morals at home and at",
+            "war; respect for the gods; “boldness in warfare and justice when peace came.”"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ib",
+      "paper": [
+        {
+          "label": "t3ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.11888574704421671,
+            "x1": 0.9579987210938709,
+            "y1": 0.1521024817242475
+          },
+          "expectedText": "“At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.”\n(Sallust, The Greatness and Decline of Rome )",
+          "originalRows": [
+            "(i) “At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.”",
+            "(Sallust, The Greatness and Decline of Rome )"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.19417425232658478,
+            "x1": 0.9579987210938709,
+            "y1": 0.21217288200758982
+          },
+          "expectedText": "(b) How does Sallust account for the decline of Rome?                                                (30)",
+          "originalRows": [
+            "(b)   How does Sallust account for the decline of Rome? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.6972525371685239,
+            "x1": 0.9580026744585923,
+            "y1": 0.7645621576383007
+          },
+          "expectedText": "(b) 30 marks. Three developed points: 10, 10, 10.\nHe blames the nobility, especially Sulla and his part for looting and cruelty, greed\nand power-seeking. He says that lust for money and power led to insolence, deceit\nand neglect of the gods.",
+          "originalRows": [
+            "(b) 30 marks. Three developed points: 10, 10, 10.",
+            "He blames the nobility, especially Sulla and his part for looting and cruelty, greed",
+            "and power-seeking.  He says that lust for money and power led to insolence, deceit",
+            "and neglect of the gods."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iia",
+      "paper": [
+        {
+          "label": "t3iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.23920913660044907,
+            "x1": 0.9579987210938709,
+            "y1": 0.27224329135197073
+          },
+          "expectedText": "(a)   Describe the circumstances which led to the formation of the First Triumvirate of Caesar, Pompey\nand Crassus.                                                                                   (25)",
+          "originalRows": [
+            "(ii) (a) Describe the circumstances which led to the formation of the First Triumvirate of Caesar, Pompey",
+            "and Crassus. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.773937352929193,
+            "x1": 0.9580026744585923,
+            "y1": 0.8872924877946364
+          },
+          "expectedText": "(a) 25 marks. Three explained points: 9, 8, 8.\nThe hard-line stance of the Senate encourages the three men to unite in search of\npower.  They had refused Caesar the right to stay outside the city (to claim his\ntriumph) and to be appointed consul in absentia.  They frustrated Pompey in his\nattempts to settle his army and ratify his eastern conquests. Crassus was jealous of\nPompey and hungry for power. Each of the three men believed they could use each\nother for his own advantage.",
+          "originalRows": [
+            "(ii)(a) 25 marks. Three explained points: 9, 8, 8.",
+            "The hard-line stance of the Senate encourages the three men to unite in search of",
+            "power.  They had refused Caesar the right to stay outside the city (to claim his",
+            "triumph) and to be appointed consul in absentia.  They frustrated Pompey in his",
+            "attempts to settle his army and ratify his eastern conquests.  Crassus was jealous of",
+            "Pompey and hungry for power.  Each of the three men believed they could use each",
+            "other for his own advantage."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iib",
+      "paper": [
+        {
+          "label": "t3iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.28431571181199894,
+            "x1": 0.9579987210938709,
+            "y1": 0.302314341493004
+          },
+          "expectedText": "(b)   Explain why the First Triumvirate broke up.                                                    (15)",
+          "originalRows": [
+            "(b) Explain why the First Triumvirate broke up. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.12968709016099292,
+            "x1": 0.9580026744585923,
+            "y1": 0.22764902534710849
+          },
+          "expectedText": "(b) 15 marks. Two explained reasons: 8, 7.\nThe deaths of Julia and Crassus were the catalysts for the rift between Pompey and\nCaesar.  The personal bond between them was now broken and other factors\nincluded: Pompey’s jealousy of Caesar’s series of successes in Gaul; the attempt by\nthe senatorial party to win Pompey away from Caesar by playing on his fear and\njealousy and by flattering him.",
+          "originalRows": [
+            "(b) 15 marks. Two explained reasons:  8, 7.",
+            "The deaths of Julia and Crassus were the catalysts for the rift between Pompey and",
+            "Caesar.  The personal bond between them was now broken and other factors",
+            "included: Pompey’s jealousy of Caesar’s series of successes in Gaul; the attempt by",
+            "the senatorial party to win Pompey away from Caesar by playing on his fear and",
+            "jealousy and by flattering him."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iic",
+      "paper": [
+        {
+          "label": "t3iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.31431507101534667,
+            "x1": 0.9579987210938709,
+            "y1": 0.3323137006963517
+          },
+          "expectedText": "(c)   Give an account of Crassus’ disastrous invasion of Parthia in 54 BC.                             (10)",
+          "originalRows": [
+            "(c) Give an account of Crassus’ disastrous invasion of Parthia in 54 BC. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.23709088234581935,
+            "x1": 0.9580026744585923,
+            "y1": 0.33498617394856106
+          },
+          "expectedText": "(c) 10 marks. A brief account.\nCrassus received Syria as his province and decided to cross the Euphrates directly\ninto Parthia, greedy for military glory.  His men at Carrhae were not prepared for\nthe Parthian method of attack (cavalry with bows and arrows). Crassus did not alter\nhis tactics to suit the battle and after a botched attempt to parley, was killed with all\nof his men.",
+          "originalRows": [
+            "(c) 10 marks. A brief account.",
+            "Crassus received Syria as his province and decided to cross the Euphrates directly",
+            "into Parthia, greedy for military glory.  His men at Carrhae were not prepared for",
+            "the Parthian method of attack (cavalry with bows and arrows).  Crassus did not alter",
+            "his tactics to suit the battle and after a botched attempt to parley, was killed with all",
+            "of his men."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iii",
+      "paper": [
+        {
+          "label": "t3iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.35942164622689654,
+            "x1": 0.9579987210938709,
+            "y1": 0.37742027590790156
+          },
+          "expectedText": "Discuss the role of the dictator Sulla in the early careers of Pompey and Caesar.                         (50)",
+          "originalRows": [
+            "(iii) Discuss the role of the dictator Sulla in the early careers of Pompey and Caesar.                                         (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.3443613329905638,
+            "x1": 0.9580026744585923,
+            "y1": 0.6265055795015719
+          },
+          "expectedText": "50 marks. Four developed points: 13, 13, 12, 12 with at least one on each\ncharacter. There is no need for equal treatment of Pompey and Caesar in\ncandidates’ answers.  Question requires discussion/judgement.\nWhile Caesar was a young man, Sulla was dictator of Rome. He had his eye on\nCaesar, because Caesar was nephew by marriage of Marius, Sulla’s great enemy.\nHe said that he saw in Caesar ‘many Mariuses’. Sulla tried to end Caesar’s marriage\nto Cornelia, daughter of Cinna, but the young Caesar refused. Sulla confiscated her\ndowry. With Sulla’s proscriptions, Caesar went into hiding and had to bribe one of\nSulla’s commanders two talents to allow him to escape.\nPompey’s father had fought alongside Sulla against Marius. Pompey inherited his\npolitics and the loyalty of his legions. When Sulla returned from the east, Pompey\nraised three legions in his support. When Sulla became dictator, Pompey married\nhis daughter (who died in childbirth). Pompey was sent to Sicily and Africa by\nSulla and was hugely successful, hailed as ‘imperator’ by his troops. On his return,\nSulla refused his request for a triumph, but then gave in, calling him ‘magnus’ –\npossibly ironically.  Pompey pointed out to Sulla that more people worship the\nrising than the setting sun.",
+          "originalRows": [
+            "(iii) 50 marks. Four developed points: 13, 13, 12, 12 with at least one on each",
+            "character. There is no need for equal treatment of Pompey and Caesar in",
+            "candidates’ answers.    Question requires discussion/judgement.",
+            "While Caesar was a young man, Sulla was dictator of Rome.  He had his eye on",
+            "Caesar, because Caesar was nephew by marriage of Marius, Sulla’s great enemy.",
+            "He said that he saw in Caesar ‘many Mariuses’. Sulla tried to end Caesar’s marriage",
+            "to Cornelia, daughter of Cinna, but the young Caesar refused.  Sulla confiscated her",
+            "dowry.  With Sulla’s proscriptions, Caesar went into hiding and had to bribe one of",
+            "Sulla’s commanders two talents to allow him to escape.",
+            "Pompey’s father had fought alongside Sulla against Marius.  Pompey inherited his",
+            "politics and the loyalty of his legions.  When Sulla returned from the east, Pompey",
+            "raised three legions in his support.  When Sulla became dictator, Pompey married",
+            "his daughter (who died in childbirth).  Pompey was sent to Sicily and Africa by",
+            "Sulla and was hugely successful, hailed as ‘imperator’ by his troops.  On his return,",
+            "Sulla refused his request for a triumph, but then gave in, calling him ‘magnus’ –",
+            "possibly ironically.  Pompey pointed out to Sulla that more people worship the",
+            "rising than the setting sun."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iv",
+      "paper": [
+        {
+          "label": "t3iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.40445656674491537,
+            "x1": 0.9579987210938709,
+            "y1": 0.4825974416846051
+          },
+          "expectedText": "“Cicero was always far too fond of praise and too concerned about what people thought of him.”\n(Plutarch, Life of Cicero)\nFrom your reading of Plutarch and of Cicero’s Letters, discuss whether this is a fair assessment of Cicero.\n(50)",
+          "originalRows": [
+            "(iv) “Cicero was always far too fond of praise and too concerned about what people thought of him.”",
+            "(Plutarch, Life of Cicero)",
+            "From your reading of Plutarch and of Cicero’s Letters, discuss whether this is a fair assessment of Cicero.",
+            "(50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.6512070952706364,
+            "x1": 0.9580026744585923,
+            "y1": 0.9026454874554918
+          },
+          "expectedText": "50 marks. Four developed points supported by the texts. At least one point\nfrom each writer: 13, 13, 12, 12.\nPlutarch’s Life and Cicero’s Letter to Lucius are the two main sources here.\nCandidates may agree or disagree with this view but will probably agree.  In the\nletter, he shows his impatience to have what he regards as his major contribution to\nRome’s history immortalised.  He urges Lucius to record his handling of the\nCatiline Conspiracy and flatters his genius. He even suggests strongly that Lucius\nshould not be too worried about being biased towards Cicero in his account of the\nevents.  He describes the episode putting himself in a favourable light.  He is\nshameless in his self-promotion and his vanity and self-importance are obvious.\nPlurarch says that early in his career, Cicero was told by the Oracle at Delphi not to\nworry about the opinion of the multitude, but to make his own name. But Cicero\ndid care a great deal about what people thought. On his way home from Sicily, he\nwas bitterly disappointed to hear that Rome was not full of the stories of his great\ndeeds.   Plutarch says  that  his excessive desire  for praise often coloured  his",
+          "originalRows": [
+            "(i) 50 marks. Four developed points supported by the texts. At least one point",
+            "from each writer: 13, 13, 12, 12.",
+            "Plutarch’s Life and Cicero’s Letter to Lucius are the two main sources here.",
+            "Candidates may agree or disagree with this view but will probably agree.  In the",
+            "letter, he shows his impatience to have what he regards as his major contribution to",
+            "Rome’s history immortalised.  He urges Lucius to record his handling of the",
+            "Catiline Conspiracy and flatters his genius.  He even suggests strongly that Lucius",
+            "should not be too worried about being biased towards Cicero in his account of the",
+            "events.  He describes the episode putting himself in a favourable light.  He is",
+            "shameless in his self-promotion and his vanity and self-importance are obvious.",
+            "Plurarch says that early in his career, Cicero was told by the Oracle at Delphi not to",
+            "worry about the opinion of the multitude, but to make his own name.  But Cicero",
+            "did care a great deal about what people thought.  On his way home from Sicily, he",
+            "was bitterly disappointed to hear that Rome was not full of the stories of his great",
+            "deeds.  Plutarch says that his excessive desire for praise often coloured his"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.24298861291884324
+          },
+          "expectedText": "judgement and even caused him to overstep the mark in some of his comments. He\ndescribes how Cicero methodically set about ‘networking’ around Rome so that he\nwould know everyone and be known by them. He made himself hateful to the\npeople by constantly boasting about himself, both in his writings and his speech. He\nclaimed that it was only due to his brilliance that Munatius was acquitted and often\nattacked people verbally just to raise a cheap laugh. He was totally miserable when\nhe was forced to leave Rome – away from fame and fortune. He boasted of having\nrestored peace to Cilicia.",
+          "originalRows": [
+            "judgement and even caused him to overstep the mark in some of his comments.  He",
+            "describes how Cicero methodically set about ‘networking’ around Rome so that he",
+            "would know everyone and be known by them.  He made himself hateful to the",
+            "people by constantly boasting about himself, both in his writings and his speech.  He",
+            "claimed that it was only due to his brilliance that Munatius was acquitted and often",
+            "attacked people verbally just to raise a cheap laugh.  He was totally miserable when",
+            "he was forced to leave Rome – away from fame and fortune.  He boasted of having",
+            "restored peace to Cilicia."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ia",
+      "paper": [
+        {
+          "label": "t4ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.5494735246599428,
+            "x1": 0.9579987210938709,
+            "y1": 0.5825077156556191
+          },
+          "expectedText": "(a)   Augustus boasted that he had transformed the appearance of the city of Rome. Outline his\nachievements in making Rome a more beautiful city.                                            (20)",
+          "originalRows": [
+            "(i) (a) Augustus boasted that he had transformed the appearance of the city of  Rome.  Outline his",
+            "achievements  in making Rome a more beautiful city. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.2830029283302906,
+            "x1": 0.9580026744585923,
+            "y1": 0.4116840755583453
+          },
+          "expectedText": "(a) 20 marks.  Three specific examples: 7, 7, 6.  This question refers to the\naesthetic improvements.\nAugustus commissioned many public works, including the renovated Forum,\nTemple of Mars, Temple of Apollo on the Palatine, Temple of Jupiter on the\nCapitoline.  In the names of members of his family he also built a Temple of\nHercules and the Muses, Hall of Liberty, Temple of Saturn, a theatre and an\namphitheatre. He claimed to have “found Rome a city of brick and left it a city of\nmarble.”",
+          "originalRows": [
+            "(i) (a) 20 marks.  Three specific examples: 7, 7, 6.  This question refers to the",
+            "aesthetic improvements.",
+            "Augustus commissioned many public works, including the renovated Forum,",
+            "Temple of Mars, Temple of Apollo on the Palatine, Temple of Jupiter on the",
+            "Capitoline.  In the names of members of his family he also built a Temple of",
+            "Hercules and the Muses, Hall of Liberty, Temple of Saturn, a theatre and an",
+            "amphitheatre. He claimed to have “found Rome a city of brick and left it a city of",
+            "marble.”"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ib",
+      "paper": [
+        {
+          "label": "t4ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.5945802086039563,
+            "x1": 0.9579987210938709,
+            "y1": 0.6125788382849614
+          },
+          "expectedText": "(b)   Augustus also made Rome a safer city to live in. How did he achieve this?                       (15)",
+          "originalRows": [
+            "(b)  Augustus also made Rome a safer city to live in.  How did he achieve this? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.42112600505483516,
+            "x1": 0.9580026744585923,
+            "y1": 0.48836885507012495
+          },
+          "expectedText": "(b) 15 marks. Two examples: 8, 7. This question refers to the safety of the city.\nHe organised the city into districts and wards and put each area under the control of\na magistrate. He organised vigils or night-watchmen to guard against fires and sent\narmed soldiers into very rough areas. Height of buildings.",
+          "originalRows": [
+            "(b)  15 marks.  Two examples: 8, 7. This question refers to the safety of the city.",
+            "He organised the city into districts and wards and put each area under the control of",
+            "a magistrate.  He organised vigils or night-watchmen to guard against fires and sent",
+            "armed soldiers into very rough areas. Height of buildings."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ic",
+      "paper": [
+        {
+          "label": "t4ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.6245795678073041,
+            "x1": 0.9579987210938709,
+            "y1": 0.6576137950471348
+          },
+          "expectedText": "(c)   Augustus sought to restore traditional morality in Rome. What measures did he take to bring this\nabout?                                                                                         (15)",
+          "originalRows": [
+            "(c) Augustus sought to restore traditional morality in Rome.  What measures did he take to bring this",
+            "about? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.4978107845666148,
+            "x1": 0.9580026744585923,
+            "y1": 0.5804466167678953
+          },
+          "expectedText": "(c) 15 marks. Two measures: 8, 7.\nAugustus introduced laws against extravagance, adultery, fornication and bribery.\nHe promoted traditional marriage. He revived traditional ceremonies and festivals\nwith religious rites. He built and repaired many temples (86 according to himself).\nHe became Pontifex Maximus and increased the numbers of priests in Rome.",
+          "originalRows": [
+            "(c) 15 marks. Two measures:  8, 7.",
+            "Augustus introduced laws against extravagance, adultery, fornication and bribery.",
+            "He promoted traditional marriage.  He revived traditional ceremonies and festivals",
+            "with religious rites.  He built and repaired many temples (86 according to himself).",
+            "He became Pontifex Maximus and increased the numbers of priests in Rome."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iia",
+      "paper": [
+        {
+          "label": "t4iia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.6847218130659887,
+            "x1": 0.9579987210938709,
+            "y1": 0.7027205152353029
+          },
+          "expectedText": "The first five years of Nero’s reign are generally seen as a success.",
+          "originalRows": [
+            "(ii) The first five years of Nero’s reign are generally seen as a success."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t4iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.7145387191953682,
+            "x1": 0.9579987210938709,
+            "y1": 0.7327199469269596
+          },
+          "expectedText": "(a) In what ways did Nero succeed in ruling Rome well in this period?                                  (20)",
+          "originalRows": [
+            "(a) In what ways did Nero succeed in ruling Rome well in this period?                                                        (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.5898218483076771,
+            "x1": 0.9580026744585923,
+            "y1": 0.7031903227644621
+          },
+          "expectedText": "(a) 20 marks. Two developed points: 10, 10.\nEarly on, Nero was much under the influence of his mother, Agrippina, his tutor,\nSeneca and his adviser, Burrus. He promised to model himself on Augustus. At\nfirst he was merciful and generous, he kept personal and state matters separate and\nboosted the power of the Senate. Seneca and Burrus “collaborated in controlling the\nemperor’s perilous adolescence.” Nero ended secret trials and tried to cut down on\nthe corruption of court favourites and freedmen.",
+          "originalRows": [
+            "(ii) (a)  20 marks. Two developed points:  10, 10.",
+            "Early on, Nero was much under the influence of his mother, Agrippina, his tutor,",
+            "Seneca and his adviser, Burrus.  He promised to model himself on Augustus.  At",
+            "first he was merciful and generous, he kept personal and state matters separate and",
+            "boosted the power of the Senate.  Seneca and Burrus “collaborated in controlling the",
+            "emperor’s perilous adolescence.”  Nero ended secret trials and tried to cut down on",
+            "the corruption of court favourites and freedmen."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iib",
+      "paper": [
+        {
+          "label": "t4iib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.6847218130659887,
+            "x1": 0.9579987210938709,
+            "y1": 0.7027205152353029
+          },
+          "expectedText": "The first five years of Nero’s reign are generally seen as a success.",
+          "originalRows": [
+            "(ii) The first five years of Nero’s reign are generally seen as a success."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t4iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.7446097693364014,
+            "x1": 0.9579987210938709,
+            "y1": 0.7627909970679929
+          },
+          "expectedText": "(b) Explain how the deterioration in Nero’s behaviour affected the city of Rome in his later reign.       (30)",
+          "originalRows": [
+            "(b) Explain how the deterioration in Nero’s behaviour affected the city of Rome in his later reign.            (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.7125655180553544,
+            "x1": 0.9580026744585923,
+            "y1": 0.9026187357750295
+          },
+          "expectedText": "(b) 30 marks. Three developed points: 10, 10, 10.\nThe deterioration in his behaviour affected the mood and morale of the city in that\nhis personal vanity became an obsession and far more important to him than matters\nof state. He murdered his mother, wreaked horrible vengeance on the Christians\nafter the fire and took over a huge area of the centre of Rome for his personal estate.\nThis caused a great deal of resentment and as he decimated the senatorial class with\na series of murder/forced suicides, there was a conspiracy against him which failed.\nThis was followed by a revolt in Gaul which spread to other provinces. Rome was\nnow like a rudderless city which contained a personal fiefdom, there was an air of\nfear because of the number of deaths and anyone who tried to speak sensibly to him\nwas suspected of disloyalty and got rid of. He surrounded himself with sycophants\nand so the rule of the city was neglected while he obsessed about his poetry",
+          "originalRows": [
+            "(b) 30 marks. Three developed points: 10, 10, 10.",
+            "The deterioration in his behaviour affected the mood and morale of the city in that",
+            "his personal vanity became an obsession and far more important to him than matters",
+            "of state.  He murdered his mother, wreaked horrible vengeance on the Christians",
+            "after the fire and took over a huge area of the centre of Rome for his personal estate.",
+            "This caused a great deal of resentment and as he decimated the senatorial class with",
+            "a series of murder/forced suicides, there was a conspiracy against him which failed.",
+            "This was followed by a revolt in Gaul which spread to other provinces.  Rome was",
+            "now like a rudderless city which contained a personal fiefdom, there was an air of",
+            "fear because of the number of deaths and anyone who tried to speak sensibly to him",
+            "was suspected of disloyalty and got rid of.  He surrounded himself with sycophants",
+            "and so the rule of the city was neglected while he obsessed about his poetry"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t4iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.19700986897766387
+          },
+          "expectedText": "competitions.  He had grandiose plans which came to nothing and the people\nrejoiced when he died.\nSome candidates may question the bias of the sources and will receive credit for\nthat. However, that is not necessary for high marks.",
+          "originalRows": [
+            "competitions.  He had grandiose plans which came to nothing and the people",
+            "rejoiced when he died.",
+            "Some candidates may question the bias of the sources and will receive credit for",
+            "that.  However, that is not necessary for high marks."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iii",
+      "paper": [
+        {
+          "label": "t4iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.7898272516608521,
+            "x1": 0.9579987210938709,
+            "y1": 0.822861551388992
+          },
+          "expectedText": "Many historians regard Corbulo as the greatest general of the age. Write an account of Corbulo’s military\nsuccesses.                                                                                            (50)",
+          "originalRows": [
+            "(iii) Many historians regard Corbulo as the greatest general of the age. Write an account of Corbulo’s military",
+            "successes. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.20638502801966663,
+            "x1": 0.9580026744585923,
+            "y1": 0.3656385974115683
+          },
+          "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nThe main features of Corbulo’s career are: a very successful campaign against the\nChauci while commander in Germany in AD 47. The Emperor Claudius stopped\nhim from following up this success. Corbulo was very strict and very efficient (he\ngot his men to build a canal from the Rhine to the Meuse). He organised the army\nin the east as governor of Asia. He fought against Parthia (who had won a great\nvictory against the Romans four years earlier) in AD 58. He took over Armenia and\ninstalled the well-disposed Tigranes as king. He fought again in AD 61 and finally\nmade peace with the Parthians. In AD 67 Nero invited him to Greece and forced\nhim to commit suicide.",
+          "originalRows": [
+            "(iii) 50 marks. Four developed points: 13, 13, 12, 12.",
+            "The main features of Corbulo’s career are: a very successful campaign against the",
+            "Chauci while commander in Germany in AD 47.  The Emperor Claudius stopped",
+            "him from following up this success.  Corbulo was very strict and very efficient (he",
+            "got his men to build a canal from the Rhine to the Meuse).  He organised the army",
+            "in the east as governor of Asia.  He fought against Parthia (who had won a great",
+            "victory against the Romans four years earlier) in AD 58.  He took over Armenia and",
+            "installed the well-disposed Tigranes as king.  He fought again in AD 61 and finally",
+            "made peace with the Parthians. In AD 67 Nero invited him to Greece and forced",
+            "him to commit suicide."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iv",
+      "paper": [
+        {
+          "label": "t4iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.8499694969195368,
+            "x1": 0.9579987210938709,
+            "y1": 0.8829321057099911
+          },
+          "expectedText": "In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or\npartisanship.” Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise?  (50)",
+          "originalRows": [
+            "(iv) In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or",
+            "partisanship.”  Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise?   (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.37508045441027915,
+            "x1": 0.9580026744585923,
+            "y1": 0.733856230814369
+          },
+          "expectedText": "50 marks. Four developed points supported by reference to the text: 13, 13, 12,\n12. This question calls for an opinion. For full marks, candidates must engage\nwith that aspect of the question. There must also be clear reference to the\nAnnals as required by the question.\nCandidates may contest Tacitus’ claim as his bias against Tiberius is very clear. He\ndoes give a very detailed and clear account of events in general, but his dislike of\nTiberius  is obvious. This awareness  is necessary for high marks.  He  is not\nespecially kind to Augustus either in that he devotes far more time to the accounts\nof his detractors than his admirers after his death, but the real vitriol is reserved for\nTiberius whom he patently loathes. Even in the earlier part of Tiberius’ reign, when\nhe does good things, Tacitus imputes only the worst of motives to him. When he\ndoes something good,  it is only out of hypocrisy and deceitfulness according to\nTacitus. He does acknowledge that good things were done, but he never allows that\nTacitus’ motives were good, only cruel and immoral. His generosity was insincere\nand if he did good deeds, it was for the wrong reasons. Without being very specific\non the facts, he paints a picture of a vicious, arrogant and mean tyrant.  Without\nfully backing it up, he implies that Tiberius brought about the death of Germanicus,\nand there is a very interesting contrast in the language Tacitus uses when describing\nGermanicus (it is always flattering). He even implies that Tiberius was responsible\nfor public ruin, his actions against Sejanus and his friends portray him as the enemy\nof the city itself. The language he uses when describing Tiberius is always loaded\nand thus, his claim to be impartial and without indignation, while possibly made\nwith sincerity, does not really hold up.",
+          "originalRows": [
+            "(iv) 50 marks.  Four developed points supported by reference to the text: 13, 13, 12,",
+            "12. This question calls for an opinion.  For full marks, candidates must engage",
+            "with that aspect of the question. There must also be clear reference to the",
+            "Annals as required by the question.",
+            "Candidates may contest Tacitus’ claim as his bias against Tiberius is very clear.  He",
+            "does give a very detailed and clear account of events in general, but his dislike of",
+            "Tiberius is obvious. This awareness is necessary for high marks.  He is not",
+            "especially kind to Augustus either in that he devotes far more time to the accounts",
+            "of his detractors than his admirers after his death, but the real vitriol is reserved for",
+            "Tiberius whom he patently loathes.  Even in the earlier part of Tiberius’ reign, when",
+            "he does good things, Tacitus imputes only the worst of motives to him.  When he",
+            "does something good, it is only out of hypocrisy and deceitfulness according to",
+            "Tacitus.  He does acknowledge that good things were done, but he never allows that",
+            "Tacitus’ motives were good, only cruel and immoral.  His generosity was insincere",
+            "and if he did good deeds, it was for the wrong reasons.  Without being very specific",
+            "on the facts, he paints a picture of a vicious, arrogant and mean tyrant.  Without",
+            "fully backing it up, he implies that Tiberius brought about the death of Germanicus,",
+            "and there is a very interesting contrast in the language Tacitus uses when describing",
+            "Germanicus (it is always flattering).  He even implies that Tiberius was responsible",
+            "for public ruin, his actions against Sejanus and his friends portray him as the enemy",
+            "of the city itself.  The language he uses when describing Tiberius is always loaded",
+            "and thus, his claim to be impartial and without indignation, while possibly made",
+            "with sincerity, does not really hold up."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    }
+  ],
+  "generalScheme": [
+    {
+      "label": "general-marking-guidance",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.1500710731976726,
+        "x1": 0.9580026744585923,
+        "y1": 0.8357937629580717
+      },
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+      "originalRows": [
+        "Introduction",
+        "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It",
+        "presents a study of history, historiography, philosophy, literature of different genres",
+        "(including drama, epic and lyric poetry) as well as art and architecture.  The questions on",
+        "the examination paper reflect this variety of approaches and skills; the marking scheme",
+        "is therefore adapted to this differentiation between the individual topics and questions.",
+        "In discursive questions examiners look for developed points in candidates’ answers and",
+        "award marks to the degree in which these points are developed.  These points must be",
+        "individual and substantial. In general, a substantial and well-developed point is one",
+        "which",
+        " takes due cognisance of the command words in the question e.g. comment on,",
+        "describe, analyse, discuss, evaluate, give an opinion, etc.",
+        " addresses the question directly",
+        " establishes a clear link between the question asked and the prescribed material",
+        " clearly expresses either argument or information",
+        " fulfils all of the above at some length.  This length depends on the context of the",
+        "question but would generally comprise a substantial paragraph.",
+        "It is important to note that at Higher Level, where questions call for analysis, evaluation,",
+        "comment or discussion candidates are required to engage with that aspect of the question",
+        "and not just present a narrative of the story.  A display of knowledge which is not",
+        "applied to answering the question directly, while garnering some marks, will not be",
+        "rewarded with high marks.",
+        "As stated above, the variety inherent in the syllabus requires variety in the type of",
+        "question asked and within the marking scheme.  This is particularly apparent in the Art",
+        "and Architecture questions (Topics 8 and 10) where occasionally a single word or brief",
+        "point may suffice for full marks.  In these topics correct technical terms are expected for",
+        "full or high marks.",
+        "The allocation of marks for each question and sub-question is set out in the marking",
+        "scheme below.",
+        "In marking a candidate’s work, examiners will approach the marking of a candidate’s",
+        "work with an open mind in the understanding that a candidate may present material,",
+        "argument or views which are not set out in the marking scheme but which are equally",
+        "valid.",
+        "Examiners will make use of the full range of marks available for each question or sub-",
+        "question."
+      ],
+      "wholeOwnTextMatched": true,
+      "neighbouringLinesExcluded": true,
+      "actuallyViewedAsCrop": false
+    }
+  ],
+  "counts": {
+    "tasks": 29,
+    "paperRegions": 42,
+    "schemeRegions": 32,
+    "generalRegions": 1
+  },
+  "remaining": "Render and inspect every actual crop and bind source material to current approved reader. No product files changed."
+}
