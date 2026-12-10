@@ -29,8 +29,8 @@ repo = 'alexlinehan17-lab/Nextstepuni-Launch-'
 canonical = cfg['canonicalHead']
 main, footer, base = cfg['main'], cfg['footerMerge'], cfg['mergeBase']
 known_main = cfg['locallyAvailableMain']
-assert canonical == '722787099d10bd287d3133fb72a45241b388502a'
-assert base == 'dbeb2b009059b23d4794481a8244a79dc902a68d'
+assert canonical == 'c0c5d96d78f66e44a05bce18692164020e5ee6a7'
+assert base == '4fd81dc822bd36437e31c13b0fb951f2af9e9658'
 assert all(re.fullmatch(r'[0-9a-f]{40}', value) for value in [main, footer, base, canonical, known_main])
 assert re.fullmatch(r'[0-9a-f]{64}', cfg['mergedStatusNoticeSha256'])
 sha = lambda body: hashlib.sha256(body).hexdigest()
@@ -60,6 +60,8 @@ test_fix = api('pulls/572')
 assert test_fix['merged'] is True and test_fix['merge_commit_sha'] == cfg['footerTestMerge']
 hebrew = api('pulls/569')
 assert hebrew['merged'] is True and hebrew['merge_commit_sha'] == cfg['hebrewMerge']
+picture_gate = api('pulls/573')
+assert picture_gate['merged'] is True and picture_gate['merge_commit_sha'] == cfg['pictureGateMerge']
 assert api('git/ref/heads/main')['object']['sha'] == main, 'Refresh inputs to the new current main'
 assert api('pulls/521')['head']['sha'] == canonical, 'Do not replace an advanced owner branch'
 assert api(f'compare/{footer}...{main}')['status'] in ['ahead', 'identical']
@@ -180,7 +182,8 @@ run('required-targeted-tests', ['npx', '--no-install', 'vitest', 'run',
     'test/curriculumRegistry.test.ts', 'test/markBankDeck.test.ts',
     'test/markBankPublishedAllocationFooter.test.tsx', 'test/markBankPublishedAllocations2011.test.tsx',
     'test/classicalStudiesExamTopics.test.ts', 'test/studyclixQuestionParity.test.ts',
-    'test/classicalNumericAssessmentCompleteness.test.tsx', '--maxWorkers=1'])
+    'test/classicalNumericAssessmentCompleteness.test.tsx',
+    'test/markBankPicturesOnCard.test.ts', 'test/markBankPicturesOwnFigures.test.ts', '--maxWorkers=1'])
 run('application-types', ['npm', 'run', 'typecheck'], env={'NODE_OPTIONS': '--max-old-space-size=6144'})
 run('test-types', ['npm', 'run', 'typecheck:test'], env={'NODE_OPTIONS': '--max-old-space-size=6144'})
 run('own-tests-lint', ['npx', '--no-install', 'eslint', 'test/classical2011HigherNextBatch.test.tsx',
@@ -202,6 +205,7 @@ assert sum(p.stat().st_size for p in out.iterdir() if p.is_file()) < 256 * 1024*
 receipt = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
     'status': 'REMOTE_MERGE_REBUILD_AND_PRESERVATION_PASS_NOT_UI_OR_RELEASE_ACCEPTANCE',
     'footerTestMerge': cfg['footerTestMerge'], 'hebrewMerge': cfg['hebrewMerge'],
+    'pictureGateMerge': cfg['pictureGateMerge'],
     'canonical': canonical, 'main': main, 'locallyAvailableMain': known_main, 'footerMerge': footer, 'mergeBase': base,
     'mergedHead': merged, 'mergedTree': merged_tree, 'conflictsRegenerated': conflicts,
     'productPathsChangedFromMain': sorted(changed), 'authoredCardsPreserved': len(old_cards),

@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           path: app
-          ref: 722787099d10bd287d3133fb72a45241b388502a
+          ref: c0c5d96d78f66e44a05bce18692164020e5ee6a7
           filter: blob:none
           fetch-depth: 1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
