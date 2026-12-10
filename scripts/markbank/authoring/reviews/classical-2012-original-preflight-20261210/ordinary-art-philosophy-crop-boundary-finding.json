@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-10T18:42:23.478721+00:00",
+  "sourceKey": "t10iiib",
+  "label": "t10iiib-scheme",
+  "initialRun": 48618477403,
+  "initialArtifact": 16439202773,
+  "initialCrop": "crop-077.png",
+  "observed": "Tiny upper fragments of the following(c)guidance heading at the bottom edge.",
+  "initialRegion": {
+    "p": 12,
+    "x0": 0.050396790649689195,
+    "y0": 0.5025618177687127,
+    "x1": 0.9580026744585923,
+    "y1": 0.5684034307109002
+  },
+  "correctedRegion": {
+    "p": 12,
+    "x0": 0.050396790649689195,
+    "y0": 0.5025618177687127,
+    "x1": 0.9580026744585923,
+    "y1": 0.5666217252934457
+  },
+  "correctionPdfPoints": {
+    "bottom": -1.5
+  },
+  "sourceWordsChanged": false,
+  "actuallyViewedInitialSheets": [
+    "sheet-000.png",
+    "sheet-001.png",
+    "sheet-002.png",
+    "sheet-003.png",
+    "sheet-004.png",
+    "sheet-005.png",
+    "sheet-006.png"
+  ],
+  "initialUniqueImagesViewed": 89,
+  "initialImagesAccepted": 88,
+  "finalAcceptance": false,
+  "correctedRegionsSha256": "3b53ee44851e17c93a01723db1ef38876a13d2a287b2e97cb5e7551584ab0252"
+}

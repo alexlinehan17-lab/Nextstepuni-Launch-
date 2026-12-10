@@ -1,0 +1,2761 @@
+{
+  "at": "2026-12-10T18:37:16.550021+00:00",
+  "status": "ONE_CROP_BOTTOM_PADDING_CORRECTED_PENDING_ACTUAL_VIEW",
+  "sourceContractSha256": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "generalSupplementSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "scriptSha256": "c2a1e95235283e4408a3acc13d5a38cfa22043fb46cf664ceedc7aecafdb6fd7",
+  "coordinates": "Normalized x0,y0,x1,y1 endpoints, physical PDF pages one-based.",
+  "tasks": [
+    {
+      "sourceKey": "t8ia",
+      "paper": [
+        {
+          "label": "t8ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.43748640844204645,
+            "x1": 0.9579987210938709,
+            "y1": 0.45388612724539784
+          },
+          "expectedText": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+          "originalRows": [
+            "(i) Photograph A on Paper X shows the Temple of Hera at Paestum."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.46595880141450785,
+            "x1": 0.9594068303759483,
+            "y1": 0.4821759584114274
+          },
+          "expectedText": "(a)    In which order of Greek Architecture is this temple built?                                               (10)",
+          "originalRows": [
+            "(a) In which order of Greek Architecture is this temple built? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.6567148965391445,
+            "x1": 0.9580026744585923,
+            "y1": 0.6763721618388221
+          },
+          "expectedText": "(a) 10 marks. Doric",
+          "originalRows": [
+            "(i) (a) 10 marks. Doric"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8ia-paperX-A",
+          "kind": "paperX",
+          "region": {
+            "p": 1,
+            "x0": 0.08736266012474872,
+            "y0": 0.19358669833729217,
+            "x1": 0.9189879824661067,
+            "y1": 0.5427553444180523
+          },
+          "expectedText": "Complete original Photograph A including its printed label and vector a/b/c labels/arrows",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ib",
+      "paper": [
+        {
+          "label": "t8ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.43748640844204645,
+            "x1": 0.9579987210938709,
+            "y1": 0.45388612724539784
+          },
+          "expectedText": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+          "originalRows": [
+            "(i) Photograph A on Paper X shows the Temple of Hera at Paestum."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.49424859633638285,
+            "x1": 0.9600614596838993,
+            "y1": 0.5104657533333024
+          },
+          "expectedText": "(b)   What evidence is there that this temple is earlier in date than the Parthenon in Athens?                    (25)",
+          "originalRows": [
+            "(b) What evidence is there that this temple is earlier in date than the Parthenon in Athens? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.685008459765835,
+            "x1": 0.9580026744585923,
+            "y1": 0.7353881813830633
+          },
+          "expectedText": "(b) 25 (13, 12)\nExaminers will look for two pieces of evidence such as the much greater level of sculpture on the\nParthenon the proportions, the size, the material.",
+          "originalRows": [
+            "(b) 25 (13, 12)",
+            "Examiners will look for two pieces of evidence such as the much greater level of sculpture on the",
+            "Parthenon the proportions, the size, the material."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8ib-paperX-A",
+          "kind": "paperX",
+          "region": {
+            "p": 1,
+            "x0": 0.08736266012474872,
+            "y0": 0.19358669833729217,
+            "x1": 0.9189879824661067,
+            "y1": 0.5427553444180523
+          },
+          "expectedText": "Complete original Photograph A including its printed label and vector a/b/c labels/arrows",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ic",
+      "paper": [
+        {
+          "label": "t8ic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.43748640844204645,
+            "x1": 0.9579987210938709,
+            "y1": 0.45388612724539784
+          },
+          "expectedText": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+          "originalRows": [
+            "(i) Photograph A on Paper X shows the Temple of Hera at Paestum."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5225383912582579,
+            "x1": 0.959913798937745,
+            "y1": 0.5387555482551774
+          },
+          "expectedText": "(c)    Identify the features marked a, b and c on Photograph A.                                               (15)",
+          "originalRows": [
+            "(c) Identify the features marked a, b and c on Photograph A. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.7440898723067619,
+            "x1": 0.9580026744585923,
+            "y1": 0.7791418959880164
+          },
+          "expectedText": "(c) 3 x 5 = 15 marks\na (pediment), b (triglyph) c (architrave)",
+          "originalRows": [
+            "(c) 3 x 5 = 15 marks",
+            "a (pediment), b (triglyph) c (architrave)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8ic-paperX-A",
+          "kind": "paperX",
+          "region": {
+            "p": 1,
+            "x0": 0.08736266012474872,
+            "y0": 0.19358669833729217,
+            "x1": 0.9189879824661067,
+            "y1": 0.5427553444180523
+          },
+          "expectedText": "Complete original Photograph A including its printed label and vector a/b/c labels/arrows",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iia",
+      "paper": [
+        {
+          "label": "t8iia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.5508281861801329,
+            "x1": 0.9579987210938709,
+            "y1": 0.5670453431770524
+          },
+          "expectedText": "Look at Photograph B on Paper X.",
+          "originalRows": [
+            "(ii) Look at Photograph B on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5791179811020079,
+            "x1": 0.9601535425658762,
+            "y1": 0.5953351380989274
+          },
+          "expectedText": "(a)   What name is given to this type of statue?                                                              (10)",
+          "originalRows": [
+            "(a) What name is given to this type of statue? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.787848516760689,
+            "x1": 0.9580026744585923,
+            "y1": 0.8075057820603666
+          },
+          "expectedText": "(a) 10 marks. Kouros",
+          "originalRows": [
+            "(ii) (a) 10 marks.  Kouros"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iia-paperX-B",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.10584322284344556,
+            "y0": 0.023752969121140142,
+            "x1": 0.6115386208732411,
+            "y1": 0.47862232779097386
+          },
+          "expectedText": "Complete original Photograph B including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iib",
+      "paper": [
+        {
+          "label": "t8iib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.5508281861801329,
+            "x1": 0.9579987210938709,
+            "y1": 0.5670453431770524
+          },
+          "expectedText": "Look at Photograph B on Paper X.",
+          "originalRows": [
+            "(ii) Look at Photograph B on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6074077760238829,
+            "x1": 0.9599101074190911,
+            "y1": 0.6236249692649569
+          },
+          "expectedText": "(b)   To which period of Greek sculpture does it belong?                                                     (10)",
+          "originalRows": [
+            "(b) To which period of Greek sculpture does it belong? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.8159994768560265,
+            "x1": 0.9580026744585923,
+            "y1": 0.8356567421557041
+          },
+          "expectedText": "(b) 10 marks. Early Archaic. 7 marks Archaic.",
+          "originalRows": [
+            "(b) 10 marks. Early Archaic. 7 marks Archaic."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iib-paperX-B",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.10584322284344556,
+            "y0": 0.023752969121140142,
+            "x1": 0.6115386208732411,
+            "y1": 0.47862232779097386
+          },
+          "expectedText": "Complete original Photograph B including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iic",
+      "paper": [
+        {
+          "label": "t8iic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.5508281861801329,
+            "x1": 0.9579987210938709,
+            "y1": 0.5670453431770524
+          },
+          "expectedText": "Look at Photograph B on Paper X.",
+          "originalRows": [
+            "(ii) Look at Photograph B on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6357679208497253,
+            "x1": 0.9600300817753415,
+            "y1": 0.651985150334954
+          },
+          "expectedText": "(c)   What features of the statue are typical of this period?                                                    (30)",
+          "originalRows": [
+            "(c) What features of the statue are typical of this period? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.844364087906167,
+            "x1": 0.9580026744585923,
+            "y1": 0.8793490511418183
+          },
+          "expectedText": "(c) 30 marks (10, 10, 10)\nAny three correctly chosen features.",
+          "originalRows": [
+            "(c) 30 marks (10, 10, 10)",
+            "Any three correctly chosen features."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iic-paperX-B",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.10584322284344556,
+            "y0": 0.023752969121140142,
+            "x1": 0.6115386208732411,
+            "y1": 0.47862232779097386
+          },
+          "expectedText": "Complete original Photograph B including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiia",
+      "paper": [
+        {
+          "label": "t8iiia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.6640577157716003,
+            "x1": 0.9579987210938709,
+            "y1": 0.680274945256829
+          },
+          "expectedText": "Look at Photograph C on Paper X.",
+          "originalRows": [
+            "(iii) Look at Photograph C on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6923475106934753,
+            "x1": 0.9600338758361803,
+            "y1": 0.708564740178704
+          },
+          "expectedText": "(a)   Which two gods are shown in this sculpture?                                                            (10)",
+          "originalRows": [
+            "(a) Which two gods are shown in this sculpture? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.07580771044329057,
+            "x1": 0.9580026744585923,
+            "y1": 0.09546503011630239
+          },
+          "expectedText": "(a) 10 marks (5, 5 Hermes and Dionysos).",
+          "originalRows": [
+            "(iii) (a) 10 marks (5, 5 Hermes and Dionysos)."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iiia-paperX-C",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.16464501331202644,
+            "y0": 0.4916864608076009,
+            "x1": 0.6955411786854995,
+            "y1": 0.9429928741092637
+          },
+          "expectedText": "Complete original Photograph C including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiib",
+      "paper": [
+        {
+          "label": "t8iiib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.6640577157716003,
+            "x1": 0.9579987210938709,
+            "y1": 0.680274945256829
+          },
+          "expectedText": "Look at Photograph C on Paper X.",
+          "originalRows": [
+            "(iii) Look at Photograph C on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7206373056153503,
+            "x1": 0.960148210372265,
+            "y1": 0.736854535100579
+          },
+          "expectedText": "(b)  Who created this sculpture?                                                                            (10)",
+          "originalRows": [
+            "(b) Who created this sculpture? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.10410120117220209,
+            "x1": 0.9580026744585923,
+            "y1": 0.12375852084521391
+          },
+          "expectedText": "(b) 10 marks. Praxiteles",
+          "originalRows": [
+            "(b) 10 marks. Praxiteles"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iiib-paperX-C",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.16464501331202644,
+            "y0": 0.4916864608076009,
+            "x1": 0.6955411786854995,
+            "y1": 0.9429928741092637
+          },
+          "expectedText": "Complete original Photograph C including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiic",
+      "paper": [
+        {
+          "label": "t8iiic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.6640577157716003,
+            "x1": 0.9579987210938709,
+            "y1": 0.680274945256829
+          },
+          "expectedText": "Look at Photograph C on Paper X.",
+          "originalRows": [
+            "(iii) Look at Photograph C on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iiic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7489271005372253,
+            "x1": 0.9601369307319338,
+            "y1": 0.765144330022454
+          },
+          "expectedText": "(c)   To which period of Greek sculpture does it belong?                                                     (10)",
+          "originalRows": [
+            "(c) To which period of Greek sculpture does it belong? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.1309730195165471,
+            "x1": 0.9580026744585923,
+            "y1": 0.1519807462573384
+          },
+          "expectedText": "(c) 10 marks. 4th Century.",
+          "originalRows": [
+            "(c) 10 marks. 4th Century."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iiic-paperX-C",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.16464501331202644,
+            "y0": 0.4916864608076009,
+            "x1": 0.6955411786854995,
+            "y1": 0.9429928741092637
+          },
+          "expectedText": "Complete original Photograph C including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiid",
+      "paper": [
+        {
+          "label": "t8iiid-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.6640577157716003,
+            "x1": 0.9579987210938709,
+            "y1": 0.680274945256829
+          },
+          "expectedText": "Look at Photograph C on Paper X.",
+          "originalRows": [
+            "(iii) Look at Photograph C on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iiid-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7772168954591003,
+            "x1": 0.9601925085961114,
+            "y1": 0.793434124944329
+          },
+          "expectedText": "(d)   What features of this sculpture are typical of this period?                                                (20)",
+          "originalRows": [
+            "(d) What features of this sculpture are typical of this period? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiid-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.16068819169224752,
+            "x1": 0.9580026744585923,
+            "y1": 0.21113502812841328
+          },
+          "expectedText": "(d) 20 marks (10, 10)\nExaminers will look for a knowledge of the softer, more gentle style, the dreamlike quality of the\nfacial  expression, the very nature rendering of the drapery.",
+          "originalRows": [
+            "(d) 20 marks (10, 10)",
+            "Examiners will look for a knowledge of the softer, more gentle style, the dreamlike quality of the",
+            "facial  expression, the very nature rendering of the drapery."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iiid-paperX-C",
+          "kind": "paperX",
+          "region": {
+            "p": 2,
+            "x0": 0.16464501331202644,
+            "y0": 0.4916864608076009,
+            "x1": 0.6955411786854995,
+            "y1": 0.9429928741092637
+          },
+          "expectedText": "Complete original Photograph C including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iva",
+      "paper": [
+        {
+          "label": "t8iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.8055066903809753,
+            "x1": 0.9579987210938709,
+            "y1": 0.821723919866204
+          },
+          "expectedText": "Look at Photograph D on Paper X.",
+          "originalRows": [
+            "(iv) Look at Photograph D on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8337964853028503,
+            "x1": 0.9588953499580193,
+            "y1": 0.850013714788079
+          },
+          "expectedText": "(a)   What scene is shown in this sculpture?                                                                 (15)",
+          "originalRows": [
+            "(a) What scene is shown in this sculpture? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.23772904404573567,
+            "x1": 0.9580026744585923,
+            "y1": 0.25738636371874746
+          },
+          "expectedText": "(a) 15 marks Gaul killing himself and his wife.",
+          "originalRows": [
+            "(iv) (a) 15 marks Gaul killing himself and his wife."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8iva-paperX-D",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.07560230203103255,
+            "y0": 0.04513064133016627,
+            "x1": 0.7829038388102482,
+            "y1": 0.6484560570071259
+          },
+          "expectedText": "Complete original Photograph D including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ivb",
+      "paper": [
+        {
+          "label": "t8ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.8055066903809753,
+            "x1": 0.9579987210938709,
+            "y1": 0.821723919866204
+          },
+          "expectedText": "Look at Photograph D on Paper X.",
+          "originalRows": [
+            "(iv) Look at Photograph D on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8620862802247253,
+            "x1": 0.9600205453521524,
+            "y1": 0.878303509709954
+          },
+          "expectedText": "(b)   In what ways is this sculpture typical of Hellenistic sculpture?                                           (25)",
+          "originalRows": [
+            "(b) In what ways is this sculpture typical of Hellenistic sculpture? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.26609387258921324,
+            "x1": 0.9580026744585923,
+            "y1": 0.331935467406956
+          },
+          "expectedText": "(b) 25 marks (13, 12)\nImportant points include the highly drama and emotional treatment of a powerful theme, the\nextraordinary naturalistic skill shown the realism in movement in different directions, the\ntreatment of garment.",
+          "originalRows": [
+            "(b) 25 marks (13, 12)",
+            "Important points include the highly drama and emotional treatment of a powerful theme, the",
+            "extraordinary naturalistic skill shown the realism in movement in different directions, the",
+            "treatment of garment."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8ivb-paperX-D",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.07560230203103255,
+            "y0": 0.04513064133016627,
+            "x1": 0.7829038388102482,
+            "y1": 0.6484560570071259
+          },
+          "expectedText": "Complete original Photograph D including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ivc",
+      "paper": [
+        {
+          "label": "t8ivc-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.8055066903809753,
+            "x1": 0.9579987210938709,
+            "y1": 0.821723919866204
+          },
+          "expectedText": "Look at Photograph D on Paper X.",
+          "originalRows": [
+            "(iv) Look at Photograph D on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t8ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8903760751466003,
+            "x1": 0.9587997806417582,
+            "y1": 0.906593304631829
+          },
+          "expectedText": "(c)   Does this sculpture appeal to you? Explain your answer.                                                (10)",
+          "originalRows": [
+            "(c) Does this sculpture appeal to you?  Explain your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.3405691554139239,
+            "x1": 0.9580026744585923,
+            "y1": 0.37562125159295745
+          },
+          "expectedText": "(c) 10 marks\nAn informed explanation.",
+          "originalRows": [
+            "(c) 10 marks",
+            "An informed explanation."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t8ivc-paperX-D",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.07560230203103255,
+            "y0": 0.04513064133016627,
+            "x1": 0.7829038388102482,
+            "y1": 0.6484560570071259
+          },
+          "expectedText": "Complete original Photograph D including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t9ia",
+      "paper": [
+        {
+          "label": "t9ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.06394656763507181,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "Plato divided the citizens of his ideal state into three classes.",
+          "originalRows": [
+            "(i) Plato divided the citizens of his ideal state into three classes."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t9ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.09420017958253693,
+            "x1": 0.9601075011248877,
+            "y1": 0.11041735470153374
+          },
+          "expectedText": "(a)  What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?           (25)",
+          "originalRows": [
+            "(a) What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.4408435522577766,
+            "x1": 0.9580026744585923,
+            "y1": 0.47582858799120686
+          },
+          "expectedText": "(a) 25 marks. Impression.\nAll elements of the myth should be covered.",
+          "originalRows": [
+            "(i) (a) 25 marks.  Impression.",
+            "All elements of the myth should be covered."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9ib",
+      "paper": [
+        {
+          "label": "t9ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.06394656763507181,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "Plato divided the citizens of his ideal state into three classes.",
+          "originalRows": [
+            "(i) Plato divided the citizens of his ideal state into three classes."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t9ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.12401697697945276,
+            "x1": 0.9600667918775105,
+            "y1": 0.14041671390488142
+          },
+          "expectedText": "(b)   Explain the role of each of the three classes.                                                            (15)",
+          "originalRows": [
+            "(b) Explain the role of each of the three classes. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.4845309676438062,
+            "x1": 0.9580026744585923,
+            "y1": 0.5041883054412628
+          },
+          "expectedText": "(b) 15 marks. (5, 5, 5,)",
+          "originalRows": [
+            "(b) 15 marks. (5, 5, 5,)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9ic",
+      "paper": [
+        {
+          "label": "t9ic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.06394656763507181,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "Plato divided the citizens of his ideal state into three classes.",
+          "originalRows": [
+            "(i) Plato divided the citizens of his ideal state into three classes."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t9ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.15408801805944738,
+            "x1": 0.9601816391245195,
+            "y1": 0.18552328005539268
+          },
+          "expectedText": "(c)   Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?\nGive a reason for your answer.                                                                         (10)",
+          "originalRows": [
+            "(c) Imagine you were living in Plato’s ideal state.  To which of the three classes would you wish to belong?",
+            "Give a reason for your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.5127531568070413,
+            "x1": 0.9580026744585923,
+            "y1": 0.5324104946044977
+          },
+          "expectedText": "(c) 10 marks. Any one reason explained in an informed way.",
+          "originalRows": [
+            "(c) 10 marks.  Any one reason explained in an informed way."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9iia",
+      "paper": [
+        {
+          "label": "t9iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.21163480128924808,
+            "x1": 0.9600041386025797,
+            "y1": 0.2278519582861676
+          },
+          "expectedText": "(a)   What rules does Socrates lay down for his Guardians about food, housing and private property?           (40)",
+          "originalRows": [
+            "(ii) (a) What rules does Socrates lay down for his Guardians about food, housing and private property? (40)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.5411179128527398,
+            "x1": 0.9580026744585923,
+            "y1": 0.5761029485861701
+          },
+          "expectedText": "(a) 40 marks.\nImpression but examiners will look for adequate treatment of all three elements.",
+          "originalRows": [
+            "(ii) (a) 40 marks.",
+            "Impression but examiners will look for adequate treatment of all three elements."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9iib",
+      "paper": [
+        {
+          "label": "t9iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.5804648216729881,
+            "y0": 0.21139727159803667,
+            "x1": 0.8450722737827114,
+            "y1": 0.22630801529329347
+          },
+          "expectedText": "food, housing and private property?",
+          "requiredNeutralContext": "food, housing and private property",
+          "originalRows": [
+            "food, housing and private property?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t9iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.24170585143028134,
+            "x1": 0.960092940134642,
+            "y1": 0.25792300842720084
+          },
+          "expectedText": "(b)  Why does Socrates insist on these rules?                                                                (10)",
+          "originalRows": [
+            "(b) Why does Socrates insist on these rules? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.5847340629219824,
+            "x1": 0.9580026744585923,
+            "y1": 0.604391400719439
+          },
+          "expectedText": "(b) 10 marks. One reason.",
+          "originalRows": [
+            "(b) 10 marks.  One reason."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9iiia",
+      "paper": [
+        {
+          "label": "t9iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.2840338772662745,
+            "x1": 0.9600446427655873,
+            "y1": 0.30025103426319405
+          },
+          "expectedText": "(a)   Write an account of Plato’s Simile of the Cave.                                                         (35)",
+          "originalRows": [
+            "(iii) (a) Write an account of Plato’s Simile of the Cave. (35)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.6129561795874383,
+            "x1": 0.9580026744585923,
+            "y1": 0.6326134448871159
+          },
+          "expectedText": "(a) 35 marks. A clear account including all important elements of the myth.",
+          "originalRows": [
+            "(iii) (a) 35 marks.  A clear account including all important elements of the myth."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9iiib",
+      "paper": [
+        {
+          "label": "t9iiib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.28883677068409175,
+            "y0": 0.2837963475750631,
+            "x1": 0.4879575278473811,
+            "y1": 0.2987070912703199
+          },
+          "expectedText": "Plato’s Simile of the Cave.",
+          "requiredNeutralContext": "Plato’s Simile of the Cave",
+          "originalRows": [
+            "Plato’s Simile of the Cave."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t9iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.31403323646962217,
+            "x1": 0.9594211862818245,
+            "y1": 0.3302503934665417
+          },
+          "expectedText": "(b)   In your opinion, what is the meaning of this simile?                                                     (15)",
+          "originalRows": [
+            "(b) In your opinion, what is the meaning of this simile? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.6412496703163498,
+            "x1": 0.9580026744585923,
+            "y1": 0.6609069356160274
+          },
+          "expectedText": "(b) 15 marks. A clear understanding should be shown.",
+          "originalRows": [
+            "(b) 15 marks.  A clear understanding should be shown."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9iva",
+      "paper": [
+        {
+          "label": "t9iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.356179135429038,
+            "x1": 0.9601333417554648,
+            "y1": 0.3725788542323894
+          },
+          "expectedText": "(a)  How does Socrates explain the origin of society?                                                        (25)",
+          "originalRows": [
+            "(iv) (a) How does Socrates explain the origin of society? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.6694718957284743,
+            "x1": 0.9580026744585923,
+            "y1": 0.6891291610281519
+          },
+          "expectedText": "(a) 25 marks. A clear explanation is required.",
+          "originalRows": [
+            "(iv) (a) 25 marks.  A clear explanation is required."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t9ivb",
+      "paper": [
+        {
+          "label": "t9ivb-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.3432756731791892,
+            "y0": 0.35612416754425846,
+            "x1": 0.5005900072230715,
+            "y1": 0.37103491123951526
+          },
+          "expectedText": "the origin of society?",
+          "requiredNeutralContext": "the origin of society",
+          "originalRows": [
+            "the origin of society?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t9ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.38643278362065764,
+            "x1": 0.9600189046771952,
+            "y1": 0.4026499406175772
+          },
+          "expectedText": "(b)  How does Socrates go on to show how this primitive society develops into a civilized society?            (25)",
+          "originalRows": [
+            "(b) How does Socrates go on to show how this primitive society develops into a civilized society? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 11,
+            "x0": 0.050396790649689195,
+            "y0": 0.697765531452944,
+            "x1": 0.9580026744585923,
+            "y1": 0.7791358786723569
+          },
+          "expectedText": "(b) 25 marks. (13, 12)\nSocrates reluctantly accepts that citizens will not be satisfied with the primitive society he has\noutlined. Glaucon says that they ought to have more civilised comforts. Socrates then includes\nprofessions like barbers, doctors, performers and other occupations. In this way, the population\nincreases and their need for luxuries have to be met.",
+          "originalRows": [
+            "(b) 25 marks. (13, 12)",
+            "Socrates reluctantly accepts that citizens will not be satisfied with the primitive society he has",
+            "outlined.  Glaucon says that they ought to have more civilised comforts.  Socrates then includes",
+            "professions like barbers, doctors, performers and other occupations.  In this way, the population",
+            "increases and their need for luxuries have to be met."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": []
+    },
+    {
+      "sourceKey": "t10ia",
+      "paper": [
+        {
+          "label": "t10ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.4645324852007868,
+            "x1": 0.9599101074190911,
+            "y1": 0.48074964219770633
+          },
+          "expectedText": "(a)    Identify the aqueduct shown in Photograph E on Paper X.                                             (10)",
+          "originalRows": [
+            "(i) (a) Identify the aqueduct shown in Photograph E on Paper X. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.11956642739499676,
+            "x1": 0.9580026744585923,
+            "y1": 0.13922374706800858
+          },
+          "expectedText": "(a) 10 marks. Pont du Gard.",
+          "originalRows": [
+            "(i) (a) 10 marks.  Pont du Gard."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10ia-paperX-E",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.06048184162482604,
+            "y0": 0.6793349168646081,
+            "x1": 0.8736266012474873,
+            "y1": 0.8919239904988123
+          },
+          "expectedText": "Complete original Photograph E including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ib",
+      "paper": [
+        {
+          "label": "t10ib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.20107170939052615,
+            "y0": 0.46429495550957545,
+            "x1": 0.5797329883540789,
+            "y1": 0.47920569920483225
+          },
+          "expectedText": "the aqueduct shown in Photograph E on Paper X.",
+          "requiredNeutralContext": "the aqueduct shown in Photograph E on Paper X",
+          "originalRows": [
+            "the aqueduct shown in Photograph E on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.49453188064828907,
+            "x1": 0.9593254118811938,
+            "y1": 0.5107490376452086
+          },
+          "expectedText": "(b)   Give a full description of this aqueduct.                                                                (30)",
+          "originalRows": [
+            "(b) Give a full description of this aqueduct. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.14785991812390828,
+            "x1": 0.9580026744585923,
+            "y1": 0.2137015220038734
+          },
+          "expectedText": "(b) 30 marks. Impression.\nExaminers will look for a comprehensive description; it is on three levels of arches; bottom level\nsupports a roadway; the conduit, at the top, is 2 metres high by 1 metre wide. Made of local\nlimestone; blocks purposely protruding from façade to facilitate maintenance workers;",
+          "originalRows": [
+            "(b) 30 marks.  Impression.",
+            "Examiners will look for a comprehensive description; it is on three levels of arches; bottom level",
+            "supports a roadway; the conduit, at the top, is 2 metres high by 1 metre wide. Made of local",
+            "limestone; blocks purposely protruding from façade to facilitate maintenance workers;"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10ib-paperX-E",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.06048184162482604,
+            "y0": 0.6793349168646081,
+            "x1": 0.8736266012474873,
+            "y1": 0.8919239904988123
+          },
+          "expectedText": "Complete original Photograph E including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ic",
+      "paper": [
+        {
+          "label": "t10ic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.20107170939052615,
+            "y0": 0.46429495550957545,
+            "x1": 0.5797329883540789,
+            "y1": 0.47920569920483225
+          },
+          "expectedText": "the aqueduct shown in Photograph E on Paper X.",
+          "requiredNeutralContext": "the aqueduct shown in Photograph E on Paper X",
+          "originalRows": [
+            "the aqueduct shown in Photograph E on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.5246030032776314,
+            "x1": 0.9596761061533104,
+            "y1": 0.5408201602745509
+          },
+          "expectedText": "(c)  Why does Wheeler describe it as an example of “functional good taste”?                                (10)",
+          "originalRows": [
+            "(c) Why does Wheeler describe it as an example of  “functional good taste”? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.22233508313972802,
+            "x1": 0.9580026744585923,
+            "y1": 0.24199240281273984
+          },
+          "expectedText": "(c) 10 marks. Points made can be of a practical nature or of an aesthetic nature.",
+          "originalRows": [
+            "(c) 10 marks.  Points made can be of a practical nature or of an aesthetic nature."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10ic-paperX-E",
+          "kind": "paperX",
+          "region": {
+            "p": 3,
+            "x0": 0.06048184162482604,
+            "y0": 0.6793349168646081,
+            "x1": 0.8736266012474873,
+            "y1": 0.8919239904988123
+          },
+          "expectedText": "Complete original Photograph E including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iia",
+      "paper": [
+        {
+          "label": "t10iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040319381990557096,
+            "y0": 0.569709687221645,
+            "x1": 0.9587204129907002,
+            "y1": 0.5859268442185644
+          },
+          "expectedText": "(a)    Identify the monument shown in Photograph F on Paper X.                                           (10)",
+          "originalRows": [
+            "(ii) (a) Identify the monument shown in Photograph F on Paper X. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.2506287188641976,
+            "x1": 0.9580026744585923,
+            "y1": 0.2702860385372094
+          },
+          "expectedText": "(a) 10 marks. Trajan’s Column.",
+          "originalRows": [
+            "(ii) (a) 10 marks. Trajan’s Column."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iia-paperX-F",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.04368133006237436,
+            "y0": 0.032066508313539195,
+            "x1": 0.6854608717480284,
+            "y1": 0.39429928741092635
+          },
+          "expectedText": "Complete original Photograph F including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iib",
+      "paper": [
+        {
+          "label": "t10iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.20105139322015683,
+            "y0": 0.5694721575304335,
+            "x1": 0.5911054806336778,
+            "y1": 0.5843829012256903
+          },
+          "expectedText": "the monument shown in Photograph F on Paper X.",
+          "requiredNeutralContext": "the monument shown in Photograph F on Paper X",
+          "originalRows": [
+            "the monument shown in Photograph F on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.5997090826691471,
+            "x1": 0.9615960034798716,
+            "y1": 0.6159262759102212
+          },
+          "expectedText": "(b)   What campaign is commemorated by this monument?                                                   (10)",
+          "originalRows": [
+            "(b) What campaign is commemorated by this monument? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.27885087177854306,
+            "x1": 0.9580026744585923,
+            "y1": 0.2985081914515549
+          },
+          "expectedText": "(b) 10 marks. The Dacian campaign.",
+          "originalRows": [
+            "(b) 10 marks.  The Dacian campaign."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iib-paperX-F",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.04368133006237436,
+            "y0": 0.032066508313539195,
+            "x1": 0.6854608717480284,
+            "y1": 0.39429928741092635
+          },
+          "expectedText": "Complete original Photograph F including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iic",
+      "paper": [
+        {
+          "label": "t10iic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.20105139322015683,
+            "y0": 0.5694721575304335,
+            "x1": 0.5911054806336778,
+            "y1": 0.5843829012256903
+          },
+          "expectedText": "the monument shown in Photograph F on Paper X.",
+          "requiredNeutralContext": "the monument shown in Photograph F on Paper X",
+          "originalRows": [
+            "the monument shown in Photograph F on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6297801690543349,
+            "x1": 0.9613136023028513,
+            "y1": 0.6459973985395635
+          },
+          "expectedText": "(c)   Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”     (30)",
+          "originalRows": [
+            "(c) Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.” (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.3097879033975794,
+            "x1": 0.9580026744585923,
+            "y1": 0.43734267075728134
+          },
+          "expectedText": "(c) 30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.\nFeatures of the structure are accepted as relevant here as well the relief sculpture. A Doric\ncolumn, of Parian marble; it has a base which is the funerary chamber containing the ashes of\nTrajan and his wife. Wheeler points out the importance of the figure of Trajan who is present in\nall the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into\nanother in a continuous flow. There is “a long succession of mounting episodes”; “action flows\nunhesitatingly from episode to episode”. What at first glance looks like a confused jumble of\nfigures turns into a compelling narrative.",
+          "originalRows": [
+            "(c) 30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.",
+            "Features of the structure are accepted as relevant here as well the relief sculpture. A Doric",
+            "column, of Parian marble; it has a base which is the funerary chamber containing the ashes of",
+            "Trajan and his wife.  Wheeler points out the importance of the figure of Trajan who is present in",
+            "all the scenes and almost acts as a linking figure.  The sculptor allows one scene to blend into",
+            "another in a continuous flow.  There is “a long succession of mounting episodes”; “action flows",
+            "unhesitatingly from episode to episode”.  What at first glance looks like a confused jumble of",
+            "figures turns into a compelling narrative."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iic-paperX-F",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.04368133006237436,
+            "y0": 0.032066508313539195,
+            "x1": 0.6854608717480284,
+            "y1": 0.39429928741092635
+          },
+          "expectedText": "Complete original Photograph F including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iiia",
+      "paper": [
+        {
+          "label": "t10iiia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.6748151258165083,
+            "x1": 0.9579987210938709,
+            "y1": 0.6910323553017369
+          },
+          "expectedText": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+          "originalRows": [
+            "(iii) Photograph G on Paper X shows a wall-painting from Pompeii."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7048862484458507,
+            "x1": 0.9614502910352289,
+            "y1": 0.7211034779310793
+          },
+          "expectedText": "(a)  Name the two main figures in this painting.                                                             (10)",
+          "originalRows": [
+            "(a) Name the two main figures in this painting. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.458803137065896,
+            "x1": 0.9580026744585923,
+            "y1": 0.4938552332449295
+          },
+          "expectedText": "(a) 10 marks (5, 5)\nAchilles and Diomedes (or Odysseus)",
+          "originalRows": [
+            "(iii) (a) 10 marks (5, 5)",
+            "Achilles and Diomedes (or Odysseus)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iiia-paperX-G",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.09240281359348422,
+            "y0": 0.4085510688836104,
+            "x1": 0.7829038388102482,
+            "y1": 0.9418052256532067
+          },
+          "expectedText": "Complete original Photograph G including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iiib",
+      "paper": [
+        {
+          "label": "t10iiib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.6748151258165083,
+            "x1": 0.9579987210938709,
+            "y1": 0.6910323553017369
+          },
+          "expectedText": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+          "originalRows": [
+            "(iii) Photograph G on Paper X shows a wall-painting from Pompeii."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.734957371075193,
+            "x1": 0.9616329186664102,
+            "y1": 0.7511746005604216
+          },
+          "expectedText": "(b)   Describe what is happening in this painting.                                                            (20)",
+          "originalRows": [
+            "(b) Describe what is happening in this painting. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.5025618177687127,
+            "x1": 0.9580026744585923,
+            "y1": 0.5666217252934457
+          },
+          "expectedText": "(b) 20 marks. (10, 10)\nA simple narrative covering the story of how Achilles was disguised as a girl so that he would not\nhave to go to the war of Troy and how Odysseus and Diomedes saw through the trick and revealed\nhim.",
+          "originalRows": [
+            "(b) 20 marks. (10, 10)",
+            "A simple narrative covering the story of how Achilles was disguised as a girl so that he would not",
+            "have to go to the war of Troy and how Odysseus and Diomedes saw through the trick and revealed",
+            "him."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "cropBoundaryCorrection": "Remove1.5PDFpoints of bottom padding that exposed tiny tops of the next(c)heading; retain full own him. line/font box."
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iiib-paperX-G",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.09240281359348422,
+            "y0": 0.4085510688836104,
+            "x1": 0.7829038388102482,
+            "y1": 0.9418052256532067
+          },
+          "expectedText": "Complete original Photograph G including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iiic",
+      "paper": [
+        {
+          "label": "t10iiic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.040321227749884024,
+            "y0": 0.6748151258165083,
+            "x1": 0.9579987210938709,
+            "y1": 0.6910323553017369
+          },
+          "expectedText": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+          "originalRows": [
+            "(iii) Photograph G on Paper X shows a wall-painting from Pompeii."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10iiic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7649568027668497,
+            "x1": 0.9615224807333489,
+            "y1": 0.7811740322520784
+          },
+          "expectedText": "(c)  How has the artist captured the drama and the tension of the scene?                                      (20)",
+          "originalRows": [
+            "(c) How has the artist captured the drama and the tension of the scene? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iiic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.5642088179628617,
+            "x1": 0.9580026744585923,
+            "y1": 0.6300503584072702
+          },
+          "expectedText": "(c) 20 marks. (10, 10)\nCandidates should be able to point out the contrasting colours (white for the girls, dark brown for\nthe Greek warriors); the vivid expressions on the faces; the very strong lines formed by the arms\nand the spears; the items strewn on the ground.",
+          "originalRows": [
+            "(c) 20 marks. (10, 10)",
+            "Candidates should be able to point out the contrasting colours (white for the girls, dark brown for",
+            "the Greek warriors);  the vivid expressions on the faces; the very strong lines formed by the arms",
+            "and the spears; the items strewn on the ground."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iiic-paperX-G",
+          "kind": "paperX",
+          "region": {
+            "p": 4,
+            "x0": 0.09240281359348422,
+            "y0": 0.4085510688836104,
+            "x1": 0.7829038388102482,
+            "y1": 0.9418052256532067
+          },
+          "expectedText": "Complete original Photograph G including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 2,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iva",
+      "paper": [
+        {
+          "label": "t10iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.04032127902097644,
+            "y0": 0.8100634504667087,
+            "x1": 0.9579987210938709,
+            "y1": 0.8262806799519373
+          },
+          "expectedText": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+          "originalRows": [
+            "(iv) Photograph H on Paper X shows the Roman theatre at Orange in Southern France."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.8400628096700564,
+            "x1": 0.9613912267367672,
+            "y1": 0.856280039155285
+          },
+          "expectedText": "(a)   Give a description of the overall design of this theatre.                                                  (20)",
+          "originalRows": [
+            "(a) Give a description of the overall design of this theatre. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.6386841914097962,
+            "x1": 0.9580026744585923,
+            "y1": 0.7045927198020289
+          },
+          "expectedText": "(a) 20 marks (7, 7, 6)\nKey features include the back scene (scaenae frons) with its elaborate architectural elements\n(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene\njoined to the side walls. The cavea where the spectators sat is just visible in the photo.",
+          "originalRows": [
+            "(iv) (a) 20 marks (7, 7, 6)",
+            "Key features include the back scene (scaenae frons) with its elaborate architectural elements",
+            "(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene",
+            "joined to the side walls.  The cavea where the spectators sat is just visible in the photo."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10iva-paperX-H",
+          "kind": "paperX",
+          "region": {
+            "p": 5,
+            "x0": 0.09072276243723905,
+            "y0": 0.0498812351543943,
+            "x1": 0.7963442480602095,
+            "y1": 0.3836104513064133
+          },
+          "expectedText": "Complete original Photograph H including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ivb",
+      "paper": [
+        {
+          "label": "t10ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.04032127902097644,
+            "y0": 0.8100634504667087,
+            "x1": 0.9579987210938709,
+            "y1": 0.8262806799519373
+          },
+          "expectedText": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+          "originalRows": [
+            "(iv) Photograph H on Paper X shows the Roman theatre at Orange in Southern France."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.8701340047877079,
+            "x1": 0.961444856299433,
+            "y1": 0.8863512342729365
+          },
+          "expectedText": "(b)   Describe the scaenae frons (the back scene) of this theatre.                                              (20)",
+          "originalRows": [
+            "(b)   Describe the scaenae frons (the back scene) of this theatre. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.7133018054991885,
+            "x1": 0.9580026744585923,
+            "y1": 0.7636815996141958
+          },
+          "expectedText": "(b) 20 marks (10, 10).\nIf there is any overlap with (a) here, candidates will be given credit for mention of the niches for\nstatues, the pillars, the alcoves and the tall, imposing nature of the back scene.",
+          "originalRows": [
+            "(b) 20 marks (10, 10).",
+            "If there is any overlap with (a) here, candidates will be given credit for mention of the niches for",
+            "statues, the pillars, the alcoves and the tall, imposing nature of the back scene."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10ivb-paperX-H",
+          "kind": "paperX",
+          "region": {
+            "p": 5,
+            "x0": 0.09072276243723905,
+            "y0": 0.0498812351543943,
+            "x1": 0.7963442480602095,
+            "y1": 0.3836104513064133
+          },
+          "expectedText": "Complete original Photograph H including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ivc",
+      "paper": [
+        {
+          "label": "t10ivc-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.04032127902097644,
+            "y0": 0.8100634504667087,
+            "x1": 0.9579987210938709,
+            "y1": 0.8262806799519373
+          },
+          "expectedText": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+          "originalRows": [
+            "(iv) Photograph H on Paper X shows the Roman theatre at Orange in Southern France."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t10ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.9001333639910555,
+            "x1": 0.9613046811327712,
+            "y1": 0.9163505934762841
+          },
+          "expectedText": "(c)  How were the spectators protected from the sun and rain in a theatre like this?                            (10)",
+          "originalRows": [
+            "(c) How were the spectators protected from the sun and rain in a theatre like this? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 12,
+            "x0": 0.050396790649689195,
+            "y0": 0.7749478994710997,
+            "x1": 0.9580026744585923,
+            "y1": 0.8253946815339313
+          },
+          "expectedText": "(c) 10 marks. One point\nCandidates should know that a canvas awning could be drawn across the theatre. Corbels may also\nbe mentioned for marks.",
+          "originalRows": [
+            "(c) 10 marks.  One point",
+            "Candidates should know that a canvas awning could be drawn across the theatre. Corbels may also",
+            "be mentioned for marks."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "paperX": [
+        {
+          "label": "t10ivc-paperX-H",
+          "kind": "paperX",
+          "region": {
+            "p": 5,
+            "x0": 0.09072276243723905,
+            "y0": 0.0498812351543943,
+            "x1": 0.7963442480602095,
+            "y1": 0.3836104513064133
+          },
+          "expectedText": "Complete original Photograph H including its printed label",
+          "wholeOriginalImageComponentsContained": true,
+          "bitmapComponentCount": 1,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    }
+  ],
+  "generalScheme": [
+    {
+      "label": "general-marking-guidance",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.09226956363441806,
+        "x1": 0.9580026744585923,
+        "y1": 0.6708020849781267
+      },
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of\nhistory, historiography, philosophy, literature of different genres (including epic and lyric poetry) and\ndrama, art and architecture. The questions on the examination paper reflect this variety of\napproaches and skills; the marking scheme is therefore adapted to this differentiation between the\nindividual topics and questions.\nIn discursive questions examiners look for points in candidates’ answers which are somewhat\ndeveloped. The level of development is less demanding at Ordinary Level than at Higher Level. In\ngeneral, at Ordinary Level, examiners look for knowledge of the course and an ability to display that\nknowledge.\nFor high or full marks examiners expect that candidates will\n  respond to the command words in the question e.g. comment on, describe, analyse, discuss,\nevaluate, give an opinion, etc.\n  address the question\n   establish a link between the question asked and the prescribed material\n  attempt to express either argument or information\n   fulfil all of the above at some length.\nAs stated above, the variety inherent in the syllabus requires variety in the type of question asked and\nin within the marking scheme. This is particularly apparent in the Art and Architecture questions\n(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these\ntopics correct technical terms are expected for full or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking scheme below.\nIn addition, as a general principal, the following may be observed:\nWhere a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\nExaminers will make use of the full range of marks available for each question or sub-question.",
+      "originalRows": [
+        "Introduction",
+        "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+        "history, historiography, philosophy, literature of different genres (including epic and lyric poetry) and",
+        "drama, art and architecture.  The questions on the examination paper reflect this variety of",
+        "approaches and skills; the marking scheme is therefore adapted to this differentiation between the",
+        "individual topics and questions.",
+        "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+        "developed.  The level of development is less demanding at Ordinary Level than at Higher Level. In",
+        "general, at Ordinary Level, examiners look for knowledge of the course and an ability to display that",
+        "knowledge.",
+        "For high or full marks examiners expect that candidates will",
+        " respond to the command words in the question e.g. comment on, describe, analyse, discuss,",
+        "evaluate, give an opinion, etc.",
+        " address the question",
+        " establish a link between the question asked and the prescribed material",
+        " attempt to express either argument or information",
+        " fulfil all of the above at some length.",
+        "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+        "in within the marking scheme.  This is particularly apparent in the Art and Architecture questions",
+        "(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks.  In these",
+        "topics correct technical terms are expected for full or high marks.",
+        "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+        "In addition, as a general principal, the following may be observed:",
+        "Where a specified number of points are required, and where candidates have not developed the",
+        "required number of points but have presented additional less well developed points, they will be",
+        "rewarded on a cumulative scale.",
+        "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+        "open mind in the understanding that a candidate may present material, argument or views which are",
+        "not set out in the marking scheme but which are equally valid.",
+        "Examiners will make use of the full range of marks available for each question or sub-question."
+      ],
+      "wholeOwnTextMatched": true,
+      "wholeOwnTextBoxContained": true,
+      "neighbouringLinesExcluded": true,
+      "actuallyViewedAsCrop": false
+    }
+  ],
+  "counts": {
+    "tasks": 34,
+    "paperRegions": 63,
+    "schemeRegions": 34,
+    "generalRegions": 1,
+    "paperXRegions": 25
+  },
+  "remaining": "Render and inspect every actual crop and bind source material to current approved reader. No product files changed.",
+  "textOnlyRegionSha256": "40dfe6bc39a0af0d59cbd39866893878200ff81aea386d8285985d62226ff257",
+  "figureScriptSha256": "4f6991bca38c568e80efa60100df1ac0f5192e8fc87d791859a2bc9a8ace1e68",
+  "paperX": {
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2012/LC008GLP004EV.pdf",
+    "sha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702"
+  },
+  "figureDefinitions": {
+    "A": {
+      "label": "paperX-figure-A",
+      "kind": "paperX",
+      "region": {
+        "p": 1,
+        "x0": 0.08736266012474872,
+        "y0": 0.19358669833729217,
+        "x1": 0.9189879824661067,
+        "y1": 0.5427553444180523
+      },
+      "expectedText": "Complete original Photograph A including its printed label and vector a/b/c labels/arrows",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    },
+    "B": {
+      "label": "paperX-figure-B",
+      "kind": "paperX",
+      "region": {
+        "p": 2,
+        "x0": 0.10584322284344556,
+        "y0": 0.023752969121140142,
+        "x1": 0.6115386208732411,
+        "y1": 0.47862232779097386
+      },
+      "expectedText": "Complete original Photograph B including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    },
+    "C": {
+      "label": "paperX-figure-C",
+      "kind": "paperX",
+      "region": {
+        "p": 2,
+        "x0": 0.16464501331202644,
+        "y0": 0.4916864608076009,
+        "x1": 0.6955411786854995,
+        "y1": 0.9429928741092637
+      },
+      "expectedText": "Complete original Photograph C including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    },
+    "D": {
+      "label": "paperX-figure-D",
+      "kind": "paperX",
+      "region": {
+        "p": 3,
+        "x0": 0.07560230203103255,
+        "y0": 0.04513064133016627,
+        "x1": 0.7829038388102482,
+        "y1": 0.6484560570071259
+      },
+      "expectedText": "Complete original Photograph D including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 2,
+      "actuallyViewedAsCrop": false
+    },
+    "E": {
+      "label": "paperX-figure-E",
+      "kind": "paperX",
+      "region": {
+        "p": 3,
+        "x0": 0.06048184162482604,
+        "y0": 0.6793349168646081,
+        "x1": 0.8736266012474873,
+        "y1": 0.8919239904988123
+      },
+      "expectedText": "Complete original Photograph E including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    },
+    "F": {
+      "label": "paperX-figure-F",
+      "kind": "paperX",
+      "region": {
+        "p": 4,
+        "x0": 0.04368133006237436,
+        "y0": 0.032066508313539195,
+        "x1": 0.6854608717480284,
+        "y1": 0.39429928741092635
+      },
+      "expectedText": "Complete original Photograph F including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    },
+    "G": {
+      "label": "paperX-figure-G",
+      "kind": "paperX",
+      "region": {
+        "p": 4,
+        "x0": 0.09240281359348422,
+        "y0": 0.4085510688836104,
+        "x1": 0.7829038388102482,
+        "y1": 0.9418052256532067
+      },
+      "expectedText": "Complete original Photograph G including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 2,
+      "actuallyViewedAsCrop": false
+    },
+    "H": {
+      "label": "paperX-figure-H",
+      "kind": "paperX",
+      "region": {
+        "p": 5,
+        "x0": 0.09072276243723905,
+        "y0": 0.0498812351543943,
+        "x1": 0.7963442480602095,
+        "y1": 0.3836104513064133
+      },
+      "expectedText": "Complete original Photograph H including its printed label",
+      "wholeOriginalImageComponentsContained": true,
+      "bitmapComponentCount": 1,
+      "actuallyViewedAsCrop": false
+    }
+  },
+  "initialRegionsSha256": "ceab05f786c6308a26cfaecec953096c872444591c712d472b23c5337c174ebf"
+}

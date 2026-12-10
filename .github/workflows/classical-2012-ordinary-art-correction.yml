@@ -1,0 +1,29 @@
+name: Classical 2012 ordinary art single-crop correction
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2012-source-review-20261210]
+    paths:
+      - .github/workflows/classical-2012-ordinary-art-correction.yml
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-art-philosophy-source-regions-corrected.json
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/render-ordinary-art-correction.py
+jobs:
+  render-source-crops:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+      - name: Re-render one corrected source crop and native-size inspection sheets
+        run: python3 scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/render-ordinary-art-correction.py "$RUNNER_TEMP/classical-2012-ordinary-art-correction"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-2012-ordinary-art-correction
+          path: ${{ runner.temp }}/classical-2012-ordinary-art-correction
+          retention-days: 14
