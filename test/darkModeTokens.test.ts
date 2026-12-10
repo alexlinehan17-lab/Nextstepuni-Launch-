@@ -104,7 +104,7 @@ describe('the one set of values', () => {
 
   it('defines the scales once, outside the colour blocks', () => {
     for (const step of ['--space-1: 4px', '--space-4: 16px', '--space-6: 24px', '--space-8: 32px', '--space-12: 48px',
-      '--r-sm: 9px', '--r-ctl: 12px', '--r-box: 14px', '--r-card: 20px']) {
+      '--r-sm: 9px', '--r-ctl: 12px', '--r-box: 14px', '--r-card: 20px', '--r-float: 32px']) {
       expect(css, `${step} missing`).toContain(step);
     }
     for (const style of ['display', 'title', 'name', 'heading', 'row', 'body', 'sub', 'meta', 'label', 'readout', 'number']) {

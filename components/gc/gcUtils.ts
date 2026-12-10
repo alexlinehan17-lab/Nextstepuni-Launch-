@@ -302,6 +302,118 @@ export function getSubjectGaps(students: GCStudentFullData[]): SubjectGapData[] 
     .sort((a, b) => b.avgGap - a.avgGap);
 }
 
+// ─── Mock grades: the plain grade scale, and what the mocks say per subject ──
+
+/** A grade's points on the CAO scale without the Maths bonus: the scale the mock panels average on. */
+export const MOCK_GRADE_POINTS: Record<string, number> = {
+  H1: 100, H2: 88, H3: 77, H4: 66, H5: 56, H6: 46, H7: 37, H8: 0,
+  O1: 56, O2: 46, O3: 37, O4: 28, O5: 20, O6: 12, O7: 0, O8: 0,
+};
+export const HIGHER_GRADES = ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8'] as const;
+export const ORDINARY_GRADES = ['O1', 'O2', 'O3', 'O4', 'O5', 'O6', 'O7', 'O8'] as const;
+
+/** The grade an average of points falls in, at one level (66 to 76 is an H4). */
+export function gradeForPoints(points: number, isHigher: boolean): string {
+  const grades = isHigher ? HIGHER_GRADES : ORDINARY_GRADES;
+  for (const grade of grades) if (points >= MOCK_GRADE_POINTS[grade]) return grade;
+  return grades[grades.length - 1];
+}
+
+const mockTime = (mock: { date?: string; timestamp?: number }) =>
+  typeof mock.timestamp === 'number' && Number.isFinite(mock.timestamp) ? mock.timestamp : Date.parse(mock.date ?? '') || 0;
+
+/** One subject at one level: where the class started in the mocks, where it is now, where it is aiming,
+ *  and the average gap to the target (Alex, 9 Dec 2026: "where they were in their mocks, where they are in
+ *  their mocks, and then what their target grade is on average, and then it shows average gap"). */
+export interface SubjectProgressRow {
+  key: string;
+  subjectName: string;
+  isHigher: boolean;
+  /** The students the row is about: those with a mock in the subject, or, when nobody has one, those with a
+   *  target and a current grade. */
+  studentCount: number;
+  /** How many students have logged at least one mock in it. */
+  withMocks: number;
+  /** Average points of each student's first mock in the subject (null when nobody has one). */
+  firstMock: number | null;
+  /** Average points of each student's most recent mock in the subject. */
+  latestMock: number | null;
+  /** Average points of the targets. */
+  target: number;
+  /** Average of (target − latest mock); with no mocks, (target − the current grade given at set-up). */
+  avgGap: number;
+}
+
+export function getSubjectProgress(students: GCStudentFullData[]): SubjectProgressRow[] {
+  // Per subject and level, two groups: students with a mock in it, and students without. When anyone has a mock
+  // the row is about them alone (first, latest, target and gap all from the same students), so the columns agree;
+  // with no mocks at all the row shows the target and the gap from the grades the students gave at set-up.
+  type Group = { firsts: number[]; latests: number[]; targets: number[]; gaps: number[] };
+  const map: Record<string, { subjectName: string; isHigher: boolean; mocked: Group; unmocked: Group }> = {};
+  const group = (): Group => ({ firsts: [], latests: [], targets: [], gaps: [] });
+  for (const student of students) {
+    const subjects = student.subjectProfile?.subjects ?? [];
+    for (const sub of subjects) {
+      const target = typeof sub.targetGrade === 'string' ? sub.targetGrade : '';
+      const targetPts = MOCK_GRADE_POINTS[target];
+      if (targetPts === undefined) continue;
+      const isHigher = target.startsWith('H');
+      const prefix = isHigher ? 'H' : 'O';
+      const mocks = (student.mockResults ?? [])
+        .filter(mock => mock.subject === sub.subjectName && mock.grade?.startsWith(prefix) && MOCK_GRADE_POINTS[mock.grade] !== undefined)
+        .sort((a, b) => mockTime(a) - mockTime(b));
+      const key = `${sub.subjectName}|${prefix}`;
+      const entry = map[key] ??= { subjectName: sub.subjectName, isHigher, mocked: group(), unmocked: group() };
+      if (mocks.length) {
+        const latest = MOCK_GRADE_POINTS[mocks[mocks.length - 1].grade];
+        entry.mocked.firsts.push(MOCK_GRADE_POINTS[mocks[0].grade]);
+        entry.mocked.latests.push(latest);
+        entry.mocked.targets.push(targetPts);
+        entry.mocked.gaps.push(targetPts - latest);
+      } else {
+        const current = MOCK_GRADE_POINTS[typeof sub.currentGrade === 'string' ? sub.currentGrade : ''];
+        if (current === undefined) continue;
+        entry.unmocked.targets.push(targetPts);
+        entry.unmocked.gaps.push(targetPts - current);
+      }
+    }
+  }
+  const avg = (values: number[]) => values.reduce((sum, v) => sum + v, 0) / values.length;
+  return Object.entries(map)
+    .map(([key, e]) => {
+      const g = e.mocked.targets.length ? e.mocked : e.unmocked;
+      return {
+        key,
+        subjectName: e.subjectName,
+        isHigher: e.isHigher,
+        studentCount: g.targets.length,
+        withMocks: e.mocked.targets.length,
+        firstMock: g.firsts.length ? avg(g.firsts) : null,
+        latestMock: g.latests.length ? avg(g.latests) : null,
+        target: g.targets.length ? avg(g.targets) : 0,
+        avgGap: g.gaps.length ? Math.round(avg(g.gaps)) : 0,
+      };
+    })
+    .filter(row => row.studentCount > 0)
+    .sort((a, b) => b.avgGap - a.avgGap || a.subjectName.localeCompare(b.subjectName));
+}
+
+/** How many students' most recent mock in a subject, at one level, is each grade. */
+export function getGradeBreakdown(students: GCStudentFullData[], subjectName: string, isHigher: boolean): { grade: string; count: number }[] {
+  const prefix = isHigher ? 'H' : 'O';
+  const grades: readonly string[] = isHigher ? HIGHER_GRADES : ORDINARY_GRADES;
+  const counts = new Map<string, number>(grades.map((grade): [string, number] => [grade, 0]));
+  for (const student of students) {
+    const mocks = (student.mockResults ?? [])
+      .filter(mock => mock.subject === subjectName && mock.grade?.startsWith(prefix) && counts.has(mock.grade))
+      .sort((a, b) => mockTime(a) - mockTime(b));
+    if (!mocks.length) continue;
+    const latest = mocks[mocks.length - 1].grade;
+    counts.set(latest, (counts.get(latest) ?? 0) + 1);
+  }
+  return [...counts.entries()].map(([grade, count]) => ({ grade, count }));
+}
+
 // ─── CSV Export ──────────────────────────────────────────────────────────────
 
 function escapeCSV(val: string): string {

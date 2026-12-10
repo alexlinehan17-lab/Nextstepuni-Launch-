@@ -1737,6 +1737,33 @@
   "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
  },
  {
+  "id": "ara-2017-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2017,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2017 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) إن .............. مكتظة. (…)",
+  "questionFigureKey": "ara-2017-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الحافلةَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
   "id": "ara-2017-ol-q10-c",
   "subjectId": "arabic",
   "level": "ordinary",
@@ -1780,6 +1807,33 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "مرضاه",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2017-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2017,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2017 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) تفتح ............. (…)",
+  "questionFigureKey": "ara-2017-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الوردُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -4090,6 +4144,141 @@
    "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
    "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
   }
+ },
+ {
+  "id": "ara-2018-ol-q10-a",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-a",
+  "questionRef": "2018 OL Q10(a)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذاكر ......... الدرس. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-a-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "التلميذُ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2018 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) لون.......... أصفرُ. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "البرتقالةِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-c",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-c",
+  "questionRef": "2018 OL Q10(c)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ محمد درسه هذا الأسبوع. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-c-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "يحفظْ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-d",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-d",
+  "questionRef": "2018 OL Q10(d)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الثعلب ............ . (…)",
+  "questionFigureKey": "ara-2018-ol-q10-d-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الدجاجةَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2018 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) إنَّ الأدب ............. . (…)",
+  "questionFigureKey": "ara-2018-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "واجبٌ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
  },
  {
   "id": "ara-2018-ol-q11-a",
@@ -6584,6 +6773,141 @@
    "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
    "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
   }
+ },
+ {
+  "id": "ara-2019-ol-q10-a",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-a",
+  "questionRef": "2019 OL Q10(a)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهب ......... إلى المدرسة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-a-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "التلميذُ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2019 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) غرفة.......... كبيرة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الفصلِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-c",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-c",
+  "questionRef": "2019 OL Q10(c)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ البنت التفاحة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-c-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "تأكلْ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-d",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-d",
+  "questionRef": "2019 OL Q10(d)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الحصان .............. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-d-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الشعيرَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2019 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) رجع المهندس إلى ............. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "البيتِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
  },
  {
   "id": "ara-2019-ol-q11-a",

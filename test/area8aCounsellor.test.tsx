@@ -24,6 +24,7 @@ import type { GCStudentFullData, StudentStatus } from '../components/gc/gcTypes'
 import type { SessionUser } from '../utils/authUtils';
 import type { EarlyWarningAlert } from '../components/gc/gcAlerts';
 import type { FlagData, FlagPriority } from '../hooks/useGCFlags';
+import type { StudentSubject, StudentSubjectProfile } from '../components/subjectData';
 
 vi.mock('firebase/firestore', () => ({
   doc: vi.fn(() => ({})),
@@ -266,6 +267,25 @@ describe('All students on a laptop (area 8a)', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Actions for Tom Thrive' }));
     fireEvent.click(await screen.findByRole('menuitem', { name: 'Delete account' }));
     expect(onDeleteStudent).toHaveBeenCalledWith(STUDENTS[4].user);
+  });
+
+  test('current, target and gap are each the number alone: never "6 / 6", never "+0" (Alex, 9 Dec 2026)', () => {
+    setWidth(1280);
+    const profile = (subjects: StudentSubjectProfile['subjects']): StudentSubjectProfile =>
+      ({ subjects, examStartDate: null, restDays: [], createdAt: '', updatedAt: '' });
+    const junior = { ...student('jc', 'Jade Junior', 90, [1], '2nd'), curriculumLevel: 'junior' as const,
+      subjectProfile: profile(['English', 'Irish', 'Science'].map(subjectName =>
+        ({ subjectName, level: 'Common' as StudentSubject['level'], currentBand: 'Merit' as const, targetBand: 'Merit' as const }))) };
+    const level = { ...student('lv', 'Liam Level', 90, [1]),
+      subjectProfile: profile([{ subjectName: 'English', level: 'Higher' as StudentSubject['level'], currentGrade: 'H3' as const, targetGrade: 'H3' as const }]) };
+    renderOverview({ studentData: [junior, level] });
+    const table = screen.getByRole('table', { name: 'All students' });
+    const cellsOf = (name: string) => {
+      const row = within(table).getAllByRole('row').find(r => r.textContent?.includes(name));
+      return within(row!).getAllByRole('cell').slice(2, 5).map(c => c.textContent);
+    };
+    expect(cellsOf('Jade Junior')).toEqual(['3', '3', '0']);
+    expect(cellsOf('Liam Level')).toEqual(['77', '77', '0']);
   });
 
   test('each status filter button keeps the same students as today', () => {

@@ -253,6 +253,28 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   const pickerSubjects = SUBJECTS.filter(item => canSelectSubject(item.title)
     && (!mySubjectIds?.length || mySubjectIds.includes(item.id) || item.id === subjectId));
 
+  /* The student's own subjects, every one on the page (Alex, 9 Dec 2026: the board showed one subject and nothing
+     said the others were there; he chose a row of subject tiles at the top). The subject button keeps the level. */
+  const mySubjects = (mySubjectIds ?? []).flatMap(id => pickerSubjects.filter(item => item.id === id));
+  const mineRowRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    // Bring the chosen subject into the middle of the row on a phone, without moving the page.
+    const row = mineRowRef.current;
+    const tile = row?.querySelector<HTMLElement>('[aria-checked="true"]');
+    if (row && tile && row.scrollWidth > row.clientWidth) row.scrollLeft = Math.max(0, tile.offsetLeft - row.offsetLeft - (row.clientWidth - tile.offsetWidth) / 2);
+  }, [subjectId]);
+  const subjectRow = mySubjects.length > 1 ? (
+    <section className="mb-mine" aria-labelledby="mb-mine-label">
+      <p id="mb-mine-label" className="t-label mb-ink3">Your subjects</p>
+      <div className="mb-mine-row" role="radiogroup" aria-labelledby="mb-mine-label" ref={mineRowRef}>
+        {mySubjects.map(item => (
+          <ChoiceTile key={item.id} tile chosen={item.id === subjectId} label={item.title} art={getSubjectStarCrew(item.title)?.src}
+            onClick={() => pickSubject(item.id)} />
+        ))}
+      </div>
+    </section>
+  ) : null;
+
   /* ---- parts ---- */
   const subjectButton = (
     <div className="mb-subject-slot" ref={subjectButtonRef}>
@@ -366,6 +388,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
     const now_ = now();
     const left = (
       <>
+        {subjectRow}
         {subjectButton}
         {offlineNote}
         <section className="mb-sec mb-now" aria-labelledby="mb-now-title">

@@ -22,9 +22,14 @@ export function hasOpenModal(): boolean {
  *  keyboard, so it shows again on the next key press (area 9; SWEEP, the ring on a sheet's Close). */
 let keyboardLast = false;
 const QUIET = 'data-quiet-focus';
+const MODIFIER_KEYS = new Set(['Shift', 'Meta', 'Control', 'Alt', 'AltGraph', 'CapsLock', 'Fn', 'OS']);
 if (typeof window !== 'undefined') {
   window.addEventListener('pointerdown', () => { keyboardLast = false; }, true);
-  window.addEventListener('keydown', () => {
+  window.addEventListener('keydown', event => {
+    // A modifier on its own, or a shortcut held with Command or Control (Command-Shift-4 for a screenshot, Command-C),
+    // is not moving round the page with the keys, so a quiet focus stays quiet (Alex's screenshot of the counsellor's
+    // student panel, 9 Dec 2026, showed the X "in a box": the ring came back for the screenshot's keys).
+    if (MODIFIER_KEYS.has(event.key) || event.metaKey || event.ctrlKey) return;
     keyboardLast = true;
     document.querySelectorAll(`[${QUIET}]`).forEach(el => el.removeAttribute(QUIET));
   }, true);

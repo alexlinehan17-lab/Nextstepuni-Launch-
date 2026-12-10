@@ -143,17 +143,10 @@ LITERATURE_PAIRED_BY_READING = {
     (2020, 'hl'): {(7, 'a'): (7, None), (7, 'b'): (8, None), (8, 'a'): (9, 'a'),
                    (8, 'b'): (9, 'b'), (9, 'a'): (9, 'c'), (9, 'b'): (9, 'd')},
 }
-# Asks whose question text the text layer cannot give as printed, held until a reviewed fix
-# (8 Dec 2026). The 2019 Ordinary paper sets each vowel mark of these words as the START of its own
-# span, where the reader drops it: Q10 offers three endings of one word to choose from, "التلميذُ -
-# التلميذَ - التلميذِ", and would read as three identical choices.
-_Q10_2019_OL = 'the three choices differ only in their ending vowels, which the text layer drops'
-HELD_FOR_REVIEW = {
-    **{f'ara-2019-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},
-    **{f'ara-2018-ol-q10-{x}': _Q10_2019_OL for x in 'abcde'},   # the same, 2018 Ordinary
-    # 2017 Ordinary: only (ب) and (هـ) offer three endings of one word; (أ), (ج) and (د) differ in letters.
-    **{f'ara-2017-ol-q10-{x}': _Q10_2019_OL for x in 'be'},
-}
+# Asks whose question text the text layer cannot give as printed, held until a reviewed fix.
+# Empty since 8 Dec 2026: the Ordinary Q10 asks it held (three endings of one word, which the
+# text layer drops) show their printed line instead (ara_crops.CHOICE_LINES).
+HELD_FOR_REVIEW = {}
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
@@ -444,6 +437,16 @@ class Author:
             if ask is None:
                 continue
             ref = question_ref(year, level, ask.question, letter)
+            # An Ordinary Q10 part whose three choices differ only in their endings: the card
+            # shows the printed line, and its words leave the choices out (Alex, 8 Dec 2026).
+            choices = (year, level, ask.question, letter) in ara_crops.CHOICE_LINES
+            line_key = (ara_crops.choices_key if choices else ara_crops.key_for)(
+                year, level, ask.question, letter)
+            if choices and line_key not in CROPS:
+                self.refuse('the printed choices of a choice ask are not cropped yet', ref,
+                            f'{line_key} is not in figures-arabic.json')
+                continue
+            words = ara_crops.choices_elided(ask.text) if choices else ask.text
             marks = row.marks
             if marks is None:
                 self.refuse('the scheme prints no tariff this reads for the ask',
@@ -463,12 +466,12 @@ class Author:
                 'conceptId': concept_id(
                     ask.text, f'ara-grammar-{ask.question}-{letter}'),
                 'questionRef': ref,
-                'questionText': (f'{stem}\n({ask.arabic_letter}) {ask.text}'
+                'questionText': (f'{stem}\n({ask.arabic_letter}) {words}'
                                  if stem else
-                                 f'({ask.arabic_letter}) {ask.text}'),
-                **({'questionFigureKey': ara_crops.key_for(year, level, ask.question, letter),
+                                 f'({ask.arabic_letter}) {words}'),
+                **({'questionFigureKey': line_key,
                     'questionFigureIncludesPrompt': False}
-                   if underlined and ara_crops.key_for(year, level, ask.question, letter) in CROPS
+                   if (underlined or choices) and line_key in CROPS
                    else {}),
                 'tariffModel': {'kind': 'fixed'},
                 'totalMarks': marks,

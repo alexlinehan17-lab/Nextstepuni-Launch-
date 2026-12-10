@@ -396,6 +396,28 @@ export const CARDS: SecCard[] = [
     year: 2017, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
+    section: "3", questionRef: "2017 OL Q10(b)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) إن .............. مكتظة. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الحافلةَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q10-b-choices",
+          "src": "/exam-figures/arabic/ara-2017-ol-q10-b-choices.png",
+          "srcHash": "0523709c5b66cfbaaacb600366ebbbd6",
+          "alt": "The three choices of 2017 OL Q10(b), exactly as the examination printed them for the line \"(ب) إن .............. مكتظة. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
     id: "ara-2017-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2017 OL Q10(c)",
     questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لا .............. نصائح أبويك يا ليلى. (تنس - تنسي - تنسين",
@@ -416,6 +438,28 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "مرضاه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
+    section: "3", questionRef: "2017 OL Q10(e)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) تفتح ............. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الوردُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q10-e-choices",
+          "src": "/exam-figures/arabic/ara-2017-ol-q10-e-choices.png",
+          "srcHash": "aa6719af659d3c61fc34e0ac80df6b8c",
+          "alt": "The three choices of 2017 OL Q10(e), exactly as the examination printed them for the line \"(ه) تفتح ............. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -932,6 +976,116 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q10-a", topicId: "arabic-5-0", conceptId: "ara-grammar-10-a",
+    section: "3", questionRef: "2018 OL Q10(a)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذاكر ......... الدرس. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "التلميذُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2018-ol-q10-a-choices",
+          "src": "/exam-figures/arabic/ara-2018-ol-q10-a-choices.png",
+          "srcHash": "079448b0a633ca09aa72de0df14729f7",
+          "alt": "The three choices of 2018 OL Q10(a), exactly as the examination printed them for the line \"(أ) ذاكر ......... الدرس. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2018 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
+    section: "3", questionRef: "2018 OL Q10(b)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) لون.......... أصفرُ. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "البرتقالةِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2018-ol-q10-b-choices",
+          "src": "/exam-figures/arabic/ara-2018-ol-q10-b-choices.png",
+          "srcHash": "fd96f8b068228bf80c0eda8cb251cbc4",
+          "alt": "The three choices of 2018 OL Q10(b), exactly as the examination printed them for the line \"(ب) لون.......... أصفرُ. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2018 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
+    section: "3", questionRef: "2018 OL Q10(c)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ محمد درسه هذا الأسبوع. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "يحفظْ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2018-ol-q10-c-choices",
+          "src": "/exam-figures/arabic/ara-2018-ol-q10-c-choices.png",
+          "srcHash": "35e1348a3493b9d57eecd189c4faee66",
+          "alt": "The three choices of 2018 OL Q10(c), exactly as the examination printed them for the line \"(ج) لم ............ محمد درسه هذا الأسبوع. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2018 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
+    section: "3", questionRef: "2018 OL Q10(d)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الثعلب ............ . (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الدجاجةَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2018-ol-q10-d-choices",
+          "src": "/exam-figures/arabic/ara-2018-ol-q10-d-choices.png",
+          "srcHash": "646302e5662e7f96ec85d8db578b54fe",
+          "alt": "The three choices of 2018 OL Q10(d), exactly as the examination printed them for the line \"(د) ياكل الثعلب ............ . (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2018 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
+    section: "3", questionRef: "2018 OL Q10(e)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) إنَّ الأدب ............. . (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "واجبٌ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2018-ol-q10-e-choices",
+          "src": "/exam-figures/arabic/ara-2018-ol-q10-e-choices.png",
+          "srcHash": "3cf723f50199b3b546607c5ba4ed2f9e",
+          "alt": "The three choices of 2018 OL Q10(e), exactly as the examination printed them for the line \"(ه) إنَّ الأدب ............. . (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2018 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1583,6 +1737,116 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q10-a", topicId: "arabic-5-0", conceptId: "ara-grammar-10-a",
+    section: "3", questionRef: "2019 OL Q10(a)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهب ......... إلى المدرسة. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "التلميذُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q10-a-choices",
+          "src": "/exam-figures/arabic/ara-2019-ol-q10-a-choices.png",
+          "srcHash": "591d33a77e689dbcfb8b70317e61a4cc",
+          "alt": "The three choices of 2019 OL Q10(a), exactly as the examination printed them for the line \"(أ) ذهب ......... إلى المدرسة. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q10-b", topicId: "arabic-5-0", conceptId: "ara-grammar-10-b",
+    section: "3", questionRef: "2019 OL Q10(b)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) غرفة.......... كبيرة. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الفصلِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q10-b-choices",
+          "src": "/exam-figures/arabic/ara-2019-ol-q10-b-choices.png",
+          "srcHash": "8091130cc52cb4e01c6e669dfab042bb",
+          "alt": "The three choices of 2019 OL Q10(b), exactly as the examination printed them for the line \"(ب) غرفة.......... كبيرة. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
+    section: "3", questionRef: "2019 OL Q10(c)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ البنت التفاحة. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "تأكلْ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q10-c-choices",
+          "src": "/exam-figures/arabic/ara-2019-ol-q10-c-choices.png",
+          "srcHash": "9e33f1ac05204b6885b00794e6d36e8b",
+          "alt": "The three choices of 2019 OL Q10(c), exactly as the examination printed them for the line \"(ج) لم ............ البنت التفاحة. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
+    section: "3", questionRef: "2019 OL Q10(d)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الحصان .............. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الشعيرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q10-d-choices",
+          "src": "/exam-figures/arabic/ara-2019-ol-q10-d-choices.png",
+          "srcHash": "1d036042e5361610283887bdab568915",
+          "alt": "The three choices of 2019 OL Q10(d), exactly as the examination printed them for the line \"(د) ياكل الحصان .............. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
+    section: "3", questionRef: "2019 OL Q10(e)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) رجع المهندس إلى ............. (…)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "البيتِ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2019-ol-q10-e-choices",
+          "src": "/exam-figures/arabic/ara-2019-ol-q10-e-choices.png",
+          "srcHash": "42ef0389a6bab5d069bf5e13b7e7b481",
+          "alt": "The three choices of 2019 OL Q10(e), exactly as the examination printed them for the line \"(ه) رجع المهندس إلى ............. (…)\": the same word with three different final vowels.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2019 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {

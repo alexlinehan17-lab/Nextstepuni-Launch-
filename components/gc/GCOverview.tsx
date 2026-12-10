@@ -25,7 +25,8 @@ import {
   getDaysUntilLC,
   isActiveThisWeek,
   getProgressDistribution,
-  getSubjectGaps,
+  getSubjectProgress,
+  gradeForPoints,
   generateStudentCSV,
   getRecentlyActiveStudents,
   getVisibleCourses,
@@ -80,6 +81,12 @@ function yearGroupSortOrder(a: YearGroup, b: YearGroup): number {
 // only — server-side curriculumLevel is already on the user doc.
 function isJuniorYear(yg: YearGroup | undefined): boolean {
   return yg === '1st' || yg === '2nd' || yg === '3rd';
+}
+
+// A gap in the student table: the number alone, "+88" when there is ground to
+// make up and a plain "0" when there is none — never "+0" (Alex, 9 Dec 2026).
+function plainGap(gap: number): string {
+  return gap > 0 ? `+${gap}` : String(gap);
 }
 
 // ─── The nine status filters and the status guide (today's words, sentence case) ──
@@ -376,7 +383,7 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
     const hasJunior = cohortScopedStats.some(s => s.isJunior);
     const hasSenior = cohortScopedStats.some(s => !s.isJunior);
     if (hasJunior && !hasSenior) {
-      return { current: 'At Merit+', target: 'Target Merit+', gap: 'To Gain', hint: 'Subjects at Merit or above, out of subjects taken' };
+      return { current: 'At Merit+', target: 'Target Merit+', gap: 'To Gain', hint: 'Subjects at Merit or above' };
     }
     if (hasSenior && !hasJunior) {
       return { current: 'CAO Current', target: 'CAO Target', gap: 'Gap', hint: 'Best-six CAO points from current and target grades' };
@@ -562,8 +569,10 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
   // gap math applies; for JC students the same helper returns no gaps
   // (no currentGrade), so a JC-filtered view will show an empty gaps
   // panel rather than misleading senior numbers.
-  const subjectGaps = useMemo(() => getSubjectGaps(cohortScopedStudents), [cohortScopedStudents]);
-  const topGaps = subjectGaps.slice(0, 8);
+  // Each subject at each level: first mock → latest mock → target, and the average gap to the target
+  // (Alex, 9 Dec 2026). Subjects already on target on average drop off the panel, as before.
+  const subjectGaps = useMemo(() => getSubjectProgress(cohortScopedStudents), [cohortScopedStudents]);
+  const topGaps = subjectGaps.filter(gap => gap.avgGap > 0).slice(0, 8);
   const maxAvgGap = topGaps.length > 0 ? Math.max(...topGaps.map(g => g.avgGap)) : 1;
 
   // ─── CSV Export ────────────────────────────────────────────────────────
@@ -713,15 +722,21 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
       onPress={() => { setAllList(null); onSelectStudent(s.uid); }}
     />
   );
+  const gapGrade = (points: number | null, isHigher: boolean) => points === null ? '–' : gradeForPoints(points, isHigher);
+  const gapLevel = (gap: typeof topGaps[number]) => (gap.isHigher ? 'Higher' : 'Ordinary');
+  const gapPath = (gap: typeof topGaps[number]) => gap.withMocks
+    ? `First mock ${gapGrade(gap.firstMock, gap.isHigher)} · latest ${gapGrade(gap.latestMock, gap.isHigher)} · target ${gapGrade(gap.target, gap.isHigher)}`
+    : `No mocks yet · target ${gapGrade(gap.target, gap.isHigher)}`;
   const gapRowPhone = (gap: typeof topGaps[number]) => (
-    <div key={gap.subjectName} className="gc8-pgap">
+    <div key={gap.key} className="gc8-pgap">
       <SubjectAvatar subject={gap.subjectName} className="gc8-art gc8-art--32" />
       <div className="gc8-pgap-body">
         <div className="gc8-who">
-          <span className="gc8-person">{gap.subjectName} <span className="gc8-meta">· {gap.studentCount} {gap.studentCount === 1 ? 'student' : 'students'}</span></span>
+          <span className="gc8-person">{gap.subjectName} <span className="gc8-meta">· {gapLevel(gap)} · {gap.studentCount} {gap.studentCount === 1 ? 'student' : 'students'}</span></span>
           <span className="gc8-gpts"><span className="gc8-strong">{gap.avgGap}</span><small className="gc8-unit">pts</small></span>
         </div>
         <span className="gc8-bar"><i style={{ width: `${(gap.avgGap / maxAvgGap) * 100}%` }} /></span>
+        <span className="gc8-meta">{gapPath(gap)}</span>
       </div>
     </div>
   );
@@ -1199,17 +1214,29 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
     <section className="gc8-sec" aria-labelledby="gc8-gaps">
       <div className="gc8-sechead">
         <div className="gc8-sechead-col"><p className="gc8-label">Subject analysis{cohortScopeLabel ? ` · ${cohortScopeLabel}` : ''}</p><h2 id="gc8-gaps" className="gc8-h">Subject-level gaps</h2></div>
-        <span className="gc8-meta">{wide ? 'Points to target · students' : 'Points to target'}</span>
+        <span className="gc8-meta">{wide ? 'Average mock grades and the gap to target, in points' : 'Points to target'}</span>
       </div>
       {wide ? (
-        <div className="gc8-gaps">
+        <div className="gc8-gaptable" role="table" aria-label="Subject-level gaps: first mock, latest mock, target and the average gap">
+          <div className="gc8-gaptr gc8-gaptr--head" role="row">
+            <span role="columnheader" className="gc8-gaptr-subject">Subject</span>
+            <span role="columnheader">First mock</span>
+            <span role="columnheader">Latest</span>
+            <span role="columnheader">Target</span>
+            <span role="columnheader" className="gc8-gaptr-gap">Gap</span>
+            <span role="columnheader" className="gc8-n" aria-label="Students">No.</span>
+          </div>
           {topGaps.map(gap => (
-            <div key={gap.subjectName} className="gc8-gaprow">
-              <SubjectAvatar subject={gap.subjectName} className="gc8-art gc8-art--28" />
-              <span>{gap.subjectName}</span>
-              <span className="gc8-bar"><i style={{ width: `${(gap.avgGap / maxAvgGap) * 100}%` }} /></span>
-              <span className="gc8-gpts"><span className="gc8-strong">{gap.avgGap}</span><small className="gc8-unit">pts</small></span>
-              <span className="gc8-meta gc8-n">{gap.studentCount}</span>
+            <div key={gap.key} className="gc8-gaptr" role="row">
+              <span role="cell" className="gc8-gaptr-subject">
+                <SubjectAvatar subject={gap.subjectName} className="gc8-art gc8-art--28" />
+                <span className="gc8-gaptr-name"><span>{gap.subjectName}</span><span className="gc8-meta">{gapLevel(gap)}</span></span>
+              </span>
+              <span role="cell" className="gc8-g">{gapGrade(gap.firstMock, gap.isHigher)}</span>
+              <span role="cell" className="gc8-g">{gapGrade(gap.latestMock, gap.isHigher)}</span>
+              <span role="cell" className="gc8-g">{gapGrade(gap.target, gap.isHigher)}</span>
+              <span role="cell" className="gc8-gaptr-gap gc8-gpts"><span className="gc8-strong">{gap.avgGap}</span><small className="gc8-unit">pts</small></span>
+              <span role="cell" className="gc8-meta gc8-n">{gap.studentCount}</span>
             </div>
           ))}
         </div>
@@ -1268,18 +1295,20 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
                 {/* Per-row, not per-filter: a mixed school shows each
                     student in their own terms — CAO points for senior,
                     Merit+ counts for JC — instead of hiding the column or
-                    printing a JC student's non-existent CAO as 0. */}
+                    printing a JC student's non-existent CAO as 0. Each
+                    cell is the number alone (Alex, 9 Dec 2026): never
+                    "6 / 6", never "+0". */}
                 {row.isJunior ? (
                   <>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `${row.topBandsCount} / ${row.subjectsCovered}` : dash}</span>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `${row.targetTopBandsCount} / ${row.subjectsCovered}` : dash}</span>
-                    <span role="cell" className="gc8-n">{row.subjectsCovered ? `+${Math.max(0, row.targetTopBandsCount - row.topBandsCount)}` : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? row.topBandsCount : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? row.targetTopBandsCount : dash}</span>
+                    <span role="cell" className="gc8-n">{row.subjectsCovered ? plainGap(Math.max(0, row.targetTopBandsCount - row.topBandsCount)) : dash}</span>
                   </>
                 ) : (
                   <>
                     <span role="cell" className="gc8-n">{row.hasGrades ? row.currentCAO : dash}</span>
                     <span role="cell" className="gc8-n">{row.hasGrades ? row.targetCAO : dash}</span>
-                    <span role="cell" className="gc8-n">{row.hasGrades ? `${gap > 0 ? '+' : ''}${gap}` : dash}</span>
+                    <span role="cell" className="gc8-n">{row.hasGrades ? plainGap(gap) : dash}</span>
                   </>
                 )}
                 <span role="cell" className="gc8-n">
