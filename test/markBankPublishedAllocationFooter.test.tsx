@@ -16,14 +16,14 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-li
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen, { showsRowMarks } from '../components/MarkBank/SessionScreen';
 import { unclaimedName } from '../components/MarkBank/sessionText';
-import { isNoticeRow, isPointCard, tariffReconciles, type MarkBankCard, type MarkRow, type SecPointCard, type SecQuestionCard } from '../types/markBank';
+import { isNoticeRow, isPointCard, tariffReconciles, type MarkRow, type SecCard, type SecPointCard, type SecQuestionCard } from '../types/markBank';
 import { isPublishedAllocationRow, publishedAllocationLabel } from '../utils/markBankPublishedAllocations.mjs';
 import sourceFixtures2011 from './fixtures/classicalPublishedAllocations2011.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 afterEach(cleanup);
 
-const decks = import.meta.glob('/components/MarkBank/cards/*/*.ts', { eager: true }) as Record<string, { CARDS?: readonly MarkBankCard[] }>;
+const decks = import.meta.glob('/components/MarkBank/cards/*/*.ts', { eager: true }) as Record<string, { CARDS?: readonly SecCard[] }>;
 const corpus = Object.entries(decks).flatMap(([path, deck]) => (deck.CARDS ?? []).map(card => ({ path, card })));
 const range = (max: number) => Array.from({ length: max + 1 }, (_, index) => index);
 const norm = (value: string) => value.replace(/\s+/g, ' ').trim();
@@ -49,7 +49,7 @@ const fixtures2011 = sourceFixtures2011.map(source => ({ ...source, source: 'sec
   schemeCitation: 'SEC 2011 Higher Classical Studies, Topic 1',
   qa: { gates: [], humanReviewedBy: 'source contract fixture', humanReviewedAt: '2026-12-03' },
 })) as unknown as SecQuestionCard[];
-const allocationRow = (card: MarkBankCard) => isPointCard(card) ? card.rows.find(isPublishedAllocationRow) : undefined;
+const allocationRow = (card: SecCard) => isPointCard(card) ? card.rows.find(isPublishedAllocationRow) : undefined;
 const liveAllocationCards = corpus.map(({ card }) => card).filter(card => allocationRow(card)) as SecPointCard[];
 const allocationCards = [t2i, ...fixtures2011, ...liveAllocationCards]
   .filter((card, index, all) => all.findIndex(other => other.id === card.id) === index);
@@ -114,13 +114,13 @@ describe('ordinary point rows and anyN groups are named as before, in every deck
     }
   });
 
-  const renderable = (card: MarkBankCard): card is SecPointCard => isPointCard(card) && showsRowMarks(card)
+  const renderable = (card: SecCard): card is SecPointCard => isPointCard(card) && showsRowMarks(card)
     && !card.audioMaterial && !card.videoMaterial && !card.answerVariants?.length
     && card.answerPresentation !== 'reference' && !card.rows.some(isPublishedAllocationRow)
     && !card.sourceMaterial?.recordingUnpublished && !card.additionalSourceMaterials?.some(source => source.recordingUnpublished);
   const plainPoint = (row: MarkRow, rows: readonly MarkRow[]) => row.kind === 'point' && !row.route && !row.parts
     && typeof row.marks === 'number' && row.marks > 0 && !isNoticeRow(row, rows);
-  const byDeck = <T,>(pick: (card: MarkBankCard) => T | undefined) => Object.keys(decks).flatMap(path => {
+  const byDeck = <T,>(pick: (card: SecCard) => T | undefined) => Object.keys(decks).flatMap(path => {
     for (const { path: own, card } of corpus) {
       if (own !== path) continue;
       const found = pick(card);
