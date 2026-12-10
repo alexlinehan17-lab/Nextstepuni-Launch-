@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { assertApprovedSourceReader } from './assert-approved-source-reader.mjs';
+import { assertApprovedSourceReader, includesRegularWeight } from './assert-approved-source-reader.mjs';
 import { inspectPaneGeometry, assertPaneGeometry } from './assert-pane-geometry.mjs';
 const integration = JSON.parse(await readFile('classical-next28-review-inputs/integration.json'));
 const cards = JSON.parse(await readFile('classical-next28-review-inputs/cards.json'));
@@ -168,14 +168,6 @@ try {
     const loadedFonts = await frame.evaluate(() => [...document.fonts]
       .filter(face => face.status === 'loaded')
       .map(face => ({ family: face.family.replace(/["']/g, ''), weight: face.weight, style: face.style })));
-    // CSS FontFace.weight serializes the declared range, not the glyph's selected weight.
-    // Current ui/parts.css maps the approved Regular file to 400–600.
-    const includesRegularWeight = weight => {
-      if (weight === 'normal') return true;
-      const numbers = weight.trim().split(/\s+/).map(Number);
-      return numbers.every(Number.isFinite) && (numbers.length === 1
-        ? numbers[0] === 400 : numbers.length === 2 && numbers[0] <= 400 && numbers[1] >= 400);
-    };
     await writeFile(resolve(output, 'font-check.json'), JSON.stringify({ name, loadedFonts }, null, 2));
     assert.ok(loadedFonts.some(face => face.family === 'ABC Diatype' && face.style === 'normal' && includesRegularWeight(face.weight)), `${name}: approved Regular font actually loaded: ${JSON.stringify(loadedFonts)}`);
     assert.deepEqual(await frame.evaluate(() => JSON.parse(JSON.stringify(window.__conditionalReview.card))), card);
