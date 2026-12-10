@@ -1,0 +1,30 @@
+name: Serving public release capture 20261210
+on:
+  push:
+    branches: [codex/serving-public-capture-qa-20261210]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: scripts/markbank/serving-audit
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+      - name: Capture the deployed public loaders without account interaction
+        run: |
+          mkdir -p "$RUNNER_TEMP/public-capture"
+          git rev-parse HEAD > "$RUNNER_TEMP/public-capture/harness-commit.txt"
+          git ls-tree -r HEAD -- scripts/markbank/serving-audit > "$RUNNER_TEMP/public-capture/harness-blobs.txt"
+          node --experimental-vm-modules scripts/markbank/serving-audit/capture-live.mjs "$RUNNER_TEMP/public-capture/live.json"
+      - name: Retain the bounded public data receipt
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: serving-public-release-20261210
+          path: ${{ runner.temp }}/public-capture
+          retention-days: 7
