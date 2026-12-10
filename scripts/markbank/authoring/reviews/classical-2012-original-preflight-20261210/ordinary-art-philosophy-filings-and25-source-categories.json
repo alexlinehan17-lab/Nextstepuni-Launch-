@@ -1,0 +1,765 @@
+{
+  "at": "2026-12-10T18:46:38.257364+00:00",
+  "status": "ORIGINAL_BASED_OWNER_FILINGS_AND25_SOURCE_CATEGORY_REVIEW_NOT_INDEPENDENT_ACCEPTANCE",
+  "sourceContractSha256": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "sourceCropReviewSha256": "d59f5e15d8c84a1f3c48566201accc3afc18e8bca8773ffa90e46cf9e8822385",
+  "generalGuidanceSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "catalogSha256": "e0c2e6521c998beae4104687d77907f40e94b35b7914014090232216b8a6da2f",
+  "registrySha256": "63e91dcd059c0f74956ea5985fb5471daf8445fe9fc80dd971f0ce6c1f5b92c6",
+  "catalogMain": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "current2012OrdinaryArtFilingsReadBeforeThisDecision": false,
+  "priorExposure": "Accepted Higher art/philosophy filing precedents reviewed after freezing Ordinary originals; source-specific Ordinary reasons recorded individually.",
+  "filings": [
+    {
+      "sourceKey": "t8ia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ],
+      "reason": "Architectural order of the Temple of Hera at Paestum.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8ib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ],
+      "reason": "Architectural comparison dating the Temple of Hera before the Parthenon.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8ic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ],
+      "reason": "Identification of pediment, triglyph and architrave on the temple.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Identification of the kouros sculptural type.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Period attribution of the kouros from its sculptural features.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Stylistic features of the kouros period.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iiia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "reason": "Identification of Hermes and Dionysos as the two gods depicted.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iiib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Attribution of the sculpture to its sculptor.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iiic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Period of the sculpture.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iiid",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Sculptural style, facial expression and drapery.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8iva",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Identification of the narrative subject of the Gaul sculpture, not a mythological story.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8ivb",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Hellenistic style, emotional treatment, movement and realism.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t8ivc",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "An informed aesthetic response to the sculpture.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9ia",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "The Magnificent Myth as justification for the ideal state’s class division.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9ib",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "The roles of the ideal state’s three classes.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9ic",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "A reasoned choice of class within Plato’s ideal state.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9iia",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "Socrates’ rules for the Guardians’ food, housing and property.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9iib",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "The rationale for the Guardians’ rules.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9iiia",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "Plato’s Simile of the Cave.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9iiib",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "Interpretation of the Cave simile.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9iva",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "Socrates’ explanation of the origin of society.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t9ivb",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "The philosophical account of primitive society’s development into a civilized society.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10ia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Identification of the Pont du Gard aqueduct.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10ib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Construction, levels, dimensions and maintenance features of the aqueduct.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10ic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Practical/aesthetic judgement of the aqueduct’s functional good taste.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "Identification of Trajan’s Column as the pictured monument.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "The campaign commemorated by this specific monument, within its subject and iconography.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "The monument’s structure and continuous narrative relief technique.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iiia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "reason": "Identity of the mythological figures Achilles and Diomedes/Odysseus.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iiib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "reason": "The mythic episode of Achilles disguised as a girl and discovered by the Greek heroes.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iiic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "The painter’s use of colour, expression, lines and objects for dramatic tension.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10iva",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "reason": "Overall design and enclosed performance/audience space of the Roman theatre.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10ivb",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "reason": "The theatre’s scaenae frons as the architectural back scene.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t10ivc",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "Printed ten-topic syllabus; preserve stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "reason": "Weather protection for spectators in a Roman theatre.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "All three original Ordinary2012 paper/scheme/PaperX PDF identities and hashes verified. No recordings/video. Hosted source links remain a later concrete-card check.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "123 source references across34tasks:63question/context,34scheme,25picture references and1general. All89 final unique images actually inspected, including the re-rendered one-crop boundary correction. Current app reader remains unaccepted.",
+      "acceptanceChecks": [
+        "Source-to-render coverage with exact page/region provenance.",
+        "Actual question plus required sources usable at phone/laptop sizes; no inert source labels.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Complete original asks, totals, labels and8figures retained; actual native-size crops inspected. No current phone/laptop app acceptance implied.",
+      "acceptanceChecks": [
+        "All original content retained; official source identity verified.",
+        "Default/enlarged phone and laptop views readable, complete and correctly ordered.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Shared stems retained for the named photographs and Plato’s classes. Seven tasks need extra neutral context. Every25illustratedtask carries its complete required image. No sibling ask or answer is introduced as context.",
+      "acceptanceChecks": [
+        "Per-card dependency checklist with source pages/regions.",
+        "Every repeated presentation and device preserves all required sources.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "34independently marked tasks; no finite printed choice pools. Named labels/identities/roles remain named, open illustrative features are not compulsory lists, whole-response tasks remain whole.",
+      "acceptanceChecks": [
+        "Exact word/part/option counts agree with source.",
+        "Both device renders preserve hierarchy and all supporting material.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "Not applicable: no gap-fill questions in this source batch.",
+      "acceptanceChecks": [
+        "Original gap count, sequence, word bank and instructions all retained.",
+        "Target-answer mapping checked against official scheme without tariff changes.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "FigureA’s a/b/c labels and arrows stay attached to the temple. Three class roles are preserved as named requirements, with no invented substantive answers or table.",
+      "acceptanceChecks": [
+        "Cell-by-cell content/structure matches the original.",
+        "All inputs readable; no solutions leak before reveal.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "EarlyArchaic10 OR Archaic7 is exclusive, maximum10. Achilles5 AND (Diomedes OR Odysseus)5 remains two components. Open stylistic evidence is not a finite answer bank.",
+      "acceptanceChecks": [
+        "Read the subject-specific / and // convention, plus ANY/AND/OR and answer-count instructions.",
+        "Verify independent points, mutual exclusivity, response cap, whole-task scope and any partial award.",
+        "Check all accepted answers and parenthetical limitations survive. A repeated synonym must not increase the score.",
+        "Chemistry 2012: either accepted independent point alone earns3; both earn5; synonyms within one point count once.",
+        "Agricultural Science 2025: either first correct breed earns5 and the second1.",
+        "Engineering 2017: only the chosen alternative route counts, using3+2 within it.",
+        "No substring split changes wording, joins a qualification to the wrong alternative, or creates additional possible marks."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full general Ordinary guidance applies. T10ivb explicitly credits relevant overlap with(a). No answer-pool duplication or independent scoring of alternative names.",
+      "acceptanceChecks": [
+        "Verify whether the pool is interchangeable across responses or tied to named categories, descriptions, drawings or text references.",
+        "Verify repeated language/partial-credit rules really have identical applicability.",
+        "Review guidance fields not covered by the detector before implementing the broader package claim.",
+        "Home Economics 2018 keeps all floor-covering descriptions paired with their correct properties; three chosen coverings score4+1+1 each.",
+        "Agricultural Science 2021 accepts pool appears once but still supports the source’s required distinct responses.",
+        "Japanese 2015 retains all seven options, anyfive selection and the content-dependent expression cap."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Published conditions and all original words are retained. Authoring/ownership/status metadata is review-only and must not enter the student flow.",
+      "acceptanceChecks": [
+        "Check complete condition antecedents, such as “If an answer is supplied in the wrong language”.",
+        "Verify any claimed per-detail marks against the published row and general allocation notes.",
+        "For source discrepancies, compare both paper and scheme and preserve the actual discrepancy rather than silently repairing the answer.",
+        "Russian 2021 conditional language rule remains conditional and retains the listening exception.",
+        "Japanese 2011 preserves the printed d.で discrepancy while allowing the actual paper option to be understood.",
+        "A note that no official per-detail allocation exists cannot coexist with an allegedly official per-detail score.",
+        "No answer or no standalone allocation uses confidence-only, with an honest whole-question total where established."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Published totals/allocations, 4thCentury, conduit2mby1m and original wording are preserved. Three named5s total15; exclusive10or7never17; Achilles plus alternative totals10.",
+      "acceptanceChecks": [
+        "Check the original question grouping, printed per-part labels and total; shared presentation marks cannot be assigned to one part merely for implementation convenience.",
+        "Read general partial-credit rules and deductions as well as the local row.",
+        "Test every alternative method, partial outcome, cap and selection order against the source.",
+        "Chemistry one correct independent point3/two5; AgScience either first breed5/second1; Economics any first correct gap9/next4/next4.",
+        "DCG 2018 part(a)=15 with sharedwhole Q4 presentation2 separately identified; DCG 2017 whole assembly=42.",
+        "Biology 2021(f) and2020(d) do not claim guaranteed standalone3/7;2017full (b)=27 only with(i)+(ii).",
+        "Physics 2017 exposes7or4; AncientGreek scansion6+metre4; Mandarin number1+measureword1.",
+        "Business chart25 and calculations-only12 are alternative routes, never37.",
+        "Lithuanian discussion earns5 only with the source requirements; names/fragments alone cannot claim full5."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawings in these34tasks. All8required illustrations are in PaperX and accompany the relevant questions; no invented diagram.",
+      "acceptanceChecks": [
+        "Compare full diagram and allocation together, including hidden detail, axes, section labels and alternative routes.",
+        "Ensure apparent scheme crops do not replace the original question diagram.",
+        "Verify the displayed mark total applies to the exact figure/task, not one component or the whole parent question.",
+        "Construction 2017 supplies complete slump and cube test alternatives with diagrams and note8+sketch8.",
+        "DCG 2017 completeassembly is42; a3-mark bracket alone is never shown as the whole answer.",
+        "Maths 2012 question retains its circle information and diagram; solution scale remains0/4/7/10.",
+        "No source labels, axes, alternatives or continuation disappear at phone width."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "T9ib and several philosophy asks publish only tariffs/brief generic guidance, which is not presented as a substantive model answer. Preserve honest guidance and published totals; no invented narrative or automatic full credit.",
+      "acceptanceChecks": [
+        "Inspect source pages including introductions, adjacent continuations, and complete quality tables.",
+        "Check whether a notice-only claim is actually true for all relevant rows and rubric fields.",
+        "Verify generic English criteria correspond to the exact requested single text and subquestion.",
+        "Finnish 2011, Croatian 2016 and Music 2023 deferred Q2 do not borrow another essay/composition rubric; confidence-only where no published guide exists.",
+        "English retains full exact P/C/L/M criteria and task guidance, including unusual printed2015 overlapping bands.",
+        "Irish/French/German/Italian/Japanese/Russian complete lower bands and conditional caps remain available.",
+        "A title-only source is never represented as a model answer or selectable correct response."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Whole descriptions and narratives remain complete, including the aqueduct, continuous relief narrative and Achilles discovery. Do not divide impression guidance into invented priced steps.",
+      "acceptanceChecks": [
+        "Read source headings and allocation, not just length or sample-like vocabulary.",
+        "Check whether examples are alternatives rather than cumulative required points.",
+        "Verify lower bands, opinion/text-reference requirements and cross-page continuation.",
+        "Croatian 2019 shows all seven illustrative responses at a whole-question total of 5, with no seven separate 5-mark items.",
+        "Portuguese 2015 includes page continuation and closing quotation; Polish 2019 and Romanian 2012 include all continuation paragraphs.",
+        "Classics analytical examples analytical prose retains whole-point structure instead of scoring each sentence.",
+        "Lithuanian 2026 earns5 for a discussed point with opinion/reference, not a copied fragment."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Every source block matches the exact task. T10iic retains both continuous-style cap and complete narrative; T10ivb retains the overlap permission;8fullimagesretainoriginalcomponents.",
+      "acceptanceChecks": [
+        "Check exact question identity and full continuation; nearby material can belong to a different part.",
+        "Verify restored text does not acquire invented per-sentence marks or lose whole-task allocation.",
+        "Confirm labels such as Note/Sketch and table headers are functional source content.",
+        "Accounting 2011 and2019 rows contain the full published explanation while preserving whole 8 and no invented splits.",
+        "Every previously fake more/examples/criteria panel opens or displays the complete actual source content.",
+        "Accepted alternative Music answer4, Maths r² qualification and Russian conditional lead-in survive verbatim.",
+        "Question/answer scope and total remain correct after all text is restored."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long guidance remains complete and ordered. Source reader fit/enlargement, scrolling and current-frame readability remain later app acceptance work.",
+      "acceptanceChecks": [
+        "Entire passage/document/choice set verified against source and available before answer.",
+        "Opening the card reveals context needed to understand the task.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "Not applicable: Classical art/philosophy sources, no mathematics task.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "FigureA’s vector a/b/c letters and arrows remain in the PDF render. Fourth-century superscript preserved visually; names/quoted punctuation preserved. D/G split source bitmap components and E original dark seam remain complete.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "Not applicable: no Accounting apostrophe transcription in this source batch.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All own source guidance and seven general paragraph separators preserved; no new paragraph inferred at a physical-page crossing. Current revealed-answer layout remains unaccepted.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No question underlining introduced. Original printed emphasis remains visible in source crops; later card emphasis must follow the approved shared design.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Whole impressions remain whole; published response allocations retain the Ordinary cumulative-credit rule for additional less-developed points. Named identities/roles are not anonymous allocations. No finite-pool fanout.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Informed personal choices and reasons remain within their published whole totals. Practical OR aesthetic treatment is allowed for functional good taste; do not make both mandatory.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "No inferred equal division of whole40/35/30/25/15/10 totals. Preserve only printed allocations and named components. T10iic has one required area and a20cap, not a fabricated two-condition structure.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Prospective numeric states must respect10or7exclusive alternatives, alternative identity sharing5, single30→20cap, whole totals, named maxima and cumulative credit. Blank/explicitzero/partial/full/cap/callback checks remain unexecuted for2012.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    }
+  ],
+  "headingGaps": [],
+  "limits": "Owner source-only filings/categories. Independent source/crop/filing review, faithful shared controls, current app QA and release remain required. No product import."
+}

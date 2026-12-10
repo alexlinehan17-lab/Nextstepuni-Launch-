@@ -1,0 +1,2794 @@
+{
+  "at": "2026-12-10T18:46:38.205906+00:00",
+  "status": "ALL89_FINAL_SOURCE_IMAGES_ACTUALLY_VIEWED_PASS_ONE_BOUNDARY_CORRECTION",
+  "sourceContractSha256": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "initialRegionsSha256": "ceab05f786c6308a26cfaecec953096c872444591c712d472b23c5337c174ebf",
+  "finalRegionsSha256": "3b53ee44851e17c93a01723db1ef38876a13d2a287b2e97cb5e7551584ab0252",
+  "initialRun": 48618477403,
+  "initialArtifact": 16439202773,
+  "initialArchiveSha256": "d46f5555728e400dd8ef1d44bba731a540f6f1f6f00803a2c489da3c9bd2678f",
+  "initialArchiveBytes": 16545744,
+  "correctionRun": 48619366014,
+  "correctionArtifact": 16438134836,
+  "correctionArchiveSha256": "7791f2215ff47954c8bc86b77e1fe1b771c9bd4ce69daee38c03edba98eae09f",
+  "correctionArchiveBytes": 23276,
+  "correctionFindingSha256": "2022f9b4a67338550d33479a3bcdc86b25e5ecfbb22a6c93cf541c674282c5bb",
+  "finalUniqueImages": 89,
+  "regionReferences": 123,
+  "actuallyViewedInitialSheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "613115a02f56b276721ed31339078e0e702082801c8b353a186ef41803cc0994",
+      "images": [
+        {
+          "file": "crop-000.png",
+          "sha256": "dbbf989d04ce9b74cbf2714d0926065aaeed347c2f861c7d97b842e9508ddf90",
+          "x": 20,
+          "y": 55,
+          "width": 1093,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-001.png",
+          "sha256": "cb7c398c840209fa0f9e26af7cfe5fd25a8b7a4f29f41a4e215ffcd8f622211d",
+          "x": 20,
+          "y": 149,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-002.png",
+          "sha256": "8c4c9edbf53c8175fa5579b479a218bc39fa88095322a68c2ab226b8d0fb778e",
+          "x": 20,
+          "y": 242,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-003.png",
+          "sha256": "28e2c5698eccca713a0e45b59439782dad39eac60a5e0b9080737c7fb7c312f4",
+          "x": 20,
+          "y": 341,
+          "width": 990,
+          "height": 588,
+          "scale": 1
+        },
+        {
+          "file": "crop-004.png",
+          "sha256": "9e45f569f346634a32272f7f08b4ee6ee7117b4f6004514b84ae7a623a759bc7",
+          "x": 20,
+          "y": 994,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-005.png",
+          "sha256": "df2d206a5b31ac28b417e626ea7192b0cdcfa95c6ba8417dfc7c908b54eef883",
+          "x": 20,
+          "y": 1087,
+          "width": 1081,
+          "height": 86,
+          "scale": 1
+        },
+        {
+          "file": "crop-006.png",
+          "sha256": "2afd19fa62130de80ffb34484fd93dc175a8d1170ed0900328c1442d1b65db35",
+          "x": 20,
+          "y": 1238,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-007.png",
+          "sha256": "ffaed355d23530085b90bdc5d90b629bd52a4f35487554da7b8e9f6f7e51b371",
+          "x": 20,
+          "y": 1332,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-008.png",
+          "sha256": "b19306970b179d30c5084ffcbc2d23600ab4642e8c3abbe3b26345e62fee38be",
+          "x": 20,
+          "y": 1457,
+          "width": 1093,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-009.png",
+          "sha256": "963e3400458edb5a90268527c198fdbaf2461ca0e134d94f898f73b079918e91",
+          "x": 20,
+          "y": 1550,
+          "width": 1084,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-010.png",
+          "sha256": "a18c69e2aad6791b5e87e4584eb8d666249eaf1b31e7b5a673a62d28eb5106dd",
+          "x": 20,
+          "y": 1643,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-011.png",
+          "sha256": "e5ca387b5ba79d8ac26e8307b088df9453b2929d8d1243e60377f35ff4ca05e8",
+          "x": 20,
+          "y": 1742,
+          "width": 602,
+          "height": 766,
+          "scale": 1
+        },
+        {
+          "file": "crop-012.png",
+          "sha256": "208b7134edab29329801f9232802567eea22c99047602ae85fa977b3bffef74a",
+          "x": 20,
+          "y": 2573,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "80668f9ba71cda90a44a1551a9aa0fce47d50f620933d923e7abd120539b622a",
+      "images": [
+        {
+          "file": "crop-013.png",
+          "sha256": "c96a188de451cef6e84d842bd5aa20b39515291a49208d6dad57159b7ed0307a",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 35,
+          "scale": 1
+        },
+        {
+          "file": "crop-014.png",
+          "sha256": "425a86050b15663b6d59c7a76a57228c7b2bf058a1e3afe0029e4e159713da0d",
+          "x": 20,
+          "y": 155,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-015.png",
+          "sha256": "ca857627f50363a05797e316152ee67f420b960f021644f7da29aa1e709f607c",
+          "x": 20,
+          "y": 248,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-016.png",
+          "sha256": "24475e7707e56b26f1d99a1e117b8a065bfd2230c4ea48b7b07657c9e54d08ef",
+          "x": 20,
+          "y": 373,
+          "width": 1093,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-017.png",
+          "sha256": "fe3521b4ec42674f439fe986836f76b3bf247cebb50ef79c6b643a7e61e5f359",
+          "x": 20,
+          "y": 466,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-018.png",
+          "sha256": "9220d26dda2a34f4a0009795642ebf7276efac0a673d0ae182d736ab3861fcfc",
+          "x": 20,
+          "y": 560,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-019.png",
+          "sha256": "0bccaac41461f823776e282d6fa2294b60c4bcb5f7b2938ddfc36f014c7b65fb",
+          "x": 20,
+          "y": 659,
+          "width": 632,
+          "height": 760,
+          "scale": 1
+        },
+        {
+          "file": "crop-020.png",
+          "sha256": "e1af2ca5683d7e2ab4645de639c4d8ae3d94bc7d507609c1eb7e5d77302b74aa",
+          "x": 20,
+          "y": 1484,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-021.png",
+          "sha256": "008819a105b2b660374829344229cf6f6ddf5c71bec60008900260c910b0e2d8",
+          "x": 20,
+          "y": 1577,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-022.png",
+          "sha256": "a5091ccc5ad0df2e8a97595829b8d11a4edb398ecc97fc697e739393a5ad5164",
+          "x": 20,
+          "y": 1676,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-023.png",
+          "sha256": "b268a98daf30369ef5944d55b7842e02711e816b304f1e3d905522df55cadf94",
+          "x": 20,
+          "y": 1769,
+          "width": 1081,
+          "height": 36,
+          "scale": 1
+        },
+        {
+          "file": "crop-024.png",
+          "sha256": "a9fc965ae94b83c6423ec9dfb7f9a315536ee559c697d145c3103b79a1c26dbd",
+          "x": 20,
+          "y": 1870,
+          "width": 1084,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-025.png",
+          "sha256": "ecb51b554a9978949f1aeac850ac35921b35e197c536deae9d3d55b21727e7db",
+          "x": 20,
+          "y": 1964,
+          "width": 1081,
+          "height": 86,
+          "scale": 1
+        },
+        {
+          "file": "crop-026.png",
+          "sha256": "1d3101357d61bb3a19891eeb4b641f5fb7c2aa11e6e3725f4a40636005db226f",
+          "x": 20,
+          "y": 2115,
+          "width": 1093,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-027.png",
+          "sha256": "081cfefdcd79e02906f5975642a1ab07af939cc23a8ab995a21d24e00fc98978",
+          "x": 20,
+          "y": 2208,
+          "width": 1082,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-028.png",
+          "sha256": "6f05ca046d4261d9b177da4d0cbfd84010b812c57b6c4a192baec46cf2d9966a",
+          "x": 20,
+          "y": 2301,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "5e50d9ba49a9c7c08fa4809690ea0121b8c188bb99c9d6d5c46def993a019285",
+      "images": [
+        {
+          "file": "crop-029.png",
+          "sha256": "d2fa1d4cddcbdd574a48f2f7f1e93cb686bb2feec31110159674111fb72cf4c1",
+          "x": 20,
+          "y": 55,
+          "width": 842,
+          "height": 1016,
+          "scale": 1
+        },
+        {
+          "file": "crop-030.png",
+          "sha256": "6980c537dde11872e5a598ba32dde0d7865de465770f866c0d7defcf91d90d44",
+          "x": 20,
+          "y": 1136,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-031.png",
+          "sha256": "fa921620f9538f8321dd7a579684ebc69d5e5e47574d71cf17b5e0bb2c66b308",
+          "x": 20,
+          "y": 1230,
+          "width": 1081,
+          "height": 111,
+          "scale": 1
+        },
+        {
+          "file": "crop-032.png",
+          "sha256": "6c5e04632c76ddbcaa4db5dd37e77abdac456eb4ee20e751f84d8e0002dd011a",
+          "x": 20,
+          "y": 1406,
+          "width": 1082,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-033.png",
+          "sha256": "6779a1334e666cc3927c9aa1241cf255490f720b7cdd755ef147f6253a19d5df",
+          "x": 20,
+          "y": 1499,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-034.png",
+          "sha256": "d53a1b6a207146f71468ec16a32252041e25f2a5192b360f6eb8341e702c381d",
+          "x": 20,
+          "y": 1624,
+          "width": 1093,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-035.png",
+          "sha256": "40be6ca0e02e77407730c9d69c2468540cd27170c1bc0e7734121c8c1d61eebb",
+          "x": 20,
+          "y": 1718,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-036.png",
+          "sha256": "45d5ff288b26b25ad64412fee0575882f6d0191cdd7ff6b3cfe5c0aad54ad372",
+          "x": 20,
+          "y": 1811,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-037.png",
+          "sha256": "fde0199d05efae13c73de2663237a956abc82fbc1738c6a1c12c1f5567189a65",
+          "x": 20,
+          "y": 1936,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-038.png",
+          "sha256": "614932f5ea1114bb8cf26d5b9665a2e91fb5ed6db7e3519a68ddfb3648a97a0c",
+          "x": 20,
+          "y": 2030,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-039.png",
+          "sha256": "5398591c6707888b4f4ede8700065baa35a95867e3b1777d6dc80154dbbc776b",
+          "x": 20,
+          "y": 2129,
+          "width": 1084,
+          "height": 54,
+          "scale": 1
+        },
+        {
+          "file": "crop-040.png",
+          "sha256": "625671d086d7772c3cc1c9337f7a41b6c60e94a115dd2d9e18db6de762dd0925",
+          "x": 20,
+          "y": 2248,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-041.png",
+          "sha256": "979d76951a5d4b4f50f22975faae202b6b39aa8ae68b1661360d501bb3df54e5",
+          "x": 20,
+          "y": 2347,
+          "width": 1095,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-042.png",
+          "sha256": "72144385d7e208ba1bc6daca5b17ed5d7c29b89905d279495bef13ec1c3dc2cb",
+          "x": 20,
+          "y": 2440,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-043.png",
+          "sha256": "de25165f9fb6e0a4a6e4952cd0b3afd3081025e7b928c1af67f866611e9f72fc",
+          "x": 20,
+          "y": 2565,
+          "width": 316,
+          "height": 27,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "8d2fefa26c06bbda27366911662a145bbf190618cbdcb35f18ace84b6cd80eec",
+      "images": [
+        {
+          "file": "crop-044.png",
+          "sha256": "a51d7567697d928f93fdcd84f4c9b66b35afc1fe68308eea9cc7f94122b458e7",
+          "x": 20,
+          "y": 55,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-045.png",
+          "sha256": "4966de9cc95fd1b3c6b52717be0181ab924496673bcedc59ffabc7692decd303",
+          "x": 20,
+          "y": 148,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-046.png",
+          "sha256": "bc2e66f880cdda436a5fad66a9f7853b564e59181c01d1f7886d20976548c7fd",
+          "x": 20,
+          "y": 247,
+          "width": 1095,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-047.png",
+          "sha256": "3229fe29e859001121f24f701bd6637812946919ed11355a49e3a5459a38962e",
+          "x": 20,
+          "y": 340,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-048.png",
+          "sha256": "1ebc4d100cfc01b4b5daf721935e526b6b7aaea4bfdfeef92546b6caf11f30ed",
+          "x": 20,
+          "y": 439,
+          "width": 238,
+          "height": 27,
+          "scale": 1
+        },
+        {
+          "file": "crop-049.png",
+          "sha256": "045b505a7a6dbae5c74dc5bb730157992b684c52a7d13f3ce2cc71817391e06c",
+          "x": 20,
+          "y": 531,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-050.png",
+          "sha256": "947b3c58363e9a20b04ed5c08f4a9a69b2179ad9c4b2577635a0999b3817d359",
+          "x": 20,
+          "y": 625,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-051.png",
+          "sha256": "99653b9a6d78bf02e5b03ed733670cb7a12acf1272fe30f55fa1793becdda839",
+          "x": 20,
+          "y": 724,
+          "width": 1095,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-052.png",
+          "sha256": "5c17df37bd5eb35816fc40de2a38c9cd2eabf6387f3e3f9d0e7f261a74d2080f",
+          "x": 20,
+          "y": 818,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-053.png",
+          "sha256": "fffe7d2d59e5009e8d6f51126d4b3b8b3af8a6eb0c765d6b9718c072351fc426",
+          "x": 20,
+          "y": 917,
+          "width": 188,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-054.png",
+          "sha256": "d4dbd19489b058378f9f3b945fd420f0ff511268c9eef266f86d390909ed45d6",
+          "x": 20,
+          "y": 1008,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-055.png",
+          "sha256": "0576e9ac315ff470f5a98e8dbcde5ba60d9f0a7915ed6e8fa96c8f6d78186b19",
+          "x": 20,
+          "y": 1102,
+          "width": 1081,
+          "height": 138,
+          "scale": 1
+        },
+        {
+          "file": "crop-056.png",
+          "sha256": "0b7b1e52b4069d44ab30c1970ff3b4feb759c1180779904d83314ee3eba928e2",
+          "x": 20,
+          "y": 1305,
+          "width": 1095,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-057.png",
+          "sha256": "451581a45e457d30eadb5b6adc359f7caafc609022067e96b9733fb3c16e6cda",
+          "x": 20,
+          "y": 1398,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-058.png",
+          "sha256": "9061fbbb8101e3cbc02e06d6adb2cb58ef3855b0a329fa3f8afb4741c467c8ce",
+          "x": 20,
+          "y": 1497,
+          "width": 968,
+          "height": 358,
+          "scale": 1
+        },
+        {
+          "file": "crop-059.png",
+          "sha256": "4fcb3c9dd458e01ed81242c0c61fdbaf3b514f915fb9bb0475f9b282d44326b8",
+          "x": 20,
+          "y": 1920,
+          "width": 452,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-060.png",
+          "sha256": "0b6459470e16a01f639af2f72914f8ee2dc380dfac48429e658fd3cbd9f60980",
+          "x": 20,
+          "y": 2011,
+          "width": 1083,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-061.png",
+          "sha256": "0e6552f8be04afbbaf99f4689987073038df699ac2f7b13aa7b25484010b2b4e",
+          "x": 20,
+          "y": 2105,
+          "width": 1081,
+          "height": 112,
+          "scale": 1
+        },
+        {
+          "file": "crop-062.png",
+          "sha256": "7b4f76e6e37cf6ebfc99795a4efdb8c4fa0e5b1aa0a8675822ae5bb2e8092b00",
+          "x": 20,
+          "y": 2282,
+          "width": 1083,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-063.png",
+          "sha256": "123191b4189fbd49af2b2c89816ccf349558a9d3d2344b4dca3f24e2266554b2",
+          "x": 20,
+          "y": 2375,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-064.png",
+          "sha256": "5869cbcf05422e3d478541a50ce336edc3bc7ac56ce5d8a41f8ac52919eddf29",
+          "x": 20,
+          "y": 2474,
+          "width": 1095,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-065.png",
+          "sha256": "da34d846dabcd57aa92ce32f7e706e598aa2cfa505dfe61e1a14703ea5a04029",
+          "x": 20,
+          "y": 2567,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "a6c4fde617abaae7bb4d473bcd6865e6fc6834c4ce687f231bf4bf65004c5e2f",
+      "images": [
+        {
+          "file": "crop-066.png",
+          "sha256": "631cfb6bfdeebf584c7c58b0bcf0e357771d232d77b6c8e5746f304a8604b9d2",
+          "x": 20,
+          "y": 55,
+          "width": 764,
+          "height": 610,
+          "scale": 1
+        },
+        {
+          "file": "crop-067.png",
+          "sha256": "ff2b85d1c14faf37d540b62fd23443848a219b5e48ff84f8719e06fab7a431c8",
+          "x": 20,
+          "y": 730,
+          "width": 465,
+          "height": 27,
+          "scale": 1
+        },
+        {
+          "file": "crop-068.png",
+          "sha256": "a64f93a0daae87468ecc4312da33c4ae54f5d1ab4ff95595765f01b44f8869da",
+          "x": 20,
+          "y": 822,
+          "width": 1085,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-069.png",
+          "sha256": "551d6cb9d4090b9a75b714b5c6d787e27fb001d2d21b5dc8b0bbc176a865f911",
+          "x": 20,
+          "y": 916,
+          "width": 1081,
+          "height": 34,
+          "scale": 1
+        },
+        {
+          "file": "crop-070.png",
+          "sha256": "a595e4dfa9eee924f32aae5b22c7ff64b5136fe457a749e4fe5f309b723222d7",
+          "x": 20,
+          "y": 1015,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-071.png",
+          "sha256": "ab9de6481ad851b7faefadb526ebe57a08436db989a09ad5bff185b108f6ccae",
+          "x": 20,
+          "y": 1108,
+          "width": 1081,
+          "height": 216,
+          "scale": 1
+        },
+        {
+          "file": "crop-072.png",
+          "sha256": "ecd2c097ca3a06bce47f2fb476292793ad7dbf30c6b7d2a47e80bb8267f162dc",
+          "x": 20,
+          "y": 1389,
+          "width": 1093,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-073.png",
+          "sha256": "b16cd70103fb4d81fe9a256c5639da00adcbec32c0f10ba7f61e20e60864979a",
+          "x": 20,
+          "y": 1482,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-074.png",
+          "sha256": "2eadfac1b67bfc771a47d4d7de845aafa368e28a2da881ce688a2c6692e53d77",
+          "x": 20,
+          "y": 1575,
+          "width": 1081,
+          "height": 60,
+          "scale": 1
+        },
+        {
+          "file": "crop-075.png",
+          "sha256": "e4c855417aaade9622dd66dee08fbde34de5fedd01f8fd0c13d381bd7e9c3b99",
+          "x": 20,
+          "y": 1700,
+          "width": 822,
+          "height": 898,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-005.png",
+      "sha256": "815d842b16d07da5b302414037e00916845dc8b45a53a7cf93a5a0ff5fa40407",
+      "images": [
+        {
+          "file": "crop-076.png",
+          "sha256": "3d7bbd6040684177e122cb2434eac38a840c6a25a32b0e42cc76f2de9e91e32d",
+          "x": 20,
+          "y": 55,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-077.png",
+          "sha256": "055608b6e411d7b69b2b24978abf49ffa852693d7b383aa17ffa0f1857ec8d0f",
+          "x": 20,
+          "y": 148,
+          "width": 1081,
+          "height": 112,
+          "scale": 1
+        },
+        {
+          "file": "crop-078.png",
+          "sha256": "6fb86275200e650c8bb54a4abe95fbbb08a5d5ef5e1f961aa3c5fe433512cc19",
+          "x": 20,
+          "y": 325,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-079.png",
+          "sha256": "366a34664482f8074fbe891b42e91e6823f34466e81080ed24d79450d74859a8",
+          "x": 20,
+          "y": 418,
+          "width": 1081,
+          "height": 111,
+          "scale": 1
+        },
+        {
+          "file": "crop-080.png",
+          "sha256": "af532ee139de7cdde5528c8b8bd63dd7f2d0e8c1fbdefc212d97b40943a4613f",
+          "x": 20,
+          "y": 594,
+          "width": 1093,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-081.png",
+          "sha256": "b1a5b7508673195f5ee8751a1697f1a55a61abde9a9a892c578003719ff125cb",
+          "x": 20,
+          "y": 687,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-082.png",
+          "sha256": "4691dceaec3e26a512757721718e8bff3fb32392472e0b90cc406ff1502eed41",
+          "x": 20,
+          "y": 780,
+          "width": 1081,
+          "height": 112,
+          "scale": 1
+        },
+        {
+          "file": "crop-083.png",
+          "sha256": "de6768887e522fb28eb76af6d89fedcfcf6fa59518c86748b073d621719b04cd",
+          "x": 20,
+          "y": 957,
+          "width": 840,
+          "height": 562,
+          "scale": 1
+        },
+        {
+          "file": "crop-084.png",
+          "sha256": "5e9e904da2378aa0514e5a134d104161b25720ff5c0bae7066bc1258383d7616",
+          "x": 20,
+          "y": 1584,
+          "width": 1085,
+          "height": 28,
+          "scale": 1
+        },
+        {
+          "file": "crop-085.png",
+          "sha256": "30734a6a443f8c9a7168ab3c94eb7d788aa1231067a066558b591c2453760712",
+          "x": 20,
+          "y": 1677,
+          "width": 1081,
+          "height": 85,
+          "scale": 1
+        },
+        {
+          "file": "crop-086.png",
+          "sha256": "62d6d667559bb4b5c372cd1d00fb6e75fc114abd2e98b9a94a7a270112593bd8",
+          "x": 20,
+          "y": 1827,
+          "width": 1085,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-087.png",
+          "sha256": "2d3a2d6eb00dc4c52cc1e2b90f860b919d1dca0708f4d329c99f45cb837f4631",
+          "x": 20,
+          "y": 1921,
+          "width": 1081,
+          "height": 86,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-006.png",
+      "sha256": "2b51ea4a086cf56a3aca887d66b61347fded2719c641265e347abf06c35b1b1a",
+      "images": [
+        {
+          "file": "crop-088.png",
+          "sha256": "db5e036256b592f5e49a08e8c658dce0b4f566432215997c45c300a70c733304",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 975,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true
+    }
+  ],
+  "finalImages": [
+    {
+      "file": "run-48618477403/crop-000.png",
+      "sha256": "dbbf989d04ce9b74cbf2714d0926065aaeed347c2f861c7d97b842e9508ddf90",
+      "width": 1093,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.040321227749884024,
+        "y0": 0.43748640844204645,
+        "x1": 0.9579987210938709,
+        "y1": 0.45388612724539784
+      },
+      "usages": [
+        "t8ia-shared-stem",
+        "t8ib-shared-stem",
+        "t8ic-shared-stem"
+      ],
+      "expectedText": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-001.png",
+      "sha256": "cb7c398c840209fa0f9e26af7cfe5fd25a8b7a4f29f41a4e215ffcd8f622211d",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.46595880141450785,
+        "x1": 0.9594068303759483,
+        "y1": 0.4821759584114274
+      },
+      "usages": [
+        "t8ia-question"
+      ],
+      "expectedText": "(a)    In which order of Greek Architecture is this temple built?                                               (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-002.png",
+      "sha256": "8c4c9edbf53c8175fa5579b479a218bc39fa88095322a68c2ab226b8d0fb778e",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.6567148965391445,
+        "x1": 0.9580026744585923,
+        "y1": 0.6763721618388221
+      },
+      "usages": [
+        "t8ia-scheme"
+      ],
+      "expectedText": "(a) 10 marks. Doric",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-003.png",
+      "sha256": "28e2c5698eccca713a0e45b59439782dad39eac60a5e0b9080737c7fb7c312f4",
+      "width": 990,
+      "height": 588,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 1,
+        "x0": 0.08736266012474872,
+        "y0": 0.19358669833729217,
+        "x1": 0.9189879824661067,
+        "y1": 0.5427553444180523
+      },
+      "usages": [
+        "t8ia-paperX-A",
+        "t8ib-paperX-A",
+        "t8ic-paperX-A"
+      ],
+      "expectedText": "Complete original Photograph A including its printed label and vector a/b/c labels/arrows",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-004.png",
+      "sha256": "9e45f569f346634a32272f7f08b4ee6ee7117b4f6004514b84ae7a623a759bc7",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.49424859633638285,
+        "x1": 0.9600614596838993,
+        "y1": 0.5104657533333024
+      },
+      "usages": [
+        "t8ib-question"
+      ],
+      "expectedText": "(b)   What evidence is there that this temple is earlier in date than the Parthenon in Athens?                    (25)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-005.png",
+      "sha256": "df2d206a5b31ac28b417e626ea7192b0cdcfa95c6ba8417dfc7c908b54eef883",
+      "width": 1081,
+      "height": 86,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.685008459765835,
+        "x1": 0.9580026744585923,
+        "y1": 0.7353881813830633
+      },
+      "usages": [
+        "t8ib-scheme"
+      ],
+      "expectedText": "(b) 25 (13, 12)\nExaminers will look for two pieces of evidence such as the much greater level of sculpture on the\nParthenon the proportions, the size, the material.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-006.png",
+      "sha256": "2afd19fa62130de80ffb34484fd93dc175a8d1170ed0900328c1442d1b65db35",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.5225383912582579,
+        "x1": 0.959913798937745,
+        "y1": 0.5387555482551774
+      },
+      "usages": [
+        "t8ic-question"
+      ],
+      "expectedText": "(c)    Identify the features marked a, b and c on Photograph A.                                               (15)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-007.png",
+      "sha256": "ffaed355d23530085b90bdc5d90b629bd52a4f35487554da7b8e9f6f7e51b371",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.7440898723067619,
+        "x1": 0.9580026744585923,
+        "y1": 0.7791418959880164
+      },
+      "usages": [
+        "t8ic-scheme"
+      ],
+      "expectedText": "(c) 3 x 5 = 15 marks\na (pediment), b (triglyph) c (architrave)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-008.png",
+      "sha256": "b19306970b179d30c5084ffcbc2d23600ab4642e8c3abbe3b26345e62fee38be",
+      "width": 1093,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.040321227749884024,
+        "y0": 0.5508281861801329,
+        "x1": 0.9579987210938709,
+        "y1": 0.5670453431770524
+      },
+      "usages": [
+        "t8iia-shared-stem",
+        "t8iib-shared-stem",
+        "t8iic-shared-stem"
+      ],
+      "expectedText": "Look at Photograph B on Paper X.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-009.png",
+      "sha256": "963e3400458edb5a90268527c198fdbaf2461ca0e134d94f898f73b079918e91",
+      "width": 1084,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.5791179811020079,
+        "x1": 0.9601535425658762,
+        "y1": 0.5953351380989274
+      },
+      "usages": [
+        "t8iia-question"
+      ],
+      "expectedText": "(a)   What name is given to this type of statue?                                                              (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-010.png",
+      "sha256": "a18c69e2aad6791b5e87e4584eb8d666249eaf1b31e7b5a673a62d28eb5106dd",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.787848516760689,
+        "x1": 0.9580026744585923,
+        "y1": 0.8075057820603666
+      },
+      "usages": [
+        "t8iia-scheme"
+      ],
+      "expectedText": "(a) 10 marks. Kouros",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-011.png",
+      "sha256": "e5ca387b5ba79d8ac26e8307b088df9453b2929d8d1243e60377f35ff4ca05e8",
+      "width": 602,
+      "height": 766,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 2,
+        "x0": 0.10584322284344556,
+        "y0": 0.023752969121140142,
+        "x1": 0.6115386208732411,
+        "y1": 0.47862232779097386
+      },
+      "usages": [
+        "t8iia-paperX-B",
+        "t8iib-paperX-B",
+        "t8iic-paperX-B"
+      ],
+      "expectedText": "Complete original Photograph B including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-012.png",
+      "sha256": "208b7134edab29329801f9232802567eea22c99047602ae85fa977b3bffef74a",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.6074077760238829,
+        "x1": 0.9599101074190911,
+        "y1": 0.6236249692649569
+      },
+      "usages": [
+        "t8iib-question"
+      ],
+      "expectedText": "(b)   To which period of Greek sculpture does it belong?                                                     (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-013.png",
+      "sha256": "c96a188de451cef6e84d842bd5aa20b39515291a49208d6dad57159b7ed0307a",
+      "width": 1081,
+      "height": 35,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.8159994768560265,
+        "x1": 0.9580026744585923,
+        "y1": 0.8356567421557041
+      },
+      "usages": [
+        "t8iib-scheme"
+      ],
+      "expectedText": "(b) 10 marks. Early Archaic. 7 marks Archaic.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-014.png",
+      "sha256": "425a86050b15663b6d59c7a76a57228c7b2bf058a1e3afe0029e4e159713da0d",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.6357679208497253,
+        "x1": 0.9600300817753415,
+        "y1": 0.651985150334954
+      },
+      "usages": [
+        "t8iic-question"
+      ],
+      "expectedText": "(c)   What features of the statue are typical of this period?                                                    (30)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-015.png",
+      "sha256": "ca857627f50363a05797e316152ee67f420b960f021644f7da29aa1e709f607c",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.844364087906167,
+        "x1": 0.9580026744585923,
+        "y1": 0.8793490511418183
+      },
+      "usages": [
+        "t8iic-scheme"
+      ],
+      "expectedText": "(c) 30 marks (10, 10, 10)\nAny three correctly chosen features.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-016.png",
+      "sha256": "24475e7707e56b26f1d99a1e117b8a065bfd2230c4ea48b7b07657c9e54d08ef",
+      "width": 1093,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.040321227749884024,
+        "y0": 0.6640577157716003,
+        "x1": 0.9579987210938709,
+        "y1": 0.680274945256829
+      },
+      "usages": [
+        "t8iiia-shared-stem",
+        "t8iiib-shared-stem",
+        "t8iiic-shared-stem",
+        "t8iiid-shared-stem"
+      ],
+      "expectedText": "Look at Photograph C on Paper X.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-017.png",
+      "sha256": "fe3521b4ec42674f439fe986836f76b3bf247cebb50ef79c6b643a7e61e5f359",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.6923475106934753,
+        "x1": 0.9600338758361803,
+        "y1": 0.708564740178704
+      },
+      "usages": [
+        "t8iiia-question"
+      ],
+      "expectedText": "(a)   Which two gods are shown in this sculpture?                                                            (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-018.png",
+      "sha256": "9220d26dda2a34f4a0009795642ebf7276efac0a673d0ae182d736ab3861fcfc",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.07580771044329057,
+        "x1": 0.9580026744585923,
+        "y1": 0.09546503011630239
+      },
+      "usages": [
+        "t8iiia-scheme"
+      ],
+      "expectedText": "(a) 10 marks (5, 5 Hermes and Dionysos).",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-019.png",
+      "sha256": "0bccaac41461f823776e282d6fa2294b60c4bcb5f7b2938ddfc36f014c7b65fb",
+      "width": 632,
+      "height": 760,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 2,
+        "x0": 0.16464501331202644,
+        "y0": 0.4916864608076009,
+        "x1": 0.6955411786854995,
+        "y1": 0.9429928741092637
+      },
+      "usages": [
+        "t8iiia-paperX-C",
+        "t8iiib-paperX-C",
+        "t8iiic-paperX-C",
+        "t8iiid-paperX-C"
+      ],
+      "expectedText": "Complete original Photograph C including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-020.png",
+      "sha256": "e1af2ca5683d7e2ab4645de639c4d8ae3d94bc7d507609c1eb7e5d77302b74aa",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.7206373056153503,
+        "x1": 0.960148210372265,
+        "y1": 0.736854535100579
+      },
+      "usages": [
+        "t8iiib-question"
+      ],
+      "expectedText": "(b)  Who created this sculpture?                                                                            (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-021.png",
+      "sha256": "008819a105b2b660374829344229cf6f6ddf5c71bec60008900260c910b0e2d8",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.10410120117220209,
+        "x1": 0.9580026744585923,
+        "y1": 0.12375852084521391
+      },
+      "usages": [
+        "t8iiib-scheme"
+      ],
+      "expectedText": "(b) 10 marks. Praxiteles",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-022.png",
+      "sha256": "a5091ccc5ad0df2e8a97595829b8d11a4edb398ecc97fc697e739393a5ad5164",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.7489271005372253,
+        "x1": 0.9601369307319338,
+        "y1": 0.765144330022454
+      },
+      "usages": [
+        "t8iiic-question"
+      ],
+      "expectedText": "(c)   To which period of Greek sculpture does it belong?                                                     (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-023.png",
+      "sha256": "b268a98daf30369ef5944d55b7842e02711e816b304f1e3d905522df55cadf94",
+      "width": 1081,
+      "height": 36,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.1309730195165471,
+        "x1": 0.9580026744585923,
+        "y1": 0.1519807462573384
+      },
+      "usages": [
+        "t8iiic-scheme"
+      ],
+      "expectedText": "(c) 10 marks. 4th Century.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-024.png",
+      "sha256": "a9fc965ae94b83c6423ec9dfb7f9a315536ee559c697d145c3103b79a1c26dbd",
+      "width": 1084,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.7772168954591003,
+        "x1": 0.9601925085961114,
+        "y1": 0.793434124944329
+      },
+      "usages": [
+        "t8iiid-question"
+      ],
+      "expectedText": "(d)   What features of this sculpture are typical of this period?                                                (20)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-025.png",
+      "sha256": "ecb51b554a9978949f1aeac850ac35921b35e197c536deae9d3d55b21727e7db",
+      "width": 1081,
+      "height": 86,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.16068819169224752,
+        "x1": 0.9580026744585923,
+        "y1": 0.21113502812841328
+      },
+      "usages": [
+        "t8iiid-scheme"
+      ],
+      "expectedText": "(d) 20 marks (10, 10)\nExaminers will look for a knowledge of the softer, more gentle style, the dreamlike quality of the\nfacial  expression, the very nature rendering of the drapery.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-026.png",
+      "sha256": "1d3101357d61bb3a19891eeb4b641f5fb7c2aa11e6e3725f4a40636005db226f",
+      "width": 1093,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.040321227749884024,
+        "y0": 0.8055066903809753,
+        "x1": 0.9579987210938709,
+        "y1": 0.821723919866204
+      },
+      "usages": [
+        "t8iva-shared-stem",
+        "t8ivb-shared-stem",
+        "t8ivc-shared-stem"
+      ],
+      "expectedText": "Look at Photograph D on Paper X.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-027.png",
+      "sha256": "081cfefdcd79e02906f5975642a1ab07af939cc23a8ab995a21d24e00fc98978",
+      "width": 1082,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.8337964853028503,
+        "x1": 0.9588953499580193,
+        "y1": 0.850013714788079
+      },
+      "usages": [
+        "t8iva-question"
+      ],
+      "expectedText": "(a)   What scene is shown in this sculpture?                                                                 (15)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-028.png",
+      "sha256": "6f05ca046d4261d9b177da4d0cbfd84010b812c57b6c4a192baec46cf2d9966a",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.23772904404573567,
+        "x1": 0.9580026744585923,
+        "y1": 0.25738636371874746
+      },
+      "usages": [
+        "t8iva-scheme"
+      ],
+      "expectedText": "(a) 15 marks Gaul killing himself and his wife.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-029.png",
+      "sha256": "d2fa1d4cddcbdd574a48f2f7f1e93cb686bb2feec31110159674111fb72cf4c1",
+      "width": 842,
+      "height": 1016,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 3,
+        "x0": 0.07560230203103255,
+        "y0": 0.04513064133016627,
+        "x1": 0.7829038388102482,
+        "y1": 0.6484560570071259
+      },
+      "usages": [
+        "t8iva-paperX-D",
+        "t8ivb-paperX-D",
+        "t8ivc-paperX-D"
+      ],
+      "expectedText": "Complete original Photograph D including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-030.png",
+      "sha256": "6980c537dde11872e5a598ba32dde0d7865de465770f866c0d7defcf91d90d44",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.8620862802247253,
+        "x1": 0.9600205453521524,
+        "y1": 0.878303509709954
+      },
+      "usages": [
+        "t8ivb-question"
+      ],
+      "expectedText": "(b)   In what ways is this sculpture typical of Hellenistic sculpture?                                           (25)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-031.png",
+      "sha256": "fa921620f9538f8321dd7a579684ebc69d5e5e47574d71cf17b5e0bb2c66b308",
+      "width": 1081,
+      "height": 111,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.26609387258921324,
+        "x1": 0.9580026744585923,
+        "y1": 0.331935467406956
+      },
+      "usages": [
+        "t8ivb-scheme"
+      ],
+      "expectedText": "(b) 25 marks (13, 12)\nImportant points include the highly drama and emotional treatment of a powerful theme, the\nextraordinary naturalistic skill shown the realism in movement in different directions, the\ntreatment of garment.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-032.png",
+      "sha256": "6c5e04632c76ddbcaa4db5dd37e77abdac456eb4ee20e751f84d8e0002dd011a",
+      "width": 1082,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.8903760751466003,
+        "x1": 0.9587997806417582,
+        "y1": 0.906593304631829
+      },
+      "usages": [
+        "t8ivc-question"
+      ],
+      "expectedText": "(c)   Does this sculpture appeal to you? Explain your answer.                                                (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-033.png",
+      "sha256": "6779a1334e666cc3927c9aa1241cf255490f720b7cdd755ef147f6253a19d5df",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.3405691554139239,
+        "x1": 0.9580026744585923,
+        "y1": 0.37562125159295745
+      },
+      "usages": [
+        "t8ivc-scheme"
+      ],
+      "expectedText": "(c) 10 marks\nAn informed explanation.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-034.png",
+      "sha256": "d53a1b6a207146f71468ec16a32252041e25f2a5192b360f6eb8341e702c381d",
+      "width": 1093,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.06394656763507181,
+        "x1": 0.9579987210938709,
+        "y1": 0.08034630456050049
+      },
+      "usages": [
+        "t9ia-shared-stem",
+        "t9ib-shared-stem",
+        "t9ic-shared-stem"
+      ],
+      "expectedText": "Plato divided the citizens of his ideal state into three classes.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-035.png",
+      "sha256": "40be6ca0e02e77407730c9d69c2468540cd27170c1bc0e7734121c8c1d61eebb",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.09420017958253693,
+        "x1": 0.9601075011248877,
+        "y1": 0.11041735470153374
+      },
+      "usages": [
+        "t9ia-question"
+      ],
+      "expectedText": "(a)  What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?           (25)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-036.png",
+      "sha256": "45d5ff288b26b25ad64412fee0575882f6d0191cdd7ff6b3cfe5c0aad54ad372",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.4408435522577766,
+        "x1": 0.9580026744585923,
+        "y1": 0.47582858799120686
+      },
+      "usages": [
+        "t9ia-scheme"
+      ],
+      "expectedText": "(a) 25 marks. Impression.\nAll elements of the myth should be covered.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-037.png",
+      "sha256": "fde0199d05efae13c73de2663237a956abc82fbc1738c6a1c12c1f5567189a65",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.12401697697945276,
+        "x1": 0.9600667918775105,
+        "y1": 0.14041671390488142
+      },
+      "usages": [
+        "t9ib-question"
+      ],
+      "expectedText": "(b)   Explain the role of each of the three classes.                                                            (15)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-038.png",
+      "sha256": "614932f5ea1114bb8cf26d5b9665a2e91fb5ed6db7e3519a68ddfb3648a97a0c",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.4845309676438062,
+        "x1": 0.9580026744585923,
+        "y1": 0.5041883054412628
+      },
+      "usages": [
+        "t9ib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. (5, 5, 5,)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-039.png",
+      "sha256": "5398591c6707888b4f4ede8700065baa35a95867e3b1777d6dc80154dbbc776b",
+      "width": 1084,
+      "height": 54,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.15408801805944738,
+        "x1": 0.9601816391245195,
+        "y1": 0.18552328005539268
+      },
+      "usages": [
+        "t9ic-question"
+      ],
+      "expectedText": "(c)   Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?\nGive a reason for your answer.                                                                         (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-040.png",
+      "sha256": "625671d086d7772c3cc1c9337f7a41b6c60e94a115dd2d9e18db6de762dd0925",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.5127531568070413,
+        "x1": 0.9580026744585923,
+        "y1": 0.5324104946044977
+      },
+      "usages": [
+        "t9ic-scheme"
+      ],
+      "expectedText": "(c) 10 marks. Any one reason explained in an informed way.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-041.png",
+      "sha256": "979d76951a5d4b4f50f22975faae202b6b39aa8ae68b1661360d501bb3df54e5",
+      "width": 1095,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.21163480128924808,
+        "x1": 0.9600041386025797,
+        "y1": 0.2278519582861676
+      },
+      "usages": [
+        "t9iia-question"
+      ],
+      "expectedText": "(a)   What rules does Socrates lay down for his Guardians about food, housing and private property?           (40)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-042.png",
+      "sha256": "72144385d7e208ba1bc6daca5b17ed5d7c29b89905d279495bef13ec1c3dc2cb",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.5411179128527398,
+        "x1": 0.9580026744585923,
+        "y1": 0.5761029485861701
+      },
+      "usages": [
+        "t9iia-scheme"
+      ],
+      "expectedText": "(a) 40 marks.\nImpression but examiners will look for adequate treatment of all three elements.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-043.png",
+      "sha256": "de25165f9fb6e0a4a6e4952cd0b3afd3081025e7b928c1af67f866611e9f72fc",
+      "width": 316,
+      "height": 27,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.5804648216729881,
+        "y0": 0.21139727159803667,
+        "x1": 0.8450722737827114,
+        "y1": 0.22630801529329347
+      },
+      "usages": [
+        "t9iib-necessary-context-1"
+      ],
+      "expectedText": "food, housing and private property?",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-044.png",
+      "sha256": "a51d7567697d928f93fdcd84f4c9b66b35afc1fe68308eea9cc7f94122b458e7",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.24170585143028134,
+        "x1": 0.960092940134642,
+        "y1": 0.25792300842720084
+      },
+      "usages": [
+        "t9iib-question"
+      ],
+      "expectedText": "(b)  Why does Socrates insist on these rules?                                                                (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-045.png",
+      "sha256": "4966de9cc95fd1b3c6b52717be0181ab924496673bcedc59ffabc7692decd303",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.5847340629219824,
+        "x1": 0.9580026744585923,
+        "y1": 0.604391400719439
+      },
+      "usages": [
+        "t9iib-scheme"
+      ],
+      "expectedText": "(b) 10 marks. One reason.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-046.png",
+      "sha256": "bc2e66f880cdda436a5fad66a9f7853b564e59181c01d1f7886d20976548c7fd",
+      "width": 1095,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.2840338772662745,
+        "x1": 0.9600446427655873,
+        "y1": 0.30025103426319405
+      },
+      "usages": [
+        "t9iiia-question"
+      ],
+      "expectedText": "(a)   Write an account of Plato’s Simile of the Cave.                                                         (35)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-047.png",
+      "sha256": "3229fe29e859001121f24f701bd6637812946919ed11355a49e3a5459a38962e",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.6129561795874383,
+        "x1": 0.9580026744585923,
+        "y1": 0.6326134448871159
+      },
+      "usages": [
+        "t9iiia-scheme"
+      ],
+      "expectedText": "(a) 35 marks. A clear account including all important elements of the myth.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-048.png",
+      "sha256": "1ebc4d100cfc01b4b5daf721935e526b6b7aaea4bfdfeef92546b6caf11f30ed",
+      "width": 238,
+      "height": 27,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.28883677068409175,
+        "y0": 0.2837963475750631,
+        "x1": 0.4879575278473811,
+        "y1": 0.2987070912703199
+      },
+      "usages": [
+        "t9iiib-necessary-context-1"
+      ],
+      "expectedText": "Plato’s Simile of the Cave.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-049.png",
+      "sha256": "045b505a7a6dbae5c74dc5bb730157992b684c52a7d13f3ce2cc71817391e06c",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.31403323646962217,
+        "x1": 0.9594211862818245,
+        "y1": 0.3302503934665417
+      },
+      "usages": [
+        "t9iiib-question"
+      ],
+      "expectedText": "(b)   In your opinion, what is the meaning of this simile?                                                     (15)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-050.png",
+      "sha256": "947b3c58363e9a20b04ed5c08f4a9a69b2179ad9c4b2577635a0999b3817d359",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.6412496703163498,
+        "x1": 0.9580026744585923,
+        "y1": 0.6609069356160274
+      },
+      "usages": [
+        "t9iiib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. A clear understanding should be shown.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-051.png",
+      "sha256": "99653b9a6d78bf02e5b03ed733670cb7a12acf1272fe30f55fa1793becdda839",
+      "width": 1095,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.356179135429038,
+        "x1": 0.9601333417554648,
+        "y1": 0.3725788542323894
+      },
+      "usages": [
+        "t9iva-question"
+      ],
+      "expectedText": "(a)  How does Socrates explain the origin of society?                                                        (25)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-052.png",
+      "sha256": "5c17df37bd5eb35816fc40de2a38c9cd2eabf6387f3e3f9d0e7f261a74d2080f",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.6694718957284743,
+        "x1": 0.9580026744585923,
+        "y1": 0.6891291610281519
+      },
+      "usages": [
+        "t9iva-scheme"
+      ],
+      "expectedText": "(a) 25 marks. A clear explanation is required.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-053.png",
+      "sha256": "fffe7d2d59e5009e8d6f51126d4b3b8b3af8a6eb0c765d6b9718c072351fc426",
+      "width": 188,
+      "height": 26,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.3432756731791892,
+        "y0": 0.35612416754425846,
+        "x1": 0.5005900072230715,
+        "y1": 0.37103491123951526
+      },
+      "usages": [
+        "t9ivb-necessary-context-1"
+      ],
+      "expectedText": "the origin of society?",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-054.png",
+      "sha256": "d4dbd19489b058378f9f3b945fd420f0ff511268c9eef266f86d390909ed45d6",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.38643278362065764,
+        "x1": 0.9600189046771952,
+        "y1": 0.4026499406175772
+      },
+      "usages": [
+        "t9ivb-question"
+      ],
+      "expectedText": "(b)  How does Socrates go on to show how this primitive society develops into a civilized society?            (25)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-055.png",
+      "sha256": "0576e9ac315ff470f5a98e8dbcde5ba60d9f0a7915ed6e8fa96c8f6d78186b19",
+      "width": 1081,
+      "height": 138,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.697765531452944,
+        "x1": 0.9580026744585923,
+        "y1": 0.7791358786723569
+      },
+      "usages": [
+        "t9ivb-scheme"
+      ],
+      "expectedText": "(b) 25 marks. (13, 12)\nSocrates reluctantly accepts that citizens will not be satisfied with the primitive society he has\noutlined. Glaucon says that they ought to have more civilised comforts. Socrates then includes\nprofessions like barbers, doctors, performers and other occupations. In this way, the population\nincreases and their need for luxuries have to be met.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-056.png",
+      "sha256": "0b7b1e52b4069d44ab30c1970ff3b4feb759c1180779904d83314ee3eba928e2",
+      "width": 1095,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.4645324852007868,
+        "x1": 0.9599101074190911,
+        "y1": 0.48074964219770633
+      },
+      "usages": [
+        "t10ia-question"
+      ],
+      "expectedText": "(a)    Identify the aqueduct shown in Photograph E on Paper X.                                             (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-057.png",
+      "sha256": "451581a45e457d30eadb5b6adc359f7caafc609022067e96b9733fb3c16e6cda",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.11956642739499676,
+        "x1": 0.9580026744585923,
+        "y1": 0.13922374706800858
+      },
+      "usages": [
+        "t10ia-scheme"
+      ],
+      "expectedText": "(a) 10 marks. Pont du Gard.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-058.png",
+      "sha256": "9061fbbb8101e3cbc02e06d6adb2cb58ef3855b0a329fa3f8afb4741c467c8ce",
+      "width": 968,
+      "height": 358,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 3,
+        "x0": 0.06048184162482604,
+        "y0": 0.6793349168646081,
+        "x1": 0.8736266012474873,
+        "y1": 0.8919239904988123
+      },
+      "usages": [
+        "t10ia-paperX-E",
+        "t10ib-paperX-E",
+        "t10ic-paperX-E"
+      ],
+      "expectedText": "Complete original Photograph E including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-059.png",
+      "sha256": "4fcb3c9dd458e01ed81242c0c61fdbaf3b514f915fb9bb0475f9b282d44326b8",
+      "width": 452,
+      "height": 26,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.20107170939052615,
+        "y0": 0.46429495550957545,
+        "x1": 0.5797329883540789,
+        "y1": 0.47920569920483225
+      },
+      "usages": [
+        "t10ib-necessary-context-1",
+        "t10ic-necessary-context-1"
+      ],
+      "expectedText": "the aqueduct shown in Photograph E on Paper X.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-060.png",
+      "sha256": "0b6459470e16a01f639af2f72914f8ee2dc380dfac48429e658fd3cbd9f60980",
+      "width": 1083,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.49453188064828907,
+        "x1": 0.9593254118811938,
+        "y1": 0.5107490376452086
+      },
+      "usages": [
+        "t10ib-question"
+      ],
+      "expectedText": "(b)   Give a full description of this aqueduct.                                                                (30)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-061.png",
+      "sha256": "0e6552f8be04afbbaf99f4689987073038df699ac2f7b13aa7b25484010b2b4e",
+      "width": 1081,
+      "height": 112,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.14785991812390828,
+        "x1": 0.9580026744585923,
+        "y1": 0.2137015220038734
+      },
+      "usages": [
+        "t10ib-scheme"
+      ],
+      "expectedText": "(b) 30 marks. Impression.\nExaminers will look for a comprehensive description; it is on three levels of arches; bottom level\nsupports a roadway; the conduit, at the top, is 2 metres high by 1 metre wide. Made of local\nlimestone; blocks purposely protruding from façade to facilitate maintenance workers;",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-062.png",
+      "sha256": "7b4f76e6e37cf6ebfc99795a4efdb8c4fa0e5b1aa0a8675822ae5bb2e8092b00",
+      "width": 1083,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5246030032776314,
+        "x1": 0.9596761061533104,
+        "y1": 0.5408201602745509
+      },
+      "usages": [
+        "t10ic-question"
+      ],
+      "expectedText": "(c)  Why does Wheeler describe it as an example of “functional good taste”?                                (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-063.png",
+      "sha256": "123191b4189fbd49af2b2c89816ccf349558a9d3d2344b4dca3f24e2266554b2",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.22233508313972802,
+        "x1": 0.9580026744585923,
+        "y1": 0.24199240281273984
+      },
+      "usages": [
+        "t10ic-scheme"
+      ],
+      "expectedText": "(c) 10 marks. Points made can be of a practical nature or of an aesthetic nature.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-064.png",
+      "sha256": "5869cbcf05422e3d478541a50ce336edc3bc7ac56ce5d8a41f8ac52919eddf29",
+      "width": 1095,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040319381990557096,
+        "y0": 0.569709687221645,
+        "x1": 0.9587204129907002,
+        "y1": 0.5859268442185644
+      },
+      "usages": [
+        "t10iia-question"
+      ],
+      "expectedText": "(a)    Identify the monument shown in Photograph F on Paper X.                                           (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-065.png",
+      "sha256": "da34d846dabcd57aa92ce32f7e706e598aa2cfa505dfe61e1a14703ea5a04029",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.2506287188641976,
+        "x1": 0.9580026744585923,
+        "y1": 0.2702860385372094
+      },
+      "usages": [
+        "t10iia-scheme"
+      ],
+      "expectedText": "(a) 10 marks. Trajan’s Column.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-066.png",
+      "sha256": "631cfb6bfdeebf584c7c58b0bcf0e357771d232d77b6c8e5746f304a8604b9d2",
+      "width": 764,
+      "height": 610,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 4,
+        "x0": 0.04368133006237436,
+        "y0": 0.032066508313539195,
+        "x1": 0.6854608717480284,
+        "y1": 0.39429928741092635
+      },
+      "usages": [
+        "t10iia-paperX-F",
+        "t10iib-paperX-F",
+        "t10iic-paperX-F"
+      ],
+      "expectedText": "Complete original Photograph F including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-067.png",
+      "sha256": "ff2b85d1c14faf37d540b62fd23443848a219b5e48ff84f8719e06fab7a431c8",
+      "width": 465,
+      "height": 27,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.20105139322015683,
+        "y0": 0.5694721575304335,
+        "x1": 0.5911054806336778,
+        "y1": 0.5843829012256903
+      },
+      "usages": [
+        "t10iib-necessary-context-1",
+        "t10iic-necessary-context-1"
+      ],
+      "expectedText": "the monument shown in Photograph F on Paper X.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-068.png",
+      "sha256": "a64f93a0daae87468ecc4312da33c4ae54f5d1ab4ff95595765f01b44f8869da",
+      "width": 1085,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5997090826691471,
+        "x1": 0.9615960034798716,
+        "y1": 0.6159262759102212
+      },
+      "usages": [
+        "t10iib-question"
+      ],
+      "expectedText": "(b)   What campaign is commemorated by this monument?                                                   (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-069.png",
+      "sha256": "551d6cb9d4090b9a75b714b5c6d787e27fb001d2d21b5dc8b0bbc176a865f911",
+      "width": 1081,
+      "height": 34,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.27885087177854306,
+        "x1": 0.9580026744585923,
+        "y1": 0.2985081914515549
+      },
+      "usages": [
+        "t10iib-scheme"
+      ],
+      "expectedText": "(b) 10 marks. The Dacian campaign.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-070.png",
+      "sha256": "a595e4dfa9eee924f32aae5b22c7ff64b5136fe457a749e4fe5f309b723222d7",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6297801690543349,
+        "x1": 0.9613136023028513,
+        "y1": 0.6459973985395635
+      },
+      "usages": [
+        "t10iic-question"
+      ],
+      "expectedText": "(c)   Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”     (30)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-071.png",
+      "sha256": "ab9de6481ad851b7faefadb526ebe57a08436db989a09ad5bff185b108f6ccae",
+      "width": 1081,
+      "height": 216,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.3097879033975794,
+        "x1": 0.9580026744585923,
+        "y1": 0.43734267075728134
+      },
+      "usages": [
+        "t10iic-scheme"
+      ],
+      "expectedText": "(c) 30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.\nFeatures of the structure are accepted as relevant here as well the relief sculpture. A Doric\ncolumn, of Parian marble; it has a base which is the funerary chamber containing the ashes of\nTrajan and his wife. Wheeler points out the importance of the figure of Trajan who is present in\nall the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into\nanother in a continuous flow. There is “a long succession of mounting episodes”; “action flows\nunhesitatingly from episode to episode”. What at first glance looks like a confused jumble of\nfigures turns into a compelling narrative.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-072.png",
+      "sha256": "ecd2c097ca3a06bce47f2fb476292793ad7dbf30c6b7d2a47e80bb8267f162dc",
+      "width": 1093,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.040321227749884024,
+        "y0": 0.6748151258165083,
+        "x1": 0.9579987210938709,
+        "y1": 0.6910323553017369
+      },
+      "usages": [
+        "t10iiia-shared-stem",
+        "t10iiib-shared-stem",
+        "t10iiic-shared-stem"
+      ],
+      "expectedText": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-073.png",
+      "sha256": "b16cd70103fb4d81fe9a256c5639da00adcbec32c0f10ba7f61e20e60864979a",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7048862484458507,
+        "x1": 0.9614502910352289,
+        "y1": 0.7211034779310793
+      },
+      "usages": [
+        "t10iiia-question"
+      ],
+      "expectedText": "(a)  Name the two main figures in this painting.                                                             (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-074.png",
+      "sha256": "2eadfac1b67bfc771a47d4d7de845aafa368e28a2da881ce688a2c6692e53d77",
+      "width": 1081,
+      "height": 60,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.458803137065896,
+        "x1": 0.9580026744585923,
+        "y1": 0.4938552332449295
+      },
+      "usages": [
+        "t10iiia-scheme"
+      ],
+      "expectedText": "(a) 10 marks (5, 5)\nAchilles and Diomedes (or Odysseus)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-075.png",
+      "sha256": "e4c855417aaade9622dd66dee08fbde34de5fedd01f8fd0c13d381bd7e9c3b99",
+      "width": 822,
+      "height": 898,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 4,
+        "x0": 0.09240281359348422,
+        "y0": 0.4085510688836104,
+        "x1": 0.7829038388102482,
+        "y1": 0.9418052256532067
+      },
+      "usages": [
+        "t10iiia-paperX-G",
+        "t10iiib-paperX-G",
+        "t10iiic-paperX-G"
+      ],
+      "expectedText": "Complete original Photograph G including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-076.png",
+      "sha256": "3d7bbd6040684177e122cb2434eac38a840c6a25a32b0e42cc76f2de9e91e32d",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.734957371075193,
+        "x1": 0.9616329186664102,
+        "y1": 0.7511746005604216
+      },
+      "usages": [
+        "t10iiib-question"
+      ],
+      "expectedText": "(b)   Describe what is happening in this painting.                                                            (20)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48619366014/corrected-t10iiib-scheme.png",
+      "sha256": "26917448effdf7673bd6f339f0af836d10773a364a378f40115cfd699982dd4e",
+      "width": 1081,
+      "height": 109,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.5025618177687127,
+        "x1": 0.9580026744585923,
+        "y1": 0.5666217252934457
+      },
+      "usages": [
+        "t10iiib-scheme"
+      ],
+      "expectedText": "(b) 20 marks. (10, 10)\nA simple narrative covering the story of how Achilles was disguised as a girl so that he would not\nhave to go to the war of Troy and how Odysseus and Diomedes saw through the trick and revealed\nhim.",
+      "actuallyViewed": true,
+      "supersedes": "run-48618477403/crop-077.png",
+      "observation": "Full own heading/narrative/him. preserved; following(c) fragments removed. Corrected crop actually re-viewed.",
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-078.png",
+      "sha256": "6fb86275200e650c8bb54a4abe95fbbb08a5d5ef5e1f961aa3c5fe433512cc19",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7649568027668497,
+        "x1": 0.9615224807333489,
+        "y1": 0.7811740322520784
+      },
+      "usages": [
+        "t10iiic-question"
+      ],
+      "expectedText": "(c)  How has the artist captured the drama and the tension of the scene?                                      (20)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-079.png",
+      "sha256": "366a34664482f8074fbe891b42e91e6823f34466e81080ed24d79450d74859a8",
+      "width": 1081,
+      "height": 111,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.5642088179628617,
+        "x1": 0.9580026744585923,
+        "y1": 0.6300503584072702
+      },
+      "usages": [
+        "t10iiic-scheme"
+      ],
+      "expectedText": "(c) 20 marks. (10, 10)\nCandidates should be able to point out the contrasting colours (white for the girls, dark brown for\nthe Greek warriors); the vivid expressions on the faces; the very strong lines formed by the arms\nand the spears; the items strewn on the ground.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-080.png",
+      "sha256": "af532ee139de7cdde5528c8b8bd63dd7f2d0e8c1fbdefc212d97b40943a4613f",
+      "width": 1093,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.04032127902097644,
+        "y0": 0.8100634504667087,
+        "x1": 0.9579987210938709,
+        "y1": 0.8262806799519373
+      },
+      "usages": [
+        "t10iva-shared-stem",
+        "t10ivb-shared-stem",
+        "t10ivc-shared-stem"
+      ],
+      "expectedText": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-081.png",
+      "sha256": "b1a5b7508673195f5ee8751a1697f1a55a61abde9a9a892c578003719ff125cb",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8400628096700564,
+        "x1": 0.9613912267367672,
+        "y1": 0.856280039155285
+      },
+      "usages": [
+        "t10iva-question"
+      ],
+      "expectedText": "(a)   Give a description of the overall design of this theatre.                                                  (20)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-082.png",
+      "sha256": "4691dceaec3e26a512757721718e8bff3fb32392472e0b90cc406ff1502eed41",
+      "width": 1081,
+      "height": 112,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.6386841914097962,
+        "x1": 0.9580026744585923,
+        "y1": 0.7045927198020289
+      },
+      "usages": [
+        "t10iva-scheme"
+      ],
+      "expectedText": "(a) 20 marks (7, 7, 6)\nKey features include the back scene (scaenae frons) with its elaborate architectural elements\n(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene\njoined to the side walls. The cavea where the spectators sat is just visible in the photo.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-083.png",
+      "sha256": "de6768887e522fb28eb76af6d89fedcfcf6fa59518c86748b073d621719b04cd",
+      "width": 840,
+      "height": 562,
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "kind": "paperX",
+      "region": {
+        "p": 5,
+        "x0": 0.09072276243723905,
+        "y0": 0.0498812351543943,
+        "x1": 0.7963442480602095,
+        "y1": 0.3836104513064133
+      },
+      "usages": [
+        "t10iva-paperX-H",
+        "t10ivb-paperX-H",
+        "t10ivc-paperX-H"
+      ],
+      "expectedText": "Complete original Photograph H including its printed label",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-084.png",
+      "sha256": "5e9e904da2378aa0514e5a134d104161b25720ff5c0bae7066bc1258383d7616",
+      "width": 1085,
+      "height": 28,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8701340047877079,
+        "x1": 0.961444856299433,
+        "y1": 0.8863512342729365
+      },
+      "usages": [
+        "t10ivb-question"
+      ],
+      "expectedText": "(b)   Describe the scaenae frons (the back scene) of this theatre.                                              (20)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-085.png",
+      "sha256": "30734a6a443f8c9a7168ab3c94eb7d788aa1231067a066558b591c2453760712",
+      "width": 1081,
+      "height": 85,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.7133018054991885,
+        "x1": 0.9580026744585923,
+        "y1": 0.7636815996141958
+      },
+      "usages": [
+        "t10ivb-scheme"
+      ],
+      "expectedText": "(b) 20 marks (10, 10).\nIf there is any overlap with (a) here, candidates will be given credit for mention of the niches for\nstatues, the pillars, the alcoves and the tall, imposing nature of the back scene.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-086.png",
+      "sha256": "62d6d667559bb4b5c372cd1d00fb6e75fc114abd2e98b9a94a7a270112593bd8",
+      "width": 1085,
+      "height": 29,
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "kind": "paper",
+      "region": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.9001333639910555,
+        "x1": 0.9613046811327712,
+        "y1": 0.9163505934762841
+      },
+      "usages": [
+        "t10ivc-question"
+      ],
+      "expectedText": "(c)  How were the spectators protected from the sun and rain in a theatre like this?                            (10)",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-087.png",
+      "sha256": "2d3a2d6eb00dc4c52cc1e2b90f860b919d1dca0708f4d329c99f45cb837f4631",
+      "width": 1081,
+      "height": 86,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.7749478994710997,
+        "x1": 0.9580026744585923,
+        "y1": 0.8253946815339313
+      },
+      "usages": [
+        "t10ivc-scheme"
+      ],
+      "expectedText": "(c) 10 marks. One point\nCandidates should know that a canvas awning could be drawn across the theatre. Corbels may also\nbe mentioned for marks.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    },
+    {
+      "file": "run-48618477403/crop-088.png",
+      "sha256": "db5e036256b592f5e49a08e8c658dce0b4f566432215997c45c300a70c733304",
+      "width": 1081,
+      "height": 975,
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.09226956363441806,
+        "x1": 0.9580026744585923,
+        "y1": 0.6708020849781267
+      },
+      "usages": [
+        "general-marking-guidance"
+      ],
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of\nhistory, historiography, philosophy, literature of different genres (including epic and lyric poetry) and\ndrama, art and architecture. The questions on the examination paper reflect this variety of\napproaches and skills; the marking scheme is therefore adapted to this differentiation between the\nindividual topics and questions.\nIn discursive questions examiners look for points in candidates’ answers which are somewhat\ndeveloped. The level of development is less demanding at Ordinary Level than at Higher Level. In\ngeneral, at Ordinary Level, examiners look for knowledge of the course and an ability to display that\nknowledge.\nFor high or full marks examiners expect that candidates will\n  respond to the command words in the question e.g. comment on, describe, analyse, discuss,\nevaluate, give an opinion, etc.\n  address the question\n   establish a link between the question asked and the prescribed material\n  attempt to express either argument or information\n   fulfil all of the above at some length.\nAs stated above, the variety inherent in the syllabus requires variety in the type of question asked and\nin within the marking scheme. This is particularly apparent in the Art and Architecture questions\n(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these\ntopics correct technical terms are expected for full or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking scheme below.\nIn addition, as a general principal, the following may be observed:\nWhere a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\nExaminers will make use of the full range of marks available for each question or sub-question.",
+      "actuallyViewed": true,
+      "sourceCropAccepted": true
+    }
+  ],
+  "figuresAccepted": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "observations": [
+    "All own question labels, source tariffs and full guidance are legible with no neighbouring task content in final crops.",
+    "A includes all three vector callouts/arrows;B/C retain bases and complete statues;D/G retain both source bitmap halves;E preserves original central seam;F/H full photographs preserved.",
+    "Seven neutral-context references retain necessary referents without sibling commands or marks.",
+    "General guidance including cumulativecredit and original seven paragraph gaps retained."
+  ],
+  "limits": "Owner source-crop acceptance only. Independent review, concrete card/control behavior, currentUI and release remain unaccepted."
+}

@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-10T18:47:13.685384+00:00",
+  "status": "OWNER_SOURCE_REVIEW_COMPLETE_PENDING_INDEPENDENT_ACCEPTANCE",
+  "scope": "Ordinary2012Topics8–10;34taskcontracts,600optionalmarks,all8PaperXfigures.",
+  "sourceBranch": "codex/classical-2012-source-review-20261210",
+  "neverMerge": true,
+  "bindings": {
+    "ordinary-art-philosophy-source-contracts.json": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+    "ordinary-art-philosophy-original-freeze-review.json": "b2e7a0c2ada1bd1035d504a0ffe6c02158af639bd32190303d2aa6569262778c",
+    "ordinary-art-philosophy-source-regions-corrected.json": "3b53ee44851e17c93a01723db1ef38876a13d2a287b2e97cb5e7551584ab0252",
+    "ordinary-art-philosophy-actual-crop-review.json": "d59f5e15d8c84a1f3c48566201accc3afc18e8bca8773ffa90e46cf9e8822385",
+    "ordinary-art-philosophy-filings-and25-source-categories.json": "69cc920125eee294ef0b96adddc152989692bd966295296bc348e8e5bb37574f",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "contracts": 34,
+  "assessmentKinds": {
+    "published-whole-total": 19,
+    "published-allocation-response": 9,
+    "published-named-components": 3,
+    "published-exclusive-alternatives": 1,
+    "published-named-components-limited-guidance": 1,
+    "published-allocation-with-single-conditional-cap": 1
+  },
+  "discoveryFilings": {
+    "classical-studies-ordinary-temples": 3,
+    "classical-studies-ordinary-art-and-material-culture": 16,
+    "classical-studies-ordinary-mythology": 3,
+    "classical-studies-ordinary-philosophy": 9,
+    "classical-studies-ordinary-roman-spectacle": 3
+  },
+  "paragraphs": {
+    "ownSignals": 0,
+    "generalSignals": 7,
+    "allPreserved": true
+  },
+  "sourceImagesActuallyViewed": 89,
+  "sourceRegionReferences": 123,
+  "initialSourceSheetsActuallyViewed": 7,
+  "boundaryCorrectionsActuallyReViewed": 1,
+  "all25CategoriesReviewed": true,
+  "criticalSemantics": [
+    "T8iib exclusiveEarlyArchaic10 OR Archaic7, not17.",
+    "T10iic30 via10/10/10 capped20ifcontinuous styleomitted;ONErequiredcondition.",
+    "T10iiiaAchilles5AND(DiomedesOROdysseus)5.",
+    "T10ivb credits relevant overlap with(a).",
+    "T9ib published three5s but no substantive model answer.",
+    "Ordinary cumulative-credit rule preserved throughout; no exact-slot-only assumption."
+  ],
+  "headingGaps": [],
+  "independentAcceptance": false,
+  "productImported": false,
+  "runtimeAccepted": false,
+  "releaseAccepted": false,
+  "remaining": "Independent originals/crops/filings, faithful card proposals and shared-controls assessment, current approved UI, latest-head checks/release."
+}
