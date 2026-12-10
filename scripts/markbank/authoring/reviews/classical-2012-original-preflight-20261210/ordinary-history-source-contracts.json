@@ -1,0 +1,2898 @@
+{
+  "at": "2026-12-10T17:50:34.592829+00:00",
+  "status": "31_ORIGINAL_ONLY_BOUNDARIES_FROZEN_PARAGRAPHS_CROPS_FILINGS_AND_CONTROLS_OPEN",
+  "scope": "2012 Ordinary Topics1–4 only; 31 proposed units, not an independent completeness claim.",
+  "originalVisualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "paperTextSha256": "965b522175860dfd9d40b0563218919127b15aa2d6a411728a6c5b407a57c049",
+  "schemeTextSha256": "9053ca5d15ea1b277181dd5579bc1363113da5c27ce2ffd9581703ccae962ed9",
+  "priorExposure": "Original72-page sweep, reviewed T4ii conflict resolution and Higher2012 sources only. Existing2012 authored inventory showed zero cards; no existing2012 Ordinary filings inspected.",
+  "contracts": [
+    {
+      "sourceKey": "t1ia",
+      "topic": 1,
+      "paperAddress": "Topic 1 (i)(a)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What advice did Pericles give the Athenians about the conduct of the war against Sparta?",
+        "textSha256": "ba3e9a41d82ecb5f972b94c20b5aff35ae1567ae3686f8cedeb165e54a056499",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What advice did Pericles give the Athenians about the conduct of the war against Sparta?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a)   What advice did Pericles give the Athenians about the conduct of the war against Sparta?                 (30)",
+        "textSha256": "d8a4bf93653728cccb5be4c9165afce07cd9fda831e920e816087d6a3ea55a73",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a)   What advice did Pericles give the Athenians about the conduct of the war against Sparta?                 (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)  30 marks. (10, 10, 10)\n\nOriginally, after the Spartan ultimatum, he urged the Athenians not to give in to any demands\nfrom Sparta (para. 140 – 145). He recommends going to war without fear. He points out the\nmany advantages Athens has (money, allies, ships etc.) and the many obstacles Sparta would\nhave to overcome.\nThe key he says is control of the sea, “…we must try to think of ourselves as islanders”\nAbandon land, safeguard the sea and the city. In other words, avoid land battles. Also, he advises\nthem “not to add to the empire” and “not to go out of your way to involve yourselves in new perils.",
+        "textSha256": "87a353a569116282641a8322ad51d8cbb0e6e2d915dc2365be2ce5bfa6fe8efd",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)  30 marks. (10, 10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "Originally, after the Spartan ultimatum, he urged the Athenians not to give in to any demands",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "from Sparta (para. 140 – 145). He recommends going to war without fear. He points out the",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "many advantages Athens has (money, allies, ships etc.) and the many obstacles Sparta would",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "have to overcome.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "The key he says is control of the sea, “…we must try to think of ourselves as islanders”",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "Abandon land, safeguard the sea and the city. In other words, avoid land battles. Also, he advises",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "them “not to add to the empire” and “not to go out of your way to involve yourselves in new perils.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1ib",
+      "topic": 1,
+      "paperAddress": "Topic 1 (i)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In your opinion, was Pericles a good leader of Athens? Give reasons for your answer.",
+        "textSha256": "e3acfb1941878f2fff71162ebb85c0a63f26eb620c1c213805ab76933c7b409a",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In your opinion, was Pericles a good leader of Athens? Give reasons for your answer.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b)   In your opinion, was Pericles a good leader of Athens? Give reasons for your answer.                    (20)",
+        "textSha256": "d4f4bfd11b0b101f1ff6aec556a80cb4895b178fcc682135714a2408eee4f81a",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b)   In your opinion, was Pericles a good leader of Athens? Give reasons for your answer.                    (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)  20 marks. (10, 10)\nAny two points either in favour or against Pericles as leader (or a mixture). His wisdom and\ndecisiveness with regard to the conduct of the war; his understanding of the trials and\nsufferings of the people (Funeral Oration); his steadiness and consistency. The respect he enjoyed\namong most of the citizens is another factor.\nThucydides claims that his worth became clear after his death as “his successors did the exact\nopposite of what he advised with disastrous results.",
+        "textSha256": "c2a0ec94273da5f3a56a9eaba318ccc7cdb243adf37dc6e327bb58d86282350a",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)  20 marks. (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "Any two points either in favour or against Pericles as leader (or a mixture). His wisdom and",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "decisiveness with regard to the conduct of the war; his understanding of the trials and",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "sufferings of the people (Funeral Oration); his steadiness and consistency. The respect he enjoyed",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "among most of the citizens is another factor.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "Thucydides claims that his worth became clear after his death as “his successors did the exact",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "opposite of what he advised with disastrous results.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two supported points may favour or oppose Pericles, or mix the two positions."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iia",
+      "topic": 1,
+      "paperAddress": "Topic 1 (ii)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What were the Hermae?",
+        "textSha256": "12d34d44a67af37b1caa1535491f9dce9e1b1ef5d6f28a05b7fa2e8930604fe3",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What were the Hermae?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a)   What were the Hermae?                                                                               (10)",
+        "textSha256": "f53f9985afc42f22521710a3dccd35b50a179115ffb8e6f1a4ee0efd1378eb86",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a)   What were the Hermae?                                                                               (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the\nHermae had been mutilated.",
+        "textSha256": "8bc949f1f3cae9609c89031d2c3100f6d7e125ce38a6b89fae81295949d398a4",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Hermae had been mutilated.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)  10 marks\n\nThe Hermae were stone statues of the god Hermes which stood at the entrance of temples and\nprivate houses to ward off evil. Any one point will suffice.",
+        "textSha256": "0c5ca8ef2e643fd6a0f8b88f3f821039a73338433247e937599dcb2edb972cd7",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)  10 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "The Hermae were stone statues of the god Hermes which stood at the entrance of temples and",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "private houses to ward off evil. Any one point will suffice.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Any one point defining the Hermae suffices; no extra prices for statue, location and purpose."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iib",
+      "topic": 1,
+      "paperAddress": "Topic 1 (ii)(b)",
+      "totalMarks": 40,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition.",
+        "textSha256": "b513e2839fbe4a0c087bf30a9e7b7ccf0f2b2a27612e61e7f5dbfbace0039785",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b)   Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition.          (40)",
+        "textSha256": "8fd38c20a13bebd6934f27a60e8a1cc3c201f57f6fa2a688dd3fa03ebb012b8c",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b)   Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition.          (40)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the\nHermae had been mutilated.",
+        "textSha256": "8bc949f1f3cae9609c89031d2c3100f6d7e125ce38a6b89fae81295949d398a4",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Hermae had been mutilated.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)  40 marks. (14, 13, 13)\nThe key points are:\nAn investigation was launched into the mutilation and charges were brought against Alcibiades who\nwas known to be wild and sacrilegious.\nAlcibiades denied all charges and offered to stand trial immediately before the departure of the\nexpedition. However, the assembly decided to postpone the trial and Alcibiades left for Sicily.\nThe enquiry then went ahead in an atmosphere of hysteria stirred up by Alcibiades’ enemies.  It was\ndecided to send a ship to bring Alcibiades back to Athens to stand trial.\nAlcibiades agreed to follow this ship in his own ship and return to Athens. However, he knew of the\nlikely outcome of a trial and decided to escape. He went first to Italy and from there to Sparta.",
+        "textSha256": "0fa4063ac241966774e8f1d9fdb9a9cca329357d6ca2c0520eee793826bd0f37",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)  40 marks. (14, 13, 13)",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "The key points are:",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "An investigation was launched into the mutilation and charges were brought against Alcibiades who",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "was known to be wild and sacrilegious.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "Alcibiades denied all charges and offered to stand trial immediately before the departure of the",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "expedition. However, the assembly decided to postpone the trial and Alcibiades left for Sicily.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "The enquiry then went ahead in an atmosphere of hysteria stirred up by Alcibiades’ enemies.  It was",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "decided to send a ship to bring Alcibiades back to Athens to stand trial.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "Alcibiades agreed to follow this ship in his own ship and return to Athens. However, he knew of the",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "likely outcome of a trial and decided to escape. He went first to Italy and from there to Sparta.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        14,
+        13,
+        13
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Complete investigation, postponed trial, recall and escape guidance retained as one40-mark response."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iiia",
+      "topic": 1,
+      "paperAddress": "Topic 1 (iii)(a)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Outline the arguments made by the Athenians.",
+        "textSha256": "137004d91e2d300c351ef4a10621505dba75ca7aba74f9f14aed96d7b1fa4653",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Outline the arguments made by the Athenians.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a)   Outline the arguments made by the Athenians.                                                          (20)",
+        "textSha256": "f8aeff1b18b322a19f70f4c3516c97f23aacd52950c25af09dcacc06da3a03f5",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a)   Outline the arguments made by the Athenians.                                                          (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+        "textSha256": "0195ed5e03024ab8584ee0eb862b56455b4780bf4ce71a7682a3ae5ed2470a98",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)  20 marks. (10, 10)\nAny two of the arguments of the Athenians.\n\n Be realistic, face facts. Justice depends on power.\n  Your city and people will be destroyed if you insist on resistance.\n  If we leave you free, our allies will see it as a sign of weakness. We need to control\nislanders more than land dwellers.\n You have not even the remotest chance of defeating us.\n  The Spartans will be of no use to you.\nThey look out for themselves only.\n  The gods are just as much on our side as on yours.",
+        "textSha256": "957ddea4812c04f72ed494171bd166d25abb83ad2cef8e4ae343130b0eb8365f",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)  20 marks. (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "Any two of the arguments of the Athenians.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": " Be realistic, face facts. Justice depends on power.",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "  Your city and people will be destroyed if you insist on resistance.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "  If we leave you free, our allies will see it as a sign of weakness. We need to control",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "islanders more than land dwellers.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": " You have not even the remotest chance of defeating us.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "  The Spartans will be of no use to you.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "They look out for themselves only.",
+            "blankBefore": false
+          },
+          {
+            "page": 4,
+            "text": "  The gods are just as much on our side as on yours.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Any two Athenian arguments; the six illustrative bullets are an open guidance menu, not six mandatory marks or separate cards."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iiib",
+      "topic": 1,
+      "paperAddress": "Topic 1 (iii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "How did the Melians answer the Athenians?",
+        "textSha256": "865f332d2cbbb727e8410d8377925462dce8f14da135539cb28399827c3d750c",
+        "lines": [
+          {
+            "page": 2,
+            "text": "How did the Melians answer the Athenians?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b)  How did the Melians answer the Athenians?                                                            (20)",
+        "textSha256": "89eda304988c53b8da18a323aa3668b3aec125c67b87ca329e0bbdba3d5a08ed",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b)  How did the Melians answer the Athenians?                                                            (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+        "textSha256": "0195ed5e03024ab8584ee0eb862b56455b4780bf4ce71a7682a3ae5ed2470a98",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b) 20 marks (10, 10)\n\nAny two of the arguments of the Melians.\n\n  Melians appeal to justice and fair play.\n Our neutrality is in your interests.\n  Think of the effect on other neutral states.\n Our friends the Spartans will come to our aid.\n The gods will support our just cause.",
+        "textSha256": "512f6d24efa1fce7303f4f1f4c41345320dac348ca19d2f353ef1413b50c7782",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b) 20 marks (10, 10)",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "Any two of the arguments of the Melians.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "  Melians appeal to justice and fair play.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": " Our neutrality is in your interests.",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "  Think of the effect on other neutral states.",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": " Our friends the Spartans will come to our aid.",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": " The gods will support our just cause.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Any two Melian arguments; the five bullets are an open guidance menu, not five mandatory marks or separate cards."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iiic",
+      "topic": 1,
+      "paperAddress": "Topic 1 (iii)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What happened to the Melians in the end?",
+        "textSha256": "3016db671e055664c6dcf58122db8b5c41fc9dd021adbb3b9fd1ecec0064c507",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What happened to the Melians in the end?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(c)  What happened to the Melians in the end?                                                               (10)",
+        "textSha256": "0c9a8a2964552f6065d12b0051e1f6616c145e31582f894376ee8ec836a128c1",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(c)  What happened to the Melians in the end?                                                               (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+        "textSha256": "0195ed5e03024ab8584ee0eb862b56455b4780bf4ce71a7682a3ae5ed2470a98",
+        "lines": [
+          {
+            "page": 2,
+            "text": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c) 10 marks.\nThe city of Melos was besieged and captured. All the men of military age were\nexecuted, the women and children sold into slavery.",
+        "textSha256": "aa2923d8f0be9632848c3aa839542f60255f16fd3e534bb164275e0dc5a1a4f1",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "The city of Melos was besieged and captured. All the men of military age were",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "executed, the women and children sold into slavery.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10-mark outcome; no published component split."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t1iv",
+      "topic": 1,
+      "paperAddress": "Topic 1 (iv)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Write notes on any two of the following:\n\nDemosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.",
+        "textSha256": "121d0b3d4189660aad59b93d50ad43c67d77cd13d9fc56c8d17ec5b46136174e",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Write notes on any two of the following:",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Demosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Write notes on any two of the following:\n\nDemosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.    (25, 25)",
+        "textSha256": "318b64eadb35948cff3be56a6b932231c0d11a7f9c5163d1a7ddc0cf21e23722",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Write notes on any two of the following:",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Demosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.    (25, 25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Demosthenes 25 marks (13, 12)\n\nExaminers will look for two points from the following:\nDemosthenes’ role at Pylos and Sphacteria; his part in the Delium-Oropus campaign; his\nparticipation in the Sicilian Expedition.\n\nBrasidas 25 marks (13, 12)\n\nExaminers will look for the following two points:\nBrasidas’ part in the Spartan attempt to capture Pylos; Brasidas’ command at Amphipolis and his\nvictory and death there; his unusual personality (for a Spartan!).\n\nArchidamus 25 marks (13, 12)\n\nTwo points from the following:\nHis opposition to the war at that time and the strong arguments he put forward; his annual invasions\nof Attica; his role of Plataea.",
+        "textSha256": "1fe45c8dcace886c8e1aee8ba6dd95f0da9c1bfbb0a7cb7c01765fcc7205e8c5",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Demosthenes 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Examiners will look for two points from the following:",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Demosthenes’ role at Pylos and Sphacteria; his part in the Delium-Oropus campaign; his",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "participation in the Sicilian Expedition.",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "Brasidas 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Examiners will look for the following two points:",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Brasidas’ part in the Spartan attempt to capture Pylos; Brasidas’ command at Amphipolis and his",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "victory and death there; his unusual personality (for a Spartan!).",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "Archidamus 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Two points from the following:",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "His opposition to the war at that time and the strong arguments he put forward; his annual invasions",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "of Attica; his role of Plataea.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "finite-pool",
+      "requirements": [
+        "ONE50-mark card with the entire three-person pool. Choose two25-mark notes, each internally13/12. Never publish pair combinations or require all three."
+      ],
+      "finiteSelection": true,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "selection": {
+        "choose": 2,
+        "options": [
+          "Demosthenes, the Athenian general",
+          "Brasidas, the Spartan general",
+          "Archidamus, the Spartan king"
+        ],
+        "marksPerChosenOption": 25,
+        "allocationsWithinEachChosenOption": [
+          13,
+          12
+        ],
+        "cardCount": 1
+      }
+    },
+    {
+      "sourceKey": "t2ia",
+      "topic": 2,
+      "paperAddress": "Topic 2 (i)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What was the Gordian Knot?",
+        "textSha256": "aed6993c7434f6debdf21be9063957e9a8769c4e299167755454a1718a7c091c",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What was the Gordian Knot?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a)   What was the Gordian Knot?                                                                           (15)",
+        "textSha256": "9ed733a53912db984f6b86380ddd87aaad4b6ab13231c3ae1c2392d767bebfe8",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a)   What was the Gordian Knot?                                                                           (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a) 15 marks.\nCandidates need not go into the history of the knot.\nIt was a knot in the cord which fixed the yoke of the wagon.  It was so cunningly tied that no\none could see where it began or ended.",
+        "textSha256": "19f9621d6e4dcc32652cf388ae1599c155e0b3f4a1962691605705b8139d21c1",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a) 15 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Candidates need not go into the history of the knot.",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "It was a knot in the cord which fixed the yoke of the wagon.  It was so cunningly tied that no",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "one could see where it began or ended.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "History of the knot is explicitly not required. Whole15 marks."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2ib",
+      "topic": 2,
+      "paperAddress": "Topic 2 (i)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Describe how Alexander solved the puzzle of the Gordian Knot.",
+        "textSha256": "74d09ba7e649243d42ff55d4ef0f0ccac373e7e58797b342a1733cef03855d32",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Describe how Alexander solved the puzzle of the Gordian Knot.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b)   Describe how Alexander solved the puzzle of the Gordian Knot.                                         (25)",
+        "textSha256": "330c1e6af27702902735bf7fde6a029a0db80c3bed0c301ba5f9896f4fed9f2a",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b)   Describe how Alexander solved the puzzle of the Gordian Knot.                                         (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b) 25 marks.\n\nFor high marks, candidates should know the two possible methods mentioned by Arrian (Book 2,\npara 3).",
+        "textSha256": "aa8741e11a9b8294da1e4531e1ecca635c659592cc763b36085d3aa4d12414ce",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b) 25 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "For high marks, candidates should know the two possible methods mentioned by Arrian (Book 2,",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "para 3).",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Both possible methods in Arrian Book2 paragraph3 are required for high marks; no invented numeric split of25."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2ic",
+      "topic": 2,
+      "paperAddress": "Topic 2 (i)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What does this incident tell us about the character of Alexander?",
+        "textSha256": "42b3990e9d1b4e6db7998c52e1cb1af1c6c9ac1118bd3ba4ad18b3b46d04c7ae",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What does this incident tell us about the character of Alexander?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(c)   What does this incident tell us about the character of Alexander?                                        (10)",
+        "textSha256": "892a6815049b7a18c9bead1504af6e135ca8489b34b2ba855639a8daa4f9c5e0",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(c)   What does this incident tell us about the character of Alexander?                                        (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t2ib",
+        "required": [
+          "Alexander solved the puzzle of the Gordian Knot."
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c) 10 marks (5, 5)\nExaminers will look for two qualities. Superstitious; keen interest in oracles etc.; obsessed with\nbecoming ruler of Asia; can’t resist a challenge.",
+        "textSha256": "8cb278bb3059d4c67b0ad72bc163152b151ca01be82b76e764023c38109a3511",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c) 10 marks (5, 5)",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "Examiners will look for two qualities. Superstitious; keen interest in oracles etc.; obsessed with",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "becoming ruler of Asia; can’t resist a challenge.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two character qualities at5/5; the examples do not form compulsory fixed factual rows."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2iia",
+      "topic": 2,
+      "paperAddress": "Topic 2 (ii)(a)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "How did Alexander trick the Indian king Porus in order to cross the Hydaspes river?",
+        "textSha256": "30807804538160bb35c8c9cf5c3bd5f04aecacaae3f1a942d6a71e4c588f18c9",
+        "lines": [
+          {
+            "page": 2,
+            "text": "How did Alexander trick the Indian king Porus in order to cross the Hydaspes river?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a)  How did Alexander trick the Indian king Porus in order to cross the Hydaspes river?                      (20)",
+        "textSha256": "5592398d6cc4f70618f00a24096e9b034bad50314e9d6cc4b9e9d6e9fcf5a331",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a)  How did Alexander trick the Indian king Porus in order to cross the Hydaspes river?                      (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a) 20 marks.\nThe important points include Alexander’s “dummy” runs, noisy comings and goings,\nconcealing boats. Roundabout route to actual crossing point.",
+        "textSha256": "89954856e17e6ad2f1857f7c428bb8e7db14a58b00a1311d254eb9153b765c63",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a) 20 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "The important points include Alexander’s “dummy” runs, noisy comings and goings,",
+            "blankBefore": false
+          },
+          {
+            "page": 5,
+            "text": "concealing boats. Roundabout route to actual crossing point.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole20-mark deception/crossing account; examples are not separately priced."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2iib",
+      "topic": 2,
+      "paperAddress": "Topic 2 (ii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What were the major problems Alexander encountered in crossing the river and in the battle itself?",
+        "textSha256": "7799318603fb0ca51fcaef944f711fdb12b2a52ea0219adc09f4193aa19fdf61",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What were the major problems Alexander encountered in crossing the river and in the battle itself?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b)   What were the major problems Alexander encountered in crossing the river and in the battle itself?        (20)",
+        "textSha256": "83f06e2ed5632569735c84cc7a8c7281a0275ee05fa2fc5a9f96284b64cf145b",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b)   What were the major problems Alexander encountered in crossing the river and in the battle itself?        (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t2iia",
+        "required": [
+          "the Indian king Porus",
+          "the Hydaspes river"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b) 20 marks. (7, 7, 6)\nCandidates need three points, one on the crossing and one on the battle. River was swollen with\nmonsoon rains. He landed on an island in the river and mistook it for the opposite bank. Initially\nconfronted by a force under Porus’ son; Porus had bigger forces; elephants were among the enemy\nbattle lines.",
+        "textSha256": "810a26a55b88c63027028364d3075bcc9dee53b8e07e44b7a9169c89d5bf994c",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b) 20 marks. (7, 7, 6)",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "Candidates need three points, one on the crossing and one on the battle. River was swollen with",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "monsoon rains. He landed on an island in the river and mistook it for the opposite bank. Initially",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "confronted by a force under Porus’ son; Porus had bigger forces; elephants were among the enemy",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "battle lines.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Three points at7/7/6 must include at least one on the crossing and at least one on the battle."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2iic",
+      "topic": 2,
+      "paperAddress": "Topic 2 (ii)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "How did Alexander treat Porus after the battle?",
+        "textSha256": "0b24c74b20d83f12cebed0a5b4fc985115eebf5f444fa8303cfdf0fd520c13c5",
+        "lines": [
+          {
+            "page": 2,
+            "text": "How did Alexander treat Porus after the battle?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(c)  How did Alexander treat Porus after the battle?                                                         (10)",
+        "textSha256": "f7d69280303453d67d6bb823caa1455dc7fef0850a0e060b1089d20eef43bc0c",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(c)  How did Alexander treat Porus after the battle?                                                         (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t2iia",
+        "required": [
+          "the Hydaspes river"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c) 10 marks. Examiners will look for one point. Some knowledge of their meeting required.",
+        "textSha256": "4312f2f39ffff98b84b52c02c1a83758fd9eddd151e4cdb84990eb49eca859c8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c) 10 marks. Examiners will look for one point. Some knowledge of their meeting required.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "One10-mark point with some knowledge of the meeting."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2iii",
+      "topic": 2,
+      "paperAddress": "Topic 2 (iii)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?\nDiscuss this view with reference to the prescribed text.",
+        "textSha256": "a116ce41b988cd8646737b1e2e1eea088100acf08c4a760736c773d94167f33b",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Discuss this view with reference to the prescribed text.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?\nDiscuss this view with reference to the prescribed text.                                                        (50)",
+        "textSha256": "02ebacde9ef475348d4e488b56cdc25e2664315ca5bf02aabe0d0905b90d31c6",
+        "lines": [
+          {
+            "page": 2,
+            "text": "Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "Discuss this view with reference to the prescribed text.                                                        (50)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "50 marks. (17, 17, 16)\nExaminers will look for three valid instances of Alexander’s increasingly violent behaviour.\nExamples could include his reaction to the allegations against Philotas and the execution of this\nman and his father Parmenio; the killing of Cleitus; the death of Callisthenes; his reaction to the\ntwo mutinies.",
+        "textSha256": "e882ceec80717778ed35375f541840ba35e2392e942deab9ca60af7d0d6273a8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "50 marks. (17, 17, 16)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Examiners will look for three valid instances of Alexander’s increasingly violent behaviour.",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "Examples could include his reaction to the allegations against Philotas and the execution of this",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "man and his father Parmenio; the killing of Cleitus; the death of Callisthenes; his reaction to the",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "two mutinies.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        17,
+        17,
+        16
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Three valid instances of increasingly violent behaviour; preserve the open examples and prescribed-text requirement."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2iva",
+      "topic": 2,
+      "paperAddress": "Topic 2 (iv)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "What was the cause of this mutiny?",
+        "textSha256": "d0c7c8975df7d3cc55e6ab9f694eeb31203b01d773232352f6f306eab23bd3cd",
+        "lines": [
+          {
+            "page": 2,
+            "text": "What was the cause of this mutiny?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(a) What was the cause of this mutiny?                                                                       (15)",
+        "textSha256": "a313f3bf9b60d30f4772364bc29767a227af9652735a13a9faddc175ec058648",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(a) What was the cause of this mutiny?                                                                       (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+        "textSha256": "9a71a730cf30bd1315c660f7f68a0e678b18d552f97982c7580b96dac296c417",
+        "lines": [
+          {
+            "page": 2,
+            "text": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a) 15 marks. (8, 7)\nExaminers will look for two causes of the mutiny which must include Alexander’s decision to\nsend them back to Greece and the enlisting of the epigonai",
+        "textSha256": "6d172fe3f4137aca48a2e62c47be3edd2326342b4165de5a22fa30e1c601cc7a",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a) 15 marks. (8, 7)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Examiners will look for two causes of the mutiny which must include Alexander’s decision to",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "send them back to Greece and the enlisting of the epigonai",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two causes must include sending the Macedonians back to Greece and enlisting the epigonai."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t2ivb",
+      "topic": 2,
+      "paperAddress": "Topic 2 (iv)(b)",
+      "totalMarks": 35,
+      "question": {
+        "physicalPages": [
+          2
+        ],
+        "text": "According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and\nto his father Philip?",
+        "textSha256": "54a09bd1cb9b1db68f39c2e37489c19fb6f666ed513281c42774c9bbcebcaf43",
+        "lines": [
+          {
+            "page": 2,
+            "text": "According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "to his father Philip?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          2
+        ],
+        "text": "(b) According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and\nto his father Philip?                                                                                      (35)",
+        "textSha256": "c3861226b171045297bd6ed5b5a0dc4260b879c96faea635c9c57f78bf32756a",
+        "lines": [
+          {
+            "page": 2,
+            "text": "(b) According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and",
+            "blankBefore": true
+          },
+          {
+            "page": 2,
+            "text": "to his father Philip?                                                                                      (35)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          2
+        ],
+        "text": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+        "textSha256": "9a71a730cf30bd1315c660f7f68a0e678b18d552f97982c7580b96dac296c417",
+        "lines": [
+          {
+            "page": 2,
+            "text": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b) 35 marks. (12, 12, 11)\nCandidates must cover both Philip and Alexander.",
+        "textSha256": "81f946601dcebc6de2c1daad29518ec72f54e8527476bd242ed5a23292466578",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b) 35 marks. (12, 12, 11)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Candidates must cover both Philip and Alexander.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Both Philip and Alexander must be covered within the published12/12/11 allocation; do not assign those values to invented named events."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3ia",
+      "topic": 3,
+      "paperAddress": "Topic 3 (i)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Who was Sertorius?",
+        "textSha256": "ce479a27497b8816b28b24d310648a7dce34589d6c34a087147dc74ed71ac030",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Who was Sertorius?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(a)  Who was Sertorius?                                                                                   (10)",
+        "textSha256": "5250e49e392721e8ecb3efe303e4d589a7882ee096acdaa0e30fba2129f4a6af",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(a)  Who was Sertorius?                                                                                   (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          3
+        ],
+        "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+        "textSha256": "612391e805a2ac9092613da1d79dae8bf389f985f0da73de081d24af86c411bd",
+        "lines": [
+          {
+            "page": 3,
+            "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a) 10 marks.\nOne point will be sufficient.\nRoman general who led the Spanish in revolt.",
+        "textSha256": "44f03a3516723e7430dedf0ddeaa362bf23388fa7da771ba524edd1ef07a3e57",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "One point will be sufficient.",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "Roman general who led the Spanish in revolt.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "One10-mark point: Roman general who led the Spanish revolt."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3ib",
+      "topic": 3,
+      "paperAddress": "Topic 3 (i)(b)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Describe Pompey’s campaign against Sertorius.",
+        "textSha256": "ec45be0542b9599be3ba6951c292a2cb922ae77ecd06849fd6fdbe48f8437712",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Describe Pompey’s campaign against Sertorius.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(b)   Describe Pompey’s campaign against Sertorius.                                                         (30)",
+        "textSha256": "6cc89a74e18068b4b2abe95d3410db9a88d9408c4fd31c15b7fc9cdebd158432",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(b)   Describe Pompey’s campaign against Sertorius.                                                         (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          3
+        ],
+        "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+        "textSha256": "612391e805a2ac9092613da1d79dae8bf389f985f0da73de081d24af86c411bd",
+        "lines": [
+          {
+            "page": 3,
+            "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b) 30 marks. (10, 10, 10)\nExaminers will look for some appreciation of Sertorius’ tactics and some knowledge of the\ndecisive engagements. Sertorius had the better of this battle. In the second encounter mention may\nbe made of Sertorius’ tactic of dispersal of his men followed by rapid mobilisation of them again.\nlike Mention of the first indecisive engagement and Pompey’s lucky escape.",
+        "textSha256": "e01ebb1150979c29e51d16a8dd9c96eaddb2eeffd6d6aea1a4def2b354146bcb",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b) 30 marks. (10, 10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Examiners will look for some appreciation of Sertorius’ tactics and some knowledge of the",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "decisive engagements. Sertorius had the better of this battle. In the second encounter mention may",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "be made of Sertorius’ tactic of dispersal of his men followed by rapid mobilisation of them again.",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "like Mention of the first indecisive engagement and Pompey’s lucky escape.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Tactics and decisive engagements are required. Retain the original odd wording like Mention; do not silently rewrite the scheme."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3ic",
+      "topic": 3,
+      "paperAddress": "Topic 3 (i)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "How did Sertorius meet his death?",
+        "textSha256": "a2a8c90fd6016ae1efc4aed4956588c6247b5c8b5bb98ee971d4f99198d9d26c",
+        "lines": [
+          {
+            "page": 3,
+            "text": "How did Sertorius meet his death?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(c)   How did Sertorius meet his death?                                                                     (10)",
+        "textSha256": "a00ebd2637f7e9767a219d63b3b264fb0255338b41c6c1fc1eccb4ec21d28542",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(c)   How did Sertorius meet his death?                                                                     (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          3
+        ],
+        "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+        "textSha256": "612391e805a2ac9092613da1d79dae8bf389f985f0da73de081d24af86c411bd",
+        "lines": [
+          {
+            "page": 3,
+            "text": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c) 10 marks.\nOne point: namely that he was murdered by members of his own party. Names are not\nnecessary.",
+        "textSha256": "818b22aa79dc595e3f04a8ef8e3c13a818ef10df791a85698382f09f87c2b4b1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "One point: namely that he was murdered by members of his own party. Names are not",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "necessary.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "One10-mark point: murdered by his own party; names explicitly not required."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3iia",
+      "topic": 3,
+      "paperAddress": "Topic 3 (ii)(a)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located\non the sea?",
+        "textSha256": "37b84a7a41b00d0479d4a4d6a7fa402abd26f8ad4e471721b01bd58047e5ff57",
+        "lines": [
+          {
+            "page": 3,
+            "text": "According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "on the sea?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(a)   According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located\non the sea?                                                                                            (30)",
+        "textSha256": "0975bd47a2204632439f4e3eeba02a32a61973428617f4cee5dd63c73fba8160",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(a)   According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "on the sea?                                                                                            (30)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a) 30 marks. (10, 10, 10)\nCandidates must cover the security afforded by being inland as well as the dangers to morality of\ncoastal cities. There is also the temptation to idleness and luxury.",
+        "textSha256": "54a439574f1a20ebc1a83d657169e0e6c238823649183d7fd01a29011bfc3dc5",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a) 30 marks. (10, 10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Candidates must cover the security afforded by being inland as well as the dangers to morality of",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "coastal cities. There is also the temptation to idleness and luxury.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Cover inland security and dangers to morality of coastal cities; temptation to idleness/luxury is also stated."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3iib",
+      "topic": 3,
+      "paperAddress": "Topic 3 (ii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "In Cicero’s view, what other natural advantages does Rome have?",
+        "textSha256": "6ef80d9786c3ccb92722c976e1c2f5b43dec361db795043c2863193a7b02638c",
+        "lines": [
+          {
+            "page": 3,
+            "text": "In Cicero’s view, what other natural advantages does Rome have?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(b)   In Cicero’s view, what other natural advantages does Rome have?                                       (20)",
+        "textSha256": "f2dc6d6174222a605eb7f0c31eaf02b8fd7d6545f90d4f50948b4d8e9f095aa6",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(b)   In Cicero’s view, what other natural advantages does Rome have?                                       (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t3iia",
+        "required": [
+          "Rome’s Natural Advantages"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b) 20 (10, 10)\nAccording to Cicero, Romulus utilised the advantages of the sea by placing Rome on the banks of\na river facilitating trade. Rome can also get vital supplies from inland.\nFrom a defence point of view, Rome’s hills are an excellent protection from attack.  It is  also a\nvery healthy site.",
+        "textSha256": "79690d1f833fa049de11a545a49b6117a02a8099e456a2a28ef061be9f3c4d47",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b) 20 (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "According to Cicero, Romulus utilised the advantages of the sea by placing Rome on the banks of",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "a river facilitating trade. Rome can also get vital supplies from inland.",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "From a defence point of view, Rome’s hills are an excellent protection from attack.  It is  also a",
+            "blankBefore": false
+          },
+          {
+            "page": 6,
+            "text": "very healthy site.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3iii",
+      "topic": 3,
+      "paperAddress": "Topic 3 (iii)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:\n\na) methods of warfare\n\nb) geography\n\nc) physical appearance and clothing?",
+        "textSha256": "b0f82a69f3570ef3cec0c7601486f88dfaf98259bdce3d1db4d20f8a7bdf6037",
+        "lines": [
+          {
+            "page": 3,
+            "text": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "a) methods of warfare",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "b) geography",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "c) physical appearance and clothing?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:\n\na) methods of warfare\n\nb) geography\n\nc) physical appearance and clothing?                                                        (25, 25)",
+        "textSha256": "10cd84132bef5d1694ef572a1ff4e9e168f5440e742fd235f42bcfe3530d8be4",
+        "lines": [
+          {
+            "page": 3,
+            "text": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "a) methods of warfare",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "b) geography",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "c) physical appearance and clothing?                                                        (25, 25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          6,
+          7
+        ],
+        "text": "(a) 25 marks (13, 12)\nCandidates should focus on the use of chariots by the Britons.\n(b) 25 marks (13, 12)\nExaminers will look for Caesar’s idea of the shape of Britain, its orientations, the length of its\ncoastline, distance from Gaul, mention of Ireland and the Isle of Man.\n\n(c) 25 marks (13, 12)\nThe wearing of skins, dying of bodies with woad, the shaving of all body hair except on the\nupper lip and long hair are all valid.",
+        "textSha256": "88a8fd6d14ef7e5452ffc2d8cc40ca1bd8ea386c26ae4e3a2aba24180194f471",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a) 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Candidates should focus on the use of chariots by the Britons.",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "(b) 25 marks (13, 12)",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "Examiners will look for Caesar’s idea of the shape of Britain, its orientations, the length of its",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "coastline, distance from Gaul, mention of Ireland and the Isle of Man.",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "(c) 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "The wearing of skins, dying of bodies with woad, the shaving of all body hair except on the",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "upper lip and long hair are all valid.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "finite-pool",
+      "requirements": [
+        "ONE50-mark card retaining all three headings. Choose two25-mark answers, each13/12. Never create three paired cards or require all three headings."
+      ],
+      "finiteSelection": true,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "selection": {
+        "choose": 2,
+        "options": [
+          "methods of warfare",
+          "geography",
+          "physical appearance and clothing"
+        ],
+        "marksPerChosenOption": 25,
+        "allocationsWithinEachChosenOption": [
+          13,
+          12
+        ],
+        "cardCount": 1
+      }
+    },
+    {
+      "sourceKey": "t3iva",
+      "topic": 3,
+      "paperAddress": "Topic 3 (iv)(a)",
+      "totalMarks": 40,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "What did you learn of Catullus’ love affair with Lesbia from the poems on your course?",
+        "textSha256": "1fb363c8379491ef781e760eeebd418395abbe9707d2036111baf4dbf93679c7",
+        "lines": [
+          {
+            "page": 3,
+            "text": "What did you learn of Catullus’ love affair with Lesbia from the poems on your course?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(a)   What did you learn of Catullus’ love affair with Lesbia from the poems on your course?                  (40)",
+        "textSha256": "5bc24ff628e145043c01e7de07d3b52708a1a8852425a736d877b2383fe8677c",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(a)   What did you learn of Catullus’ love affair with Lesbia from the poems on your course?                  (40)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(a) Impression 40 marks\nLook for an answer which covers the course of the affair from the ecstatic happiness of\nThe Effects of Love to the bitterness of A Prayer.",
+        "textSha256": "ecac8f7a5d831d2dde1bdb0b64afd868fe020640657eef0875e14047290b2fc2",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(a) Impression 40 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "Look for an answer which covers the course of the affair from the ecstatic happiness of",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "The Effects of Love to the bitterness of A Prayer.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Impression40; the affair must run from ecstatic happiness in The Effects of Love to bitterness in A Prayer. No invented stages with marks."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t3ivb",
+      "topic": 3,
+      "paperAddress": "Topic 3 (iv)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Do you sympathise with Catullus? Explain your answer.",
+        "textSha256": "92acaf7181d673a8c726fb74a6e1bccaea06ca9f643896314a419fd62c32f153",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Do you sympathise with Catullus? Explain your answer.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(b)  Do you sympathise with Catullus? Explain your answer.                                                (10)",
+        "textSha256": "8c8d9c0236014d869de793a58650befdd220f5e85ba5043f347ba2e47be51432",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(b)  Do you sympathise with Catullus? Explain your answer.                                                (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t3iva",
+        "required": [
+          "Catullus’ love affair with Lesbia",
+          "the poems on your course"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(b)    10 marks\nAn opinion supported by one valid explanation which shows knowledge of the poems.",
+        "textSha256": "a03eac6b87622f9e4ef4de44b71e964f2e5cb5e9a6d5b82dca3ff69968d67cff",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(b)    10 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "An opinion supported by one valid explanation which shows knowledge of the poems.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for an opinion with one valid explanation showing knowledge of the poems."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t4ia",
+      "topic": 4,
+      "paperAddress": "Topic 4 (i)(a)",
+      "totalMarks": 35,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Give an account of the life and death of Julia, Augustus’ only daughter.",
+        "textSha256": "6a3b8960f18d9fac4454f7e3ca0a7aaab4dff248b6f6f9d1cb63fe9b58704255",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Give an account of the life and death of Julia, Augustus’ only daughter.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(a)   Give an account of the life and death of Julia, Augustus’ only daughter.                                  (35)",
+        "textSha256": "13d184c184019b401fc288acc724601f6d76307d833a6391c8d35526b650ac80",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(a)   Give an account of the life and death of Julia, Augustus’ only daughter.                                  (35)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(a)    35 marks. Three developed points (12, 12, 11).\n\nAnswers should cover the main aspects of Julia’s life as well, of course, as her sad death on her\nisland exile. Her strict upbringing with traditional values, her marriages arranged by her father\n(Marcellus, Tiberius, Agrippa), the scandals which drove Augustus to banish her.",
+        "textSha256": "c7b1aa0774a0dac731b463c28221820e3e4d3b09b9cd7cded9b2e52c7b60e1cb",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(a)    35 marks. Three developed points (12, 12, 11).",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "Answers should cover the main aspects of Julia’s life as well, of course, as her sad death on her",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "island exile. Her strict upbringing with traditional values, her marriages arranged by her father",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "(Marcellus, Tiberius, Agrippa), the scandals which drove Augustus to banish her.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Three developed points12/12/11 covering main life aspects and death in island exile."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t4ib",
+      "topic": 4,
+      "paperAddress": "Topic 4 (i)(b)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "What is your opinion of Augustus’ treatment of Julia?",
+        "textSha256": "9c5bee54050270514faff71f5f44e8ee1a7d6c0fd0f0aa07748e51ec67f4e329",
+        "lines": [
+          {
+            "page": 3,
+            "text": "What is your opinion of Augustus’ treatment of Julia?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(b)   What is your opinion of Augustus’ treatment of Julia?                                                   (15)",
+        "textSha256": "f24b43c1e3b1eb111dd0b4e595bcd1d3f3d8a0bf264b95b9b0be99206265b083",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(b)   What is your opinion of Augustus’ treatment of Julia?                                                   (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t4ia",
+        "required": [
+          "Julia, Augustus’ only daughter"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(b) 15 marks One point supported by reference to the text.",
+        "textSha256": "9600541761659a8c3b338d90f1be12a9067c665b774fe10d28c353756273adb2",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(b) 15 marks One point supported by reference to the text.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15 for one opinion supported by reference to the text."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t4ii",
+      "topic": 4,
+      "paperAddress": "Topic 4 (ii)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back\nmy legions!”\n\n(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)\n\n(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+        "textSha256": "383c1c42f86b7a86f3ea6c27c615139c33ee3286a72bef2f6359a8903f8c2258",
+        "lines": [
+          {
+            "page": 3,
+            "text": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "my legions!”",
+            "blankBefore": false
+          },
+          {
+            "page": 3,
+            "text": "(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back\nmy legions!”\n\n(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)\n\n(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+        "textSha256": "383c1c42f86b7a86f3ea6c27c615139c33ee3286a72bef2f6359a8903f8c2258",
+        "lines": [
+          {
+            "page": 3,
+            "text": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "my legions!”",
+            "blankBefore": false
+          },
+          {
+            "page": 3,
+            "text": "(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)",
+            "blankBefore": true
+          },
+          {
+            "page": 3,
+            "text": "(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.\n\n(b) 10 marks. One point\nAugustus was devastated by the loss of three legions in Germany. His plan up to that disaster had\nbeen to bring large parts of Germany into the Roman Empire: specifically to make the river Elbe\nthe Eastern boundary rather than the Rhine. After this set-back, Augustus abandoned this plan\ncompletely.",
+        "textSha256": "5559744781ec3a56ea8be787359647a2992540d6afc98838ed3947335642b452",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "(b) 10 marks. One point",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "Augustus was devastated by the loss of three legions in Germany. His plan up to that disaster had",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "been to bring large parts of Germany into the Roman Empire: specifically to make the river Elbe",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "the Eastern boundary rather than the Rhine. After this set-back, Augustus abandoned this plan",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "completely.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "combined-conflicting-published-total",
+      "requirements": [
+        "Combined50-mark response containing both printed asks and the Suetonius quotation. Preserve paper40/10 and quote both conflicting scheme lines. Never add to60 or infer a new scheme40 award."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "printedPaperPartMarks": {
+        "a": 40,
+        "b": 10
+      },
+      "conflictResolution": {
+        "at": "2026-12-10T16:15:56.383346+00:00",
+        "status": "SOURCE_CONTRACT_RESOLUTION_NOT_IMPLEMENTED_OR_RELEASE_ACCEPTED",
+        "findingId": "2012-ordinary-t4ii-combined-award",
+        "authority": {
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+          "sha256": "4328be8166e1d2a8f04f66a3b66884b077c0ba2b66ea7947d384103639976368",
+          "section": "5. Splitting (R7) and holds (R3)",
+          "rule": "if two printed lines conflict, card the printed total and quote both lines in contextNote."
+        },
+        "paper": {
+          "document": "exampapers-LC008GLP000EV.pdf",
+          "physicalPage": 3,
+          "partMarks": {
+            "a": 40,
+            "b": 10
+          },
+          "totalMarks": 50,
+          "lines": [
+            "(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)",
+            "(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)"
+          ]
+        },
+        "scheme": {
+          "document": "markingschemes-LC008GLP000EV.pdf",
+          "physicalPage": 7,
+          "printedPage": 5,
+          "lines": [
+            "(ii)     (a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+            "(b) 10 marks. One point"
+          ]
+        },
+        "contract": {
+          "unit": "One explicitly combined50-mark response containing both printed asks and the shared Suetonius quotation.",
+          "totalMarks": 50,
+          "componentMarksAssignedByApp": null,
+          "presentation": "Whole published total and complete guidance, with the printed40/10 paper labels and conflicting combined50/separate10 scheme wording explicitly preserved.",
+          "contextNoteRequired": true,
+          "numericPartScoringForbidden": true,
+          "reason": "The scheme explicitly awards50 to the combined response, while separately printing10 for(b). Do not add these to60 or infer a new scheme40 for(a). The existing standard supplies the treatment; no additional permission is required."
+        },
+        "remaining": [
+          "Actual own-task and full combined scheme crops",
+          "Current authored-identity reconciliation after original-only freeze",
+          "Current design/controls and source review"
+        ]
+      }
+    },
+    {
+      "sourceKey": "t4iiia",
+      "topic": 4,
+      "paperAddress": "Topic 4 (iii)(a)",
+      "totalMarks": 35,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "What measures did the emperor Augustus take to encourage Romans to marry and to have large families?",
+        "textSha256": "2b2dffa5c76d43ad2c8b130428439477e2cc3c0fc82057190fbab67746dc025e",
+        "lines": [
+          {
+            "page": 3,
+            "text": "What measures did the emperor Augustus take to encourage Romans to marry and to have large families?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(a)   What measures did the emperor Augustus take to encourage Romans to marry and to have large families? (35)",
+        "textSha256": "15dc73d8e5f176a769c1ca01283fc24734cc504e543cdedd5168fa1620705a13",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(a)   What measures did the emperor Augustus take to encourage Romans to marry and to have large families? (35)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(a) 35 marks: (12, 12, 11)\nHe proposed rigorous marriage laws which he was unable to implement because of opposition to\nthem. Therefore he introduced amended laws: penalties foe failure to marry; increased rewards for\nlarge families; allowing a widow or widower three years grace before remarrying; posing with\nGermanicus’ children (his great-grand-children) in public to show the knights who opposed his\nmeasures what he expected of them. He introduced a law aimed at long betrothal periods.",
+        "textSha256": "bd4bfb5aa65ad9b8c1ffc7bcd4311eedd70edda389810b71e9633fe2c39b3cdf",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(a) 35 marks: (12, 12, 11)",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "He proposed rigorous marriage laws which he was unable to implement because of opposition to",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "them. Therefore he introduced amended laws: penalties foe failure to marry; increased rewards for",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "large families; allowing a widow or widower three years grace before remarrying; posing with",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "Germanicus’ children (his great-grand-children) in public to show the knights who opposed his",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "measures what he expected of them. He introduced a law aimed at long betrothal periods.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Three developed points12/12/11; preserve the original penalties foe wording."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t4iiib",
+      "topic": 4,
+      "paperAddress": "Topic 4 (iii)(b)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Write a note on Livia, the wife of Augustus.",
+        "textSha256": "af942fce389535f8f3e647cb6d3517f7dc0b81aac2e2121381990079d669f2ee",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Write a note on Livia, the wife of Augustus.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "(b)   Write a note on Livia, the wife of Augustus.                                                            (15)",
+        "textSha256": "db55cae634c78b0fe8cfbda94906570b7728aadd04bf24600d7f82c870cd9d56",
+        "lines": [
+          {
+            "page": 3,
+            "text": "(b)   Write a note on Livia, the wife of Augustus.                                                            (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "(b) 15 marks. Impression.\nLivia’s life and/or her character. Wife of Augustus. Gave him no offspring. Mother of Tiberius.\nHer role in promoting Tiberius as heir to Augustus.",
+        "textSha256": "2ad90c52d1a5dcd6cad62decc77d788ac7738f45fc651339ca55f382573dd91f",
+        "lines": [
+          {
+            "page": 7,
+            "text": "(b) 15 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "Livia’s life and/or her character. Wife of Augustus. Gave him no offspring. Mother of Tiberius.",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "Her role in promoting Tiberius as heir to Augustus.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Impression15 on Livia life and/or character; no requirement to cover both or invented priced subpoints."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t4iv",
+      "topic": 4,
+      "paperAddress": "Topic 4 (iv)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Outline the career of Tiberius up to the death of Augustus.",
+        "textSha256": "56e32c08648e94f8c80a1fec38e28578d0e96c8a8700db4cadc4ac507643c819",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Outline the career of Tiberius up to the death of Augustus.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          3
+        ],
+        "text": "Outline the career of Tiberius up to the death of Augustus.                                                    (50)",
+        "textSha256": "b3016c693411900804f70add491ffb10b02660dc8f4436a7a9a876b5dc04df06",
+        "lines": [
+          {
+            "page": 3,
+            "text": "Outline the career of Tiberius up to the death of Augustus.                                                    (50)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          7
+        ],
+        "text": "50 marks. (17, 17, 16)\nAnswers should cover a range of points and could include his military exploits (Germany and the\nDanube), his sojourn on Rhodes, his marriages, his relations with Augustus). Suetonius, Life of\nTiberius (paras 1 – 21).",
+        "textSha256": "a3732efa667448d21e461299c8c3314fd2d99a84483d1fa484cb1545259d6200",
+        "lines": [
+          {
+            "page": 7,
+            "text": "50 marks. (17, 17, 16)",
+            "blankBefore": true
+          },
+          {
+            "page": 7,
+            "text": "Answers should cover a range of points and could include his military exploits (Germany and the",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "Danube), his sojourn on Rhodes, his marriages, his relations with Augustus). Suetonius, Life of",
+            "blankBefore": false
+          },
+          {
+            "page": 7,
+            "text": "Tiberius (paras 1 – 21).",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        17,
+        17,
+        16
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Three points17/17/16 covering a range of the career; preserve the source range Suetonius paragraphs1–21."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    }
+  ],
+  "selectionScanHits": [
+    {
+      "sourceKey": "t1iv",
+      "classification": "ONE_COMPLETE_TWO_OF_THREE_POOL",
+      "choose": 2
+    },
+    {
+      "sourceKey": "t3iii",
+      "classification": "ONE_COMPLETE_TWO_OF_THREE_POOL",
+      "choose": 2
+    }
+  ],
+  "paragraphPolicy": "Preserve extracted blank separators within a physical page; do not insert a paragraph at a mere page continuation. Compare all boundaries to original PDF geometry before acceptance.",
+  "scriptSha256": "5a190e58a9aee6a522ed8d84d66dcdf668fe38fbda658f051bcff8d601cd9947",
+  "remaining": [
+    "Original paragraph geometry and complete own crops",
+    "Independent source and filing review",
+    "Faithful current controls without invented source prices",
+    "Runtime/current-frame QA and release"
+  ]
+}
