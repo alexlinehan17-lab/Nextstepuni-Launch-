@@ -172,7 +172,7 @@ try {
   for (const width of [reviewWidth]) for (const theme of [reviewTheme]) for (const card of selectedCards) for (const flow of ['normal', 'study']) {
     const name = `${card.id}-${width}-${theme}-${flow}`;
     await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
-    await page.goto(`${origin}/__conditional-frame?${new URLSearchParams({ theme, flow, card: card.id, device: width === 390 ? 'mobile' : 'desktop' })}`);
+    await page.goto(`${origin}/__conditional-frame?${new URLSearchParams({ theme, flow, card: card.id, device: width === 390 ? 'mobile' : 'desktop' })}`, { timeout: results.length === 0 ? 120000 : 45000 });
     const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
     await frame.getByTestId('mark-bank-question-pane').waitFor();
     await frame.evaluate(() => document.fonts.ready);
