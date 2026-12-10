@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T16:33:26.730181+00:00",
+  "status": "SOURCE_ONLY_PROPOSALS_NOT_CONTROL_ELIGIBLE_OR_IMPORTED",
+  "cards": 29,
+  "publishedAllocationCandidates": 26,
+  "referenceCandidates": 3,
+  "inputs": {
+    "higher-history-source-contracts.json": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+    "higher-history-source-regions-prepared.json": "419e19f20912d9ebc0ad9bac3e2ed6fcb0bd43b149de3a3ea534bfa529786569",
+    "higher-history-actual-crop-review.json": "07f2d5d8433a13bb6be5b827f3c19f971fff81441293bdc60b2b274054846470",
+    "higher-history-context-supplement.json": "a32824cb6af8ae2eef49efda570ce7254e298b980f61f14d82228e4439090a74",
+    "higher-history-filings-and25-source-categories.json": "c15041b1c51ba8b3acec28020be7b558407d0d64e47084aa117d4ee4efe7c294"
+  },
+  "outputs": {
+    "history-cards-source-proposal.json": "eb0749504a73981dd0d0d61bd73049ba20d85495333afffe3114d54a064dd247",
+    "history-filings-source-proposal.json": "46827d3ef68d990c3ce7bf0d37974baa17146ccfde9e3db1dd44f03d6bccb931"
+  },
+  "scriptSha256": "8c1a65e2095299640f57dd806e323887d8a7fe38bd2847c061fcc3130b63ffae",
+  "productChanges": 0,
+  "requiredNext": "Check exact source headers against current shared control eligibility without rewriting them; independent source/crop/filing review and current UI/runtime acceptance remain open."
+}

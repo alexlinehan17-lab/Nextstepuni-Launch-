@@ -1,0 +1,692 @@
+{
+  "scope": "Actual original-source crop inspection; no app/runtime/release acceptance",
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "7adc57200e8dbecf4a7c5a7ad6f4cd70a5c9b7291af2dfdbc0759707aa050b04",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:29:07.251165+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-000.png",
+          "sha256": "5e91b5d65bff6f088b0ae2ee49775fcce7571f31391d5d3ca1d52a011dc4915a",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-001.png",
+          "sha256": "a1eef2b28147b0f0e9a46520f882a05d06e1302a88c241cc3458f0d4b8864c93",
+          "x": 20,
+          "y": 176,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-002.png",
+          "sha256": "77b059f51c598b91af9ef6932bfad4690fc483ef15b29e49d59703faed035695",
+          "x": 20,
+          "y": 272,
+          "width": 1081,
+          "height": 527,
+          "scale": 1
+        },
+        {
+          "file": "crop-003.png",
+          "sha256": "d849a267297d11371810598388c97404f11b9bb1925dada6f8a50d07e854ffa8",
+          "x": 20,
+          "y": 864,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-004.png",
+          "sha256": "00755c463df3123bde93c628d426b2c4594d440a7f5e725244c0bb38bb1474ff",
+          "x": 20,
+          "y": 960,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-005.png",
+          "sha256": "ac1e788359cdaa8d9926f48b25220786a84c39a96c4e049969ccd6ce96143d4d",
+          "x": 20,
+          "y": 1139,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-006.png",
+          "sha256": "8f95101e28061cab48678edf8fb3b80ba2085ee95fd1f9b66e3b87cb9d7fa3c3",
+          "x": 20,
+          "y": 1236,
+          "width": 1081,
+          "height": 373,
+          "scale": 1
+        },
+        {
+          "file": "crop-007.png",
+          "sha256": "eae930fb74db53a5b7108881aa9c7cb8c4237e65be414ad80d3ba1553297e177",
+          "x": 20,
+          "y": 1674,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-008.png",
+          "sha256": "25dc2eba7e87237b96bb1d263c9e19763309935c1fb4485acaefb873b0c29fbf",
+          "x": 20,
+          "y": 1796,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-009.png",
+          "sha256": "4f1fc249ba5c78833a4e50eb0c6cbe94382bf6bf04907263218ed21d5fca8b8e",
+          "x": 20,
+          "y": 2053,
+          "width": 1081,
+          "height": 450,
+          "scale": 1
+        },
+        {
+          "file": "crop-010.png",
+          "sha256": "cbf44dbacd69fba4bf8528435a64acdac2e3fc9796b5a073f4f7733db34e2e23",
+          "x": 20,
+          "y": 2568,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "note": "Crops000–010: complete Mytilene shared stem, both separate asks and40/10guidance; whole40 preserves20on each speech. Naval50 and Alcibiades50 complete, including the latter’s physical4→5continuation. Shared Thucydides quotation complete. No neighbouring ask or clipped text."
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "fee9a8cb7e141559ba0e41023f1dc725cce1b22aa686091752a011a12fae0837",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:29:07.251590+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-011.png",
+          "sha256": "1c73de3cac8ec4e28ca0f860b28e4f46d1c7c5768a83fc8f15d9d8307e1efdd1",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-012.png",
+          "sha256": "0163f78d6de1331bb84bc86b0a75deb37f1bc6f23613040fdc3a74c77fde2221",
+          "x": 20,
+          "y": 177,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-013.png",
+          "sha256": "34f23a0defbcbc6e17e9907b4091f2259198acaef10f924beca7cf9327893d8e",
+          "x": 20,
+          "y": 563,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-014.png",
+          "sha256": "f6ad5fbb3cefd61c585ae22ca319814f551740cf8916b313475c78405906e517",
+          "x": 20,
+          "y": 660,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-015.png",
+          "sha256": "df973be047c0a38ec9610018ca9fb41ba4e64b6cf626781d2b9c3793a075a33c",
+          "x": 20,
+          "y": 917,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-016.png",
+          "sha256": "b40788ff121190d022e54ee57e7ba1d5be96d56d3b10141c19efab6e79c15ed7",
+          "x": 20,
+          "y": 1014,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-017.png",
+          "sha256": "92d09ca99a071cff4f1d4652b5988f9f99896241240d8fc84b4927304b75a169",
+          "x": 20,
+          "y": 1110,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-018.png",
+          "sha256": "7785802405b9bda23322d9a1d3a57ff641e14f0dfd512367cf5bc0aee1b4f526",
+          "x": 20,
+          "y": 1393,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-019.png",
+          "sha256": "d41526e5b192fc26a510f98e457aba77258a1e9532c570113ae5f5f17e769752",
+          "x": 20,
+          "y": 1490,
+          "width": 1081,
+          "height": 243,
+          "scale": 1
+        },
+        {
+          "file": "crop-020.png",
+          "sha256": "a8b9164810e8be646ba2c59411f677bd22e518fb14f4d41cf7fd7b06bb74fed1",
+          "x": 20,
+          "y": 1798,
+          "width": 1081,
+          "height": 33,
+          "scale": 1
+        },
+        {
+          "file": "crop-021.png",
+          "sha256": "4636a062179d81190ea9a4a62b3f82b400ff636283f34ef3e7e6b6657303ce14",
+          "x": 20,
+          "y": 1896,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-022.png",
+          "sha256": "328e36bf91cc1b4871d53cc5aaabbc25ab2b5d34a13c67de7a4119da7d0f09f9",
+          "x": 20,
+          "y": 2127,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-023.png",
+          "sha256": "bc89b2a20490f6d8165570638692f2d1c3ff2514b0c251543f313b380274a8d2",
+          "x": 20,
+          "y": 2224,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-024.png",
+          "sha256": "ddd5dfc7240f19e0735333fe89f2d69c1a6104c83d24952d19ad106429d8405f",
+          "x": 20,
+          "y": 2429,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "note": "Crops011–024: Thucydides30/20 asks/guidance retain lo9nger source typo and allowance for modern examples; orientalism20/30 retains sharedGaugamela context, full3-point guidance despite two main events; Tyre15/25/10questions and complete15/25schemes. Tyre15 needs separately viewed Alexander heading supplement; no sibling leakage."
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "30b0643f1952b3a8adccda7b6ec5db9e6c194c9d42557960ccb7026becda6e14",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:29:30.611163+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-025.png",
+          "sha256": "42e5b30a2530c15e01cc13dc45317d3d63d33d4dc1899bd596ee853804daf993",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-026.png",
+          "sha256": "8701af9a4c2eafa5b44eec34221c566b47d86dafe4e75a985b72188e78f5f1cb",
+          "x": 20,
+          "y": 312,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-027.png",
+          "sha256": "888bed559096528d881142e900896bab721f1cb6264e2d2d9e139202330bb133",
+          "x": 20,
+          "y": 408,
+          "width": 1081,
+          "height": 270,
+          "scale": 1
+        },
+        {
+          "file": "crop-028.png",
+          "sha256": "8cb31b730bd3afbbcba254c44d17800081eaa440ca71f33d4c007d2e86e6f59e",
+          "x": 20,
+          "y": 743,
+          "width": 572,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-029.png",
+          "sha256": "84f0658fa0572e1334f75beb60fa4e1176735ce71a4f78a7ec0d009a1ff2342f",
+          "x": 20,
+          "y": 837,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-030.png",
+          "sha256": "b1d1b17b4b1ea8b869aad791041bd326273e7b11277f2a7fbaafe7e68c1f7b55",
+          "x": 20,
+          "y": 933,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-031.png",
+          "sha256": "ed1d3cfb336053018f638ed3677c4b83b1c8245de6cb1b1286fb6a9a3ff1e9e2",
+          "x": 20,
+          "y": 1190,
+          "width": 149,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-032.png",
+          "sha256": "a9db10b25112bbdf8902fa129b04c8fe765e793e26a2c3f216bf0d0efd5db022",
+          "x": 20,
+          "y": 1284,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-033.png",
+          "sha256": "1f614aa598552fa89039b172cae21eac48b7b5cbb28dfdef4bbbcd6c5a7cbbf3",
+          "x": 20,
+          "y": 1381,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-034.png",
+          "sha256": "87a3b58a189aa66eb239a3e3dba9eb6e8a7e9e7e8a687693719f3c3dd45f2aa3",
+          "x": 20,
+          "y": 1638,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-035.png",
+          "sha256": "579a498a9769705942f4d991e5cb6c4e8473b0e8bb1393acdc6e5a36b8495a70",
+          "x": 20,
+          "y": 1760,
+          "width": 1081,
+          "height": 502,
+          "scale": 1
+        },
+        {
+          "file": "crop-036.png",
+          "sha256": "5194cf50d19a031e9e0682e5c1c454cf7bbafd6300c742aa6991f80e5b0b6a72",
+          "x": 20,
+          "y": 2327,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-037.png",
+          "sha256": "023bd41fcc1a8bcdeae990c142d631fd5a018e93a06902b487ef06dc2b092298",
+          "x": 20,
+          "y": 2449,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-038.png",
+          "sha256": "ed746da27308c1c665c2e64ae2352a0300928eed757e21567fc61b0e3fddd04d",
+          "x": 20,
+          "y": 2545,
+          "width": 1081,
+          "height": 89,
+          "scale": 1
+        }
+      ],
+      "note": "Crops025–038: complete Tyre character5/5guidance, Persepolis25 impression and15 comparison, neutral event fragment and Arrian-account fragment retain necessary context without sibling command/marks.10 opinion prints7,3 and both-text requirement. Alexander50 actual scheme mislabel(iii) retained and paper(iv) correct; full alternative-development allowance present. Sallust quotation and20 qualities complete."
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "e1fa1fb5145d2e0a11d434f8b365fd97e92155e99856a2d3e833199273bdb4e7",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:29:30.611661+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-039.png",
+          "sha256": "efa389f771af2488c15add025ef87f9e0630cd711dc8e821db9a320fea9dd643",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-040.png",
+          "sha256": "87337418873d1465d336b11b49d81bd4abbf2070e01801acf9eb8167eba9afb9",
+          "x": 20,
+          "y": 152,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-041.png",
+          "sha256": "523a05fb2ce249f742040c4a5dcb3d8bc508f739f8722bd2a5b288732108430e",
+          "x": 20,
+          "y": 331,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-042.png",
+          "sha256": "fe81490779393286ec1a991bef51cfb73a7f627c3749728cb9a0f8d9f5d3709f",
+          "x": 20,
+          "y": 453,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-043.png",
+          "sha256": "222960621f34268d5dc2dee88458a63b93ae47549f5fdec0a9bac7ce6f5b9f97",
+          "x": 20,
+          "y": 710,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-044.png",
+          "sha256": "fb0f228c0aa8519c0a21c2af6d8045931ef9a97830db28e74510b8b0905e91e6",
+          "x": 20,
+          "y": 807,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-045.png",
+          "sha256": "cb9545aef11162493712bf48abc73c9467b6d753dc8da3dbd6995a02780094d7",
+          "x": 20,
+          "y": 1038,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-046.png",
+          "sha256": "8e6ccde383cb262c8d1dcfa9352b0939927ac601e1a13e7b5b90923f17d40211",
+          "x": 20,
+          "y": 1134,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-047.png",
+          "sha256": "2f79b7ab6c9716a0ec6398a69486465b0720d9a5cf3065cc6a61385232a43e86",
+          "x": 20,
+          "y": 1365,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-048.png",
+          "sha256": "47c39df10dd5ecf403dbfcf79075d76cda34a83c0786e70e80a3af522124aec7",
+          "x": 20,
+          "y": 1461,
+          "width": 1081,
+          "height": 476,
+          "scale": 1
+        },
+        {
+          "file": "crop-049.png",
+          "sha256": "17f1f122357ebb2bcc359e871785cefff7f94073a70d6ef01876c480c8b1461e",
+          "x": 20,
+          "y": 2002,
+          "width": 1081,
+          "height": 132,
+          "scale": 1
+        },
+        {
+          "file": "crop-050.png",
+          "sha256": "a91aeffc226ab2709bb8d7805fe0bce3b0228dc2432271ca0745022960a06105",
+          "x": 20,
+          "y": 2199,
+          "width": 1081,
+          "height": 424,
+          "scale": 1
+        }
+      ],
+      "note": "Crops039–050: Sallust30, Triumvirate25/15 andCrassus10 complete asks and allguidance. Sulla50 preserves bothcharacters and at-least-one-on-each/noequal-treatment requirement. Cicero50 question attribution and50marks complete; scheme printed(i) retained, full first continuation part visible, continues nextsheet. No cut words or neighbouring tasks."
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "69a47f0040a2b88e4261c17e1d9f32f5188aa6e794753cb48b3a64c2429c8f80",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:30:21.184117+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-051.png",
+          "sha256": "1ed3312eac1037b5996f6f235ed961e57569bdf4e015bbd3141b89295a64d1ef",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-052.png",
+          "sha256": "dd759e1120e5182c909526969212ca0ab8d70a70d3d19d65d095f423f06f4bc0",
+          "x": 20,
+          "y": 338,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-053.png",
+          "sha256": "d868ef3209b72aa6dfb2e6b64907637df80dfba0e178221b07b715436d9671da",
+          "x": 20,
+          "y": 459,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-054.png",
+          "sha256": "95c01baceeb433be3d7879eb40358aafae0c5385ed382b4eb495265b8df0edd2",
+          "x": 20,
+          "y": 742,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-055.png",
+          "sha256": "bf66838bcd0c0ca136b69f95091a5f65d7c4d5b521defd8651de8c9c42e4e47e",
+          "x": 20,
+          "y": 838,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-056.png",
+          "sha256": "bb195e4b25bc1a6c8ed70e8860cf81c3e2b0d55c809b525efe12d62951a2ad9f",
+          "x": 20,
+          "y": 1017,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-057.png",
+          "sha256": "ac42a3bfd4fa770725319dd06b79daba67e829cacd1eb37819361f3749d4c344",
+          "x": 20,
+          "y": 1139,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-058.png",
+          "sha256": "608ed717476f1c1a867c1932b7c4dde56b489a7be506fc25bfce1fc29ce36bc8",
+          "x": 20,
+          "y": 1344,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-059.png",
+          "sha256": "ad85ff4b66c6476f10e76a49f8e59cc60c93ef8130af534fa1a1305bffeebb90",
+          "x": 20,
+          "y": 1440,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-060.png",
+          "sha256": "072db3137a3b0a124a2658f54c7c75452173d894e31f6cee64d373fa53397721",
+          "x": 20,
+          "y": 1536,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-061.png",
+          "sha256": "7d486064ca9b20754f865878343b584d3254eb1a606731a0418450e5d15f5785",
+          "x": 20,
+          "y": 1793,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-062.png",
+          "sha256": "9fffac0881d02072915c428dab83406735e05894da63ac4f2044c92c578fe235",
+          "x": 20,
+          "y": 1890,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-063.png",
+          "sha256": "bdd0e588b1b8b49f8ef30c8438a24d6c41d5a05e699fbb5e4d735266ad09d886",
+          "x": 20,
+          "y": 2276,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-064.png",
+          "sha256": "bc8ce2ebf29ed94a8b0feae12b727f2177887b415b67e69fc2340efa9f2f25f6",
+          "x": 20,
+          "y": 2481,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "note": "Crops051–064: complete Cicero continuation, three separately marked Augustus20/15/15tasks and fullguidance, Nero sharedfirst-five-years statement plus20/30tasks and bothpage9/10guidance portions including optional source-bias analysis. Corbulo50 question complete. All original marks and boundaries visible, no sibling text."
+    },
+    {
+      "file": "sheet-005.png",
+      "sha256": "7d0dec76009492144c965ef6d6d1a60a713887452debd29e18d87ff220f2cba2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:30:21.184594+00:00",
+      "coveredImages": [
+        {
+          "file": "crop-065.png",
+          "sha256": "4f1abb865395ed7b9e0c751954950a70552f910e1c041e29889dd6d03f4d2f83",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-066.png",
+          "sha256": "fae921437fa7187999af83161bbb64a417efef1f2ad2f9f355458f1b2dda23c3",
+          "x": 20,
+          "y": 389,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-067.png",
+          "sha256": "082eb1fdcbde84597f052aaf4809321f83f97e3ef0222c20921085308ec4238e",
+          "x": 20,
+          "y": 510,
+          "width": 1081,
+          "height": 605,
+          "scale": 1
+        },
+        {
+          "file": "crop-068.png",
+          "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+          "x": 20,
+          "y": 1180,
+          "width": 1081,
+          "height": 1156,
+          "scale": 1
+        }
+      ],
+      "note": "Crops065–068: Corbulo50 complete military account and13/13/12/12allocation; Tacitus50 fullquestion/opinion/reference and allguidance to concludinghold-up sentence. Generalintroduction complete: development,commandverbs,directapplication,technicalterms,other equallyvalidresponses andfullmarkrange. No cropping loss, neighbouring question or missing continuation."
+    }
+  ],
+  "at": "2026-12-10T16:30:21.191110+00:00",
+  "manifestSha256": "30684d1121dd4096bfff93ad770d0a7921f2560ed9a4143349f57c7d8d92e1de",
+  "status": "ALL_69_UNIQUE_CROPS_ACTUALLY_VIEWED_COVERING75_REGIONS_PLUS_REQUIRED_HEADER_SUPPLEMENT",
+  "uniqueImagesActuallyViewed": 69,
+  "regionReferencesCovered": 75,
+  "all6SheetsActuallyViewed": true,
+  "contextSupplementSha256": "a32824cb6af8ae2eef49efda570ce7254e298b980f61f14d82228e4439090a74",
+  "contextSupplementActuallyViewed": true,
+  "scopeAccepted": "Owner original-source crop completeness/boundaries only. Additional Alexander heading is mandatory for isolatedt2iia.",
+  "independentSecondReaderAcceptance": false,
+  "appUiAcceptance": false,
+  "releaseAccepted": false
+}

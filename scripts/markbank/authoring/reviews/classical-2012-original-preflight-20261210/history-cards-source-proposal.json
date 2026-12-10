@@ -1,0 +1,4849 @@
+[
+  {
+    "id": "clas-2012-hl-t1ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1ia",
+    "questionRef": "2012 HL Topic 1(i) Q(a)",
+    "questionText": "(a) Summarise the arguments made by Cleon and Diodotus in the debate.",
+    "totalMarks": 40,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.\nCleon, responsible for putting forward the original motion to kill the Mytilenians\nwas very violent  in his speech and very  influential.   His arguments include:\ndemocracy  is incapable of ruling  others; compassion  is a form of weakness;\nleadership depends on strength, not goodwill;  allies will try to get away with\nanything  if you show weakness; you must be consistent in enforcing laws and\nreprisal must be immediate; stop listening to fancy speeches and conserve your fine\nfeelings for friends, not your enemies; Mytilene committed an act of calculated\naggression they became greed and arrogant because we treated them too well; need\nto make an example of them so that other allies won’t act up; if you are not prepared\nto make tough decisions, you should give up the empire.\nDiodotus’ arguments against include: discussion  is crucial to big decisions, the\nwhole point of debate is to find what is right; the death penalty is not the right\ndecision for Athens as it is clearly not a deterrent; we may make potential rebels\ndesperate and with nothing to lose, they won’t listen to reason; the only way to\nprevent revolt is to treat people fairly; we should use force as sparingly as possible;\nby killing the Mytilenians you would be proving the Oligarchs right; try the guilty\nmen, don’t kill the innocent; the wise are always most feared by their enemies.",
+        "marks": 40,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.13132629938193568,
+            0.9579987210938709,
+            0.164360463194496
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.1764328836545242,
+            0.9579987210938709,
+            0.19443151333552924
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.050396790649689195,
+              0.14499999855004442,
+              0.9580026744585923,
+              0.45771628661155966
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the Athenian Assembly."
+  },
+  {
+    "id": "clas-2012-hl-t1ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1ib",
+    "questionRef": "2012 HL Topic 1(i) Q(b)",
+    "questionText": "(b) At the end of the debate, what did the Assembly decide?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Impression out of 10 marks\nDiodotus’ argument narrowly won the vote and a second ship was sent, arriving just\nin time to prevent a massacre of the Mytilenians.",
+        "marks": null
+      },
+      {
+        "id": "general-guidance",
+        "kind": "point",
+        "verbatim": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.13132629938193568,
+            0.9579987210938709,
+            0.164360463194496
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.20643224285787187,
+            0.9579987210938709,
+            0.22443087253887692
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.050396790649689195,
+              0.4670915181513414,
+              0.9580026744585923,
+              0.5344144057146809
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the Athenian Assembly.",
+    "answerPresentation": "reference"
+  },
+  {
+    "id": "clas-2012-hl-t1ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(ii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1ii",
+    "questionRef": "2012 HL Topic 1(ii)",
+    "questionText": "Discuss the importance of naval power in the Peloponnesian War.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points: 13, 13, 12, 12. This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main point here  is Pericles’ strategy of fighting a land war by sea.  The\nAthenians’ main strength was their navy and they saw that they could contain the\nSpartans and even attack their territory very successfully from land.  It also meant\nthat they could not be deprived of supplies themselves. The Long Walls meant that\nthey always had access to Pireaus. The Pylos/Sphacteria episode is a good example\nof how the navy gave Athens an advantage over Sparta (not a sea-going power),\ncapturing the prisoners there gave them much leverage over the Spartans. The use of\nnaval power by the Corinthians and Syracusans may be mentioned too.  Finally,\nSparta managed to defeat Athens only with the help of the Persians’ naval strength –\na measure of the significance of naval power in the war.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.24334502956363196,
+            0.9579987210938709,
+            0.26134365924463704
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.050396790649689195,
+              0.5591826194404534,
+              0.9580026744585923,
+              0.7799017452100355
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t1iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(iii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1iii",
+    "questionRef": "2012 HL Topic 1(iii)",
+    "questionText": "Alcibiades was a fine example of “restless and undisciplined ambition.” (Meiggs) Discuss this opinion of Alcibiades with reference to the prescribed text.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points:  13, 13, 12, 12.  This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main aspect which the candidate must deal with here is a discussion of the\nrestlessness and undisciplined nature of Alcibiades’ ambition, rather than just telling\nthe story of Alcibiades. The main theme is the capricious and utterly undependable\nnature of the man and how, at every turn, he pursues his own interests with no\nloyalty to anyone except his own self. Points which could be included are:\nHis reaching a position of inordinate power and influence at a very young age; his\nswift abandonment of his family’s traditional attachment to Sparta over a perceived\nslight; his devious tricking of the Spartan deputies; Nicias’ speech describing him as\nselfish, flamboyant and that he would “endanger the state to live a brilliant life of his\nown”; he began to scare people as he seemed not entirely normal and was thought to\nbe aiming for dictatorship; he used his money to pursue glory through chariot teams\nat the Olympics and the sponsorship of choruses; he denied the smashing of the\nHermae, but the wild nature of his private life caught up with him and he was\nsentenced to death in his absence; his brazen defection to Sparta where he tried to\nsell out his own city; his taking refuge with Tissaphernes where he then tried to harm\nSparta and his later attempt, through using the army at Samos to overthrow the\ndemocracy and get back into Athens. He was obviously a very gifted speaker for so\nmany people to have accepted his astonishing switches of allegiance. Key thing is\nthis combination of brilliance and ambition with utter lack of consistency.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.28431882880928966,
+            0.9579987210938709,
+            0.3173529835608113
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.050396790649689195,
+              0.7892770129987068,
+              0.9580026744585923,
+              0.9026320753663711
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.050396790649689195,
+              0.11454757833493771,
+              0.9580026744585923,
+              0.38104488294001115
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t1iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1iva",
+    "questionRef": "2012 HL Topic 1(iv) Q(a)",
+    "questionText": "(a) What reasons does Thucydides give to justify his view that the Peloponnesian War was the greatest war of all?",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks. Three reasons: 10, 10, 10.\nThe reasons given by Thucydides are as follows:\nThe previous greatest war was the Persian War, but its outcome was resolved by\ntwo naval and two land battles. But the Peloponnesian War lasted for much lo9nger\nand brought with it unprecedented suffering for Hellas.\nNever before had so many cities been captured and destroyed, never so many exiles\nor such loss of life.\nOld stories which had seemed exaggerated now seemed possible. There were many\nearthquakes, more eclipses and droughts, famines and of course the plague which\ndestroyed more life than almost any other factor.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.34438923815367056,
+            0.9579987210938709,
+            0.3774233929051922
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.38931328780294316,
+            0.9579987210938709,
+            0.4224583134232111
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.050396790649689195,
+              0.3904200782309034,
+              0.9580026744585923,
+              0.5804732959505785
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts themselves, one will see that this was the greatest war of all.”"
+  },
+  {
+    "id": "clas-2012-hl-t1ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2012-higher-athens-t1ivb",
+    "questionRef": "2012 HL Topic 1(iv) Q(b)",
+    "questionText": "(b) Do you agree with his assessment? Give reasons for your answer.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks. Two developed points: 10, 10. Candidates must agree or disagree\nfrom the perspective of Thucydides or from their own perspective based on\ntheir knowledge of Thucydides.\nCandidates  could  agree  using  the  parameters  of  Thucydides’ argument and\nexpanding on the greatness of the battles and other events of the War.  It would also\nbe acceptable to argue against the statement using modern examples of warfare.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.34438923815367056,
+            0.9579987210938709,
+            0.3774233929051922
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.43434824456511656,
+            0.9579987210938709,
+            0.45252943605255347
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.050396790649689195,
+              0.5898485274903603,
+              0.9580026744585923,
+              0.7032036623558038
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts themselves, one will see that this was the greatest war of all.”"
+  },
+  {
+    "id": "clas-2012-hl-t2ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(i)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2ia",
+    "questionRef": "2012 HL Topic 2(i) Q(a)",
+    "questionText": "(a) What forms did this orientalism take?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks. Three examples explained: 7, 7, 6.\nThe two main aspects which would have to be described are his adoption of Persian\ndress and his attempt to introduce ‘proskynesis’ among the Macedonians. Other\nvalid points would be his excessive punishments (eg. Bessus); the extravagant\nPersian marriages  at Susa; ever  increasing luxury and extravagance and  the\nintegration of Persian troops into the command structures of the army (especially the\nappointment of the 30,000 epigoni).",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.5426330203964704,
+            0.9579987210938709,
+            0.5606316500774755
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.5725215812193809,
+            0.9579987210938709,
+            0.5907027727068178
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.050396790649689195,
+              0.7586243720423624,
+              0.9580026744585923,
+              0.8873058273859781
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism."
+  },
+  {
+    "id": "clas-2012-hl-t2ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(i)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2ib",
+    "questionRef": "2012 HL Topic 2(i) Q(b)",
+    "questionText": "(b) Describe how the Macedonians reacted against Alexander’s orientalism.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Three developed points: 10, 10, 10.\nTwo main events are relevant here: the first is the story of Callisthenes’ opposition\nto the introduction of ‘proskynesis’ and the connected Pages’ Plot. The second is\nthe mutiny at Opis where the Macedonians objected to being sent home and\nsupplanted by Persians in Alexander’s affections.\nCleitus makes reference to Alexander’s new habits in the row with the King which\nled to the former’s death.\nInitially, although the Macedonians did not like it, they did not object.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.5426330203964704,
+            0.9579987210938709,
+            0.5606316500774755
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.6025927038487233,
+            0.9579987210938709,
+            0.6207739315803147
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.12968709016099292,
+              0.9580026744585923,
+              0.2736144296969462
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism."
+  },
+  {
+    "id": "clas-2012-hl-t2iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iia",
+    "questionRef": "2012 HL Topic 2(ii) Q(a)",
+    "questionText": "(a) Explain why the city of Tyre was so difficult to capture.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks. Two reasons: 8, 7.\nIts geographical situation – an island half a mile from the coast with massive walls\nand a strong navy. Alexander had disbanded his fleet as he was pursuing his coastal\npolicy. Also  its  inhabitants were very determined not  to surrender and very\nresourceful.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15537904513537823,
+            0.5132978715692733,
+            0.3255052971241839,
+            0.5301088527942214
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.6437383728752227,
+            0.9579987210938709,
+            0.6630780362743097
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.28298958873894897,
+              0.9580026744585923,
+              0.38101820375732787
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Alexander the Great."
+  },
+  {
+    "id": "clas-2012-hl-t2iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iib",
+    "questionRef": "2012 HL Topic 2(ii) Q(b)",
+    "questionText": "(b) How did Alexander overcome the difficulties presented by Tyre and its defenders?",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks. Three developed points: 9, 8, 8.\nThe building of the mole (twice) with siege tower; fetching ships from Cyprus and\nSidon; replacing ships’ ropes with chains; shifting boulders underwater; ships with\nsiege ladders attached; many-sided attack.",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.6751026144503415,
+            0.9579987210938709,
+            0.6931013166196556
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.3903933990482202,
+              0.9580026744585923,
+              0.4730425708408423
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t2iic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iic",
+    "questionRef": "2012 HL Topic 2(ii) Q(c)",
+    "questionText": "(c) What do you learn about Alexander’s character from Arrian’s account of the siege and capture of Tyre?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks. Two aspects of Alexander’s character: 5, 5.\nThe siege and capture must be covered here. Superstition (dream of Heracles);\ndetermination;  self-belief;  resourcefulness and  clever  military  strategist; quick\nresponse (eg. surprise attack on the harbour); stamina and ability to inspire his men\n(rebuilding of the mole); ruthlessness (treatment of the inhabitants). His leniency to\nsome.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.7049912840057155,
+            0.9579987210938709,
+            0.7382080368078237
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.48248450033733215,
+              0.9580026744585923,
+              0.595772900997178
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t2iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iiia",
+    "questionRef": "2012 HL Topic 2(iii) Q(a)",
+    "questionText": "(a) Give an account of the burning of Persepolis by Alexander as described by Plutarch.",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Impression out of 25 marks.\nPlutarch’s account of this episode is the more colourful, tabloid version.  It involves\na drunken feast, the courtesan Thais persuading Alexander to burn down the palace.\nA brief outline of what she said in her speech; all the hardships of wandering\nthrough Asia had been rewarded by revelling luxuriously in the palace of the\nPersians. But it would be even sweeter a pleasure by ending the party by setting it\non fire. Alexander was urged on by his companions. He picked up a firebrand and\nwas followed by Macedonians who helped in setting fire to the palace. He quickly\nrepented and ordered the fire to be put out.",
+        "marks": null
+      },
+      {
+        "id": "general-guidance",
+        "kind": "point",
+        "verbatim": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.765244291400683,
+            0.9579987210938709,
+            0.783242993569997
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.6205411147229505,
+              0.9580026744585923,
+              0.7798750660273522
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "answerPresentation": "reference"
+  },
+  {
+    "id": "clas-2012-hl-t2iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iiib",
+    "questionRef": "2012 HL Topic 2(iii) Q(b)",
+    "questionText": "(b) In what ways does Arrian’s account differ from Plutarch’s account?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks. Two developed points: 8, 7.\nArrian’s account is quite different. It is shorter.  It says that (against the advice of\nParmenio, who pointed out that he was burning down his own property), Alexander\ndecided as a matter of strategy, to burn down the palace at Persepolis. His act was\nretribution for the destruction the destruction of Athens. Arrian condemns it as a bad\npolicy. Plutarch describes it as an impulsive act.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.3017353213938682,
+            0.7658381156287114,
+            0.781563386861721,
+            0.7826491693419685
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.7953154140300253,
+            0.9579987210938709,
+            0.8133141161993394
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.050396790649689195,
+              0.7892503338160235,
+              0.9580026744585923,
+              0.902605396183688
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "the burning of Persepolis by Alexander as described by Plutarch."
+  },
+  {
+    "id": "clas-2012-hl-t2iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iiic",
+    "questionRef": "2012 HL Topic 2(iii) Q(c)",
+    "questionText": "(c) In your opinion, which is the more believable account? Give reasons for your answer.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks: 7, 3. The question calls for an opinion and ‘reasons’; there must\nalso be reference to both texts for full marks.\nCandidates may find either way, as long as their opinion is backed up by some\ncontextual information eg. other examples of Alexander’s behaviour or other\nexamples from the writing  style of Plutarch and Arrian which suggest  their\nreliability (or otherwise).",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.3017353213938682,
+            0.7658381156287114,
+            0.781563386861721,
+            0.7826491693419685
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.2959023886586703,
+            0.7959092382580537,
+            0.42024287321561216,
+            0.8127202919713109
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.8252040110970903,
+            0.9579987210938709,
+            0.8433852388286817
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.12968709016099292,
+              0.9580026744585923,
+              0.2429752733275016
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "the burning of Persepolis by Alexander as described by Plutarch.\n\nArrian’s account"
+  },
+  {
+    "id": "clas-2012-hl-t2iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2012-higher-alexander-t2iv",
+    "questionRef": "2012 HL Topic 2(iv)",
+    "questionText": "Alexander was one of the most successful military commanders of all time. In your view, what qualities made him so successful? Refer to the prescribed texts in your answer.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points: 13,13,12,12. This question asks candidates\nto refer to the ‘texts’ therefore this will be required for full marks. However,\nthere is no need to refer to both texts at equal length.\nCandidates will be expected to engage with the aspect of the question which\ncalls for ‘your view’ for full marks.\nThis is a broad question and candidates may limit the number of examples they use\nfor his military brilliance. Four qualities, developed and supported by examples, will\nsuffice. However, candidates may also present a longer list with less development\nfor high marks – still requiring support from examples. Examples include: strategy\n– his clever formation and tactics at Gaugamela or his use of cavalry at the\nHydaspes; determination – his taking of Tyre; innovator - his tactics against the\nThracians (getting his men to lie down under the carts) or his building of the\nscaffolding to reach the Rock of Aornos; personal bravery – the Mallian siege;\nrapport with and inspiration to his men – his speech before the Battle of Issus and\ntheir devastation when they think he is dead after the Mallian siege; ability to use\ngeographical and weather conditions – using the current  at the Granicus and\ncrossing the Hydaspes. A good strategist; the coastal policy. Making the decision\nto secure potential trouble spots in Greece before embarking on his Asian campaign.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "The scheme labels this answer (iii); the printed question is (iv).\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05040153468735503,
+            0.870421493421541,
+            0.9579987210938709,
+            0.9034557206613717
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.26766334075855586,
+              0.9580026744585923,
+              0.5651470117212959
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t3ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(i)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3ia",
+    "questionRef": "2012 HL Topic 3(i) Q(a)",
+    "questionText": "(a) According to Sallust, what qualities had made Rome great in its earlier history?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks. Three qualities: 7, 7, 6.\nA preference for action rather than talk; cultivation of good morals at home and at\nwar; respect for the gods; “boldness in warfare and justice when peace came.”",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.11888574704421671,
+            0.9579987210938709,
+            0.1521024817242475
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.16410320218555152,
+            0.9579987210938709,
+            0.18210183186655657
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.6358940418860268,
+              0.9580026744585923,
+              0.6878107164187025
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "“At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.” (Sallust, The Greatness and Decline of Rome )"
+  },
+  {
+    "id": "clas-2012-hl-t3ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(i)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3ib",
+    "questionRef": "2012 HL Topic 3(i) Q(b)",
+    "questionText": "(b) How does Sallust account for the decline of Rome?",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks. Three developed points: 10, 10, 10.\nHe blames the nobility, especially Sulla and his part for looting and cruelty, greed\nand power-seeking. He says that lust for money and power led to insolence, deceit\nand neglect of the gods.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.11888574704421671,
+            0.9579987210938709,
+            0.1521024817242475
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.19417425232658478,
+            0.9579987210938709,
+            0.21217288200758982
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.6972525371685239,
+              0.9580026744585923,
+              0.7645621576383007
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "“At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.” (Sallust, The Greatness and Decline of Rome )"
+  },
+  {
+    "id": "clas-2012-hl-t3iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3iia",
+    "questionRef": "2012 HL Topic 3(ii) Q(a)",
+    "questionText": "(a) Describe the circumstances which led to the formation of the First Triumvirate of Caesar, Pompey and Crassus.",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks. Three explained points: 9, 8, 8.\nThe hard-line stance of the Senate encourages the three men to unite in search of\npower.  They had refused Caesar the right to stay outside the city (to claim his\ntriumph) and to be appointed consul in absentia.  They frustrated Pompey in his\nattempts to settle his army and ratify his eastern conquests. Crassus was jealous of\nPompey and hungry for power. Each of the three men believed they could use each\nother for his own advantage.",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.23920913660044907,
+            0.9579987210938709,
+            0.27224329135197073
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.773937352929193,
+              0.9580026744585923,
+              0.8872924877946364
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t3iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3iib",
+    "questionRef": "2012 HL Topic 3(ii) Q(b)",
+    "questionText": "(b) Explain why the First Triumvirate broke up.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks. Two explained reasons: 8, 7.\nThe deaths of Julia and Crassus were the catalysts for the rift between Pompey and\nCaesar.  The personal bond between them was now broken and other factors\nincluded: Pompey’s jealousy of Caesar’s series of successes in Gaul; the attempt by\nthe senatorial party to win Pompey away from Caesar by playing on his fear and\njealousy and by flattering him.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.28431571181199894,
+            0.9579987210938709,
+            0.302314341493004
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.050396790649689195,
+              0.12968709016099292,
+              0.9580026744585923,
+              0.22764902534710849
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t3iic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3iic",
+    "questionRef": "2012 HL Topic 3(ii) Q(c)",
+    "questionText": "(c) Give an account of Crassus’ disastrous invasion of Parthia in 54 BC.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "10 marks. A brief account.\nCrassus received Syria as his province and decided to cross the Euphrates directly\ninto Parthia, greedy for military glory.  His men at Carrhae were not prepared for\nthe Parthian method of attack (cavalry with bows and arrows). Crassus did not alter\nhis tactics to suit the battle and after a botched attempt to parley, was killed with all\nof his men.",
+        "marks": null
+      },
+      {
+        "id": "general-guidance",
+        "kind": "point",
+        "verbatim": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.31431507101534667,
+            0.9579987210938709,
+            0.3323137006963517
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.050396790649689195,
+              0.23709088234581935,
+              0.9580026744585923,
+              0.33498617394856106
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "answerPresentation": "reference"
+  },
+  {
+    "id": "clas-2012-hl-t3iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3iii",
+    "questionRef": "2012 HL Topic 3(iii)",
+    "questionText": "Discuss the role of the dictator Sulla in the early careers of Pompey and Caesar.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points: 13, 13, 12, 12 with at least one on each\ncharacter. There is no need for equal treatment of Pompey and Caesar in\ncandidates’ answers.  Question requires discussion/judgement.\nWhile Caesar was a young man, Sulla was dictator of Rome. He had his eye on\nCaesar, because Caesar was nephew by marriage of Marius, Sulla’s great enemy.\nHe said that he saw in Caesar ‘many Mariuses’. Sulla tried to end Caesar’s marriage\nto Cornelia, daughter of Cinna, but the young Caesar refused. Sulla confiscated her\ndowry. With Sulla’s proscriptions, Caesar went into hiding and had to bribe one of\nSulla’s commanders two talents to allow him to escape.\nPompey’s father had fought alongside Sulla against Marius. Pompey inherited his\npolitics and the loyalty of his legions. When Sulla returned from the east, Pompey\nraised three legions in his support. When Sulla became dictator, Pompey married\nhis daughter (who died in childbirth). Pompey was sent to Sicily and Africa by\nSulla and was hugely successful, hailed as ‘imperator’ by his troops. On his return,\nSulla refused his request for a triumph, but then gave in, calling him ‘magnus’ –\npossibly ironically.  Pompey pointed out to Sulla that more people worship the\nrising than the setting sun.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.35942164622689654,
+            0.9579987210938709,
+            0.37742027590790156
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.050396790649689195,
+              0.3443613329905638,
+              0.9580026744585923,
+              0.6265055795015719
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t3iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 3(iv)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2012-higher-republic-t3iv",
+    "questionRef": "2012 HL Topic 3(iv)",
+    "questionText": "“Cicero was always far too fond of praise and too concerned about what people thought of him.” (Plutarch, Life of Cicero) From your reading of Plutarch and of Cicero’s Letters, discuss whether this is a fair assessment of Cicero.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points supported by the texts. At least one point\nfrom each writer: 13, 13, 12, 12.\nPlutarch’s Life and Cicero’s Letter to Lucius are the two main sources here.\nCandidates may agree or disagree with this view but will probably agree.  In the\nletter, he shows his impatience to have what he regards as his major contribution to\nRome’s history immortalised.  He urges Lucius to record his handling of the\nCatiline Conspiracy and flatters his genius. He even suggests strongly that Lucius\nshould not be too worried about being biased towards Cicero in his account of the\nevents.  He describes the episode putting himself in a favourable light.  He is\nshameless in his self-promotion and his vanity and self-importance are obvious.\nPlurarch says that early in his career, Cicero was told by the Oracle at Delphi not to\nworry about the opinion of the multitude, but to make his own name. But Cicero\ndid care a great deal about what people thought. On his way home from Sicily, he\nwas bitterly disappointed to hear that Rome was not full of the stories of his great\ndeeds.   Plutarch says  that  his excessive desire  for praise often coloured  his\njudgement and even caused him to overstep the mark in some of his comments. He\ndescribes how Cicero methodically set about ‘networking’ around Rome so that he\nwould know everyone and be known by them. He made himself hateful to the\npeople by constantly boasting about himself, both in his writings and his speech. He\nclaimed that it was only due to his brilliance that Munatius was acquitted and often\nattacked people verbally just to raise a cheap laugh. He was totally miserable when\nhe was forced to leave Rome – away from fame and fortune. He boasted of having\nrestored peace to Cilicia.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "The scheme labels this answer (i); the printed question is (iv).\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.40445656674491537,
+            0.9579987210938709,
+            0.4825974416846051
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.050396790649689195,
+              0.6512070952706364,
+              0.9580026744585923,
+              0.9026454874554918
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.11454757833493771,
+              0.9580026744585923,
+              0.24298861291884324
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t4ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4ia",
+    "questionRef": "2012 HL Topic 4(i) Q(a)",
+    "questionText": "(a) Augustus boasted that he had transformed the appearance of the city of Rome. Outline his achievements in making Rome a more beautiful city.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks.  Three specific examples: 7, 7, 6.  This question refers to the\naesthetic improvements.\nAugustus commissioned many public works, including the renovated Forum,\nTemple of Mars, Temple of Apollo on the Palatine, Temple of Jupiter on the\nCapitoline.  In the names of members of his family he also built a Temple of\nHercules and the Muses, Hall of Liberty, Temple of Saturn, a theatre and an\namphitheatre. He claimed to have “found Rome a city of brick and left it a city of\nmarble.”",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.5494735246599428,
+            0.9579987210938709,
+            0.5825077156556191
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.2830029283302906,
+              0.9580026744585923,
+              0.4116840755583453
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t4ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4ib",
+    "questionRef": "2012 HL Topic 4(i) Q(b)",
+    "questionText": "(b) Augustus also made Rome a safer city to live in. How did he achieve this?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks. Two examples: 8, 7. This question refers to the safety of the city.\nHe organised the city into districts and wards and put each area under the control of\na magistrate. He organised vigils or night-watchmen to guard against fires and sent\narmed soldiers into very rough areas. Height of buildings.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.5945802086039563,
+            0.9579987210938709,
+            0.6125788382849614
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.42112600505483516,
+              0.9580026744585923,
+              0.48836885507012495
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t4ic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4ic",
+    "questionRef": "2012 HL Topic 4(i) Q(c)",
+    "questionText": "(c) Augustus sought to restore traditional morality in Rome. What measures did he take to bring this about?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks. Two measures: 8, 7.\nAugustus introduced laws against extravagance, adultery, fornication and bribery.\nHe promoted traditional marriage. He revived traditional ceremonies and festivals\nwith religious rites. He built and repaired many temples (86 according to himself).\nHe became Pontifex Maximus and increased the numbers of priests in Rome.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.6245795678073041,
+            0.9579987210938709,
+            0.6576137950471348
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.4978107845666148,
+              0.9580026744585923,
+              0.5804466167678953
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t4iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4iia",
+    "questionRef": "2012 HL Topic 4(ii) Q(a)",
+    "questionText": "(a) In what ways did Nero succeed in ruling Rome well in this period?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks. Two developed points: 10, 10.\nEarly on, Nero was much under the influence of his mother, Agrippina, his tutor,\nSeneca and his adviser, Burrus. He promised to model himself on Augustus. At\nfirst he was merciful and generous, he kept personal and state matters separate and\nboosted the power of the Senate. Seneca and Burrus “collaborated in controlling the\nemperor’s perilous adolescence.” Nero ended secret trials and tried to cut down on\nthe corruption of court favourites and freedmen.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.6847218130659887,
+            0.9579987210938709,
+            0.7027205152353029
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.7145387191953682,
+            0.9579987210938709,
+            0.7327199469269596
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.5898218483076771,
+              0.9580026744585923,
+              0.7031903227644621
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "The first five years of Nero’s reign are generally seen as a success."
+  },
+  {
+    "id": "clas-2012-hl-t4iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4iib",
+    "questionRef": "2012 HL Topic 4(ii) Q(b)",
+    "questionText": "(b) Explain how the deterioration in Nero’s behaviour affected the city of Rome in his later reign.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks. Three developed points: 10, 10, 10.\nThe deterioration in his behaviour affected the mood and morale of the city in that\nhis personal vanity became an obsession and far more important to him than matters\nof state. He murdered his mother, wreaked horrible vengeance on the Christians\nafter the fire and took over a huge area of the centre of Rome for his personal estate.\nThis caused a great deal of resentment and as he decimated the senatorial class with\na series of murder/forced suicides, there was a conspiracy against him which failed.\nThis was followed by a revolt in Gaul which spread to other provinces. Rome was\nnow like a rudderless city which contained a personal fiefdom, there was an air of\nfear because of the number of deaths and anyone who tried to speak sensibly to him\nwas suspected of disloyalty and got rid of. He surrounded himself with sycophants\nand so the rule of the city was neglected while he obsessed about his poetry\ncompetitions.  He had grandiose plans which came to nothing and the people\nrejoiced when he died.\nSome candidates may question the bias of the sources and will receive credit for\nthat. However, that is not necessary for high marks.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.6847218130659887,
+            0.9579987210938709,
+            0.7027205152353029
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.7446097693364014,
+            0.9579987210938709,
+            0.7627909970679929
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.7125655180553544,
+              0.9580026744585923,
+              0.9026187357750295
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.050396790649689195,
+              0.11454757833493771,
+              0.9580026744585923,
+              0.19700986897766387
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "The first five years of Nero’s reign are generally seen as a success."
+  },
+  {
+    "id": "clas-2012-hl-t4iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4iii",
+    "questionRef": "2012 HL Topic 4(iii)",
+    "questionText": "Many historians regard Corbulo as the greatest general of the age. Write an account of Corbulo’s military successes.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points: 13, 13, 12, 12.\nThe main features of Corbulo’s career are: a very successful campaign against the\nChauci while commander in Germany in AD 47. The Emperor Claudius stopped\nhim from following up this success. Corbulo was very strict and very efficient (he\ngot his men to build a canal from the Rhine to the Meuse). He organised the army\nin the east as governor of Asia. He fought against Parthia (who had won a great\nvictory against the Romans four years earlier) in AD 58. He took over Armenia and\ninstalled the well-disposed Tigranes as king. He fought again in AD 61 and finally\nmade peace with the Parthians. In AD 67 Nero invited him to Greece and forced\nhim to commit suicide.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.7898272516608521,
+            0.9579987210938709,
+            0.822861551388992
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.050396790649689195,
+              0.20638502801966663,
+              0.9580026744585923,
+              0.3656385974115683
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2012-hl-t4iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-higher-historians-t4iv",
+    "questionRef": "2012 HL Topic 4(iv)",
+    "questionText": "In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or partisanship.” Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise?",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points supported by reference to the text: 13, 13, 12,\n12. This question calls for an opinion. For full marks, candidates must engage\nwith that aspect of the question. There must also be clear reference to the\nAnnals as required by the question.\nCandidates may contest Tacitus’ claim as his bias against Tiberius is very clear. He\ndoes give a very detailed and clear account of events in general, but his dislike of\nTiberius  is obvious. This awareness  is necessary for high marks.  He  is not\nespecially kind to Augustus either in that he devotes far more time to the accounts\nof his detractors than his admirers after his death, but the real vitriol is reserved for\nTiberius whom he patently loathes. Even in the earlier part of Tiberius’ reign, when\nhe does good things, Tacitus imputes only the worst of motives to him. When he\ndoes something good,  it is only out of hypocrisy and deceitfulness according to\nTacitus. He does acknowledge that good things were done, but he never allows that\nTacitus’ motives were good, only cruel and immoral. His generosity was insincere\nand if he did good deeds, it was for the wrong reasons. Without being very specific\non the facts, he paints a picture of a vicious, arrogant and mean tyrant.  Without\nfully backing it up, he implies that Tiberius brought about the death of Germanicus,\nand there is a very interesting contrast in the language Tacitus uses when describing\nGermanicus (it is always flattering). He even implies that Tiberius was responsible\nfor public ruin, his actions against Sejanus and his friends portray him as the enemy\nof the city itself. The language he uses when describing Tiberius is always loaded\nand thus, his claim to be impartial and without indignation, while possibly made\nwith sincerity, does not really hold up.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid. Examiners will make use of the full range of marks available for each question or sub- question."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05040153468735503,
+            0.8499694969195368,
+            0.9579987210938709,
+            0.8829321057099911
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.050396790649689195,
+              0.37508045441027915,
+              0.9580026744585923,
+              0.733856230814369
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

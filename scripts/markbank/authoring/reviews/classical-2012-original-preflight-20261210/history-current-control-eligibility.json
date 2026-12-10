@@ -1,0 +1,401 @@
+{
+  "at": "2026-12-10T16:33:55.728Z",
+  "status": "26_NEW_SOURCE_HEADERS_NOT_SUPPORTED_BY_CURRENT_RECOGNIZER_24_EXISTING_CONTROLS_STILL_PASS",
+  "scope": "Pure helper eligibility check, not component, UI or source acceptance. No shared or product files changed.",
+  "observedHead": "b7e5c421fe54db0cb404f984b026be65af2f2070",
+  "helperSha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+  "proposalsSha256": "eb0749504a73981dd0d0d61bd73049ba20d85495333afffe3114d54a064dd247",
+  "cases": [
+    {
+      "id": "clas-2012-hl-t1ia",
+      "totalMarks": 40,
+      "allocations": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "sourceFirstLine": "40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t1ii",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points: 13, 13, 12, 12. This question calls for a",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t1iii",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points:  13, 13, 12, 12.  This question calls for a",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t1iva",
+      "totalMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "sourceFirstLine": "30 marks. Three reasons: 10, 10, 10.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t1ivb",
+      "totalMarks": 20,
+      "allocations": [
+        10,
+        10
+      ],
+      "sourceFirstLine": "20 marks. Two developed points: 10, 10. Candidates must agree or disagree",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2ia",
+      "totalMarks": 20,
+      "allocations": [
+        7,
+        7,
+        6
+      ],
+      "sourceFirstLine": "20 marks. Three examples explained: 7, 7, 6.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2ib",
+      "totalMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "sourceFirstLine": "Three developed points: 10, 10, 10.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iia",
+      "totalMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "sourceFirstLine": "15 marks. Two reasons: 8, 7.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iib",
+      "totalMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "sourceFirstLine": "25 marks. Three developed points: 9, 8, 8.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iic",
+      "totalMarks": 10,
+      "allocations": [
+        5,
+        5
+      ],
+      "sourceFirstLine": "10 marks. Two aspects of Alexander’s character: 5, 5.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iiib",
+      "totalMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "sourceFirstLine": "15 marks. Two developed points: 8, 7.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iiic",
+      "totalMarks": 10,
+      "allocations": [
+        7,
+        3
+      ],
+      "sourceFirstLine": "10 marks: 7, 3. The question calls for an opinion and ‘reasons’; there must",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t2iv",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points: 13,13,12,12. This question asks candidates",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3ia",
+      "totalMarks": 20,
+      "allocations": [
+        7,
+        7,
+        6
+      ],
+      "sourceFirstLine": "20 marks. Three qualities: 7, 7, 6.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3ib",
+      "totalMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "sourceFirstLine": "30 marks. Three developed points: 10, 10, 10.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3iia",
+      "totalMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "sourceFirstLine": "25 marks. Three explained points: 9, 8, 8.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3iib",
+      "totalMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "sourceFirstLine": "15 marks. Two explained reasons: 8, 7.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3iii",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points: 13, 13, 12, 12 with at least one on each",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t3iv",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points supported by the texts. At least one point",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4ia",
+      "totalMarks": 20,
+      "allocations": [
+        7,
+        7,
+        6
+      ],
+      "sourceFirstLine": "20 marks.  Three specific examples: 7, 7, 6.  This question refers to the",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4ib",
+      "totalMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "sourceFirstLine": "15 marks. Two examples: 8, 7. This question refers to the safety of the city.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4ic",
+      "totalMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "sourceFirstLine": "15 marks. Two measures: 8, 7.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4iia",
+      "totalMarks": 20,
+      "allocations": [
+        10,
+        10
+      ],
+      "sourceFirstLine": "20 marks. Two developed points: 10, 10.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4iib",
+      "totalMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "sourceFirstLine": "30 marks. Three developed points: 10, 10, 10.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4iii",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points: 13, 13, 12, 12.",
+      "recognized": false
+    },
+    {
+      "id": "clas-2012-hl-t4iv",
+      "totalMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceFirstLine": "50 marks. Four developed points supported by reference to the text: 13, 13, 12,",
+      "recognized": false
+    }
+  ],
+  "positive2011Controls": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3ia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t6ia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9ia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "recognized": true
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "recognized": true
+    }
+  ],
+  "referenceCandidates": [
+    "clas-2012-hl-t1ib",
+    "clas-2012-hl-t2iiia",
+    "clas-2012-hl-t3iic"
+  ],
+  "constraint": "Preserve the exact printed2012 headings. Do not synthesize a simpler first line just to satisfy the shared parser; do not import these26 as if the allocation UI recognizes them.",
+  "owner": "Claude owns any shared recognition/control extension. Separate follow-up, does not change footer81251 or PR571.",
+  "required": "Review whether the existing response family can safely admit each exact2012 source header, including the two-speech20(10,10)/20(10,10) structure and the30-mark response whose scheme header gives10,10,10 without printing30. Regression coverage must retain the existing false-positive guard."
+}

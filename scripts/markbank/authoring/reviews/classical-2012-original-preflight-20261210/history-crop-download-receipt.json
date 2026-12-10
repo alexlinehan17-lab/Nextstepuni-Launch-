@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-10T16:28:36.006048+00:00",
+  "run": 48592057017,
+  "job": 149314380685,
+  "status": "REMOTE_RENDER_SUCCESS_ALL_ARTIFACT_BYTES_VERIFIED_ACTUAL_REVIEW_PENDING",
+  "artifact": 16427310998,
+  "archiveSha256": "d6011d7d535668ab55490993cadd7bbb306fddc8592986b44b3bb7fa4efebbda",
+  "bytes": 6045383,
+  "uniqueImages": 69,
+  "sheets": 6,
+  "regions": 75,
+  "allMemberHashesVerified": true,
+  "freeBytesBefore": 7618793472
+}

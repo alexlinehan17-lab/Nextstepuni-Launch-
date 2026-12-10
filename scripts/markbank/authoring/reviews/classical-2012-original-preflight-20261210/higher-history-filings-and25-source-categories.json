@@ -1,0 +1,644 @@
+{
+  "at": "2026-12-10T16:24:56.301915+00:00",
+  "status": "ORIGINAL_BASED_OWNER_FILINGS_AND25_SOURCE_CATEGORY_PREPARATION_NOT_INDEPENDENT_ACCEPTANCE",
+  "sourceContractSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+  "catalogSha256": "e0c2e6521c998beae4104687d77907f40e94b35b7914014090232216b8a6da2f",
+  "registrySha256": "63e91dcd059c0f74956ea5985fb5471daf8445fe9fc80dd971f0ce6c1f5b92c6",
+  "current2012FilingsReadBeforeThisDecision": false,
+  "current2012AuthoredInventoryPreviouslyRead": true,
+  "authoredInventoryResult": "zero2012 authored records",
+  "filings": [
+    {
+      "sourceKey": "t1ia",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Political debate over imperial punishment at Mytilene: the respective arguments of Cleon and Diodotus."
+    },
+    {
+      "sourceKey": "t1ib",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Athenian Assembly decision on the Mytilenians and its implementation."
+    },
+    {
+      "sourceKey": "t1ii",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "The role of naval power in the Peloponnesian War."
+    },
+    {
+      "sourceKey": "t1iii",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Alcibiades’ political ambition and shifting allegiance, assessed against the historical text."
+    },
+    {
+      "sourceKey": "t1iva",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Thucydides’ reasons for the historical scale of the Peloponnesian War. The catalog has no historiography heading; Power and Identity is the broad historical fit."
+    },
+    {
+      "sourceKey": "t1ivb",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Historical evaluation of Thucydides’ assessment, including permitted comparisons with later wars; not a philosophical-text task."
+    },
+    {
+      "sourceKey": "t2ia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Alexander’s adoption of orientalism and its implications for rule and identity."
+    },
+    {
+      "sourceKey": "t2ib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Macedonian responses to the ruler’s orientalism."
+    },
+    {
+      "sourceKey": "t2iia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Tyre’s defensive advantages in the historical military campaign."
+    },
+    {
+      "sourceKey": "t2iib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Alexander’s tactics and means of capturing Tyre."
+    },
+    {
+      "sourceKey": "t2iic",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Alexander’s character as a commander in the siege and capture of Tyre, not a mythological hero."
+    },
+    {
+      "sourceKey": "t2iiia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "The historical burning of Persepolis in Plutarch’s account."
+    },
+    {
+      "sourceKey": "t2iiib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Comparison of historical accounts of the burning of Persepolis; the broad historical heading is the best available catalog placement."
+    },
+    {
+      "sourceKey": "t2iiic",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Reasoned evaluation of Arrian and Plutarch as accounts of Alexander’s action; historiography, not Philosophy or World of Heroes."
+    },
+    {
+      "sourceKey": "t2iv",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Qualities of Alexander as a successful historical military commander."
+    },
+    {
+      "sourceKey": "t3ia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Sallust’s account of the moral and civic qualities behind Roman power."
+    },
+    {
+      "sourceKey": "t3ib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Sallust’s analysis of Rome’s political and moral decline."
+    },
+    {
+      "sourceKey": "t3iia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Political circumstances and interests behind the First Triumvirate."
+    },
+    {
+      "sourceKey": "t3iib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Causes of the breakup of the First Triumvirate."
+    },
+    {
+      "sourceKey": "t3iic",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Crassus’ invasion and military defeat in Parthia."
+    },
+    {
+      "sourceKey": "t3iii",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Sulla’s exercise of power and influence over the early careers of Pompey and Caesar."
+    },
+    {
+      "sourceKey": "t3iv",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Cicero’s self-promotion and political reputation, evaluated through Plutarch and the Letters."
+    },
+    {
+      "sourceKey": "t4ia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-art-and-material-culture"
+      ],
+      "reason": "The part asks specifically about aesthetic improvements to the built city. Its scheme covers the Forum, temples, halls, theatre and amphitheatre; Art and material culture covers the complete architectural scope, while Temples alone is too narrow."
+    },
+    {
+      "sourceKey": "t4ib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Urban safety policy and organisation, including vigils and magistrates. The ask concerns administration rather than architectural appearance."
+    },
+    {
+      "sourceKey": "t4ic",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Augustus’ laws and measures to restore traditional morality. Religious ceremonies and temple repair are evidence within civic policy, not a standalone mythology or temple-description ask."
+    },
+    {
+      "sourceKey": "t4iia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Nero’s early government and administration."
+    },
+    {
+      "sourceKey": "t4iib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Effects of Nero’s later conduct on Rome and its governance."
+    },
+    {
+      "sourceKey": "t4iii",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Corbulo’s military career and successes."
+    },
+    {
+      "sourceKey": "t4iv",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "canonicalReason": "The paper explicitly uses the ten-topic syllabus examined to2022; current curriculumRegistry retains these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Tacitus’ historical bias and claim to impartiality in writing about imperial power. The catalog has no historiography heading; the broad historical fit is explicit."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Both original2012Higher PDFs are SHA-bound and visually identified; no recording/video. Hosted source links remain a later concrete-card check.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "75 own source regions prepared with normalized endpoints and complete text matches, including three guidance continuations. Actual crop inspection is in remote run48592057017 and not accepted yet.",
+      "acceptanceChecks": [
+        "Source-to-render coverage with exact page/region provenance.",
+        "Actual question plus required sources usable at phone/laptop sizes; no inert source labels.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Printed question wording, labels and marks retained. Original full-page review is complete; crop and current phone/laptop readability remain pending.",
+      "acceptanceChecks": [
+        "All original content retained; official source identity verified.",
+        "Default/enlarged phone and laptop views readable, complete and correctly ordered.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Carry every shared stem for Mytilene, Thucydides, orientalism, Sallust and Nero. Two Persepolis follow-ups need explicit neutral event/account context without sibling commands or marks.",
+      "acceptanceChecks": [
+        "Per-card dependency checklist with source pages/regions.",
+        "Every repeated presentation and device preserves all required sources.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "29 separately priced printed tasks; no finite within-task answer-choice pool. Whole-paper choice is examination selection, not combinations. Required speeches/characters/writers remain requirements inside the complete response.",
+      "acceptanceChecks": [
+        "Exact word/part/option counts agree with source.",
+        "Both device renders preserve hierarchy and all supporting material.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill questions in this bounded batch.",
+      "acceptanceChecks": [
+        "Original gap count, sequence, word bank and instructions all retained.",
+        "Target-answer mapping checked against official scheme without tariff changes.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No question table/grid. The scheme’s sequences of allocations are retained; they are not prices for whichever named examples happen to appear first.",
+      "acceptanceChecks": [
+        "Cell-by-cell content/structure matches the original.",
+        "All inputs readable; no solutions leak before reveal.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Flexible analytical guidance accepts other valid material. Do not assign named facts to the13/13/12/12 or7/7/6 slots. T1i(a) specifically requires20 on each speech, with two10 allocations within each.",
+      "acceptanceChecks": [
+        "Read the subject-specific / and // convention, plus ANY/AND/OR and answer-count instructions.",
+        "Verify independent points, mutual exclusivity, response cap, whole-task scope and any partial award.",
+        "Check all accepted answers and parenthetical limitations survive. A repeated synonym must not increase the score.",
+        "Chemistry 2012: either accepted independent point alone earns3; both earn5; synonyms within one point count once.",
+        "Agricultural Science 2025: either first correct breed earns5 and the second1.",
+        "Engineering 2017: only the chosen alternative route counts, using3+2 within it.",
+        "No substring split changes wording, joins a qualification to the wrong alternative, or creates additional possible marks."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "General introduction applies to all29; quote complete own guidance once per response. No duplicate cards for illustrative scheme examples.",
+      "acceptanceChecks": [
+        "Verify whether the pool is interchangeable across responses or tied to named categories, descriptions, drawings or text references.",
+        "Verify repeated language/partial-credit rules really have identical applicability.",
+        "Review guidance fields not covered by the detector before implementing the broader package claim.",
+        "Home Economics 2018 keeps all floor-covering descriptions paired with their correct properties; three chosen coverings score4+1+1 each.",
+        "Agricultural Science 2021 accepts pool appears once but still supports the source’s required distinct responses.",
+        "Japanese 2015 retains all seven options, anyfive selection and the content-dependent expression cap."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep official command-word/evaluation requirements and source-label corrections after reveal; no maintenance notes in the learner’s question.",
+      "acceptanceChecks": [
+        "Check complete condition antecedents, such as “If an answer is supplied in the wrong language”.",
+        "Verify any claimed per-detail marks against the published row and general allocation notes.",
+        "For source discrepancies, compare both paper and scheme and preserve the actual discrepancy rather than silently repairing the answer.",
+        "Russian 2021 conditional language rule remains conditional and retains the listening exception.",
+        "Japanese 2011 preserves the printed d.で discrepancy while allowing the actual paper option to be understood.",
+        "A note that no official per-detail allocation exists cannot coexist with an allegedly official per-detail score.",
+        "No answer or no standalone allocation uses confidence-only, with an honest whole-question total where established."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "All29 printed totals independently reconcile to each of16 optional50-mark questions. The800 available optional marks are not the300-mark examination total. No source contradiction exists at HigherT10i(a), which is outside this batch.",
+      "acceptanceChecks": [
+        "Check the original question grouping, printed per-part labels and total; shared presentation marks cannot be assigned to one part merely for implementation convenience.",
+        "Read general partial-credit rules and deductions as well as the local row.",
+        "Test every alternative method, partial outcome, cap and selection order against the source.",
+        "Chemistry one correct independent point3/two5; AgScience either first breed5/second1; Economics any first correct gap9/next4/next4.",
+        "DCG 2018 part(a)=15 with sharedwhole Q4 presentation2 separately identified; DCG 2017 whole assembly=42.",
+        "Biology 2021(f) and2020(d) do not claim guaranteed standalone3/7;2017full (b)=27 only with(i)+(ii).",
+        "Physics 2017 exposes7or4; AncientGreek scansion6+metre4; Mandarin number1+measureword1.",
+        "Business chart25 and calculations-only12 are alternative routes, never37.",
+        "Lithuanian discussion earns5 only with the source requirements; names/fragments alone cannot claim full5."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawing is required in these29 historical tasks.",
+      "acceptanceChecks": [
+        "Compare full diagram and allocation together, including hidden detail, axes, section labels and alternative routes.",
+        "Ensure apparent scheme crops do not replace the original question diagram.",
+        "Verify the displayed mark total applies to the exact figure/task, not one component or the whole parent question.",
+        "Construction 2017 supplies complete slump and cube test alternatives with diagrams and note8+sketch8.",
+        "DCG 2017 completeassembly is42; a3-mark bracket alone is never shown as the whole answer.",
+        "Maths 2012 question retains its circle information and diagram; solution scale remains0/4/7/10.",
+        "No source labels, axes, alternatives or continuation disappear at phone width."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All29 have published guidance. Three whole totals have no component split:10 impression,25 impression,10 brief account. Preserve these as complete reference guidance with no invented sentence prices or false no-answer notices.",
+      "acceptanceChecks": [
+        "Inspect source pages including introductions, adjacent continuations, and complete quality tables.",
+        "Check whether a notice-only claim is actually true for all relevant rows and rubric fields.",
+        "Verify generic English criteria correspond to the exact requested single text and subquestion.",
+        "Finnish 2011, Croatian 2016 and Music 2023 deferred Q2 do not borrow another essay/composition rubric; confidence-only where no published guide exists.",
+        "English retains full exact P/C/L/M criteria and task guidance, including unusual printed2015 overlapping bands.",
+        "Irish/French/German/Italian/Japanese/Russian complete lower bands and conditional caps remain available.",
+        "A title-only source is never represented as a model answer or selectable correct response."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Long scheme narratives remain full guidance, not compulsory factual checklists. T2iv explicitly permits a longer less-developed supported list; do not enforce exactly four named events.",
+      "acceptanceChecks": [
+        "Read source headings and allocation, not just length or sample-like vocabulary.",
+        "Check whether examples are alternatives rather than cumulative required points.",
+        "Verify lower bands, opinion/text-reference requirements and cross-page continuation.",
+        "Croatian 2019 shows all seven illustrative responses at a whole-question total of 5, with no seven separate 5-mark items.",
+        "Portuguese 2015 includes page continuation and closing quotation; Polish 2019 and Romanian 2012 include all continuation paragraphs.",
+        "Classics analytical examples analytical prose retains whole-point structure instead of scoring each sentence.",
+        "Lithuanian 2026 earns5 for a discussed point with opinion/reference, not a copied fragment."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Full original answer blocks retained; T1iii,T3iv,T4iib span two physical scheme pages. T2iv/T3iv scheme question-label errors are recorded and aligned to the correct paper ask.",
+      "acceptanceChecks": [
+        "Check exact question identity and full continuation; nearby material can belong to a different part.",
+        "Verify restored text does not acquire invented per-sentence marks or lose whole-task allocation.",
+        "Confirm labels such as Note/Sketch and table headers are functional source content.",
+        "Accounting 2011 and2019 rows contain the full published explanation while preserving whole 8 and no invented splits.",
+        "Every previously fake more/examples/criteria panel opens or displays the complete actual source content.",
+        "Accepted alternative Music answer4, Maths r² qualification and Russian conditional lead-in survive verbatim.",
+        "Question/answer scope and total remain correct after all text is restored."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long revealed guidance must be available before assessment and fully readable in the current approved panes and source reader; not yet visually tested.",
+      "acceptanceChecks": [
+        "Entire passage/document/choice set verified against source and available before answer.",
+        "Opening the card reveals context needed to understand the task.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No Maths question in this batch.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Preserve original Greek/Roman names, curly quotes and printed source typos; compare actual crops. No guessed glyph replacement.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting apostrophe-copy applicability.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealed answers need complete native text and all original source regions; actual UI review pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No app-added question underline. Preserve any meaningful printed emphasis in original sources.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Published allocations assess the complete own task, never its parent50 where the task is20/30etc. T1ia retains the printed two-speech20/20 structure.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "T2iiic prints7,3 but does not publish named fixed prices for selecting a historian. Opinion/reasons/both-text requirements stay explicit; neither answer is prescribed as the correct stance.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "No equal division, borrowing from another year or pricing unpriced examples. Three whole-total tasks stay whole; all26 allocation sequences come from their own scheme.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Zero, pending, partial, full and saved/restored assessment states require implementation checks against the printed maxima. This source receipt is not numeric-control acceptance.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    }
+  ],
+  "limitations": "Owner decisions from the originals and shared registry/catalog. No independent second-reader acceptance, source-crop visual acceptance, authored import, UI/control or release acceptance."
+}

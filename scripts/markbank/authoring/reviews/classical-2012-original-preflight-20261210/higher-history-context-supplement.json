@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-10T16:27:58.032366+00:00",
+  "status": "ACTUAL_ORIGINAL_HEADER_CROP_VIEWED_CONTEXT_REQUIRED_NOT_APP_ACCEPTANCE",
+  "sourceContractSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+  "sourceKey": "t2iia",
+  "questionUnchanged": true,
+  "marksUnchanged": true,
+  "context": "Alexander the Great.",
+  "origin": "The printed Topic2 heading on original paper physical page2.",
+  "reason": "The isolated ask names Tyre but not Alexander or the historical campaign. Current Practice may display a broad collection heading, so the task must carry its own neutral topic context. Do not rely on an enclosing topic label.",
+  "region": {
+    "p": 2,
+    "x0": 0.15537904513537823,
+    "y0": 0.5132978715692733,
+    "x1": 0.3255052971241839,
+    "y1": 0.5301088527942214
+  },
+  "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+  "image": "t2iia-topic-context.png",
+  "imageSha256": "29185fb264e9a7664cb4c7c346821f35bc843d0b3d6d38b1a2120a33df16ac62",
+  "imageBytes": 2584,
+  "priorExposure": "Added after the29-task original-only freeze and subsequent current authored inventory, which contains no2012records; no question or scheme content is changed.",
+  "productChanges": 0,
+  "actuallyViewed": true,
+  "renderScope": "Single narrow title crop, no bulk local render or heavy build.",
+  "viewedAt": "2026-12-10T16:28:36.008887+00:00",
+  "observation": "Complete printed Alexander the Great heading, no neighbouring text or question/answer leakage."
+}

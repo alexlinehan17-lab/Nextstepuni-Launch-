@@ -1,0 +1,2066 @@
+{
+  "at": "2026-12-10T16:26:00.897289+00:00",
+  "head": "3244acaced3bdee959475f57c865d3a643d8e16d",
+  "status": "RENDERED_SOURCE_CROPS_NOT_YET_ACTUALLY_INSPECTED",
+  "sourceRegionsSha256": "419e19f20912d9ebc0ad9bac3e2ed6fcb0bd43b149de3a3ea534bfa529786569",
+  "sourceContractsSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+  "rendererSha256": "ed44cd9071e57e8c3b134f023da39540c6263e5b652d0fc38c5edef0acb253b3",
+  "regionReferences": 75,
+  "uniqueImages": 69,
+  "nativeScale": 2,
+  "images": [
+    {
+      "file": "crop-000.png",
+      "sha256": "5e91b5d65bff6f088b0ae2ee49775fcce7571f31391d5d3ca1d52a011dc4915a",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.13132629938193568,
+        "x1": 0.9579987210938709,
+        "y1": 0.164360463194496
+      },
+      "usages": [
+        "t1ia-shared-stem",
+        "t1ib-shared-stem"
+      ],
+      "expectedText": "In 427 BC a motion to cancel the death sentence imposed on the people of Mytilene was put before the\nAthenian Assembly.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-001.png",
+      "sha256": "a1eef2b28147b0f0e9a46520f882a05d06e1302a88c241cc3458f0d4b8864c93",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.1764328836545242,
+        "x1": 0.9579987210938709,
+        "y1": 0.19443151333552924
+      },
+      "usages": [
+        "t1ia-question"
+      ],
+      "expectedText": "(a)  Summarise the arguments made by Cleon and Diodotus in the debate.                                (40)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-002.png",
+      "sha256": "77b059f51c598b91af9ef6932bfad4690fc483ef15b29e49d59703faed035695",
+      "width": 1081,
+      "height": 527,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 4,
+        "x0": 0.050396790649689195,
+        "y0": 0.14499999855004442,
+        "x1": 0.9580026744585923,
+        "y1": 0.45771628661155966
+      },
+      "usages": [
+        "t1ia-scheme"
+      ],
+      "expectedText": "(a) 40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.\nCleon, responsible for putting forward the original motion to kill the Mytilenians\nwas very violent  in his speech and very  influential.   His arguments include:\ndemocracy  is incapable of ruling  others; compassion  is a form of weakness;\nleadership depends on strength, not goodwill;  allies will try to get away with\nanything  if you show weakness; you must be consistent in enforcing laws and\nreprisal must be immediate; stop listening to fancy speeches and conserve your fine\nfeelings for friends, not your enemies; Mytilene committed an act of calculated\naggression they became greed and arrogant because we treated them too well; need\nto make an example of them so that other allies won’t act up; if you are not prepared\nto make tough decisions, you should give up the empire.\nDiodotus’ arguments against include: discussion  is crucial to big decisions, the\nwhole point of debate is to find what is right; the death penalty is not the right\ndecision for Athens as it is clearly not a deterrent; we may make potential rebels\ndesperate and with nothing to lose, they won’t listen to reason; the only way to\nprevent revolt is to treat people fairly; we should use force as sparingly as possible;\nby killing the Mytilenians you would be proving the Oligarchs right; try the guilty\nmen, don’t kill the innocent; the wise are always most feared by their enemies.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-003.png",
+      "sha256": "d849a267297d11371810598388c97404f11b9bb1925dada6f8a50d07e854ffa8",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.20643224285787187,
+        "x1": 0.9579987210938709,
+        "y1": 0.22443087253887692
+      },
+      "usages": [
+        "t1ib-question"
+      ],
+      "expectedText": "(b)  At the end of the debate, what did the Assembly decide?                                             (10)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-004.png",
+      "sha256": "00755c463df3123bde93c628d426b2c4594d440a7f5e725244c0bb38bb1474ff",
+      "width": 1081,
+      "height": 114,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 4,
+        "x0": 0.050396790649689195,
+        "y0": 0.4670915181513414,
+        "x1": 0.9580026744585923,
+        "y1": 0.5344144057146809
+      },
+      "usages": [
+        "t1ib-scheme"
+      ],
+      "expectedText": "(b) Impression out of 10 marks\nDiodotus’ argument narrowly won the vote and a second ship was sent, arriving just\nin time to prevent a massacre of the Mytilenians.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-005.png",
+      "sha256": "ac1e788359cdaa8d9926f48b25220786a84c39a96c4e049969ccd6ce96143d4d",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.24334502956363196,
+        "x1": 0.9579987210938709,
+        "y1": 0.26134365924463704
+      },
+      "usages": [
+        "t1ii-question"
+      ],
+      "expectedText": "Discuss the importance of naval power in the Peloponnesian War.                                        (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-006.png",
+      "sha256": "8f95101e28061cab48678edf8fb3b80ba2085ee95fd1f9b66e3b87cb9d7fa3c3",
+      "width": 1081,
+      "height": 373,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 4,
+        "x0": 0.050396790649689195,
+        "y0": 0.5591826194404534,
+        "x1": 0.9580026744585923,
+        "y1": 0.7799017452100355
+      },
+      "usages": [
+        "t1ii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12. This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main point here  is Pericles’ strategy of fighting a land war by sea.  The\nAthenians’ main strength was their navy and they saw that they could contain the\nSpartans and even attack their territory very successfully from land.  It also meant\nthat they could not be deprived of supplies themselves. The Long Walls meant that\nthey always had access to Pireaus. The Pylos/Sphacteria episode is a good example\nof how the navy gave Athens an advantage over Sparta (not a sea-going power),\ncapturing the prisoners there gave them much leverage over the Spartans. The use of\nnaval power by the Corinthians and Syracusans may be mentioned too.  Finally,\nSparta managed to defeat Athens only with the help of the Persians’ naval strength –\na measure of the significance of naval power in the war.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-007.png",
+      "sha256": "eae930fb74db53a5b7108881aa9c7cb8c4237e65be414ad80d3ba1553297e177",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.28431882880928966,
+        "x1": 0.9579987210938709,
+        "y1": 0.3173529835608113
+      },
+      "usages": [
+        "t1iii-question"
+      ],
+      "expectedText": "Alcibiades was a fine example of “restless and undisciplined ambition.” (Meiggs)\nDiscuss this opinion of Alcibiades with reference to the prescribed text.                                  (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-008.png",
+      "sha256": "25dc2eba7e87237b96bb1d263c9e19763309935c1fb4485acaefb873b0c29fbf",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 4,
+        "x0": 0.050396790649689195,
+        "y0": 0.7892770129987068,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026320753663711
+      },
+      "usages": [
+        "t1iii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points:  13, 13, 12, 12.  This question calls for a\n‘discussion’. Candidates must engage with that aspect of the question for full\nmarks.\nThe main aspect which the candidate must deal with here is a discussion of the\nrestlessness and undisciplined nature of Alcibiades’ ambition, rather than just telling\nthe story of Alcibiades. The main theme is the capricious and utterly undependable",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-009.png",
+      "sha256": "4f1fc249ba5c78833a4e50eb0c6cbe94382bf6bf04907263218ed21d5fca8b8e",
+      "width": 1081,
+      "height": 450,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 5,
+        "x0": 0.050396790649689195,
+        "y0": 0.11454757833493771,
+        "x1": 0.9580026744585923,
+        "y1": 0.38104488294001115
+      },
+      "usages": [
+        "t1iii-scheme"
+      ],
+      "expectedText": "nature of the man and how, at every turn, he pursues his own interests with no\nloyalty to anyone except his own self. Points which could be included are:\nHis reaching a position of inordinate power and influence at a very young age; his\nswift abandonment of his family’s traditional attachment to Sparta over a perceived\nslight; his devious tricking of the Spartan deputies; Nicias’ speech describing him as\nselfish, flamboyant and that he would “endanger the state to live a brilliant life of his\nown”; he began to scare people as he seemed not entirely normal and was thought to\nbe aiming for dictatorship; he used his money to pursue glory through chariot teams\nat the Olympics and the sponsorship of choruses; he denied the smashing of the\nHermae, but the wild nature of his private life caught up with him and he was\nsentenced to death in his absence; his brazen defection to Sparta where he tried to\nsell out his own city; his taking refuge with Tissaphernes where he then tried to harm\nSparta and his later attempt, through using the army at Samos to overthrow the\ndemocracy and get back into Athens. He was obviously a very gifted speaker for so\nmany people to have accepted his astonishing switches of allegiance. Key thing is\nthis combination of brilliance and ambition with utter lack of consistency.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-010.png",
+      "sha256": "cbf44dbacd69fba4bf8528435a64acdac2e3fc9796b5a073f4f7733db34e2e23",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.34438923815367056,
+        "x1": 0.9579987210938709,
+        "y1": 0.3774233929051922
+      },
+      "usages": [
+        "t1iva-shared-stem",
+        "t1ivb-shared-stem"
+      ],
+      "expectedText": "In his introduction to The History of the Peloponnesian War Thucydides wrote: “If one looks at the facts\nthemselves, one will see that this was the greatest war of all.”",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-011.png",
+      "sha256": "1c73de3cac8ec4e28ca0f860b28e4f46d1c7c5768a83fc8f15d9d8307e1efdd1",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.38931328780294316,
+        "x1": 0.9579987210938709,
+        "y1": 0.4224583134232111
+      },
+      "usages": [
+        "t1iva-question"
+      ],
+      "expectedText": "(a) What reasons does Thucydides give to justify his view that the Peloponnesian War was the greatest war of\nall?                                                                                                (30)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-012.png",
+      "sha256": "0163f78d6de1331bb84bc86b0a75deb37f1bc6f23613040fdc3a74c77fde2221",
+      "width": 1081,
+      "height": 321,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 5,
+        "x0": 0.050396790649689195,
+        "y0": 0.3904200782309034,
+        "x1": 0.9580026744585923,
+        "y1": 0.5804732959505785
+      },
+      "usages": [
+        "t1iva-scheme"
+      ],
+      "expectedText": "(a) 30 marks. Three reasons: 10, 10, 10.\nThe reasons given by Thucydides are as follows:\nThe previous greatest war was the Persian War, but its outcome was resolved by\ntwo naval and two land battles. But the Peloponnesian War lasted for much lo9nger\nand brought with it unprecedented suffering for Hellas.\nNever before had so many cities been captured and destroyed, never so many exiles\nor such loss of life.\nOld stories which had seemed exaggerated now seemed possible. There were many\nearthquakes, more eclipses and droughts, famines and of course the plague which\ndestroyed more life than almost any other factor.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-013.png",
+      "sha256": "34f23a0defbcbc6e17e9907b4091f2259198acaef10f924beca7cf9327893d8e",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.43434824456511656,
+        "x1": 0.9579987210938709,
+        "y1": 0.45252943605255347
+      },
+      "usages": [
+        "t1ivb-question"
+      ],
+      "expectedText": "(b) Do you agree with his assessment? Give reasons for your answer.                                     (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-014.png",
+      "sha256": "f6ad5fbb3cefd61c585ae22ca319814f551740cf8916b313475c78405906e517",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 5,
+        "x0": 0.050396790649689195,
+        "y0": 0.5898485274903603,
+        "x1": 0.9580026744585923,
+        "y1": 0.7032036623558038
+      },
+      "usages": [
+        "t1ivb-scheme"
+      ],
+      "expectedText": "(b) 20 marks. Two developed points: 10, 10. Candidates must agree or disagree\nfrom the perspective of Thucydides or from their own perspective based on\ntheir knowledge of Thucydides.\nCandidates  could  agree  using  the  parameters  of  Thucydides’ argument and\nexpanding on the greatness of the battles and other events of the War.  It would also\nbe acceptable to argue against the statement using modern examples of warfare.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-015.png",
+      "sha256": "df973be047c0a38ec9610018ca9fb41ba4e64b6cf626781d2b9c3793a075a33c",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.5426330203964704,
+        "x1": 0.9579987210938709,
+        "y1": 0.5606316500774755
+      },
+      "usages": [
+        "t2ia-shared-stem",
+        "t2ib-shared-stem"
+      ],
+      "expectedText": "After the Battle of Gaugamela Alexander began to adopt a new policy of orientalism.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-016.png",
+      "sha256": "b40788ff121190d022e54ee57e7ba1d5be96d56d3b10141c19efab6e79c15ed7",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.5725215812193809,
+        "x1": 0.9579987210938709,
+        "y1": 0.5907027727068178
+      },
+      "usages": [
+        "t2ia-question"
+      ],
+      "expectedText": "(a)   What forms did this orientalism take?                                                            (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-017.png",
+      "sha256": "92d09ca99a071cff4f1d4652b5988f9f99896241240d8fc84b4927304b75a169",
+      "width": 1081,
+      "height": 218,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 5,
+        "x0": 0.050396790649689195,
+        "y0": 0.7586243720423624,
+        "x1": 0.9580026744585923,
+        "y1": 0.8873058273859781
+      },
+      "usages": [
+        "t2ia-scheme"
+      ],
+      "expectedText": "(a) 20 marks. Three examples explained: 7, 7, 6.\nThe two main aspects which would have to be described are his adoption of Persian\ndress and his attempt to introduce ‘proskynesis’ among the Macedonians. Other\nvalid points would be his excessive punishments (eg. Bessus); the extravagant\nPersian marriages  at Susa; ever  increasing luxury and extravagance and  the\nintegration of Persian troops into the command structures of the army (especially the\nappointment of the 30,000 epigoni).",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-018.png",
+      "sha256": "7785802405b9bda23322d9a1d3a57ff641e14f0dfd512367cf5bc0aee1b4f526",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.6025927038487233,
+        "x1": 0.9579987210938709,
+        "y1": 0.6207739315803147
+      },
+      "usages": [
+        "t2ib-question"
+      ],
+      "expectedText": "(b)   Describe how the Macedonians reacted against Alexander’s orientalism.                           (30)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-019.png",
+      "sha256": "d41526e5b192fc26a510f98e457aba77258a1e9532c570113ae5f5f17e769752",
+      "width": 1081,
+      "height": 243,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.12968709016099292,
+        "x1": 0.9580026744585923,
+        "y1": 0.2736144296969462
+      },
+      "usages": [
+        "t2ib-scheme"
+      ],
+      "expectedText": "(b) Three developed points: 10, 10, 10.\nTwo main events are relevant here: the first is the story of Callisthenes’ opposition\nto the introduction of ‘proskynesis’ and the connected Pages’ Plot. The second is\nthe mutiny at Opis where the Macedonians objected to being sent home and\nsupplanted by Persians in Alexander’s affections.\nCleitus makes reference to Alexander’s new habits in the row with the King which\nled to the former’s death.\nInitially, although the Macedonians did not like it, they did not object.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-020.png",
+      "sha256": "a8b9164810e8be646ba2c59411f677bd22e518fb14f4d41cf7fd7b06bb74fed1",
+      "width": 1081,
+      "height": 33,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.6437383728752227,
+        "x1": 0.9579987210938709,
+        "y1": 0.6630780362743097
+      },
+      "usages": [
+        "t2iia-question"
+      ],
+      "expectedText": "(a)   Explain why the city of Tyre was so difficult to capture.                                          (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-021.png",
+      "sha256": "4636a062179d81190ea9a4a62b3f82b400ff636283f34ef3e7e6b6657303ce14",
+      "width": 1081,
+      "height": 166,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.28298958873894897,
+        "x1": 0.9580026744585923,
+        "y1": 0.38101820375732787
+      },
+      "usages": [
+        "t2iia-scheme"
+      ],
+      "expectedText": "(a) 15 marks. Two reasons: 8, 7.\nIts geographical situation – an island half a mile from the coast with massive walls\nand a strong navy. Alexander had disbanded his fleet as he was pursuing his coastal\npolicy. Also  its  inhabitants were very determined not  to surrender and very\nresourceful.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-022.png",
+      "sha256": "328e36bf91cc1b4871d53cc5aaabbc25ab2b5d34a13c67de7a4119da7d0f09f9",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.6751026144503415,
+        "x1": 0.9579987210938709,
+        "y1": 0.6931013166196556
+      },
+      "usages": [
+        "t2iib-question"
+      ],
+      "expectedText": "(b)  How did Alexander overcome the difficulties presented by Tyre and its defenders?                 (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-023.png",
+      "sha256": "bc89b2a20490f6d8165570638692f2d1c3ff2514b0c251543f313b380274a8d2",
+      "width": 1081,
+      "height": 140,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.3903933990482202,
+        "x1": 0.9580026744585923,
+        "y1": 0.4730425708408423
+      },
+      "usages": [
+        "t2iib-scheme"
+      ],
+      "expectedText": "(b) 25 marks. Three developed points: 9, 8, 8.\nThe building of the mole (twice) with siege tower; fetching ships from Cyprus and\nSidon; replacing ships’ ropes with chains; shifting boulders underwater; ships with\nsiege ladders attached; many-sided attack.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-024.png",
+      "sha256": "ddd5dfc7240f19e0735333fe89f2d69c1a6104c83d24952d19ad106429d8405f",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.7049912840057155,
+        "x1": 0.9579987210938709,
+        "y1": 0.7382080368078237
+      },
+      "usages": [
+        "t2iic-question"
+      ],
+      "expectedText": "(c)   What do you learn about Alexander’s character from Arrian’s account of the siege and capture\nof Tyre?                                                                                        (10)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-025.png",
+      "sha256": "42e5b30a2530c15e01cc13dc45317d3d63d33d4dc1899bd596ee853804daf993",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.48248450033733215,
+        "x1": 0.9580026744585923,
+        "y1": 0.595772900997178
+      },
+      "usages": [
+        "t2iic-scheme"
+      ],
+      "expectedText": "(c) 10 marks. Two aspects of Alexander’s character: 5, 5.\nThe siege and capture must be covered here. Superstition (dream of Heracles);\ndetermination;  self-belief;  resourcefulness and  clever  military  strategist; quick\nresponse (eg. surprise attack on the harbour); stamina and ability to inspire his men\n(rebuilding of the mole); ruthlessness (treatment of the inhabitants). His leniency to\nsome.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-026.png",
+      "sha256": "8701af9a4c2eafa5b44eec34221c566b47d86dafe4e75a985b72188e78f5f1cb",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.765244291400683,
+        "x1": 0.9579987210938709,
+        "y1": 0.783242993569997
+      },
+      "usages": [
+        "t2iiia-question"
+      ],
+      "expectedText": "(a)   Give an account of the burning of Persepolis by Alexander as described by Plutarch.               (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-027.png",
+      "sha256": "888bed559096528d881142e900896bab721f1cb6264e2d2d9e139202330bb133",
+      "width": 1081,
+      "height": 270,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.6205411147229505,
+        "x1": 0.9580026744585923,
+        "y1": 0.7798750660273522
+      },
+      "usages": [
+        "t2iiia-scheme"
+      ],
+      "expectedText": "(a) Impression out of 25 marks.\nPlutarch’s account of this episode is the more colourful, tabloid version.  It involves\na drunken feast, the courtesan Thais persuading Alexander to burn down the palace.\nA brief outline of what she said in her speech; all the hardships of wandering\nthrough Asia had been rewarded by revelling luxuriously in the palace of the\nPersians. But it would be even sweeter a pleasure by ending the party by setting it\non fire. Alexander was urged on by his companions. He picked up a firebrand and\nwas followed by Macedonians who helped in setting fire to the palace. He quickly\nrepented and ordered the fire to be put out.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-028.png",
+      "sha256": "8cb31b730bd3afbbcba254c44d17800081eaa440ca71f33d4c007d2e86e6f59e",
+      "width": 572,
+      "height": 29,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.3017353213938682,
+        "y0": 0.7658381156287114,
+        "x1": 0.781563386861721,
+        "y1": 0.7826491693419685
+      },
+      "usages": [
+        "t2iiib-event-context",
+        "t2iiic-event-context"
+      ],
+      "expectedText": "the burning of Persepolis by Alexander as described by Plutarch.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-029.png",
+      "sha256": "84f0658fa0572e1334f75beb60fa4e1176735ce71a4f78a7ec0d009a1ff2342f",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.7953154140300253,
+        "x1": 0.9579987210938709,
+        "y1": 0.8133141161993394
+      },
+      "usages": [
+        "t2iiib-question"
+      ],
+      "expectedText": "(b)   In what ways does Arrian’s account differ from Plutarch’s account?                               (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-030.png",
+      "sha256": "b1d1b17b4b1ea8b869aad791041bd326273e7b11277f2a7fbaafe7e68c1f7b55",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 6,
+        "x0": 0.050396790649689195,
+        "y0": 0.7892503338160235,
+        "x1": 0.9580026744585923,
+        "y1": 0.902605396183688
+      },
+      "usages": [
+        "t2iiib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. Two developed points: 8, 7.\nArrian’s account is quite different. It is shorter.  It says that (against the advice of\nParmenio, who pointed out that he was burning down his own property), Alexander\ndecided as a matter of strategy, to burn down the palace at Persepolis. His act was\nretribution for the destruction the destruction of Athens. Arrian condemns it as a bad\npolicy. Plutarch describes it as an impulsive act.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-031.png",
+      "sha256": "ed1d3cfb336053018f638ed3677c4b83b1c8245de6cb1b1286fb6a9a3ff1e9e2",
+      "width": 149,
+      "height": 29,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.2959023886586703,
+        "y0": 0.7959092382580537,
+        "x1": 0.42024287321561216,
+        "y1": 0.8127202919713109
+      },
+      "usages": [
+        "t2iiic-other-account-context"
+      ],
+      "expectedText": "Arrian’s account",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-032.png",
+      "sha256": "a9db10b25112bbdf8902fa129b04c8fe765e793e26a2c3f216bf0d0efd5db022",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.8252040110970903,
+        "x1": 0.9579987210938709,
+        "y1": 0.8433852388286817
+      },
+      "usages": [
+        "t2iiic-question"
+      ],
+      "expectedText": "(c)    In your opinion, which is the more believable account? Give reasons for your answer.              (10)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-033.png",
+      "sha256": "1f614aa598552fa89039b172cae21eac48b7b5cbb28dfdef4bbbcd6c5a7cbbf3",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 7,
+        "x0": 0.050396790649689195,
+        "y0": 0.12968709016099292,
+        "x1": 0.9580026744585923,
+        "y1": 0.2429752733275016
+      },
+      "usages": [
+        "t2iiic-scheme"
+      ],
+      "expectedText": "(c) 10 marks: 7, 3. The question calls for an opinion and ‘reasons’; there must\nalso be reference to both texts for full marks.\nCandidates may find either way, as long as their opinion is backed up by some\ncontextual information eg. other examples of Alexander’s behaviour or other\nexamples from the writing  style of Plutarch and Arrian which suggest  their\nreliability (or otherwise).",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-034.png",
+      "sha256": "87a3b58a189aa66eb239a3e3dba9eb6e8a7e9e7e8a687693719f3c3dd45f2aa3",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 2,
+        "x0": 0.05040153468735503,
+        "y0": 0.870421493421541,
+        "x1": 0.9579987210938709,
+        "y1": 0.9034557206613717
+      },
+      "usages": [
+        "t2iv-question"
+      ],
+      "expectedText": "Alexander was one of the most successful military commanders of all time. In your view, what qualities\nmade him so successful? Refer to the prescribed texts in your answer.                                   (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-035.png",
+      "sha256": "579a498a9769705942f4d991e5cb6c4e8473b0e8bb1393acdc6e5a36b8495a70",
+      "width": 1081,
+      "height": 502,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 7,
+        "x0": 0.050396790649689195,
+        "y0": 0.26766334075855586,
+        "x1": 0.9580026744585923,
+        "y1": 0.5651470117212959
+      },
+      "usages": [
+        "t2iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13,13,12,12. This question asks candidates\nto refer to the ‘texts’ therefore this will be required for full marks. However,\nthere is no need to refer to both texts at equal length.\nCandidates will be expected to engage with the aspect of the question which\ncalls for ‘your view’ for full marks.\nThis is a broad question and candidates may limit the number of examples they use\nfor his military brilliance. Four qualities, developed and supported by examples, will\nsuffice. However, candidates may also present a longer list with less development\nfor high marks – still requiring support from examples. Examples include: strategy\n– his clever formation and tactics at Gaugamela or his use of cavalry at the\nHydaspes; determination – his taking of Tyre; innovator - his tactics against the\nThracians (getting his men to lie down under the carts) or his building of the\nscaffolding to reach the Rock of Aornos; personal bravery – the Mallian siege;\nrapport with and inspiration to his men – his speech before the Battle of Issus and\ntheir devastation when they think he is dead after the Mallian siege; ability to use\ngeographical and weather conditions – using the current  at the Granicus and\ncrossing the Hydaspes. A good strategist; the coastal policy. Making the decision\nto secure potential trouble spots in Greece before embarking on his Asian campaign.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-036.png",
+      "sha256": "5194cf50d19a031e9e0682e5c1c454cf7bbafd6300c742aa6991f80e5b0b6a72",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.11888574704421671,
+        "x1": 0.9579987210938709,
+        "y1": 0.1521024817242475
+      },
+      "usages": [
+        "t3ia-shared-stem",
+        "t3ib-shared-stem"
+      ],
+      "expectedText": "“At no other time has the condition of imperial Rome, as it seems to me, been more pitiable.”\n(Sallust, The Greatness and Decline of Rome )",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-037.png",
+      "sha256": "023bd41fcc1a8bcdeae990c142d631fd5a018e93a06902b487ef06dc2b092298",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.16410320218555152,
+        "x1": 0.9579987210938709,
+        "y1": 0.18210183186655657
+      },
+      "usages": [
+        "t3ia-question"
+      ],
+      "expectedText": "(a)  According to Sallust, what qualities had made Rome great in its earlier history?                    (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-038.png",
+      "sha256": "ed746da27308c1c665c2e64ae2352a0300928eed757e21567fc61b0e3fddd04d",
+      "width": 1081,
+      "height": 89,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 7,
+        "x0": 0.050396790649689195,
+        "y0": 0.6358940418860268,
+        "x1": 0.9580026744585923,
+        "y1": 0.6878107164187025
+      },
+      "usages": [
+        "t3ia-scheme"
+      ],
+      "expectedText": "(a) 20 marks. Three qualities: 7, 7, 6.\nA preference for action rather than talk; cultivation of good morals at home and at\nwar; respect for the gods; “boldness in warfare and justice when peace came.”",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-039.png",
+      "sha256": "efa389f771af2488c15add025ef87f9e0630cd711dc8e821db9a320fea9dd643",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.19417425232658478,
+        "x1": 0.9579987210938709,
+        "y1": 0.21217288200758982
+      },
+      "usages": [
+        "t3ib-question"
+      ],
+      "expectedText": "(b) How does Sallust account for the decline of Rome?                                                (30)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-040.png",
+      "sha256": "87337418873d1465d336b11b49d81bd4abbf2070e01801acf9eb8167eba9afb9",
+      "width": 1081,
+      "height": 114,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 7,
+        "x0": 0.050396790649689195,
+        "y0": 0.6972525371685239,
+        "x1": 0.9580026744585923,
+        "y1": 0.7645621576383007
+      },
+      "usages": [
+        "t3ib-scheme"
+      ],
+      "expectedText": "(b) 30 marks. Three developed points: 10, 10, 10.\nHe blames the nobility, especially Sulla and his part for looting and cruelty, greed\nand power-seeking. He says that lust for money and power led to insolence, deceit\nand neglect of the gods.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-041.png",
+      "sha256": "523a05fb2ce249f742040c4a5dcb3d8bc508f739f8722bd2a5b288732108430e",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.23920913660044907,
+        "x1": 0.9579987210938709,
+        "y1": 0.27224329135197073
+      },
+      "usages": [
+        "t3iia-question"
+      ],
+      "expectedText": "(a)   Describe the circumstances which led to the formation of the First Triumvirate of Caesar, Pompey\nand Crassus.                                                                                   (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-042.png",
+      "sha256": "fe81490779393286ec1a991bef51cfb73a7f627c3749728cb9a0f8d9f5d3709f",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 7,
+        "x0": 0.050396790649689195,
+        "y0": 0.773937352929193,
+        "x1": 0.9580026744585923,
+        "y1": 0.8872924877946364
+      },
+      "usages": [
+        "t3iia-scheme"
+      ],
+      "expectedText": "(a) 25 marks. Three explained points: 9, 8, 8.\nThe hard-line stance of the Senate encourages the three men to unite in search of\npower.  They had refused Caesar the right to stay outside the city (to claim his\ntriumph) and to be appointed consul in absentia.  They frustrated Pompey in his\nattempts to settle his army and ratify his eastern conquests. Crassus was jealous of\nPompey and hungry for power. Each of the three men believed they could use each\nother for his own advantage.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-043.png",
+      "sha256": "222960621f34268d5dc2dee88458a63b93ae47549f5fdec0a9bac7ce6f5b9f97",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.28431571181199894,
+        "x1": 0.9579987210938709,
+        "y1": 0.302314341493004
+      },
+      "usages": [
+        "t3iib-question"
+      ],
+      "expectedText": "(b)   Explain why the First Triumvirate broke up.                                                    (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-044.png",
+      "sha256": "fb0f228c0aa8519c0a21c2af6d8045931ef9a97830db28e74510b8b0905e91e6",
+      "width": 1081,
+      "height": 166,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 8,
+        "x0": 0.050396790649689195,
+        "y0": 0.12968709016099292,
+        "x1": 0.9580026744585923,
+        "y1": 0.22764902534710849
+      },
+      "usages": [
+        "t3iib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. Two explained reasons: 8, 7.\nThe deaths of Julia and Crassus were the catalysts for the rift between Pompey and\nCaesar.  The personal bond between them was now broken and other factors\nincluded: Pompey’s jealousy of Caesar’s series of successes in Gaul; the attempt by\nthe senatorial party to win Pompey away from Caesar by playing on his fear and\njealousy and by flattering him.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-045.png",
+      "sha256": "cb9545aef11162493712bf48abc73c9467b6d753dc8da3dbd6995a02780094d7",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.31431507101534667,
+        "x1": 0.9579987210938709,
+        "y1": 0.3323137006963517
+      },
+      "usages": [
+        "t3iic-question"
+      ],
+      "expectedText": "(c)   Give an account of Crassus’ disastrous invasion of Parthia in 54 BC.                             (10)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-046.png",
+      "sha256": "8e6ccde383cb262c8d1dcfa9352b0939927ac601e1a13e7b5b90923f17d40211",
+      "width": 1081,
+      "height": 166,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 8,
+        "x0": 0.050396790649689195,
+        "y0": 0.23709088234581935,
+        "x1": 0.9580026744585923,
+        "y1": 0.33498617394856106
+      },
+      "usages": [
+        "t3iic-scheme"
+      ],
+      "expectedText": "(c) 10 marks. A brief account.\nCrassus received Syria as his province and decided to cross the Euphrates directly\ninto Parthia, greedy for military glory.  His men at Carrhae were not prepared for\nthe Parthian method of attack (cavalry with bows and arrows). Crassus did not alter\nhis tactics to suit the battle and after a botched attempt to parley, was killed with all\nof his men.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-047.png",
+      "sha256": "2f79b7ab6c9716a0ec6398a69486465b0720d9a5cf3065cc6a61385232a43e86",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.35942164622689654,
+        "x1": 0.9579987210938709,
+        "y1": 0.37742027590790156
+      },
+      "usages": [
+        "t3iii-question"
+      ],
+      "expectedText": "Discuss the role of the dictator Sulla in the early careers of Pompey and Caesar.                         (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-048.png",
+      "sha256": "47c39df10dd5ecf403dbfcf79075d76cda34a83c0786e70e80a3af522124aec7",
+      "width": 1081,
+      "height": 476,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 8,
+        "x0": 0.050396790649689195,
+        "y0": 0.3443613329905638,
+        "x1": 0.9580026744585923,
+        "y1": 0.6265055795015719
+      },
+      "usages": [
+        "t3iii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12 with at least one on each\ncharacter. There is no need for equal treatment of Pompey and Caesar in\ncandidates’ answers.  Question requires discussion/judgement.\nWhile Caesar was a young man, Sulla was dictator of Rome. He had his eye on\nCaesar, because Caesar was nephew by marriage of Marius, Sulla’s great enemy.\nHe said that he saw in Caesar ‘many Mariuses’. Sulla tried to end Caesar’s marriage\nto Cornelia, daughter of Cinna, but the young Caesar refused. Sulla confiscated her\ndowry. With Sulla’s proscriptions, Caesar went into hiding and had to bribe one of\nSulla’s commanders two talents to allow him to escape.\nPompey’s father had fought alongside Sulla against Marius. Pompey inherited his\npolitics and the loyalty of his legions. When Sulla returned from the east, Pompey\nraised three legions in his support. When Sulla became dictator, Pompey married\nhis daughter (who died in childbirth). Pompey was sent to Sicily and Africa by\nSulla and was hugely successful, hailed as ‘imperator’ by his troops. On his return,\nSulla refused his request for a triumph, but then gave in, calling him ‘magnus’ –\npossibly ironically.  Pompey pointed out to Sulla that more people worship the\nrising than the setting sun.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-049.png",
+      "sha256": "17f1f122357ebb2bcc359e871785cefff7f94073a70d6ef01876c480c8b1461e",
+      "width": 1081,
+      "height": 132,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.40445656674491537,
+        "x1": 0.9579987210938709,
+        "y1": 0.4825974416846051
+      },
+      "usages": [
+        "t3iv-question"
+      ],
+      "expectedText": "“Cicero was always far too fond of praise and too concerned about what people thought of him.”\n(Plutarch, Life of Cicero)\nFrom your reading of Plutarch and of Cicero’s Letters, discuss whether this is a fair assessment of Cicero.\n(50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-050.png",
+      "sha256": "a91aeffc226ab2709bb8d7805fe0bce3b0228dc2432271ca0745022960a06105",
+      "width": 1081,
+      "height": 424,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 8,
+        "x0": 0.050396790649689195,
+        "y0": 0.6512070952706364,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026454874554918
+      },
+      "usages": [
+        "t3iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points supported by the texts. At least one point\nfrom each writer: 13, 13, 12, 12.\nPlutarch’s Life and Cicero’s Letter to Lucius are the two main sources here.\nCandidates may agree or disagree with this view but will probably agree.  In the\nletter, he shows his impatience to have what he regards as his major contribution to\nRome’s history immortalised.  He urges Lucius to record his handling of the\nCatiline Conspiracy and flatters his genius. He even suggests strongly that Lucius\nshould not be too worried about being biased towards Cicero in his account of the\nevents.  He describes the episode putting himself in a favourable light.  He is\nshameless in his self-promotion and his vanity and self-importance are obvious.\nPlurarch says that early in his career, Cicero was told by the Oracle at Delphi not to\nworry about the opinion of the multitude, but to make his own name. But Cicero\ndid care a great deal about what people thought. On his way home from Sicily, he\nwas bitterly disappointed to hear that Rome was not full of the stories of his great\ndeeds.   Plutarch says  that  his excessive desire  for praise often coloured  his",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-051.png",
+      "sha256": "1ed3312eac1037b5996f6f235ed961e57569bdf4e015bbd3141b89295a64d1ef",
+      "width": 1081,
+      "height": 218,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.11454757833493771,
+        "x1": 0.9580026744585923,
+        "y1": 0.24298861291884324
+      },
+      "usages": [
+        "t3iv-scheme"
+      ],
+      "expectedText": "judgement and even caused him to overstep the mark in some of his comments. He\ndescribes how Cicero methodically set about ‘networking’ around Rome so that he\nwould know everyone and be known by them. He made himself hateful to the\npeople by constantly boasting about himself, both in his writings and his speech. He\nclaimed that it was only due to his brilliance that Munatius was acquitted and often\nattacked people verbally just to raise a cheap laugh. He was totally miserable when\nhe was forced to leave Rome – away from fame and fortune. He boasted of having\nrestored peace to Cilicia.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-052.png",
+      "sha256": "dd759e1120e5182c909526969212ca0ab8d70a70d3d19d65d095f423f06f4bc0",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.5494735246599428,
+        "x1": 0.9579987210938709,
+        "y1": 0.5825077156556191
+      },
+      "usages": [
+        "t4ia-question"
+      ],
+      "expectedText": "(a)   Augustus boasted that he had transformed the appearance of the city of Rome. Outline his\nachievements in making Rome a more beautiful city.                                            (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-053.png",
+      "sha256": "d868ef3209b72aa6dfb2e6b64907637df80dfba0e178221b07b715436d9671da",
+      "width": 1081,
+      "height": 218,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.2830029283302906,
+        "x1": 0.9580026744585923,
+        "y1": 0.4116840755583453
+      },
+      "usages": [
+        "t4ia-scheme"
+      ],
+      "expectedText": "(a) 20 marks.  Three specific examples: 7, 7, 6.  This question refers to the\naesthetic improvements.\nAugustus commissioned many public works, including the renovated Forum,\nTemple of Mars, Temple of Apollo on the Palatine, Temple of Jupiter on the\nCapitoline.  In the names of members of his family he also built a Temple of\nHercules and the Muses, Hall of Liberty, Temple of Saturn, a theatre and an\namphitheatre. He claimed to have “found Rome a city of brick and left it a city of\nmarble.”",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-054.png",
+      "sha256": "95c01baceeb433be3d7879eb40358aafae0c5385ed382b4eb495265b8df0edd2",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.5945802086039563,
+        "x1": 0.9579987210938709,
+        "y1": 0.6125788382849614
+      },
+      "usages": [
+        "t4ib-question"
+      ],
+      "expectedText": "(b)   Augustus also made Rome a safer city to live in. How did he achieve this?                       (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-055.png",
+      "sha256": "bf66838bcd0c0ca136b69f95091a5f65d7c4d5b521defd8651de8c9c42e4e47e",
+      "width": 1081,
+      "height": 114,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.42112600505483516,
+        "x1": 0.9580026744585923,
+        "y1": 0.48836885507012495
+      },
+      "usages": [
+        "t4ib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. Two examples: 8, 7. This question refers to the safety of the city.\nHe organised the city into districts and wards and put each area under the control of\na magistrate. He organised vigils or night-watchmen to guard against fires and sent\narmed soldiers into very rough areas. Height of buildings.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-056.png",
+      "sha256": "bb195e4b25bc1a6c8ed70e8860cf81c3e2b0d55c809b525efe12d62951a2ad9f",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.6245795678073041,
+        "x1": 0.9579987210938709,
+        "y1": 0.6576137950471348
+      },
+      "usages": [
+        "t4ic-question"
+      ],
+      "expectedText": "(c)   Augustus sought to restore traditional morality in Rome. What measures did he take to bring this\nabout?                                                                                         (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-057.png",
+      "sha256": "ac42a3bfd4fa770725319dd06b79daba67e829cacd1eb37819361f3749d4c344",
+      "width": 1081,
+      "height": 140,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.4978107845666148,
+        "x1": 0.9580026744585923,
+        "y1": 0.5804466167678953
+      },
+      "usages": [
+        "t4ic-scheme"
+      ],
+      "expectedText": "(c) 15 marks. Two measures: 8, 7.\nAugustus introduced laws against extravagance, adultery, fornication and bribery.\nHe promoted traditional marriage. He revived traditional ceremonies and festivals\nwith religious rites. He built and repaired many temples (86 according to himself).\nHe became Pontifex Maximus and increased the numbers of priests in Rome.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-058.png",
+      "sha256": "608ed717476f1c1a867c1932b7c4dde56b489a7be506fc25bfce1fc29ce36bc8",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.6847218130659887,
+        "x1": 0.9579987210938709,
+        "y1": 0.7027205152353029
+      },
+      "usages": [
+        "t4iia-shared-stem",
+        "t4iib-shared-stem"
+      ],
+      "expectedText": "The first five years of Nero’s reign are generally seen as a success.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-059.png",
+      "sha256": "ad85ff4b66c6476f10e76a49f8e59cc60c93ef8130af534fa1a1305bffeebb90",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.7145387191953682,
+        "x1": 0.9579987210938709,
+        "y1": 0.7327199469269596
+      },
+      "usages": [
+        "t4iia-question"
+      ],
+      "expectedText": "(a) In what ways did Nero succeed in ruling Rome well in this period?                                  (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-060.png",
+      "sha256": "072db3137a3b0a124a2658f54c7c75452173d894e31f6cee64d373fa53397721",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.5898218483076771,
+        "x1": 0.9580026744585923,
+        "y1": 0.7031903227644621
+      },
+      "usages": [
+        "t4iia-scheme"
+      ],
+      "expectedText": "(a) 20 marks. Two developed points: 10, 10.\nEarly on, Nero was much under the influence of his mother, Agrippina, his tutor,\nSeneca and his adviser, Burrus. He promised to model himself on Augustus. At\nfirst he was merciful and generous, he kept personal and state matters separate and\nboosted the power of the Senate. Seneca and Burrus “collaborated in controlling the\nemperor’s perilous adolescence.” Nero ended secret trials and tried to cut down on\nthe corruption of court favourites and freedmen.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-061.png",
+      "sha256": "7d486064ca9b20754f865878343b584d3254eb1a606731a0418450e5d15f5785",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.7446097693364014,
+        "x1": 0.9579987210938709,
+        "y1": 0.7627909970679929
+      },
+      "usages": [
+        "t4iib-question"
+      ],
+      "expectedText": "(b) Explain how the deterioration in Nero’s behaviour affected the city of Rome in his later reign.       (30)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-062.png",
+      "sha256": "9fffac0881d02072915c428dab83406735e05894da63ac4f2044c92c578fe235",
+      "width": 1081,
+      "height": 321,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 9,
+        "x0": 0.050396790649689195,
+        "y0": 0.7125655180553544,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026187357750295
+      },
+      "usages": [
+        "t4iib-scheme"
+      ],
+      "expectedText": "(b) 30 marks. Three developed points: 10, 10, 10.\nThe deterioration in his behaviour affected the mood and morale of the city in that\nhis personal vanity became an obsession and far more important to him than matters\nof state. He murdered his mother, wreaked horrible vengeance on the Christians\nafter the fire and took over a huge area of the centre of Rome for his personal estate.\nThis caused a great deal of resentment and as he decimated the senatorial class with\na series of murder/forced suicides, there was a conspiracy against him which failed.\nThis was followed by a revolt in Gaul which spread to other provinces. Rome was\nnow like a rudderless city which contained a personal fiefdom, there was an air of\nfear because of the number of deaths and anyone who tried to speak sensibly to him\nwas suspected of disloyalty and got rid of. He surrounded himself with sycophants\nand so the rule of the city was neglected while he obsessed about his poetry",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-063.png",
+      "sha256": "bdd0e588b1b8b49f8ef30c8438a24d6c41d5a05e699fbb5e4d735266ad09d886",
+      "width": 1081,
+      "height": 140,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.11454757833493771,
+        "x1": 0.9580026744585923,
+        "y1": 0.19700986897766387
+      },
+      "usages": [
+        "t4iib-scheme"
+      ],
+      "expectedText": "competitions.  He had grandiose plans which came to nothing and the people\nrejoiced when he died.\nSome candidates may question the bias of the sources and will receive credit for\nthat. However, that is not necessary for high marks.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-064.png",
+      "sha256": "bc8ce2ebf29ed94a8b0feae12b727f2177887b415b67e69fc2340efa9f2f25f6",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.7898272516608521,
+        "x1": 0.9579987210938709,
+        "y1": 0.822861551388992
+      },
+      "usages": [
+        "t4iii-question"
+      ],
+      "expectedText": "Many historians regard Corbulo as the greatest general of the age. Write an account of Corbulo’s military\nsuccesses.                                                                                            (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-065.png",
+      "sha256": "4f1abb865395ed7b9e0c751954950a70552f910e1c041e29889dd6d03f4d2f83",
+      "width": 1081,
+      "height": 269,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.20638502801966663,
+        "x1": 0.9580026744585923,
+        "y1": 0.3656385974115683
+      },
+      "usages": [
+        "t4iii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nThe main features of Corbulo’s career are: a very successful campaign against the\nChauci while commander in Germany in AD 47. The Emperor Claudius stopped\nhim from following up this success. Corbulo was very strict and very efficient (he\ngot his men to build a canal from the Rhine to the Meuse). He organised the army\nin the east as governor of Asia. He fought against Parthia (who had won a great\nvictory against the Romans four years earlier) in AD 58. He took over Armenia and\ninstalled the well-disposed Tigranes as king. He fought again in AD 61 and finally\nmade peace with the Parthians. In AD 67 Nero invited him to Greece and forced\nhim to commit suicide.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-066.png",
+      "sha256": "fae921437fa7187999af83161bbb64a417efef1f2ad2f9f355458f1b2dda23c3",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 3,
+        "x0": 0.05040153468735503,
+        "y0": 0.8499694969195368,
+        "x1": 0.9579987210938709,
+        "y1": 0.8829321057099911
+      },
+      "usages": [
+        "t4iv-question"
+      ],
+      "expectedText": "In his introduction to the Annals of Imperial Rome, Tacitus wrote: “I shall write without indignation or\npartisanship.” Based on your reading of the Annals, in your opinion, did Tacitus live up to his promise?  (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-067.png",
+      "sha256": "082eb1fdcbde84597f052aaf4809321f83f97e3ef0222c20921085308ec4238e",
+      "width": 1081,
+      "height": 605,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.37508045441027915,
+        "x1": 0.9580026744585923,
+        "y1": 0.733856230814369
+      },
+      "usages": [
+        "t4iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points supported by reference to the text: 13, 13, 12,\n12. This question calls for an opinion. For full marks, candidates must engage\nwith that aspect of the question. There must also be clear reference to the\nAnnals as required by the question.\nCandidates may contest Tacitus’ claim as his bias against Tiberius is very clear. He\ndoes give a very detailed and clear account of events in general, but his dislike of\nTiberius  is obvious. This awareness  is necessary for high marks.  He  is not\nespecially kind to Augustus either in that he devotes far more time to the accounts\nof his detractors than his admirers after his death, but the real vitriol is reserved for\nTiberius whom he patently loathes. Even in the earlier part of Tiberius’ reign, when\nhe does good things, Tacitus imputes only the worst of motives to him. When he\ndoes something good,  it is only out of hypocrisy and deceitfulness according to\nTacitus. He does acknowledge that good things were done, but he never allows that\nTacitus’ motives were good, only cruel and immoral. His generosity was insincere\nand if he did good deeds, it was for the wrong reasons. Without being very specific\non the facts, he paints a picture of a vicious, arrogant and mean tyrant.  Without\nfully backing it up, he implies that Tiberius brought about the death of Germanicus,\nand there is a very interesting contrast in the language Tacitus uses when describing\nGermanicus (it is always flattering). He even implies that Tiberius was responsible\nfor public ruin, his actions against Sejanus and his friends portray him as the enemy\nof the city itself. The language he uses when describing Tiberius is always loaded\nand thus, his claim to be impartial and without indignation, while possibly made\nwith sincerity, does not really hold up.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-068.png",
+      "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+      "width": 1081,
+      "height": 1156,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.1500710731976726,
+        "x1": 0.9580026744585923,
+        "y1": 0.8357937629580717
+      },
+      "usages": [
+        "general-marking-guidance"
+      ],
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+      "actuallyViewed": false
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "7adc57200e8dbecf4a7c5a7ad6f4cd70a5c9b7291af2dfdbc0759707aa050b04",
+      "images": [
+        {
+          "file": "crop-000.png",
+          "sha256": "5e91b5d65bff6f088b0ae2ee49775fcce7571f31391d5d3ca1d52a011dc4915a",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-001.png",
+          "sha256": "a1eef2b28147b0f0e9a46520f882a05d06e1302a88c241cc3458f0d4b8864c93",
+          "x": 20,
+          "y": 176,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-002.png",
+          "sha256": "77b059f51c598b91af9ef6932bfad4690fc483ef15b29e49d59703faed035695",
+          "x": 20,
+          "y": 272,
+          "width": 1081,
+          "height": 527,
+          "scale": 1
+        },
+        {
+          "file": "crop-003.png",
+          "sha256": "d849a267297d11371810598388c97404f11b9bb1925dada6f8a50d07e854ffa8",
+          "x": 20,
+          "y": 864,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-004.png",
+          "sha256": "00755c463df3123bde93c628d426b2c4594d440a7f5e725244c0bb38bb1474ff",
+          "x": 20,
+          "y": 960,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-005.png",
+          "sha256": "ac1e788359cdaa8d9926f48b25220786a84c39a96c4e049969ccd6ce96143d4d",
+          "x": 20,
+          "y": 1139,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-006.png",
+          "sha256": "8f95101e28061cab48678edf8fb3b80ba2085ee95fd1f9b66e3b87cb9d7fa3c3",
+          "x": 20,
+          "y": 1236,
+          "width": 1081,
+          "height": 373,
+          "scale": 1
+        },
+        {
+          "file": "crop-007.png",
+          "sha256": "eae930fb74db53a5b7108881aa9c7cb8c4237e65be414ad80d3ba1553297e177",
+          "x": 20,
+          "y": 1674,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-008.png",
+          "sha256": "25dc2eba7e87237b96bb1d263c9e19763309935c1fb4485acaefb873b0c29fbf",
+          "x": 20,
+          "y": 1796,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-009.png",
+          "sha256": "4f1fc249ba5c78833a4e50eb0c6cbe94382bf6bf04907263218ed21d5fca8b8e",
+          "x": 20,
+          "y": 2053,
+          "width": 1081,
+          "height": 450,
+          "scale": 1
+        },
+        {
+          "file": "crop-010.png",
+          "sha256": "cbf44dbacd69fba4bf8528435a64acdac2e3fc9796b5a073f4f7733db34e2e23",
+          "x": 20,
+          "y": 2568,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "fee9a8cb7e141559ba0e41023f1dc725cce1b22aa686091752a011a12fae0837",
+      "images": [
+        {
+          "file": "crop-011.png",
+          "sha256": "1c73de3cac8ec4e28ca0f860b28e4f46d1c7c5768a83fc8f15d9d8307e1efdd1",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-012.png",
+          "sha256": "0163f78d6de1331bb84bc86b0a75deb37f1bc6f23613040fdc3a74c77fde2221",
+          "x": 20,
+          "y": 177,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-013.png",
+          "sha256": "34f23a0defbcbc6e17e9907b4091f2259198acaef10f924beca7cf9327893d8e",
+          "x": 20,
+          "y": 563,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-014.png",
+          "sha256": "f6ad5fbb3cefd61c585ae22ca319814f551740cf8916b313475c78405906e517",
+          "x": 20,
+          "y": 660,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-015.png",
+          "sha256": "df973be047c0a38ec9610018ca9fb41ba4e64b6cf626781d2b9c3793a075a33c",
+          "x": 20,
+          "y": 917,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-016.png",
+          "sha256": "b40788ff121190d022e54ee57e7ba1d5be96d56d3b10141c19efab6e79c15ed7",
+          "x": 20,
+          "y": 1014,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-017.png",
+          "sha256": "92d09ca99a071cff4f1d4652b5988f9f99896241240d8fc84b4927304b75a169",
+          "x": 20,
+          "y": 1110,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-018.png",
+          "sha256": "7785802405b9bda23322d9a1d3a57ff641e14f0dfd512367cf5bc0aee1b4f526",
+          "x": 20,
+          "y": 1393,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-019.png",
+          "sha256": "d41526e5b192fc26a510f98e457aba77258a1e9532c570113ae5f5f17e769752",
+          "x": 20,
+          "y": 1490,
+          "width": 1081,
+          "height": 243,
+          "scale": 1
+        },
+        {
+          "file": "crop-020.png",
+          "sha256": "a8b9164810e8be646ba2c59411f677bd22e518fb14f4d41cf7fd7b06bb74fed1",
+          "x": 20,
+          "y": 1798,
+          "width": 1081,
+          "height": 33,
+          "scale": 1
+        },
+        {
+          "file": "crop-021.png",
+          "sha256": "4636a062179d81190ea9a4a62b3f82b400ff636283f34ef3e7e6b6657303ce14",
+          "x": 20,
+          "y": 1896,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-022.png",
+          "sha256": "328e36bf91cc1b4871d53cc5aaabbc25ab2b5d34a13c67de7a4119da7d0f09f9",
+          "x": 20,
+          "y": 2127,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-023.png",
+          "sha256": "bc89b2a20490f6d8165570638692f2d1c3ff2514b0c251543f313b380274a8d2",
+          "x": 20,
+          "y": 2224,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-024.png",
+          "sha256": "ddd5dfc7240f19e0735333fe89f2d69c1a6104c83d24952d19ad106429d8405f",
+          "x": 20,
+          "y": 2429,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "30b0643f1952b3a8adccda7b6ec5db9e6c194c9d42557960ccb7026becda6e14",
+      "images": [
+        {
+          "file": "crop-025.png",
+          "sha256": "42e5b30a2530c15e01cc13dc45317d3d63d33d4dc1899bd596ee853804daf993",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-026.png",
+          "sha256": "8701af9a4c2eafa5b44eec34221c566b47d86dafe4e75a985b72188e78f5f1cb",
+          "x": 20,
+          "y": 312,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-027.png",
+          "sha256": "888bed559096528d881142e900896bab721f1cb6264e2d2d9e139202330bb133",
+          "x": 20,
+          "y": 408,
+          "width": 1081,
+          "height": 270,
+          "scale": 1
+        },
+        {
+          "file": "crop-028.png",
+          "sha256": "8cb31b730bd3afbbcba254c44d17800081eaa440ca71f33d4c007d2e86e6f59e",
+          "x": 20,
+          "y": 743,
+          "width": 572,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-029.png",
+          "sha256": "84f0658fa0572e1334f75beb60fa4e1176735ce71a4f78a7ec0d009a1ff2342f",
+          "x": 20,
+          "y": 837,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-030.png",
+          "sha256": "b1d1b17b4b1ea8b869aad791041bd326273e7b11277f2a7fbaafe7e68c1f7b55",
+          "x": 20,
+          "y": 933,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-031.png",
+          "sha256": "ed1d3cfb336053018f638ed3677c4b83b1c8245de6cb1b1286fb6a9a3ff1e9e2",
+          "x": 20,
+          "y": 1190,
+          "width": 149,
+          "height": 29,
+          "scale": 1
+        },
+        {
+          "file": "crop-032.png",
+          "sha256": "a9db10b25112bbdf8902fa129b04c8fe765e793e26a2c3f216bf0d0efd5db022",
+          "x": 20,
+          "y": 1284,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-033.png",
+          "sha256": "1f614aa598552fa89039b172cae21eac48b7b5cbb28dfdef4bbbcd6c5a7cbbf3",
+          "x": 20,
+          "y": 1381,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-034.png",
+          "sha256": "87a3b58a189aa66eb239a3e3dba9eb6e8a7e9e7e8a687693719f3c3dd45f2aa3",
+          "x": 20,
+          "y": 1638,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-035.png",
+          "sha256": "579a498a9769705942f4d991e5cb6c4e8473b0e8bb1393acdc6e5a36b8495a70",
+          "x": 20,
+          "y": 1760,
+          "width": 1081,
+          "height": 502,
+          "scale": 1
+        },
+        {
+          "file": "crop-036.png",
+          "sha256": "5194cf50d19a031e9e0682e5c1c454cf7bbafd6300c742aa6991f80e5b0b6a72",
+          "x": 20,
+          "y": 2327,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-037.png",
+          "sha256": "023bd41fcc1a8bcdeae990c142d631fd5a018e93a06902b487ef06dc2b092298",
+          "x": 20,
+          "y": 2449,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-038.png",
+          "sha256": "ed746da27308c1c665c2e64ae2352a0300928eed757e21567fc61b0e3fddd04d",
+          "x": 20,
+          "y": 2545,
+          "width": 1081,
+          "height": 89,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "e1fa1fb5145d2e0a11d434f8b365fd97e92155e99856a2d3e833199273bdb4e7",
+      "images": [
+        {
+          "file": "crop-039.png",
+          "sha256": "efa389f771af2488c15add025ef87f9e0630cd711dc8e821db9a320fea9dd643",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-040.png",
+          "sha256": "87337418873d1465d336b11b49d81bd4abbf2070e01801acf9eb8167eba9afb9",
+          "x": 20,
+          "y": 152,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-041.png",
+          "sha256": "523a05fb2ce249f742040c4a5dcb3d8bc508f739f8722bd2a5b288732108430e",
+          "x": 20,
+          "y": 331,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-042.png",
+          "sha256": "fe81490779393286ec1a991bef51cfb73a7f627c3749728cb9a0f8d9f5d3709f",
+          "x": 20,
+          "y": 453,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-043.png",
+          "sha256": "222960621f34268d5dc2dee88458a63b93ae47549f5fdec0a9bac7ce6f5b9f97",
+          "x": 20,
+          "y": 710,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-044.png",
+          "sha256": "fb0f228c0aa8519c0a21c2af6d8045931ef9a97830db28e74510b8b0905e91e6",
+          "x": 20,
+          "y": 807,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-045.png",
+          "sha256": "cb9545aef11162493712bf48abc73c9467b6d753dc8da3dbd6995a02780094d7",
+          "x": 20,
+          "y": 1038,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-046.png",
+          "sha256": "8e6ccde383cb262c8d1dcfa9352b0939927ac601e1a13e7b5b90923f17d40211",
+          "x": 20,
+          "y": 1134,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-047.png",
+          "sha256": "2f79b7ab6c9716a0ec6398a69486465b0720d9a5cf3065cc6a61385232a43e86",
+          "x": 20,
+          "y": 1365,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-048.png",
+          "sha256": "47c39df10dd5ecf403dbfcf79075d76cda34a83c0786e70e80a3af522124aec7",
+          "x": 20,
+          "y": 1461,
+          "width": 1081,
+          "height": 476,
+          "scale": 1
+        },
+        {
+          "file": "crop-049.png",
+          "sha256": "17f1f122357ebb2bcc359e871785cefff7f94073a70d6ef01876c480c8b1461e",
+          "x": 20,
+          "y": 2002,
+          "width": 1081,
+          "height": 132,
+          "scale": 1
+        },
+        {
+          "file": "crop-050.png",
+          "sha256": "a91aeffc226ab2709bb8d7805fe0bce3b0228dc2432271ca0745022960a06105",
+          "x": 20,
+          "y": 2199,
+          "width": 1081,
+          "height": 424,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "69a47f0040a2b88e4261c17e1d9f32f5188aa6e794753cb48b3a64c2429c8f80",
+      "images": [
+        {
+          "file": "crop-051.png",
+          "sha256": "1ed3312eac1037b5996f6f235ed961e57569bdf4e015bbd3141b89295a64d1ef",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-052.png",
+          "sha256": "dd759e1120e5182c909526969212ca0ab8d70a70d3d19d65d095f423f06f4bc0",
+          "x": 20,
+          "y": 338,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-053.png",
+          "sha256": "d868ef3209b72aa6dfb2e6b64907637df80dfba0e178221b07b715436d9671da",
+          "x": 20,
+          "y": 459,
+          "width": 1081,
+          "height": 218,
+          "scale": 1
+        },
+        {
+          "file": "crop-054.png",
+          "sha256": "95c01baceeb433be3d7879eb40358aafae0c5385ed382b4eb495265b8df0edd2",
+          "x": 20,
+          "y": 742,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-055.png",
+          "sha256": "bf66838bcd0c0ca136b69f95091a5f65d7c4d5b521defd8651de8c9c42e4e47e",
+          "x": 20,
+          "y": 838,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-056.png",
+          "sha256": "bb195e4b25bc1a6c8ed70e8860cf81c3e2b0d55c809b525efe12d62951a2ad9f",
+          "x": 20,
+          "y": 1017,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-057.png",
+          "sha256": "ac42a3bfd4fa770725319dd06b79daba67e829cacd1eb37819361f3749d4c344",
+          "x": 20,
+          "y": 1139,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-058.png",
+          "sha256": "608ed717476f1c1a867c1932b7c4dde56b489a7be506fc25bfce1fc29ce36bc8",
+          "x": 20,
+          "y": 1344,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-059.png",
+          "sha256": "ad85ff4b66c6476f10e76a49f8e59cc60c93ef8130af534fa1a1305bffeebb90",
+          "x": 20,
+          "y": 1440,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-060.png",
+          "sha256": "072db3137a3b0a124a2658f54c7c75452173d894e31f6cee64d373fa53397721",
+          "x": 20,
+          "y": 1536,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-061.png",
+          "sha256": "7d486064ca9b20754f865878343b584d3254eb1a606731a0418450e5d15f5785",
+          "x": 20,
+          "y": 1793,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-062.png",
+          "sha256": "9fffac0881d02072915c428dab83406735e05894da63ac4f2044c92c578fe235",
+          "x": 20,
+          "y": 1890,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-063.png",
+          "sha256": "bdd0e588b1b8b49f8ef30c8438a24d6c41d5a05e699fbb5e4d735266ad09d886",
+          "x": 20,
+          "y": 2276,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-064.png",
+          "sha256": "bc8ce2ebf29ed94a8b0feae12b727f2177887b415b67e69fc2340efa9f2f25f6",
+          "x": 20,
+          "y": 2481,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-005.png",
+      "sha256": "7d0dec76009492144c965ef6d6d1a60a713887452debd29e18d87ff220f2cba2",
+      "images": [
+        {
+          "file": "crop-065.png",
+          "sha256": "4f1abb865395ed7b9e0c751954950a70552f910e1c041e29889dd6d03f4d2f83",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-066.png",
+          "sha256": "fae921437fa7187999af83161bbb64a417efef1f2ad2f9f355458f1b2dda23c3",
+          "x": 20,
+          "y": 389,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-067.png",
+          "sha256": "082eb1fdcbde84597f052aaf4809321f83f97e3ef0222c20921085308ec4238e",
+          "x": 20,
+          "y": 510,
+          "width": 1081,
+          "height": 605,
+          "scale": 1
+        },
+        {
+          "file": "crop-068.png",
+          "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+          "x": 20,
+          "y": 1180,
+          "width": 1081,
+          "height": 1156,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    }
+  ],
+  "totalPngBytes": 6292726,
+  "limits": "Original-source regions only, not current app/UI or card acceptance. No image resized on a sheet."
+}
