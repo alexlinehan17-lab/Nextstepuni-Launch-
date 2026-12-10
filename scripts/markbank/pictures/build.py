@@ -15,7 +15,11 @@ What goes ON the card (Alex, 4 December 2026: what a question needs in order to 
      holds a drawn table or diagram with words or numbers the card does not carry. The cut goes on the card when
      it is not most of a page and the card shows no picture of its own already;
   3. the card's words point at something printed and its source already has regions of its own, or is one whole
-     picture sheet: the source as it stands (an empty cut list).
+     picture sheet: the source as it stands (an empty cut list);
+  4. the card's words do not say so, but its source is the figures and tables its question works from, and its author
+     cut it to the question's own regions (own_regions.py: an Accounting part (b) that asks for advice "using
+     relevant ratios" from the accounts printed above it): those regions, as the author cut them, when the card shows
+     no picture of its own already. Codex's review of 24 Accounting cards, 10 December 2026 (finding 3ac98797).
 A question of words only keeps its button. A card the wording check flags that gets nothing here is listed in the
 report under "left", with its reason; test/markBankPicturesOnCard.test.ts pins that list.
 
@@ -28,6 +32,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 from blocks import holes_of
+from own_regions import own_figure_cuts, typed_for_print
 OUT = os.path.join(ROOT, 'components', 'MarkBank', 'cards', 'pictures')
 NET_HEIGHT = 0.62          # rule 2 stops here: a taller cut is a page to read, and stays behind its button
 SHEET_MODES = ('sheet', 'pictures of the sheet', 'named picture', 'pictures of the attached page')
@@ -35,6 +40,7 @@ PREVIEW_OVER = 1_500_000   # a picture sheet in a file larger than this is drawn
 PREVIEW_WIDTH = 1300
 PREVIEWS = os.path.join(ROOT, 'public', 'exam-figures', 'markbank-sheets')
 NET_NOVEL = 4              # rule 2 needs this many words or numbers in the figure that the card's own words lack
+OWN_FIGURES = 'its own figures and tables, as its author cut them'      # rule 4
 
 
 STATEMENT = re.compile(r'\((?:i{1,3}|iv|v|vi{1,3}|ix|x)\)\([a-h]\)')
@@ -200,11 +206,12 @@ def words_of(text):
     return {w for w in re.findall(r'[^\W_]+', t) if len(w) >= 4 and not w.isdigit()}   # an answer line's underscores are not part of a word
 
 
-def printed_words(card, pieces):
+def printed_words(card, pieces, typed=('questionText', 'stem')):
     """The card's cut prints every word the card types (its lead-in and its question), bar retelling words: the
     printed extract then stands in place of the typed words (Alex, 4 December 2026: "just the pic is perfect").
     pieces: [(PDF path, [[page, x0, y0, x1, y1, holes?], ...])]. A word counts only when it is printed inside a cut,
-    and not in one of its holes."""
+    and not in one of its holes. typed: the card's fields whose words must be printed (own_regions.typed_for_print
+    leaves out a stem that is only the card's title)."""
     if not pieces or card.get('audioMaterial') or card.get('questionChoices'):
         return False                                       # the typed words carry a recording's parts or the choices
     import fitz
@@ -220,7 +227,7 @@ def printed_words(card, pieces):
                 if in_cut(cut[1:], cx, cy):
                     got |= words_of(word[4])
         doc.close()
-    want = words_of(card.get('questionText')) | words_of(card.get('stem'))
+    want = set().union(*(words_of(card.get(field)) for field in typed))
     return bool(want & got) and not (want - got - RETELLING)
 
 
@@ -301,6 +308,7 @@ def build_subject(job):
         except Exception as e:                              # one unreadable paper must not lose the subject
             made = [(0, None, dict(fail='cutter error: %s' % (str(e)[:80] or type(e).__name__)))]
         entry, reasons, rows, pieces = [], [], [], []
+        own_figures = False
         for source_index, regions, info in made:
             row = dict(source=source_index, **{k: v for k, v in info.items() if k != 'path'})
             if info.get('path'):
@@ -326,6 +334,16 @@ def build_subject(job):
                 row['preview'] = True
             if flagged and info.get('mode') in SHEET_MODES and sheet_file and (not pdf or os.path.getsize(sheet_file) > PREVIEW_OVER):
                 make_light()
+            own = None
+            if regions == [] and not flagged and source_index >= 0 and pdf:
+                # Rule 4: the figures and tables the question works from, cut by its author to the question's own
+                # regions. They are written out as cuts so that they are drawn from light pictures like every other
+                # cut, and so that the printed-word check reads them.
+                own = own_figure_cuts(c, source, shown)
+                if own:
+                    regions, info = own, dict(info, mode=OWN_FIGURES)
+                    row['mode'] = OWN_FIGURES
+                    own_figures = True
             if regions == []:
                 if not flagged:
                     continue
@@ -335,13 +353,14 @@ def build_subject(job):
                 modes[info['mode']] += 1
                 rows.append(row)
                 continue
-            chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions'))      # read off the paper by hand: always made
+            # Read off the paper by hand, or cut by the source's author: always made, as written.
+            chosen = bool((PAGE_CHOICES.get(c['id']) or {}).get('regions')) or bool(own)
             if pdf and not chosen:
                 regions = drop_marks_strips(sheet_file, clear_turn_over(sheet_file, regions))
             if not flagged and not chosen and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue
-            if not flagged and info.get('path') and c['id'] not in PAGE_CHOICES and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
+            if not flagged and not own and info.get('path') and c['id'] not in PAGE_CHOICES and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
                 # The card's words do not point at a picture, so this cut is an extra. It is made only when it is
                 # clean: one that would show a neighbouring part (a row of a table of statements, a part printed
                 # inside the frame of the picture above it) is left out, and the card stays as it was.
@@ -374,7 +393,7 @@ def build_subject(job):
             rows.append(row)
         if entry:
             out[c['id']] = entry
-            if printed_words(c, pieces):
+            if printed_words(c, pieces, typed_for_print(c) if own_figures else ('questionText', 'stem')):
                 words_on_print.append(c['id'])
             if flagged and fault.get('kind') in ('picture', 'table') and not any(
                     r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper', 'printed question added: read off the paper') for r in rows if 'fail' not in r):
