@@ -106,6 +106,8 @@ import { CARDS as DANISH_HIGHER } from '../components/MarkBank/cards/danish/high
 import { CARDS as SLOVENIAN_HIGHER } from '../components/MarkBank/cards/slovenian/higher';
 import { CARDS as ARABIC_HIGHER } from '../components/MarkBank/cards/arabic/higher';
 import { CARDS as ARABIC_ORDINARY } from '../components/MarkBank/cards/arabic/ordinary';
+import { CARDS as PC_HIGHER } from '../components/MarkBank/cards/physics-and-chemistry/higher';
+import { CARDS as PC_ORDINARY } from '../components/MarkBank/cards/physics-and-chemistry/ordinary';
 import { CARDS as AM_HIGHER } from '../components/MarkBank/cards/applied-maths/higher';
 import { CARDS as AM_ORDINARY } from '../components/MarkBank/cards/applied-maths/ordinary';
 import { CARDS as CLAS_HIGHER } from '../components/MarkBank/cards/classical-studies/higher';
@@ -158,6 +160,7 @@ const SAMPLE_CARDS = [
   ...LATIN_HIGHER, ...LATIN_ORDINARY,
   ...MUSIC_HIGHER, ...MUSIC_ORDINARY,
   ...ARABIC_HIGHER, ...ARABIC_ORDINARY,
+  ...PC_HIGHER, ...PC_ORDINARY,
   ...AGREEK_HIGHER, ...AGREEK_ORDINARY,
   // Higher only: Modern Greek is examined at ONE level and there is no
   // Ordinary paper in any year of the corpus.
@@ -775,6 +778,8 @@ describe('the size manifest matches the decks it describes', () => {
     ['slovenian', 'higher', SLOVENIAN_HIGHER],
     ['arabic', 'higher', ARABIC_HIGHER],
     ['arabic', 'ordinary', ARABIC_ORDINARY],
+    ['physics-and-chemistry', 'higher', PC_HIGHER],
+    ['physics-and-chemistry', 'ordinary', PC_ORDINARY],
     ['applied-maths', 'higher', AM_HIGHER],
     ['applied-maths', 'ordinary', AM_ORDINARY],
   ] as const)('%s %s', async (subjectId, level, cards) => {

@@ -203,5 +203,9 @@
  "music": {
   "higher": 904,
   "ordinary": 804
+ },
+ "physics-and-chemistry": {
+  "higher": 345,
+  "ordinary": 295
  }
 }

@@ -63,7 +63,8 @@ export const MODEL_SUBJECTS: readonly string[] = ['biology', 'chemistry', 'agric
   'physical-education', 'art', 'classical-studies', 'music',
   'english', 'irish', 'french', 'german', 'spanish', 'italian', 'latin', 'ancient-greek', 'arabic', 'bulgarian',
   'croatian', 'czech', 'danish', 'dutch', 'estonian', 'finnish', 'hungarian', 'latvian', 'lithuanian', 'maltese',
-  'mandarin-chinese', 'modern-greek', 'polish', 'portuguese', 'romanian', 'slovakian', 'slovenian', 'swedish', 'ukrainian'];
+  'mandarin-chinese', 'modern-greek', 'polish', 'portuguese', 'romanian', 'slovakian', 'slovenian', 'swedish', 'ukrainian',
+  'physics-and-chemistry'];
 export const filingFor = (subject: string): SubjectFiling | null => Object.values(FILINGS).find(f => f.subject === subject) ?? null;
 
 const curriculumLabel = new Map(CURRICULUM.flatMap(c => c.strands.flatMap(s => s.subtopics.map(t => [t.id, t.name] as const))));
