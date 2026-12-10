@@ -50,6 +50,10 @@ const RULES = [
   rule('thing at a letter', 'picture', String.raw`\b(?:features?|structures?|landforms?|organs?|bones?|arrows?|regions?|layers?|vessels?|chambers?|glands?|zones?)\s+(?:at\s+|labelled\s+|marked\s+)?[A-Z](?:\s*(?:,|and|or|to|&|-|–)\s*[A-Z])*\b(?![a-z'’])`, m => upperLabel(m) && notTheWordA(m)),
   rule('shown above or below', 'picture', String.raw`\b(?:shown|illustrated|pictured|drawn|depicted|displayed|reproduced)\s+${WHERE}\b|\b(?:shown|pictured|illustrated)\s+here\b`),
   rule('accompanying thing', 'picture', String.raw`\b(?:accompanying|attached|enclosed|supplied)\s+${UPTO3}${PICTURE}\b|\bfollowing\s+(?:[\w-]+\s+)?${PICTURE}\b`),
+  // An Irish paper names its pictures in Irish: "Féach ar na pictiúir thíos." (Look at the pictures below), "Féach ar
+  // an bpictiúr thíos", "na grianghraif thuas". The Foundation writing questions are set to pictures (irish-2026-fl-w-4b,
+  // Codex Serving, 10 December 2026). An image of a poem ("íomhá") is imagery, not a printed picture.
+  rule('Irish picture by place', 'picture', String.raw`\b(?:b?pictiúi?r|phictiúi?r|n?grianghrai?f|ghrianghrai?f)\b[^.?!\n]{0,20}?\b(?:thíos|thuas)\b`),
   // Tables printed on the paper
   rule('table by place', 'table', String.raw`\b${DET}\s+${UPTO3}${TABLE}\b[^.?!\n]{0,40}?\b${PLACE}\b`),
   rule('examine the table', 'table', String.raw`\b(?:examine|study|look(?:ing)? at|refer(?:ring)? to|consult|using|use|from|in|according to|based on|with reference to|complete|copy)\s+(?:${DET})\s+${UPTO3}${TABLE}\b`, notAVerb),
@@ -106,6 +110,19 @@ export const isPictureDocument = source => source.kind === 'source-illustration'
 /** A map's key is looked up, not looked at: it keeps its button beside the map on the card (Alex's options page, 4 Dec 2026). */
 export const isLegend = source => /\blegend\b|\bkey to symbols\b/i.test(`${source.label} ${source.title}`);
 
+/**
+ * The card's own figure is already this picture document: the figure names the same picture ("Image A: the complete
+ * printed Temple of Vesta illustration" for the document "Image A"), so drawing the document on the card as well
+ * shows the picture twice (clas-2026-hl-q1a, Codex Serving, 10 December 2026). The document keeps its button.
+ */
+export const shownAsFigure = (card, source) => {
+  const label = String(source.label ?? '').trim();
+  if (!label) return false;
+  const named = new RegExp(`^${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu');
+  return [card.questionFigure, card.figure && !card.figure.solution ? card.figure : undefined]
+    .some(figure => Boolean(figure) && named.test(String(figure.alt ?? '').trim()));
+};
+
 const isScheme = source => source.documentKind === 'scheme' || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
 
 /** What the card puts in front of the student before the reveal. */
@@ -134,8 +151,9 @@ export function pictureFault(card) {
   const shows = showsBeforeAnswer(card);
   if (shows.printedQuestion) return null;
   const points = pointsAt(card);
-  // An attached picture document (a map, an illustration sheet, an aerial photograph) is always something to look at.
-  const pictureDocs = shows.behindButton.filter(isPictureDocument);
+  // An attached picture document (a map, an illustration sheet, an aerial photograph) is always something to look at,
+  // unless the card's own figure is that picture.
+  const pictureDocs = shows.behindButton.filter(source => isPictureDocument(source) && !shownAsFigure(card, source));
   if (!points.length && !pictureDocs.length) return null;
   const kind = points[0]?.kind ?? 'picture';
   if (kind === 'reading') return null;                       // counted apart: readingBehindButton()
