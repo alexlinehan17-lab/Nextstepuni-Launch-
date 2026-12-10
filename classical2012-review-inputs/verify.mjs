@@ -214,7 +214,17 @@ try {
     const maxima = !numeric ? [] : row.parts ? row.parts.map(part => part.marks) : [card.totalMarks];
     const groups = frame.getByRole('group', { name: /^Marks for / });
     assert.equal(await groups.count(), maxima.length);
-    assert.equal(await frame.getByText(row.verbatim, { exact: true }).count(), 1);
+    if (reference) {
+      const paragraphs = frame.getByLabel('Published answer guidance').locator(':scope > p');
+      assert.equal(await paragraphs.count(), card.rows.length);
+      const normalized = value => value.replace(/\s+/g, ' ').trim();
+      for (const [index, item] of card.rows.entries()) {
+        const expected = [item.contextNote || '', item.verbatim + (item.accepts?.length ? ` or ${item.accepts.join(' or ')}` : '')].join(' ');
+        assert.equal(normalized(await paragraphs.nth(index).innerText()), normalized(expected), `Complete guidance row ${item.id}`);
+      }
+    } else {
+      assert.equal(await frame.getByText(row.verbatim, { exact: true }).count(), 1);
+    }
     if (row.publishedAllocations) {
     const instruction = frame.getByText(card.year === 2010 ? /^Assess the complete account against/ : /^Assess your complete response against/);
     assert.equal(await instruction.count(), 1);
