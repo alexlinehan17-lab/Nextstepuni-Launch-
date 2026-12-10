@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-10T15:35:47.456323+00:00",
+  "status": "ORIGINALS_ONLY_RENDERED_REVIEW_PENDING",
+  "originals": [
+    {
+      "file": "exampapers-LC008ALP000EV.pdf",
+      "sha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "bytes": 159336,
+      "pages": 8,
+      "documentKind": "exampapers",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    },
+    {
+      "file": "exampapers-LC008ALP004EV.pdf",
+      "sha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "bytes": 4446915,
+      "pages": 8,
+      "documentKind": "exampapers",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    },
+    {
+      "file": "exampapers-LC008GLP000EV.pdf",
+      "sha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "bytes": 146409,
+      "pages": 8,
+      "documentKind": "exampapers",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    },
+    {
+      "file": "exampapers-LC008GLP004EV.pdf",
+      "sha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "bytes": 5736264,
+      "pages": 8,
+      "documentKind": "exampapers",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    },
+    {
+      "file": "markingschemes-LC008ALP000EV.pdf",
+      "sha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "bytes": 865338,
+      "pages": 24,
+      "documentKind": "markingschemes",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    },
+    {
+      "file": "markingschemes-LC008GLP000EV.pdf",
+      "sha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "bytes": 527023,
+      "pages": 16,
+      "documentKind": "markingschemes",
+      "status": "Local original SEC PDF; header and text inspected, rendered review pending"
+    }
+  ],
+  "boundaryFreeze": false,
+  "authoredCardsRead": false,
+  "filingsRead": false,
+  "limits": "No task boundary, scoring, taxonomy or UI acceptance. This branch carries original source review only and must not merge into the live app."
+}
