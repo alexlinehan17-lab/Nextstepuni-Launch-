@@ -69,8 +69,8 @@ LEDGER = {
     # (iv): one list of accepted answers over four lines, priced …6; its fifth line is (v)'s lead-in.
     'Q3(b)(iv)': {'rows': [('pt', [0, 1, 2, 3], 6)]},
     # (v): line 0 is the power "4" of "9.40 × 10⁴", lifted out of the substitution, which the third alternative of
-    # line 1 therefore prints without it: the formula is kept. The lead-in's fraction reads "273.16( Pₜₚ)" in the
-    # paper's text layer, so the paper's expression is shown as printed.
+    # line 1 therefore prints without it: the formula is kept. The lead-in's expression is shown as the paper prints
+    # it, its subscripts set as a fraction (the stem reads "T = 273.16( PT/Pₜₚ)").
     'Q3(b)(v)': {'rows': [('pt', 1, 2, {'piece': 1, 'sep': ' / ',
                                         'note': 'The scheme also accepts the expression rearranged for Pₜₚ, and the '
                                                 'values substituted into it.'}),
@@ -111,13 +111,6 @@ LEDGER = {
     # "first correct from either …6 second correct from other …3": a statement about mass and one about weight.
     'Q6(a)(i)': {'rows': [('any', [[0, 1, 2], [3, 4, 5]], 2, [6, 3])],
                  'note': 'The scheme prices this "first correct from either …6 second correct from other …3".'},
-    # The tariff "4×3, or 2×6" was read into the reprint. Two routes either side of "or or", each 12.
-    'Q6(b)(iv)': {'question': 'Calculate the wavelength of the wave associated with photons of energy 7.5 × 10–19 J.',
-                  'rows': [('pt', 0, 3, {'route': 'frequency-first'}), ('pt', 1, 3, {'route': 'frequency-first'}),
-                           ('pt', 2, 3, {'route': 'frequency-first'}),
-                           ('pt', 3, 3, {'route': 'frequency-first', 'note': 0}),
-                           ('pt', 5, 6, {'route': 'energy-and-wavelength'}),
-                           ('pt', 6, 6, {'route': 'energy-and-wavelength', 'note': 1})]},
     'Q6(c)(ii)': {'rows': [('crit', 0, 6)]},
     # The scheme reprints "around the sphere"; the paper prints "around this sphere".
     'Q6(c)(iii)': {'question': 'the electrical field around this sphere.',
@@ -142,10 +135,8 @@ LEDGER = {
 
     # ---------------------------------------------------------------- Q7
     # Q7(a) asks (i) and (ii) inline and the scheme prices them "first correct …4, second…2": the reader's joint
-    # card at the letter is right, but it is never written (reported 10 December 2026: the letter is itself one
-    # of the joint's units, so it is filed under its own joint and skipped). Inert until then: the reprint line
-    # read as an answer, and the page for the ion's nuclide notation.
-    'Q7(a)': {'drop': ['(ii) electrons, are there in a ₄Be ion?'], 'picture': True},
+    # card at the letter. The page shows the ion's nuclide notation.
+    'Q7(a)': {'picture': True},
     # Figure 9's arrows are read into the ask's lines; the ask is lifted in slices that leave them out.
     'Q7(b)': {'lead': ['Figure 9 represents the 9 outer electrons in the 4s and 3d sub‐levels of a neutral atom of a',
                        'certain transition element in its ground state.'],
@@ -181,8 +172,7 @@ LEDGER = {
     # "element:" and "compound:" head their answers: each heading and its answer is one option.
     'Q8(a)(i)': {'rows': [('any', [[0, 1, 2], [3, 4]], 2, [2, 1])]},
     'Q8(a)(ii)': {'rows': [('any', [[0, 1], [2, 3, 4]], 2, [2, 1])]},
-    # The scheme reprints (b)'s letter at the top of page 25 with (iv)'s lead-in, so every part of (b) carries it
-    # (reported). Figure 12 is a photograph beside (i) to (iii) that no part needs.
+    # Figure 12 is a photograph beside (i) to (iii) that no part needs.
     'Q8(b)(i)': {'picture': False},
     'Q8(b)(ii)': {'picture': False},
     'Q8(b)(iii)': {'picture': False},
@@ -200,7 +190,7 @@ LEDGER = {
                                       'solution of the solid in water and ethanol (propanol); spray solution; onto '
                                       '(into) hot (blue) part of flame (Bunsen) / observe colour of flame. Below: '
                                       '*[allow \'inoculating loop\', or \'spatula\' for \'platinum wire\'].'}},
-    'Q8(b)(v)': {'rows': [('pt', 0, 3)], 'picture': False},
+    'Q8(b)(v)': {'picture': False},
     'Q8(c)(ii)': {'rows': [('crit', 0, 6), ('crit', 1, 3)]},
 
     # ---------------------------------------------------------------- Q9
@@ -258,16 +248,10 @@ LEDGER = {
                                       'and cross pair shared with each, and two pairs of dots on sulfur; and the same '
                                       'written with symbols, H, S and H, a dot and cross between S and each H and '
                                       'two lone pairs on S.'}},
-    # (iv) and (v) were read as one run because the reprint's "State" sits on a line of its own. "State (v) the
-    # shape of, (vi) the bond angle in, a molecule of gaseous XH2.": each part carries XH2's lead-in and "State".
-    # ("periodic table" in the lead-in reads as a table: there is no figure.)
-    'Q12(b)(iv)': {'rows': [('pt', 0, 3)], 'picture': False},
-    'Q12(b)(v)': {'rows': [('pt', 0, 3)], 'picture': False,
-                  'lead': ['XH2 is a compound of hydrogen and another element X. Its molecules do not have an overall '
-                           'dipole moment. X is in the second period of the periodic table.', 'State']},
-    'Q12(b)(vi)': {'picture': False,
-                   'lead': ['XH2 is a compound of hydrogen and another element X. Its molecules do not have an overall '
-                            'dipole moment. X is in the second period of the periodic table.', 'State']},
+    # ("periodic table" in XH2's lead-in reads as a table: there is no figure.)
+    'Q12(b)(iv)': {'picture': False},
+    'Q12(b)(v)': {'picture': False},
+    'Q12(b)(vi)': {'picture': False},
     # The rule above the result is its own line.
     'Q12(c)(ii)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3), ('pt', 4, 3)]},
 }
@@ -299,6 +283,7 @@ _TOPICS = {
     'Q6(c)(ii)': '6-2',    # distribution of charge on a conductor
     'Q6(c)(iii)': '6-5',   # electric field
     'Q6(c)(v)': '6-4', 'Q6(c)(vi)': '6-4',                           # Coulomb's law
+    'Q6(b)(iv)': '7-2',    # a photon's energy (the letter's "wave" words read as wave properties)
     'Q7(b)': '8-0',        # sub-levels
     'Q7(f)': '8-0',        # ionisation energy
     'Q7(k)': '8-3',        # the electrochemical series

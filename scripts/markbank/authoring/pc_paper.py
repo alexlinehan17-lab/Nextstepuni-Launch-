@@ -59,7 +59,11 @@ class Paper:
         self.segs = []      # (page, seg) in reading order
         for pno in range(self.doc.page_count):
             page = self.doc[pno]
-            segs = [s for s in PS.page_segments(page, pno + 1) if not FURNITURE.match(s.text)]
+            # (A line the 2011 papers set in chunks is read as one line: PS._join_chunks. Older papers only; the
+            # 2024 Ordinary scheme sets its last page so too, and the newer layout is not read this way.)
+            segs = [s for s in PS.page_segments(page, pno + 1, chunks=year <= 2023) if not FURNITURE.match(s.text)]
+            if year <= 2023:
+                segs = self._fractions(page, segs)
             for r in PS.rows_of(segs):
                 for s in r.segs:
                     self.segs.append(s)
@@ -69,6 +73,45 @@ class Paper:
             for t in tokens(s.text):
                 self.toks.append(t)
                 self.owner.append(i)
+
+    @staticmethod
+    def _fractions(page, segs):
+        """An older paper's stacked fraction, its numerator a short segment set just above the line it belongs to:
+        "Temperature T on the Kelvin scale is defined by the expression" over "PT" over "T = 273.16(" "Pₜₚ)" (2023
+        Higher paper p4) lifted as "T = 273.16( Pₜₚ)", the numerator lost. The run of segments under the numerator
+        is read again by pc_scheme.region_text (the page's own glyphs, its fraction bars); where that builds a
+        fraction and gives one line, the line replaces the run and the numerator. Anything else is left as read."""
+        out = list(segs)
+        for n in sorted(segs, key=lambda s: (s.base, s.x0)):
+            if n not in out or len(n.text.strip()) > 8:
+                continue
+            cx = (n.x0 + n.x1) / 2
+            below = [d for d in out if d is not n and d.page == n.page and 4 < d.base - n.base < 12
+                     and d.x0 - 2 <= cx <= d.x1 + 2]
+            if not below:
+                continue
+            d = below[0]
+            run = [d]
+            row = sorted((x for x in out if x is not n and x.page == n.page and abs(x.base - d.base) < 1),
+                         key=lambda x: x.x0)
+            i = row.index(d)
+            for j in range(i - 1, -1, -1):
+                if run[0].x0 - row[j].x1 > 8:
+                    break
+                run.insert(0, row[j])
+            for j in range(i + 1, len(row)):
+                if row[j].x0 - run[-1].x1 > 8:
+                    break
+                run.append(row[j])
+            st = {}
+            got = PS.region_text(page, (min(x.x0 for x in run) - 1, n.y0 - 1, max(x.x1 for x in run) + 1,
+                                        max(x.y1 for x in run) + 1), lines=True, inside=True, stats=st)
+            if not st.get('fracs') or len(got) != 1 or not got[0]['text']:
+                continue
+            out = [x for x in out if x is not n and x not in run]
+            out.append(PS.Seg(**{**run[0].__dict__, 'x1': max(x.x1 for x in run), 'y0': n.y0,
+                                 'text': got[0]['text']}))
+        return out
 
     def lift(self, reprint, page_hint=None, after=0):
         """(text, score, first_token, segs) for the paper's span matching `reprint`, or None.

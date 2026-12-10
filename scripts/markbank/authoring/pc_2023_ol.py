@@ -7,10 +7,8 @@ scheme's cell.
 
 Lists closed by "first correct …4, second …2" are the reader's menus and are kept: the first correct answer earns
 the first addend, whichever answer it is. Where the scheme reprints an ask in words the paper does not use ("SI"
-for the paper's "S.I."), the ask is lifted from the paper with 'question'. Where a roman's lead-in ("Calculate",
-"State", "When 15 moles of methane react completely ..., calculate") is printed once above several romans, each
-roman under it carries it with 'lead', lifted from the paper, where the reader does not carry it itself (a lead-in
-the scheme sets among the answers, "Calculate" in Q5(b), "State" in Q8(b)).
+for the paper's "S.I."), the ask is lifted from the paper with 'question'. (Lead-ins printed once above several
+romans, "Calculate" in Q5(b) and "State" in Q8(b), are carried by the reader since 10 December 2026.)
 
 Q10(a): the paper prints "(36)" after (iv); the scheme's tariffs for (i) to (iv) are 3, 3×3, "6, 3" and "6, 3", 30
 marks, and no line of the scheme gives the other 6. The cards follow the scheme (TOTALS below).
@@ -115,17 +113,13 @@ LEDGER = {
                                      'temperature (K) on the x-axis from 0 to 300, with six points at (50, 75), '
                                      '(100, 150), (150, 225), (200, 300), (250, 375) and (300, 450) joined by a '
                                      'straight line.'}},
-    # The reprint's first line, the reason's premise, is not read.
-    'Q4(b)(iv)': {'question': 'No experimental data could be obtained for the gas at a temperature of 0 K. Suggest a '
-                              'reason for this.'},
 
     # ---------------------------------------------------------------- Q5 --
     'Q5(a)(i)': {'topic': 'physics-and-chemistry-6-12'},
-    # Line 1 of (i), "Calculate", is the lead-in printed once above (ii), (iii) and (iv).
-    'Q5(b)(i)': {'rows': [('pt', 0, 6)]},
-    'Q5(b)(ii)': {'rows': [('pt', 0, 4), ('pt', 1, 2, {'note': 0})], 'lead': ['Calculate'], 'picture': True},
-    'Q5(b)(iii)': {'lead': ['Calculate'], 'picture': True},
-    'Q5(b)(iv)': {'lead': ['Calculate'], 'picture': True},
+    # (ii) to (iv) are worked from the resistor values printed in Figure 9.
+    'Q5(b)(ii)': {'picture': True},
+    'Q5(b)(iii)': {'picture': True},
+    'Q5(b)(iv)': {'picture': True},
 
     # ---------------------------------------------------------------- Q6 --
     # The scheme prints "SI" for the paper's "S.I.".
@@ -143,11 +137,8 @@ LEDGER = {
                                           ('B', 'the square grey frame that both coils are wound on', True),
                                           ('C', 'the coil wound round the right side of the frame, on the output side',
                                            True)]}},
-    # "the underlined term" is seen only on the page. The scheme's note is printed with a stacked fraction the
-    # reader reads as "[allow t½ = for …2]" and a stray line "λ".
-    'Q6(c)(iv)': {'rows': [('pt', 0, 4), ('pt', 1, 2, {'note': 'The scheme adds "[allow t½ = 0.693/λ for …2]".'})],
-                  'picture': True},
-    'Q6(c)(v)': {'rows': [('pt', 0, 6), ('pt', 1, 3)]},
+    # "the underlined term" is seen only on the page.
+    'Q6(c)(iv)': {'picture': True},
     # Line 0, "wavelength", is the label of the scheme's drawn wave.
     'Q6(d)(i)': {'rows': [('crit', 1, 6), ('crit', 2, 6)],
                  'solution': {'page': 16, 'rect': (140, 138, 430, 264),
@@ -160,12 +151,6 @@ LEDGER = {
     # ---------------------------------------------------------------- Q7 --
     'Q7(f)': {'topic': 'physics-and-chemistry-8-1'},
     'Q7(g)': {'topic': 'physics-and-chemistry-8-0'},
-    # Line 0 is the reprint's data bracket ("T = 48", sic) with the tariff "4, 2", read as an answer line.
-    'Q7(h)': {'question': 'Calculate the percentage by mass of oxygen in titanium dioxide (TiO2). [O = 16; Ti = 48]'},
-    # The equation, then "correct products …3" and "balanced …3".
-    'Q7(l)': {'rows': [('pt', 0, 3, {'note': 'The scheme prices this equation "correct products …3", then '
-                                             '"balanced …3".'}),
-                       ('crit', 2, 3)]},
     'Q7(m)': {'topic': 'physics-and-chemistry-8-3'},
     'Q7(r)': {'topic': 'physics-and-chemistry-8-4'},
 
@@ -180,10 +165,8 @@ LEDGER = {
                                      'joined to B by a dot and a cross; three circles for F overlapping a central '
                                      'circle for B, with a dot and a cross in each overlap; and a structural formula '
                                      'with B at the centre joined by single lines to three F atoms.'}},
-    # The scheme prints "State (ii) the shape," at the foot of page 19 (hidden under its drawings) and again at the
-    # top of page 20, so the reader reads (ii) twice. (ii) and (iii) are asked inline after one "State".
-    'Q8(b)(ii)': {'rows': [('pt', 0, 3, {'note': 0})], 'question': 'the shape,', 'lead': ['State']},
-    'Q8(b)(iii)': {'lead': ['State']},
+    # (ii): its answer and note; the drawings' letters above it (Q8(b)(i)) are no answer lines of its own.
+    'Q8(b)(ii)': {'rows': [('pt', 0, 3, {'note': 0})]},
 
     # ---------------------------------------------------------------- Q10 --
     # The paper prints (36) for (a); the scheme's tariffs add to 30 (TOTALS above). Said on the card (CARD-STANDARD 10f).
@@ -227,10 +210,6 @@ LEDGER = {
     'Q11(b)(iv)': {'topic': 'physics-and-chemistry-8-5'},
 
     # ---------------------------------------------------------------- Q12 --
-    'Q12(a)(ii)': {'rows': [('pt', 0, 3, {'piece': 1, 'sep': 'formulae correct',
-                                          'note': 'The scheme prices this equation "formulae correct …3", then '
-                                                  '"balanced ...3".'}),
-                            ('crit', 1, 3)]},
     # Three asks, one letter: the matching ("9, 6, 3, 3×2", "any six: first correct …9, second …6, third …3,
     # subsequent …3×2"), the two products ("2×3") and the electrode material ("3"). The scheme's completed table is
     # not read as lines, so the matching's options are the seven terms of the paper's list (reprint lines 4 and 5)

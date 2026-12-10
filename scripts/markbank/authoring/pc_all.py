@@ -59,6 +59,9 @@ class _Draft(PCC.Draft):
     def __init__(self, *args, **kwargs):
         self.src = []
         super().__init__(*args, **kwargs)
+        # A row cut from a drafted row (PCC._route_markers) was read from that row's lines.
+        lines = {id(r): a for r, a in self.src}
+        self.src += [(new, lines[id(old)]) for new, old in self.derived if id(old) in lines]
 
     def _resolve(self, pending, cell, ordered=None, closing=None):
         before = {u.key: len(self.rows.get(u.key, [])) for u, _ in pending}
@@ -201,7 +204,9 @@ class Sitting:
         self.year, self.level, self.deferred = year, level, deferred
         self.mod = ledger_for(year, level, deferred)
         self.ledger = getattr(self.mod, 'LEDGER', {}) if self.mod else {}
-        self.draft = _Draft(year, level, deferred, ledger=self.ledger)
+        # GLYPHS (optional): {font: {glyph id: character}} for glyphs the scheme's subset font maps wrong, each looked
+        # at on the page (2017 Higher's CambriaMath gives "Kr" and "Rb" as "KK" and "RR": {1870: '𝑟', 1854: '𝑏'}).
+        self.draft = _Draft(year, level, deferred, ledger=self.ledger, glyphs=getattr(self.mod, 'GLYPHS', None))
         d = self.draft
         for parent, j in list(d.joint.items()):
             labels = [x.label for x in d.units if x.key in j['units'] or x.key == parent]
@@ -312,6 +317,7 @@ class Sitting:
             # each lifted where it is printed.
             more = [self.draft.paper.lift(t, after=lead_at[k]) for k, t in d.lead_more.get(u.key, []) if k in lead_at]
             lifted[('more',) + u.key] = [h[0] for h in more if h and h[1] >= 0.85]
+        closing = {} if self.year in PCC.PP.LIVE_YEARS else self._closing(lifted)
         for u in d.units:
             rows = d.rows.get(u.key)
             if u.key in d.problems:
@@ -429,6 +435,15 @@ class Sitting:
                         stems[-1] = rest
                     else:
                         stems.pop()
+                    if not live:
+                        # (An earlier lead-in's own dangling ask is not this part's either: "... from zero to 6 m s⁻¹ in
+                        # 8 s. Calculate" above (ii)'s carried "A force of 5,025 N applied by the tractor engine caused
+                        # this acceleration. Calculate" over "(iii) the mass of the tractor", 2023 OL Q2(b).)
+                        for i in range(len(stems) - 1, -1, -1):
+                            tl = re.split(r'(?<=[.?!:])\s+', stems[i])
+                            if _dangling(tl[-1].strip()):
+                                stems[i] = ' '.join(tl[:-1]).strip()
+                        stems = [x for x in stems if x]
             elif ask and stems and re.match(r'^[A-Z]', ask):
                 # ... and a dangling lead-in phrase ("Define", "Define, according to Brønsted-Lowry theory,")
                 # belongs to those parts only, never to a full question, in whichever stem it ends (2023 HL Q12(d)(vi):
@@ -439,6 +454,8 @@ class Sitting:
                             i == len(stems) - 1) if live else _dangling(tail[-1].strip()):
                         stems[i] = ' '.join(tail[:-1]).strip()
                 stems = [x for x in stems if x]
+            if closing.get(u.key) and ask and not d.joint.get(u.key):
+                ask = f'{ask.rstrip()} {closing[u.key]}'
             for kid in self.merged_words.get(u.key, []):
                 words = lifted.get(kid.key)
                 # (A letter with no words of its own, in its own joint, is asked by the joint below.)
@@ -456,12 +473,22 @@ class Sitting:
                         if words and re.match(r'^\(', words):
                             asks.append(words)
                             continue
+                    inline = self.year not in PCC.PP.LIVE_YEARS and ask and all(
+                        k2[2] and k2 in by_key and not by_key[k2].reprint and not lifted.get(k2)
+                        and re.search(rf'\({k2[2]}\)', ask) for k2 in joint['units'] if k2 != u.key)
+                    if not words and inline:
+                        # (Parts asked INSIDE the letter's own sentence, none with words of its own: "What is (i) the
+                        # shape of, (ii) the value of bond angle in, an ammonia (NH₃) molecule?" (2015 HL Q7(h)). The
+                        # letter's words ask them. Where any part has words, they all need their own, as before.)
+                        continue
                     if not words:
                         self.problems.append(f'{u.label}: part {k} of a jointly priced letter has no words')
                         break
                     asks.append(f'({k[2]}) {words}' if k[2] else words)
                 else:
-                    if ask and ask not in stems and u.key not in joint['units']:
+                    if not asks:
+                        asks = [ask]
+                    if ask and ask not in stems and u.key not in joint['units'] and asks != [ask]:
                         # (A letter in its own joint asks its words first, below: never its stem too.)
                         stems.append(ask)
                     ask = '\n'.join(asks)
@@ -535,6 +562,41 @@ class Sitting:
             if not fixed:
                 ctx = ' '.join(letters[(q, a)]) if a else ''
                 c['topicId'] = PT.topic_for(q, ask, stem, answer, self.year, self.level, context=ctx)
+
+    def _closing(self, lifted):
+        """Closing words a run of romans shares, printed once after the last of them: "State whether a change occurs
+        in (iv) its speed, (v) its frequency, (vi) its wavelength, when a light wave undergoes refraction." (2023 HL
+        Q4(a)); "Define (i) oxidation, (ii) reduction, in terms of electron transfer." (Q10(a)). Every roman of the run
+        but the last is printed in lower case and ends on a comma; the last runs on past its first comma into the
+        closing words, which the earlier romans need too (A9). {unit key: the closing words, as lifted with the last}.
+        Outside the live sittings."""
+        out = {}
+        romans = [u for u in self.draft.units if u.key[2] is not None and u.key[3] is None]
+        # The romans complete their lead-in as names ("its speed,", "oxidation,"), never as asks of their own: "(iii)
+        # state its molecular shape, (iv) sketch its shape, showing the position of the atoms." (2010 OL Q9(b)) prints
+        # (iv)'s own words after its comma. The closing words open on a joining word, or follow romans that end on
+        # one ("(v) the shape of, (vi) the bond angle in, a molecule of gaseous XH₂."), and stop at their sentence's
+        # end ("(ii) wavelength, of a light wave." then "Calculate ...", 2019 HL Q6(c)).
+        prep = r'(?:when|where|in|of|for|from|on|at|to|with|and|as|during|after|before|between|showing|using|by)'
+        run = []
+        for u in romans + [None]:
+            words = (lifted.get(u.key) or '').strip() if u is not None else ''
+            if run and (u is None or u.key[:2] != run[0].key[:2]):
+                run = []
+            own = re.match(r'^[a-z]', words) and not ASK_WORD.match(words)
+            if u is not None and own and words.endswith(',') and len(words.split()) <= 8:
+                run.append(u)
+                continue
+            if run and u is not None and own and not words.endswith(',') and not u.further and not u.repeated:
+                head, sep, tail = words.partition(', ')
+                tail = re.match(r'^[^.?!]*[.?!]', tail)
+                tail = tail.group(0) if tail else ''
+                ends = all(re.search(rf'\b{prep},$', (lifted.get(v.key) or '').strip()) for v in run)
+                if sep and tail and len(head.split()) <= 8 and (re.match(rf'^{prep}\b', tail) or ends):
+                    for v in run:
+                        out[v.key] = tail
+            run = []
+        return out
 
     def _split(self, u, rows, card, stems):
         """The older papers print several separately priced asks inside one part, each group closed by its own

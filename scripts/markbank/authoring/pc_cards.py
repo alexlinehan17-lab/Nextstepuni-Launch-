@@ -73,6 +73,7 @@ def tariff_total(tariffs):
     for t in tariffs:
         sides = set()
         for side in re.split(r'\s+or\s+', t.strip()):
+            side = side.strip().rstrip(',')        # "4×3, or 2×6" (pc_scheme.TARIFF_A)
             s = 0
             for term in re.split(r'\s*,\s*', side):
                 m = re.fullmatch(r'(\d{1,2})(?:\s*[×x]\s*(\d{1,2}))?', term.strip())
@@ -150,10 +151,10 @@ def options_of(lines):
 class Draft:
     """One sitting: units read, rows priced where the cells say how, refusals named."""
 
-    def __init__(self, year, level, deferred=False, ledger=None):
+    def __init__(self, year, level, deferred=False, ledger=None, glyphs=None):
         self.year, self.level, self.deferred = year, level, deferred
         self.ledger = ledger or {}
-        self.scheme = PS.Scheme(year, level, deferred)
+        self.scheme = PS.Scheme(year, level, deferred, glyphs=glyphs)
         self.paper = PP.Paper(year, level, deferred)
         self.units = self.scheme.units
         self.rows = {}        # unit key -> [row dict]
@@ -169,10 +170,14 @@ class Draft:
             self._spread_leadins()
         if self.scheme.era == 'A':
             self._mark_routes()
+        self.derived = []     # [(new row, the row it was cut from)] (_route_markers)
         self._price()
         if self.scheme.era == 'A':
+            self._route_markers()
+            self._criteria()
             self._check_tariffs()
             self._check_further()
+            self._check_debris()
             again = [u for u in self.units if u.repeated]
             if again:
                 self._refuse(again, 'its roman is printed twice under this letter (a second run of romans): the '
@@ -206,6 +211,16 @@ class Draft:
                 continue
             text = ' '.join(a.text for a in tail)
             hit = self.paper.lift(text) if len(PP.tokens(text)) >= 4 else None
+            nxt = self.units[n + 1] if n + 1 < len(self.units) else None
+            if not hit and self.scheme.era == 'A' and nxt is not None and nxt.key[:2] == u.key[:2] \
+                    and re.fullmatch(r'[A-Z][a-z]+:?', text) and ASK_WORD.fullmatch(text.rstrip(':')) \
+                    and re.match(r'^[a-z]', self.question_words(nxt)):
+                # (S7) A lone ask word the scheme sets on a line of its own after a part's answers ("Calculate" under
+                # (i)'s "series …6", then "(ii) the effective resistance of this combination of resistors", 2023
+                # Ordinary p13; "State" over "(v) the shape of,", 2023 Higher p33) is too short to find alone, and read
+                # as an answer line it ran into the next part's cell (a false joint card). It is the next part's
+                # lead-in where the paper prints it with that part's words.
+                hit = self.paper.lift(text + ' ' + self.question_words(nxt))
             if hit and hit[1] >= 0.85 and n + 1 < len(self.units):
                 self.lead.setdefault(self.units[n + 1].key, []).extend(a.text for a in tail)
             else:
@@ -316,6 +331,13 @@ class Draft:
                 self._resolve(pending, None)
                 pending = []
             parent = par
+            if u.table:
+                # (A table's cells are no run of lines: priced nowhere, and never into the next part's cell.)
+                self._resolve(pending, None)
+                pending = []
+                self._refuse([u], 'the scheme answers in a drawn table, its cells read as lines: settle it in the '
+                                  'ledger (\'ask\' with a \'solution\' crop of the table)')
+                continue
             for a in u.answers:
                 if getattr(a, 'or_sep', False):
                     # Between two routes (_mark_routes): nothing priced runs across it.
@@ -334,6 +356,10 @@ class Draft:
                     if a.cell:
                         self._resolve(pending, a.cell)
                         pending = []
+                    continue
+                if self.scheme.era == 'A' and not a.cell and re.fullmatch(r'(?:and\s+)*and', a.text.strip(), re.I):
+                    # (S15) "and and" between two answers both required (the two laws of reflection, 2023 Ordinary
+                    # p9), as "or or" stands between routes: a joining line, never an answer of its own.
                     continue
                 if a.ordered:
                     self._resolve(pending, None, ordered=a.ordered, closing=a.text)
@@ -432,7 +458,12 @@ class Draft:
             merged = []
             for i, (_, a) in enumerate(pending):
                 prev = pending[i - 1][1] if i else None
-                if merged and prev.bbox and prev.page == a.page and prev.bbox[2] >= 0.8 * self.scheme.width \
+                # (... and a line that stops on a word no item ends on, "(homologous series) is a group of organic
+                # compounds with" over "same chemical properties or same functional group / ...", 2011 Higher p25.)
+                unfinished = merged and '//' not in merged[-1] and re.search(
+                    r'\b(?:with|of|to|and|or|the|a|an|in|for|by|from|that|than|as)$', merged[-1].strip())
+                if merged and prev.bbox and prev.page == a.page and (prev.bbox[2] >= 0.8 * self.scheme.width
+                                                                     or unfinished) \
                         and re.match(r'^[a-z(]', a.text):
                     merged[-1] += ' ' + a.text
                 else:
@@ -448,6 +479,24 @@ class Draft:
                     if len(cut) >= len(ordered):
                         texts = [' // '.join(cut)]
                         break
+            alts = [t for t in texts if t.rstrip().endswith('//')]
+            rest = texts[len(alts):]
+            # (Working, each an equation: a list of accepted answers set one per line with "//" between them is a
+            # menu, "sensitive / ... //", "small heat capacity //" ... "robust, etc", 2021 Higher Q1(h).)
+            if len(alts) >= 2 and texts[:len(alts)] == alts and rest and len(rest) + 1 == len(ordered) \
+                    and not any(t.rstrip().endswith('//') for t in rest) and all(re.search(r'[=→]', t) for t in alts):
+                # Methods printed as alternatives, each line closed by "//", over the answer they all reach, priced by
+                # one closing: "s = ut + ½at² / ... //", "s = ½(u + v) t / ... //", "v² = u² + 2as / ... //" over
+                # "(⇒ s =) 24 m", "first correct …6, second …3" (2023 Ordinary p7, Q2(b)(ii)). A student takes ONE
+                # method: each is a route, a menu of that method and the answer at the closing's steps (as one
+                # menu, two methods could be claimed together).
+                before = len(self.rows.get(units[0].key, []))
+                for n, t in enumerate(alts):
+                    if not self._assign(units[0], [t.rstrip().rstrip('/').rstrip()] + rest, ordered, True):
+                        self.rows[units[0].key] = self.rows.get(units[0].key, [])[:before]
+                        return self._refuse(units, f'ordered list with fewer options than its {len(ordered)} steps')
+                    self.rows[units[0].key][-1]['route'] = 'ABCDEFGHI'[n]
+                return
             if not self._assign(units[0], texts, ordered, True):
                 return self._refuse(units, f'ordered list with fewer options than its {len(ordered)} steps')
             return
@@ -553,6 +602,115 @@ class Draft:
             self.rows.pop(u.key, None)
             self.problems.pop(u.key, None)
             self.in_joint[u.key] = parent
+
+    MARKED = re.compile(r'^([¹²³⁴⁵⁶⁷⁸⁹])\s*(\S.*)$')
+
+    def _route_markers(self):
+        """Era A: the older schemes print a definition's accepted wordings side by side, half by half, each wording
+        marked with a raised number: "¹when no external force acts ..., (total) momentum before (a collision) equals
+        // ²... (total) momentum remains or is // ³... m₁u₁ + m₂u₂ =  …3" over "¹momentum after // ²constant //
+        ³m₁v₁ + m₂v₂ or (m₁ + m₂)v  …3" (2023 Higher p5, Q1(c)). The number pairs the halves: each is a ROUTE, its
+        halves paid as the cells print them (3 + 3 for every route), and a student takes one. A wording whose number
+        no other half carries ("³colourless or decolourises" under "¹red ... to // ²pink or purple to", Q11(a)(iv))
+        ends every route and stays a row of its own. Only where every route has a piece in every marked half (and
+        nothing else is printed in those halves) are the rows cut; anything else is left as drafted."""
+        def pieces(r):
+            if r['kind'] != 'point' or not r.get('text'):
+                return None
+            parts = [x.strip() for x in re.split(r'\s*//\s*', r['text']) if x.strip()]
+            got = [self.MARKED.match(x) for x in parts]
+            return [(m.group(1), m.group(2).strip()) for m in got] if all(got) else None
+        for u in self.units:
+            rows = self.rows.get(u.key)
+            if not rows:
+                continue
+            i, out, changed = 0, [], False
+            while i < len(rows):
+                if pieces(rows[i]) is None or len(pieces(rows[i])) < 2:
+                    out.append(rows[i])
+                    i += 1
+                    continue
+                j = i
+                while j < len(rows) and pieces(rows[j]) is not None and rows[j].get('route') == rows[i].get('route'):
+                    j += 1
+                group = rows[i:j]
+                cut = [dict(pieces(r)) for r in group]
+                if any(len(c) != len(pieces(r)) for c, r in zip(cut, group)):
+                    out += group
+                    i = j
+                    continue
+                routes = sorted({k for c in cut if len(c) >= 2 for k in c}, key=lambda k: int(PP.fold(k)))
+                main = [n for n, c in enumerate(cut) if set(c) == set(routes)]
+                common = [n for n, c in enumerate(cut) if len(c) == 1 and not set(c) & set(routes)]
+                if len(main) < 2 or len(main) + len(common) != len(group):
+                    out += group
+                    i = j
+                    continue
+                base = group[0].get('route') or ''
+                for k in routes:
+                    for n in main:
+                        # (Named by the printed number: A, B, C ...; inside an "or or" route A, A1, A2 ...)
+                        new = {**group[n], 'text': cut[n][k],
+                               'route': f'{base}{PP.fold(k)}' if base else 'ABCDEFGHI'[int(PP.fold(k)) - 1]}
+                        out.append(new)
+                        self.derived.append((new, group[n]))
+                for n in common:
+                    new = {**group[n], 'text': next(iter(cut[n].values()))}
+                    new.pop('route', None) if not base else None
+                    out.append(new)
+                    self.derived.append((new, group[n]))
+                changed = True
+                i = j
+            if changed:
+                self.rows[u.key] = out
+
+    # (... "reactants and products correct" whole; "iron balanced" over "carbon and oxygen balanced", 2012 Higher p18.)
+    CRITERION = (r'(?:formulae correct|correct formulae|formulae of (?:reactants and )?products|correct products|'
+                 r'correct reactants(?: and products)?|'
+                 r'(?:reactants and )?products correct|one correct product|balancing|'
+                 r'(?:[a-z]{3,}(?: and [a-z]{3,})? )?(?:correctly )?balanced)')
+
+    def _criteria(self):
+        """Era A: an equation's marks are given for what it gets right, printed after it: "H₂O₂ → H₂O + ½O₂ or 2H₂O₂ →
+        2H₂O + O₂ formulae correct …3" over "balanced …3" (2023 Ordinary p25, Q12(a)(ii)). The words after the equation
+        are the criterion, not the answer: the row is the equation, a note names the criterion, and a line that is a
+        criterion alone ("balanced") is a criterion row (S15). Rows are changed in place."""
+        crit = re.compile(rf'^{self.CRITERION}$', re.I)
+        tail = re.compile(rf'^(.*[→⇌=].*?)\s+({self.CRITERION})$', re.I)
+        for u in self.units:
+            for r in self.rows.get(u.key, []):
+                if r['kind'] != 'point' or not r.get('text'):
+                    continue
+                if crit.match(r['text'].strip()):
+                    r['kind'] = 'criterion'
+                    continue
+                m = tail.match(r['text'].strip())
+                if m:
+                    r['text'] = m.group(1).strip()
+                    r['notes'] = (r.get('notes') or []) + [f'The scheme gives these marks for "{m.group(2)}".']
+
+    def _check_debris(self):
+        """Era A: a row that opens on lone raised or lowered characters is the stray pieces of a formula the text
+        layer could not set on one line ("₂ ₂ mv₂ mv₂" over "1/2 ⁼ mgh", 2013 Higher Q2(e)(iv); "₋ ₋ I ₋ ₋", 2015
+        Higher Q10(e)), never an answer: the part is refused for its ledger rather than carded with it."""
+        debris = re.compile(r'^\s*[₀-₉⁰-⁹¹²³⁺⁻₊₋ₓ]+(?:\s|$)')
+        # (... and a joint card's rows that are a drawn structure's letters, "H", "H H", "C C" (2011 Higher Q11(c),
+        # the structures of methane and ethene): three or more rows of capitals alone.)
+        letters = re.compile(r'^(?:[A-Z][a-z]?\s+)*[A-Z][a-z]?$')
+        for u in self.units:
+            for r in self.rows.get(u.key, []):
+                texts = r['options'] if r['kind'] == 'anyN' else [r.get('text', '')]
+                if any(debris.match(t) for t in texts):
+                    self._refuse([u], f'a row is the stray pieces of a formula ("{texts[0][:30]}")')
+                    break
+        for parent, j in list(self.joint.items()):
+            if any(debris.match(r['text']) for r in j['rows']) \
+                    or sum(1 for r in j['rows'] if letters.match(r['text'].strip())) >= 3:
+                del self.joint[parent]
+                for k in j['units']:
+                    self.in_joint.pop(k, None)
+                self._refuse([u for u in self.units if u.key in j['units']],
+                             'a row is the stray pieces of a formula')
 
     def _check_further(self):
         """Era A: a further ask the scheme prints after a part's answers (pc_scheme) belongs to that part only
