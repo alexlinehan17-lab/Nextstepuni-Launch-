@@ -63,6 +63,9 @@ PRACTICE = {
     'a-translation': ['The scheme prints one marking grid for every part (a) on this paper, not an answer to this passage.'],
     'b-note': ['The scheme prints one marking grid for every question of this kind, not an answer. '
                'Give each of your two points a mark on its row.'],
+    'b-short-note': ['The scheme prints its two-point grid for questions worded "Write a brief note on…"; '
+                     'a question worded "Write a short note on…" is marked the same way. '
+                     'Give each of your two points a mark on its row.'],
     'b-parse-split': ['The scheme prints one marking grid for every parsing question, not the answers. '
                       'Take the three words in any order: each has a row for its translation and a row for its parsing.'],
     'b-parse-whole': ['The scheme prints one marking grid for every parsing question, not the answers. '
