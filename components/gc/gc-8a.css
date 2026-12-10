@@ -91,10 +91,30 @@
 .gc8-me.ui-icon-btn:active { background: none; }
 .gc8-me:active > span { background: var(--surface-soft); }
 @media (hover: hover) and (pointer: fine) { .gc8-me.ui-icon-btn:hover { background: none; } }
-/* One student over the page: a page of its own on a phone, the side tray on a laptop. */
+/* One student over the page: a page of its own on a phone; on an iPad or a laptop a card floating at the right,
+   clear of the top, right and bottom edges by the frame's gap, every corner rounded (Alex, 9 Dec 2026: "a rounded
+   rectangle that doesn't touch the edges of the screen"; direction A, "the floating on the right"). The gap is
+   measured from the safe box, so in the iPad app it starts below the clock. */
 .gc8-scrim { z-index: calc(var(--z-takeover) - 1); background: var(--scrim); }
 .gc8-over { overflow-y: auto; overscroll-behavior: contain; }
-.gc8-over.gc8-tray { left: auto !important; width: min(640px, 100vw); border-left: 1px solid var(--outline-soft); background: var(--surface-raised); box-shadow: var(--float); }
+.gc8-over.gc8-tray {
+  top: calc(var(--frame-gap, 16px) + var(--safe-top));
+  right: calc(var(--frame-gap, 16px) + var(--safe-right));
+  bottom: calc(var(--frame-gap, 16px) + var(--safe-bottom));
+  left: auto !important;
+  width: min(640px, calc(100vw - 2 * var(--frame-gap, 16px) - var(--safe-left) - var(--safe-right)));
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-float);
+  background: var(--surface-raised);
+  box-shadow: var(--float);
+  animation: gc8-tray-in var(--t-step) var(--ease-sheet) both;
+}
+/* It slides in from the right as the page behind dims, once, as a pushed page does (motion.md); nothing moves with
+   reduced motion. Switching students keeps the card where it is. */
+.gc8-scrim { animation: gc8-scrim-in var(--t-ui) var(--ease-out) both; }
+@keyframes gc8-tray-in { from { transform: translateX(calc(100% + var(--frame-gap, 16px) + var(--safe-right))); } to { transform: none; } }
+@keyframes gc8-scrim-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .gc8-over.gc8-tray, .gc8-scrim { animation: none; } }
 .gc8 .ui-bar.gc8-placebar { background: var(--surface-canvas); }
 .gc8 .ui-bar.gc8-placebar .ui-bar-label { padding-left: var(--space-6); }
 .gc8-list .ui-row { min-height: 60px; padding: 8px 0; }
@@ -277,6 +297,20 @@
 .gc8-bar > i { display: block; height: 100%; border-radius: inherit; background: var(--ink-primary); }
 .gc8-bar--thin { height: 3px; border-radius: 2px; background: var(--hairline); }
 .gc8-gaps { display: flex; flex-direction: column; }
+/* Subject-level gaps as a table (Alex, 9 Dec 2026): first mock → latest mock → target, then the average gap. */
+.gc8-gaptable { display: flex; flex-direction: column; border-top: 1px solid var(--hairline); }
+.gc8-gaptr { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, 46px) 52px 32px; align-items: center; column-gap: var(--space-2); min-height: 48px; border-bottom: 1px solid var(--hairline); font-size: 14px; line-height: 18px; }
+.gc8-gaptr--head { min-height: 32px; font-size: 11px; line-height: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.gc8-gaptr-subject { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+.gc8-gaptr-name { display: flex; flex-direction: column; min-width: 0; }
+.gc8-gaptr-name > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gc8-gaptr-gap { text-align: right; }
+/* A subject opened from Subject health: students on each grade in their latest mock. */
+.gc8-gb { display: flex; flex-direction: column; gap: var(--space-3); }
+.gc8-gb-rows { display: flex; flex-direction: column; border-top: 1px solid var(--hairline); }
+.gc8-gb-row { display: grid; grid-template-columns: 36px minmax(0, 1fr) 92px 40px; align-items: center; column-gap: var(--space-3); min-height: 40px; border-bottom: 1px solid var(--hairline); }
+.gc8-gb-n { font-size: 14px; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gc8-gb-pct { text-align: right; font-variant-numeric: tabular-nums; }
 .gc8-gaprow { display: grid; grid-template-columns: 28px 124px minmax(0, 1fr) 56px 28px; align-items: center; column-gap: var(--space-3); min-height: 31px; font-size: 14px; line-height: 18px; }
 .gc8-gaprow > span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gc8-gpts { --unit-w: 24px; padding-right: var(--unit-w); font-size: 14px; line-height: 18px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -297,6 +331,9 @@
 .gc8-gcol { display: flex; flex-direction: column; align-items: flex-end; }
 .gc8-g { display: inline-flex; align-items: center; gap: 5px; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (max-width: 1199px) { .gc8-health { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Subject health on a laptop is a list of rows that open a subject (9 Dec 2026): the shared list, laid out four across. */
+.ui-list.gc8-health { display: grid; }
+.ui-list.gc8-health > .ui-row-item > .ui-row { min-height: 56px; }
 
 /* ── All students on a laptop: search, status filters, the table ───────── */
 .gc8-find { width: 220px; }
@@ -383,7 +420,18 @@
 .gc8-sd :is(h2, h3, p, ul) { margin: 0; }
 .gc8-sd ul { padding: 0; list-style: none; }
 .gc8-sd-body { display: flex; flex: 1; flex-direction: column; gap: var(--space-8); padding: 4px max(var(--space-6), var(--safe-right, 0px)) var(--space-8) max(var(--space-6), var(--safe-left, 0px)); }
-.gc8-tray .gc8-sd-bar.ui-bar { background: var(--surface-raised); }
+/* In the floating card the bar sits inside the card, which already clears the clock, so it adds no inset of its own;
+   the X and the three dots stand 20px in from the card's edges, their marks level with the words 32px in. Once the
+   panel has scrolled, a hairline shows under the bar (where the browser can tie it to the scroll). */
+.gc8-tray .gc8-sd-bar.ui-bar { padding-top: 12px; background: var(--surface-raised); }
+/* Specific enough to beat the laptop bar's row (parts.css: 72px, no side padding, Close pulled 10px out), which
+   put the X half outside the panel's edge. */
+.gc8-tray .gc8-sd-bar .ui-bar-row { height: 52px; padding: 0 20px; }
+.gc8-tray .gc8-sd-bar .ui-bar-row > .ui-bar-slot:first-child { margin-left: 0; }
+@supports (animation-timeline: scroll()) {
+  .gc8-tray .gc8-sd-bar.ui-bar { animation: gc8-bar-rule linear both; animation-timeline: scroll(nearest block); animation-range: 0 24px; }
+  @keyframes gc8-bar-rule { from { box-shadow: 0 1px 0 transparent; } to { box-shadow: 0 1px 0 var(--hairline); } }
+}
 .gc8-tray .gc8-sd-body { padding: 8px 32px 48px; }
 .gc8-sd-head { display: flex; flex-direction: column; gap: 6px; }
 .gc8-sd-who { display: flex; align-items: center; gap: 14px; }

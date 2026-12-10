@@ -82,7 +82,7 @@
   "topicId": "arabic-3-2",
   "conceptId": "ara-comprehension-3",
   "questionRef": "2017 HL Q3",
-  "questionText": "إن مشروب \"يين يانغ\" هو ...\n(أ) أول مشروب ابتكر في سنغافورة.\n(ب) أقل كلفة من القهوة في كوبي تيام.\n(ج) مشروب خال من السكر.\n(د) مشروب غريب لأنه خليط من القهوة والشاي.",
+  "questionText": "إن مشروب \"يين يانغ\" هو ...\n(أ) أول مشروب اُبتكر في سنغافورة.\n(ب) أقل كلفة من القهوة في كوبي تيام.\n(ج) مشروب خال من السكر.\n(د) مشروب غريب لأنه خليط من القهوة والشاي.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -265,7 +265,7 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "تجدر الإشارة إلى أن:",
+    "تجدر الإشارة إلى أنَّ:",
     "• فيتنام هي ثاني أكبر منتج للبن في العالم.",
     "• أغلب إنتاج فيتنام من البن يذهب إلى صناعة القهوة سريعة التحضير.",
     "• القهوة الفيتنامية التقليدية \"سيفيت دونغ\" هي أفخر أنواع الشراب.",
@@ -376,7 +376,7 @@
     "تعود على العبد الصالح.",
     "تجدر الإشارة والتوسع فيما يلي:",
     "• كان سيدنا موسى يُمثل عباد الله الصالحين الذين يسعون وراء العلم والمعرفة، وطاعة الله، أما الغلام فقد كان رمزاً للفساد الذي عمّ في الأرض.",
-    "• قتل الغلام جاء خيراً لأبويه الصالحين أما سيدنا موسى، فقد أبقاه الله لكي يكون خيراً ومبشراً للعالمين.",
+    "• قتلُ الغلام جاء خيراً لأبويه الصالحين أما سيدنا موسى، فقد أبقاه الله لكي يكون خيراً ومبشراً للعالمين.",
     "(Direct copying of the verses is not rewarded without relevant comments and elaboration)"
    ],
    "criteria": [
@@ -983,7 +983,7 @@
   "topicId": "arabic-4-0",
   "conceptId": "ara-composition",
   "questionRef": "2017 HL Q15",
-  "questionText": "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"انتظرت صديقي في محطة القطار لمدة طويلة فلم يأتِ ف ...\". أكمل القصة.\n٢. \"الإنسان بطبيعته اجتماعي\". اكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٣. الوجبات السريعة مضرة بالصحة. ما رأيك في ذلك؟\n٤. أصبح استخدام الإنترنيت ضروريٌّ في إعانة الطلاب في إعداد دروسهم. بين رأيك في ذلك، وأعط أمثلة من تجاربك الخاصة في استخدامه في دراستك.\n٥. قمت برحلة ممتعة جدا في السنة الماضية. اكتب مقالا لمجلة السياحة تصف به محاسن المكان الذي قمت بزيارته وتُشجع الناس على زيارته.\n٦. اكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث والمشاعر الكامنة في الشخصيات.",
+  "questionText": "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"انتظرت صديقي في محطة القطار لمدة طويلة فلم يأتِ ف ...\". أكمل القصة.\n٢. \"الإنسان بطبيعته اجتماعي\". اكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٣. الوجبات السريعة مُضرة بالصحة. ما رأيك في ذلك؟\n٤. أصبح استخدام الإنترنيت ضروريٌّ في إعانة الطلاب في إعداد دروسهم. بين رأيك في ذلك، وأعط أمثلة من تجاربك الخاصة في استخدامه في دراستك.\n٥. قمت برحلة ممتعة جدا في السنة الماضية. اكتب مقالا لمجلة السياحة تصف به محاسن المكان الذي قمت بزيارته وتُشجع الناس على زيارته.\n٦. اكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث والمشاعر الكامنة في الشخصيات.",
   "totalMarks": 100,
   "rubric": {
    "system": "french",
@@ -1408,7 +1408,7 @@
    "system": "french",
    "taskRequirements": [
     "تجدر الإشارة إلى:",
-    "- أن \"الجلة\" تحدث قبل يومين من الزفاف.",
+    "- أنّ \"الجلة\" تحدث قبل يومين من الزفاف.",
     "- جلوس العروس على كرسي وسط المحتفلات.",
     "- قيام النسوة بقراءة الأناشيد الدينية.",
     "- رفع قماش أخضر اللون فوق رأس العروس من قبل أربع نساء وتحريكه إلى الأعلى والأسفل.",
@@ -1737,6 +1737,33 @@
   "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
  },
  {
+  "id": "ara-2017-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2017,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2017 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) إن .............. مكتظة. (…)",
+  "questionFigureKey": "ara-2017-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الحافلةَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
   "id": "ara-2017-ol-q10-c",
   "subjectId": "arabic",
   "level": "ordinary",
@@ -1770,7 +1797,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-d",
   "questionRef": "2017 OL Q10(d)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) عالج الطبيب ..................... (مرضاه - مريضوه- مريضاتُه)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) عالج الطبيب ..................... (مرضاهُ - مريضوهُ- مريضاتُه)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -1780,6 +1807,33 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "مرضاه",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2017-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2017,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2017 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) تفتح ............. (…)",
+  "questionFigureKey": "ara-2017-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الوردُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -1854,7 +1908,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "قرأت هذين الكتابين",
+    "verbatim": "قرأتُ هذين الكتابين",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -4092,6 +4146,141 @@
   }
  },
  {
+  "id": "ara-2018-ol-q10-a",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-a",
+  "questionRef": "2018 OL Q10(a)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذاكر ......... الدرس. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-a-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "التلميذُ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2018 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) لون.......... أصفرُ. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "البرتقالةِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-c",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-c",
+  "questionRef": "2018 OL Q10(c)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ محمد درسه هذا الأسبوع. (…)",
+  "questionFigureKey": "ara-2018-ol-q10-c-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "يحفظْ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-d",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-d",
+  "questionRef": "2018 OL Q10(d)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الثعلب ............ . (…)",
+  "questionFigureKey": "ara-2018-ol-q10-d-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الدجاجةَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
+  "id": "ara-2018-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2018,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2018 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) إنَّ الأدب ............. . (…)",
+  "questionFigureKey": "ara-2018-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "واجبٌ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
+ },
+ {
   "id": "ara-2018-ol-q11-a",
   "subjectId": "arabic",
   "level": "ordinary",
@@ -4109,7 +4298,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "طلبا",
+    "verbatim": "طلباً",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -6584,6 +6773,141 @@
    "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
    "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
   }
+ },
+ {
+  "id": "ara-2019-ol-q10-a",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-a",
+  "questionRef": "2019 OL Q10(a)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهب ......... إلى المدرسة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-a-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "التلميذُ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-b",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-b",
+  "questionRef": "2019 OL Q10(b)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) غرفة.......... كبيرة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-b-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الفصلِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-c",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-c",
+  "questionRef": "2019 OL Q10(c)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ البنت التفاحة. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-c-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "تأكلْ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-d",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-d",
+  "questionRef": "2019 OL Q10(d)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) ياكل الحصان .............. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-d-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "الشعيرَ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+ },
+ {
+  "id": "ara-2019-ol-q10-e",
+  "subjectId": "arabic",
+  "level": "ordinary",
+  "year": 2019,
+  "section": "3",
+  "topicId": "arabic-5-0",
+  "conceptId": "ara-grammar-10-e",
+  "questionRef": "2019 OL Q10(e)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) رجع المهندس إلى ............. (…)",
+  "questionFigureKey": "ara-2019-ol-q10-e-choices",
+  "questionFigureIncludesPrompt": false,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+   {
+    "id": "r-1",
+    "kind": "point",
+    "verbatim": "البيتِ",
+    "marks": 3,
+    "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+   }
+  ],
+  "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
  },
  {
   "id": "ara-2019-ol-q11-a",
@@ -10108,7 +10432,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "صباحا",
+    "verbatim": "صباحاً",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -10135,7 +10459,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "المدرسات: مفعول به منصوب وعلامة نصبه الكسرة",
+    "verbatim": "المدرساتِ: مفعول به منصوب وعلامة نصبه الكسرة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -10189,7 +10513,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "سيئا: خبر أصبح منصوب بتنوين الفتح",
+    "verbatim": "سيئاً: خبر أصبح منصوب بتنوين الفتح",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -10867,7 +11191,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-a",
   "questionRef": "2021 OL Q10(a)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهبَ ......... إلى السوق. (الرجلَ - الرجل - الرجل)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(أ) ذهبَ ......... إلى السوق. (الرجلَ - الرجلُ - الرجلِ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10876,7 +11200,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "الرجل",
+    "verbatim": "الرجلُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -10892,7 +11216,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-b",
   "questionRef": "2021 OL Q10(b)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) شبّاكُ.......... كبير. (الغرفةِ- الغرفة- الغرفة)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ب) شبّاكُ.......... كبير. (الغرفةِ- الغرفةُ- الغرفةَ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10901,7 +11225,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "الغرفة",
+    "verbatim": "الغرفةِ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -10917,7 +11241,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-c",
   "questionRef": "2021 OL Q10(c)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ الولد في الامتحان. (ينجحَ - ينجح - ينجح)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ج) لم ............ الولد في الامتحان. (ينجحَ - ينجحُ - ينجحْ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10942,7 +11266,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-d",
   "questionRef": "2021 OL Q10(d)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجان- فنجان)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ- فنجانُ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10951,7 +11275,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "فنجان",
+    "verbatim": "فنجانَ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -10967,7 +11291,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-e",
   "questionRef": "2021 OL Q10(e)",
-  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) سافرَ المهندس بِ ............. (الطائرةُ - الطائرة - الطائرة)",
+  "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(ه) سافرَ المهندس بِ ............. (الطائرةُ - الطائرةِ - الطائرةَ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10976,7 +11300,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "بالطائرة",
+    "verbatim": "بالطائرةِ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -11128,7 +11452,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "تعبانة: خبر ليس مرفوع وعلامة رفعه الضمة",
+    "verbatim": "تعبانةٌ: خبر ليس مرفوع وعلامة رفعه الضمة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -11182,7 +11506,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "الكتاب: مفعول به ثاني منصوب بالفتحة",
+    "verbatim": "الكتابَ: مفعول به ثاني منصوب بالفتحة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -11198,7 +11522,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-12-d",
   "questionRef": "2021 OL Q12(d)",
-  "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جد وجد.",
+  "questionText": "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جدّ وجد.",
   "questionFigureKey": "ara-2021-ol-q12-d-line",
   "questionFigureIncludesPrompt": false,
   "tariffModel": {
@@ -11209,7 +11533,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "وجد: فعل ماضي مبني على الفتحة",
+    "verbatim": "وجدَ: فعل ماضي مبني على الفتحة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -11236,7 +11560,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "يسافر: فعل مضارع منصوب وعلامة نصبه الفتحة",
+    "verbatim": "يسافرَ: فعل مضارع منصوب وعلامة نصبه الفتحة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -12003,7 +12327,7 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "تجدر الإشارة إلى أن:",
+    "تجدر الإشارة إلى أنّ:",
     "• تأسيس البنيان على تقوى من الله بامتثال أوامره واجتناب نواهيه.",
     "• هذا البنيان قوي لا يخشى عليه السقوط.",
     "• من اسس البنيان على شفير هاوية سقط في نار جهنم.",
@@ -13097,7 +13421,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "سمعت كلام أمي",
+    "verbatim": "سمعتُ كلام أمي",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -14050,7 +14374,7 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "تجدر الإشارة إلى أن:",
+    "تجدر الإشارة إلى أنّ:",
     "• وعد الله المؤمنين بالجنة التي عرضها السموات والأرض لأنهم:",
     "• ينفقون في السراء والضراء.",
     "• يكظمون الغيظ.",
@@ -14856,7 +15180,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "البرتقالات",
+    "verbatim": "البرتقالاتِ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -14881,7 +15205,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "تعبانة",
+    "verbatim": "تعبانةً",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -14906,7 +15230,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "نسافر",
+    "verbatim": "نسافرَ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -14933,7 +15257,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "تنجح: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون",
+    "verbatim": "تنجحْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -15116,7 +15440,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "ليت أباك صبور",
+    "verbatim": "ليت أباك صبورٌ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -17618,7 +17942,7 @@
   "topicId": "arabic-3-2",
   "conceptId": "ara-comprehension-3",
   "questionRef": "2023 OL Q3",
-  "questionText": "شُغف...\n(أ) بالمسرح.\n(ب) بالسينما.\n(ج) بالسفر.\n(د) بالترجمة.",
+  "questionText": "شُغِف...\n(أ) بالمسرح.\n(ب) بالسينما.\n(ج) بالسفر.\n(د) بالترجمة.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18875,7 +19199,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-b",
   "questionRef": "2023 OL Q10(b)",
-  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ب) إنّ................مزدحمة. (المدينةُ- المدينة- المدينة)َ",
+  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ب) إنّ................مزدحمة. (المدينةُ- المدينةِ- المدينة)َ",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18884,7 +19208,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "المدينة",
+    "verbatim": "المدينةَ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -18909,7 +19233,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "تنس",
+    "verbatim": "تنسِ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -18925,7 +19249,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-d",
   "questionRef": "2023 OL Q10(d)",
-  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) عالج الطبيب.............. (مرضاهُ- مريضوه- مريضيه)ُ",
+  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) عالج الطبيب.............. (مرضاهُ- مريضوهُ- مريضيه)ُ",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18934,7 +19258,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "مرضاه",
+    "verbatim": "مرضاهُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -20277,7 +20601,7 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "تجدر الإشارة إلى أن:",
+    "تجدر الإشارة إلى أنّ:",
     "• الإنفاق في السراء والضراء عند الرخاء وعند الحاجة.",
     "• حسن التصرف والابتعاد عن الغضب.",
     "• من سامح الناس وما حمل ضغينة في قلبه على أحد.",
@@ -21290,7 +21614,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "سعيدة: حال منصوب",
+    "verbatim": "سعيدةً: حال منصوب",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -21523,7 +21847,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "نزلت",
+    "verbatim": "نزلتُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    }
@@ -21673,7 +21997,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "زرت فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل",
+    "verbatim": "زرتُ فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل",
     "marks": 8,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
    },
@@ -23430,7 +23754,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-a",
   "questionRef": "2024 OL Q10(a)",
-  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(أ) لم..............شيئًا. (أقولُ- أقول- أقُل)",
+  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(أ) لم..............شيئًا. (أقولُ- أقولْ- أقُلْ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -23439,7 +23763,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "أقل",
+    "verbatim": "أقلْ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -23480,7 +23804,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-c",
   "questionRef": "2024 OL Q10(c)",
-  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) لن................قبل غروب الشمس. (يرجعَ- يرجع- يرجع)",
+  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ج) لن................قبل غروب الشمس. (يرجعَ- يرجعُ- يرجعْ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -23489,7 +23813,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "يرجع",
+    "verbatim": "يرجعَ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -23505,7 +23829,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-d",
   "questionRef": "2024 OL Q10(d)",
-  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) تجمّع...................على الأزهار. (النحلُ- النحل- النحلِ)",
+  "questionText": "املأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(د) تجمّع...................على الأزهار. (النحلُ- النحلَ- النحلِ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -23514,7 +23838,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "النحل",
+    "verbatim": "النحلُ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -24847,7 +25171,7 @@
   "rubric": {
    "system": "french",
    "taskRequirements": [
-    "تجدر الإشارة إلى أن:",
+    "تجدر الإشارة إلى أنّ:",
     "• خلق الإنسان عجولا.",
     "• التفكير بأن الصبر تصرف سهل.",
     "• الصبر مهم في حياة الإنسان.",
@@ -25860,7 +26184,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "تسافر: مضارع منصوب بأن",
+    "verbatim": "تسافرَ: مضارع منصوب بأن",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -28019,7 +28343,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "يسقط",
+    "verbatim": "يسقطَ",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\""
    }
@@ -28035,7 +28359,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-b",
   "questionRef": "2025 OL Q10(b)",
-  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ب) هذان ..................كتبا الواجب. (الطالبان- الطالبتين- الطالب)",
+  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ب) هذان ..................كتبا الواجب. (الطالبان- الطالبتين- الطالبُ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -28060,7 +28384,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-c",
   "questionRef": "2025 OL Q10(c)",
-  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتاباً- كتاب- كتاب)",
+  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتاباً- كتابٍ- كتابٌ)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -28110,7 +28434,7 @@
   "topicId": "arabic-5-0",
   "conceptId": "ara-grammar-10-e",
   "questionRef": "2025 OL Q10(e)",
-  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنىّ المغني......................جميلة. (أغنيةٍ- أغنية- أغنية)",
+  "questionText": "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنىّ المغني......................جميلة. (أغنيةٍ- أغنيةٌ- أغنيةً)",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -28146,7 +28470,7 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "لطيف- صفة مرفوعة",
+    "verbatim": "لطيفٌ- صفة مرفوعة",
     "marks": 3,
     "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
    }
@@ -29023,7 +29347,7 @@
    "system": "french",
    "taskRequirements": [
     "تجدر الإشارة إلى:",
-    "• لعب هذه النساء دورا كبيراً في تطوير الأدب المحلي والعالمي.",
+    "• لعب هذه النساء دوراً كبيراً في تطوير الأدب المحلي والعالمي.",
     "• السعي لتغيير الأفكار عن المرأة العربية."
    ],
    "criteria": [
@@ -33329,7 +33653,7 @@
    {
     "id": "r-3",
     "kind": "point",
-    "verbatim": "نشيط خبر لعل مرفوع",
+    "verbatim": "نشيطٌ خبر لعل مرفوع",
     "marks": 4,
     "contextNote": ""
    },

@@ -90,7 +90,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Higher Level — © State Examinations Commission.",
     id: "ara-2017-hl-q3", topicId: "arabic-3-2", conceptId: "ara-comprehension-3",
     section: "1", questionRef: "2017 HL Q3",
-    questionText: "إن مشروب \"يين يانغ\" هو ...\n(أ) أول مشروب ابتكر في سنغافورة.\n(ب) أقل كلفة من القهوة في كوبي تيام.\n(ج) مشروب خال من السكر.\n(د) مشروب غريب لأنه خليط من القهوة والشاي.",
+    questionText: "إن مشروب \"يين يانغ\" هو ...\n(أ) أول مشروب اُبتكر في سنغافورة.\n(ب) أقل كلفة من القهوة في كوبي تيام.\n(ج) مشروب خال من السكر.\n(د) مشروب غريب لأنه خليط من القهوة والشاي.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(د) مشروب غريب لأنه خليط من القهوة والشاي", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as \"(د) مشروب غريب لأنه خليط من القهوة والشاي\"." },
@@ -206,7 +206,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "تجدر الإشارة إلى أن:",
+                "تجدر الإشارة إلى أنَّ:",
                 "• فيتنام هي ثاني أكبر منتج للبن في العالم.",
                 "• أغلب إنتاج فيتنام من البن يذهب إلى صناعة القهوة سريعة التحضير.",
                 "• القهوة الفيتنامية التقليدية \"سيفيت دونغ\" هي أفخر أنواع الشراب.",
@@ -274,7 +274,7 @@ export const CARDS: SecCard[] = [
                 "تعود على العبد الصالح.",
                 "تجدر الإشارة والتوسع فيما يلي:",
                 "• كان سيدنا موسى يُمثل عباد الله الصالحين الذين يسعون وراء العلم والمعرفة، وطاعة الله، أما الغلام فقد كان رمزاً للفساد الذي عمّ في الأرض.",
-                "• قتل الغلام جاء خيراً لأبويه الصالحين أما سيدنا موسى، فقد أبقاه الله لكي يكون خيراً ومبشراً للعالمين.",
+                "• قتلُ الغلام جاء خيراً لأبويه الصالحين أما سيدنا موسى، فقد أبقاه الله لكي يكون خيراً ومبشراً للعالمين.",
                 "(Direct copying of the verses is not rewarded without relevant comments and elaboration)"
           ],
           "criteria": [
@@ -629,7 +629,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Higher Level, p.12 — © State Examinations Commission.",
     id: "ara-2017-hl-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2017 HL Q15",
-    questionText: "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"انتظرت صديقي في محطة القطار لمدة طويلة فلم يأتِ ف ...\". أكمل القصة.\n٢. \"الإنسان بطبيعته اجتماعي\". اكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٣. الوجبات السريعة مضرة بالصحة. ما رأيك في ذلك؟\n٤. أصبح استخدام الإنترنيت ضروريٌّ في إعانة الطلاب في إعداد دروسهم. بين رأيك في ذلك، وأعط أمثلة من تجاربك الخاصة في استخدامه في دراستك.\n٥. قمت برحلة ممتعة جدا في السنة الماضية. اكتب مقالا لمجلة السياحة تصف به محاسن المكان الذي قمت بزيارته وتُشجع الناس على زيارته.\n٦. اكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث والمشاعر الكامنة في الشخصيات.",
+    questionText: "اكتب ما بين ٣۰۰ – ٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"انتظرت صديقي في محطة القطار لمدة طويلة فلم يأتِ ف ...\". أكمل القصة.\n٢. \"الإنسان بطبيعته اجتماعي\". اكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٣. الوجبات السريعة مُضرة بالصحة. ما رأيك في ذلك؟\n٤. أصبح استخدام الإنترنيت ضروريٌّ في إعانة الطلاب في إعداد دروسهم. بين رأيك في ذلك، وأعط أمثلة من تجاربك الخاصة في استخدامه في دراستك.\n٥. قمت برحلة ممتعة جدا في السنة الماضية. اكتب مقالا لمجلة السياحة تصف به محاسن المكان الذي قمت بزيارته وتُشجع الناس على زيارته.\n٦. اكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث والمشاعر الكامنة في الشخصيات.",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -3942,7 +3942,7 @@ export const CARDS: SecCard[] = [
     questionText: "اِملأ كل فراغ مما يلي بما هو مطلوب منك بين الأقواس:\n(ه) ماذا حدث..............؟ (ظرف زمان)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "صباحا", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "صباحاً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -3955,7 +3955,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) قابل المدير المدرّسات.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "المدرسات: مفعول به منصوب وعلامة نصبه الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "المدرساتِ: مفعول به منصوب وعلامة نصبه الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-a-line",
@@ -3999,7 +3999,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) أصبح الوضع سيئ.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سيئا: خبر أصبح منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "سيئاً: خبر أصبح منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-c-line",
@@ -4613,7 +4613,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "تجدر الإشارة إلى أن:",
+                "تجدر الإشارة إلى أنّ:",
                 "• تأسيس البنيان على تقوى من الله بامتثال أوامره واجتناب نواهيه.",
                 "• هذا البنيان قوي لا يخشى عليه السقوط.",
                 "• من اسس البنيان على شفير هاوية سقط في نار جهنم.",
@@ -5251,7 +5251,7 @@ export const CARDS: SecCard[] = [
     questionText: "هات جملة مفيدة لكل ما يلي:\n(د) فعل ماض مبني على السكون.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سمعت كلام أمي", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "سمعتُ كلام أمي", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -7008,7 +7008,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "تجدر الإشارة إلى أن:",
+                "تجدر الإشارة إلى أنّ:",
                 "• الإنفاق في السراء والضراء عند الرخاء وعند الحاجة.",
                 "• حسن التصرف والابتعاد عن الغضب.",
                 "• من سامح الناس وما حمل ضغينة في قلبه على أحد.",
@@ -7624,7 +7624,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) هل عادت البنت سعيدة بعد زيارة جدتها؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سعيدة: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "سعيدةً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-a-line",
@@ -7786,7 +7786,7 @@ export const CARDS: SecCard[] = [
     questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: \"أمس نزلتُ من السفينة وأخذت جولة لزيارة المعالم. عُدتُ إلى الميناء لأكتشف أن سفينتنا اختفت. قبطان السفينة أبحر وترك بعض الركاب والبحّارة على رصيف الميناء. سفينتي اختفت ومعها حقائبي! عدتُ إلى وسط المدينة لأبحث عن فندق.\" استخرج من النص أعلاه ما يلي:\n(ه) فعل ماضي مبني على السكون.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "نزلت", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "نزلتُ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
   } as SecCard,
   {
@@ -7864,7 +7864,7 @@ export const CARDS: SecCard[] = [
     questionText: "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\"",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "زرت فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "زرتُ فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     { id: "r-2", kind: "point", verbatim: "المتاحف مفعول به منصوب بالفتحة", marks: 4 },
     { id: "r-3", kind: "point", verbatim: "ما عدا ما حرف مصدري- عدا: فعل ماض مبني على الفتحة المقدرة على الألف والفاعل ضمير مستتر تقديره هو", marks: 4 },
     { id: "r-4", kind: "point", verbatim: "متحفين متحفين: مفعول به منصوب وغلامة نصبه الياء لأنه مثنى", marks: 4 },
@@ -8399,7 +8399,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "تجدر الإشارة إلى أن:",
+                "تجدر الإشارة إلى أنّ:",
                 "• خلق الإنسان عجولا.",
                 "• التفكير بأن الصبر تصرف سهل.",
                 "• الصبر مهم في حياة الإنسان.",
@@ -9016,7 +9016,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(أ) لن تسافر المدرسات قبل العطلة الصيفية.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تسافر: مضارع منصوب بأن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
+    { id: "r-1", kind: "point", verbatim: "تسافرَ: مضارع منصوب بأن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-a-line",
@@ -9561,7 +9561,7 @@ export const CARDS: SecCard[] = [
           "system": "french",
           "taskRequirements": [
                 "تجدر الإشارة إلى:",
-                "• لعب هذه النساء دورا كبيراً في تطوير الأدب المحلي والعالمي.",
+                "• لعب هذه النساء دوراً كبيراً في تطوير الأدب المحلي والعالمي.",
                 "• السعي لتغيير الأفكار عن المرأة العربية."
           ],
           "criteria": [
