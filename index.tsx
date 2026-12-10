@@ -17,6 +17,12 @@ import { ToastProvider } from './components/Toast';
 import { AuthProvider } from './contexts/AuthContext';
 import { NavigationProvider } from './contexts/NavigationContext';
 import { ProgressProvider } from './contexts/ProgressContext';
+import { markAppPhoneDesign } from './hooks/useMobileAppDesign';
+import { syncNativeBackground } from './services/nativeBackground';
+
+// Which design a screen draws is the device's (hooks/useMobileAppDesign.ts): mark <html> with it, so a
+// stylesheet's laptop layout switched on by width stands aside on an iPad (test/phoneDesignScope.guard.test.ts).
+markAppPhoneDesign();
 
 // Keep native chrome in step with the web theme. Settings updates the `dark`
 // class directly on <html>, so observing that class also covers theme changes
@@ -27,15 +33,17 @@ if (Capacitor.isNativePlatform()) {
   // behind the status bar instead of creating the plugin's default black strip.
   StatusBar.setOverlaysWebView({ overlay: Capacitor.getPlatform() === 'ios' }).catch(() => {});
 
-  const syncNativeStatusBar = () => {
+  const syncNativeChrome = () => {
     const appearance = document.documentElement.dataset.nativeStatusBarAppearance;
     const isDark = appearance ? appearance === 'dark' : document.documentElement.classList.contains('dark');
     // Capacitor names these after the background: Dark uses light text.
     StatusBar.setStyle({ style: isDark ? Style.Dark : Style.Light }).catch(() => {});
+    // The colour behind the page (under the keyboard's rounded corners) is the page's.
+    syncNativeBackground();
   };
 
-  syncNativeStatusBar();
-  new MutationObserver(syncNativeStatusBar).observe(document.documentElement, {
+  syncNativeChrome();
+  new MutationObserver(syncNativeChrome).observe(document.documentElement, {
     attributes: true,
     attributeFilter: ['class', 'data-native-status-bar-appearance'],
   });

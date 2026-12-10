@@ -2368,6 +2368,8 @@ const SUBJECT_ALIASES: Record<string, string> = {
   'design and communication graphics': 'design-and-communication-graphics',
   'design and communications graphics': 'design-and-communication-graphics',
   'physics & chemistry': 'physics-and-chemistry',
+  // The Mark Bank deck's own title (the curriculum names it "Physics and Chemistry (combined)").
+  'physics and chemistry': 'physics-and-chemistry',
   'physics-chemistry': 'physics-and-chemistry',
   'home-economics-s-and-s': 'home-economics',
   'link-modules': 'lcvp-link-modules',

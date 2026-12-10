@@ -152,6 +152,17 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/physics',
     blocked: new Set(),
   },
+  'physics-and-chemistry': {
+    title: 'Physics and Chemistry',
+    /* The combined syllabus these papers were sat under and the one still
+     * examined: its replacement, Chemical and Physical Science, is first
+     * examined in 2029. Its own deck, never the Physics or Chemistry cards
+     * (PLAN-2026-11-18, section 4). */
+    specVersion: 'lc-physics-and-chemistry-syllabus',
+    specNote: 'Cards are tagged to the units of the Leaving Certificate Physics and Chemistry syllabus.\n * One booklet per sitting: Section I Physics (Questions 1-6) and Section II Chemistry (Questions 7-12).',
+    figureDir: 'public/exam-figures/physics-and-chemistry',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is
@@ -556,6 +567,16 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/arabic',
     blocked: new Set(),
   },
+  'hebrew-studies': {
+    title: 'Hebrew Studies',
+    /* The syllabus every sitting on disk was set on (SCSEC19): four sections
+     * of two topics each, every topic examined on a prescribed Old Testament
+     * or Mishnah text. See heb_all.py for how a card is filed under it. */
+    specVersion: 'lc-hebrew-studies-syllabus',
+    specNote: 'Cards are tagged to the eight topics of the Leaving Certificate Hebrew Studies syllabus\n * and their prescribed Old Testament and Mishnah texts. A sitting is ONE booklet of four\n * sections, each setting two passage questions of which a candidate answers one, so an\n * ask is cited by its section: "2019 HL Section A Q1(a)". The passages are vocalised\n * Hebrew the text layer cannot carry, so a card shows them as the SEC printed them.\n * The SEC published a marking scheme for five of the twelve sittings, and it is one\n * marking grid per part, not answers; a card of the other seven says so (R4).',
+    figureDir: 'public/exam-figures/hebrew-studies',
+    blocked: new Set(),
+  },
   'classical-studies': {
     title: 'Classical Studies',
     /* TWO syllabuses, because the corpus straddles the change: 2021 and 2022
@@ -817,7 +838,7 @@ function historyEssayFault(c, scheme) {
 // scheme's three printed rows (Communication and Content, Knowledge and
 // Application of Language, Accuracy of Language), under a list it heads
 // "تجدر الإشارة إلى:" ("it should be noted").
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -838,7 +859,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian or Arabic marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic or Hebrew Studies marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -1975,6 +1996,22 @@ for (const c of cards) {
       seenHash.set(rec.srcHash, c.figureKey);
       gridFigure = { ...rec, lettersVisible: [] };
     }
+    /* The SEC's print of the whole question in place of words its text layer cannot carry: an
+     * Arabic literature ask that quotes a vowelled Qur'an verse (Alex, 8 December 2026: "Show the
+     * three arabic Qur'an verses as a picture of the printed paper"). Built as a question card's
+     * question figure is, below; only a card that names a questionFigureKey takes this path. */
+    let gridQuestionFigure = null;
+    if (c.questionFigureKey) {
+      if (c.questionFigureIncludesPrompt !== undefined && typeof c.questionFigureIncludesPrompt !== 'boolean') {
+        throw new Error(`${c.id}: questionFigureIncludesPrompt requires a boolean value`);
+      }
+      const rec = figureRecord(c.questionFigureKey);
+      if (rec.error) { dropped.push(`${c.id}: question figure — ${rec.error}`); continue; }
+      if (rec.solution) { dropped.push(`${c.id}: question figure "${c.questionFigureKey}" is a solution crop`); continue; }
+      gridQuestionFigure = { candId: rec.candId, src: rec.src, srcHash: rec.srcHash,
+        alt: accessibleQuestionFigureAlt(rec.alt, c), lettersVisible: [], attribution: rec.attribution };
+      if (c.questionFigureIncludesPrompt !== undefined) gridQuestionFigure.includesPrompt = c.questionFigureIncludesPrompt;
+    }
     seenId.add(c.id);
     out.push({ id: c.id, level: c.level, code: `  {
     ...base, kind: "rubric",
@@ -1985,7 +2022,7 @@ for (const c of cards) {
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
-    rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
+    rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridQuestionFigure ? `\n    questionFigure: ${JSON.stringify(gridQuestionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
   } as SecCard,` });
     continue;
   }

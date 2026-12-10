@@ -1,0 +1,2146 @@
+{
+  "_what": "The few cards whose own picture the rules cannot reach, each read off the paper. See choices.py for the forms.",
+  "de-2012-ol-at-b": {
+    "pages": [
+      11
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2013-ol-at-b": {
+    "pages": [
+      11
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2022-ol-at-b": {
+    "regions": [
+      [
+        15,
+        0.506,
+        0.089,
+        0.94,
+        0.392
+      ],
+      [
+        15,
+        0.09,
+        0.402,
+        0.785,
+        0.532
+      ]
+    ],
+    "why": "Part (b) in English with its points, then the advertisement and the email's address and subject line printed above the lines to write on. The rules cut only the advertisement, and their top edge sliced the last line of the Irish version printed beside the English."
+  },
+  "de-2023-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2024-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2025-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2026-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "ru-2026-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2025-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2024-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2022-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2018-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2022-hl-la1-ii": {
+    "pages": [
+      5
+    ],
+    "why": "The table of words to match is on this page; the pages before hold the text and the answer boxes of other parts."
+  },
+  "it-2024-ol-b3-1": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-2-a": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-3": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-4-a": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "english-2012-ol-p1-t3-a-i": {
+    "regions": [
+      [
+        6,
+        0.53,
+        0.497,
+        0.935,
+        0.939
+      ]
+    ],
+    "why": "IMAGE 1 is the framed panel of words in the text's right-hand column; measured from the panel's own frame."
+  },
+  "english-2012-ol-p1-t3-a-iii-a": {
+    "regions": [
+      [
+        6,
+        0.53,
+        0.497,
+        0.935,
+        0.939
+      ]
+    ],
+    "why": "IMAGE 1 is the framed panel of words in the text's right-hand column; measured from the panel's own frame."
+  },
+  "english-2012-ol-p1-t3-a-iii-b": {
+    "regions": [
+      [
+        6,
+        0.165,
+        0.062,
+        0.81,
+        0.124
+      ]
+    ],
+    "why": "The Google logo stands in the text's heading; measured from the logo and the heading line beside it."
+  },
+  "bus-2023-hl-s3-q7biii": {
+    "regions": [
+      [
+        9,
+        0.078,
+        0.286,
+        0.92,
+        0.68
+      ]
+    ],
+    "why": "Part (B)'s own material is its paragraph about Tommy and the tax table under it; the photograph and part (A) above them belong to part (A)."
+  },
+  "bus-2023-hl-s3-q7biv": {
+    "regions": [
+      [
+        9,
+        0.078,
+        0.286,
+        0.92,
+        0.68
+      ]
+    ],
+    "why": "Part (B)'s own material is its paragraph about Tommy and the tax table under it; the photograph and part (A) above them belong to part (A)."
+  },
+  "politics-2023-ol-q1-h-i": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.066,
+        0.9175,
+        0.0875
+      ],
+      [
+        5,
+        0.173,
+        0.1058,
+        0.8267,
+        0.4094
+      ],
+      [
+        5,
+        0.0835,
+        0.4378,
+        0.9175,
+        0.4795
+      ]
+    ],
+    "why": "Part (i) of part (h): read by rule, (i) is taken for the letter after (h) and parts (ii) and (iii) come with it. The cut is the (h) line, the infographic and part (i)."
+  },
+  "maths-2014-fl-p1-project-q9-a-ii": {
+    "regions": [
+      [
+        12,
+        0.07,
+        0.4225,
+        0.56,
+        0.6425
+      ]
+    ],
+    "why": "Part (ii) is the table to complete; the axes beside its foot and the line under it are part (iii)."
+  },
+  "econ-2022-hl-sa-q6-a-c": {
+    "regions": [
+      [
+        8,
+        0.0827,
+        0.0666,
+        0.9164,
+        0.4939
+      ],
+      [
+        9,
+        0.0827,
+        0.0619,
+        0.9164,
+        0.0905
+      ],
+      [
+        9,
+        0.0827,
+        0.3576,
+        0.9164,
+        0.4215
+      ]
+    ],
+    "why": "The card is parts (a) and (c). The paper prints part (b), the alternative to (c), between them; the cut keeps the line that says to answer either and leaves part (b) out."
+  },
+  "bus-2019-hl-s1-q7i": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.583,
+        0.2585,
+        0.925,
+        0.2945
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "bus-2019-hl-s1-q7iii": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.085,
+        0.553,
+        0.93,
+        0.574
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "bus-2019-hl-s1-q7iv": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.085,
+        0.611,
+        0.93,
+        0.632
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "agsci-2025-ol-q14ciii": {
+    "regions": [
+      [
+        23,
+        0.0835,
+        0.2704,
+        0.615,
+        0.3305
+      ],
+      [
+        23,
+        0.0835,
+        0.5591,
+        0.9589,
+        0.8112
+      ]
+    ],
+    "why": "Part (iii) and its three photographs, under part (c)'s own lines. Part (i) and its table of germination rates are printed beside those lines and are left out."
+  },
+  "geography-2024-hl-p1-q6": {
+    "regions": [
+      [
+        8,
+        0.0833,
+        0.0666,
+        0.9212,
+        0.1784
+      ],
+      [
+        8,
+        0.09,
+        0.247,
+        0.9145,
+        0.519
+      ]
+    ],
+    "why": "The heading of question 7 (\"7. Map Skills\") is printed straight under this question's table and was taken as the table's label. The cut stops above it."
+  },
+  "geography-2024-hl-p1-q6-ii": {
+    "regions": [
+      [
+        8,
+        0.0833,
+        0.0666,
+        0.9212,
+        0.1173
+      ],
+      [
+        8,
+        0.0833,
+        0.1786,
+        0.9212,
+        0.519
+      ]
+    ],
+    "why": "The heading of question 7 (\"7. Map Skills\") is printed straight under this question's table and was taken as the table's label. The cut stops above it."
+  },
+  "geography-2026-hl-p1-q6": {
+    "regions": [
+      [
+        8,
+        0.0835,
+        0.0666,
+        0.9212,
+        0.1677
+      ],
+      [
+        8,
+        0.0902,
+        0.2417,
+        0.9145,
+        0.5192
+      ]
+    ],
+    "why": "The heading of question 7 (\"7. Map Skills\") is printed straight under this question's table and was taken as the table's label. The cut stops above it."
+  },
+  "geography-2026-hl-p1-q6-ii": {
+    "regions": [
+      [
+        8,
+        0.0835,
+        0.0666,
+        0.9212,
+        0.1127
+      ],
+      [
+        8,
+        0.0835,
+        0.1781,
+        0.9212,
+        0.5192
+      ]
+    ],
+    "why": "The heading of question 7 (\"7. Map Skills\") is printed straight under this question's table and was taken as the table's label. The cut stops above it."
+  },
+  "geography-2010-ol-p1-q2-iii-a": {
+    "regions": [
+      [
+        3,
+        0.0336,
+        0.0639,
+        0.585,
+        0.146
+      ],
+      [
+        3,
+        0.585,
+        0.058,
+        0.9492,
+        0.412
+      ],
+      [
+        3,
+        0.0336,
+        0.5854,
+        0.9492,
+        0.7873
+      ]
+    ],
+    "why": "The rainfall map is printed beside the question's opening lines and parts (i) and (ii). A full-width cut of the opening lines sliced it. The cut is the opening lines, the map whole, then the table and this card's part."
+  },
+  "geography-2010-ol-p1-q2-iii-b": {
+    "regions": [
+      [
+        3,
+        0.0336,
+        0.0639,
+        0.585,
+        0.146
+      ],
+      [
+        3,
+        0.585,
+        0.058,
+        0.9492,
+        0.412
+      ],
+      [
+        3,
+        0.0336,
+        0.5854,
+        0.9492,
+        0.7545
+      ],
+      [
+        3,
+        0.0336,
+        0.7942,
+        0.9492,
+        0.82
+      ]
+    ],
+    "why": "The rainfall map is printed beside the question's opening lines and parts (i) and (ii). A full-width cut of the opening lines sliced it. The cut is the opening lines, the map whole, then the table and this card's part."
+  },
+  "geography-2010-ol-p1-q2-iii-c": {
+    "regions": [
+      [
+        3,
+        0.0336,
+        0.0639,
+        0.585,
+        0.146
+      ],
+      [
+        3,
+        0.585,
+        0.058,
+        0.9492,
+        0.412
+      ],
+      [
+        3,
+        0.0336,
+        0.5854,
+        0.9492,
+        0.7545
+      ],
+      [
+        3,
+        0.0336,
+        0.8269,
+        0.9492,
+        0.9185
+      ]
+    ],
+    "why": "The rainfall map is printed beside the question's opening lines and parts (i) and (ii). A full-width cut of the opening lines sliced it. The cut is the opening lines, the map whole, then the table and this card's part."
+  },
+  "econ-2024-ol-q11-a-iii": {
+    "regions": [
+      [
+        10,
+        0.0831,
+        0.1362,
+        0.9451,
+        0.4005
+      ],
+      [
+        10,
+        0.0831,
+        0.6527,
+        0.9451,
+        0.8168
+      ]
+    ],
+    "why": "Part (i) is printed straight under the chart and its marker was taken as the chart's label. The cut is the question's opening lines and the chart, stopping above part (i), then this card's part."
+  },
+  "pe-2025-hl-q16bii": {
+    "regions": [
+      [
+        30,
+        0.0835,
+        0.0666,
+        0.9065,
+        0.2995
+      ],
+      [
+        30,
+        0.0835,
+        0.4807,
+        0.9065,
+        0.5051
+      ]
+    ],
+    "why": "Part (i) is printed straight under Figure 15 and was taken as the figure's label. The cut is part (b) and its figure, stopping above part (i), then this card's part."
+  },
+  "bus-2019-hl-s1-q7ii": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.583,
+        0.3405,
+        0.925,
+        0.5365
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "maths-2014-fl-p1-project-q9-a-i": {
+    "regions": [
+      [
+        12,
+        0.0634,
+        0.1416,
+        0.9368,
+        0.4229
+      ]
+    ],
+    "why": "Part (a)(i) and its pattern of rectangles. The axes lower on the page are part (iii)'s."
+  },
+  "maths-2014-fl-p1-project-q9-b-i": {
+    "regions": [
+      [
+        12,
+        0.0634,
+        0.1416,
+        0.9368,
+        0.1675
+      ],
+      [
+        12,
+        0.0634,
+        0.2262,
+        0.9368,
+        0.4215
+      ],
+      [
+        13,
+        0.0835,
+        0.0643,
+        0.92,
+        0.2873
+      ]
+    ],
+    "why": "Part (b) is about the rectangles drawn in part (a) on the page before. The cut is the question's heading, that pattern, and this card's part. The axes that were picked up before are part (a)(iii)'s."
+  },
+  "maths-2014-fl-p1-project-q9-b-ii": {
+    "regions": [
+      [
+        12,
+        0.0634,
+        0.1416,
+        0.9368,
+        0.1675
+      ],
+      [
+        12,
+        0.0634,
+        0.2262,
+        0.9368,
+        0.4215
+      ],
+      [
+        13,
+        0.0835,
+        0.4253,
+        0.92,
+        0.4675
+      ]
+    ],
+    "why": "Part (b) is about the rectangles drawn in part (a) on the page before. The cut is the question's heading, that pattern, and this card's part. The axes that were picked up before are part (a)(iii)'s."
+  },
+  "maths-2014-fl-p1-project-q9-b-iii": {
+    "regions": [
+      [
+        12,
+        0.0634,
+        0.1416,
+        0.9368,
+        0.1675
+      ],
+      [
+        12,
+        0.0634,
+        0.2262,
+        0.9368,
+        0.4215
+      ],
+      [
+        13,
+        0.0835,
+        0.4841,
+        0.92,
+        0.5265
+      ]
+    ],
+    "why": "Part (b) is about the rectangles drawn in part (a) on the page before. The cut is the question's heading, that pattern, and this card's part. The axes that were picked up before are part (a)(iii)'s."
+  },
+  "maths-2014-fl-p1-project-q9-b-iv": {
+    "regions": [
+      [
+        12,
+        0.0634,
+        0.1416,
+        0.9368,
+        0.1675
+      ],
+      [
+        12,
+        0.0634,
+        0.2262,
+        0.9368,
+        0.4215
+      ],
+      [
+        13,
+        0.0835,
+        0.6068,
+        0.92,
+        0.7104
+      ]
+    ],
+    "why": "Part (b) is about the rectangles drawn in part (a) on the page before. The cut is the question's heading, that pattern, and this card's part. The axes that were picked up before are part (a)(iii)'s."
+  },
+  "bio-2026-hl-q4-d": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.54,
+        0.107
+      ],
+      [
+        6,
+        0.0835,
+        0.304,
+        0.9208,
+        0.511
+      ],
+      [
+        6,
+        0.0835,
+        0.6125,
+        0.9208,
+        0.6543
+      ]
+    ],
+    "why": "Part (d) is about graph 2. The cut is the question's opening words, the sentence that introduces the two graphs, the graphs, and this card's part. The photograph of the leaf is printed beside parts (a) to (c); a full-width cut of the opening words sliced it."
+  },
+  "tech-2019-hl-c5d-i": {
+    "regions": [
+      [
+        9,
+        0.0437,
+        0.662,
+        1.0,
+        0.8236
+      ]
+    ],
+    "why": "The dressing table is printed beside 5(d)'s opening lines and starts a little above them. One cut from the top of that picture to the end of part (i). The table by Joseph Walsh under it is part (ii)'s."
+  },
+  "am-2026-hl-2-i": {
+    "regions": [
+      [
+        7,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.5423
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-hl-3-iii": {
+    "regions": [
+      [
+        10,
+        0.0827,
+        0.0666,
+        0.9183,
+        0.2934
+      ],
+      [
+        11,
+        0.0827,
+        0.4677,
+        0.9175,
+        0.4949
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-hl-4-ii": {
+    "regions": [
+      [
+        14,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.1763
+      ],
+      [
+        15,
+        0.0827,
+        0.1045,
+        0.9175,
+        0.129
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-hl-5-iii": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.193
+      ],
+      [
+        19,
+        0.0827,
+        0.0709,
+        0.9175,
+        0.1018
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-ol-2-iv": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.9196,
+        0.5331
+      ],
+      [
+        7,
+        0.0827,
+        0.67,
+        0.9175,
+        0.6972
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-ol-3-iii-pulley-string": {
+    "regions": [
+      [
+        9,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3137
+      ],
+      [
+        10,
+        0.0827,
+        0.5044,
+        0.9175,
+        0.5288
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-ol-3-iii-table-string": {
+    "regions": [
+      [
+        9,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3137
+      ],
+      [
+        10,
+        0.0827,
+        0.5044,
+        0.9175,
+        0.5288
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-ol-4-v": {
+    "regions": [
+      [
+        12,
+        0.0827,
+        0.0666,
+        0.5855,
+        0.2068
+      ],
+      [
+        12,
+        0.5889,
+        0.0638,
+        0.9099,
+        0.2173
+      ],
+      [
+        13,
+        0.0827,
+        0.4439,
+        0.9175,
+        0.4635
+      ],
+      [
+        13,
+        0.0827,
+        0.8378,
+        0.9175,
+        0.8689
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-ol-6-i": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.4483
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of the next page for the parts that follow. It was cut with this part; it is left to those parts."
+  },
+  "am-2026-hl-2-ii": {
+    "regions": [
+      [
+        7,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.4578
+      ],
+      [
+        8,
+        0.0827,
+        0.0532,
+        0.9175,
+        0.2408
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-2-iii": {
+    "regions": [
+      [
+        7,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.4578
+      ],
+      [
+        8,
+        0.0827,
+        0.0532,
+        0.9175,
+        0.2162
+      ],
+      [
+        8,
+        0.0827,
+        0.4851,
+        0.9175,
+        0.5735
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-2-iv": {
+    "regions": [
+      [
+        7,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.4578
+      ],
+      [
+        8,
+        0.0827,
+        0.0532,
+        0.9175,
+        0.2162
+      ],
+      [
+        9,
+        0.0827,
+        0.0638,
+        0.9175,
+        0.091
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-2-v": {
+    "regions": [
+      [
+        7,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.4578
+      ],
+      [
+        8,
+        0.0827,
+        0.0532,
+        0.9175,
+        0.2162
+      ],
+      [
+        9,
+        0.0827,
+        0.4706,
+        0.9175,
+        0.4949
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-3-iv": {
+    "regions": [
+      [
+        10,
+        0.0827,
+        0.0666,
+        0.9183,
+        0.2934
+      ],
+      [
+        12,
+        0.0827,
+        0.059,
+        0.9175,
+        0.1155
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 12 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-3-v": {
+    "regions": [
+      [
+        10,
+        0.0827,
+        0.0666,
+        0.9183,
+        0.2934
+      ],
+      [
+        12,
+        0.0827,
+        0.059,
+        0.9175,
+        0.0885
+      ],
+      [
+        12,
+        0.0827,
+        0.4923,
+        0.9175,
+        0.5368
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 12 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-hl-5-iv": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.193
+      ],
+      [
+        20,
+        0.0827,
+        0.059,
+        0.9175,
+        0.195
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-2-v": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.9196,
+        0.5331
+      ],
+      [
+        8,
+        0.0827,
+        0.0619,
+        0.921,
+        0.232
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-2-vi": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.9196,
+        0.5331
+      ],
+      [
+        8,
+        0.0827,
+        0.0619,
+        0.921,
+        0.1606
+      ],
+      [
+        8,
+        0.0827,
+        0.5709,
+        0.921,
+        0.6139
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 8 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-3-iv": {
+    "regions": [
+      [
+        9,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3137
+      ],
+      [
+        11,
+        0.0827,
+        0.059,
+        0.9175,
+        0.1155
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 11 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-3-v": {
+    "regions": [
+      [
+        9,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3137
+      ],
+      [
+        11,
+        0.0827,
+        0.059,
+        0.9175,
+        0.0885
+      ],
+      [
+        11,
+        0.0827,
+        0.4744,
+        0.9175,
+        0.5016
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 11 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-6-iii": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3834
+      ],
+      [
+        20,
+        0.0827,
+        0.0619,
+        0.9175,
+        0.377
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-6-iv": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3834
+      ],
+      [
+        20,
+        0.0827,
+        0.0619,
+        0.9175,
+        0.3505
+      ],
+      [
+        20,
+        0.0827,
+        0.6212,
+        0.9175,
+        0.6456
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-6-v": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3834
+      ],
+      [
+        20,
+        0.0827,
+        0.0619,
+        0.9175,
+        0.3505
+      ],
+      [
+        21,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.091
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "am-2026-ol-6-vi": {
+    "regions": [
+      [
+        18,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.3834
+      ],
+      [
+        20,
+        0.0827,
+        0.0619,
+        0.9175,
+        0.3505
+      ],
+      [
+        21,
+        0.0827,
+        0.4499,
+        0.9175,
+        0.4771
+      ]
+    ],
+    "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "econ-2016-hl-sa-q1-b-ii": {
+    "regions": [
+      [
+        2,
+        0.055,
+        0.1196,
+        0.9733,
+        0.1415
+      ],
+      [
+        2,
+        0.535,
+        0.1415,
+        0.9733,
+        0.351,
+        [
+          [
+            0.535,
+            0.1712,
+            0.5612,
+            0.1895
+          ]
+        ]
+      ],
+      [
+        2,
+        0.055,
+        0.3793,
+        0.9733,
+        0.4545
+      ]
+    ],
+    "why": "The diagram is printed to the right of part (a). The cut is the question's opening line, the diagram whole with its Price and Quantity labels, and this card's part. The cut made by the rules clipped the Price label and sliced the line of part (b)(i) under the diagram. The last two characters of part (a)'s line (\"3?\") are printed under the Price label, inside the diagram's box: that small patch is left blank."
+  },
+  "maths-2019-fl-q3-c": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.0625,
+        0.9167,
+        0.1163
+      ],
+      [
+        5,
+        0.0835,
+        0.16,
+        0.345,
+        0.2895
+      ],
+      [
+        5,
+        0.358,
+        0.16,
+        0.6195,
+        0.2975
+      ],
+      [
+        5,
+        0.0835,
+        0.5509,
+        0.9167,
+        0.5808
+      ]
+    ],
+    "why": "Patterns 1 to 3 with their labels, then this card's part. Pattern 3 reaches lower than the others, beside the first line of part (b), so it is cut as its own piece, the same width as the first so both are drawn at one size; one cut across all three sliced that line."
+  },
+  "maths-2019-fl-q3-d": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.0625,
+        0.9167,
+        0.1163
+      ],
+      [
+        5,
+        0.0835,
+        0.16,
+        0.345,
+        0.2895
+      ],
+      [
+        5,
+        0.358,
+        0.16,
+        0.6195,
+        0.2975
+      ],
+      [
+        5,
+        0.0835,
+        0.6954,
+        0.9167,
+        0.7253
+      ]
+    ],
+    "why": "Patterns 1 to 3 with their labels, then this card's part. Pattern 3 reaches lower than the others, beside the first line of part (b), so it is cut as its own piece, the same width as the first so both are drawn at one size; one cut across all three sliced that line."
+  },
+  "hist-2010-ol-lm-s2t6a-q5": {
+    "regions": [
+      [
+        8,
+        0.1392,
+        0.026,
+        0.935,
+        0.4617
+      ],
+      [
+        8,
+        0.1392,
+        0.543,
+        0.935,
+        0.5894
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2010-ol-lm-s3t1a-q5": {
+    "regions": [
+      [
+        9,
+        0.1392,
+        0.0261,
+        0.9121,
+        0.4808
+      ],
+      [
+        9,
+        0.1392,
+        0.5621,
+        0.9121,
+        0.6085
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2010-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        11,
+        0.1392,
+        0.0587,
+        0.9008,
+        0.4476
+      ],
+      [
+        11,
+        0.1392,
+        0.5211,
+        0.9008,
+        0.5675
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2011-ol-lm-s2t4a-q5": {
+    "regions": [
+      [
+        7,
+        0.074,
+        0.0294,
+        0.9313,
+        0.4047
+      ],
+      [
+        7,
+        0.074,
+        0.4754,
+        0.9313,
+        0.5217
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2011-ol-lm-s3t4a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.931,
+        0.4747
+      ],
+      [
+        12,
+        0.074,
+        0.5573,
+        0.931,
+        0.6037
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2012-ol-lm-s2t3a-q5": {
+    "regions": [
+      [
+        6,
+        0.074,
+        0.0294,
+        0.9087,
+        0.4515
+      ],
+      [
+        6,
+        0.074,
+        0.5272,
+        0.9087,
+        0.59
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2012-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.9092,
+        0.4597
+      ],
+      [
+        12,
+        0.074,
+        0.5245,
+        0.9092,
+        0.5709
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2014-ol-em-s3t1a-q5": {
+    "regions": [
+      [
+        9,
+        0.0644,
+        0.0295,
+        0.9458,
+        0.4497
+      ],
+      [
+        9,
+        0.0644,
+        0.5245,
+        0.9458,
+        0.5709
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2014-ol-lm-s3t2a-q5": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.0294,
+        0.9297,
+        0.1711
+      ],
+      [
+        10,
+        0.074,
+        0.2623,
+        0.9297,
+        0.3251
+      ],
+      [
+        15,
+        0.2238,
+        0.0705,
+        0.6193,
+        0.4883
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2015-ol-lm-s3t4a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.9229,
+        0.4347
+      ],
+      [
+        12,
+        0.074,
+        0.5081,
+        0.9229,
+        0.5873
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2019-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        11,
+        0.0835,
+        0.0653,
+        0.8862,
+        0.4655
+      ],
+      [
+        11,
+        0.0835,
+        0.5326,
+        0.8862,
+        0.5767
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "bio-2022-hl-q8-b-iv": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.3055,
+        0.9174,
+        0.3464
+      ],
+      [
+        10,
+        0.6941,
+        0.3456,
+        0.9038,
+        0.6255
+      ],
+      [
+        10,
+        0.0835,
+        0.538,
+        0.6908,
+        0.5758
+      ]
+    ],
+    "why": "Part (b)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (b)'s opening lines, images A and B, part (iv)'s opening line and this card's own item."
+  },
+  "bio-2022-hl-q8-b-iv-2": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.3055,
+        0.9174,
+        0.3464
+      ],
+      [
+        10,
+        0.6941,
+        0.3456,
+        0.9038,
+        0.6255
+      ],
+      [
+        10,
+        0.0835,
+        0.538,
+        0.6908,
+        0.5585
+      ],
+      [
+        10,
+        0.0835,
+        0.6067,
+        0.6908,
+        0.6312
+      ]
+    ],
+    "why": "Part (b)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (b)'s opening lines, images A and B, part (iv)'s opening line and this card's own item."
+  },
+  "bio-2022-hl-q17-d-iv-1": {
+    "regions": [
+      [
+        10,
+        0.1311,
+        0.3806,
+        0.9051,
+        0.6014
+      ],
+      [
+        10,
+        0.1311,
+        0.7115,
+        0.9051,
+        0.7645
+      ]
+    ],
+    "why": "Part (d)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (d)'s opening lines and diagrams X, Y and Z, part (iv)'s opening lines and this card's own item."
+  },
+  "bio-2022-hl-q17-d-iv-2": {
+    "regions": [
+      [
+        10,
+        0.1311,
+        0.3806,
+        0.9051,
+        0.6014
+      ],
+      [
+        10,
+        0.1311,
+        0.7115,
+        0.9051,
+        0.747
+      ],
+      [
+        10,
+        0.1311,
+        0.765,
+        0.9051,
+        0.7841
+      ]
+    ],
+    "why": "Part (d)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (d)'s opening lines and diagrams X, Y and Z, part (iv)'s opening lines and this card's own item."
+  },
+  "geography-2010-ol-p1-q2-ii": {
+    "regions": [
+      [
+        3,
+        0.0336,
+        0.0639,
+        0.585,
+        0.146
+      ],
+      [
+        3,
+        0.585,
+        0.058,
+        0.9492,
+        0.412
+      ],
+      [
+        3,
+        0.0336,
+        0.4216,
+        0.9492,
+        0.5669
+      ]
+    ],
+    "why": "The rainfall map is printed beside the question's opening lines and parts (i) and (ii). A full-width cut of the opening lines sliced it. The cut is the opening lines, the map whole, then this card's part."
+  },
+  "pe-2020-hl-q5b": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.9183,
+        0.4112
+      ],
+      [
+        6,
+        0.0835,
+        0.5105,
+        0.9183,
+        0.5522
+      ]
+    ],
+    "why": "Question 5's heading and Figure 3, then this card's part. The rules added Figure 3 a second time with part (a)'s question under it; the card's own words already give part (a)'s question."
+  },
+  "eng-2025-ol-q7-a-i": {
+    "regions": [
+      [
+        8,
+        0.545,
+        0.075,
+        0.94,
+        0.252,
+        [
+          [
+            0.545,
+            0.075,
+            0.5985,
+            0.15
+          ]
+        ]
+      ]
+    ],
+    "why": "The Model Off-Road Sand Car, printed beside parts (a)(i) and (a)(ii). The card's own words are part (a)(i)'s, so the cut is the picture alone, with its label \"axle bracket\" whole: the ends of part (a)(i)'s lines, printed in the corner of the picture's box, are left blank. The rules took the whole page, which holds all of question 7."
+  },
+  "maths-2016-fl-p1-q4-b-ii-iii-iv": {
+    "regions": [
+      [
+        9,
+        0.0835,
+        0.0642,
+        0.9167,
+        0.3588
+      ],
+      [
+        9,
+        0.0835,
+        0.4826,
+        0.9167,
+        0.5083
+      ],
+      [
+        9,
+        0.0835,
+        0.6094,
+        0.9167,
+        0.6508
+      ],
+      [
+        9,
+        0.0835,
+        0.7518,
+        0.9167,
+        0.7932
+      ]
+    ],
+    "why": "Part (b)'s opening lines and the histogram as one piece, then this card's three parts. The rules cut the histogram's axis twice and left the last word of the opening lines on its own."
+  },
+  "maths-2017-fl-p1-q10-c": {
+    "regions": [
+      [
+        17,
+        0.0835,
+        0.0666,
+        0.9143,
+        0.6757
+      ]
+    ],
+    "why": "Part (c) and its graph paper as one piece. The rules cut the graph's lower axis twice."
+  },
+  "lcvp-2014-cl-b1": {
+    "regions": [
+      [
+        9,
+        0.074,
+        0.1411,
+        0.9737,
+        0.167
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b2i": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.1035,
+        0.9737,
+        0.1557
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b2ii": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.1035,
+        0.9737,
+        0.123
+      ],
+      [
+        10,
+        0.074,
+        0.1557,
+        0.9737,
+        0.1784
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b3i": {
+    "regions": [
+      [
+        11,
+        0.074,
+        0.4736,
+        0.9737,
+        0.5096
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b3ii": {
+    "regions": [
+      [
+        11,
+        0.074,
+        0.4736,
+        0.9737,
+        0.4932
+      ],
+      [
+        11,
+        0.074,
+        0.5096,
+        0.9737,
+        0.5445
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "geography-2024-hl-deferred-p1-q1": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.7355
+      ]
+    ],
+    "why": "Part (i) and its table under the diagram. \"Answer the questions below by ticking the correct box for each.\", printed under the table, is the lead-in of parts (ii) and (iii); the Geography reader cut it with part (i)."
+  },
+  "geography-2024-hl-deferred-p1-q1-ii": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.5439
+      ],
+      [
+        3,
+        0.0834,
+        0.7375,
+        0.9242,
+        0.81
+      ]
+    ],
+    "why": "The diagram, then the lead-in \"Answer the questions below by ticking the correct box for each.\" that opens parts (ii) and (iii), then this card's part with its boxes. The Geography reader cut the lead-in with part (i)."
+  },
+  "geography-2024-hl-deferred-p1-q1-iii": {
+    "regions": [
+      [
+        3,
+        0.0834,
+        0.2086,
+        0.9242,
+        0.5439
+      ],
+      [
+        3,
+        0.0834,
+        0.7375,
+        0.9242,
+        0.7605
+      ],
+      [
+        3,
+        0.0834,
+        0.81,
+        0.9242,
+        0.881
+      ]
+    ],
+    "why": "The diagram, then the lead-in \"Answer the questions below by ticking the correct box for each.\" that opens parts (ii) and (iii), then this card's part with its boxes. The Geography reader cut the lead-in with part (i) and ran this part on into the page footer."
+  },
+  "am-2026-hl-1-a-ii": {
+    "regions": [
+      [
+        3,
+        0.0827,
+        0.0666,
+        0.9175,
+        0.1985
+      ],
+      [
+        4,
+        0.0827,
+        0.0626,
+        0.9175,
+        0.4481
+      ]
+    ],
+    "why": "The opening words of part (a), then the lead-in printed at the top of the next page for part (ii) (\"The caretaker finishes his check at classroom L. … The network is redrawn below.\"), the network as redrawn there, and this card's part. The rules left that lead-in out; the network as first printed is part (i)'s."
+  },
+  "am-2026-hl-10-iv": {
+    "regions": [
+      [
+        38,
+        0.0791,
+        0.0666,
+        0.9326,
+        0.5982
+      ],
+      [
+        40,
+        0.0827,
+        0.0654,
+        0.9175,
+        0.1677
+      ]
+    ],
+    "why": "The question's opening lines and network, then the lead-in printed at the top of page 40 (\"The hotel manager must ensure that there is an adequate number of workers available to complete this project on time.\") with this card's part. The rules left that lead-in out."
+  },
+  "pc-2026-ol-q11-a-iv": {
+    "regions": [
+      [
+        13,
+        0.1344,
+        0.1734,
+        0.8602,
+        0.4703
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2026-ol-q11-a-v": {
+    "regions": [
+      [
+        13,
+        0.1344,
+        0.1734,
+        0.8602,
+        0.4489
+      ],
+      [
+        13,
+        0.1344,
+        0.4727,
+        0.8602,
+        0.4941
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2026-ol-q11-a-vii": {
+    "regions": [
+      [
+        13,
+        0.1344,
+        0.1734,
+        0.8602,
+        0.4489
+      ],
+      [
+        13,
+        0.1344,
+        0.5226,
+        0.8602,
+        0.5582
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2025-ol-q12-a-ii": {
+    "regions": [
+      [
+        14,
+        0.1344,
+        0.0998,
+        0.8988,
+        0.304
+      ],
+      [
+        14,
+        0.1344,
+        0.3266,
+        0.8602,
+        0.3456
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2025-ol-q12-a-iii": {
+    "regions": [
+      [
+        14,
+        0.1344,
+        0.0998,
+        0.8988,
+        0.304
+      ],
+      [
+        14,
+        0.1344,
+        0.3515,
+        0.8602,
+        0.3705
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2025-ol-q12-a-iv": {
+    "regions": [
+      [
+        14,
+        0.1344,
+        0.0998,
+        0.8988,
+        0.304
+      ],
+      [
+        14,
+        0.1344,
+        0.3765,
+        0.8602,
+        0.3955
+      ]
+    ],
+    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
+  },
+  "pc-2026-hl-q11-c-ii": {
+    "regions": [
+      [
+        13,
+        0.0874,
+        0.2815,
+        0.5796,
+        0.3207
+      ],
+      [
+        13,
+        0.1344,
+        0.3658,
+        0.5796,
+        0.4014
+      ]
+    ],
+    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
+  },
+  "pc-2026-hl-q11-c-iii": {
+    "regions": [
+      [
+        13,
+        0.0874,
+        0.2815,
+        0.5796,
+        0.3207
+      ],
+      [
+        13,
+        0.1344,
+        0.4074,
+        0.5796,
+        0.4418
+      ]
+    ],
+    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
+  },
+  "pc-2026-hl-q11-c-iv": {
+    "regions": [
+      [
+        13,
+        0.0874,
+        0.2815,
+        0.5796,
+        0.3207
+      ],
+      [
+        13,
+        0.1344,
+        0.4489,
+        0.8602,
+        0.4846
+      ]
+    ],
+    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
+  },
+  "pc-2026-hl-q11-c-v": {
+    "regions": [
+      [
+        13,
+        0.0874,
+        0.2815,
+        0.5796,
+        0.3207
+      ],
+      [
+        13,
+        0.1344,
+        0.4905,
+        0.8602,
+        0.5285
+      ]
+    ],
+    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
+  }
+}

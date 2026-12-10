@@ -35,17 +35,20 @@ describe('topic cards', () => {
     expect(within(chips).getAllByRole('button')).toHaveLength(1);
     expect(screen.getByRole('button', { name: `Remove ${second.title}` })).toBeInTheDocument();
   });
-  it('edits a split in a Signature popup and blocks a mismatched total', () => {
+  it('edits a split on the shared Sheet and blocks a mismatched total', () => {
     const spec = resolveCurriculumSpecification('Mathematics', 2027)!;
     const ids = spec.groups.slice(0, 3).map(item => item.id);
     const selection = studyTopicSelection('Mathematics', ids, '2027-06-02')!;
     const onApply = vi.fn();
     render(<TopicTimeCard selection={selection} seconds={1800} allocations={equalTopicAllocations(ids, 1800)} onClose={vi.fn()} onApply={onApply} />);
     const dialog = screen.getByRole('dialog', { name: 'Where the time went.' });
-    expect(dialog).toHaveClass('signature-card');
+    expect(dialog).toHaveClass('ui-sheet');
     const inputs = within(dialog).getAllByRole('spinbutton', { name: 'Minutes' });
     fireEvent.change(inputs[0], { target: { value: '15' } });
-    expect(within(dialog).getByRole('button', { name: 'Keep this split' })).toBeDisabled();
+    // It says what is missing above the button instead of sitting there disabled; pressing it applies nothing.
+    expect(within(dialog).getByText('Adjust the split to match your recorded time.')).toBeInTheDocument();
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Keep this split' }));
+    expect(onApply).not.toHaveBeenCalled();
     fireEvent.change(inputs[1], { target: { value: '5' } });
     fireEvent.click(within(dialog).getByRole('button', { name: 'Keep this split' }));
     expect(onApply).toHaveBeenCalledWith(ids.map((topicId, index) => ({ topicId, seconds: [900, 300, 600][index] })));
@@ -68,7 +71,7 @@ describe('topic cards', () => {
     const onStudyTopic = vi.fn(), onConfidence = vi.fn();
     render(<TopicDetailCard uid="test" subject="Politics & Society" nodeId={group.id} examDate="2027-06-02" level="Higher" sessions={[]} mastery={mastery} onClose={vi.fn()} onStudyTopic={onStudyTopic} onConfidence={onConfidence} />);
     fireEvent.change(screen.getByRole('combobox', { name: 'Look at' }), { target: { value: topic.id } });
-    expect(screen.getByRole('dialog')).toHaveClass('signature-card');
+    expect(screen.getByRole('dialog')).toHaveClass('ui-sheet');
     expect(screen.getByRole('button', { name: 'Solid' })).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: 'Shaky' }));
     expect(onConfidence).toHaveBeenCalledWith('Politics & Society', topic.title, 'shaky', topic.id);

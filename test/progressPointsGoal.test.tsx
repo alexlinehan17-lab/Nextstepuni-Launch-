@@ -77,7 +77,9 @@ describe('CAO points against the student\'s goal', () => {
     render(<KobraScope sound={false}><ProgressPointsGoal standing={caoGoalStanding(profile())} onEditGrades={onEditGrades} onAddMockResult={onAddMockResult} /></KobraScope>);
     expect(screen.getByRole('img', { name: '433 points now, goal 543 points, out of 625. 110 points to go.' })).toBeTruthy();
     expect(screen.getByText('110 points to go')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: 'Add a mock result' }));
+    // "Add a mock result should say add an exam result" (Alex, 2 Dec 2026).
+    expect(screen.queryByRole('button', { name: 'Add a mock result' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Add an exam result' }));
     fireEvent.click(screen.getByRole('button', { name: 'Update your grades' }));
     expect(onAddMockResult).toHaveBeenCalledTimes(1);
     expect(onEditGrades).toHaveBeenCalledTimes(1);

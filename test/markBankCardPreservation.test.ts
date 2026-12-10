@@ -187,6 +187,8 @@ import { CARDS as LATVIAN_HIGHER } from '../components/MarkBank/cards/latvian/hi
 import { CARDS as CZECH_HIGHER } from '../components/MarkBank/cards/czech/higher';
 import { CARDS as ARABIC_HIGHER } from '../components/MarkBank/cards/arabic/higher';
 import { CARDS as ARABIC_ORDINARY } from '../components/MarkBank/cards/arabic/ordinary';
+import { CARDS as HEBREW_STUDIES_HIGHER } from '../components/MarkBank/cards/hebrew-studies/higher';
+import { CARDS as HEBREW_STUDIES_ORDINARY } from '../components/MarkBank/cards/hebrew-studies/ordinary';
 import { CARDS as AGREEK_HIGHER } from '../components/MarkBank/cards/ancient-greek/higher';
 import { CARDS as AGREEK_ORDINARY } from '../components/MarkBank/cards/ancient-greek/ordinary';
 import { CARDS as MGREEK_HIGHER } from '../components/MarkBank/cards/modern-greek/higher';
@@ -1254,6 +1256,16 @@ const decks = [
    * also a claim that the Arabic on it is the Arabic the SEC printed. */
   ['arabic:higher', ARABIC_HIGHER, 125, 'e28afb1be279b23f9180b61cd90115f0633c895049fef70c4e4cbd448366e301'],
   ['arabic:ordinary', ARABIC_ORDINARY, 125, 'e2ae63496b37a0f46053f3b96bffb7bb9a827e223508451dff6d8f62523e0c40'],
+  /* 2026-12-08: Hebrew Studies, first carded. Every card is new; none
+   * replaces anything. 288 cards for the 289 asks its twelve English-version
+   * papers print (2010, 2011, 2014, 2015, 2018, 2019, both levels; 2011 OL
+   * Section C Q2(a) prints (i) and (ii) under one 25 marks, carded as the
+   * letter). The SEC published a scheme for five of the twelve sittings and it
+   * is a marking grid, not answers: those 120 cards carry their own sitting's
+   * grid; the other 168 carry "The SEC published no marking scheme for this
+   * paper." (R4). The Hebrew passages show as pictures of the printed paper. */
+  ['hebrew-studies:higher', HEBREW_STUDIES_HIGHER, 144, 'd8336940135ebeb654ad2b58a8df80755c988089cfe3f519bb75862087f5ce23'],
+  ['hebrew-studies:ordinary', HEBREW_STUDIES_ORDINARY, 144, '5b1b1922efcd96396842f0f77ce4803051fbeae0c1b3e6f33a36e6a35216f913'],
   /* Ancient Greek is Latin's sibling and the deepest corpus in the bank: 27
    * papers over fifteen years, 2010 to 2024. Every card is new; none replaces
    * anything. One thing is true of it and of no deck before it: every sitting
@@ -3061,8 +3073,8 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 61, '98e64c3729ff5e689dabaf810890ff28bfd3f9afcaf060f3bee5fd14b5a6763b'],
-  ordinary: [ARABIC_ORDINARY, 61, '148e2aa5795b487bc01876e9202abc34e2241c92a495ba426a6e9160f189f5cf'],
+  higher: [ARABIC_HIGHER, 210, '0b8a03c042be06486134618d1151b80902e8f488e3117bac25e3685b584e7bae'],
+  ordinary: [ARABIC_ORDINARY, 163, '372057d98da2c247d38ddce5b344865e181f375a7606e688a7adcaa4d1731dbb'],
 } as const;
 const dcgAdditions = {
   higher: [DCG_HIGHER, 460, 'f3f80dccc2dbf842c64db715d43b83169290d4cb7315d9eb2087ad8b29c0a4c1'],
@@ -3222,7 +3234,42 @@ describe('Mark Bank card preservation', () => {
     // 2026 Ordinary added whole, 37 cards for its 37 asks; 2025 Higher 12 cards for
     // the 12 grid asks its 25 live cards left out (Q5, Q6, Q7-9's nine alternatives, Q15);
     // 2025 Ordinary 12 cards for the 12 its 25 live cards left out; 2024 Higher 12 for
-    // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts.
+    // the 12 its 25 live cards left out; 2024 Ordinary adds its twelve recovered grid drafts;
+    // 2023 Higher 12 for the 12 its 25 live cards left out (Q7(c) held, then named by a reviewed
+    // repair), 2023 Ordinary 11 of its 12 (Q7(a) held: a glyph neither the font nor the corpus
+    // names, in the Qur'an verse; since carded, the verse shown as print); 2022 Higher
+    // 12 for the 12 its 25 live cards left out; 2022 Ordinary 11 of its 12 (Q6 held, then named by a
+    // reviewed repair; Q7(a) held, the same unnamed-glyph reason, in the Qur'an verse; since carded,
+    // the verse shown as print); 2021 Higher 12
+    // for the 12 its 25 live cards left out. 2020 Higher, the first sitting of the older paper, added: 25 cards
+    // for 25 of its 34 asks (Q7-Q9's six held, its scheme labels them by the 2019 numbering, "Seven" to
+    // "Nine د"; five of them since carded by a pairing read from both, Q8(a) held for an unnamed glyph;
+    // Q13(e) held, its scheme page prints an empty box for
+    // the answer's last letter; Q10(b) prints no tariff the reader finds; Q14's parsing table does not
+    // read). 2019 Higher added: 26 cards for 26 of its 34 asks (Q9(b) held, a 4-point speck welded to
+    // its "6 marks"; Q10(b) no tariff; Q12's five held, its scheme prints two answers lettered (ب); Q14).
+    // 2019 Ordinary added: 24 cards for 24 of its 34 asks (Q7 held for review, its quoted verse comes apart
+    // in the text layer, since carded with the verse shown as print; Q10's five held, their choices differ only in ending vowels the text layer drops;
+    // Q9(b)-(d) held, their scheme renames or recases a grid row; Q14's parsing table does not read).
+    // 2018 Higher added: 29 cards for 29 of its 34 asks (Q6 held, its scheme prints "Communication and
+    // Content" twice; Q7 and Q8 held, the Allah ligature unnamed in a list line; Q10(e) no tariff; Q14).
+    // 2018 Ordinary added: 24 cards for 24 of its 34 asks (Q10's five held, their choices differ only in
+    // ending vowels the text layer drops; Q9(b)-(d) and Q15 held, their grid does not read; Q14).
+    // 2017 Higher added: 28 cards for 28 of its 34 asks, after the reader learnt the older papers' tags
+    // (a hamza drawn as its own glyph, a lam-alif tagged "ل", a kashida tagged as a space) and their
+    // "Page N of 12" footer (Q8 and Q9(a)-(c) held, the scheme's grid for them is not found; Q9(d) held,
+    // a glyph no font or corpus names; Q14's parsing table does not give one mark per word).
+    // 2017 Ordinary added: 17 cards for 17 of its 34 asks (Q7 held, a glyph no font or corpus names;
+    // Q9(b)-(d) held, the scheme's grid for them is not found; Q10(b) and Q10(e) held, their three
+    // choices differ only in ending vowels the text layer drops; Q11 held, the scheme's side note
+    // reads as two more answers; Q12 held, the scheme prints each word and its reason on two lines;
+    // Q14's parsing table does not give one mark per word).
+    // The twelve Ordinary Q10 asks held for choices that differ only in their endings (2018 OL Q10,
+    // 2019 OL Q10, 2017 OL Q10(b)/(e)) added on Alex's "Yes" of 8 Dec 2026 to showing them with a
+    // picture of the printed line (ara_crops.CHOICE_LINES); their typed words leave the choices out.
+    // The three Qur'an verses (2019 OL Q7, 2022 OL Q7(a), 2023 OL Q7(a)) added on Alex's ruling of
+    // 8 Dec 2026, "Show the three arabic Qur'an verses as a picture of the printed paper": each card
+    // shows the SEC's print of its question (ara_crops.PRINTED_QUESTIONS) in place of its words.
     const additions = cards.map(card => card.id).filter(isArabicAdded);
     expect(additions).toHaveLength(count);
     expect(additions.filter(id => id in CARD_ID_ALIASES)).toEqual([]);
@@ -3908,7 +3955,9 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 170);
+      + appliedMathsDeferredTotal + peDeferredTotal + 170
+      // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
+      + 288);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
         + russianAdditionIds.size + 170 + classicalReviewedAdditionIds.size
@@ -3938,7 +3987,9 @@ describe('Mark Bank card preservation', () => {
         // Physical Education's carded deferred sittings (deferred lane), beside its pinned June additions.
         + peDeferredTotal
         // The small languages (Claude queue 5), Maltese's aside: its deck is not in `decks`.
-        + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length);
+        + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length
+        // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
+        + 288);
     // Maths adds 21 net cards; Engineering adds five and withdraws one invalid card.
     // Physical Education completion adds 652 cards to the previous 19,328.
     // Russian 199, Japanese 600, Classical Studies 516 and Latin 227.
@@ -4361,6 +4412,7 @@ describe('Mark Bank card preservation', () => {
         && !name.startsWith('latin:')
         && !name.startsWith('polish:')
         && !name.startsWith('arabic:')
+        && !name.startsWith('hebrew-studies:')
         && !name.startsWith('portuguese:')
         && !name.startsWith('romanian:')
         && !name.startsWith('dutch:')

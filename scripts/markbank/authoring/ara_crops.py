@@ -138,6 +138,220 @@ def crop(P, ask):
         doc.close()
 
 
+# A literature ask that quotes a vowelled Qur'an verse: the text layer cannot carry the verse (its
+# marks come apart and out of order, and a ligature is left unnamed), so the card shows the SEC's
+# print of the whole question in place of its typed words (Alex, 8 December 2026: "Show the three
+# arabic Qur'an verses as a picture of the printed paper"). Named, not detected. Each entry
+# says whether the crop also takes the unlabelled line printed just above the ask: in 2019
+# Ordinary that line ("أكتب ما يقارب ٧٠ كلمة عن كل من السؤالين (٧) و (٨) ...") sets the
+# length for Q7 and Q8 alike and belongs to no other question.
+PRINTED_QUESTIONS = {
+    (2019, 'ol', 7, None): {'lead_in': True},
+    (2022, 'ol', 7, 'a'): {'lead_in': False},
+    (2023, 'ol', 7, 'a'): {'lead_in': False},
+}
+LABEL = re.compile(r'^[٠-٩]+\s*(?:\.|\()')
+QUESTION_PAD = 6.0
+
+
+def question_key(year, level, question, letter):
+    return f'ara-{year}-{level}-q{question}' + (f'-{letter}' if letter else '') + '-printed'
+
+
+def verse_elided(text):
+    """The ask's words with the quoted verse left out ("…"): what a line of text can carry
+    without the damage. Quoted between straight quotes (2022, 2023), or set after the
+    colon up to its verse number (2019)."""
+    if text.count('"') == 2:
+        return re.sub(r'"[^"]*"', '"…"', text, count=1)
+    m = re.match(r'^(.*?:)\s*.*?(\s*﴿[^﴾]*﴾)?\s*$', text)
+    return (m.group(1) + ' …' + (m.group(2) or '')) if m else None
+
+
+def question_crop(P, ask, lead_in):
+    """(png bytes, the lead-in's words or None) of the whole printed ask, or a refusal string.
+
+    The crop runs from the ask's first line (or the lead-in above it) to its last, stopping
+    before the next labelled question, a line holding only the tariff, or the page foot. A
+    tariff printed on the ask's own last line ("(٣٥ درجة)", 2022) is the ask's own and stays;
+    one standing on a line of its own is left out, as the picture cutter drops a strip that
+    holds only a marks total (#539)."""
+    doc = pymupdf.open(P.path)
+    try:
+        page = doc[ask.page - 1]
+        if page.rotation:
+            return 'the page is rotated'
+        lines = ara_text.page_lines(page)
+        hits = [i for i, l in enumerate(lines) if LABEL.match(l['text']) and ask.text[:12] in l['text']]
+        if len(hits) != 1:
+            return f'{len(hits)} labelled printed lines carry the ask\'s words'
+        first = hits[0]
+        last = first
+        while last + 1 < len(lines):
+            nxt = lines[last + 1]['text'].strip()
+            if (LABEL.match(nxt) or TARIFF.fullmatch(nxt) or TARIFF.sub('', nxt).strip() == ''
+                    or not any(ara_text.is_arabic(c) for c in nxt)):
+                break
+            last += 1
+        if lead_in:
+            if first == 0 or LABEL.match(lines[first - 1]['text']):
+                return 'no unlabelled line stands above the ask'
+            first -= 1
+        group = lines[first:last + 1]
+        y0 = min(l['bbox'][1] for l in group); y1 = max(l['bbox'][3] for l in group)
+        x0 = min(l['bbox'][0] for l in group); x1 = max(l['bbox'][2] for l in group)
+        above = lines[first - 1]['bbox'][3] if first > 0 else page.rect.y0
+        below = lines[last + 1]['bbox'][1] if last + 1 < len(lines) else page.rect.y1
+        clip = pymupdf.Rect(x0 - QUESTION_PAD, max(y0 - QUESTION_PAD, (above + y0) / 2),
+                            x1 + QUESTION_PAD, min(y1 + QUESTION_PAD, (y1 + below) / 2))
+        pix = page.get_pixmap(dpi=DPI, clip=clip, alpha=False)
+        # The vowel marks stand above and below the line boxes: every edge of the crop must be paper.
+        w, h, n = pix.width, pix.height, pix.n
+        edges = {'top': [(x, 0) for x in range(w)], 'bottom': [(x, h - 1) for x in range(w)],
+                 'left': [(0, y) for y in range(h)], 'right': [(w - 1, y) for y in range(h)]}
+        for side, points in edges.items():
+            if any(pix.samples[(y * w + x) * n] < 200 for x, y in points):
+                return f'ink on the crop\'s {side} edge'
+        return pix.tobytes('png'), (lines[first]['text'].strip() if lead_in else None)
+    finally:
+        doc.close()
+
+
+# An Ordinary Q10 ask offers three endings of one word, "(التلميذُ - التلميذَ - التلميذِ)", and
+# the text layer drops the endings that tell them apart, so typed they can read alike. The card
+# shows the printed line, the three choices exactly as the examination set them (Alex, 8 December
+# 2026: "Yes" to showing all twelve "with a picture of the printed line"). Named, not detected.
+CHOICE_LINES = frozenset(
+    [(2017, 'ol', 10, x) for x in 'be']
+    + [(y, 'ol', 10, x) for y in (2018, 2019) for x in 'abcde'])
+CHOICES_AT_END = re.compile(r'\s*\([^()]*\)?\s*$')
+
+
+def choices_elided(text):
+    """The part's words with its bracketed choices left out ("(…)"), and any vowel mark the
+    reader set on a dot of the blank dropped: what typed text can carry of a Q10 line."""
+    text = re.sub(r'(?<=[.…])[\u064b-\u0652]+', '', text)
+    return CHOICES_AT_END.sub(' (…)', text, count=1)
+
+
+def choices_key(year, level, question, letter):
+    return f'ara-{year}-{level}-q{question}-{letter}-choices'
+
+
+def choice_line_crop(P, ask):
+    """(png bytes) of the three printed choices of one Q10 part, or a refusal string.
+
+    The paper sets the choices at the left of the measure, apart from the sentence by a tab
+    (141 to 243 pt in 2017-2019, where no other gap on the line passes 20 pt). The sentence
+    is typed on the card; cropped alone, the choices print large enough on a phone for their
+    final vowels to be read, which a crop of the whole measure is not."""
+    doc = pymupdf.open(P.path)
+    try:
+        page = doc[ask.page - 1]
+        if page.rotation:
+            return 'the page is rotated'
+        lines = ara_text.page_lines(page)
+        want = f'({ask.arabic_letter})'
+        hits = [i for i, l in enumerate(lines)
+                if l['text'].startswith(want) and ask.text.strip(') ')[:10] in l['text']]
+        if len(hits) != 1:
+            return f'{len(hits)} printed lines open with {want} and the ask\'s words'
+        i = hits[0]
+        line = lines[i]
+        if TARIFF.search(line['text']):
+            return 'the tariff is printed on the line'
+        y0, y1 = line['bbox'][1], line['bbox'][3]
+        words = sorted((w for w in page.get_text('words') if y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1),
+                       key=lambda w: -w[2])
+        gaps = sorted(((words[k][0] - words[k + 1][2], k) for k in range(len(words) - 1)), reverse=True)
+        if len(gaps) < 2 or gaps[0][0] < GAP_PT or gaps[1][0] > 40:
+            return 'no single wide gap sets the choices apart from the sentence'
+        left = words[gaps[0][1] + 1:]
+        above = lines[i - 1]['bbox'][3] if i > 0 else page.rect.y0
+        below = lines[i + 1]['bbox'][1] if i + 1 < len(lines) else page.rect.y1
+        clip = pymupdf.Rect(min(w[0] for w in left) - QUESTION_PAD, max(y0 - QUESTION_PAD, (above + y0) / 2),
+                            max(w[2] for w in left) + QUESTION_PAD, min(y1 + QUESTION_PAD, (y1 + below) / 2))
+        pix = page.get_pixmap(dpi=DPI, clip=clip, alpha=False)
+        w, h, n = pix.width, pix.height, pix.n
+        edges = {'top': [(x, 0) for x in range(w)], 'bottom': [(x, h - 1) for x in range(w)],
+                 'left': [(0, y) for y in range(h)], 'right': [(w - 1, y) for y in range(h)]}
+        for side, points in edges.items():
+            if any(pix.samples[(y * w + x) * n] < 200 for x, y in points):
+                return f'ink on the crop\'s {side} edge'
+        return pix.tobytes('png')
+    finally:
+        doc.close()
+
+
+def choice_line_entries(write=False):
+    out, refused = {}, []
+    for (year, level, question, letter) in sorted(CHOICE_LINES):
+        P = AraPaper(year, level)
+        asks = [a for a in P.leaves if a.question == question and a.letter == letter]
+        ref = f'{year} {level.upper()} Q{question}({letter})'
+        if len(asks) != 1:
+            refused.append((ref, f'{len(asks)} asks read'))
+            continue
+        got = choice_line_crop(P, asks[0])
+        if isinstance(got, str):
+            refused.append((ref, got))
+            continue
+        words = f'({asks[0].arabic_letter}) ' + choices_elided(asks[0].text.strip(') '))
+        if '\ufffd' in words:
+            refused.append((ref, 'the line\'s own words do not read clean'))
+            continue
+        key = choices_key(year, level, question, letter)
+        if write:
+            os.makedirs(FIG_DIR, exist_ok=True)
+            with open(os.path.join(FIG_DIR, f'{key}.png'), 'wb') as fh:
+                fh.write(got)
+        out[key] = {
+            'src': f'/exam-figures/arabic/{key}.png',
+            'md5': hashlib.md5(got).hexdigest(),
+            'alt': (f'The three choices of {ref}, exactly as the examination printed them for the '
+                    f'line "{words}": the same word with three different final vowels.'),
+            'attribution': (f'SEC Leaving Certificate Arabic {year} {LEVEL_TITLE[level]} Level '
+                            f'examination paper — © State Examinations Commission'),
+        }
+    return out, refused
+
+
+def question_entries(write=False):
+    out, refused = {}, []
+    for (year, level, question, letter), how in PRINTED_QUESTIONS.items():
+        P = AraPaper(year, level)
+        asks = [a for a in P.leaves if a.question == question and a.letter == letter]
+        ref = f'{year} {level.upper()} Q{question}' + (f'({letter})' if letter else '')
+        if len(asks) != 1:
+            refused.append((ref, f'{len(asks)} asks read'))
+            continue
+        got = question_crop(P, asks[0], how['lead_in'])
+        if isinstance(got, str):
+            refused.append((ref, got))
+            continue
+        png, lead = got
+        words = verse_elided(asks[0].text)
+        if (lead and '\ufffd' in lead) or not words or '\ufffd' in words:
+            refused.append((ref, 'the ask\'s own words do not read clean around the verse'))
+            continue
+        key = question_key(year, level, question, letter)
+        if write:
+            os.makedirs(FIG_DIR, exist_ok=True)
+            with open(os.path.join(FIG_DIR, f'{key}.png'), 'wb') as fh:
+                fh.write(png)
+        out[key] = {
+            'src': f'/exam-figures/arabic/{key}.png',
+            'md5': hashlib.md5(png).hexdigest(),
+            'alt': (f'The printed question {ref}, exactly as the examination set it'
+                    + (f', under the line printed above it, "{lead}"' if lead else '')
+                    + f': "{words}", where "…" stands for the vowelled Qur’an verse it quotes, '
+                      'printed in full.'),
+            'attribution': (f'SEC Leaving Certificate Arabic {year} {LEVEL_TITLE[level]} Level '
+                            f'examination paper — © State Examinations Commission'),
+        }
+    return out, refused
+
+
 def entries(year, level, write=False):
     P = AraPaper(year, level)
     out, refused = {}, []
@@ -171,8 +385,24 @@ def main():
     ap.add_argument('year', nargs='?', type=int)
     ap.add_argument('level', nargs='?')
     ap.add_argument('--all', action='store_true', help='every sitting 2021-2026')
+    ap.add_argument('--questions', action='store_true',
+                    help='the whole printed asks named in PRINTED_QUESTIONS (the Qur’an verses)')
+    ap.add_argument('--choice-lines', action='store_true',
+                    help='the printed line of each Ordinary Q10 part named in CHOICE_LINES')
     ap.add_argument('--write', action='store_true')
     args = ap.parse_args()
+    if args.questions or args.choice_lines:
+        manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
+        got, refused = (question_entries if args.questions else choice_line_entries)(write=args.write)
+        manifest.update(got)
+        print(f'{"printed questions" if args.questions else "choice lines"}: {len(got)} crops, {len(refused)} refused')
+        for ref, why in refused:
+            print(f'   REFUSED {ref}: {why}')
+        if args.write:
+            with open(MANIFEST, 'w') as fh:
+                fh.write(json.dumps(dict(sorted(manifest.items())), ensure_ascii=False, indent=1) + '\n')
+            print(f'{len(manifest)} entries -> {MANIFEST}')
+        return 1 if refused else 0
     sittings = ([(y, l) for y in range(2021, 2027) for l in ('hl', 'ol')]
                 if args.all else [(args.year, args.level)])
     manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}

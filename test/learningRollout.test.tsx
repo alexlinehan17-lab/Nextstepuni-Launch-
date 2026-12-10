@@ -12,7 +12,7 @@ import type { ModuleProgress, ModuleTheme } from '@/types';
 
 const reading = vi.hoisted(() => ({ essentials: false }));
 vi.mock('@/hooks/useEssentialsMode', () => ({ useEssentialsMode: () => reading.essentials }));
-vi.mock('@/contexts/NavigationContext', () => ({ useNavigation: () => ({ state: { currentModuleId: 'test-module' }, navigateToStudySession: vi.fn() }) }));
+vi.mock('@/contexts/NavigationContext', () => ({ useNavigation: () => ({ state: { currentModuleId: 'test-module' }, navigateToStudySession: vi.fn() }), useOptionalNavigation: () => null, useBackStep: () => {} }));
 afterEach(cleanup);
 beforeEach(() => { window.scrollTo = vi.fn(); reading.essentials = false; });
 const icon = () => <svg />;
@@ -25,6 +25,8 @@ test('reader retains the exercise when Contents closes, and opens unread section
   const changed = vi.fn(); render(<Reader changed={changed} />);
   const input = screen.getByRole('textbox', { name: 'Exercise answer' });
   fireEvent.change(input, { target: { value: 'My work so far' } });
+  // A module opens with its steps hidden on a laptop (Alex, 29 Nov 2026); bring them out, then put them away.
+  fireEvent.click(screen.getByRole('button', { name: 'Expand module navigation' }));
   fireEvent.click(screen.getByRole('button', { name: 'Collapse module navigation' }));
   expect(screen.getByRole('textbox', { name: 'Exercise answer' })).toBe(input);
   expect(input).toHaveValue('My work so far');
@@ -36,6 +38,7 @@ test('reader retains the exercise when Contents closes, and opens unread section
 });
 test('completing a real section persists progress, and revisiting does not award it again', async () => {
   const changed = vi.fn(); render(<Reader changed={changed} />);
+  fireEvent.click(screen.getByRole('button', { name: 'Expand module navigation' }));
   fireEvent.click(screen.getByRole('button', { name: /Part 1.*Read/ }));
   await screen.findByRole('heading', { name: 'Reading part 1' });
   fireEvent.click(screen.getByRole('button', { name: 'Continue to the next section' }));
@@ -51,6 +54,7 @@ test('essential-mode completion still reports the full module count and clamps t
   reading.essentials = true;
   const changed = vi.fn(); render(<Reader unlocked={2} fullCount={8} changed={changed} />);
   fireEvent.click(screen.getByRole('button', { name: 'Complete Section' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Expand module navigation' }));
   expect(changed).toHaveBeenCalledWith(expect.objectContaining({ unlockedSection: 8, reading: expect.objectContaining({ lastMode: 'essentials', sectionsByMode: { essentials: ['part-0', 'part-1', 'part-2'] } }) }));
   expect(screen.getByRole('progressbar', { name: 'Reading progress' })).toHaveAttribute('aria-valuenow', '3');
 });

@@ -6,7 +6,7 @@ import audit from '../scripts/markbank/authored/politics-reconciliation.json';
 import { tariffReconciles } from '../types/markBank';
 import { resolveCurriculumSpecification } from '../curriculumRegistry';
 import { examQuestionPartReferencesForSubject, POLITICS_EXAM_TASKS, politicsExamTopicIdsForTask, curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
-import { SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { SUBJECTS, loadAuthoredCards } from '../components/MarkBank/deck';
 
 const cards = [...higher, ...ordinary];
 const byId = new Map(cards.map(card => [card.id, card]));
@@ -27,7 +27,8 @@ describe('Politics complete paper corpus', () => {
       expect(live.map(card => [card.id, card.questionRef])).toEqual(paper.cards.map(card => [card.cardId, card.questionRef]));
     }
     expect(SUBJECTS.some(subject => subject.id === 'politics-and-society')).toBe(true);
-    expect(await loadCards('politics-and-society', 'higher')).toEqual(higher);
+    // The deck as authored; the printed pictures drawn on its cards are checked in markBankPicturesOnCard.test.ts.
+    expect(await loadAuthoredCards('politics-and-society', 'higher')).toEqual(higher);
   });
 
   it('keeps every published tariff, source page and exam-year topic valid', () => {

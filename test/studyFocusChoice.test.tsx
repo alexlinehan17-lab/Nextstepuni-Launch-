@@ -35,10 +35,26 @@ test('saved selections and on state are clear without exposing app names', () =>
   expect(screen.getByRole('button', { name: 'Change apps' })).toBeVisible();
 });
 test('pending permission prevents duplicate prompts', () => {
+  // The design system's controls are never greyed out (Alex, 24 Nov 2026: a button that does nothing says why).
+  // While Screen Time is opening the button says so, both controls are marked busy, and a press does nothing.
   mock.status.busy = true;
   render(<StudyFocusChoice />);
-  expect(screen.getByRole('button')).toBeDisabled();
-  expect(screen.getByRole('switch')).toBeDisabled();
+  const pick = screen.getByRole('button', { name: 'Opening Screen Time…' });
+  expect(pick).toHaveAttribute('aria-busy', 'true');
+  expect(screen.getByRole('switch')).toHaveAttribute('aria-busy', 'true');
+  fireEvent.click(pick);
+  fireEvent.click(screen.getByRole('switch'));
+  expect(mock.configure).not.toHaveBeenCalled();
+  expect(mock.enabled).not.toHaveBeenCalled();
+});
+test('the option is the design system\'s own switch row and parts, not the older runtime\'s', () => {
+  mock.status.enabled = true; mock.status.active = true;
+  const { container } = render(<><StudyFocusChoice /><StudyFocusStatus /></>);
+  expect(container.querySelector('.sset-switch.sset-focus')).not.toBeNull();
+  expect(screen.getByRole('switch')).toHaveClass('ui-switch');
+  expect(screen.getByRole('button', { name: 'Choose apps' })).toHaveClass('ui-btn');
+  expect(screen.getByRole('button', { name: 'Turn off app blocking' })).toHaveClass('ui-link');
+  expect(container.querySelector('.ks-appearance-choice, [data-slot]')).toBeNull();
 });
 test('the active timer provides an explicit release control', () => {
   mock.status.enabled = true; mock.status.active = true;

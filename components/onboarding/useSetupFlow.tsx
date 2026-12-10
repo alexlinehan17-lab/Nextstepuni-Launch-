@@ -3,6 +3,7 @@ import { useReducedMotion } from "../Motion";
 import { useModal } from "../../hooks/useModal";
 import { useNativeStatusBarAppearance } from "../../hooks/useNativeStatusBarAppearance";
 import { useSettingsContext } from "../../contexts/SettingsContext";
+import { useSummaryAppearance } from "./useFlowDark";
 import {
   DAYS_OF_WEEK,
   fixedLevelNote,
@@ -182,10 +183,14 @@ export function useSetupFlow(
   const surface =
     draft.step === "summary"
       ? draft.appearance === "light" ? "paper" : "ink"
-      : ["welcome", "north", "schedule"].includes(draft.step)
+      // "Make room for progress." (schedule) is on the white surface since the owner's 28 Nov look
+      // ("this page should maybe be white. or charcoal on dark mode"); welcome and North Star stay orange.
+      : ["welcome", "north"].includes(draft.step)
         ? "orange"
         : "paper";
   useNativeStatusBarAppearance(surface === "ink" ? "dark" : "light");
+  // On the summary the whole document takes the student's Light or Dark pick (both layouts).
+  useSummaryAppearance(draft.step === "summary" ? draft.appearance : null, settingsContext?.settings.darkMode);
   const patch = (value: Partial<SetupDraft>) =>
     setDraft((prev) => ({ ...prev, ...value }));
 

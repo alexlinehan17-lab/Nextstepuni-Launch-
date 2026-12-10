@@ -12,13 +12,14 @@
  *      the app uses a memory-only Firestore cache, so a pending write dies
  *      with the page.
  *
- * Both now sit in this tab's storage until they are safe. Web sign-in is
- * already tab-scoped (browserSessionPersistence), so sessionStorage matches it
- * and clearLocalSessionData() wipes both on sign-out. The native shells keep
- * their sign-in across launches, so they use localStorage.
+ * Both now sit in this tab's storage until they are safe. On the web a running
+ * session belongs to the tab it was started in (sessionStorage), so a second tab
+ * never runs the same session twice; clearLocalSessionData() wipes both on
+ * sign-out. Web sign-in itself lasts until sign-out since 7 December 2026. The
+ * native shells keep their sign-in across launches and use localStorage.
  */
 
-import { doc, getDoc, increment, writeBatch } from 'firebase/firestore';
+import { doc, getDoc, increment, serverTimestamp, writeBatch } from 'firebase/firestore';
 import { Capacitor } from '@capacitor/core';
 import { db } from '../firebase';
 import { logError } from '../utils/logError';
@@ -40,6 +41,8 @@ export interface ActiveStudySession {
   extendedMinutes?: number;
   /** Stopwatch session with no planned end. */
   openEnded?: boolean;
+  /** The session's id from its first second (Journey Points' session-start). */
+  sessionKey?: string;
 }
 
 export interface PendingStudySession {
@@ -89,11 +92,25 @@ function setPending(uid: string, items: PendingStudySession[]): void {
 /** Records and points go in one batch, so a retry can never award points twice. */
 async function commit(uid: string, item: PendingStudySession): Promise<void> {
   const batch = writeBatch(db);
-  batch.set(doc(db, 'progress', uid, 'sessions', item.record.id), item.record);
+  // A logged session carries the server's time of saving (firestore.rules checks it), so a log
+  // made days later can always be told from one made at the time.
+  const record = item.record.source === 'logged' ? { ...item.record, loggedAt: serverTimestamp() } : item.record;
+  batch.set(doc(db, 'progress', uid, 'sessions', item.record.id), record);
   if (item.points > 0) {
     batch.set(doc(db, 'progress', uid), { pointsData: { totalEarned: increment(item.points) } }, { merge: true });
   }
   await batch.commit();
+}
+
+/** Hold a session in the outbox without writing it yet (a logged session while its Undo is on
+ *  screen). A reload before it is written still saves it: the next page flushes the outbox. */
+export function queueStudySession(uid: string, item: PendingStudySession): void {
+  setPending(uid, [...readPendingStudySessions(uid).filter(p => p.record.id !== item.record.id), item]);
+}
+
+/** Take a held session back out of the outbox before it was written (Undo). */
+export function dropQueuedStudySession(uid: string, id: string): void {
+  setPending(uid, readPendingStudySessions(uid).filter(p => p.record.id !== id));
 }
 
 /**

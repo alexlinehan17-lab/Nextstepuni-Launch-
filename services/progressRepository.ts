@@ -39,7 +39,8 @@ export interface ProgressDocument {
   dismissedGuides?: Record<string, string>;
   timetableCompletions?: Record<string, string[]>;
   timetableStreak?: { currentStreak: number; longestStreak: number; lastActiveDate: string };
-  pointsData?: { totalEarned?: number; totalSpent?: number };
+  /** journeyEarned / journeySpent: the part of each total the Journey Points ledger added (server-written). */
+  pointsData?: { totalEarned?: number; totalSpent?: number; journeyEarned?: number; journeySpent?: number };
   earnedRest?: { restDayPasses?: string[] };
   /** Localhost Demo Account only. Real sessions live in the sessions subcollection. */
   studySessions?: StudySessionRecord[];

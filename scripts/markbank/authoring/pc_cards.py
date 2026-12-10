@@ -1,0 +1,555 @@
+#!/usr/bin/env python3
+"""Physics and Chemistry (LC023): one sitting's Mark Bank cards, drafted from the scheme and the paper.
+
+    python3 scripts/markbank/authoring/pc_cards.py 2026 hl            # report
+    python3 scripts/markbank/authoring/pc_cards.py 2026 hl --units    # every unit as read
+
+The scheme (pc_scheme) says what each printed address asks and what it pays;
+the paper (pc_paper) supplies the ask's own words. A unit's answer lines become
+the card's rows by the scheme's own mark cells, read in the ways the SEC prints
+them (measured on the 2024-2026 and 2010-2023 schemes):
+
+  * a cell prices the run of answer lines above it, back to the previous cell:
+    "[4+2]" under two lines pays them 4 and 2 in order; "[6]" under one line
+    pays it 6; "[2]" beside each of three lines pays each 2;
+  * a run may cross sibling addresses: "Cu₂O" under (i) and "Fe₂O₃ [4+2]"
+    under (ii) pay (i) 4 and (ii) 2;
+  * "[any 2] [4+2]" (or "[any 2 correct]" in the line) makes the run a menu:
+    any two of the lines, the first 4 and the second 2 (group.perOptionSteps);
+  * the older era prices each line at its end ("…3"), and closes a list of
+    accepted answers with "first correct …4, second correct …2" (a menu again).
+
+Anything else is not guessed: the unit is reported with its reason, and the
+sitting's ledger (pc_<year>_<level>.py) says what the scheme means there, in
+the scheme's own words. A card is never written for a unit the reader cannot
+price (never guess a tariff).
+"""
+import argparse
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import pc_scheme as PS  # noqa: E402
+import pc_paper as PP  # noqa: E402
+
+LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
+LEVEL_TOKEN = {'hl': 'HL', 'ol': 'OL'}
+WORDS = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6}
+ANY_INLINE = re.compile(r'\[\s*any\s+(\d|one|two|three|four|five|six)(?:\s+correct)?\s*\]', re.I)
+
+
+def addends(cell):
+    """[4, 2] for "[4+2]"; [3, 3, 3] for "[3 × 3]"; [2, 2, 2] for "[2×2 + 2]"; None if unreadable."""
+    m = re.search(r'[\[(]\s*(\d{1,2}(?:\s*[+×x]\s*\d{1,2})*)\s*[\])]\s*$', cell.strip())
+    if not m:
+        m = re.fullmatch(r'\s*(?:…|\.{2,4})\s*\(?\s*(\d{1,2})\s*\)?\s*', cell)
+        if not m:
+            # The older era's "…2×6": two items at 6.
+            m = re.fullmatch(r'\s*(?:…|\.{2,4})\s*(\d{1,2})\s*[×x]\s*(\d{1,2})\s*', cell)
+            return [int(m.group(2))] * int(m.group(1)) if m else None
+        return [int(m.group(1))] if m else None
+    out = []
+    for term in re.split(r'\s*\+\s*', m.group(1)):
+        mm = re.fullmatch(r'(\d{1,2})(?:\s*[×x]\s*(\d{1,2}))?', term.strip())
+        if not mm:
+            return None
+        if mm.group(2):
+            # "3 × 3" is three items at 3; "2×2" two at 2.
+            out += [int(mm.group(2))] * int(mm.group(1))
+        else:
+            out.append(int(mm.group(1)))
+    return out
+
+
+def tariff_total(tariffs):
+    """The marks era A tariffs print, added over the unit's asks: "2×3" 6, "4, 2" 6, "6 or 2×3" 6 (each side
+    of "or" must agree). None when there are none, or one cannot be read or its sides disagree."""
+    if not tariffs:
+        return None
+    total = 0
+    for t in tariffs:
+        sides = set()
+        for side in re.split(r'\s+or\s+', t.strip()):
+            s = 0
+            for term in re.split(r'\s*,\s*', side):
+                m = re.fullmatch(r'(\d{1,2})(?:\s*[×x]\s*(\d{1,2}))?', term.strip())
+                if not m:
+                    return None
+                s += int(m.group(1)) * (int(m.group(2)) if m.group(2) else 1)
+            sides.add(s)
+        if len(sides) != 1:
+            return None
+        total += sides.pop()
+    return total
+
+
+def rows_total(rows):
+    """What drafted rows pay: every row off a route, plus ONE route (None when the routes pay differently)."""
+    common, routes = 0, {}
+    for r in rows:
+        w = sum(r['steps']) if r['kind'] == 'anyN' else (r.get('marks') or 0)
+        if r.get('route'):
+            routes[r['route']] = routes.get(r['route'], 0) + w
+        else:
+            common += w
+    if routes and len(set(routes.values())) > 1:
+        return None
+    return common + (next(iter(routes.values())) if routes else 0)
+
+
+def menu_of(cell, texts):
+    """N when the cell or a line says "any N" (a menu), else None."""
+    for t in [cell or ''] + list(texts):
+        m = re.search(r'\bany\s+(\d|one|two|three|four|five|six)\b', t, re.I)
+        if m:
+            v = m.group(1).lower()
+            return int(v) if v.isdigit() else WORDS[v]
+    return None
+
+
+def strip_any(text):
+    return ANY_INLINE.sub('', text).strip()
+
+
+def card_id(year, level, key, deferred=False):
+    q, a, r, s = key
+    parts = [f'q{q}'] + [x for x in (a, r, s) if x]
+    return f'pc-{year}-{level}{"-deferred" if deferred else ""}-' + '-'.join(parts)
+
+
+def ref_of(year, level, key, deferred=False):
+    q, a, r, s = key
+    return f'{year} {LEVEL_TOKEN[level]} Q{q}' + ''.join(f'({x})' for x in (a, r, s) if x) + \
+        (' — Deferred sitting' if deferred else '')
+
+
+ANYCELL_ONLY = re.compile(r'[\[(]\s*any\s+(?:\d|one|two|three|four|five|six)(?:\s+correct)?\s*[\])]', re.I)
+NUMBER_WORD = re.compile(r'\b(two|three|four|five|six)\b', re.I)
+RUBRIC = re.compile(r'^(?:Answer|Any)\b', re.I)
+
+
+def options_of(lines):
+    """A menu's options, cut at the scheme's own separators ("//" between items;
+    a single line of "/" items when no "//" is printed)."""
+    opts = []
+    for t in lines:
+        t = strip_any(t)
+        parts = [o.strip(' /') for o in re.split(r'\s*//\s*', t)]
+        opts += [o for o in parts if o]
+    return opts
+
+
+class Draft:
+    """One sitting: units read, rows priced where the cells say how, refusals named."""
+
+    def __init__(self, year, level, deferred=False, ledger=None):
+        self.year, self.level, self.deferred = year, level, deferred
+        self.ledger = ledger or {}
+        self.scheme = PS.Scheme(year, level, deferred)
+        self.paper = PP.Paper(year, level, deferred)
+        self.units = self.scheme.units
+        self.rows = {}        # unit key -> [row dict]
+        self.problems = {}    # unit key -> reason
+        self.lead = {}        # unit key -> [lead-in text carried from the unit before]
+        self.joint = {}       # letter key -> one card for parts one cell prices together
+        self.in_joint = {}    # unit key -> its joint letter key
+        self._carry_leadins()
+        if self.scheme.era == 'A':
+            self._mark_routes()
+        self._price()
+        if self.scheme.era == 'A':
+            self._check_tariffs()
+            self._check_further()
+            again = [u for u in self.units if u.repeated]
+            if again:
+                self._refuse(again, 'its roman is printed twice under this letter (a second run of romans): the '
+                                    'two asks were read as one')
+                for parent, j in list(self.joint.items()):
+                    if any(k in {u.key for u in again} for k in j['units']):
+                        del self.joint[parent]
+                        for k in j['units']:
+                            self.in_joint.pop(k, None)
+        # A jointly priced letter whose marker opens straight into its first
+        # roman ("(a) (i) What is meant by ...") has no unit of its own.
+        keys = [u.key for u in self.units]
+        for parent, j in self.joint.items():
+            if parent not in keys:
+                at = keys.index(j['units'][0])
+                self.units.insert(at, PS.Unit(parent))
+                keys.insert(at, parent)
+
+    # ------------------------------------------------------------- lead-ins --
+    def _carry_leadins(self):
+        """A line in the reprint's type printed after a unit's answers is the
+        NEXT part's lead-in ("The Moon is Earth's only natural satellite." before
+        (iii)) when the paper prints it; otherwise it is an answer after all."""
+        for n, u in enumerate(self.units):
+            tail = []
+            while u.answers and u.answers[-1].reprint_like:
+                tail.insert(0, u.answers.pop())
+            if not tail:
+                for a in u.answers:
+                    a.reprint_like = False
+                continue
+            text = ' '.join(a.text for a in tail)
+            hit = self.paper.lift(text) if len(PP.tokens(text)) >= 4 else None
+            if hit and hit[1] >= 0.85 and n + 1 < len(self.units):
+                self.lead.setdefault(self.units[n + 1].key, []).extend(a.text for a in tail)
+            else:
+                for a in tail:
+                    a.reprint_like = False
+                u.answers += tail
+            for a in u.answers:
+                a.reprint_like = False
+
+    def question_words(self, u):
+        return ' '.join(t for _, t in u.reprint)
+
+    def _mark_routes(self):
+        """Era A: an "or or" line ("or" at the left margin and again at the right, 2023 Higher p7) or a lone
+        "or" (2016 Higher p11) between two complete answers to one ask makes each side a ROUTE: a student
+        takes one and is paid for that side only ("2×3 or 6" beside the reprint). Each side's rows carry
+        its letter (A, B, C ...); pc_all checks every route pays the same. Only one run of routes per unit
+        is read: where a further ask of the same part (pc_scheme) follows, or a second run opens, the "or"
+        lines are left as answers and the unit is refused as before."""
+        sep = re.compile(r'(?:or\s*)+', re.I)
+        for u in self.units:
+            ors = [i for i, a in enumerate(u.answers) if not a.note and not a.cell and sep.fullmatch(a.text.strip())]
+            if not ors:
+                continue
+            lo, hi = 0, len(u.answers)
+            for i, a in enumerate(u.answers):
+                if a.brk:
+                    if i < ors[0]:
+                        lo = i + 1
+                    elif i > ors[-1]:
+                        hi = i + 1
+                        break
+            if any(a.brk for a in u.answers[ors[0]:ors[-1]]):
+                continue
+            k = 0
+            for i in range(lo, hi):
+                a = u.answers[i]
+                if i in ors:
+                    k += 1
+                    a.or_sep = True
+                else:
+                    a.route = 'ABCDEFGH'[k]
+
+    # -------------------------------------------------------------- pricing --
+    def _price(self):
+        pending = []          # [(unit, Answer)] since the last cell
+        parent = None
+        for u in self.units:
+            par = u.key[:2]
+            if par != parent and pending:
+                self._resolve(pending, None)
+                pending = []
+            parent = par
+            for a in u.answers:
+                if getattr(a, 'or_sep', False):
+                    # Between two routes (_mark_routes): nothing priced runs across it.
+                    self._resolve(pending, None)
+                    pending = []
+                    continue
+                if a.note:
+                    target = pending[-1][1] if pending else None
+                    if target is not None:
+                        target.__dict__.setdefault('notes', []).append(a.text)
+                    elif self.rows.get(u.key):
+                        self.rows[u.key][-1].setdefault('notes', [])
+                        self.rows[u.key][-1]['notes'] = (self.rows[u.key][-1]['notes'] or []) + [a.text]
+                    else:
+                        u.__dict__.setdefault('notes', []).append(a.text)
+                    if a.cell:
+                        self._resolve(pending, a.cell)
+                        pending = []
+                    continue
+                if a.ordered:
+                    self._resolve(pending, None, ordered=a.ordered, closing=a.text)
+                    pending = []
+                    continue
+                cell = a.cell
+                if cell and ANYCELL_ONLY.fullmatch(cell.strip()):
+                    # "[any two]" alone prices nothing: it makes this unit's lines a menu.
+                    a.text = (a.text + ' ' + cell.strip()).strip()
+                    cell = None
+                if a.text:
+                    pending.append((u, a))
+                if cell:
+                    self._resolve(pending, cell)
+                    pending = []
+        if pending:
+            self._resolve(pending, None)
+
+    def _slots(self, u, lines):
+        """(slots, is_menu): how many marks of a cell this unit's lines take."""
+        k = menu_of(None, lines)
+        if k:
+            return k, True
+        if len(lines) == 1 and len(options_of(lines)) >= 2:
+            m = NUMBER_WORD.search(self.question_words(u))
+            if m:
+                return WORDS[m.group(1).lower()], True
+        return len(lines), False
+
+    def _assign(self, u, lines, take, is_menu, notes=None):
+        if is_menu:
+            row = {'kind': 'anyN', 'options': options_of(lines), 'claim': len(take), 'steps': take, 'lines': lines}
+            if len(row['options']) < len(take):
+                return False
+            self.rows[u.key] = self.rows.get(u.key, []) + [row]
+            return True
+        self.rows[u.key] = self.rows.get(u.key, []) + [
+            {'kind': 'point', 'text': strip_any(t), 'marks': m, 'notes': nt} for t, m, nt in
+            zip(lines, take, notes or [None] * len(lines))]
+        return True
+
+    def _resolve(self, pending, cell, ordered=None, closing=None):
+        """Price the pending lines by `cell` (or the ordered closing), then put each new row on the route
+        its lines were printed under (era A, _mark_routes)."""
+        if not pending:
+            return
+        before = {u.key: len(self.rows.get(u.key, [])) for u, _ in pending}
+        route = {}
+        for u, a in pending:
+            route.setdefault(u.key, getattr(a, 'route', None))
+        self._resolve_lines(pending, cell, ordered, closing)
+        for k, n in before.items():
+            if route.get(k) and k in self.rows:
+                for row in self.rows[k][n:]:
+                    row['route'] = route[k]
+
+    def _resolve_lines(self, pending, cell, ordered=None, closing=None):
+        if not pending:
+            return
+        units = []
+        for u, _ in pending:
+            if u not in units:
+                units.append(u)
+        texts = [a.text for _, a in pending]
+        if ordered:
+            # Era A: a list of accepted answers closed by "first correct …4, second correct …2".
+            if len(units) > 1 and len({u.key[:2] for u in units}) == 1 and closing:
+                # The list answers several parts of one letter ("Define (i) an acid, (ii) a base." over
+                # "proton donor" / "proton acceptor", "first correct …6, second …3", 2023 Higher p35): the
+                # parts are one card at their letter, scored on the closing line's total (never divided).
+                return self._joint(units, pending, closing, sum(ordered))
+            if len(units) != 1:
+                return self._refuse(units, f'ordered list across {len(units)} addresses')
+            # A list of accepted answers wrapped across lines ("large number of particles ..., in constant" /
+            # "motion, in rapid motion, ...", 2013 Ordinary p12): a line running to the right margin whose next
+            # line opens in lower case goes on in that line; each other line is an item of its own.
+            merged = []
+            for i, (_, a) in enumerate(pending):
+                prev = pending[i - 1][1] if i else None
+                if merged and prev.bbox and prev.page == a.page and prev.bbox[2] >= 0.8 * self.scheme.width \
+                        and re.match(r'^[a-z(]', a.text):
+                    merged[-1] += ' ' + a.text
+                else:
+                    merged.append(a.text)
+            texts = merged
+            if len(options_of(texts)) < len(ordered):
+                # A single line of accepted answers cut at its own separators: "/" where no "//" is printed,
+                # else "," ("same size as object, same distance behind mirror ..., laterally inverted",
+                # "first correct…5 second correct…1", 2010 Higher p4).
+                for sep in (r'\s+/\s+', r',\s+'):
+                    cut = [o.strip(' /,') for t in texts for o in re.split(sep, strip_any(t))]
+                    cut = [o for o in cut if o and not re.fullmatch(r'etc\.?', o)]
+                    if len(cut) >= len(ordered):
+                        texts = [' // '.join(cut)]
+                        break
+            if not self._assign(units[0], texts, ordered, True):
+                return self._refuse(units, f'ordered list with fewer options than its {len(ordered)} steps')
+            return
+        if cell is None:
+            return self._refuse(units, 'answer lines with no mark cell after them')
+        adds = addends(cell)
+        if adds is None:
+            return self._refuse(units, f'unreadable cell {cell!r}')
+        if any(t.strip().upper() == 'OR' for t in texts):
+            return self._refuse(units, 'alternative answers printed either side of OR')
+        n_any = menu_of(cell, [])
+        if n_any:
+            if len(units) == 1 and n_any == len(adds) and self._assign(units[0], texts, adds, True):
+                return
+            return self._refuse(units, f'menu "any {n_any}" against {cell!r} over {len(texts)} lines')
+        per = []
+        for u in units:
+            lines = [a.text for uu, a in pending if uu is u]
+            notes = [a.__dict__.get('notes') for uu, a in pending if uu is u]
+            k, is_menu = self._slots(u, lines)
+            per.append([u, lines, k, is_menu, notes])
+        if sum(p[2] for p in per) != len(adds):
+            # A wrapped line: a line opening lower case under one that does not
+            # end an item ("…greater than that of the individual" / "waves").
+            for p in per:
+                while not p[3] and sum(q[2] for q in per) > len(adds) and len(p[1]) > 1:
+                    joins = [i for i in range(1, len(p[1])) if re.match(r'^[a-z(]', p[1][i])
+                             and not re.search(r'(?:/|//|;)\s*$', p[1][i - 1]) and '/' not in p[1][i]]
+                    if not joins:
+                        break
+                    i = joins[-1]
+                    p[1][i - 1:i + 1] = [p[1][i - 1] + ' ' + p[1][i]]
+                    p[4][i - 1:i + 1] = [(p[4][i - 1] or []) + (p[4][i] or []) or None]
+                    p[2] = len(p[1])
+        if len(per) == 1 and len(per[0][1]) == 1 and not per[0][3] and len(adds) > 1:
+            halves = [h.strip() for h in re.split(r'\s*//\s*', per[0][1][0]) if h.strip()]
+            if len(halves) == len(adds):
+                per[0][1] = halves
+                per[0][4] = [None] * len(halves)
+                per[0][2] = len(halves)
+        if sum(p[2] for p in per) == len(adds):
+            i = 0
+            for u, lines, k, is_menu, notes in per:
+                take = adds[i:i + k]
+                i += k
+                if not self._assign(u, lines, take, is_menu, notes):
+                    return self._refuse(units, f'menu with fewer options than marks in {u.label}')
+            return
+        if len(adds) == 1 and len(units) == 1:
+            u = units[0]
+            self.rows[u.key] = self.rows.get(u.key, []) + [
+                {'kind': 'point', 'text': ' '.join(texts), 'marks': adds[0], 'lines': texts, 'joined': len(texts) > 1}]
+            return
+        if len(units) > 1 and len({u.key[:2] for u in units}) == 1:
+            # ONE cell priced several parts and its marks cannot be laid on their
+            # lines one to one: the parts are one card at their letter, scored on
+            # the cell's total with the scheme's lines shown unpriced (CARD-STANDARD
+            # tariff clarification, 20 Nov 2026: never divide a total the SEC did not).
+            return self._joint(units, pending, cell, sum(adds))
+        return self._refuse(units, f'{len(texts)} lines against {cell!r}')
+
+    def _joint(self, units, pending, cell, total):
+        """One card at the letter for parts one cell (or one closing line) prices together."""
+        parent = units[0].key[:2] + (None, None)
+        jrows = []
+        for u, a in pending:
+            t = strip_any(a.text)
+            prev = jrows[-1] if jrows else None
+            if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and \
+                    not re.search(r'(?:/|//|;)\s*$', prev['text']) and '/' not in t:
+                prev['text'] += ' ' + t        # a wrapped line
+                continue
+            jrows.append({'kind': 'point', 'text': t, 'marks': None, 'unit': u.key,
+                          'notes': a.__dict__.get('notes')})
+        if parent in self.joint:
+            # A second cell pricing several parts of the same letter: one card for the letter still.
+            j = self.joint[parent]
+            j['units'] += [u.key for u in units if u.key not in j['units']]
+            j['cell'] += ' and ' + cell
+            j['total'] += total
+            j['rows'] += jrows
+        else:
+            self.joint[parent] = {'units': [u.key for u in units], 'cell': cell, 'total': total, 'rows': jrows}
+        for u in units:
+            self.rows.pop(u.key, None)
+            self.problems.pop(u.key, None)
+            self.in_joint[u.key] = parent
+
+    def _check_further(self):
+        """Era A: a further ask the scheme prints after a part's answers (pc_scheme) belongs to that part only
+        where the PAPER prints it before the part's mark total. Where a total stands between them ("(iii) the
+        electrical energy used by this circuit in 30 seconds. (21)", then "The phone's battery can be recharged
+        ... Explain the operation of a transformer. (15)", 2010 Higher paper p4), the ask opens a new group the
+        paper gives no address, and the unit is refused for its ledger rather than carded with it. Only a
+        ROMAN's further asks are checked: a letter of these papers prints several asks each with its own total
+        ("(a) ... Give an example of a thermometric property. (6) What are the two reference temperatures ...?
+        (12)", 2010 Higher p4), all of them the letter's."""
+        total = re.compile(r'\(\s*\d{1,3}\s*\)\s*$')
+        for u in self.units:
+            if not u.further or u.key in self.problems or u.key[2] is None:
+                continue
+            own = ' '.join(t for _, t in u.reprint[:u.further[0][0]])
+            hit = self.paper.lift(own) if len(PP.tokens(own)) >= 2 else None
+            if not hit or hit[1] < 0.85:
+                continue
+            for start, _, _ in u.further:
+                nxt = [t for _, t in u.reprint[start:]]
+                more = self.paper.lift(' '.join(nxt[:2]), after=hit[3]) if nxt else None
+                if not more or more[1] < 0.85 or more[2] <= hit[3]:
+                    continue
+                segs = range(self.paper.owner[hit[3]], self.paper.owner[more[2]] + 1)
+                printed = [self.paper.segs[i].text for i in segs if total.search(self.paper.segs[i].text)]
+                if printed:
+                    self._refuse([u], f'a further ask printed after this part\'s total '
+                                      f'{total.search(printed[0]).group(0).strip()} in the paper has no address')
+                    break
+
+    def _check_tariffs(self):
+        """Era A prints each ask's tariff beside its reprint ("2×3", "4, 2", "2×3 or 6"): a unit's drafted rows
+        must pay exactly that (routes counted once, a menu at the sum of its steps), and a joint card the
+        sum of its parts' tariffs. Any other total means the lines were read wrong; the unit is refused for
+        its ledger rather than carded."""
+        for i, u in enumerate(self.units):
+            tariffs = ([u.lead_tariff] if u.lead_tariff else []) + u.tariffs
+            want = tariff_total(tariffs)
+            if want is None or u.key not in self.rows:
+                continue
+            got = rows_total(self.rows[u.key])
+            if got == want:
+                continue
+            # One tariff may price this part with the romans after it that print none of their own ("Identify
+            # (i) the conjugate acid,  2×3" over "(ii) the conjugate base", 2023 Higher p21; "State whether a
+            # change occurs in  3×3" over (iv), (v), (vi), p13): their rows are added in until the sum is met.
+            total = got
+            for v in self.units[i + 1:]:
+                if total is None or total >= want or v.key[:2] != u.key[:2] or v.key[2] is None \
+                        or v.tariffs or v.lead_tariff or v.key not in self.rows:
+                    break
+                more = rows_total(self.rows[v.key])
+                total = None if more is None else total + more
+            if total != want:
+                self._refuse([u], f'rows pay {got if got is not None else "unequal routes"} against the printed '
+                                  f'tariff {" + ".join(tariffs)}')
+        by_key = {u.key: u for u in self.units}
+        for parent, j in list(self.joint.items()):
+            parts = [by_key[k] for k in j['units'] if k in by_key]
+            want = tariff_total([t for p in parts for t in p.tariffs]) if all(p.tariffs for p in parts) else None
+            if want is not None and want != j['total']:
+                del self.joint[parent]
+                for p in parts:
+                    self.in_joint.pop(p.key, None)
+                self._refuse(parts, f'one cell pays {j["total"]} for parts whose printed tariffs total {want}')
+
+    def _refuse(self, units, why):
+        for u in units:
+            self.problems[u.key] = why
+            self.rows.pop(u.key, None)
+
+    def report(self, units=False):
+        n_ok = n_bad = 0
+        for u in self.units:
+            if u.key in self.problems:
+                n_bad += 1
+                print(f'  REFUSED {u.label:14} {self.problems[u.key]}')
+                if units:
+                    for a in u.answers:
+                        print(f'        | {a.text[:90]} || {a.cell or ""}')
+            elif u.key in self.rows:
+                n_ok += 1
+                if units:
+                    print(f'  ok      {u.label:14} ' + '; '.join(
+                        f"{r.get('text', '/'.join(r.get('options', [])))[:40]}={r.get('marks', r.get('steps'))}"
+                        for r in self.rows[u.key]))
+            elif u.answers or u.tariff:
+                n_bad += 1
+                print(f'  NOROWS  {u.label:14} tariff={u.tariff} answers={len(u.answers)}')
+        print(f'{self.year} {self.level}: {n_ok} priced, {n_bad} refused, era {self.scheme.era}')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('year', type=int)
+    ap.add_argument('level')
+    ap.add_argument('--deferred', action='store_true')
+    ap.add_argument('--units', action='store_true')
+    args = ap.parse_args()
+    Draft(args.year, args.level, args.deferred).report(args.units)
+
+
+if __name__ == '__main__':
+    main()

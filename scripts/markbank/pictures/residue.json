@@ -1,0 +1,12 @@
+{
+  "what": "Cards whose words read as pointing at a printed picture or table and which show none, each with why none is owed. test/markBankPicturesOnCard.test.ts fails when a card with the fault is not here, and when a card here no longer has it. Read off the cards and the papers by hand on 4 December 2026.",
+  "cards": {
+    "bio-2022-hl-q11-c-iv": "The student sketches the growth curve; the five phase names it must carry are typed on the card. Nothing printed is missing.",
+    "phys-2017-hl-q2-linear-density": "The graph is the one the student plots from the measurements in the question; the paper prints no graph for this part.",
+    "english-2018-ol-p1-composing-4": "An essay title. It names the six things listed on the poster in TEXT 3, and the card gives all six; the essay does not need the poster.",
+    "geography-2021-hl-p2-q6c": "The table it points at is five entries long and all five are typed on the card, in the paper's order.",
+    "re-2025-hl-a-2-b-ii": "The two images are the two images of God the student described in part (b)(i); the paper prints no picture.",
+    "tech-2012-ol-c2d": "The student draws the AND gate symbol and the truth table in the answer book; the paper prints neither.",
+    "hist-2013-ol-lm-s3t6c": "Four essay titles; none needs a picture. The words Picture X and Picture Y at the end of the card are captions from the documents question on the same page: a wording fault to correct from the paper, not a missing picture."
+  }
+}

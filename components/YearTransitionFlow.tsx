@@ -4,10 +4,10 @@
  */
 
 import React, { useState } from 'react';
-import { createPortal } from 'react-dom';
-import { AnimatePresence } from 'framer-motion';
-import { MotionDiv } from './Motion';
-import { ArrowRight, GraduationCap, Sparkles, X } from 'lucide-react';
+import { Sheet } from './ui/Sheet';
+import { Button, TextButton } from './ui/Button';
+import { ChoiceTile } from './ui/Choice';
+import './year-transition.css';
 import { type YearGroup } from './subjectData';
 import { nextYearAction, yearGroupLabel } from '../utils/authUtils';
 
@@ -74,7 +74,7 @@ export const YearTransitionFlow: React.FC<YearTransitionFlowProps> = ({
   const close = () => { if (!isSubmitting) onClose(); };
 
   const handleBumpConfirm = async () => {
-    if (!action || action.kind !== 'bump') return;
+    if (!action || action.kind !== 'bump' || isSubmitting) return;
     setIsSubmitting(true);
     try {
       await onConfirmBump(action.next);
@@ -85,6 +85,7 @@ export const YearTransitionFlow: React.FC<YearTransitionFlowProps> = ({
   };
 
   const handleSeniorPick = async (target: 'TY' | '5th') => {
+    if (isSubmitting) return;
     setIsSubmitting(true);
     try {
       await onConfirmJCtoSenior(target);
@@ -95,6 +96,7 @@ export const YearTransitionFlow: React.FC<YearTransitionFlowProps> = ({
   };
 
   const handleGraduate = async () => {
+    if (isSubmitting) return;
     setIsSubmitting(true);
     try {
       await onConfirmGraduate();
@@ -106,149 +108,67 @@ export const YearTransitionFlow: React.FC<YearTransitionFlowProps> = ({
 
   if (!action || action.kind === 'terminal') return null;
 
-  return createPortal(
-    <AnimatePresence>
-      {isOpen && (
-        <MotionDiv
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          className="theme-compat frame-sheet-backdrop [--frame-gap:1rem] z-[var(--z-celebration)] flex items-end sm:items-center justify-center bg-[#1A1A1A]/55"
-          onClick={close}
-        >
-          <MotionDiv
-            initial={{ opacity: 0, scale: 0.95, y: 10 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 10 }}
-            transition={{ type: 'spring', stiffness: 280, damping: 28, mass: 0.85 }}
-            className="frame-sheet bg-white dark:bg-surface-paper rounded-t-[24px] sm:rounded-[24px] border-[1.5px] border-[#383838] shadow-[5px_5px_0_0_#383838] max-w-md w-full px-6 pt-6 [--frame-pad-bottom:1.5rem]"
-            onClick={(e: React.MouseEvent) => e.stopPropagation()}
-          >
-            {/* Close button */}
-            <div className="flex items-start justify-between mb-4">
-              <div className="w-11 h-11 rounded-xl flex items-center justify-center bg-accent/12">
-                {phase === 'confirm-graduate'
-                  ? <GraduationCap size={22} className="text-accent" />
-                  : <Sparkles size={22} className="text-accent" />}
-              </div>
-              <button
-                onClick={close}
-                disabled={isSubmitting}
-                className="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-black/5 dark:hover:bg-white/10 disabled:opacity-40 transition-colors"
-                aria-label="Close"
-              >
-                <X size={18} className="text-zinc-500" />
-              </button>
-            </div>
+  // The shared Sheet (area 15, 2 Dec 2026), as the Study Room's "Finish for now": its own choices are its way out
+  // ("Not yet" in every step), so it has no X as well: one way out, never two. Escape, the dimmed page and a swipe
+  // down still close it (not while saving). The one typeface, the charcoal main button, no hard shadow, no icon tile.
+  // What each choice writes is unchanged (the parent's onConfirm… handlers).
+  const title = phase === 'confirm-bump' && action.kind === 'bump'
+    ? `Moving up to ${yearGroupLabel(action.next)}?`
+    : phase === 'pick-senior' ? 'Starting Senior Cycle' : 'Mark as graduated?';
+  const footer = phase === 'confirm-bump' && action.kind === 'bump' ? (
+    <>
+      <Button kind="main" size="lg" block arrow={isSubmitting ? undefined : 'forward'} onClick={handleBumpConfirm}>
+        {isSubmitting ? 'Saving…' : `Yes, I'm in ${yearGroupLabel(action.next)}`}
+      </Button>
+      <TextButton tone="quiet" onClick={close}>Not yet</TextButton>
+    </>
+  ) : phase === 'pick-senior' ? (
+    <TextButton tone="quiet" onClick={close}>Not yet</TextButton>
+  ) : (
+    // Not yet is the main button, to bias away from an accidental graduation; confirming is the quiet text.
+    <>
+      <Button kind="main" size="lg" block onClick={close}>Not yet</Button>
+      <TextButton tone="quiet" onClick={handleGraduate}>{isSubmitting ? 'Saving…' : 'Yes, exams are done'}</TextButton>
+    </>
+  );
 
-            {phase === 'confirm-bump' && action.kind === 'bump' && (
-              <>
-                <h2 className="font-serif text-2xl font-bold text-[#1A1A1A] dark:text-white mb-2">
-                  Moving up to {yearGroupLabel(action.next)}?
-                </h2>
-                <p className="text-sm text-[#78716C] dark:text-zinc-400 leading-relaxed mb-6">
-                  You'll start seeing content tuned to {yearGroupLabel(action.next)}.
-                  This is a one-way step — your data stays put, you just shift forward.
-                </p>
-                <div className="flex flex-col gap-2">
-                  <button
-                    onClick={handleBumpConfirm}
-                    disabled={isSubmitting}
-                    className="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-2xl border-2 border-[#1A1A1A] bg-accent text-white font-bold text-sm shadow-[4px_4px_0_0_#1A1A1A] hover:shadow-[6px_6px_0_0_#1A1A1A] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[0px_0px_0_0_#1A1A1A] disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-150"
-                  >
-                    {isSubmitting ? 'Saving…' : `Yes, I'm in ${yearGroupLabel(action.next)}`}
-                    {!isSubmitting && <ArrowRight size={14} />}
-                  </button>
-                  <button
-                    onClick={close}
-                    disabled={isSubmitting}
-                    className="w-full py-2 rounded-xl text-sm font-semibold text-[#78716C] hover:text-[#1A1A1A] dark:hover:text-white disabled:opacity-40 transition-colors"
-                  >
-                    Not yet
-                  </button>
-                </div>
-              </>
-            )}
-
-            {phase === 'pick-senior' && (
-              <>
-                <h2 className="font-serif text-2xl font-bold text-[#1A1A1A] dark:text-white mb-2">
-                  Starting Senior Cycle
-                </h2>
-                <p className="text-sm text-[#78716C] dark:text-zinc-400 leading-relaxed mb-5">
-                  Pick what's next. You'll then set up your senior subjects,
-                  grades, and a fresh North Star — your JC profile gets quietly
-                  archived (you can pick it up again later if needed).
-                </p>
-                <div className="flex flex-col gap-3 mb-2">
-                  <button
-                    onClick={() => handleSeniorPick('TY')}
-                    disabled={isSubmitting}
-                    className="text-left px-4 py-4 rounded-2xl border-2 border-[#1A1A1A] bg-white text-[#1A1A1A] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 shadow-[4px_4px_0_0_#1A1A1A] hover:shadow-[6px_6px_0_0_#1A1A1A] active:shadow-[0px_0px_0_0_#1A1A1A] disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-150"
-                  >
-                    <p className="font-bold mb-1">Transition Year (4th)</p>
-                    <p className="text-xs text-[#78716C]">
-                      A year for exploration, work experience, and trying new subjects.
-                    </p>
-                  </button>
-                  <button
-                    onClick={() => handleSeniorPick('5th')}
-                    disabled={isSubmitting}
-                    className="text-left px-4 py-4 rounded-2xl border-2 border-[#1A1A1A] bg-white text-[#1A1A1A] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 shadow-[4px_4px_0_0_#1A1A1A] hover:shadow-[6px_6px_0_0_#1A1A1A] active:shadow-[0px_0px_0_0_#1A1A1A] disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-150"
-                  >
-                    <p className="font-bold mb-1">Straight to 5th Year</p>
-                    <p className="text-xs text-[#78716C]">
-                      Skip TY and start Leaving Cert prep right away.
-                    </p>
-                  </button>
-                </div>
-                <button
-                  onClick={close}
-                  disabled={isSubmitting}
-                  className="w-full py-2 rounded-xl text-sm font-semibold text-[#78716C] hover:text-[#1A1A1A] dark:hover:text-white disabled:opacity-40 transition-colors mt-2"
-                >
-                  Not yet
-                </button>
-              </>
-            )}
-
-            {phase === 'confirm-graduate' && (
-              <>
-                <h2 className="font-serif text-2xl font-bold text-[#1A1A1A] dark:text-white mb-2">
-                  Mark as graduated?
-                </h2>
-                <p className="text-sm text-[#78716C] dark:text-zinc-400 leading-relaxed mb-1">
-                  <span className="font-bold text-[#1A1A1A] dark:text-white">Have you actually sat your Leaving Cert exams?</span>
-                </p>
-                <p className="text-sm text-[#78716C] dark:text-zinc-400 leading-relaxed mb-6">
-                  Tap this only after the exams are completely finished — not before.
-                  You'll still have full access to everything in the app.
-                </p>
-                {/* Cancel is the primary-styled button to bias away from
-                    accidental graduation. Confirm is a subdued text link. */}
-                <div className="flex flex-col gap-2">
-                  <button
-                    onClick={close}
-                    disabled={isSubmitting}
-                    className="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-2xl border-2 border-[#1A1A1A] bg-accent text-white font-bold text-sm shadow-[4px_4px_0_0_#1A1A1A] hover:shadow-[6px_6px_0_0_#1A1A1A] hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-[0px_0px_0_0_#1A1A1A] disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-150"
-                  >
-                    Not yet
-                  </button>
-                  <button
-                    onClick={handleGraduate}
-                    disabled={isSubmitting}
-                    className="w-full py-2 rounded-xl text-sm font-semibold text-[#78716C] hover:text-[#1A1A1A] dark:hover:text-white disabled:opacity-40 transition-colors"
-                  >
-                    {isSubmitting ? 'Saving…' : 'Yes, exams are done'}
-                  </button>
-                </div>
-              </>
-            )}
-          </MotionDiv>
-        </MotionDiv>
+  return (
+    <Sheet open={isOpen} onClose={close} plain title={title} className="ytf-sheet" footer={footer}>
+      {phase === 'confirm-bump' && action.kind === 'bump' && (
+        <p className="t-sub">
+          You'll start seeing content tuned to {yearGroupLabel(action.next)}.
+          This is a one-way step — your data stays put, you just shift forward.
+        </p>
       )}
-    </AnimatePresence>,
-    document.body
+
+      {phase === 'pick-senior' && (
+        <>
+          <p className="t-sub">
+            Pick what's next. You'll then set up your senior subjects,
+            grades, and a fresh North Star — your JC profile gets quietly
+            archived (you can pick it up again later if needed).
+          </p>
+          <div className="ui-choices">
+            <ChoiceTile kind="toggle" chosen={false} label="Transition Year (4th)"
+              meta="A year for exploration, work experience, and trying new subjects."
+              onClick={() => { void handleSeniorPick('TY'); }} />
+            <ChoiceTile kind="toggle" chosen={false} label="Straight to 5th Year"
+              meta="Skip TY and start Leaving Cert prep right away."
+              onClick={() => { void handleSeniorPick('5th'); }} />
+          </div>
+        </>
+      )}
+
+      {phase === 'confirm-graduate' && (
+        <>
+          <p className="t-row ytf-ask">Have you actually sat your Leaving Cert exams?</p>
+          <p className="t-sub">
+            Tap this only after the exams are completely finished — not before.
+            You'll still have full access to everything in the app.
+          </p>
+        </>
+      )}
+    </Sheet>
   );
 };
 

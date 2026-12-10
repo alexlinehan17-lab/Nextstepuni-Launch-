@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { PRIVACY_POLICY_VERSION, TERMS_VERSION } from '../functions/src/legalAgreementPolicy';
+import { PRIVACY_POLICY_VERSION, TERMS_VERSION, hasCurrentLegalAcceptance } from '../functions/src/legalAgreementPolicy';
 
 const mocks = vi.hoisted(() => ({ get: vi.fn(), set: vi.fn(), update: vi.fn(), verify: vi.fn(), timestamp: { serverTimestamp: true } }));
 import { saveLegalAgreement } from '../functions/src/legalAgreements';
@@ -48,6 +48,19 @@ describe('server agreement evidence', () => {
       ? { role: 'student' } : { acceptedAt: 'original-server-time', studentAgeConfirmed: true } }));
     await invoke(request());
     expect(mocks.set.mock.calls[0][1].acceptedAt).toBe('original-server-time');
+  });
+  test('an app build that still carries Privacy Notice 2026-10-04 records that version and is told so', async () => {
+    // iOS build 18 bundles 2026-10-04; its students read that notice. The record names it, and the reply echoes it so
+    // that build's own check passes (Alex, 7 December 2026: no one agrees again for the 2026-12-07 change).
+    await expect(invoke(request({ ...payload(), privacyVersion: '2026-10-04' }))).resolves.toMatchObject({ success: true, privacyVersion: '2026-10-04' });
+    expect(mocks.set).toHaveBeenCalledWith({ path: `legalAgreementRecords/student-a_2026-10-04_${TERMS_VERSION}` }, expect.objectContaining({ privacyVersion: '2026-10-04' }));
+  });
+  test('an agreement to Privacy Notice 2026-10-04 still counts; 2026-09-24 does not', () => {
+    const record = (privacyVersion: string) => ({ privacyVersion, termsVersion: TERMS_VERSION, acceptedAt: 'server-time', method: 'explicit-checkbox', studentAgeConfirmed: true });
+    expect(PRIVACY_POLICY_VERSION).toBe('2026-12-07');
+    expect(hasCurrentLegalAcceptance(record(PRIVACY_POLICY_VERSION), true)).toBe(true);
+    expect(hasCurrentLegalAcceptance(record('2026-10-04'), true)).toBe(true);
+    expect(hasCurrentLegalAcceptance(record('2026-09-24'), true)).toBe(false);
   });
   test('school staff still agree explicitly but need no student-age attestation', async () => {
     mocks.get.mockImplementation((ref: { path: string }) => Promise.resolve(ref.path.startsWith('users/')
