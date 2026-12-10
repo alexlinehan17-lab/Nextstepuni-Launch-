@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-10T23:53:51.115975+00:00",
+  "status": "ONE_CARD_CONTEXT_SUCCESSOR_PREPARED_PENDING_INDEPENDENT_AND_ACTUAL_UI_REVIEW",
+  "findingSha256": "edc0a512155061383329701275dd6f93a062829d750708cbe59a5828a153e3a6",
+  "changedCardIds": [
+    "clas-2012-hl-t9ivc"
+  ],
+  "unchangedHigherCards": 12,
+  "unchangedOrdinaryCards": 18,
+  "unchangedFilings": true,
+  "delta": [
+    "Added neutral stem resolving this civilised community",
+    "Prepended two necessary original question fragments from part(b), excluding its command and20marks"
+  ],
+  "exactQuestionMarksGuidanceAndIdentityPreserved": true,
+  "originalPage6ActuallyReViewed": true,
+  "newCropsActuallyViewed": false,
+  "sharedCodeEdits": false,
+  "productImported": false,
+  "outputs": {
+    "higher-art-philosophy-source-contracts-context-v3.json": "517200875d6f499ef3873941ba406018d46fd07df528a2e591e45a45567e9824",
+    "higher-art-philosophy-source-regions-context-v3.json": "74ff3640290c9dbbfe4eb2a35d65cc2d39059d1cc6fbce8161a163d61c66ebb4",
+    "assemble-higher-existing-shapes13-context-v2.py": "cbd4d4d649b5a4af615722499b7199fa459265dc728c93626d03b599058cfe53",
+    "higher-existing-shapes13-cards-proposal-context-v2.json": "25de5a097fd1a13ceb3eb4c7850241ad63dec9980de46f765728d9bf83e38c90",
+    "higher-existing-shapes13-filings-proposal-context-v2.json": "1ed4792975940d3ed6ca474b9966634da6939bc91d47672bd81107a97e1e7313",
+    "higher-existing-shapes13-proposal-assembly-context-v2.json": "96ae9cc44d299984ada21492d9e4817784f6fa18749fbc00685bcf843a6b3447"
+  },
+  "required": "Independent source/card comparison; actual fresh Normal/Study390/1280light/dark for changed card and source reader. Exact-preserve remaining30 evidence."
+}

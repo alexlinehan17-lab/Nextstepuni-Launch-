@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-10T23:51:38.363511+00:00",
+  "status": "OWNER_SOURCE_CONTEXT_FINDING_OPEN",
+  "cardId": "clas-2012-hl-t9ivc",
+  "sourceHead": "f24542fcb898db081682a2c912093f977f4e615a",
+  "proposalSha256": "5c4e3dd74bdf200df87aeb2d6f64d69f9443c74525b2e4b4dd97f0bf7f5dd24a",
+  "sourcePaper": "LC008ALP000EV",
+  "physicalPage": 6,
+  "precedingSourceKey": "t9ivb",
+  "precedingExactQuestion": "Summarise Socrates’ explanation of how the primitive community developed into a\n“civilised community.”",
+  "finding": "The isolated part (c) retains “this civilised community” but drops the preceding primitive-to-civilised-community context from both its visible stem and printed reader. Original full page6 was re-viewed against the actual UI.",
+  "boundedCorrection": "Add neutral question-side context from part(b), and only its necessary source fragments to the printed reader. Keep the exact part(c) question, whole10 tariff, all guidance/controls/filing/identity unchanged.",
+  "scope": "One unpublished Classical content proposal; no shared code. Original81251 footer finding unchanged/resolved.",
+  "observedNativeSheets": [
+    "sheets/card-007.png",
+    "sheets/card-008.png",
+    "sheets/card-009.png",
+    "sheets/source-004.png"
+  ],
+  "nativeManifestSha256": "d53e7eb8937bf86ea60709e99d347b4fbe46879464a21b587f106360f080adb1",
+  "originalPageImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2012-original-preflight-20261210/run-48582479466/exampapers-LC008ALP000EV/page-6.png",
+  "originalPageImageSha256": "bbe8ee2ba1dcac72a381f1fe82120cffa6eb2e39d5b47da82e57389d672ee633",
+  "required": "Independent corrected source/card review and fresh eight actual UI cases before import; retain current other30 evidence with exact preservation proof."
+}
