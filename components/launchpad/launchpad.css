@@ -259,8 +259,11 @@
 .lp-tool-card .lp-tool-status { grid-column: 1/-1; display: flex; align-items: center; gap: 7px; padding-top: 13px; margin-top: 8px; border-top: 1px solid var(--outline-soft); color: var(--ink-secondary); font-size: 12px; line-height: 1.5; }
 .lp-tool-card .lp-tool-status svg { flex-shrink: 0; }
 .launchpad-approved {
-  max-width: 1140px !important;
   padding-top: 24px !important;
+}
+/* A tool on the laptop page takes its width from the frame (.frame-laptop-page). */
+.launchpad-approved:not(.frame-laptop-page) {
+  max-width: 1140px !important;
 }
 .launchpad-approved[data-tool='paper-trail'] {
   padding-top: 0 !important;
@@ -1043,25 +1046,20 @@
   max-width: none;
   overflow: hidden;
 }
-/* Phones: the scheme sheet grows with its content up to nearly full height. */
-.pt-reveal-sheet {
-  max-height: calc(100dvh - 44px - var(--safe-top));
-}
 .pt-reader-sidebar-heading {
   padding: 24px 20px;
   border-bottom: 1px solid var(--outline-soft, #ddd);
 }
 .pt-reader-sidebar-heading h2 {
-  font:
-    600 25px/1.2 'Source Serif 4',
-    serif;
-  color: var(--ink-primary, #1a1a1a);
+  font: 400 21px/26px var(--font-ui);
+  letter-spacing: -0.03em;
+  color: var(--ink-primary);
 }
 .pt-reader-sidebar-heading p {
   margin-top: 8px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--ink-secondary, #666);
+  font-size: 15px;
+  line-height: 21px;
+  color: var(--ink-secondary);
 }
 .lp-compass .lp-masthead {
   margin: 0;
@@ -1392,3 +1390,10 @@
   .lp-plan-week { padding-top: 28px; }
   .lp-plan-week h3 { font-size: 28px; }
 }
+
+/* The shared SubjectPicker in the shared sheet (area 7b): search, then the subjects as rows. */
+.lp-subject-sheet-body { display: flex; flex-direction: column; gap: var(--space-3); padding-bottom: var(--space-4); }
+.lp-subject-list { margin: 0; padding: 0; list-style: none; }
+.lp-subject-sheet .lp-subject-row.ui-row--select { min-height: 56px; }
+.lp-subject-sheet .lp-subject-row[aria-disabled='true'] .ui-row-title { color: var(--ink-muted); }
+.lp-subject-empty { margin: 0; padding: var(--space-6) 0; }

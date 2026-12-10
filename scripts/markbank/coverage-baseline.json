@@ -63,19 +63,19 @@
     "sourceTaskLinks": 3067
   },
   "arabic": {
-    "cards": 372,
-    "contentHash": "bfa00bcdee06175e",
-    "coveragePct": 38.5,
-    "covered": 372,
-    "excluded": 72,
-    "leaves": 1153,
-    "open": 709,
+    "cards": 623,
+    "contentHash": "f8217957fef7d96a",
+    "coveragePct": 55.0,
+    "covered": 623,
+    "excluded": 12,
+    "leaves": 1154,
+    "open": 519,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "eb1fc9842013387a"
     },
-    "refsHash": "6553ea397c074016"
+    "refsHash": "68aeb735c0e60950"
   },
   "art": {
     "cards": 1870,
@@ -392,6 +392,21 @@
     },
     "refsHash": "be1f80ced82a87be"
   },
+  "hebrew-studies": {
+    "cards": 288,
+    "contentHash": "9cc9426304707015",
+    "coveragePct": 100.0,
+    "covered": 289,
+    "excluded": 0,
+    "leaves": 289,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 12,
+      "hash": "b3df0fc11dbda562"
+    },
+    "refsHash": "26e0734d13950181"
+  },
   "history": {
     "cards": 4943,
     "contentHash": "8802fc867bca0910",
@@ -646,6 +661,21 @@
       "hash": "235feb6c1db85258"
     },
     "refsHash": "c8412e48ab29b939"
+  },
+  "physics-and-chemistry": {
+    "cards": 640,
+    "contentHash": "54bb59a1d5e21a63",
+    "coveragePct": 18.3,
+    "covered": 651,
+    "excluded": 0,
+    "leaves": 3550,
+    "open": 2899,
+    "orphans": 0,
+    "papers": {
+      "count": 33,
+      "hash": "ca91ccb9ea534750"
+    },
+    "refsHash": "0c8b399fae7342b1"
   },
   "polish": {
     "cards": 805,

@@ -117,8 +117,8 @@
   "ordinary": 337
  },
  "arabic": {
-  "higher": 186,
-  "ordinary": 186
+  "higher": 335,
+  "ordinary": 288
  },
  "portuguese": {
   "higher": 450,
@@ -203,5 +203,13 @@
  "music": {
   "higher": 904,
   "ordinary": 804
+ },
+ "physics-and-chemistry": {
+  "higher": 345,
+  "ordinary": 295
+ },
+ "hebrew-studies": {
+  "higher": 144,
+  "ordinary": 144
  }
 }

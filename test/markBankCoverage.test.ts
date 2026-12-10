@@ -312,6 +312,8 @@ describe('Mark Bank paper-coverage ratchet', () => {
     const dirs = readdirSync(resolve(__dirname, '..', 'components', 'MarkBank', 'cards'),
       { withFileTypes: true })
       .filter((d) => d.isDirectory())
+      // cards/pictures/ holds the printed pictures drawn on cards, one file per subject: not a deck.
+      .filter((d) => d.name !== 'pictures')
       .map((d) => d.name);
     const unmeasured = dirs.filter((d) => !(d in baseline));
     expect(unmeasured, 'deck directories with no coverage baseline entry').toEqual([]);

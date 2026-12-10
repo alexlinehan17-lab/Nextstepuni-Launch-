@@ -10,7 +10,7 @@ import { ModuleLayout } from '@/components/ModuleLayout';
 import { ModulePositionProvider } from '@/contexts/ModulePositionContext';
 import { type ModuleTheme } from '@/types';
 
-vi.mock('@/contexts/NavigationContext', () => ({ useNavigation: () => ({ navigateToStudySession: vi.fn() }) }));
+vi.mock('@/contexts/NavigationContext', () => ({ useNavigation: () => ({ navigateToStudySession: vi.fn() }), useOptionalNavigation: () => null, useBackStep: () => {} }));
 
 const SectionIcon: React.FC<{ size?: number }> = ({ size = 16 }) => (
   <svg aria-hidden="true" width={size} height={size} />
@@ -50,6 +50,11 @@ describe('module navigation sidebar', () => {
 
     const navigation = screen.getByLabelText('Module navigation');
     expect(screen.getByRole('button', { name: 'Back to modules' })).toHaveAttribute('type', 'button');
+    // On a laptop a module opens with its steps hidden (Alex, 29 Nov 2026); the same icon brings them out.
+    const open = screen.getByRole('button', { name: 'Expand module navigation' });
+    expect(open).toHaveAttribute('aria-expanded', 'false');
+    expect(navigation).toHaveAttribute('aria-hidden', 'true');
+    fireEvent.click(open);
     const collapse = screen.getByRole('button', { name: 'Collapse module navigation' });
     expect(collapse).toHaveAttribute('aria-expanded', 'true');
     expect(navigation).toHaveAttribute('aria-hidden', 'false');
@@ -86,7 +91,9 @@ describe('module navigation sidebar', () => {
       </ModulePositionProvider>,
     );
 
-    expect(screen.getAllByText('Module 03')).toHaveLength(2);
+    // The laptop reader names the module once, over its title in the steps column (area 5, board c-read-desk).
+    expect(screen.getAllByText('Module 03')).toHaveLength(1);
+    expect(screen.queryByText('Module 04')).not.toBeInTheDocument();
     expect(screen.queryByText('Unit 04')).not.toBeInTheDocument();
   });
 });

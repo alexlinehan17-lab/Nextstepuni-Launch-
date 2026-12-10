@@ -66,76 +66,75 @@ trailing parenthetical (`baseName()` → `"Science"` matches `"Science (Junior C
 **Mobile nav** = `MobileBottomNav`, defined inline in `App.tsx:50-102`, 6 tabs, `createPortal`'d to `document.body`
 (so a transformed ancestor can't re-anchor it), `md:hidden`, active when `tab.id===viewState`, hidden on
 onboarding/module/admin/gc. Desktop nav is the Kobra sidebar, `components/navigation/NextStepUniSidebar.tsx` (grouped
-items; a new destination gets an item there). The **mobile app design** (`useMobileAppDesign`: phones AND iPads, chosen by
-device, not width) mounts no sidebar at any width: account, settings and secondary destinations live in
-`MobileProfileSheet` (`UserProfileMenu.tsx`), opened from Home's avatar. That sheet must work at tablet widths too — iPads
-have no other way in — so a new destination gets a row there as well as a sidebar item.
+items; a new destination gets an item there). The sidebar goes by WINDOW WIDTH on every device: `App.tsx` mounts it and
+it hides only under `useIsMobile` (a width check), so it shows from 768 wide on an iPad too, which draws the **mobile app
+design** (`useMobileAppDesign`: phones AND iPads, chosen by device, not width) in the column beside it (556pt upright,
+916pt on its side). Under 768 (a phone, an iPad mini upright, an iPad in a narrow split window) there is no sidebar:
+account, settings and secondary destinations live in `MobileProfileSheet` (`UserProfileMenu.tsx`), opened from Home's
+avatar, so a new destination gets a row there as well as a sidebar item.
+Because an iPad is 768 wide or more, a stylesheet's laptop layout in `@media (min-width: 768px)` (or wider) must
+also require "not the mobile app design": `index.tsx` marks `<html>` with `app-phone-design` at boot from the same rule,
+and each selector in such a block starts with `:where(:root:not(.app-phone-design))` (zero specificity). Guard:
+`test/phoneDesignScope.guard.test.ts` (3 Dec 2026; the iPad simulator showed eight screens squeezed without it).
+Narrower still, `useNativePhone` (`hooks/useNativePhone.ts`) is the iPhone app alone: native, not an iPad, at a
+phone's width. A screen the phone app draws differently from BOTH the website and the iPad asks it. The first is
+sign-in (Alex, 7 Dec 2026): on the phone `AccountCard` drops the card for the shared `TopBar` and `PinnedFooter`
+(`components/auth-phone.css`, every rule under `.auth-live.auth-phone`), and `LoginPage` places each screen's one
+main button in that footer, tied to its form by `form="auth-…-form"`, instead of beside Back. The words, checks and
+handlers are the same on both; `test/signInPhone.test.tsx` holds the phone frame and that the iPad and web keep the card.
 
 ---
 
-## 2. The two surface registers — ToolHeader vs SectionCard
+## 2. The frame of a screen — bars, pages, tools, things that come up over
 
-Both are **real component files** with their own docblocks ("sister components, different surface, different role").
+Since 26 November 2026 every screen is built inside one agreed frame (the design skill,
+`~/.claude/skills/nextstepuni-design/`, `references/navigation.md`; the code in `components/ui/`):
 
-- **`components/ToolHeader.tsx`** — the Innovation-Zone *tile-list* / Training-Hub header. Cream ground `#FAFBF6`, **no**
-  border, **no** shadow, a 108px square saturated-colour tile on the left holding a white-ink SVG, then eyebrow + serif
-  title + sans subtitle. Props `{themeColor, eyebrow, title, subtitle, icon?|iconImage?|iconBlob?, className?}`.
-  Consumers: `InnovationZone.tsx`, `TrainingHub.tsx`. It replaced the legacy flat-coloured banner.
-- **`components/SectionCard.tsx`** — the home-dashboard nav tile (Modules / Innovation Zone / My Progress / Learning
-  Paths). White card, `1px #EDEBE8` border, soft shadow, painted-blob + ink illustration tile, eyebrow/serif title/sans
-  subtitle, a right arrow that slides in on hover, 2px hover-lift. Props `{eyebrow, title, subtitle, icon, onClick?,
-  className?}`. Consumer: `KnowledgeTree.tsx`.
+- **A place** (Home, Progress, Study, Journey, Launch) has no leave control; the tab bar (phone) or the
+  sidebar (laptop) is how you move. Its opening line is a large headline in the content.
+- **A page** (tapped into: a tool's home, a subject, Settings) uses the shared bar, `PageHeader` or `TopBar`
+  (`components/ui/Bars.tsx`): one Back at the top left, the small line over the name. **A Launchpad tool**
+  uses the same bar (`tool`): its family over its name, its own drawing at the right end on a phone only.
+- **Over-screens** (a viewer, a session, a practice run) use `OverScreen` with Close at the top left; things
+  that come up over a phone screen are a `Sheet` (from the bottom); a destructive choice is the two-button
+  `Confirm`; a passing note is a message (`showMessage`, one `MessageHost`), and a lasting one such as
+  offline is `StandingMessage`.
+- One leave control per screen, always at the top left. Never a top-right X, never a "Back to …" link in the
+  content as well.
 
-**Critical:** the IZ *content tools* (`CommandWordReflex`, `CatchUpLane`) render **neither** — confirmed they import
-neither. The ToolHeader band belongs to the InnovationZone tile list, not to a tool body. Inside a tool, identity is
-carried by a per-tool colour trio + the shared **`cardShell`** literal (copy verbatim):
-
-```
-w-full max-w-xl mx-auto rounded-2xl border-2 border-[#1A1A1A] dark:border-zinc-700
-bg-white dark:bg-zinc-900 shadow-[4px_4px_0_0_#1A1A1A] dark:shadow-[4px_4px_0_0_#3f3f46] p-6 md:p-7
-```
-
-White card, 2px ink border, **hard 4px offset shadow (no blur)**, `rounded-2xl`. List/tile rows use the 3px-shadow
-variant + `hover:-translate-y-0.5`. Each tool declares its own identity hex consts at module top (not in `design/tokens`):
-CatchUpLane `CYAN #0E9AA8 / #E6F4F5 / #0A5560`; CommandWordReflex `INDIGO #6366F1 / #EEF0FF / #3730A3` (+ an amber
-highlighter pair). Only `success`/`accent` come from `COLORS`.
+**Retired, do not copy:** `components/ToolHeader.tsx` (the cream tile header) and `components/SectionCard.tsx`
+(the old dashboard tile) belong to the look before 24 November 2026, and so does the `cardShell` literal the
+old Innovation-Zone tools shared (2px ink border, hard 4px offset shadow) and each tool's own identity hex
+(cyan, indigo). A tool's identity now comes from its own drawing, headline, pictures and graphs, inside the
+shared frame.
 
 ---
 
-## 3. The three aesthetic registers (with live exemplars)
+## 3. One look, and each screen's character
 
-The ExamStrategiser exemplars CLAUDE.md once named are **deleted**. The live ones:
+The three "aesthetic registers" this section used to name (Headspace saturated cards, Mercury stats cards,
+Brilliant.org 2px ink cards) and the chunky neobrutalist tool look are retired: Alex chose one look for every
+screen on 24 November 2026 ("the sign-in standard") and approved every screen in it by 26 November 2026. The
+rule that replaced them: **the system is the frame and each screen keeps its character**
+(`references/identity.md`, "The two halves"). Bars, the one leave control, margins, type, buttons, chosen
+state, colours and safe areas are shared; a screen's own Star Crew character or drawing, headline, pictures
+of real things and graphs stay. Never flatten a screen into plain rows to make it "consistent", and never
+invent a new card, button, menu, pop-up or header: use or extend the shared part.
 
-- **Headspace — bold-colour-environment.** Each card **owns a saturated identity colour as its background** (not a
-  tint/border), white text, translucent-white chips `rgba(255,255,255,0.18–0.25)`, soft circle "blob" overlays. Colours
-  from the `WORLDS` palette in `components/immersiveDeck/colorWorlds.ts`. **Exemplar:**
-  `components/journey/PeerIslandsList.tsx`. Use for celebratory / social / identity screens.
-- **Mercury — data-dense.** White cards, restrained `1px #EDEBE8` borders, confident large numerals (`text-4xl/5xl`),
-  no decoration, generous whitespace, muted neutral labels. **Exemplar:** `components/CAOPointsSimulator.tsx` (the Points
-  Summary card). Note: code-Mercury is neutral + orange-accented — the memory's "lavender" is **not** in code, and purple
-  is banned (§9 #7). Use for dashboards / stats.
-- **Brilliant.org — mistake-first / instrument-panel.** White cards, bold `2px solid #1a1a1a` borders, radius 16,
-  mistake-first pedagogy (lead with the wrong choice, visualise the mark consequence), Framer Motion where animation
-  **encodes meaning**, SVG diagrammatic interactives, inset cream allowed (`#FDF8F0`). **Exemplar:**
-  `components/ExamCrisisManagementModule.tsx`. Use for dense interactive learning tools + module simulators.
-
-Cross-register primitives: `components/immersiveDeck/HybridCard.tsx` `PrimaryButton`/`SecondaryButton`;
-`components/ui/PrimaryActionButton.tsx` (the IZ orange CTA). **Always import Motion from `components/Motion.tsx`**
-(`MotionDiv = motion.div as any`, the React-19/Framer workaround) — never from `'framer-motion'` directly.
-
-The IZ content tools are a de-facto **4th idiom**: the chunky `cardShell` neobrutalist look (§2), not any of the three
-module registers and not `ModuleLayout`.
+**Always import Motion from `components/Motion.tsx`** (`MotionDiv = motion.div as any`, the React-19/Framer
+workaround), never from `'framer-motion'` directly. Motion values come from the `--t-*` and `--ease-*`
+tokens (`references/motion.md`): short, no bounce, no looping decoration.
 
 ---
 
 ## 4. Question-display patterns — Command-Word Reflex + Catch-Up Lane
 
 **Shared skeleton.** Both are `React.FC<{ uid?: string; studentSubjects?: string[] }>`, self-routing via local `useState`
-state machines, returning early per state. Both share: the `cardShell` string, `AnimatePresence mode='wait'` over a
-single `MotionDiv` keyed per item+phase, the `fade` transition `{initial:{opacity:0,y:10}, animate:{opacity:1,y:0},
-exit:{opacity:0,y:-8}, transition:{duration:0.22}}`, a Higher/Ordinary toggle, and a cycle-grouped subject picker.
-Typography is set **inline** (not Tailwind font classes): serif `fontFamily:"'Source Serif 4', serif"`, body
-`"'DM Sans', sans-serif"`; uppercase micro-labels `text-[11px] font-bold tracking-[0.14em]` in `#9e9186`.
+state machines, returning early per state. Both share: `AnimatePresence mode='wait'` over a single `MotionDiv` keyed
+per item+phase, the `fade` transition `{initial:{opacity:0,y:10}, animate:{opacity:1,y:0}, exit:{opacity:0,y:-8},
+transition:{duration:0.22}}`, a Higher/Ordinary toggle, and a subject picker. Their look is the shared frame and
+parts (§2, §5): Command-Word Reflex was rebuilt on them in November 2026; Catch-Up Lane has left the app (its code and
+direct link stay) and still carries the retired `cardShell` and serif, which are not a pattern to copy.
 
 **Command-Word Reflex** — state `view 'home'|'play'` + `phase 'spot'|'reveal'`. The cue-detection algorithm (verbatim,
 `components/CommandWordReflex/index.tsx`): split the stem `q.stem.split(/(\s+)/)` (whitespace preserved);
@@ -196,49 +195,76 @@ an HL question must never appear at OL or vice versa.
 
 ---
 
-## 5. Design system — tokens, fonts, borders, the Tailwind constraint
+## 5. Design system — tokens, type, the shared parts, the Tailwind constraint
 
-Colour comes from **one source per layer**, kept in sync: inline-style / SVG / Framer → `import { COLORS } from
-'design/tokens.ts'`; Tailwind classes → named colours in `tailwind.config.ts`; CSS-var consumers
-(`bg-[var(--accent-hex)]`) → the `:root` block in `index.html`. Never hardcode a hex when a token exists.
+The specification is the design skill (`~/.claude/skills/nextstepuni-design/SKILL.md`, its "Never ship"
+table, and `references/tokens.md` and `components.md`); Alex's rulings in `references/decisions.md` outrank
+it and this file. Colour, space, radius and motion come from **one home**: the `:root` and `.dark` blocks at
+the top of `index.css`, mirrored for TypeScript in `design/tokens.ts` and for Tailwind in
+`tailwind.config.ts`. Never type a hex, rgb, size or duration where a token exists:
+`test/colourLiterals.guard.test.ts` fails on a new literal.
 
-**Core tokens (`COLORS`, verbatim):** `accent #F26B1F`, `accentDark #B54D14`, `accentTint #FDEEDF`,
-`accentDarkText #8C3A0E`, `success #3A8D5F`, `successTint #E8F2EC`, `successDarkText #1F5F3E`, `cream #FDF8F0`,
-`creamSubtle #F9F9F7`, `border #1A1A1A` (the ink/border colour — the token key is `COLORS.border`, there is no `COLORS.ink`). Untoken'd but standard: page bg `#f0f0f0`, card `#ffffff`, muted border `#d0cdc8`,
-muted text `#7a7068`, label text `#9e9186`.
+**Colour.** The page is white (`--surface-canvas`; dark `#181818`), never grey or cream. Four surfaces:
+canvas, `--surface-paper` (a box you press, the one raised sheet), `--surface-soft` (a track, a pressed
+moment, a disabled button, the selection-bar tray; never the fill of a control), `--surface-raised` (menus,
+sheets, messages). Under the pointer a row or control takes `--hover-tint` (a tint over what it sits on: `#f5f5f5`
+on white, a little lighter in dark, never darker than the page; owner, 28 Nov 2026), not `--surface-soft`,
+which is darker than the page in dark. Ink `--ink-primary` / `--ink-secondary` / `--ink-muted`; lines `--hairline`,
+`--outline-soft` (a control's line), `--outline-strong` (the ink edge of what is chosen). The main button is
+charcoal, `--action`. **Orange `--nsu-orange` (`#eb692a`) is for the artwork only** (the Star Crew, a tool's
+drawing, the wordmark's full stop, one live word, the student's own value in a graph); onboarding's own
+pages keep `#f26b1f`. **Green `--success-hex` marks done and correct** (a tick, a mark); feedback sentences
+are ink. There is no orange button, fill, border, tint, chip or tab marker, and no coloured stripe down the
+side of anything (callouts included).
 
-**The hardest rule — accent ≠ success.** `accent #F26B1F` = brand / the action to take / selected / active / in-progress
-fill / focus ring. `success #3A8D5F` = correct / complete / you-got-it / healthy zone. **Never use orange to mean
-good/complete** — that's success's job.
+**A tool's drawing in dark mode.** The Launchpad's thirteen line drawings (`LINE_DRAWINGS` in
+`components/launchpad/ToolMasthead.tsx`: a black line and one orange shape, nothing else) show a white line in
+dark mode with their orange exactly as drawn (Alex, 7 Dec 2026: "White line is the best"). `ToolArtwork` gives
+them the `tool-line-art` class, and `index.css` points that class at the `nsu-tool-line-art` filter in
+`IllustrationTheme.tsx`. A new tool drawing joins `LINE_DRAWINGS` only if it is drawn the same way (black and
+the drawings' orange only, no white fill); any other picture keeps the fine pale edge (`nsu-filled-illustration`).
+Light mode, and the explicitly light entry screens in dark mode, show every drawing as drawn.
 
-**Typography.** Serif = **Source Serif 4** (`font-serif`) for titles, headings, concept terms, stat numbers. Sans =
-**DM Sans** (`font-sans`) for body and labels. Section labels 10–11px / 700 / UPPERCASE / letter-spacing 0.12em /
-`#9e9186`; stat numbers 32–48px / 700 in accent.
+**Type.** One typeface, ABC Diatype, sentence case, through the named styles in `index.css`: `t-title`,
+`t-heading`, `t-row`, `t-body`, `t-sub`, `t-meta`, `t-label` (11px capitals, the only text that small), and
+the mono `t-readout` / `ui-readout` (Departure Mono) for counters, dates and the small times under
+the study Rule. The study clocks (the room's countdown, the small timer, set-up's "25:00") are `t-clock`, the
+typeface's tabular figures with the colon in its own span (`ClockFigures`; Alex, 3 Dec 2026). A reference in a
+module (`Cite`) is its number in the module's list, `t-cite` (12px, tabular, the second ink), raised half a line
+after the claim; two together read "1,2" (Alex, 3 Dec 2026: "References – A"; its look is one block beside the
+key term in `components/learning/module-reader.css`). Headlines are
+regular weight (onboarding's bold capital titles and the island welcome's headline are the two exceptions
+on record). No Source Serif, no DM Sans in new work, no italic for emphasis.
 
-**Card system.** Primary card = white, `2px solid #1a1a1a`, radius 14–16, padding 18–24 (the bold ink border is the
-signature). Active/selected = `accentTint #FDEEDF` + `2px solid #F26B1F`. Muted/locked = white + `1.5px solid #d0cdc8`.
-Numbered badges/steppers encode state by token (active=accent, completed=success, locked=`#d0cdc8`), **never rainbow**.
+**Depth and boxes.** Four levels: on the page (read it: no box, held together by space and a hairline), a
+box you press (1px `--outline-soft`, no shadow), the one raised sheet per screen (`--lift`), floating
+(`--float`). No box round content that cannot be pressed, no box inside a box, no hard offset shadow. Chosen
+is a 1px ink edge plus a 1px inset and a tick that draws (round for "pick one", rounded square for "pick
+several").
 
-**No coloured left borders — on CARDS.** Use dots, tints, fills, or coloured text instead. The **one sanctioned**
-left border is the **Callout** primitive: `accentTint` bg + `border-left:3px solid #F26B1F`, radius `0 10px 10px 0`,
-italic 14px `#8C3A0E` (success variant `#3A8D5F`/`#1F5F3E`). So: cards no, callouts yes (see §9 #5).
+**Shared parts** (`components/ui/`, styled in `parts.css`, framed by `frame.css` / `Frame.tsx`): Button
+(main / second; three heights), TextButton, IconButton, Choice and CheckRow, the selection bar
+(`HorizontalTabs`, two to four short words), Menu (a choice applies at once), Sheet and Confirm, OverScreen,
+Message / StandingMessage, TopBar / TabBar / PinnedFooter, PageHeader, Row and List, Field and SearchField,
+EmptyState / LoadingShape / ErrorState. A hand-made one in screen code is a defect
+(`test/sharedParts.guard.test.ts`); positioning against the raw screen edge instead of the frame is caught
+by `test/frameEdges.guard.test.ts`. Both baselines only go down (`*_UPDATE=1`). Targets are at least 44 x 44.
 
 **Tailwind is a PostCSS build** (`postcss.config.js` + `tailwind.config.ts`; **no CDN** in `index.html`). JIT
 class-literal constraint: never build `bg-${color}-500` in component code. `moduleThemes.ts` *can* construct theme class
 strings dynamically **only** because `tailwind.config.ts` exhaustively **safelists** every shade it emits. For any value
 not in the safelist, use inline `style={{}}` — that's why all dynamic hex/widths live in inline style.
 
-**Banned in module/tool surfaces:** saturated extra accents (amber/yellow/lime/non-token orange as primary), bright green
-other than `success`, purple/violet as accent, red as primary (only as a "harmful thought" marker), dark/near-black
-module backgrounds, rainbow card sequences, coloured card backgrounds (white only), gradients on cards/backgrounds. The
-**only** sanctioned off-token pair is the productive-vs-intrusive simulation pair `#5B8FD4` / `#E85D75` (sims only). IZ
-tools each declare their own identity hex (cyan/indigo) as a deliberate self-contained exception. Listening Studio's
-charcoal sitting ground is the one approved dark surface (§10a).
+**Still banned in module and tool surfaces:** saturated extra colours, purple or violet as an accent, red
+except for a destructive action or a wrong answer, gradients, glows, emoji, sparkle or rocket icons, an icon
+in a tinted tile. The **only** sanctioned off-token pair is the productive-vs-intrusive simulation pair
+`#5B8FD4` / `#E85D75` (sims only). The study room's dark olive and Listening Studio's charcoal sitting ground
+are the approved dark surfaces (§10a).
 
 `ConceptCardGrid` (`components/ModuleShared.tsx`) replaces all inline numbered lists: 3+ named concepts with descriptions
 → `ConceptCardGrid`, never `1) Term, 2) Term` prose.
 
----
+Its look comes from the system above; change it in `ModuleShared.tsx`, never per module.
 
 ## 6. Firestore patterns
 
@@ -261,8 +287,21 @@ uses exactly this to rebuild the map and skip namespaced fields.
 atomic dot-path delta. Write only your own key: `setDoc(doc(db,'progress',uid), { catchUpLane: next }, { merge:true })`.
 Writes are **optimistic + fire-and-forget**: update React state first, then unawaited `setDoc` with
 `.catch(reportSaveError('hook.save', e))`. For counters/lists use server-side `increment()` / `arrayUnion()`, not
-computed numbers. Points are awarded via `pointsData:{ totalEarned: increment(n) }`, spent via dot-path
-`'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`. Points + streak are **derived read-only**
+computed numbers. **New Journey Points awards go through the ledger (4 Dec 2026):** call the context's
+`sendJourneyEvent(kind, ref, data)`; it writes `progress/{uid}/journeyEvents/{id}` saying what happened (never a
+points figure), the `onJourneyEvent` function applies `functions/src/journeyRules.ts` (think times, pay-once, daily
+ceilings, the one streak) and adds the points, and the same pure rules predict the outcome for the screen. A new
+earning kind is a case in `applyJourneyEvent`, a name in the rules' kind list and in `firestore.rules`, and a test in
+`test/journeyRules.test.ts`. The context re-renders for the points state only when what the screens show changes
+(`journeyShownKey` in ProgressContext: the totals, today's counts, the streak view), so the server's echo of a
+prediction costs nothing (build 18, 6 Dec 2026); a screen that starts reading another field of `journey` adds it
+there. The provider's value is memoised; keep any new field in its dependency list. A refusal for rushing (an answer
+shown before its think time, too many too quickly, a clock or recording cut short) is built with `rushed()`, not
+`zero()`: it counts toward the week's `wk.rf`, which with `wk.jp` (and last week's `pw`) feeds the admin's "Points to
+check" page (`components/AdminPointsCheck.tsx`, 6 Dec 2026). Older awards (modules, quests, weekly challenge, achievements) still use
+`pointsData:{ totalEarned: increment(n) }`, spent via dot-path
+`'pointsData.totalSpent': increment(price)`, claim-once via `runTransaction`; they move to the ledger when old app
+builds have gone, and then the client loses the power to raise `totalEarned`. Points + streak are **derived read-only**
 from `ProgressContext` (`usePoints`/`useStreak` are thin wrappers) — never store or recompute them in a feature.
 
 **The staleness rule (a real bug class).** A tool hook that **reads-and-writes** its own field must read fresh per mount
@@ -278,8 +317,9 @@ Never persist points/streak/achievement/unlock state to localStorage.
 **Security-rule gotchas (`firestore.rules`).** `request.resource.data` exists **only on writes** — referencing it in an
 `allow read` silently denies all reads (split read/write rules). Guard missing map fields with `('field' in
 resource.data)` or `.get(field,null)` before comparing (indexed access to a missing field throws in CEL). Each
-subcollection must be declared explicitly. Server-enforced invariants a feature must respect: `pointsData.totalEarned`
-only increases and by ≤ +1000/write, `totalSpent` is monotone (no refunds), `unlockedAchievements` is append-only. Any
+subcollection must be declared explicitly, and added to the erasure and export in `functions/src/dataRights.ts`.
+Server-enforced invariants a feature must respect: `pointsData.totalEarned`
+only increases and by ≤ +500/write, `totalSpent` is monotone (no refunds), `unlockedAchievements` is append-only. Any
 new validated field/collection needs matching rules.
 
 ---
@@ -309,11 +349,9 @@ new validated field/collection needs matching rules.
 | Type a card-deck tool's **data + state** | `types/catchUpLane.ts` + the flat array + tail accessors in `catchUpLaneData.ts` |
 | Add **points / achievement / quest** logic | `hooks/useGamification.ts` (+ `hooks/useQuests.ts` for claim-once); respect `firestore.rules` invariants |
 | Reuse a module **UI primitive** | `components/ModuleShared.tsx` (`Highlight`, `ReadingSection`, `MicroCommitment`, `ConceptCardGrid`, `ActivityRing`) — never roll your own |
-| Pick the right **header** | `components/SectionCard.tsx` (dashboard tile) vs `components/ToolHeader.tsx` (IZ tile-list header) — don't add ToolHeader inside a tool body |
-| Style a **Headspace** screen | `components/journey/PeerIslandsList.tsx` + `components/immersiveDeck/colorWorlds.ts` |
-| Style a **Mercury** stats screen | `components/CAOPointsSimulator.tsx` |
-| Style a **Brilliant.org** interactive | `components/ExamCrisisManagementModule.tsx` |
-| Use the shared **CTA / Motion** primitives | `components/ui/PrimaryActionButton.tsx`; import motion via `components/Motion.tsx`, never `'framer-motion'` |
+| Pick the right **header** | `components/ui/PageHeader.tsx` for a page, `TopBar` (`components/ui/Bars.tsx`, `tool`) for a Launchpad tool, `OverScreen` for a viewer or task. Never `ToolHeader` or `SectionCard` (retired, §2) |
+| Build or restyle **any screen** | The design skill first (`~/.claude/skills/nextstepuni-design/SKILL.md`, its "Never ship" table); start from today's screen and keep its character; frame it with `components/ui/` and the `index.css` tokens (§3, §5) |
+| Use the shared **button / Motion** primitives | `components/ui/Button.tsx` (`Button` kind main or second, `TextButton`, `IconButton`); import motion via `components/Motion.tsx`, never `'framer-motion'` |
 | Add an **on-paper study tool** to the Paper Trail viewer | `components/PaperTrail/textOverlay.ts` (live pdf.js text-layer scan → fractional-position tokens) + the `Tools` popover + gated tool rows in `components/PaperTrail/Viewer.tsx`; subject→dataset mapping in `components/PaperTrail/subjectMeta.ts`. Overlays position by fraction of page W/H (same convention as the answer-map anchors) so they ride zoom + virtualisation. The one-shot scan is guarded by a **ref**, not `scanState` — putting the loading state in the effect deps self-cancels the in-flight scan. Escape unwinds the open panel/menu before closing the viewer. Tools needing booklet/Storage data ship **gated OFF** (e.g. `FORMULAE_BOOKLET_LIVE`) so no dead button reaches students |
 | Add **per-question topic tags** (frequency chips / cross-year jump) | Runtime: `components/PaperTrail/topics.ts` (paperKey normalise, `frequencyFor`, `siblingsFor`) reading committed `data/paperTrail/topicTags.ts`; wired in `Viewer.tsx` (Topics tool → chip per anchor + cross-year sheet) and `index.tsx` (`topics` prop + `onCrossYear`). Tags join to the answer-map anchors by question `n`, so the tool only lights when a paper has BOTH an answer map and a tag record. Generate a wave with the verify-don't-guess pipeline in `scripts/paper-trail/topic-tags/` (extract stems → classifier agents → adversarial verifier agents → `tags/<subject>.json` → `build-tags.mjs`); see `TOPICS.md`. Frequency is always phrased "N of M **tagged** years" so partial coverage stays honest |
 | Show a **question as a real paper crop** (Topic Vault feed) | Runtime: `components/PaperTrail/VaultQuestionCard.tsx` derives a paper-side region via `paperRegion.ts` (`paperRegionFor`) from a lazily-fetched answer-map sidecar (`vaultResolve.ts` orders Storage sidecar → hosted `public/paper-anchors/` fallback; `isAnswerMap` shape-guards the SPA-rewrite 200). **Honesty rule: never show a crop you can't stand over** — missing sidecar / non-monotonic anchors / >`MAX_PAGES` span → `paperRegionFor` returns null and the card degrades to "open in the full paper". Generate anchors credential-free with `scripts/paper-trail/paper_anchors.py` (paper-side only, `mode:'pagejump'`, `conf<0.6`, written to `public/paper-anchors/` and served by Hosting itself). **Section-restart papers** (numbering restarts per reading text / Part) use the `armed_sectioned` detector + a `SUBJECT_ARMED_PATTERNS` entry (arm on the question-block header, disarm/`open` on the next section header, **case-sensitive** so title-case contents entries don't fire) + per-question crop-**ends** (`endP`/`endY`) that clamp each island's last question at the next boundary. Shipped: german HL, irish P2, geography Part One. **Every new anchor file is render-QA'd** (view the actual crop) before shipping — a wrong crop shown to a student is the worst failure; a missing one is acceptable. Type-split subjects (irish, geography) stay unpinned/`question` and get their armed sidecars from a second explicit `--grammar armed_sectioned` pass writing disjoint fileids. `test/vaultAnchors.test.ts` sweeps every committed sidecar; `test/paperRegion.test.ts` pins the derivation. See `scripts/paper-trail/PAPER-ANCHORS.md` |
@@ -325,8 +363,9 @@ new validated field/collection needs matching rules.
 | Add a **home-level study-loop surface** (revise / review / mock / progress) | These live on the Paper Trail **home** as sibling `View` variants in `index.tsx` (`revise`, `review`, `mock`, `progress`), each a self-contained component reached by a home CTA and handing questions back through `openCrossYear` (the same cross-year jump the viewer uses). `ReviseByTopic.tsx` (browse tags by topic → drill), `ReviewSession.tsx` (SM-2 spaced recall over saved questions), `MockExamBuilder.tsx` (assemble + run a custom set), `ProgressDashboard.tsx` (one-screen aggregate). **Stores are all localStorage, per-uid, `now` injected** (never `Date.now()` inside the pure core): `reviewStore.ts` (deck + unit-tested `schedule` SM-2), `streakStore.ts` (day-log + pure `computeStreak`), `examDateStore.ts` (`daysUntil`), `mockSetStore.ts` (pure seeded `buildSet`), and the read-only aggregator `progressStats.ts` (`computeProgress`). Cross-surface derivations (weakest topic, gap breakdown) all flow from `allMarks(uid)` + `topicsForPaper`. Every pure store core carries a `test/*.test.ts`; the big views carry a `*.smoke.test.tsx`. **No fabricated content** — a "flashcard"/"mock question" is only ever a pointer to a real SEC question, its marking scheme the check. Only ever the token palette (accent/success/ink; never red/amber/blue-as-accent) |
 | **Export** a printable pack (topic revision pack / mock set) | `components/PaperTrail/revisionPack.ts` — pure `buildPackHtml` (self-contained, inline-CSS, print-friendly, escapes untrusted labels) + `packFilename` slug + a thin `downloadPack` Blob wrapper. Lists **question references only** (year/level/paper/Q-number) with the SEC attribution footer — never answer text. Pass `dateIso` in; don't read the clock inside the builder |
 | Add a **step after a study session** (the end-of-session quiz is the first) | Hook it in `components/study/StudySessionView.tsx` AND `StudySessionView.mobile.tsx` (near-identical copies) **after** `saveSession` + `resetSession`, gated on `savedSummary` — never before the save, which is the fragile unsaved `complete` phase behind the lost-study-time outbox. Capture what the step needs (e.g. `session.topicSelection`) in `rememberSaved`, because `resetSession` clears it. `lazy()` the step so the study room chunk stays lean. Preference = an optional `UserSettings` boolean (`studyQuiz`), read via `useSettingsContext()?.settings` (null in tests), toggled in `StudySessionSetup` and `YourSetupView`. Questions come from Mark Bank through `components/study/quiz/studyQuizPlan.ts` (`cardsForCurriculumNode` + `resolveSessionQueue`, dynamic `loadCards` only — the boot-precache guard fails the build on a static card import); its scoring is pinned to `SessionScreen`'s in `test/studyQuizPlan.test.ts`. A real session needs five minutes before it can save, so look at the page with `/study-quiz-dev.html?subject=…&level=…&theme=dark` |
+| Count or list **study sessions** (a total, a quest, a challenge, a badge) | A session can be **logged afterwards** (`source: 'logged'`, from `components/study/LogSessionSheet.tsx`; Alex, 4 Dec 2026): it counts in every total (time, sessions, active days) but **not** towards quests or weekly challenges — filter with `isLoggedSession` from `utils/loggedSession.ts`. Its points (5 JP per 10 min, first 60 min, ≤60 JP a day) are `LOGGED_SESSION` in `studySessionData.ts`, given only through `services/awardLoggedSession.ts`; `firestore.rules` (`validLoggedSession`) refuses one outside the limits. A session with no `source` is timed. |
 | Add a **local notification** (study timer is the first) | `services/notifications.ts`: add an id to `NOTICE_IDS` and a key to `NotificationPreferences` (`types.ts`, saved in `settings/{uid}`); keep the when-to-schedule rules pure and tested like `services/studyTimerAlerts.ts`; run them from a hook like `hooks/useStudyTimerAlerts.ts`. Never prompt on launch: `scheduleLocalNotice` never asks, the student's tap does (`hooks/useStudyNotifications.ts`). See §11 |
-| Get a **colour / font** token | `design/tokens.ts` (`COLORS`); `tailwind.config.ts` (class names); `index.html` `:root` (CSS vars) |
+| Get a **colour / type / space** token | the `:root` and `.dark` blocks at the top of `index.css` (mirrored in `design/tokens.ts` and `tailwind.config.ts`); the named type styles `t-*` in `index.css` |
 | Add/change a **security rule** | `firestore.rules` |
 | Let **classmates see** part of a student's data (year islands) | Never open a peer read on `users`/`progress`. Copy an allowlisted subset into its own server-written collection: pure planner `functions/src/islandProjection.ts` (`planYearIsland`: field allowlist, caps, exclusions, owner opt-out) + `islandProjectionSync.ts` (fresh transactional, field-masked read of both sources, so an opt-out can never be overtaken by an older trigger) called from the `onProgressWritten`/`onUserWritten` triggers, which first skip writes that cannot change the projection. The rule compares the projection's OWN `school` + `yearGroup` with the requester's `users` doc, so the client query (`hooks/useYearIslands.ts`) must filter on both; add the collection to the erasure cascade and the export. Backfill with a script that runs the compiled sync (`scripts/backfill-year-islands.mjs`), never a second copy of the rules. Dev harness: `/year-islands-dev.html` (sample classmates; `?theme=dark`, `?classmates=none\|slow\|error`) |
 
@@ -350,14 +389,12 @@ resolve deliberately, don't assume.
 4. **Tailwind / GenAI.** `CLAUDE.md`'s old "Tailwind CDN" / "Gemini API integrated" claims are stale — the repo uses a
    PostCSS build (no CDN in `index.html`), and `firebase.ts`'s apiKey is the public Firebase web config, not a GenAI key.
    Memory is correct here; `CLAUDE.md` is not.
-5. **No-coloured-left-borders.** Memory bans coloured left borders project-wide, but `CLAUDE.md`'s Callout spec **requires**
-   `border-left:3px solid #F26B1F`, and ~39 live `border-l` usages exist. Code follows the Callout spec; the ban is
-   effectively **card-scoped** (this doc states it that way in §5).
-6. **Warm cream.** Memory bans `#FAF7F4`/`#FDF8F0` in module surfaces, yet `cream #FDF8F0` is a named token, `CLAUDE.md`
-   sanctions it for inset content, and ~23 files still use it (ToolHeader's own ground is `#FAFBF6`). Intent (prefer cool
-   neutrals like `#F0FAF8`) is not enforced in code.
-7. **Mercury "lavender".** The Mercury memory calls for lavender accents, but live Mercury surfaces are neutral +
-   orange-accented, and purple/violet is on the banned list. Copying the memory literally would introduce a banned colour.
+5. **No-coloured-left-borders.** *Resolved 27 Nov 2026 by the design system:* no coloured stripe down the side of
+   anything, callouts included (the old Callout spec in `CLAUDE.md` is gone). Remaining `border-l` stripes are leftovers
+   to remove when their screen is touched.
+6. **Warm cream.** *Resolved by the design system:* the page is white and there is no cream surface; the `cream`
+   token and `#FDF8F0` / `#FAFBF6` literals are leftovers to remove when their screen is touched.
+7. **Mercury "lavender".** *Obsolete:* the Mercury register is retired (§3); there is no lavender and no purple.
 8. **Auth/nav/progress location.** `CLAUDE.md` says App.tsx manages auth (`onAuthStateChanged`) and navigation via local
    state. **Reality:** all three are in `contexts/AuthContext.tsx`, `NavigationContext.tsx`, `ProgressContext.tsx`;
    App.tsx is a data-assembly shell.
@@ -456,6 +493,68 @@ Science, French) counts a row the app shows nothing on; `runAtlasModelChecks().c
 move.
 
 ---
+
+## 10c. Mark Bank pictures — what a question points at is on the card
+
+Alex, 4 December 2026: "what a question needs in order to be answered is visible on the card, with the question,
+before the student answers." A card whose words send the student to a printed picture, map, graph, diagram or table
+("the photographs above", "Examine the table", "Figure 3") shows that part of the SEC paper under its own words. It
+is never behind a button, never redrawn or retyped, and never includes a neighbouring question.
+
+- **How it gets there.** Authored cards are not edited. `scripts/markbank/pictures/build.py` reads each card's
+  attached printed page, measures the card's own question on it and writes one generated file per subject,
+  `components/MarkBank/cards/pictures/<subject>.json` (registered in `cards/pictures/index.ts`). `loadCards`
+  (`deck.ts`) lays the cuts over the authored cards with `withPictureCuts` (`pictureCuts.ts`); a cut source carries
+  `displayInline` and `onCardCut` and the session screen draws it under the question's words. Never edit a cut file by
+  hand; a marking-scheme source is never cut.
+- **After authoring or changing a card that points at something printed** (or changing a card's `questionRef`, paper
+  or attached pages), run, where the paper corpus is:
+  `python3 scripts/markbank/pictures/build.py --subject <subject>` then `python3 scripts/markbank/pictures/verify.py`,
+  and commit what they write. `test/markBankPicturesOnCard.test.ts` fails until you do: it names the card, or says
+  the subject's cuts were measured from cards that have since changed.
+- **The two checks.** The test reads the decks the app loads (`pointsAt.mjs` is the wording check). `verify.py` reads
+  the printed pages: every attached page is in the paper store, every cut is on a page that exists, no cut holds
+  the opening line of a question or part that is not the card's own, no cut draws "This question continues on the
+  next page.", and no unlabelled lead-in sits on the wrong card. Its result is pinned by a receipt
+  (`verify-receipt.json`) that names the cut files it read.
+- **An unlabelled lead-in goes with the part it opens** (5 December 2026). "Another student carried out this
+  experiment…" printed between part (v) and part (vi) has no label, so read by the labels alone it is the tail of
+  part (v). `question_blocks.lead_in_above` finds such a paragraph (with the figure under it, and through a table
+  printed between two of its paragraphs): it starts the cut of the part it opens, and ends the part before. A later
+  part at the same level gets it too when the card's own words carry it. A paragraph ending in "?" is a question,
+  not a lead-in. "This question continues on the next page." is page furniture (`blocks.is_footer`), and a band
+  holding nothing but a marks total ("75 marks", `blocks.MARKS_TOTAL`) is not drawn on its own.
+- **A cut read off the paper by hand may leave a small part of its box blank** (`page-choices.json`: a sixth item,
+  `[[x0, y0, x1, y1], …]`). Use it only where print that belongs to another part sits inside the box of a picture the
+  card needs ("3?", the end of part (a)'s line, under a diagram's Price label). The card draws blank paper there
+  (`PreviewCuts` and `CropView`); nothing is redrawn. The build uses the same for a turn-over line it cannot end a
+  cut above (a whole-page cut whose page has a frame drawn round it).
+- **When the rules cannot reach a card's picture**, read it off the paper and say so in
+  `scripts/markbank/pictures/page-choices.json` (page, regions, why). A card that reads as pointing at a picture but
+  is owed none goes in `residue.json` with its reason; a cut the paper check flags that is right as it is goes in
+  `verify-reviewed.json` with its reason. Both lists fail the test when an entry goes stale.
+- **Every printed page on a card is drawn from a light picture of that page** (WebP, 1300 px wide, about 60 KB)
+  under `public/exam-figures/markbank-sheets/`, written by the same build. A card never downloads the whole paper
+  (median 2 MB, up to 15 MB) to show its picture: on a slow connection that took 18 s for the starting Geography card
+  and 50 s for a 10 MB paper. The paper itself opens only from Enlarge printed pages (Alex, 4 December 2026, "All
+  pages"). Like the rest of `exam-figures` these are served from hosting, pruned from the native apps
+  (`scripts/prune-native-assets.mjs`) and not precached. In a sparse worktree that leaves `public/exam-figures` out,
+  write the existing light pictures back first (`git show HEAD:<path> > <path>`) so the build reuses them, and stage
+  new ones with `git add --sparse`.
+- **Look at the cuts; the checks are not enough.** On 4 December 2026, 55 cuts that passed both checks were wrong: a
+  neighbour's heading or first line printed straight under a figure, the next section's heading ("B (30 marks)"), an
+  unnumbered lead-in at the top of a page that belongs to the parts after it, a figure printed beside the opening
+  lines and sliced by a full-width cut. After a rebuild, draw a sample with `scripts/markbank/pictures/render.py` and
+  look at it.
+- **Where the printed extract holds the card's words, it stands in place of them** (Alex, 4 December 2026, evening:
+  "There is no need to show the text AND the Pic - just the pic is perfect"). The build checks word by word
+  (`build.py` `printed_words`: every word of four letters or more in the lead-in and question printed inside the cut,
+  bar retelling words) and lists those cards in the file's `printedWords`; the loader marks their cut sources
+  `printedWords`; the session screen leaves the typed words out (they stay for a screen reader). A card whose words
+  carry more than the cut prints, a listening card and a multiple-choice card keep their words. The receipt holds
+  these cards' words, so editing them fails the test until the subject is rebuilt.
+- **A test that compares a deck's cards with its authored list** loads them with `loadAuthoredCards`; `loadCards` is
+  what the student sees, pictures included.
 
 ## 11. Device alerts — notifications and the iOS Live Activity
 

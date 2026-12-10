@@ -5,6 +5,8 @@ const config: CapacitorConfig = {
   appName: 'NextStepUni',
   webDir: 'dist',
   ios: {
+    // Only the first instant: NextStepBridgeViewController then paints the layers behind the page the
+    // launch screen's colour (dark when the phone is), and services/nativeBackground.ts the page's own.
     backgroundColor: '#FFFFFF',
     // The web app owns safe-area padding; native insets would apply it twice.
     contentInset: 'never',

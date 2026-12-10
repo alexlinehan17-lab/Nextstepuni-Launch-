@@ -77,7 +77,7 @@ import ara_crops                                               # noqa: E402
 SUBJECT = 'arabic'
 CROPS = (json.load(open(ara_crops.MANIFEST, encoding='utf-8'))
          if os.path.exists(ara_crops.MANIFEST) else {})
-YEARS = (2021, 2022, 2023, 2024, 2025, 2026)
+YEARS = (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
 # The ten sittings carded on 10 September 2026: their 250 cards are live and
 # are rebuilt here byte for byte (Q1-4, Q10-14), their grid asks excluded
 # until this lane cards them.
@@ -93,6 +93,18 @@ LANE_SITTINGS = (
     (2025, 'ol'),
     (2024, 'hl'),
     (2024, 'ol'),
+    (2023, 'hl'),
+    (2023, 'ol'),
+    (2022, 'hl'),
+    (2022, 'ol'),
+    (2021, 'hl'),
+    (2020, 'hl'),
+    (2019, 'hl'),
+    (2019, 'ol'),
+    (2018, 'hl'),
+    (2018, 'ol'),
+    (2017, 'hl'),
+    (2017, 'ol'),
 ) + tuple(
     # A review build may name more ("2026-hl,2026-ol"); never committed so.
     (int(y), l) for y, l in (x.split('-') for x in
@@ -114,12 +126,42 @@ CARDED = {1: COMPREHENSION, 2: COMPREHENSION, 3: COMPREHENSION,
           4: COMPREHENSION, 10: GRAMMAR, 11: GRAMMAR, 12: GRAMMAR,
           13: SENTENCE, 14: GRAMMAR}
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
+# Live Q14 cards read off the parsing table instead (ara_grid.parsing_rows), approved under the
+# standing ruling of 20 Nov 2026 on wrong live answer text: ara-2023-hl-q14's live reader paired the
+# second "4 marks" with the second LINE of ذهبوا's parsing (arabic/livecard-2023hl-q14-proposed.md in
+# the lanes folder; id, conceptId and marks unchanged, rows 8/4/4/4).
+PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
+# A scheme whose literature labels do not follow its own paper's numbering. The 2020 Higher paper
+# prints Q7(أ)/(ب), Q8(أ)/(ب), Q9(أ)/(ب); its scheme labels the six grids as the 2019 paper
+# numbered them, "Seven", "eight", "Nine أ" to "Nine د", in the paper's order. Pairing by number
+# would put one question's answer on another's card, so each grid is paired with its question by
+# reading both (8 Dec 2026): "Seven" lists the verses' commands and prohibitions (Q7(أ)); "eight"
+# how they build a just society (Q7(ب)); "Nine أ" the poem's meaning (Q8(أ), lines 5-9); "Nine ب"
+# its three sections (Q8(ب)); "Nine ج" the hero's character (Q9(أ)); "Nine د" al-Zein and the
+# village women (Q9(ب)). Keyed (paper question, letter) -> the scheme block's (question, letter).
+LITERATURE_PAIRED_BY_READING = {
+    (2020, 'hl'): {(7, 'a'): (7, None), (7, 'b'): (8, None), (8, 'a'): (9, 'a'),
+                   (8, 'b'): (9, 'b'), (9, 'a'): (9, 'c'), (9, 'b'): (9, 'd')},
+}
+# Asks whose question text the text layer cannot give as printed, held until a reviewed fix.
+# Empty since 8 Dec 2026: the Ordinary Q10 asks it held (three endings of one word, which the
+# text layer drops) show their printed line instead (ara_crops.CHOICE_LINES).
+HELD_FOR_REVIEW = {}
 # Where a grid ask is filed, by the part and section of the paper it is set in
 # (the current paper, 2021-2026): Q5 and Q6 are the directed written answers
 # on the reading passage; Q7, Q8 and Q9 are the Qur'an, poetry and modern
 # literature sections; Q15 is the composition.
 GRID_TOPIC = {5: 'arabic-3-6', 6: 'arabic-3-6', 7: 'arabic-6-0',
               8: 'arabic-6-1', 9: 'arabic-6-2', 15: 'arabic-4-0'}
+
+
+def grid_topic(year, q, letter):
+    """The older paper (to 2019) sets its literature otherwise: Q7 and Q8 are both on the
+    Qur'an extract, Q9(أ)/(ب) on the classical verse and Q9(ج)/(د) on the modern prose (the
+    paper's section heads, and the Topic Atlas's rows 7-12 for those papers)."""
+    if year <= 2019 and q in (7, 8, 9):
+        return 'arabic-6-0' if q in (7, 8) else 'arabic-6-1' if letter in ('a', 'b') else 'arabic-6-2'
+    return GRID_TOPIC[q]
 # Held on 29 Nov 2026 while the marking-grid panel set Arabic list lines left
 # to right; the coordinator approved the panel's dir="auto" (pull request from
 # claude/rubric-list-dir-auto-20261129, merged before these cards ship), so no
@@ -155,10 +197,26 @@ _SOURCE_BOUNDARIES = json.load(open(os.path.join(_SERVING_REVIEW, 'arabic-source
 def apply_reviewed_source_repairs(card):
     repair = _GRID_TEXT_REPAIRS.get(card['id'])
     if repair:
-        lines = card['rubric']['taskRequirements']
-        if lines.count(repair['before']) != 1:
-            raise ValueError(f"{card['id']}: reviewed scheme line changed")
-        card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+        # Where the repair sits: a scheme list line (the default, the serving review's entries),
+        # the question text (a word in the paper's question), or an answer row's verbatim text
+        # (8 Dec 2026). Each entry names the rendered page it was read from and the PDF's hash.
+        field = repair.get('field', 'taskRequirements')
+        if field == 'taskRequirements':
+            lines = card['rubric']['taskRequirements']
+            if lines.count(repair['before']) != 1:
+                raise ValueError(f"{card['id']}: reviewed scheme line changed")
+            card['rubric']['taskRequirements'] = [repair['after'] if line == repair['before'] else line for line in lines]
+        elif field == 'questionText':
+            if card['questionText'].count(repair['before']) != 1:
+                raise ValueError(f"{card['id']}: reviewed question text changed")
+            card['questionText'] = card['questionText'].replace(repair['before'], repair['after'])
+        elif field == 'rows':
+            hits = [row for row in card['rows'] if row.get('verbatim') == repair['before']]
+            if len(hits) != 1:
+                raise ValueError(f"{card['id']}: reviewed answer row changed")
+            hits[0]['verbatim'] = repair['after']
+        else:
+            raise ValueError(f"{card['id']}: unknown repair field {field}")
     boundary = _SOURCE_BOUNDARIES.get(card['id'])
     if boundary:
         if not card.get('sourceMaterial'):
@@ -231,6 +289,24 @@ class Author:
                     continue
                 self.sitting(P, S, year, level)
         self.cards = [apply_reviewed_source_repairs(card) for card in self.cards]
+        # No card ships a damaged word: a glyph neither its font nor the corpus map names stays
+        # U+FFFD (ara_text._glyphs), and only a reviewed repair above (a rendered page inspected,
+        # the PDF's hash recorded) may name it. Until then the ask stays open (8 Dec 2026: 2020 HL
+        # Q13(e), whose scheme page itself prints an empty box where the answer's last letter should
+        # be; the Qur'an verses of 2022 OL Q7(a) and 2023 OL Q7(a) are shown as print). Every card,
+        # not only the grid's: a live card that came back damaged fails the preservation test.
+        held = [c for c in self.cards if '\ufffd' in json.dumps(c, ensure_ascii=False)]
+        for c in [c for c in self.cards if c['id'] in HELD_FOR_REVIEW]:
+            self.refuse(HELD_FOR_REVIEW[c['id']], c['questionRef'],
+                        f"{c['questionRef']}: the question text as the text layer gives it")
+            self.covered.discard(c['questionRef'])
+        self.cards = [c for c in self.cards if c['id'] not in HELD_FOR_REVIEW]
+        for c in held:
+            self.refuse('a glyph neither its font nor the corpus names (U+FFFD), and no '
+                        'reviewed repair yet: held', c['questionRef'],
+                        f"{c['questionRef']}: damaged word in the card text")
+            self.covered.discard(c['questionRef'])
+        self.cards = [c for c in self.cards if c not in held]
 
     def sitting(self, P, S, year, level):
         leaves = P.leaves
@@ -270,7 +346,7 @@ class Author:
                 continue
             if q in (1, 2, 3, 4):
                 self.comprehension(P, S, year, level, asks[0], pairs, topic, src)
-            elif q == 14 and (year, level) not in LIVE:
+            elif q == 14 and ((year, level) not in LIVE or (year, level) in PARSING_TABLE_FIXED):
                 self.parsing_table(P, year, level, asks[0], topic)
             elif q == 14:
                 self.parsing(P, S, year, level, asks[0], topic)
@@ -361,6 +437,16 @@ class Author:
             if ask is None:
                 continue
             ref = question_ref(year, level, ask.question, letter)
+            # An Ordinary Q10 part whose three choices differ only in their endings: the card
+            # shows the printed line, and its words leave the choices out (Alex, 8 Dec 2026).
+            choices = (year, level, ask.question, letter) in ara_crops.CHOICE_LINES
+            line_key = (ara_crops.choices_key if choices else ara_crops.key_for)(
+                year, level, ask.question, letter)
+            if choices and line_key not in CROPS:
+                self.refuse('the printed choices of a choice ask are not cropped yet', ref,
+                            f'{line_key} is not in figures-arabic.json')
+                continue
+            words = ara_crops.choices_elided(ask.text) if choices else ask.text
             marks = row.marks
             if marks is None:
                 self.refuse('the scheme prints no tariff this reads for the ask',
@@ -380,12 +466,12 @@ class Author:
                 'conceptId': concept_id(
                     ask.text, f'ara-grammar-{ask.question}-{letter}'),
                 'questionRef': ref,
-                'questionText': (f'{stem}\n({ask.arabic_letter}) {ask.text}'
+                'questionText': (f'{stem}\n({ask.arabic_letter}) {words}'
                                  if stem else
-                                 f'({ask.arabic_letter}) {ask.text}'),
-                **({'questionFigureKey': ara_crops.key_for(year, level, ask.question, letter),
+                                 f'({ask.arabic_letter}) {words}'),
+                **({'questionFigureKey': line_key,
                     'questionFigureIncludesPrompt': False}
-                   if underlined and ara_crops.key_for(year, level, ask.question, letter) in CROPS
+                   if (underlined or choices) and line_key in CROPS
                    else {}),
                 'tariffModel': {'kind': 'fixed'},
                 'totalMarks': marks,
@@ -567,7 +653,8 @@ class Author:
         blocks = {b.key: b for b in G.grid_blocks()}
         for ask in asks:
             ref = question_ref(year, level, q, ask.letter)
-            block = blocks.get((q, ask.letter))
+            paired = LITERATURE_PAIRED_BY_READING.get((year, level), {})
+            block = blocks.get(paired.get((q, ask.letter), (q, ask.letter)))
             tariff = ask.marks if ask.marks is not None else P.question_marks.get(q)
             criteria = block.criteria() if block else None
             if (block is None or not criteria or tariff is None
@@ -597,9 +684,10 @@ class Author:
                 'level': LEVEL_WORD[level],
                 'year': year,
                 'section': str(ask.part),
-                'topicId': GRID_TOPIC[q],
+                'topicId': grid_topic(year, q, ask.letter),
                 'conceptId': (f'ara-literature-{q}-{ask.letter}' if ask.letter
                               else 'ara-composition' if q == 15
+                              else f'ara-literature-{q}' if q in (7, 8, 9)
                               else f'ara-directed-writing-{q}'),
                 'questionRef': ref,
             }
@@ -610,6 +698,20 @@ class Author:
                 card['questionText'] = self._ask_words(ask)
                 if ask.part == 2:
                     card['stem'] = self._part2_rubric(P)
+            # A quoted vowelled Qur'an verse the text layer cannot carry (its marks come apart and
+            # out of order, a ligature is left unnamed): the card shows the SEC's print of the whole
+            # question in place of its words (Alex, 8 Dec 2026: "Show the three arabic Qur'an verses
+            # as a picture of the printed paper"; ara_crops.PRINTED_QUESTIONS). Its words, for the
+            # library and the Topic Atlas, are the paper's with the verse left out ("…").
+            printed = ara_crops.question_key(year, level, q, ask.letter)
+            if (year, level, q, ask.letter) in ara_crops.PRINTED_QUESTIONS:
+                if printed not in CROPS:
+                    self.refuse('a quoted Qur\u2019an verse with no crop of its printed question yet',
+                                ref, f'{printed} is not in figures-arabic.json')
+                    continue
+                card['questionText'] = ara_crops.verse_elided(self._ask_words(ask))
+                card['questionFigureKey'] = printed
+                card['questionFigureIncludesPrompt'] = True
             card['totalMarks'] = tariff
             card['rubric'] = {
                 'system': 'french',

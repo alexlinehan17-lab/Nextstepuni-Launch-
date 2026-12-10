@@ -1,0 +1,21 @@
+/* The streak celebration (StreakCelebration.tsx) on the shared Sheet, built as the milestone celebration
+   (PaperTrail/MilestoneCelebration, paper-kobra.css .pt-milestone) that Alex approved on 29 Nov 2026: the handle,
+   the student's Star Crew character bare at 120px with its own left edge on the margin like the words, the label
+   8px over the heading, the line under it; then this week's days, the main button 24px below. */
+.streak-cele .ui-sheet-body { gap: 0; padding-top: var(--space-4); }
+.streak-cele .ui-sheet-body > :is(p, h2, ol) { margin: 0; }
+.streak-cele .streak-cele-crew.star-crew-avatar { display: block; flex: none; width: 120px; height: 120px; margin: 0 0 var(--space-1) calc(-1 * var(--space-6)); border: 0; border-radius: 0; background: transparent; box-shadow: none; mix-blend-mode: normal; }
+.streak-cele .ui-sheet-body > .streak-cele-label { margin-bottom: var(--space-2); color: var(--ink-muted); }
+.streak-cele .ui-sheet-body > .streak-cele-title { margin-bottom: var(--space-2); color: var(--ink-primary); }
+/* The number that identifies the screen, large in the one typeface, its words beside it on one baseline. */
+.streak-cele-count { display: inline; color: var(--ink-primary); }
+/* This week, on the page (read-only: no box). A kept day is done, marked as the system marks done: a green disc
+   with a white tick (.cm-mark, .rd-dtick); a day not kept is a hairline ring. No orange, no flame. */
+.streak-cele .ui-sheet-body > .streak-cele-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-2); margin-top: var(--space-6); padding: 0; list-style: none; }
+.streak-cele-day { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: var(--space-2); }
+.streak-cele-mark { display: grid; place-items: center; width: 26px; height: 26px; flex: none; border: 1.5px solid var(--outline-soft); border-radius: 50%; color: var(--surface-paper); }
+.streak-cele-day[data-kept] .streak-cele-mark { border-color: var(--success-hex); background: var(--success-hex); }
+.streak-cele-mark svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.streak-cele-letter { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+.streak-cele-day[data-kept] .streak-cele-letter { color: var(--ink-primary); }
+.streak-cele .ui-sheet-foot { padding-top: var(--space-6); }

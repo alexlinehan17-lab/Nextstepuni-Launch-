@@ -1,4 +1,4 @@
-.account-entry{--surface-canvas:#fff;--surface-paper:#fff;--ink-primary:#1a1a1a;--ink-secondary:#494640;--ink-muted:#64615b;color:#1a1a1a;color-scheme:light;font-family:'DM Sans',sans-serif}
+.account-entry{--field-scheme:light;--surface-canvas:#fff;--surface-paper:#fff;--ink-primary:#1a1a1a;--ink-secondary:#494640;--ink-muted:#64615b;color:#1a1a1a;color-scheme:light;font-family:'DM Sans',sans-serif}
 .account-entry .account-card{background:#fff}
 .account-entry .account-form{padding:24px 24px calc(24px + var(--sab,0px));min-width:0}
 .account-entry .account-wordmark{display:flex;justify-content:space-between;align-items:center;font-size:19px;letter-spacing:-.6px;font-weight:800;margin-bottom:28px}

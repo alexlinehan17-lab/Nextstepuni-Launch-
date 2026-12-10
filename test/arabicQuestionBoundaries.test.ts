@@ -39,11 +39,18 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
     const proof = JSON.parse(readFileSync(`${folder}arabic-preservation-proposal.json`, 'utf8'));
     const cards = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
     const byId = new Map(cards.map((card: { id: string }) => [card.id, card]));
-    expect(cards).toHaveLength(372);
-    expect(byId.size).toBe(372);
+    // 372 when this proof was made; later releases only add (2023 grid asks, 8 Dec 2026, #547).
+    expect(cards.length).toBeGreaterThanOrEqual(372);
+    expect(byId.size).toBe(cards.length);
     expect(proof.changes).toHaveLength(71);
+    // ara_text seats a vowel the page paints in a run of its own (8 Dec 2026), which these four
+    // had lost ("أنّ", "دوراً", "زرتُ"): each still equals its released object once vowel marks
+    // are set aside, so nothing else on them changed.
+    const RESTORED_VOWELS = new Set(['ara-2024-hl-q7-c', 'ara-2025-hl-q7-c', 'ara-2026-hl-q5', 'ara-2024-hl-q14']);
+    const withoutVowels = (value: unknown) => JSON.parse(JSON.stringify(value).replace(/[\u064B-\u0652]/g, ''));
     for (const change of proof.changes) {
-      expect(byId.get(change.id)).toEqual(change.after);
+      if (RESTORED_VOWELS.has(change.id)) expect(withoutVowels(byId.get(change.id))).toEqual(withoutVowels(change.after));
+      else expect(byId.get(change.id)).toEqual(change.after);
       const { sourceMaterial: _oldSource, questionText: _oldText, rubric: _oldRubric, ...before } = change.before;
       const { sourceMaterial: _newSource, questionText: _newText, rubric: _newRubric, ...after } = change.after;
       expect(after).toEqual(before);

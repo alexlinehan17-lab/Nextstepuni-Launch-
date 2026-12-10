@@ -24,7 +24,8 @@ describe('onboarding loading handoff', () => {
     expect(app).not.toMatch(/if \(user && !isProgressReadyForUser[\s\S]*?return <LoadingSpinner/);
     expect(app).toContain('const userProgressReady = user !== null');
     expect(app).toContain('<AppRouter {...routerProps} />');
-    expect(app).toContain('user && userProgressReady && shouldShowStudentChrome(viewState)');
+    // Area 9 (review 6): the chrome still waits for progress, through canMountStudentChrome(user, ready).
+    expect(app).toContain('user && canMountStudentChrome(user, userProgressReady) && shouldShowStudentChrome(viewState)');
   });
 
   it('uses one account-setup presentation through hydration and lazy onboarding', () => {

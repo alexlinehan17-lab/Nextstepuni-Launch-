@@ -10,6 +10,7 @@ import type { StudySessionRecord } from '../studySessionData';
 import HomeNextStep from './HomeNextStep';
 import { KnowledgeTree as DesktopKnowledgeTree } from './KnowledgeTree.desktop';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
+import { prefetchMainViews } from '../utils/prefetchViews';
 import { type GamificationState } from '../gamificationConfig';
 import { type CourseData } from './Library';
 import { type UserSettings } from '../types';
@@ -81,7 +82,13 @@ interface KnowledgeTreeProps {
 
 const noop = () => {};
 
-const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ onSelectCategory: _onSelectCategory, onGoToModules, onGoToInnovationZone, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToDirection, studySessions, onGoToStudy, onGoToInsights: _onGoToInsights, onGoToAccreditation: _onGoToAccreditation, onGoToYearPlans: _onGoToYearPlans, allCourses, onSelectModule, categoryTitles, userProgress, userName, userAvatarSeed, onLogout: _onLogout, onOpenSettings: _onOpenSettings, onOpenPassport: _onOpenPassport, onChangeSubjects: _onChangeSubjects, settings: _settings, updateSetting: _updateSetting, unlockedThemes: _unlockedThemes = [], completedCount: _completedCount, totalCount: _totalCount, pointsBalance, studentProfile, timetableCompletions, onOpenTool, uid, onOpenSiteGuide = noop, onOpenFeedback, onOpenMobileProfile = noop, hasUnreadNotifications = false, gamificationState, onPlannedStudy }) => {
+/** The daily quest as a row under today's plan on Home on a phone. The My Progress board Alex approved (25 Nov
+ *  2026) leaves "Today" off its Overview with the words "Today's plan and the daily quest (both on Home)". Today's
+ *  plan was on Home already; the quest and the button that claims its points were not, so they are drawn here with
+ *  the shared list row. The Home board itself does not draw the row, so he was asked, and chose "Keep it on Home"
+ *  (2 Dec 2026). */
+const HOME_DAILY_QUEST: boolean = true;
+const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ questState, onClaimQuestReward, onSelectCategory: _onSelectCategory, onGoToModules, onGoToInnovationZone, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToDirection, studySessions, onGoToStudy, onGoToInsights: _onGoToInsights, onGoToAccreditation: _onGoToAccreditation, onGoToYearPlans: _onGoToYearPlans, allCourses, onSelectModule, categoryTitles, userProgress, userName, userAvatarSeed, onLogout: _onLogout, onOpenSettings: _onOpenSettings, onOpenPassport: _onOpenPassport, onChangeSubjects: _onChangeSubjects, settings: _settings, updateSetting: _updateSetting, unlockedThemes: _unlockedThemes = [], completedCount: _completedCount, totalCount: _totalCount, pointsBalance, studentProfile, timetableCompletions, onOpenTool, uid, onOpenSiteGuide = noop, onOpenFeedback, onOpenMobileProfile = noop, hasUnreadNotifications = false, gamificationState, onPlannedStudy }) => {
   // Site Guide (the "?") + one-time first-visit coach marks.
   const [coachActive, setCoachActive] = useState(false);
   // "What's new" popover + its unseen-dot state.
@@ -163,13 +170,12 @@ const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ onSelectCategory: _
   const todayCompletions = [...(timetableCompletions?.[todayKey] || []),...(dated.saved?.plan.tasks.filter(t=>t.date===todayKey&&t.status==='completed').map(t=>t.id)??[])];
 
   return (
-    <div className="mobile-home-shell product-shell dashboard-shell min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)] overflow-x-hidden relative selection:bg-[rgba(var(--accent),0.2)]">
+    <div className="mobile-home-shell product-shell dashboard-shell min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)] overflow-x-clip relative selection:bg-[rgba(var(--accent),0.2)]">
 
 
       {/* The account drawer stays in its existing shell. */}
       <div className="flex-1 bg-[var(--surface-canvas)]">
-        <StudentHomeContent onOpenFeedback={onOpenFeedback} uid={uid} userName={userName} userAvatarSeed={userAvatarSeed} onOpenMobileProfile={onOpenMobileProfile} hasUnreadNotifications={hasUnreadNotifications} allCourses={allCourses} categoryTitles={categoryTitles} userProgress={userProgress} studySessions={studySessions} pointsBalance={pointsBalance} onSelectModule={onSelectModule} onGoToStudy={onGoToStudy} onGoToModules={onGoToModules} onGoToDashboard={onGoToDashboard} onGoToLearningPaths={onGoToLearningPaths} onGoToDirection={onGoToDirection} onGoToJourney={onGoToJourney} onGoToInnovationZone={onGoToInnovationZone} onOpenTool={onOpenTool} />
-        <div className="mx-auto max-w-4xl px-5 pb-24"><HomeNextStep ready={planReady} error={planError} onPlannedStudy={onPlannedStudy} blocks={todayBlocks} completions={todayCompletions} hasProfile={Boolean(studentProfile?.subjects.length)} gamification={gamificationState} onStudy={onGoToStudy} onPlan={onOpenTool ? () => onOpenTool('planner') : undefined} onProgress={onGoToDashboard} /></div>
+        <StudentHomeContent layout="phone" onOpenFeedback={onOpenFeedback} plan={<HomeNextStep part="today" quest={HOME_DAILY_QUEST ? questState : undefined} onClaimQuest={onClaimQuestReward} ready={planReady} error={planError} onPlannedStudy={onPlannedStudy} blocks={todayBlocks} completions={todayCompletions} hasProfile={Boolean(studentProfile?.subjects.length)} onStudy={onGoToStudy} onPlan={onOpenTool ? () => onOpenTool('planner') : undefined} onProgress={onGoToDashboard} />} goal={<HomeNextStep part="goal" blocks={todayBlocks} completions={todayCompletions} hasProfile={Boolean(studentProfile?.subjects.length)} gamification={gamificationState} onProgress={onGoToDashboard} />} uid={uid} userName={userName} userAvatarSeed={userAvatarSeed} onOpenMobileProfile={onOpenMobileProfile} hasUnreadNotifications={hasUnreadNotifications} allCourses={allCourses} categoryTitles={categoryTitles} userProgress={userProgress} studySessions={studySessions} pointsBalance={pointsBalance} onSelectModule={onSelectModule} onGoToStudy={onGoToStudy} onGoToModules={onGoToModules} onGoToDashboard={onGoToDashboard} onGoToLearningPaths={onGoToLearningPaths} onGoToDirection={onGoToDirection} onGoToJourney={onGoToJourney} onGoToInnovationZone={onGoToInnovationZone} onOpenTool={onOpenTool} />
       </div>
 
       {/* One-time first-visit coach marks — end by pointing at the "?". */}
@@ -187,5 +193,7 @@ const MobileKnowledgeTree: React.FC<KnowledgeTreeProps> = ({ onSelectCategory: _
 /** Both layouts share the approved Home content and retain their account shell. */
 export const KnowledgeTree: React.FC<KnowledgeTreeProps> = props => {
   const mobile = useMobileAppDesign();
+  // Home has drawn: when the device is idle, load the code of the places opened next from here.
+  useEffect(() => prefetchMainViews(), []);
   return mobile ? <MobileKnowledgeTree {...props} /> : <DesktopKnowledgeTree {...props} />;
 };

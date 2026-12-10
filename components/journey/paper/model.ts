@@ -63,6 +63,7 @@ export function exploredCells(placed: StudioPiece[]) {
 }
 export const shelfGroups = [
   "All tiles",
+  "Animals",
   "Terrain",
   "Buildings",
   "Little places",
@@ -92,6 +93,7 @@ export const buildable = catalogue
   });
 export const groupFor = (kind: TileKind): ShelfGroup => {
   const item = tileById[kind];
+  if (item.category === "Animals") return "Animals";
   return nature.has(item.category) ||
     ["meadow", "woodland", "water"].includes(kind)
     ? "Terrain"

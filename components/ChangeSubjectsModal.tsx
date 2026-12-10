@@ -3,10 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useMemo } from 'react';
-import { ArrowRight, ArrowLeft } from 'lucide-react';
-import SignatureCard from './ui/SignatureCard';
-import ActionButton from './ui/ActionButton';
+import React, { useState, useMemo, useRef } from 'react';
+import { Sheet } from './ui/Sheet';
+import { Button, TextButton } from './ui/Button';
 import { SubjectCardPicker, SubjectGradeCards } from './shared/SubjectProfileCards';
 import {
   type StudentSubjectProfile,
@@ -121,12 +120,24 @@ const ChangeSubjectsModal: React.FC<ChangeSubjectsModalProps> = ({ isOpen, onClo
   };
 
 
-  return <SignatureCard open={isOpen} onClose={onClose} wide title={step === 1 ? 'Change Your Subjects' : 'Set Your Grades'} eyebrow={`Change subjects · ${step} of 2`} description={step === 1 ? <>{isJunior ? 'Tap to select your subjects.' : 'Tap to select your Leaving Cert subjects.'} {selectedSubjects.size} selected</> : 'Set where you are now and where you want to be.'} progress={{ current: step, total: 2 }} footer={<>
-    <ActionButton intent="quiet" onClick={step === 2 ? () => setStep(1) : onClose}>{step === 2 ? <><ArrowLeft size={14} aria-hidden="true" />Back</> : 'Cancel'}</ActionButton>
-    {step === 1 ? <ActionButton onClick={() => setStep(2)} disabled={selectedSubjects.size === 0}>Continue<ArrowRight size={14} aria-hidden="true" /></ActionButton> : <ActionButton onClick={handleSave} disabled={missingLevel}>Save Changes</ActionButton>}
+  // The shared Sheet's flow (area 12, 29 Nov 2026): two steps that slide, sentence case, no other word
+  // changed. Continue and Save go ahead only when they could before; when not, the line above says what
+  // is missing (new words, in FOR-ALEX).
+  const stepBody = useRef<HTMLDivElement>(null);
+  return <Sheet open={isOpen} onClose={onClose} title="Change subjects" titleSize="small" className="sp-sheet" flow={{ step, total: 2 }} footer={<>
+    {step === 1
+      ? <Button kind="main" size="lg" block arrow="forward" missing={selectedSubjects.size === 0 ? { sentence: 'Choose at least one subject.', goTo: stepBody } : undefined} onClick={() => setStep(2)}>Continue</Button>
+      : <Button kind="main" size="lg" block missing={missingLevel ? { sentence: 'Choose a level for each subject.', goTo: stepBody } : undefined} onClick={handleSave}>Save changes</Button>}
+    {/* One way out (Alex, 24 Nov 2026: Back, Close, Cancel and Exit "shouldn't be duplicated"): Close at the top
+        left leaves; step 2 keeps Back to step 1. Cancel under Continue was a second Close, so it is gone. */}
+    {step === 2 ? <TextButton tone="quiet" className="sp-back" onClick={() => setStep(1)}>Back</TextButton> : null}
   </>}>
-    {step === 1 ? <SubjectCardPicker groups={groupedSubjects} selected={selectedSubjects} onToggle={toggleSubject} /> : <SubjectGradeCards programme={programme} selected={selectedSubjects} configs={subjectConfigs} onUpdate={updateConfig} />}
-  </SignatureCard>;
+    <h3 className="t-title sp-question">{step === 1 ? 'Change your subjects' : 'Set your grades'}</h3>
+    <p className="t-sub sp-sub">{step === 1 ? <>{isJunior ? 'Tap to select your subjects.' : 'Tap to select your Leaving Cert subjects.'} {selectedSubjects.size} selected</> : 'Set where you are now and where you want to be.'}</p>
+    <div ref={stepBody} className="sp-body">
+      {step === 1 ? <SubjectCardPicker groups={groupedSubjects} selected={selectedSubjects} onToggle={toggleSubject} /> : <SubjectGradeCards programme={programme} selected={selectedSubjects} configs={subjectConfigs} onUpdate={updateConfig} />}
+    </div>
+  </Sheet>;
 };
 
 export default ChangeSubjectsModal;

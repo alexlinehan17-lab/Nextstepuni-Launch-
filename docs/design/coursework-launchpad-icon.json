@@ -1,10 +1,15 @@
 {
   "asset": "public/assets/tools/coursework-companion.png",
-  "tool": "Built-in image_gen",
-  "prompt": "Create a single production app illustration for NextStepUni's Coursework Studio Launchpad tool. Square 1024 x 1024 transparent PNG. A tangible open project folder holding three overlapping sheets of paper, with a small paper clip and one short orange index tab. Coherent single centred physical object, not a collage. Opaque white paper and folder interiors, confident thick slightly irregular black hand-drawn contours, rounded corners, minimal inner detail: two short black writing strokes and a simple outlined diagram on the sheets. One restrained burnt orange #F26B1F tab is the only saturated detail. Friendly editorial ink illustration matching a hand-drawn school stationery icon family. Flat colour, no photographic textures, no gradients, no drop shadow, no background blob, no text, no letters, no numbers, no characters, no stars or sparkles. Keep the whole artwork inside the central 720 x 720 area with generous transparent margin on all sides so it remains readable at 80px and is safe within a cropped Launchpad icon viewport. All physical object surfaces must be opaque white, exterior canvas genuinely transparent.",
+  "tool": "ChatGPT image generator, then the bake script in the review folder",
+  "drawing": "A pinboard with three notes joined by string; one note is the single flat orange shape. Line only, no white fill, in the style of Planner and War Room.",
+  "chosen": "Alex, 4 December 2026, option 9A on https://claude.ai/artifact/SgDjK9T2SsDhTjWqTsv9BB (\"9A\"); replaces the open folder drawing",
+  "prompt": "Make an image. Draw a new app icon: a pinboard with three notes pinned to it, joined to each other by lines of string, for keeping evidence and connecting ideas. Draw it in exactly the drawing style of the two attached pictures (Planner and War Room). Line only, one hand-inked near-black line; the inside of every shape plain white background; exactly one flat orange shape in the muted terracotta of the references (one of the three notes); one simple object about 63 percent of the square's width; pure white background; square 1254 x 1254.",
+  "made": "The white paper was made transparent and the ink and orange set to the references' values (#111111, #D6704F) by ~/NextStepUni-Launchpad-Icons-20261204/bake.py; nothing retouched by hand.",
   "checked": [
-    "Opaque white surfaces, black contours, restrained orange tab",
-    "Transparent RGBA canvas",
+    "No white or near-white pixels that are not transparent",
+    "One orange object in the references' orange; no bright orange",
+    "64% of the width, centred, inside the part of the square the app shows",
+    "Looked at in light and dark at 58 px (phone row) and 64 px (laptop box)",
     "Used by Launchpad ToolArtwork and ToolIconBlob"
   ]
 }
