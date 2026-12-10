@@ -1,0 +1,737 @@
+{
+  "at": "2026-12-10T18:09:42.529995+00:00",
+  "status": "OWNER_ACTUAL_SOURCE_CROP_REVIEW_PASS_NOT_INDEPENDENT_OR_APP_ACCEPTANCE",
+  "sourceContractSha256": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+  "sourceRegionsSha256": "975bf77891c57d8d61d0b6c1355392286a96c492dab9f41ec896d0e906d20345",
+  "generalGuidanceSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "paragraphPreservationSha256": "006472555b671e6f93b111ee9c31c9ea84fe0a1d39a2f8cf817bd062d167e585",
+  "run": 48612333052,
+  "artifact": 16437206430,
+  "zipBytes": 3588423,
+  "zipSha256": "6a5cda9f3cd1a8759c1121034ba1ebc62381f8cc6b29bd2c00fafeecf31580f2",
+  "manifestSha256": "8ce88011a6c444f06aeddf1ff2899d0fe1da968e95aa020d1722e96d5d99cbbc",
+  "imagesActuallyViewed": 75,
+  "regionReferences": 82,
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "37d9a5ce4cf819e08241693ea05776989f6cbef9f182d2460644d7105c39ad23",
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "cdc26b6d7d7a051d065719623715e09be7d4e8eb10b83ce557bf74754e67c64b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "6d8287d60235232ef66dab4ae8d6e2a33e59402817e620b6dffef59558986479",
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "6e7112d8085602631d6468357e9ba91a230a44861ad58038f890acd90e04172a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "ace79b19284c29ebd6c3f41c56ba21bba4df8d05959726624f61f5d375f7175c",
+      "actuallyViewed": true
+    }
+  ],
+  "images": [
+    {
+      "file": "crop-000.png",
+      "sha256": "83c07c3a3988ca373ff12793a230ad2b0ebda69f20eea2ada9ab517bca22ed47",
+      "usages": [
+        "t1ia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-001.png",
+      "sha256": "9fd77967076dd596e982c14ed9ef29a73a121deca671707487b62659fbe5b0ef",
+      "usages": [
+        "t1ia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-002.png",
+      "sha256": "b62eb0eba7881eb1e5839cd3e175355d592545db28941cade1c8a5db69e586aa",
+      "usages": [
+        "t1ib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-003.png",
+      "sha256": "31a24cc7aecaee5d0f196840063856fc76ff3ffb064abae15b4668851bc6cd52",
+      "usages": [
+        "t1ib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-004.png",
+      "sha256": "3689715225b7bd827644dcbb6cdf8ede2b0c57073f78baa15ba0c8eb75ce5d79",
+      "usages": [
+        "t1iia-shared-stem",
+        "t1iib-shared-stem"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-005.png",
+      "sha256": "00196bff92b93bda765ae6c464cdc014d65283971b21727864e7616e672e24f5",
+      "usages": [
+        "t1iia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-006.png",
+      "sha256": "d550ba5f78ecb9a13fbf0202ceb443782cd1328e55654882356de07d6142885e",
+      "usages": [
+        "t1iia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-007.png",
+      "sha256": "46f52ce2c743ef961bdfcf0ea115ccef4bc589eb9cf46138cf683dbd19b86b25",
+      "usages": [
+        "t1iib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-008.png",
+      "sha256": "d5916bc4bedc216fd066ea494a065180c03e1bd92ef48cf80a98ee312f085c10",
+      "usages": [
+        "t1iib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-009.png",
+      "sha256": "c6297dcd570c4435831d209afbdefc0e2db0bbdec914dad1b6feb16a4ded0e5a",
+      "usages": [
+        "t1iiia-shared-stem",
+        "t1iiib-shared-stem",
+        "t1iiic-shared-stem"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-010.png",
+      "sha256": "5b2cbcd8942abed5503ce24a6a06d03a1ea63e3e629ecaca5377ffabcc983e7a",
+      "usages": [
+        "t1iiia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-011.png",
+      "sha256": "95c99da4793ef611419b6d0e8bfad01018472eb23c0c6840dc9a96bc0de7d89f",
+      "usages": [
+        "t1iiia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-012.png",
+      "sha256": "d69585d1562465f889f7e66bc07819fbccb44b3e0e5754eb746235ae31bc3c94",
+      "usages": [
+        "t1iiib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-013.png",
+      "sha256": "9485e334146774014bcc60d44aab34dc4ba97e6d268bc8295425148376590deb",
+      "usages": [
+        "t1iiib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-014.png",
+      "sha256": "89f1d343d617dfe1ab82634038b45e260bb451298ebacdf63f1734fcc589c55b",
+      "usages": [
+        "t1iiic-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-015.png",
+      "sha256": "e041d7a330ef59f2018cab40221a654bbd1a90c2cc590852a31af15e8abace40",
+      "usages": [
+        "t1iiic-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-016.png",
+      "sha256": "fd508b5dd2c8daebc8c4efdfcfa86a435007d4c887e32b7eaa27befb6d185a61",
+      "usages": [
+        "t1iv-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-017.png",
+      "sha256": "bd58309687168b2d06e2555fa693f19acd33bab8d671f363946ac2227bc974b2",
+      "usages": [
+        "t1iv-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-018.png",
+      "sha256": "ff9d90c6b1023634ab07011c4f982f329dd539c329a85e4f12891244457f213c",
+      "usages": [
+        "t2ia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-019.png",
+      "sha256": "7587a1d62de7dab2538eb6dbbb224fb36cbc47c3afd0c1579e7ec46c017d1d0f",
+      "usages": [
+        "t2ia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-020.png",
+      "sha256": "d91602640c84174272beb793f4be8e83a53475398c2726773cc9394a89619f0c",
+      "usages": [
+        "t2ib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-021.png",
+      "sha256": "e1a3b21fca9dc87019b6bf85e96beadf248fdd86ef4868f29c75c96d2f6c71a6",
+      "usages": [
+        "t2ib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-022.png",
+      "sha256": "cb203cf69db634ac789914d3d4702a170d5cd0071a62b45945d464c09f0ba100",
+      "usages": [
+        "t2ic-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-023.png",
+      "sha256": "9e118f2edf3fc131e2569a8f6761aa9a506c046d4c34cf6296ecac88a612f44a",
+      "usages": [
+        "t2ic-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-024.png",
+      "sha256": "cdcbbfe70d31b88cefce0215335b55f1195f793abaadde5b75f0202bfa567fdd",
+      "usages": [
+        "t2ic-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-025.png",
+      "sha256": "6f4a3e2ac9b2446c853cfb7b1699e6ff5cf063272af47370db853546ff09323d",
+      "usages": [
+        "t2iia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-026.png",
+      "sha256": "016ce3fc0e3eb294bb0c292070bc7640e56b04a08f856fa83be7f133f91e3527",
+      "usages": [
+        "t2iia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-027.png",
+      "sha256": "ba327b12ec6ed82e405eeb928631fe66b97211296e74fcfab123d65387664cd0",
+      "usages": [
+        "t2iib-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-028.png",
+      "sha256": "c8e5d2942636c2638770f71475428d6ebc2e5e5ae0944f0f207993c7b7c4f149",
+      "usages": [
+        "t2iib-necessary-context-2",
+        "t2iic-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-029.png",
+      "sha256": "ef908534cca8d39e2657cba00f49e0f99059afd60ac2ffb4515d91878cc83f97",
+      "usages": [
+        "t2iib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-030.png",
+      "sha256": "85421375cccca0416d817d03923c6071855a4e3077ac2ea709c523822c52acb3",
+      "usages": [
+        "t2iib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-031.png",
+      "sha256": "f91f3e2c9a735158f3e5b612d871e0076181af47e2db066e5ec2620f1ede7290",
+      "usages": [
+        "t2iic-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-032.png",
+      "sha256": "f5f70af23c2afcf793ad7c0605601bc59af7be00d23f96becfb5d6b4c92707dd",
+      "usages": [
+        "t2iic-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-033.png",
+      "sha256": "915b4efc4cae85cb44e832799b5ba155c1114d45450f781aaf78fd513f4d8f47",
+      "usages": [
+        "t2iii-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-034.png",
+      "sha256": "2e6fd5f532c43b80166c4ae0e9d41bfa44e1adb6fe3bcb1a3266144824572577",
+      "usages": [
+        "t2iii-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-035.png",
+      "sha256": "297fdb243cf49469bd3b4242cfaed50ad23ff73ad6f9ab50e368a0d9b340d61a",
+      "usages": [
+        "t2iva-shared-stem",
+        "t2ivb-shared-stem"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-036.png",
+      "sha256": "2c773def876cf2abf1c9b288e6119e987b808177a90cc3dc5170b791cedc264f",
+      "usages": [
+        "t2iva-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-037.png",
+      "sha256": "f743863e18f8671f2c64e7c82a364ba64c414ff7772880ef46e999d9d45a0d6a",
+      "usages": [
+        "t2iva-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-038.png",
+      "sha256": "b99e8045c6f06f97ddd20c2d8d55d5e4b67dcc6899e386f5119ed3ba8b9a93d0",
+      "usages": [
+        "t2ivb-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-039.png",
+      "sha256": "4b513be588da3576fdfe0cf20eefd4a74613a76d0a256ec09d9b8aba03c9f94f",
+      "usages": [
+        "t2ivb-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-040.png",
+      "sha256": "bd44207deb173b1a1e331ac23158ba61ee6e00c54b484babf034afab99620c0a",
+      "usages": [
+        "t3ia-shared-stem",
+        "t3ib-shared-stem",
+        "t3ic-shared-stem"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-041.png",
+      "sha256": "92371dd4204dda7c0c00b3213b905684c8b2d4f468922214d7cacf7b346d2934",
+      "usages": [
+        "t3ia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-042.png",
+      "sha256": "e9a3117a037df01a3bb3f45c3e2e1b88c1d41ed2a572ed9a5ea3b55bdb563a92",
+      "usages": [
+        "t3ia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-043.png",
+      "sha256": "a14aa00d6e4a070ec9596d8257af3c9d9f5f88d24c098fc1d7d024255c274961",
+      "usages": [
+        "t3ib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-044.png",
+      "sha256": "01bc2bd8646fcbd8559c8652252784a9956c3db067d663e29d3a9f2faf5ff64a",
+      "usages": [
+        "t3ib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-045.png",
+      "sha256": "7e810b36ac5c3ea9c97899ee04a6169961eb0cf3371a1219e5f4501241ffa37b",
+      "usages": [
+        "t3ic-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-046.png",
+      "sha256": "400af03bb9f930b31bf000318f137e0d5e0c319373287e43c28c508186ca08d1",
+      "usages": [
+        "t3ic-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-047.png",
+      "sha256": "bc058beed0277a8c4849f61acc75ff3007134bab69935eec9e50b6aea98366a1",
+      "usages": [
+        "t3iia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-048.png",
+      "sha256": "5654e398b7429bf963933f1d91ea33b060f378a0badda9c1b2ce339b91c8ed5d",
+      "usages": [
+        "t3iia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-049.png",
+      "sha256": "008a1401a5633bbb8c57d021ec4af8fe00682198930575c8da49e44ba1f398f8",
+      "usages": [
+        "t3iib-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-050.png",
+      "sha256": "627fb5db9c68f4b61c3acd72aed4659e29c121935dc0f5f1fec73ef510291249",
+      "usages": [
+        "t3iib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-051.png",
+      "sha256": "49418f2756c977877bf398bd259bec292f54b205b35ddf85cbb7c06b9c945106",
+      "usages": [
+        "t3iib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-052.png",
+      "sha256": "ec0df9ec4b0dca9bd86764785fad0cae53268e39a7d31b16489948a9c47a4e37",
+      "usages": [
+        "t3iii-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-053.png",
+      "sha256": "df4431b694c181b2b8f899376346cae9d591cf3ae79abbd6f53e0cffc425ff9e",
+      "usages": [
+        "t3iii-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-054.png",
+      "sha256": "dd7838a2001300f240a0e4aa0e32142da5c7ed6ebebceef2a1a80098678879b7",
+      "usages": [
+        "t3iii-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-055.png",
+      "sha256": "03122be69756b10ed19b11aff02b87a02d2c15bd90a4b6c307720fff19d755ac",
+      "usages": [
+        "t3iva-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-056.png",
+      "sha256": "a64e9b55e0cca04bd36adc930decdeab68baf227000d30927677e9ebdba9e87c",
+      "usages": [
+        "t3iva-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-057.png",
+      "sha256": "461e9695dd4aea076d5dcd3738d93e18f0d5c048136dc2b53280905d77077114",
+      "usages": [
+        "t3ivb-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-058.png",
+      "sha256": "2c1ffdd88f28f67bc85630b533f00a92f81a4ee4e3a63a4dae38f87010f0d5ef",
+      "usages": [
+        "t3ivb-necessary-context-2"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-059.png",
+      "sha256": "d800b3a91db61052bace215ddf38338ce2e431d08f17cfad49a447d6e55fd67b",
+      "usages": [
+        "t3ivb-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-060.png",
+      "sha256": "5106a5ce0ef10371c3a8b82fc2b1d2a5653831da53703abd21a288f604a38748",
+      "usages": [
+        "t3ivb-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-061.png",
+      "sha256": "78d9824f319e627daee237be4386c9034e8af0f70b99c55ac2a11bbe6ff7cfac",
+      "usages": [
+        "t4ia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-062.png",
+      "sha256": "1a9af68cc6a6ea810ede2c6b582a017f448bee15435556f61ec4683efef2bd0f",
+      "usages": [
+        "t4ia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-063.png",
+      "sha256": "da95863570f543cb6499632edb84ce4a10b6964ce54ace6501661904a0d7a695",
+      "usages": [
+        "t4ib-necessary-context-1"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-064.png",
+      "sha256": "3ee415bfc6e605a13c6976be7220f4686184c67dd7c13a49d4ad0e9304b3058f",
+      "usages": [
+        "t4ib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-065.png",
+      "sha256": "8c4351a21cb5f5884c8d0f085f9093af85b1bd0ff23ee2ebdab596e2449bd0b9",
+      "usages": [
+        "t4ib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-066.png",
+      "sha256": "43f11e0f10d9638062130ada07c8f3fb20369e9e2230841dbb61466cd7fd9243",
+      "usages": [
+        "t4ii-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-067.png",
+      "sha256": "4212d730de5e77278bd7cb297ac20d331dd065b6253cb37769e463c7291a79dd",
+      "usages": [
+        "t4ii-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-068.png",
+      "sha256": "d15cb5338adcbe4f4e145399f7f9ed3fde16eafe115d03663d846e25511babe4",
+      "usages": [
+        "t4iiia-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-069.png",
+      "sha256": "0146b72de1c398dfe04f4a3a87f3765247cec547ca6fa7de1e57e3470374359c",
+      "usages": [
+        "t4iiia-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-070.png",
+      "sha256": "36ec00f87aa3746d3d4dbe0231e93636282d0fced68119cbff9e62b9fd0764e7",
+      "usages": [
+        "t4iiib-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-071.png",
+      "sha256": "58a91ce55b772b3a6154524244984202d3d184b0b8acdda14d1e9e39e3484345",
+      "usages": [
+        "t4iiib-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-072.png",
+      "sha256": "9d1fafc145fff2c465252944c4815e97616ded4126d1b9111eec223700bb7241",
+      "usages": [
+        "t4iv-question"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-073.png",
+      "sha256": "0c52ee3105b1b105af306cbcc9f2851cc87460b9f85e2222717aec40cc8f1443",
+      "usages": [
+        "t4iv-scheme"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    },
+    {
+      "file": "crop-074.png",
+      "sha256": "db5e036256b592f5e49a08e8c658dce0b4f566432215997c45c300a70c733304",
+      "usages": [
+        "general-marking-guidance"
+      ],
+      "actuallyViewed": true,
+      "result": "PASS_COMPLETE_OWN_SOURCE_AND_NO_NEIGHBOURING_TASK"
+    }
+  ],
+  "closedOwnerFindingSha256": "b49dd31aa42225f9cef7d98b0a38a8a1b1f7055d9f5816f737306c1c713b74c9",
+  "observations": [
+    "Full roman labels and right-hand printed marks now visible; own labels, context, wording and totals complete.",
+    "Both full three-option choose-two pools remain together, including all 25-mark/13,12 scheme alternatives.",
+    "T3iii scheme continuation from physical6 to7 complete without a fabricated paragraph at the page break.",
+    "T4ii whole printed40/10 pair and Suetonius quotation remain together; both conflicting scheme lines retained.",
+    "All shared stems and six tasks requiring neutral context have their complete source fragments without neighbouring commands. Directly adjacent source punctuation is kept whole.",
+    "All 21 original paragraph breaks remain in contract/general guidance. The Ordinary cumulative-credit rule is visible in the complete introduction.",
+    "No PaperX figure is required for these Topics1–4 tasks."
+  ],
+  "limits": "Original-source image acceptance by the author only. Independent comparison, concrete card proposals, controls, live-source reader, approved-frame phone/laptop light/dark QA and release are separate."
+}

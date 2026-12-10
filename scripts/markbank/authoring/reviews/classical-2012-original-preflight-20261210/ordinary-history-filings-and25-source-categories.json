@@ -1,0 +1,728 @@
+{
+  "at": "2026-12-10T18:10:41.237700+00:00",
+  "status": "ORIGINAL_BASED_OWNER_FILINGS_AND25_SOURCE_CATEGORY_REVIEW_NOT_INDEPENDENT_ACCEPTANCE",
+  "sourceContractSha256": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+  "sourceCropReviewSha256": "2badee551e040999559c3221c62e35b6e4701ae40b749e47549d8e1e18906990",
+  "generalGuidanceSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "catalogSha256": "e0c2e6521c998beae4104687d77907f40e94b35b7914014090232216b8a6da2f",
+  "registrySha256": "63e91dcd059c0f74956ea5985fb5471daf8445fe9fc80dd971f0ce6c1f5b92c6",
+  "catalogMain": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "current2012OrdinaryFilingsReadBeforeThisDecision": false,
+  "priorExposure": "Original72-page sweep, reviewed T4ii conflict resolution and Higher2012 sources only. Existing2012 authored inventory showed zero cards; no existing2012 Ordinary filings inspected.",
+  "filings": [
+    {
+      "sourceKey": "t1ia",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Pericles’ political and military advice to Athens in its war against Sparta.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1ib",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "A source-supported evaluation of Pericles as a political leader, allowing either position.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iia",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "The Hermae as sacred stone statues, their placement and protective function: material objects, not a narrated myth.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iib",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The political/religious scandal and Athenian investigation that removed Alcibiades from the Sicilian expedition.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iiia",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Athenian imperial arguments over Melian resistance and submission.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iiib",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Melian political arguments about justice, neutrality, alliances and resistance.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iiic",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The imperial punishment inflicted on the conquered population of Melos.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t1iv",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "One complete selection pool of three political/military leaders in the Peloponnesian War.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2ia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-art-and-material-culture"
+      ],
+      "reason": "The question asks what the knot physically was: cord fixing a wagon yoke and its construction. The scheme explicitly does not require its history. Proposed material-culture filing needs independent comparison.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2ib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Arrian’s two accounts of Alexander’s action at Gordium; the task is his historical action, not an anonymous myth identification.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2ic",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Alexander’s character and ambition to rule Asia as revealed by the Gordian Knot incident.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2iia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Alexander’s military deception of Porus to cross the Hydaspes.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2iib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Military obstacles in both the crossing and the battle against Porus.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2iic",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Alexander’s political treatment of the defeated ruler Porus.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2iii",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The relationship between Alexander’s expanding power and increasingly violent behaviour.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2iva",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The Macedonian troop mutiny at Opis and the two required political/military causes.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t2ivb",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Philip’s and Alexander’s contributions as rulers, as invoked to address their troops.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3ia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Identification of Sertorius as the Roman general who led the revolt in Spain.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3ib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Pompey’s military campaign against Sertorius: tactics and engagements.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3ic",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The death of Sertorius through assassination by members of his own political party.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3iia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Cicero’s civic account of inland security and coastal moral dangers, within Rome’s Natural Advantages.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3iib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Cicero’s account of Rome’s location, trade, supplies, defence and health as advantages of the city.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3iii",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Caesar’s account of Britain and the Britons: military practice, geography and appearance/clothing within one full ethnographic choice pool.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t3iva",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [],
+      "reason": "The changing love affair with Lesbia across Catullus’ prescribed lyric poetry; no current Ordinary discovery heading faithfully covers this whole literary task.",
+      "status": "HELD_TRUTHFUL_POETRY_HEADING_REQUIRED"
+    },
+    {
+      "sourceKey": "t3ivb",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [],
+      "reason": "An opinion about Catullus supported by his poems about Lesbia; no current Ordinary poetry heading.",
+      "status": "HELD_TRUTHFUL_POETRY_HEADING_REQUIRED"
+    },
+    {
+      "sourceKey": "t4ia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Julia’s life, marriages, dynastic position, exile and death within Augustus’ household and rule.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t4ib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "A source-supported evaluation of Augustus’ treatment of his daughter Julia.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t4ii",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "The Varus disaster and its effect on Augustus’ policy of conquest in Germany; both asks remain one combined response.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t4iiia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Augustus’ laws and social policy encouraging marriage and large families.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t4iiib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Livia’s life and/or character, her position as Augustus’ wife and Tiberius’ mother, and succession politics.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    },
+    {
+      "sourceKey": "t4iv",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "year": 2012,
+      "level": "ordinary",
+      "canonicalReason": "The printed ten-topic syllabus uses these stable legacy topic IDs.",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Tiberius’ career through Augustus’ death, including military exploits and dynastic relationships.",
+      "status": "OWNER_PROPOSAL_PENDING_INDEPENDENT_COMPARISON"
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Both original Ordinary2012 paper/scheme identities and SHA256s verified; original full pages and final own crops actually viewed. No recording/video required. Hosted source links remain a later concrete-card check.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "82 own source references across31 tasks;75 unique images actually inspected after correcting horizontal label clipping. Source reader/runtime provenance remains pending.",
+      "acceptanceChecks": [
+        "Source-to-render coverage with exact page/region provenance.",
+        "Actual question plus required sources usable at phone/laptop sizes; no inert source labels.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Complete printed questions, roman/subpart labels and tariffs now contained. Final crops actually viewed at native scale; current approved phone/laptop reader readability remains pending.",
+      "acceptanceChecks": [
+        "All original content retained; official source identity verified.",
+        "Default/enlarged phone and laptop views readable, complete and correctly ordered.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Carry shared Hermae, Melos, Opis and Sertorius stems. Six tasks require neutral context for Gordian Knot, Porus/Hydaspes, Cicero text, Catullus/Lesbia and Julia. All source fragments are bounded without sibling commands.",
+      "acceptanceChecks": [
+        "Per-card dependency checklist with source pages/regions.",
+        "Every repeated presentation and device preserves all required sources.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "31 practicable units. T1iv and T3iii each remain ONE50-mark full choose-two-of-three pool; no paired-card combinations or all-three requirement. T4ii retains both printed asks in one combined50.",
+      "acceptanceChecks": [
+        "Exact word/part/option counts agree with source.",
+        "Both device renders preserve hierarchy and all supporting material.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill questions in this bounded source batch.",
+      "acceptanceChecks": [
+        "Original gap count, sequence, word bank and instructions all retained.",
+        "Target-answer mapping checked against official scheme without tariff changes.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "The two explicit three-option lists remain complete and ordered. Scheme illustrative bullets remain open examples, not mandatory fixed factual checklists.",
+      "acceptanceChecks": [
+        "Cell-by-cell content/structure matches the original.",
+        "All inputs readable; no solutions leak before reveal.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Preserve original ANY/AND/OR scope. T2ib requires both possible methods for high marks without a numeric split; T2iib requires at least one crossing point and one battle point; T4iiib accepts life and/or character.",
+      "acceptanceChecks": [
+        "Read the subject-specific / and // convention, plus ANY/AND/OR and answer-count instructions.",
+        "Verify independent points, mutual exclusivity, response cap, whole-task scope and any partial award.",
+        "Check all accepted answers and parenthetical limitations survive. A repeated synonym must not increase the score.",
+        "Chemistry 2012: either accepted independent point alone earns3; both earn5; synonyms within one point count once.",
+        "Agricultural Science 2025: either first correct breed earns5 and the second1.",
+        "Engineering 2017: only the chosen alternative route counts, using3+2 within it.",
+        "No substring split changes wording, joins a qualification to the wrong alternative, or creates additional possible marks."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full Ordinary introduction applies to all31. Its cumulative-credit rule allows additional less-developed points when fewer required points are developed. Repeating general guidance or examples must not create additional cards/marks.",
+      "acceptanceChecks": [
+        "Verify whether the pool is interchangeable across responses or tied to named categories, descriptions, drawings or text references.",
+        "Verify repeated language/partial-credit rules really have identical applicability.",
+        "Review guidance fields not covered by the detector before implementing the broader package claim.",
+        "Home Economics 2018 keeps all floor-covering descriptions paired with their correct properties; three chosen coverings score4+1+1 each.",
+        "Agricultural Science 2021 accepts pool appears once but still supports the source’s required distinct responses.",
+        "Japanese 2015 retains all seven options, anyfive selection and the content-dependent expression cap."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Preserve official conditions and the quoted T4ii discrepancy after reveal; no authoring/maintenance notes in the question. Names are explicitly unnecessary for T3ic; knot history is unnecessary for T2ia.",
+      "acceptanceChecks": [
+        "Check complete condition antecedents, such as “If an answer is supplied in the wrong language”.",
+        "Verify any claimed per-detail marks against the published row and general allocation notes.",
+        "For source discrepancies, compare both paper and scheme and preserve the actual discrepancy rather than silently repairing the answer.",
+        "Russian 2021 conditional language rule remains conditional and retains the listening exception.",
+        "Japanese 2011 preserves the printed d.で discrepancy while allowing the actual paper option to be understood.",
+        "A note that no official per-detail allocation exists cannot coexist with an allegedly official per-detail score.",
+        "No answer or no standalone allocation uses confidence-only, with an honest whole-question total where established."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Published boundaries reconcile to800 optional marks across16 optional50-mark questions, not the exam300. T4ii retains printed40/10 and quotes scheme combined50 plus separateb10 without turning it into60 or inventing a scheme40.",
+      "acceptanceChecks": [
+        "Check the original question grouping, printed per-part labels and total; shared presentation marks cannot be assigned to one part merely for implementation convenience.",
+        "Read general partial-credit rules and deductions as well as the local row.",
+        "Test every alternative method, partial outcome, cap and selection order against the source.",
+        "Chemistry one correct independent point3/two5; AgScience either first breed5/second1; Economics any first correct gap9/next4/next4.",
+        "DCG 2018 part(a)=15 with sharedwhole Q4 presentation2 separately identified; DCG 2017 whole assembly=42.",
+        "Biology 2021(f) and2020(d) do not claim guaranteed standalone3/7;2017full (b)=27 only with(i)+(ii).",
+        "Physics 2017 exposes7or4; AncientGreek scansion6+metre4; Mandarin number1+measureword1.",
+        "Business chart25 and calculations-only12 are alternative routes, never37.",
+        "Lithuanian discussion earns5 only with the source requirements; names/fragments alone cannot claim full5."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawing is required for these31 historical/literary tasks.",
+      "acceptanceChecks": [
+        "Compare full diagram and allocation together, including hidden detail, axes, section labels and alternative routes.",
+        "Ensure apparent scheme crops do not replace the original question diagram.",
+        "Verify the displayed mark total applies to the exact figure/task, not one component or the whole parent question.",
+        "Construction 2017 supplies complete slump and cube test alternatives with diagrams and note8+sketch8.",
+        "DCG 2017 completeassembly is42; a3-mark bracket alone is never shown as the whole answer.",
+        "Maths 2012 question retains its circle information and diagram; solution scale remains0/4/7/10.",
+        "No source labels, axes, alternatives or continuation disappear at phone width."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All31 have published guidance. Twelve whole-total tasks remain whole with no invented component prices; sixteen have exact response allocations; two are full choice pools; one is the combined source discrepancy.",
+      "acceptanceChecks": [
+        "Inspect source pages including introductions, adjacent continuations, and complete quality tables.",
+        "Check whether a notice-only claim is actually true for all relevant rows and rubric fields.",
+        "Verify generic English criteria correspond to the exact requested single text and subquestion.",
+        "Finnish 2011, Croatian 2016 and Music 2023 deferred Q2 do not borrow another essay/composition rubric; confidence-only where no published guide exists.",
+        "English retains full exact P/C/L/M criteria and task guidance, including unusual printed2015 overlapping bands.",
+        "Irish/French/German/Italian/Japanese/Russian complete lower bands and conditional caps remain available.",
+        "A title-only source is never represented as a model answer or selectable correct response."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Long scheme narratives are complete guidance, not sentences with invented marks. General Ordinary cumulative marking, supported mixed opinions and open illustrative examples remain applicable.",
+      "acceptanceChecks": [
+        "Read source headings and allocation, not just length or sample-like vocabulary.",
+        "Check whether examples are alternatives rather than cumulative required points.",
+        "Verify lower bands, opinion/text-reference requirements and cross-page continuation.",
+        "Croatian 2019 shows all seven illustrative responses at a whole-question total of 5, with no seven separate 5-mark items.",
+        "Portuguese 2015 includes page continuation and closing quotation; Polish 2019 and Romanian 2012 include all continuation paragraphs.",
+        "Classics analytical examples analytical prose retains whole-point structure instead of scoring each sentence.",
+        "Lithuanian 2026 earns5 for a discussed point with opinion/reference, not a copied fragment."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Every own answer and paragraph is retained. T3iii continues across physical6–7; no artificial paragraph at that boundary. Original odd wording such as like Mention and penalties foe stays unchanged.",
+      "acceptanceChecks": [
+        "Check exact question identity and full continuation; nearby material can belong to a different part.",
+        "Verify restored text does not acquire invented per-sentence marks or lose whole-task allocation.",
+        "Confirm labels such as Note/Sketch and table headers are functional source content.",
+        "Accounting 2011 and2019 rows contain the full published explanation while preserving whole 8 and no invented splits.",
+        "Every previously fake more/examples/criteria panel opens or displays the complete actual source content.",
+        "Accepted alternative Music answer4, Maths r² qualification and Russian conditional lead-in survive verbatim.",
+        "Question/answer scope and total remain correct after all text is restored."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "The complete pools, shared context, Varus quotation and full guidance must remain available in the approved reader and card; app reading-layout acceptance is pending.",
+      "acceptanceChecks": [
+        "Entire passage/document/choice set verified against source and available before answer.",
+        "Opening the card reveals context needed to understand the task.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No Maths question in this batch.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original names, quotations and punctuation retained. The corrected PDF regions restore full roman-label parentheses and pad printed mark boundaries.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting apostrophe-copy applicability.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealed guidance text and all original source regions are preserved in the source contracts; actual approved-frame answer readability remains pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No app-added question underlining proposed. Original emphasis, including security and morality, remains available in source images.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Both full pools have a50 cap from two25-mark responses, each13/12. Source allocation requirements apply to the complete own task, never automatically to a parent50.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Pericles may be judged in favour, against or a mixture. Catullus/Julia opinions require source support without a prescribed stance or invented position/reason prices.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "No equal division, borrowing, synthetic guidance headers or inferred fixed prices. T4ii follows the documented whole-question discrepancy treatment. Faithful control assessment is separate and Claude-owned.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending, explicit zero, partial, full, saved/restored states and any-two caps require later tests against source. These source records are not numeric-control or runtime acceptance.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    }
+  ],
+  "headingGaps": [
+    "t3iva",
+    "t3ivb"
+  ],
+  "limits": "Source-only proposals. No shared heading/code edits, concrete-card import, independent acceptance, current-frame/control or release acceptance. Claude owns shared assessment and truthful poetry headings."
+}
