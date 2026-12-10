@@ -15,7 +15,8 @@ const {tariffReconciles,rowPartsReconcile,isConfidenceReviewCard,isValidCardId}=
 const results=[];
 for(const c of cards){
  assert.ok(isValidCardId(c.id));assert.ok(tariffReconciles(c),c.id);
- const reference=c.answerPresentation==='reference';assert.equal(isConfidenceReviewCard(c),reference,c.id);
+ const reference=c.answerPresentation==='reference';assert.equal(isConfidenceReviewCard(c),false,c.id+': Classical uses reference presentation, not the legacy Russian/LCVP hold');
+ if(reference)assert.ok(c.rows.every(row=>row.marks===null&&!row.permittedMarks&&!row.parts));
  for(const row of c.rows)if(row.parts){assert.ok(rowPartsReconcile(row));assert.equal(row.publishedAllocations,undefined);}
  results.push({id:c.id,tariffReconciles:true,reference,parts:c.rows.filter(r=>r.parts).map(r=>r.parts.map(p=>({text:p.verbatim,maximum:p.marks}))),numericRows:c.rows.filter(r=>r.permittedMarks&&!r.parts).map(r=>({id:r.id,minimum:r.permittedMarks[0],maximum:r.permittedMarks.at(-1),options:r.permittedMarks.length})),pictureOnQuestion:c.additionalSourceMaterials.filter(s=>s.kind==='source-illustration').every(s=>s.displayInline&&s.sourceFileid==='LC008ALP004EV'),sourceWordsMutated:false});
 }

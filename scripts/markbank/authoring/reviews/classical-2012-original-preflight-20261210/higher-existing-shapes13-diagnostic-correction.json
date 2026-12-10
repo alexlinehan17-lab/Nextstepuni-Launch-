@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-10T18:57:30.979057+00:00",
+  "run": 48621653116,
+  "job": 149421254851,
+  "status": "MODEL_DIAGNOSTIC_HARNESS_CORRECTED_PENDING_RERUN",
+  "observed": "Tariff reconciliation passed up through t7ib, then diagnostic wrongly equated answerPresentation reference with isConfidenceReviewCard.",
+  "sourceEvidence": "Current types/markBank.ts restricts isConfidenceReviewCard to Russian and LCVP; current SessionScreen separately uses wholeResponseAssessment plus answerPresentation reference for Classical.",
+  "correction": "Assert Classical is not the legacy subject-specific hold. Preserve reference presentation and null/unpriced guidance rows; actual UI/callback behavior still requires separate testing.",
+  "cardsChanged": false,
+  "sharedCodeChanged": false,
+  "priorCompletedAcceptance": false
+}

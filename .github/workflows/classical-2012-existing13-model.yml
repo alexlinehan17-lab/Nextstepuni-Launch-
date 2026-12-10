@@ -1,4 +1,4 @@
-name: Classical2012 existing13 model diagnostic
+name: Classical2012 candidate model diagnostics
 permissions:
   contents: read
 on:
@@ -8,6 +8,8 @@ on:
       - .github/workflows/classical-2012-existing13-model.yml
       - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/higher-existing-shapes13-*.json
       - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-higher-existing-shapes13.mjs
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-literature-whole18-*.json
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-ordinary-literature-whole18.mjs
 jobs:
   current-model:
     runs-on: ubuntu-latest
@@ -31,6 +33,11 @@ jobs:
           node-version: 22.23.5
       - name: Reconcile exact candidates against unchanged pinned main
         run: node --experimental-strip-types source/scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-higher-existing-shapes13.mjs
+        env:
+          MODEL_ROOT: ${{ github.workspace }}/model
+          DIAGNOSTIC_OUTPUT: ${{ runner.temp }}/existing13-model
+      - name: Reconcile18 Ordinary whole-response reference candidates
+        run: node --experimental-strip-types source/scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/diagnose-ordinary-literature-whole18.mjs
         env:
           MODEL_ROOT: ${{ github.workspace }}/model
           DIAGNOSTIC_OUTPUT: ${{ runner.temp }}/existing13-model

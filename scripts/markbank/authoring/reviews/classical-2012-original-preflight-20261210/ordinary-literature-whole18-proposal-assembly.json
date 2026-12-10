@@ -1,0 +1,245 @@
+{
+  "at": "2026-12-10T18:55:42.425327+00:00",
+  "status": "WHOLE_RESPONSE_REFERENCE_CANDIDATES_NO_IMPORT_OR_RUNTIME_ACCEPTANCE",
+  "inputBindings": {
+    "ordinary-literature-source-contracts.json": "3a5b38374315aae5095212111db6673a74f48e0351cdb9a186d95f5a947abcc9",
+    "ordinary-literature-source-regions-prepared.json": "4894c6812dab25020a80608422d85c4fb6fb4f73f78c810d552c491d50174968",
+    "ordinary-literature-filings-and25-source-categories.json": "868afb10c89f6f7a2b53efcdfd1d85029abae38539e330a528060ad80f261ed5",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "independentSourceAcceptanceSha256": "e32520d211616f3814d75efd355c3d7b366b45161efe730bf0da71c5ccc75d0d",
+  "candidateCount": 18,
+  "allFilingsSourceAccepted": true,
+  "sourceChecks": [
+    {
+      "id": "clas-2012-ol-t5ia",
+      "requirements": [
+        "Whole25 impression; both Oedipus’ reaction and his accusation required. No staged reaction prices."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t5iia",
+      "requirements": [
+        "Whole30 impression for a reasonably comprehensive meeting account, with all essential details retained."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t5iib",
+      "requirements": [
+        "Whole20 impression; one important point linking asylum in Athens to the revenge plan. No borrowed component split."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t5iv",
+      "requirements": [
+        "Whole50 impression; knowledge of at least THREE characters. This is a whole analytical response, not a finite printed selection pool or character subcards."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6ia",
+      "requirements": [
+        "Whole15 impression; both distrust and destruction of the Horse are required, with no published division of15."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6ib",
+      "requirements": [
+        "Whole25 impression; reasonably detailed serpent attack. Original source says his son; preserve that wording."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6ic",
+      "requirements": [
+        "One whole10 point: Laocoon’s death persuaded the Trojans to bring the Horse inside."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iia",
+      "requirements": [
+        "Whole15 for a straightforward account of the funeral-shroud trick."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iib",
+      "requirements": [
+        "Whole25 impression; complete reunion/test guidance retained without invented priced steps."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iic",
+      "requirements": [
+        "Any one valid opinion supported by reference, whole10. Examples are not compulsory qualities."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iiia",
+      "requirements": [
+        "Whole40 impression for a reasonably full and accurate Cyclops encounter. Do not assign equal prices to narrative events."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iiib",
+      "requirements": [
+        "Whole10; ONE supported reason is required, not both illustrative reasons. Keep the question’s evaluative wording."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6iva",
+      "requirements": [
+        "Whole15 impression; throngs and different treatment of buried/unburied are required, no invented named split."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t6ivb",
+      "requirements": [
+        "Whole10; complete burial condition, ferryman, rejection and hundred-year wandering guidance retained."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t7ia",
+      "requirements": [
+        "Whole35 impression for the complete Sabine-women account. No implied price per event."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t7iia",
+      "requirements": [
+        "Whole30: both losses of Eurydice are required; the condition imposed by Persephone remains complete. No invented15/15 split."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t7iib",
+      "requirements": [
+        "Whole10 for Orpheus’ death; complete published narrative retained without extra prices."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    },
+    {
+      "id": "clas-2012-ol-t7iic",
+      "requirements": [
+        "Whole10 for one explanation supported by reference to this exact poem. Either supported reaction is allowed."
+      ],
+      "sourceSchemeExactExceptLocalPartLabel": true,
+      "sourceQuestionNormalizedExact": true,
+      "sourceRegionsExact": true,
+      "cumulativeCreditGuidanceRetained": true,
+      "sourceToCardIndependentAccepted": false,
+      "runtimeAccepted": false
+    }
+  ],
+  "outputs": {
+    "ordinary-literature-whole18-cards-proposal.json": "0a448f4d610669eddf246cdd47960b0c9d555bd79e4f3b63d52f21c9fd6f9195",
+    "ordinary-literature-whole18-filings-proposal.json": "e32e5b5e25ee0f403478283cabec9c994880aa1a7e3f20150194f06ee0b62025"
+  },
+  "scriptSha256": "95b9a3c85634540c22320050c1fea8604a8a39fc9b1df775f73c277b73971e6e",
+  "excludedFromThisCandidateBatch": [
+    "All four printed allocation cases",
+    "Both conditional50/35 cases",
+    "T7ib limited15marks Impression guidance case requiring honest no-model-answer treatment"
+  ],
+  "sourceControls": "Published whole totals retain questionTotal/reference behavior. No invented narrative-event prices or named split; rows are guidance only. Actual app must preserve reference0/0 save semantics and complete question/answer/source coverage.",
+  "sharedCodeEdits": false,
+  "productImported": false,
+  "remaining": "Independent source-to-card comparison, current-model and actual approvedUI/reader/callback review, fresh main generation/CI and serialized release."
+}

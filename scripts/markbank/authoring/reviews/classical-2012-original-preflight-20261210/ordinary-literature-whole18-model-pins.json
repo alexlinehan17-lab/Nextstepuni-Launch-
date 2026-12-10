@@ -1,0 +1,9 @@
+{
+  "main": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "files": {
+    "types/markBank.ts": "077ec378abb986b9880aebeccb0601bd89e998d6a66153be42ff8c11ca2d3c4f",
+    "utils/markBankPublishedAllocations.mjs": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+  },
+  "cardsSha256": "0a448f4d610669eddf246cdd47960b0c9d555bd79e4f3b63d52f21c9fd6f9195"
+}
