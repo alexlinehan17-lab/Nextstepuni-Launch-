@@ -1,0 +1,185 @@
+{
+  "at": "2026-12-10T17:52:47.149033+00:00",
+  "status": "ORIGINAL_ORDINARY_GENERAL_GUIDANCE_SUPPLEMENT_NOT_CROP_ACCEPTANCE",
+  "sourceContractSha256": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+  "sources": [
+    {
+      "kind": "exampapers",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2012/LC008GLP000EV.pdf",
+      "sha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "bytes": 146409
+    },
+    {
+      "kind": "markingschemes",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2012/LC008GLP000EV.pdf",
+      "sha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "bytes": 527023
+    }
+  ],
+  "generalScheme": {
+    "physicalPages": [
+      3
+    ],
+    "text": "Introduction\n\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of\nhistory, historiography, philosophy, literature of different genres (including epic and lyric poetry) and\ndrama, art and architecture. The questions on the examination paper reflect this variety of\napproaches and skills; the marking scheme is therefore adapted to this differentiation between the\nindividual topics and questions.\n\nIn discursive questions examiners look for points in candidates’ answers which are somewhat\ndeveloped. The level of development is less demanding at Ordinary Level than at Higher Level. In\ngeneral, at Ordinary Level, examiners look for knowledge of the course and an ability to display that\nknowledge.\nFor high or full marks examiners expect that candidates will\n  respond to the command words in the question e.g. comment on, describe, analyse, discuss,\nevaluate, give an opinion, etc.\n  address the question\n   establish a link between the question asked and the prescribed material\n  attempt to express either argument or information\n   fulfil all of the above at some length.\n\nAs stated above, the variety inherent in the syllabus requires variety in the type of question asked and\nin within the marking scheme. This is particularly apparent in the Art and Architecture questions\n(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these\ntopics correct technical terms are expected for full or high marks.\n\nThe allocation of marks for each question and sub-question is set out in the marking scheme below.\nIn addition, as a general principal, the following may be observed:\n\nWhere a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+    "textSha256": "8059855df5ca48fd4729c10fce0950f5385737e6968e9ab69efffb7b9b8c2892",
+    "lines": [
+      {
+        "page": 3,
+        "text": "Introduction",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "history, historiography, philosophy, literature of different genres (including epic and lyric poetry) and",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "drama, art and architecture. The questions on the examination paper reflect this variety of",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "approaches and skills; the marking scheme is therefore adapted to this differentiation between the",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "individual topics and questions.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "developed. The level of development is less demanding at Ordinary Level than at Higher Level. In",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "general, at Ordinary Level, examiners look for knowledge of the course and an ability to display that",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "knowledge.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "For high or full marks examiners expect that candidates will",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "  respond to the command words in the question e.g. comment on, describe, analyse, discuss,",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "evaluate, give an opinion, etc.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "  address the question",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "   establish a link between the question asked and the prescribed material",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "  attempt to express either argument or information",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "   fulfil all of the above at some length.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "in within the marking scheme. This is particularly apparent in the Art and Architecture questions",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "topics correct technical terms are expected for full or high marks.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "In addition, as a general principal, the following may be observed:",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "Where a specified number of points are required, and where candidates have not developed the",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "required number of points but have presented additional less well developed points, they will be",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "rewarded on a cumulative scale.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+        "blankBefore": true
+      },
+      {
+        "page": 3,
+        "text": "open mind in the understanding that a candidate may present material, argument or views which are",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "not set out in the marking scheme but which are equally valid.",
+        "blankBefore": false
+      },
+      {
+        "page": 3,
+        "text": "Examiners will make use of the full range of marks available for each question or sub-question.",
+        "blankBefore": true
+      }
+    ]
+  },
+  "mandatoryAssessmentContext": [
+    "Ordinary Level expects somewhat developed points; its development standard is lower than Higher.",
+    "Where fewer required points are developed but additional less-developed points are supplied, the scheme explicitly rewards them on a cumulative scale. Preserve this alongside the whole guidance; do not silently make the nominal allocation count an absolute cap on valid evidence.",
+    "Other equally valid material, argument or views remain allowed, and the complete published mark range is available."
+  ],
+  "sourceWording": "Retain the printed general principal and in within wording; no silent proofreading.",
+  "remaining": "Original paragraph geometry, actual crops, independent source review, faithful shared controls and current frame."
+}

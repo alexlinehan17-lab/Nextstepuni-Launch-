@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-10T17:54:24.065143+00:00",
+  "status": "ORIGINAL_PARAGRAPH_GEOMETRY_MATCHES_INITIAL_ORDINARY_TRANSCRIPTS",
+  "contracts": 31,
+  "ownAndGeneralParagraphBoundaries": 21,
+  "allSerializedBlankSeparatorsHaveOriginalGaps": true,
+  "allOriginalGapsAbove4PdfPointsHaveSerializedSeparators": true,
+  "gapRangePdfPoints": [
+    8.7106,
+    11.9897
+  ],
+  "geometrySha256": "a257f47395b16a7a9b4436b6bd4559a87fcc124863dca258fdee5f2d98743334",
+  "sourceContractSha256": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+  "generalSupplementSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "scope": "Mechanical exact paragraph/source-line alignment only. No own crop or independent source/control/app acceptance."
+}

@@ -1,0 +1,432 @@
+{
+  "status": "ORIGINAL_GEOMETRY_CANDIDATES_FOR_REVIEW_NOT_AUTOMATIC_ACCEPTANCE",
+  "inputs": {
+    "ordinary-history-source-contracts.json": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "guidanceBlocksChecked": 31,
+  "generalIntroductionChecked": true,
+  "pageBoundaries": "No paragraph break is inferred solely because a paragraph crosses a physical PDF page.",
+  "candidates": [
+    {
+      "label": "t1ia",
+      "page": 4,
+      "precedingLine": "(a)  30 marks. (10, 10, 10)",
+      "newParagraphLine": "Originally, after the Spartan ultimatum, he urged the Athenians not to give in to any demands",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 10.3076,
+      "precedingBBox": [
+        57.63779830932617,
+        89.8595962524414,
+        214.34017944335938,
+        105.68789672851562
+      ],
+      "nextBBox": [
+        77.62074279785156,
+        115.99549102783203,
+        509.3197937011719,
+        130.83029174804688
+      ]
+    },
+    {
+      "label": "t1iia",
+      "page": 4,
+      "precedingLine": "(a)  10 marks",
+      "newParagraphLine": "The Hermae were stone statues of the god Hermes which stood at the entrance of temples and",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 10.3076,
+      "precedingBBox": [
+        57.6378288269043,
+        323.5698547363281,
+        158.5799560546875,
+        339.3981628417969
+      ],
+      "nextBBox": [
+        84.33820343017578,
+        349.70574951171875,
+        510.52783203125,
+        364.5405578613281
+      ]
+    },
+    {
+      "label": "t1iiia",
+      "page": 4,
+      "precedingLine": "Any two of the arguments of the Athenians.",
+      "newParagraphLine": " Be realistic, face facts. Justice depends on power.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.9897,
+      "precedingBBox": [
+        84.33819580078125,
+        557.1559448242188,
+        285.9964904785156,
+        572.2052001953125
+      ],
+      "nextBBox": [
+        110.98212432861328,
+        584.1949462890625,
+        354.94342041015625,
+        599.2329711914062
+      ]
+    },
+    {
+      "label": "t1iiib",
+      "page": 5,
+      "precedingLine": "(b) 20 marks (10, 10)",
+      "newParagraphLine": "Any two of the arguments of the Melians.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 9.7918,
+      "precedingBBox": [
+        91.05780029296875,
+        63.941749572753906,
+        197.2496337890625,
+        79.77005004882812
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        89.56180572509766,
+        279.4255065917969,
+        104.6111068725586
+      ]
+    },
+    {
+      "label": "t1iiib",
+      "page": 5,
+      "precedingLine": "Any two of the arguments of the Melians.",
+      "newParagraphLine": "  Melians appeal to justice and fair play.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 9.8252,
+      "precedingBBox": [
+        84.33779907226562,
+        89.56180572509766,
+        279.4255065917969,
+        104.6111068725586
+      ],
+      "nextBBox": [
+        97.65779876708984,
+        114.43628692626953,
+        289.22314453125,
+        129.47430419921875
+      ]
+    },
+    {
+      "label": "t1iv",
+      "page": 5,
+      "precedingLine": "Demosthenes 25 marks (13, 12)",
+      "newParagraphLine": "Examiners will look for two points from the following:",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.7106,
+      "precedingBBox": [
+        57.63779830932617,
+        242.9217987060547,
+        230.394287109375,
+        257.9710998535156
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        266.6816711425781,
+        336.7552185058594,
+        281.7309875488281
+      ]
+    },
+    {
+      "label": "t1iv",
+      "page": 5,
+      "precedingLine": "participation in the Sicilian Expedition.",
+      "newParagraphLine": "Brasidas 25 marks (13, 12)",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.7729,
+      "precedingBBox": [
+        84.33779907226562,
+        292.8740234375,
+        264.99713134765625,
+        307.7088317871094
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        316.4817810058594,
+        212.3415069580078,
+        331.5310974121094
+      ]
+    },
+    {
+      "label": "t1iv",
+      "page": 5,
+      "precedingLine": "Brasidas 25 marks (13, 12)",
+      "newParagraphLine": "Examiners will look for the following two points:",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.7707,
+      "precedingBBox": [
+        84.33779907226562,
+        316.4817810058594,
+        212.3415069580078,
+        331.5310974121094
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        340.3017578125,
+        311.9853210449219,
+        355.35107421875
+      ]
+    },
+    {
+      "label": "t1iv",
+      "page": 5,
+      "precedingLine": "victory and death there; his unusual personality (for a Spartan!).",
+      "newParagraphLine": "Archidamus 25 marks (13, 12)",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.7129,
+      "precedingBBox": [
+        84.34907531738281,
+        366.4941101074219,
+        375.9983215332031,
+        381.32891845703125
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        390.0417785644531,
+        231.52288818359375,
+        405.0910949707031
+      ]
+    },
+    {
+      "label": "t1iv",
+      "page": 5,
+      "precedingLine": "Archidamus 25 marks (13, 12)",
+      "newParagraphLine": "Two points from the following:",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.7707,
+      "precedingBBox": [
+        84.33779907226562,
+        390.0417785644531,
+        231.52288818359375,
+        405.0910949707031
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        413.8617858886719,
+        230.19065856933594,
+        428.9111022949219
+      ]
+    },
+    {
+      "label": "t2ib",
+      "page": 5,
+      "precedingLine": "(b) 25 marks.",
+      "newParagraphLine": "For high marks, candidates should know the two possible methods mentioned by Arrian (Book 2,",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 8.9254,
+      "precedingBBox": [
+        84.33817291259766,
+        580.5416870117188,
+        151.41087341308594,
+        595.5909423828125
+      ],
+      "nextBBox": [
+        84.33779907226562,
+        604.5162963867188,
+        526.94287109375,
+        619.35107421875
+      ]
+    },
+    {
+      "label": "t3iii",
+      "page": 7,
+      "precedingLine": "coastline, distance from Gaul, mention of Ireland and the Isle of Man.",
+      "newParagraphLine": "(c) 25 marks (13, 12)",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 10.9963,
+      "precedingBBox": [
+        91.54106140136719,
+        90.01764678955078,
+        409.8454284667969,
+        104.8524398803711
+      ],
+      "nextBBox": [
+        91.54106140136719,
+        115.8487319946289,
+        193.1492462158203,
+        130.89804077148438
+      ]
+    },
+    {
+      "label": "t4ia",
+      "page": 7,
+      "precedingLine": "(a)    35 marks. Three developed points (12, 12, 11).",
+      "newParagraphLine": "Answers should cover the main aspects of Julia’s life as well, of course, as her sad death on her",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 10.3076,
+      "precedingBBox": [
+        57.64906311035156,
+        297.5920104980469,
+        349.2757568359375,
+        313.4203186035156
+      ],
+      "nextBBox": [
+        91.01042175292969,
+        323.7279052734375,
+        525.2047119140625,
+        338.5627136230469
+      ]
+    },
+    {
+      "label": "t4ii",
+      "page": 7,
+      "precedingLine": "(a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+      "newParagraphLine": "(b) 10 marks. One point",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 10.8721,
+      "precedingBBox": [
+        57.649078369140625,
+        414.4076232910156,
+        476.92938232421875,
+        429.4569396972656
+      ],
+      "nextBBox": [
+        91.5523452758789,
+        440.3290100097656,
+        209.13558959960938,
+        455.3783264160156
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "Introduction",
+      "newParagraphLine": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0301,
+      "precedingBBox": [
+        77.6173324584961,
+        77.68082427978516,
+        141.96920776367188,
+        92.7301254272461
+      ],
+      "nextBBox": [
+        77.6173324584961,
+        103.76026153564453,
+        537.78955078125,
+        118.59505462646484
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "individual topics and questions.",
+      "newParagraphLine": "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.61734008789062,
+        155.7159423828125,
+        223.49282836914062,
+        170.55075073242188
+      ],
+      "nextBBox": [
+        77.61734008789062,
+        181.69378662109375,
+        502.9263610839844,
+        196.52859497070312
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "   fulfil all of the above at some length.",
+      "newParagraphLine": "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.1458,
+      "precedingBBox": [
+        74.55780029296875,
+        314.71630859375,
+        266.3124694824219,
+        329.5511169433594
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        340.69696044921875,
+        538.2415161132812,
+        355.5317687988281
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "topics correct technical terms are expected for full or high marks.",
+      "newParagraphLine": "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.6177978515625,
+        379.635498046875,
+        375.38623046875,
+        394.4703063964844
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        405.61334228515625,
+        530.0675659179688,
+        420.4481506347656
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "In addition, as a general principal, the following may be observed:",
+      "newParagraphLine": "Where a specified number of points are required, and where candidates have not developed the",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0866,
+      "precedingBBox": [
+        77.6177978515625,
+        418.6304931640625,
+        380.297119140625,
+        433.4653015136719
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        444.5518798828125,
+        508.59423828125,
+        459.3866882324219
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "rewarded on a cumulative scale.",
+      "newParagraphLine": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.6177978515625,
+        470.52972412109375,
+        225.6722412109375,
+        485.3645324707031
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        496.507568359375,
+        528.4755249023438,
+        511.3423767089844
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "not set out in the marking scheme but which are equally valid.",
+      "newParagraphLine": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0866,
+      "precedingBBox": [
+        77.6177978515625,
+        522.4854125976562,
+        366.9863586425781,
+        537.3201904296875
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        548.4067993164062,
+        511.8007507324219,
+        563.2415771484375
+      ]
+    }
+  ]
+}
