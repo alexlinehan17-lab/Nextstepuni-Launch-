@@ -1,0 +1,468 @@
+[
+  {
+    "id": "clas-2011-hl-t8ia",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t8ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t8ia-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "A",
+    "photographRegions": [
+      "photograph-A"
+    ],
+    "assessmentKind": "twoExplicitPoints",
+    "publishedValues": [
+      5,
+      5
+    ],
+    "sourceContract": "Type lekythos5 and function oil-storage (also grave offering)5; do not require both function alternatives.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ib",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t8ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t8ia-question"
+    ],
+    "schemeRegions": [
+      "t8ib-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "A",
+    "photographRegions": [
+      "photograph-A"
+    ],
+    "assessmentKind": "point",
+    "publishedValues": [
+      5
+    ],
+    "sourceContract": "Amasis / The Amasis Painter, exact accepted alternative names.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ic",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t8ic-question"
+    ],
+    "contextEvidenceRegions": [
+      "t8ia-question"
+    ],
+    "schemeRegions": [
+      "t8ic-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "A",
+    "photographRegions": [
+      "photograph-A"
+    ],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      5,
+      5,
+      5
+    ],
+    "sourceContract": "Describe full wedding scene AND at least one artistic-quality comment; all original guidance retained.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8id",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t8id-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t8id-scheme",
+      "general-valid-points"
+    ],
+    "photograph": null,
+    "photographRegions": [],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      7,
+      7,
+      6
+    ],
+    "sourceContract": "Black Figure technique: full original clay/wash/silhouette/incision/accessory-colour guidance. No dependency on A required.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iia",
+    "totalMarks": 5,
+    "questionRegions": [
+      "theatre-stem",
+      "t8iia-question"
+    ],
+    "contextEvidenceRegions": [
+      "theatre-stem"
+    ],
+    "schemeRegions": [
+      "t8iia-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "B",
+    "photographRegions": [
+      "photograph-B"
+    ],
+    "assessmentKind": "point",
+    "publishedValues": [
+      5
+    ],
+    "sourceContract": "Location Epidauros.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iib",
+    "totalMarks": 5,
+    "questionRegions": [
+      "theatre-stem",
+      "t8iib-question"
+    ],
+    "contextEvidenceRegions": [
+      "theatre-stem"
+    ],
+    "schemeRegions": [
+      "t8iib-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "B",
+    "photographRegions": [
+      "photograph-B"
+    ],
+    "assessmentKind": "publishedPartialCredit",
+    "publishedValues": [
+      0,
+      3,
+      5
+    ],
+    "sourceContract": "Polykleitos the Younger5; Polykleitos3; no invented1/2/4.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iic",
+    "totalMarks": 20,
+    "questionRegions": [
+      "theatre-stem",
+      "t8iic-question"
+    ],
+    "contextEvidenceRegions": [
+      "theatre-stem"
+    ],
+    "schemeRegions": [
+      "t8iic-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "B",
+    "photographRegions": [
+      "photograph-B"
+    ],
+    "assessmentKind": "fourNamedDefinitions",
+    "publishedValues": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "sourceContract": "Skene/Orchestra/Parados/Theatron each5; retain original spelling Parados in question, parodos in scheme. Each full meaning; no inferred partial substeps.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iid",
+    "totalMarks": 20,
+    "questionRegions": [
+      "theatre-stem",
+      "t8iid-question"
+    ],
+    "contextEvidenceRegions": [
+      "theatre-stem"
+    ],
+    "schemeRegions": [
+      "t8iid-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "B",
+    "photographRegions": [
+      "photograph-B"
+    ],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      7,
+      7,
+      6
+    ],
+    "sourceContract": "Three developed points; full theatre-staging/capacity/sight/acoustics/seating/long-use guidance.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iiia",
+    "totalMarks": 5,
+    "questionRegions": [
+      "stele-stem",
+      "t8iiia-question"
+    ],
+    "contextEvidenceRegions": [
+      "stele-stem"
+    ],
+    "schemeRegions": [
+      "t8iiia-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "C",
+    "photographRegions": [
+      "photograph-C"
+    ],
+    "assessmentKind": "point",
+    "publishedValues": [
+      5
+    ],
+    "sourceContract": "Stele as grave monument.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iiib",
+    "totalMarks": 25,
+    "questionRegions": [
+      "stele-stem",
+      "t8iiib-question"
+    ],
+    "contextEvidenceRegions": [
+      "stele-stem"
+    ],
+    "schemeRegions": [
+      "t8iiib-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "C",
+    "photographRegions": [
+      "photograph-C"
+    ],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      9,
+      8,
+      8
+    ],
+    "sourceContract": "Full sculptural description, sphinx/capital/finial/relief/height/youth/girl/pomegranate/aryballos retained.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iiic",
+    "totalMarks": 5,
+    "questionRegions": [
+      "stele-stem",
+      "t8iiic-question"
+    ],
+    "contextEvidenceRegions": [
+      "stele-stem"
+    ],
+    "schemeRegions": [
+      "t8iiic-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "C",
+    "photographRegions": [
+      "photograph-C"
+    ],
+    "assessmentKind": "publishedPartialCredit",
+    "publishedValues": [
+      0,
+      2,
+      5
+    ],
+    "sourceContract": "Middle Archaic period580-535BC full5; just archaic2. No invented1/3/4.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iiid",
+    "totalMarks": 15,
+    "questionRegions": [
+      "stele-stem",
+      "t8iiid-question"
+    ],
+    "contextEvidenceRegions": [
+      "stele-stem"
+    ],
+    "schemeRegions": [
+      "t8iiid-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "C",
+    "photographRegions": [
+      "photograph-C"
+    ],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      5,
+      5,
+      5
+    ],
+    "sourceContract": "Three of all indicative period features; one response, no feature-combination cards.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8iva",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t8iva-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t8iva-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "D",
+    "photographRegions": [
+      "photograph-D"
+    ],
+    "assessmentKind": "partialCreditInterpretationPending",
+    "publishedValues": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "sourceContract": "Literal: The bronze charioteer(3)atDelphi. Charioteer=2; total5. Preserve source and reconcile full/partial semantic contract independently; no invented separatelypricedDelphi rule.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_CHARIOTEER_PARTIAL_CREDIT_INTERPRETATION_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ivb",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t8ivb-question"
+    ],
+    "contextEvidenceRegions": [
+      "t8iva-question"
+    ],
+    "schemeRegions": [
+      "t8ivb-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "D",
+    "photographRegions": [
+      "photograph-D"
+    ],
+    "assessmentKind": "point",
+    "publishedValues": [
+      5
+    ],
+    "sourceContract": "Commemorate chariot-race victory / votive offering after a race, source alternatives.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ivc",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t8ivc-question"
+    ],
+    "contextEvidenceRegions": [
+      "t8iva-question"
+    ],
+    "schemeRegions": [
+      "t8ivc-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "D",
+    "photographRegions": [
+      "photograph-D"
+    ],
+    "assessmentKind": "publishedPartialCredit",
+    "publishedValues": [
+      0,
+      2,
+      5
+    ],
+    "sourceContract": "Early Classical480-450BC full5; just classical2. No invented1/3/4.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ivd",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t8ivd-question"
+    ],
+    "contextEvidenceRegions": [
+      "t8iva-question"
+    ],
+    "schemeRegions": [
+      "t8ivd-scheme",
+      "general-valid-points"
+    ],
+    "photograph": "D",
+    "photographRegions": [
+      "photograph-D"
+    ],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      7,
+      7,
+      6
+    ],
+    "sourceContract": "Full period-characteristic guidance, hollow-castbronze/anatomy/expression/drapery/suspendedmotion.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t8ive",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t8ive-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t8ive-1-scheme",
+      "t8ive-2-scheme",
+      "general-valid-points"
+    ],
+    "photograph": null,
+    "photographRegions": [],
+    "assessmentKind": "publishedAllocations",
+    "publishedValues": [
+      5,
+      5,
+      5
+    ],
+    "sourceContract": "Complete hollowcasting method spansscheme15-to16. Alloy andfinishing continuation essential; no image dependency required.",
+    "proposedAssessment": "Full exact own guidance before source-backed point, discrete partial-credit or flexible published-allocation controls as applicable. Never invent named-event prices, unsupported partial values or sibling totals.",
+    "independentAcceptance": false,
+    "runtimeImportGate": "INDEPENDENT_SOURCE_TAXONOMY_AND_SHARED_CONTROL_PLUS_OWN_RUNTIME_QA_REQUIRED"
+  }
+]

@@ -1,0 +1,295 @@
+{
+  "at": "2026-12-03T18:26:29.190084+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "705aa40bfc71db3f5f94f40e8efef7e78ea69b6c66c478b5769c53c298c85916",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t7ia",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Propertius personal lyric/elegiac treatment of love and moods; none of eight discovery labels describes this task. Not epic heroes, funerary practice, philosophy or politics."
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Propertius poetic humour and supporting poems; no suitable eight-label discovery heading."
+    },
+    {
+      "id": "clas-2011-hl-t7ii",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Livy civic virtues of early Romans and their exemplary social identity, evidenced in historical extracts: Power and Identity."
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Horace satirical journey narrative, not heroic epic or mythology. None of eight headings accurately describes it."
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Horace personal character through satirical journey poem, not historical political identity or philosophy. Discovery gap."
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Ovid personal misery in exile, not funerary practice or historical power merely because exile occurred. Literary poetry discovery gap."
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "canonicalReason": "Printed2011 Topic7 Writers of the Augustan Age under the ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Comparison of Ovid poetic moods across personal poems, not mythology merely because mythic figures appear. Literary poetry discovery gap."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher original PDFs verified; no recording/video. Later public-route checks required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "QuestionPDF5,schemePDF12/13/14,generalPDF3. Sixteen own original crops actually viewed; Ovid(b) continuation complete."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions legible; approved phone/laptop app proof remains required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Both Ovid tasks retain full shared poem/exile/BlackSea/AD8 statement. Horace(b) requires neutral poem identity from(a), no sibling command or35mark total."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Seven separately assessed35/15/50/35/15/25/25 tasks. No separate cards for optional poems/traits or combinations."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid. Literal Three poems/Four points/Four developed points and allocation order retained."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Propertius(a) THREE poems, humour at leastTWO; Livy at leastTHREE extracts; Ovid comparison at leastTHREE other poems. Full candidate pools and general valid-other-points preserved, not all titles mandatory."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete whole-response guidance, no named-poem/trait checkboxes or invented fact prices."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exact literary comparison/evidence commands and all authors/titles retained. No taxonomy or maintenance explanation in student question."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact35/15/50/35/15/25/25 and vectors12+12+11,8+7,13+13+12+12,9+9+9+8,8+7,9+8+8,9+8+8.200practice total notwholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No drawing dependency; textual scheme revealed after attempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All seven have published marks and guidance; no automatic keyword credit. Descriptor contract shared implementation pending."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Propertius attitudes/humour, Livy admirable qualities, Horace description versus character, Ovid own misery versus comparative mood kept separate. Source minimum-text counts retained."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Each correct own scheme complete. Ovid(b) PDF14 adds light-hearted/cynical/ghastly despair and Unfair exception; preserve all. No adjacent Epic or GreekArt guidance."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long Horace account/Ovid comparison needs full readable approved scrolling and controls in all modes."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no Maths-specific diagram issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original punctuation, titles and proper names preserved; do not silently modernize scheme spelling."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All16 own source crops actually legible; final answer/control UI pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful underlining omitted or decorative underline added."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own35/15 and25/25 totals, notparent50. Livy own50."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No invented opinion/reason split or separate marks per named poem/trait. Required support does not create new priced tasks."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Published whole-response allocations and exact descriptors; no mandatory named poems, fixed trait prices or combinations."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full and integer ranges, full descriptor/qualifications need actual approved normal/Study phone/laptop light/dark proof after shared control acceptance."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t7ia-question-page5-own-original.png",
+      "sha256": "510e3ff14851dbca392a5bf2c7f42a9df9e0859781ef67addc6e2659d39225f4",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ia-scheme-page12-own-original.png",
+      "sha256": "0f43410451e725b57ccc013bd940227427c55484b45776c2b1f8536bfb5ebcdd",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ib-question-page5-own-original.png",
+      "sha256": "72898259fa692306506d1ff899171f009b8d00b2f319382f714ad03c62b7b83f",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ib-scheme-page12-own-original.png",
+      "sha256": "f8b75a832b657819420629b1366944dc2b01e4a92d9290b74d4311310f62ae22",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ii-question-page5-own-original.png",
+      "sha256": "606c0bbb037ba06539ede2fac7cf37f5bef298cb8cc47ed993a6bc17fe394acd",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ii-scheme-page13-own-original.png",
+      "sha256": "b19fd06a1df14fb2f380fa7d8a5f5d6911d2c9a21aefd4643722961c692cc972",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iiia-question-page5-own-original.png",
+      "sha256": "edcfb490f07ba06bf10ad361db02fccff10ec8dc891db09d8aa0a37e71d8f373",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iiia-scheme-page13-own-original.png",
+      "sha256": "f1161bb7033fc1f6302565ab8a0404c7f00bf692df25959e15fbd3f3af29da8d",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iiib-question-page5-own-original.png",
+      "sha256": "e2790c405e51d3833fd1497751363cf7a518899cefa512099e6d1d4372723bca",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iiib-scheme-page13-own-original.png",
+      "sha256": "6d881a8f18984093fc0bffde1c32bd1be9214653d296b73bc839f40cb5aa825a",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iva-question-page5-own-original.png",
+      "sha256": "1f1a8b9c62f623346c9bbdff5ed762c9be81667435ef2a80a4322680f03abe31",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7iva-scheme-page13-own-original.png",
+      "sha256": "51c9c19c316d9f77d676abe7e76786aad22aab2f9a9b34a38b3a66134e4a64ab",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ivb-question-page5-own-original.png",
+      "sha256": "33e0aa33e621e9797a630472be6a3bd3923ddf5de1c04f829ed0fd832220a399",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ivb-scheme-page13-own-original.png",
+      "sha256": "324338d428965d4d41f2570d447370a089a806719e5ac3dd4673062c093cee79",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "t7ivb-scheme-page14-own-original.png",
+      "sha256": "1ec4c47e0875fd1c971a970a511c6cd6d6cf7ae4678780bb789f64e6f5dc73b6",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    },
+    {
+      "image": "shared-ovid-stem-own-original.png",
+      "sha256": "bf98da82a2a4813401f2fec3168dd0cf20ba46dffaf3028943224bcbfe3fccc3",
+      "actuallyViewed": true,
+      "finding": "Complete own original command/marks or guidance, no neighbouring assessed task. Shared Ovid statement retained and(b) continuation ordered across13/14."
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, poetry discovery gap and Ovid13-to14 continuation were visible in STATUS summaries; no blindness claim. Scheme12/general3 already actually viewed during Topic6 review; paper5 andscheme13/14 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No author packet/current per-question map read. Six poetry discovery gaps require shared taxonomy resolution before import, without forcing a wrong heading or dropping cards. Descriptor control review, own runtime/approvedvisual/finalmainCI/live still required."
+}

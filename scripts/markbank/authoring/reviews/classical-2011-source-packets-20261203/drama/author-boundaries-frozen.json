@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-03T17:46:49.528014+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC5_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453",
+  "sourceExposure": "Fivefullpages actual/inherited-byte-exact. AdjacentTopic4/6originalcontentvisible. Priorcatalogmetadata exposure includedcoarse2011Topic5 GreekDrama headings; no currentauthored/runtime orper-questionfilingfile inspected. Independentoriginal-firstpeerrequired.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t5ia",
+      "ref": "Topic 5(i) Q(a)",
+      "marks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Two developedpoints; Theban confidenceinOedipus, fullSphinx/pastleadership/promptness/sympathy guidance and textualsupport. No fixedpriceperlistedquality.",
+      "necessaryContext": "Retain fullsharedYou cannot equalthegods...quotation andSophocles/OedipustheKing attribution."
+    },
+    {
+      "proposedId": "clas-2011-hl-t5ib",
+      "ref": "Topic 5(i) Q(b)",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Allowagreement/disagreement/mixed stance andwell-arguedmalevolentfate-onlyview; fullreference/quotationbackingoftraits. Noforcedagree orsingleanswer.",
+      "necessaryContext": "The play resolves via fullsharedOedipusquotation/attribution, retained withown(b), no20marksiblingcommand."
+    },
+    {
+      "proposedId": "clas-2011-hl-t5ii",
+      "ref": "Topic 5(ii)",
+      "marks": 50,
+      "publishedAllocations": [
+        18,
+        17,
+        15
+      ],
+      "assessmentBoundaryReason": "Three developedpoints; BOTHcharactersANDchorus waradvice, fullrestorationofcitizenship/Council400/Alcibiades/peace-offercontext. Do notfileasmilitaryhistory merelywar keyword.",
+      "necessaryContext": "Ownquestion fullFrogs/AthensSparta settingandbothinstruction."
+    },
+    {
+      "proposedId": "clas-2011-hl-t5iii",
+      "ref": "Topic 5(iii)",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "assessmentBoundaryReason": "AnalyseJasoncharacterwithatleastFOURaspects supportedbyspecificJasonMedeaencounters; full8indicativequalities. Oneanalyticalresponse, nochoose4combinations orfixednamedtraitprices.",
+      "necessaryContext": "Ownquestion namesEuripides/Medeaandfulltask."
+    },
+    {
+      "proposedId": "clas-2011-hl-t5iv",
+      "ref": "Topic 5(iv)",
+      "marks": 50,
+      "publishedAllocations": [
+        17,
+        17,
+        16
+      ],
+      "assessmentBoundaryReason": "Three developedpoints; fullrangeofcharactersviews/mortality/Prometheuscontrast/Io andtextualreferences. FullschemePDF10to11. Schemeerroneouslyrepeats(iii), retainedinoriginalcrop and documented; ownpaper(iv) governsidentity.",
+      "necessaryContext": "Retain fullmanwhoselifeisbutadayquoteandAeschylus/PrometheusBoundattribution."
+    }
+  ],
+  "selection": "Five separatelymarkedtasks; nofinitepaperchoicepool. Atleastfourcharacteraspectsdoesnotgeneratecombinations. Oedipusstancechoicesstayone30marktask.",
+  "sourceCorrectionPolicy": "Originalschemeheading(iii)forPrometheuspaper(iv) remainsvisibleinownsource; do notsilentlyeditPDForassociatewithJason.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes"
+}

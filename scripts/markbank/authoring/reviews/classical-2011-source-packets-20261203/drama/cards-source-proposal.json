@@ -1,0 +1,992 @@
+[
+  {
+    "id": "clas-2011-hl-t5ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5ia",
+    "questionRef": "2011 HL Topic 5(i) Q(a)",
+    "questionText": "(a) Why do the Thebans have such a high opinion of Oedipus?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 10, 10 Two developed points\n\nCandidates should explain how the Thebans put their trust in Oedipus because of past events involving the Sphinx. They might mention his leadership qualities, his promptness in tackling the problem of the plague and his devotion to and sympathy for his people. The citizens are confident that the man of experience can rid the city of the plague. Candidates should show knowledge of this story and be able to back it up with references or quotations.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.10095012,
+            0.95426906,
+            0.12589074
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.10248312,
+            0.13182898,
+            0.95426906,
+            0.15558195
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.16666667,
+              0.75757576,
+              0.83986928,
+              0.89772727
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5ib",
+    "questionRef": "2011 HL Topic 5(i) Q(b)",
+    "questionText": "(b) Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with reference to the play.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nThis question calls for the agreement or disagreement of the candidate – or a mixture of both. Candidates may find it easier to agree with this suggestion. Qualities which should be mentioned (and backed up with references/quotations) are his intelligence; his persistence; his self-confidence; his desire to help his people. If a candidate argued very well that, in fact, the sole cause of Oedipus’ downfall was a malevolent fate, regardless of his character, that would be accepted as a valid view.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.10095012,
+            0.95426906,
+            0.12589074
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.10248312,
+            0.16152019,
+            1.0,
+            0.20071259
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.22979798
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(ii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5ii",
+    "questionRef": "2011 HL Topic 5(ii)",
+    "questionText": "The play Frogs was written and performed when Athens was at war with Sparta. What advice on the war did Aristophanes give to the Athenians through the characters and chorus in the play?",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Three developed points 18, 17, 15\n\nThe question refers to both characters and chorus. Candidates will be expected to address both of these elements.\n\nAristophanes makes a number of references to the war between Athens and Sparta. Athens is doing very badly and is under very strong pressure. The debate is raging about a peace offer from Sparta with the extreme democrats rejecting it. The playwright, towards the end of Act 1 makes a strong plea for the restoration of citizenship to those men who had participated in the Council of 400. They had erred, but Athens now needs their talents to weather the storm. He also urges (through the character of Aeschylus) that Alcibiades be invited back to Athens. In the final choral piece, Aristophanes makes his most explicit demand for the acceptance of the peace offer.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "18",
+            "marks": 18,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "17",
+            "marks": 17,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "15",
+            "marks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.22209026,
+            1.0,
+            0.26128266
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.23611111,
+              0.83986928,
+              0.45833333
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(iii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5iii",
+    "questionRef": "2011 HL Topic 5(iii)",
+    "questionText": "From your reading of the encounters between Jason and Medea in Euripides’ play, Medea, analyse the aspects of Jason’s character that contribute to his downfall.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 13,13,12,12.\n\nThis question calls for analysis. Candidates will be required to engage with that aspect of the question and not just present a narrative of the story. Application of their knowledge of the story to analyse will be expected for high marks.\n\nAspects of his character, at least four of which should be included, are: his arrogance; his disloyalty; his self-regard; his disregard of the oath he has taken; his social climbing; his ignorance of his first wife’s character and capabilities; his gullibility; his lack of care for his children. Characteristics must be supported with specific examples from the encounters between Jason and Medea.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.28147268,
+            0.95426906,
+            0.32066508
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.49747475,
+              0.83986928,
+              0.68686869
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(iv)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5iv",
+    "questionRef": "2011 HL Topic 5(iv)",
+    "questionText": "“... man whose life is but a day.” (Aeschylus, Prometheus Bound).\n\nDiscuss the views of the human race revealed by the characters in Aeschylus’s play.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks Three developed points 17, 17, 16\n\nThis question calls for a discussion and for reference to the views of the characters. For high marks, candidates will be expected to engage with the full range of this question.\n\nEssentially candidates need to show the views of the majority of the characters in the play as shown in the quotation. Zeus wanted to wipe out the race; Hermes despises humans; even the characters in the play who are on Prometheus’s side regard humans as a waste of time and are horrified that he gave them fire. In contrast, Prometheus himself never regrets what he has done for humans. His opinion of them is very different and he is proud of the help he gave them. In fact, of course, he created them and so perhaps they\n\nare an extension of his ego. Very important here is the one feature of humans which makes them useless for most of the characters i.e. their mortality. References/ quotations to the text should be used to back up ideas. Mention might be made of Io as the only human in the play.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "17",
+            "marks": 17,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "17",
+            "marks": 17,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "16",
+            "marks": 16,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.34204276,
+            0.95426906,
+            0.38123515
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.72474747,
+              0.83986928,
+              0.93055556
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.16540404
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

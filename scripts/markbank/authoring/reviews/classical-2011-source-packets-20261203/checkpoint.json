@@ -1,0 +1,118 @@
+{
+  "at": "2026-12-03T20:41:03.285003+00:00",
+  "status": "PORTABLE_SOURCE_CHECKPOINT_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
+  "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "packets": [
+    {
+      "topic": "alexander",
+      "tasks": 7,
+      "sourceProposalSha256": "5c555808e5035b2674a196ae1a780b9d7c6c0db9cdf4f48a73d30ca6ca6d9554",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "republic",
+      "tasks": 7,
+      "sourceProposalSha256": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "historians",
+      "tasks": 6,
+      "sourceProposalSha256": "4b74a2adccbfdd6e3056bb55878700894a12f3d836a27261cb45496176e37b50",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "drama",
+      "tasks": 5,
+      "sourceProposalSha256": "9fc259be5eeefc0d6010b9fa15f13e5f848edc4c9aacfc566fa448525ced2168",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "epic",
+      "tasks": 6,
+      "sourceProposalSha256": "7e569376cb81c1880548702846355b290e0407eb632f5a0e95b7a59de354c544",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "augustan",
+      "tasks": 7,
+      "sourceProposalSha256": "257c38550af9dc02897215e1a65f2046818e88ee441d93221906f2adb295c29d",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted with explicit remaining assessment/taxonomy gates",
+      "runtimeImported": false
+    },
+    {
+      "topic": "greek-art",
+      "tasks": 17,
+      "sourceProposalSha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted all17 source boundaries and charioteer source-only whole-response0/2/3/5 semantics; shared control and12 taxonomy gaps plus own UI/runtime/live gates remain.",
+      "runtimeImported": false
+    },
+    {
+      "topic": "philosophy",
+      "tasks": 9,
+      "sourceProposalSha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe",
+      "sourceOnly": true,
+      "independentSourceReview": "All nine source/filing contracts reconciled; own assessment/UI/runtime/live remain.",
+      "runtimeImported": false
+    },
+    {
+      "topic": "roman-art",
+      "tasks": 14,
+      "sourceProposalSha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635",
+      "sourceOnly": true,
+      "independentSourceReview": "Accepted all14 source boundaries, questions, guidance and source regions; shared controls,5 taxonomy gaps, original U+F0B7 list rendering and own UI/runtime/live gates remain.",
+      "runtimeImported": false
+    }
+  ],
+  "proposedTasks": 78,
+  "sourceArtifacts": 873,
+  "sourceManifestSha256": "fb2ea19d5e04b66a3df63b493d44baa732b0d845c73cb42db24bd4f6d3af6f2f",
+  "sourceOnly": true,
+  "noSubjectCompletionClaim": true,
+  "remaining": [
+    "Exact descriptor/five-allocation controls require shared-owner implementation and acceptance. Current314 approval covers only four Athens fixtures, outside these packets.",
+    "Republic Catullus andsixAugustanpoetry andtwelveGreekart discovery headings need shared taxonomy resolution.",
+    "Epic voyages notation12,12,12,14(4+3/4+3) andminor-pointcredit assessment contract held.",
+    "Greek Art charioteer whole-response0/2/3/5 contract supplement remains proposed until independent reconciliation; original proposal and contracts snapshot preserved.",
+    "Every imported task requires canonical/runtime/approved-design/latestmainCI andserializedowner+peerlive.",
+    "Roman Art fourteen source proposals, comparison discovery tags and five urban/art discovery gaps require independent source review. No2011paper/runtimecompletionclaim."
+  ],
+  "portability": "All listed files byte-identical copied; manifest maps original absolute paths to portable paths. OriginalPDFs included once. Historical scripts retain original absolute paths as evidence; verification uses onlyrelative packaged paths.",
+  "previousCheckpoint": {
+    "head": "0cc29135330b21fecdc5e15d139cdf19f722b401",
+    "checkpointSha256": "93a3eb69f385a8ac14f89c6186c58b63016c7f08a290baa6d8e13104fcbef330",
+    "sourceManifestSha256": "f8605fa184c6608a1dbb3556c63ada7c9c3d7a91c338db95e7f9f2ee6143ae12",
+    "all692PriorArtifactsPreservedByteExact": true
+  },
+  "formattingSuccessor": {
+    "priorHead": "670c5ce0ad900238e49c787c63baa679d9cc6b33",
+    "receipt": "roman-art/source-proposal-spacing-correction.json",
+    "sha256": "1dae89528704d136f0557ec319f554dd4066a0e43d3a99f01832f99060401146",
+    "change": "One source header/paragraph boundary restored. All normalized words/marks and other13 whole Roman Art proposals exact; no source/assessment decision change."
+  },
+  "evidenceSuccessor": {
+    "priorHead": "75b1c43da51ff70cead2597122673a64ad49d60f",
+    "all802PriorArtifactsPreservedByteExact": true,
+    "addedArtifacts": 52,
+    "scope": "Greek Art and Philosophy independent review; proposed charioteer whole-response tier supplement; complete Higher original-page sweep and control inventory; explicit Ordinary wrong-document source hold. No new runtime cards or shared code.",
+    "ordinarySourceHold": "Corpus marking-scheme file is actually a question paper. Correct Ordinary scheme not recovered; no Ordinary task boundary/filing/proposal/import acceptance."
+  },
+  "sourceReconciliationSuccessor": {
+    "previousHead": "0e8fb18fe2c22f731adb94bf10c5145717e3d87a",
+    "previousArtifactsByteExact": 854,
+    "newArtifacts": 19,
+    "changes": "RomanArt independent source reconciliation; Greek charioteer whole-response source semantics; source-only next28 existing-control eligibility;24 taxonomy gaps; unsuccessful Ordinary source recovery. No runtime, UI or live acceptance."
+  }
+}

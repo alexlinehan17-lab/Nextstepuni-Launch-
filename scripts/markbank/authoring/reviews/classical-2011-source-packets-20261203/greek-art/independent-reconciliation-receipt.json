@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T19:50:14.287433+00:00",
+  "status": "SOURCE_AND_FILINGS_RECONCILED_WITH_CHARIOTEER_ASSESSMENT_HELD",
+  "independentReceipt": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/independent-source-reconciliation.json",
+    "sha256": "104a02d31c8d1007bfeef92b90018049d775a196a739b30236e3b17f997f9b07"
+  },
+  "rehashes": {
+    "receiptDependencies": 13,
+    "originalPdfs": 3,
+    "ownCrops": 42,
+    "peerOriginalCrops": 42,
+    "nativeSheets": 7
+  },
+  "ownSourceReview": "All17 tasks, complete guidance,75source references and all25 categories reconcile. Four Greek Drama and one Funerary discovery entries supported; twelve gaps retained. Original source and pixel review evidence read; no new whole-page image inspection claimed here. Charioteer crop actually re-viewed this turn.",
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "remaining": [
+    "Concrete charioteer whole-response tier source contract reconciliation",
+    "Shared assessment and own current approved UI, runtime and live acceptance",
+    "Twelve discovery taxonomy gaps"
+  ]
+}

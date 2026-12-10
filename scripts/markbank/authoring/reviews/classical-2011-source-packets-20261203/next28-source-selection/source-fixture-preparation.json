@@ -1,0 +1,587 @@
+{
+  "at": "2026-12-03T20:03:09.977Z",
+  "status": "EXACT_SOURCE_FIXTURES_FOR_SHARED_ELIGIBILITY_AND_OWN_UI_REVIEW_ONLY",
+  "tasks": 28,
+  "publishedAllocationTasks": 24,
+  "wholeReferenceTasks": 3,
+  "wholeCriterionTasks": 1,
+  "sourceProposalChanges": 0,
+  "filingChanges": 0,
+  "helperSha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+  "priorCandidateSha256": "edebff568df1f556bbe5963363143e56638cb4e995ffcca93f046f5033f3729e",
+  "pins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/cards-source-proposal.json",
+      "sha256": "5c555808e5035b2674a196ae1a780b9d7c6c0db9cdf4f48a73d30ca6ca6d9554"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/assessment-contracts.json",
+      "sha256": "23c0020c86e2a0b502649f33754b9090b87f931705f3528a81d179ff784f8099"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/author-boundaries-frozen.json",
+      "sha256": "8c2a807a41b9a9a7c16e05120cd0b3745f2e1b4cf628e2a674d6aa4acc72d9a9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/author-filings-frozen.json",
+      "sha256": "29a3f1ce502628c2e2a5a179e96ca32ad232bfe1111cd4fd4407930572953daf"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/audit-25-source-checks.json",
+      "sha256": "a90fe075beb810502c3312a6e66c4cf8f22890a876d90a67672e9f8e51c01658"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/regions.json",
+      "sha256": "7a54c87e79fe5fc9276be454e46bfdc681fb26948d9011cc43d3f4e0fa5aaf2d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/cards-source-proposal.json",
+      "sha256": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/assessment-contracts.json",
+      "sha256": "cb095c6141cf90fe07eacf5de253af42f359f3163d5587b3a9a16faecc469204"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/author-filings-frozen.json",
+      "sha256": "3113b7a020adc8c981be6aba35951bd051f359e2ce4d7ad8ea387c2c7e1c7f5e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/audit-25-source-checks.json",
+      "sha256": "fd6115c66a881996f337dd2da9a842b4ab2659770df7eff231f50bea66391277"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/regions.json",
+      "sha256": "e2cf7245db239c4f42796a5e5572a46514e06e93ab88e129612b0f88bbb7b948"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/cards-source-proposal.json",
+      "sha256": "4b74a2adccbfdd6e3056bb55878700894a12f3d836a27261cb45496176e37b50"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/assessment-contracts.json",
+      "sha256": "1d45a1722e5153d7797fecfbe1b51054f66fc5b9f7872ad49a3fb341059ce923"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/author-boundaries-frozen.json",
+      "sha256": "ec034c4fc1abd0be3a171e3957d1726a3c8afd85dba796902eb955d210de5694"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/author-filings-frozen.json",
+      "sha256": "fc44d24ada36dd9a73b05a6bdaea1ca6cd86aced7abf27264be4e9b2b9d81ffd"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/audit-25-source-checks.json",
+      "sha256": "b87852968b050a38044097da7c74434bd0c10b49a9321e7978e22cd7e608a96d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/regions.json",
+      "sha256": "2909e3aa37adff121ed9686e76398652a06fbff29d9fe90d5a23ef1d4c38e4e1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/cards-source-proposal.json",
+      "sha256": "9fc259be5eeefc0d6010b9fa15f13e5f848edc4c9aacfc566fa448525ced2168"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/assessment-contracts.json",
+      "sha256": "53f185082dfb113167abab4dc1555298b06027316eaa409cf6242f117b0ffc2a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/author-boundaries-frozen.json",
+      "sha256": "66c179260ceb7ab66381bfae7d4cbf77443523228fdbd4d1646f3f55ed409a4f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/author-filings-frozen.json",
+      "sha256": "1d5ce600276630bc2ef4739d95336fe470ba1cacb2101c8d313812bcac8e7206"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/audit-25-source-checks.json",
+      "sha256": "11881013fc9e71ff63c733b75a1bfcd72055c3b643ec1ba50796831e4b8674e3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/regions.json",
+      "sha256": "186e470859fc712825f89f2fe097f0a4ba88554afd96c1c32e875a89426b9525"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/cards-source-proposal.json",
+      "sha256": "7e569376cb81c1880548702846355b290e0407eb632f5a0e95b7a59de354c544"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/assessment-contracts.json",
+      "sha256": "d80e57491c9132c19d736d87f78b85c8f435a80045d42a421dbe6a6bedfc18a2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/author-boundaries-frozen.json",
+      "sha256": "feae3f3272fd056094ecb974049243c765afd8fb1103d725bb05ea68f8d133b2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/author-filings-frozen.json",
+      "sha256": "bbf070c66566b61a8834ebbd89af485a465e3bb97ff6fbfb801fa8bf7154cfff"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/audit-25-source-checks.json",
+      "sha256": "45f4dfbebaf0ba7c5e0fd83c60d253b1d98ee741a153bbecd47e12043b02a9bd"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/regions.json",
+      "sha256": "cc99baf8409218825b944e0e302243724c512dc9fe2fae15773aca1828861f53"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/cards-source-proposal.json",
+      "sha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/assessment-contracts.json",
+      "sha256": "5e3f0ff173f2701429511fd7b37c816f0aad9a74a5eb4d9d05ac6a320c02c599"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/author-boundaries-frozen.json",
+      "sha256": "fe6b5a22d91c5a59ab5dc6344d1d8321f893bdb4009fca3d2d73ee51331329f9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/author-filings-frozen.json",
+      "sha256": "94bf66b4533852dad6464ddde9f23b66c4e7577a7763fd93436d05954cdfaa05"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/audit-25-source-checks.json",
+      "sha256": "7a07682c6eea95da02b50ddd4ac5c02ad39b827db2a1291df65268708bfbc22c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/regions.json",
+      "sha256": "bbcc0b8878467b400a486a9895814c2303df4c27a7f302d9a895a501bba5e904"
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "cards-source-fixture.json",
+      "sha256": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808"
+    },
+    {
+      "file": "filings-source-fixture.json",
+      "sha256": "e6055b630e399df10877afeae51e39322ba2204bc915ae2422b3d0b4b8d724ca"
+    },
+    {
+      "file": "assessment-source-fixture.json",
+      "sha256": "7cbbdeab4aa26d8156a309eeabaafa3083eee7a5d0eb00dc2ab3352aa189f51e"
+    }
+  ],
+  "eligibility": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "182db25d1f2b4c79bd3e1db2d37f937572e0809f08b21d3efd2e72e604d628ef",
+      "totalMarks": 50,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "6a381c25053ee67f10f56e3f8c291989bacd9793ecad9583243d96350c0ec17c",
+      "totalMarks": 30,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "f8164e7ae6c2e678208a32b02ea0079f62e4adfc8b3e9b54a46dde9ec371c9e7",
+      "totalMarks": 20,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "c668e1330cb56d73c8b05094c13708cc00b821c7431ef2982151902c5894f425",
+      "totalMarks": 10,
+      "controlFamily": "whole-criterion",
+      "allocationVector": null,
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "e3b78e435fec54b68fa6e78b3591028c8742d56cc3e737b0d97c5702bcbb1d15",
+      "totalMarks": 40,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        14,
+        13,
+        13
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "da9fc5d7e20a489febfa184f597157eaac424f8b8e41e770b8504c45a2a5ea23",
+      "totalMarks": 20,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        7,
+        7,
+        6
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "topic": "alexander",
+      "wholeSourceProposalSha256": "06ec2ab7329e15278f8fbd6a9f39ba2c3884d80d99ec595775eb332463fc463b",
+      "totalMarks": 30,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3ia",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "7128aba40328c81adf60c91b12fef7252b9b811362460f7ca330ae473ddd3701",
+      "totalMarks": 30,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "cab05f463bc00d0df8f2df805e3641ea793475b767bbdd1738cb0ac3dd814b14",
+      "totalMarks": 20,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        7,
+        7,
+        6
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "d8d09d835b7bc9a8bb794e90feefced2f775e7a9eb19e4d0c4313986e812e71b",
+      "totalMarks": 15,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        8,
+        7
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "32982f5731c7bce28e7ee1c1f125d3ee0778fe30d60cc4dbdf207e88c7d6b287",
+      "totalMarks": 25,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        9,
+        8,
+        8
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "831b72b270c9e35c76c2d521a0078ce55c198726581058a8e66cdb5cecd2a6ea",
+      "totalMarks": 10,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        5,
+        5
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "topic": "republic",
+      "wholeSourceProposalSha256": "16106de1ddd2bbb8073a7dcf8ff576701904a97c1d30f19fd7c8a003e2905128",
+      "totalMarks": 50,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "topic": "historians",
+      "wholeSourceProposalSha256": "97a3d310b05b56214920960853ac9ccd27f866e877b270cdab60fca3f768aa97",
+      "totalMarks": 15,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        8,
+        7
+      ],
+      "sourceReconciliationSha256": "993f11a47ccf6485ebc4f1f557f68cb4879311889e23dcd825a1963b70d07ed8",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "topic": "historians",
+      "wholeSourceProposalSha256": "61dac43e5e2e3c82de6aa90c4ea39e0ffb55ebb5459e41853b3508c9513b9187",
+      "totalMarks": 10,
+      "controlFamily": "whole-question-reference",
+      "allocationVector": null,
+      "sourceReconciliationSha256": "993f11a47ccf6485ebc4f1f557f68cb4879311889e23dcd825a1963b70d07ed8",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "topic": "drama",
+      "wholeSourceProposalSha256": "5ec7ad4902a1723f3cf6a567525df213780e9c40fd49022ec5848a24ea13ff3f",
+      "totalMarks": 30,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "ef5fc8b296465fb3c93ff022755dee91bfb9c2ccd6f3b4cca7f97a1ab93902dc",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "topic": "drama",
+      "wholeSourceProposalSha256": "bb56ede351865535283157694e3acc61203f922fc90b447b36b562ac78073742",
+      "totalMarks": 50,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceReconciliationSha256": "ef5fc8b296465fb3c93ff022755dee91bfb9c2ccd6f3b4cca7f97a1ab93902dc",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t6ia",
+      "topic": "epic",
+      "wholeSourceProposalSha256": "d1ca2973d3467fd6262fe31e9856fcce338167f5c8bfcaf241f18bd544fcff71",
+      "totalMarks": 30,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "topic": "epic",
+      "wholeSourceProposalSha256": "62aff41457657cce170419b0fa08e3b5bc6e4ac9486a0168425eef9d26fc4532",
+      "totalMarks": 20,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        10,
+        10
+      ],
+      "sourceReconciliationSha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "topic": "epic",
+      "wholeSourceProposalSha256": "63766a2d857a813f50a944a7fc4a04e3cc889bb464a2bf8e4f40dfaec5185037",
+      "totalMarks": 25,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        9,
+        8,
+        8
+      ],
+      "sourceReconciliationSha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9ia",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "ba1b1f440004c061b5080076b9d75eef4f5a8ccaf4cf0d5fd1b6095cff45c6e0",
+      "totalMarks": 25,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        9,
+        8,
+        8
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "875018f07f53f81d4dc65a9540d5d13c229cf7ef66055f4eb3eb30b57b0941ee",
+      "totalMarks": 10,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        5,
+        5
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "eb2f77fc8022907c99987c1aacdf836625df4646ec1093939c82a9fb5ca09851",
+      "totalMarks": 15,
+      "controlFamily": "whole-question-reference",
+      "allocationVector": null,
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "043d6f5563309b240ae21de01e9f33b94a30b6671f92ed580b457e4f1779e751",
+      "totalMarks": 15,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        5,
+        5,
+        5
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "66dfb78eff3bc97f1b7ff302dd627adf13e13d2277af4049db4d3dc46475e546",
+      "totalMarks": 20,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        7,
+        7,
+        6
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "ec86c964cddabbe73f1e39afed0fa207bc3c96ee637d78ef8910954c5d6f31fe",
+      "totalMarks": 15,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        8,
+        7
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "dbc62737cbf64e1e6643f4b2e1212407c93d14f015d3237d27b5ca00b215a7c6",
+      "totalMarks": 35,
+      "controlFamily": "published-allocations",
+      "allocationVector": [
+        12,
+        12,
+        11
+      ],
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "topic": "philosophy",
+      "wholeSourceProposalSha256": "630583d9579e5bc91bab7cf1a4d85849ca737553af948615e009c4404994ffef",
+      "totalMarks": 15,
+      "controlFamily": "whole-question-reference",
+      "allocationVector": null,
+      "sourceReconciliationSha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3",
+      "sharedControlAcceptance": false,
+      "ownUiAcceptance": false
+    }
+  ],
+  "excluded": [
+    "Republic Catullus and all other unresolved discovery filings",
+    "All descriptor/five-allocation rows not recognized by the unchanged314 helper",
+    "Epic voyage notation and unresolved assessment semantics",
+    "Greek/Roman Art photographs and partial-tier contracts requiring separate proof"
+  ],
+  "remaining": [
+    "Explicit shared-owner eligibility review of these exact28 fixtures; accepted Athens fixtures do not grant approval to these tasks.",
+    "Canonical import and complete source/runtime preservation checks.",
+    "Own current approved phone/laptop light/dark normal and Study review, all full content, exact source readers and numeric/pending/save behaviour.",
+    "Current main integration, required CI, serialized production and both owner and independent live verification."
+  ],
+  "priority": "Combined516 production closure first. No additional runtime branch or app changes in this preparation."
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "clas-2011-hl-t7ia",
+    "totalMarks": 35,
+    "questionRegions": [
+      "t7ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t7ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      12,
+      12,
+      11
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Three poems12/12/11; all eight prescribed poems and mood range retained, no named-poem prices or combinations.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7ib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t7ib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t7ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. At least two poems for humour; all indicative examples retained.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7ii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t7ii-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t7ii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Four developed points13/13/12/12, at least three extracts and full four-extract list; no four mandatory named qualities.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7iiia",
+    "totalMarks": 35,
+    "questionRegions": [
+      "t7iiia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t7iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      9,
+      9,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Four points9/9/9/8, complete journey narrative and exact original wording.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7iiib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t7iiib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t7iiia-question"
+    ],
+    "schemeRegions": [
+      "t7iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Full personality guidance; named source poem supplied as neutral context.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7iva",
+    "totalMarks": 25,
+    "questionRegions": [
+      "ovid-stem",
+      "t7iva-question"
+    ],
+    "contextEvidenceRegions": [
+      "ovid-stem"
+    ],
+    "schemeRegions": [
+      "t7iva-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Full shared printed Ovid stem and own misery guidance; illustrative myth names not extra tasks.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t7ivb",
+    "totalMarks": 25,
+    "questionRegions": [
+      "ovid-stem",
+      "t7ivb-question"
+    ],
+    "contextEvidenceRegions": [
+      "ovid-stem"
+    ],
+    "schemeRegions": [
+      "t7ivb-scheme-1",
+      "t7ivb-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Full shared stem and comparative guidance across scheme13/14; at least three other poems from full five-poem list, all moods and Unfair exception.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

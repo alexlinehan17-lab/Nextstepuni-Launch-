@@ -1,0 +1,127 @@
+[
+  {
+    "id": "clas-2011-hl-t6ia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t6ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Three of full four indicative event groups, one30mark account and three10mark allocations; no combination cards.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6ib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t6ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t6ia-question"
+    ],
+    "schemeRegions": [
+      "t6ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Opinion required for full marks; preserve full contrast and optional Calypso example.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6iia",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t6iia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6iia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Books2to6 in question, mainly2/3/6 in scheme; preserve all role/destiny guidance.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6iib",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t6iib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6iib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Three developed points9/8/8; full fatherhood discussion and all possible named examples retained.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6iii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t6iii-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6iii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      12,
+      12,
+      12,
+      14
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. PROVISIONAL ONLY: literal12/12/12/14 (4+3/4+3) and accumulation-of-minor-points instruction remain exact. Four top-level controls alone are NOT accepted until independent interpretation and shared-owner assessment reconciliation; no runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false,
+    "unresolvedSuballocationNotation": "(4+3/4+3)",
+    "runtimeImportGate": "INDEPENDENT_SOURCE_AND_SHARED_CONTROL_RECONCILIATION_REQUIRED"
+  },
+  {
+    "id": "clas-2011-hl-t6iv",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t6iv-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6iv-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Four features13/13/12/12, examples from BOTH epics. Full indicative feature pool; no fixed named-feature checklist.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T19:33:40.315822+00:00",
+  "status": "HOLD_WRONG_DOCUMENT_IN_MARKING_SCHEME_CORPUS_LOCATION",
+  "paperPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008GLP000EV.pdf",
+  "paperSha256": "21b4253741ef812cc20bffd445e5bf224047dd377d293e932b163f9bc6c206b3",
+  "claimedSchemePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+  "claimedSchemeSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+  "paperPages": 8,
+  "claimedSchemePages": 8,
+  "allEightNormalizedPageTextsMatchPaper": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "actuallyInspectedClaimedSchemePages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "decision": "Preserve both files unchanged; recover and verify authoritative Ordinary marking scheme before source-boundary/scoring decisions. No authored/runtime/filings consulted or modified."
+}

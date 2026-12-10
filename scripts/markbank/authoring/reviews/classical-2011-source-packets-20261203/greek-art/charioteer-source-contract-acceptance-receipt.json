@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T20:09:33.256641+00:00",
+  "status": "SOURCE_SEMANTIC_HOLD_RESOLVED_ONLY",
+  "peerSha256": "22be4eb2c1fcb15f3b0a6bd271a292710055f3bc0d63c3df1752fc44e33f06f3",
+  "peerDependenciesRehashed": 5,
+  "contractSha256": "7c745178631c359e68c59fbf87049627ea33e9b312d9689c3bbe914e8eecf781",
+  "allowedMarks": [
+    0,
+    2,
+    3,
+    5
+  ],
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "remaining": "Implement/prove exact replacement/rejection/pending/persistence behaviour and own approved normal/Study phone/laptop light/dark source/control/save-return checks, whole runtime/routes/latestCI/live. Twelve discoverytaxonomy gaps remain."
+}

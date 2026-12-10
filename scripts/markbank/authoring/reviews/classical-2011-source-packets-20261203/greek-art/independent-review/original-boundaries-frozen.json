@@ -1,0 +1,1245 @@
+{
+  "at": "2026-12-03T18:31:58.163079+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "2086e800ea1719fa13bc3ec638854dc1f3126717f52499d3e42766aa2c7839c5",
+  "actualFullPagesViewed": [
+    "questionPDF5",
+    "schemePDF14",
+    "schemePDF15",
+    "schemePDF16",
+    "generalPDF3",
+    "PaperX1",
+    "PaperX2",
+    "PaperX3",
+    "PaperX5"
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate17 tasks, PaperX004 dependency, partial-credit notation and proposed taxonomy gaps visible in STATUS summaries; no blindness claim. Question5/scheme14/general3 already actually viewed during Topic7; other full source pages first read here. Eight standalone discovery labels already known.",
+  "scope": "Seventeen separately assessed tasks, four optional50mark questions;200practice coverage is not wholepaper300.",
+  "globalDirection": "Candidates may make valid points other than those listed in these notes (schemePDF3).",
+  "sourceReader": "Mainquestion file000 is distinct from PaperX004. A page1,B page2,C andD page3; D is two original image objects whose whole combined photograph must remain. Full attribution fromPaperX5 preserved. Own shared B/C statements and neutral A/D references, no sibling commands or answer identities. Hollowcasting complete15-to16.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t8ia",
+      "printedTask": "ia",
+      "maxMarks": 10,
+      "assessmentKind": "fixedParts",
+      "publishedValues": [
+        5,
+        5
+      ],
+      "photograph": "A",
+      "sourceQualifications": "Type AND function, explicit5 each. Complete Lekythos/oil/grave-offering wording; no mandatory both function examples.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            343.0,
+            565.0,
+            364.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.40736342042755347,
+            0.9492289032785197,
+            0.4323040380047506
+          ],
+          "text": " \n(i) \n(a) Identify the type of vase shown in Photograph A on Paper X and say what its function was. \n(10) \n ",
+          "image": "t8ia-question-page5-own-original.png",
+          "sha256": "056b9f9e2fe066c904a7bb029d0a8b96a03084a54ffbb1dfb9c36c84757f573d"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            173.0,
+            542.0,
+            195.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.21843434343434343,
+            0.8856209150326797,
+            0.24621212121212122
+          ],
+          "text": " \n(i) \n(a) \nLekythos (5) used for storing oil (also a grave offering) (5).   (10 marks) \n ",
+          "image": "t8ia-scheme-page14-own-original.png",
+          "sha256": "87f667b3655de44be693f0b070e214842f6e369a3f46767a7584921c84b445d7"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "printedTask": "ib",
+      "maxMarks": 5,
+      "assessmentKind": "binaryCriterion",
+      "publishedValues": [],
+      "photograph": "A",
+      "sourceQualifications": "Amasis OR The Amasis Painter, whole5. Neutral identification of vase as PhotographA needed; no answer supplied.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            365.0,
+            565.0,
+            386.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.4334916864608076,
+            0.9492289032785197,
+            0.4584323040380047
+          ],
+          "text": " \n(b) Name the painter of this vase. \n \n(5) \n ",
+          "image": "t8ib-question-page5-own-original.png",
+          "sha256": "16664c49cdd70def17e754d02f976157f38f8a064ff2238fe1481c54540fde22"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            212.0,
+            542.0,
+            234.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.2676767676767677,
+            0.8856209150326797,
+            0.29545454545454547
+          ],
+          "text": " \n \n \n(b) \nAmasis was the painter of the vase. The Amasis Painter.          (5 marks) \n ",
+          "image": "t8ib-scheme-page14-own-original.png",
+          "sha256": "98876d63c3c52c364f36a3df888b71d7bd8d1ddd0023d530352dcf943ed1b42b"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "printedTask": "ic",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "photograph": "A",
+      "sourceQualifications": "Scene AND artistic quality; at leastone artistic-quality comment, full guidance, no invented scene10/quality5 split.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            387.0,
+            565.0,
+            408.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.45961995249406173,
+            0.9492289032785197,
+            0.4845605700712589
+          ],
+          "text": " \n \n(c) Describe the scene depicted on the vase and comment on its artistic quality. \n(15) \n \n ",
+          "image": "t8ic-question-page5-own-original.png",
+          "sha256": "f93366a96edfbc51457f7055e57f2d5a851db1f00f65ac059cbb3a040015e21f"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            251.0,
+            542.0,
+            350.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.31691919191919193,
+            0.8856209150326797,
+            0.44191919191919193
+          ],
+          "text": " \n \n \n(c) \n15 marks \n5, 5, 5 \n \nThe vase depicts a wedding procession with standing figures, horses and people seated \non a cart. Examiners will expect at least one comment on artistic quality e.g. mannered \ngrace, attention to detail including the beauty of garments, the embellishment of \ncarefully combed hair which extends even to the manes and tails of horses. Elegance of \ncomposition, beautiful decoration with a specific example of same.      \n ",
+          "image": "t8ic-scheme-page14-own-original.png",
+          "sha256": "ff2578bcbc4e5dc0e8006f52059c572ab491985ead4002066d0cc5422a2f671f"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "printedTask": "id",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "photograph": null,
+      "sourceQualifications": "Black Figure production technique is self-contained. Full clay/wash/silhouette/incision/colours and Richter citation.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            409.0,
+            565.0,
+            430.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.4857482185273159,
+            0.9492289032785197,
+            0.5106888361045131
+          ],
+          "text": " \n \n \n(d) Briefly outline the technique used in the production of Black Figure vases. \n(20) \n ",
+          "image": "t8id-question-page5-own-original.png",
+          "sha256": "29e7db4faf90deca507e88804a7a983d4bba012751e446016e38f63d503eb3dd"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            354.0,
+            542.0,
+            427.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.44696969696969696,
+            0.8856209150326797,
+            0.5391414141414141
+          ],
+          "text": " \n \n(d) \n20 marks \n7, 7, 6  \n \nDecoration was applied while the clay was hard. The surface was covered with a thin \nwash which gave it a glossy reddish colour. The design was painted in black silhouette \nwith incised details and white and dark red accessory colours. See Richter p.319.            \n \n  ",
+          "image": "t8id-scheme-page14-own-original.png",
+          "sha256": "47ec0e57d1663c5616f0152ad51ad4cc493f881ca849f430b2f4e71fe352c9c7"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "printedTask": "iia",
+      "maxMarks": 5,
+      "assessmentKind": "binaryCriterion",
+      "publishedValues": [],
+      "photograph": "B",
+      "sourceQualifications": "Epidauros whole5. Shared printed Greek-theatre/PhotographB statement retained, no location answer in context.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            463.0,
+            565.0,
+            484.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5498812351543944,
+            0.9492289032785197,
+            0.5748218527315915
+          ],
+          "text": " \n \n(a) Where is this theatre located? \n \n(5) \n ",
+          "image": "t8iia-question-page5-own-original.png",
+          "sha256": "257058cb9e0c42ead1370624fdc565424558e6a29ccd07a8055d92d30ea31b3a"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            470.0,
+            542.0,
+            492.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5934343434343434,
+            0.8856209150326797,
+            0.6212121212121212
+          ],
+          "text": " \n(ii)       (a) Epidauros.    (5 marks) \n ",
+          "image": "t8iia-scheme-page14-own-original.png",
+          "sha256": "ab21005bd971fdb212ddca1aca863054a8d2ffceaa23ab61e258bf8507125b5e"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "printedTask": "iib",
+      "maxMarks": 5,
+      "assessmentKind": "printedTier",
+      "publishedValues": [
+        0,
+        3,
+        5
+      ],
+      "photograph": "B",
+      "sourceQualifications": "Polykleitos the Younger5; Polykleitos3. No invented intermediate1/2/4. Full shared theatre context.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            484.0,
+            565.0,
+            506.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5748218527315915,
+            0.9492289032785197,
+            0.6009501187648456
+          ],
+          "text": " \n(b) Name the architect of this theatre. \n \n(5) \n ",
+          "image": "t8iib-question-page5-own-original.png",
+          "sha256": "5a73459709517702b825409d4aa54a5eb3817b23372de6d7336bf1a4ac1eb355"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            496.0,
+            542.0,
+            517.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6262626262626263,
+            0.8856209150326797,
+            0.6527777777777778
+          ],
+          "text": " \n(b) Polykleitos the Younger. (5 marks)  Polykleitos  (3 marks) \n ",
+          "image": "t8iib-scheme-page14-own-original.png",
+          "sha256": "0997eab53b4987a4a4e50aebfaf202c983ea6f003012f370fd7c5c4bd98f5ead"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "printedTask": "iic",
+      "maxMarks": 20,
+      "assessmentKind": "fixedParts",
+      "publishedValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "photograph": "B",
+      "sourceQualifications": "Four named terms each5, all required; explicit4x5, not free choice. Paper Parados versus scheme parodos retained literally. Complete four definitions.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            506.0,
+            565.0,
+            528.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6009501187648456,
+            0.9492289032785197,
+            0.6270783847980997
+          ],
+          "text": " \n(c) Explain the terms:  Skene, Orchestra, Parados, Theatron. \n \n(20) \n ",
+          "image": "t8iic-question-page5-own-original.png",
+          "sha256": "863a6f3d5d4ce5749e69226be7cc5594fb08b22a51f2cdfe62aa6a38a8911551"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            522.0,
+            542.0,
+            595.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6590909090909091,
+            0.8856209150326797,
+            0.7512626262626263
+          ],
+          "text": " \n(c) (4 x 5 marks) \n \nSkene: stage building with podium and changing area; orchestra: circular area in front of \nthe skene; parodos: two entrance passages with doorways through which the audience \nand  chorus entered; theatron: the viewing area in the theatre.   \n ",
+          "image": "t8iic-scheme-page14-own-original.png",
+          "sha256": "fb4cc474b319f94768e1d70aef5b920ca628f70c1a4c9b152692ecdc81e3a622"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "printedTask": "iid",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "photograph": "B",
+      "sourceQualifications": "Literal Three developed points7,7,6. Complete performance/capacity/sight/acoustics/actors/orchestra/access/longevity guidance. Own theatre context.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            528.0,
+            565.0,
+            550.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6270783847980997,
+            0.9492289032785197,
+            0.6532066508313539
+          ],
+          "text": " \n(d) In what ways was this theatre suited to the staging of drama in ancient Greece? \n(20) \n ",
+          "image": "t8iid-question-page5-own-original.png",
+          "sha256": "5e0230a7864f37be9534fc500001094a68b79bd6a9447ec478e1995b6726b9c5"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            599.0,
+            542.0,
+            725.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.7563131313131313,
+            0.8856209150326797,
+            0.9154040404040404
+          ],
+          "text": " \n(d)  \n20 marks \nThree developed points 7, 7, 6 \n \nCandidates should mention the huge capacity of the theatre as drama was a central part \nof the life of the polis and had a huge audience; the design which enabled clarity of \nviewing and of listening for 14,000 people; the raised area for the actors and space in the \norchestra possibly for choral dancing or for extra seating; the well-designed seating area \nwith radial axes for easy movement of the audience to their seats. Candidates might also \nmention how this design has lasted down through the centuries for public performance \nareas.             \n ",
+          "image": "t8iid-scheme-page14-own-original.png",
+          "sha256": "8c541dc5e58af66063b6a33a36709f9300297cfc0a7d35a790660fe74939c93c"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "printedTask": "iiia",
+      "maxMarks": 5,
+      "assessmentKind": "binaryCriterion",
+      "publishedValues": [],
+      "photograph": "C",
+      "sourceQualifications": "Stele grave monument whole5. Shared printed PhotographC statement retained.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            582.0,
+            565.0,
+            604.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6912114014251781,
+            0.9492289032785197,
+            0.7173396674584323
+          ],
+          "text": " \n \n(a) What was the function of a stele? \n \n(5) \n ",
+          "image": "t8iiia-question-page5-own-original.png",
+          "sha256": "43f1851d1783196114a46d175fce55a16f10d91acbb03e0cc9e0fb725cbc9834"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            83.0,
+            542.0,
+            105.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.10479797979797979,
+            0.8856209150326797,
+            0.13257575757575757
+          ],
+          "text": " \n(iii) \n(a)  A stele was a grave monument.   (5 marks) \n ",
+          "image": "t8iiia-scheme-page15-own-original.png",
+          "sha256": "d56c6cc70cd69b2a15799bb6ea57dd45ce9493e7ab048336c81964ec93aeaf0d"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "printedTask": "iiib",
+      "maxMarks": 25,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        9,
+        8,
+        8
+      ],
+      "photograph": "C",
+      "sourceQualifications": "Full stele description including Sphinx/capital/finial/relief, size, youth/girl/pomegranate/aryballos and athlete explanation. Complete C includingtop/base.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            604.0,
+            565.0,
+            626.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7173396674584323,
+            0.9492289032785197,
+            0.7434679334916865
+          ],
+          "text": " \n \n(b) Give a full description of this piece. \n \n(25) \n ",
+          "image": "t8iiib-question-page5-own-original.png",
+          "sha256": "bcb1fa58d8825960a2d9028a3b938765a54736b09e844fdac5def9e7c6d1419f"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            122.0,
+            542.0,
+            221.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.15404040404040403,
+            0.8856209150326797,
+            0.27904040404040403
+          ],
+          "text": " \n \n(b)  \n25 marks \n 9,8,8.  \n \nCandidates should describe the sculpture using the following terms: large and elaborate \nSphinx carved fully in the round typical of its period; cavetto capital; finial; shallow \nrelief carving.   Hair, stance, smile, side view similar to kouros.    (Stele over four metres \nhigh.  A youth accompanied by a small girl. Youth holds a pomegranate in his left hand, \nwhile the aryballos that characterises him as an athlete hangs from his wrist. ) \n ",
+          "image": "t8iiib-scheme-page15-own-original.png",
+          "sha256": "6b7b5386886bc91f67cf977a6c37c122b9b894b5d7b929c890a837a1ca223702"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "printedTask": "iiic",
+      "maxMarks": 5,
+      "assessmentKind": "printedTier",
+      "publishedValues": [
+        0,
+        2,
+        5
+      ],
+      "photograph": "C",
+      "sourceQualifications": "Middle Archaic580–535BC whole5; just archaic2. No unsupported intermediate scores.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            626.0,
+            565.0,
+            648.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7434679334916865,
+            0.9492289032785197,
+            0.7695961995249406
+          ],
+          "text": " \n \n(c) Name the period of Greek sculpture to which this stele belongs. \n \n(5) \n \n ",
+          "image": "t8iiic-question-page5-own-original.png",
+          "sha256": "6e401c4310c351783a4989636fc991b4a99fbd895e02fe5133e26c863afd6bd4"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            225.0,
+            542.0,
+            285.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.2840909090909091,
+            0.8856209150326797,
+            0.35984848484848486
+          ],
+          "text": " \n \n (c)  \n5 marks \n \n \nThe stele belongs to the Middle Archaic Period 580 – 535 BC.  2 marks for just \n“archaic”.     \n ",
+          "image": "t8iiic-scheme-page15-own-original.png",
+          "sha256": "7520b479ba428cc09860c4e9d0371f62709339c293260e98555ed29651ff56bd"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "printedTask": "iiid",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "photograph": "C",
+      "sourceQualifications": "THREE of full feature pool, not all features or fixed named-feature checklist. Own period not supplied as an answer in question context.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            648.0,
+            565.0,
+            670.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7695961995249406,
+            0.9492289032785197,
+            0.7957244655581948
+          ],
+          "text": " \n \n \n(d) What are the features of this stele that are typical of its period? \n                                                  (15) \n \n ",
+          "image": "t8iiid-question-page5-own-original.png",
+          "sha256": "075e9fea3cfcb9b365123187444ddee8aa7346a20f365593d5cd2468a0532b05"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            289.0,
+            542.0,
+            415.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.3648989898989899,
+            0.8856209150326797,
+            0.523989898989899
+          ],
+          "text": " \n               (d)  15 marks \n5, 5, 5 \n \nThree of the following should be referred to: The Sphinx, instead of being seated flat on \nthe capital, has a more realistic cat-like crouched position than the sphinxes of the early \narchaic era; the capital of the stele is taller in contrast to earlier stelai. The relief carving \nis very lively and shows some rounded or contoured modelling of musculature, unlike \nearly archaic sculpture; the faces of the sphinx and of the two figures are definitely \narchaic with pronounced archaic smiles; bulbous eyes; hair is extremely stylised and \ndecorative; a middle archaic feature is the displacement of the plaits of the Sphinx’s hair.  \n \n ",
+          "image": "t8iiid-scheme-page15-own-original.png",
+          "sha256": "6e9207b63b7e12311c8eb9b775833c1a28477ba380d541501e16ef1aeec61a75"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "printedTask": "iva",
+      "maxMarks": 5,
+      "assessmentKind": "printedTierReconciliationRequired",
+      "publishedValues": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "photograph": "D",
+      "sourceQualifications": "Literal The bronze charioteer(3)atDelphi. Charioteer=2;(5marks). Independent reading supports whole-response alternatives: genericCharioteer2, bronzeCharioteer3, completeidentifiedstatue5. This is an interpretation to reconcile with concrete contract, not separately priced Delphi2 or additive2+3. Keep exact source visible and require shared assessment semantics if unsupported.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            676.0,
+            565.0,
+            698.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.8028503562945368,
+            0.9492289032785197,
+            0.828978622327791
+          ],
+          "text": " \n(iv) \n(a) Identify the statue shown in Photograph D on Paper X. \n     \n    (5) \n ",
+          "image": "t8iva-question-page5-own-original.png",
+          "sha256": "875d8e780999c359e8b017387baaf215b6759ed4f231bea8415facc80bb4ac1a"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            457.0,
+            542.0,
+            480.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.577020202020202,
+            0.8856209150326797,
+            0.6060606060606061
+          ],
+          "text": " \n(iv) \n(a)       The bronze charioteer (3) at Delphi. Charioteer = 2;  (5 marks) \n ",
+          "image": "t8iva-scheme-page15-own-original.png",
+          "sha256": "5e37af80d21dbe61463d7bee7cd3e85f09b93e5addbafca4f78be63b5e8bc385"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "printedTask": "ivb",
+      "maxMarks": 5,
+      "assessmentKind": "binaryCriterion",
+      "publishedValues": [],
+      "photograph": "D",
+      "sourceQualifications": "Commemorates chariot-race victory / Richter votive offering afterrace, whole5. Neutral PhotographD identity context, not a sibling identify command.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            698.0,
+            565.0,
+            720.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.828978622327791,
+            0.9492289032785197,
+            0.8551068883610451
+          ],
+          "text": " \n       \n(b) What was its purpose? \n \n(5) \n \n ",
+          "image": "t8ivb-question-page5-own-original.png",
+          "sha256": "12c68b4d19f1436deda89eeeeb327a34784f5aa6212b1dfa8c2e8ea111bbd493"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            483.0,
+            542.0,
+            518.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6098484848484849,
+            0.8856209150326797,
+            0.6540404040404041
+          ],
+          "text": " \n(b)        Its purpose was to commemorate a victory in a chariot race. Richter says     \n‘erected as a votive offering after a race’. \n(5 marks) \n ",
+          "image": "t8ivb-scheme-page15-own-original.png",
+          "sha256": "bca4424410a6f4b9ad16f2e98c9d108ceb0cfe7f0cc18461948c4137351f8542"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "printedTask": "ivc",
+      "maxMarks": 5,
+      "assessmentKind": "printedTier",
+      "publishedValues": [
+        0,
+        2,
+        5
+      ],
+      "photograph": "D",
+      "sourceQualifications": "Early Classical480–450BC whole5; justclassical2. No invented intermediate scores.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            720.0,
+            565.0,
+            742.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.8551068883610451,
+            0.9492289032785197,
+            0.8812351543942993
+          ],
+          "text": " \n \n \n(c) To which period of Greek sculpture does this statue belong? \n \n(5) \n ",
+          "image": "t8ivc-question-page5-own-original.png",
+          "sha256": "9c576958c4638d2a5d76b9385cc4f014e0c9d21d26dfc24e760eaf3832dc3ef3"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            522.0,
+            542.0,
+            557.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6590909090909091,
+            0.8856209150326797,
+            0.7032828282828283
+          ],
+          "text": " \n(c) \nIt belongs to the Early Classical period of Greek sculpture 480-450 BC.  \nTwo marks for just “classical”.  (5 marks) \n ",
+          "image": "t8ivc-scheme-page15-own-original.png",
+          "sha256": "974034c0cdfe80fa690f3c568d4de0fabf980682a7c1ce07bd463048e03c50a1"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "printedTask": "ivd",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "photograph": "D",
+      "sourceQualifications": "Full hollowcast/realisticbody/noblesolemnexpression/drapery/suspendedmotion guidance. Whole D body retained, no guessed period in stem.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            742.0,
+            565.0,
+            764.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.8812351543942993,
+            0.9492289032785197,
+            0.9073634204275535
+          ],
+          "text": " \n(d) What features of this statue are typical of its period? \n                                                  (20) \n ",
+          "image": "t8ivd-question-page5-own-original.png",
+          "sha256": "5db2fc4b17391f887b37d8f78315dca66afdf610115fe2302b4fe4fb5a4be529"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            561.0,
+            542.0,
+            635.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.7083333333333334,
+            0.8856209150326797,
+            0.8017676767676768
+          ],
+          "text": " \n \n(d) \n20 marks \n7, 7, 6  \n \nTypical of its period are: the fact that it is hollow-cast bronze; the extremely realistic \nobservation of the human form; the noble, solemn mood and expression; the simple, \nnatural rendering of drapery; suspended motion.                \n ",
+          "image": "t8ivd-scheme-page15-own-original.png",
+          "sha256": "a3d64e2190262e8be613effef78c41d9cc6e0214ddc9bd728e59a14c516d847b"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "printedTask": "ive",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "photograph": null,
+      "sourceQualifications": "Self-contained hollowcasting bronze technique. Complete15-to16 continuation including outer mould, alloy, pouring, cooling, chipped mould and finishing. No drawing requirement invented.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            764.0,
+            565.0,
+            786.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.9073634204275535,
+            0.9492289032785197,
+            0.9334916864608076
+          ],
+          "text": " \n(e)  Describe the method of “hollow casting” used in making bronze statues.                                             (15)       \n ",
+          "image": "t8ive-question-page5-own-original.png",
+          "sha256": "b8afb7b2b43cefd7b293cb84615dff753a271608315a921be1cd3bd02e160727"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 15,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            651.0,
+            542.0,
+            738.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.821969696969697,
+            0.8856209150326797,
+            0.9318181818181818
+          ],
+          "text": "             \n  (e)        15 marks \n5, 5, 5 \n \nHollow bronze casting involved the creation of a clay statue; coating it with melted wax; \ncovering that with a layer of clay thick and strong enough to withstand the pressure of \nthe molten metal and held in place by iron rods that ran through to the core of the clay \nmodel. The wax was then melted out, leaving a gap between the clay model core and the ",
+          "image": "t8ive-scheme-page15-own-original.png",
+          "sha256": "6675f5c7fba3f53b0b7f54593c9201ffe9a547c492d7b596b395c8fd821daa80"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            70.0,
+            542.0,
+            118.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08838383838383838,
+            0.8856209150326797,
+            0.14898989898989898
+          ],
+          "text": "outer mould. Molten bronze (an alloy of copper and tin) was poured into the gap to fill \nthe space originally occupied by the wax. After the bronze had cooled and solidified, the \nmould was chipped away and the completed bronze figure was cooled and finished.       \n ",
+          "image": "t8ive-scheme-page16-own-original.png",
+          "sha256": "f113d27ad8124be0b8fb4e13bfff8b8ea253b83823ec3256d892187a744be62b"
+        }
+      ]
+    }
+  ],
+  "sharedPrintedContexts": [
+    {
+      "role": "context",
+      "pdfPage": 5,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        32.0,
+        437.0,
+        565.0,
+        459.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.5190023752969121,
+        0.9492289032785197,
+        0.5451306413301663
+      ],
+      "text": " \n \n(ii) \nPhotograph B on Paper X shows a Greek theatre. \n ",
+      "image": "shared-theatre-stem-own-original.png",
+      "sha256": "3eadd3e9f95aa3c10df2f11c85349fc2be35dea6f4bfb460dba2c191f88d60c8"
+    },
+    {
+      "role": "context",
+      "pdfPage": 5,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        32.0,
+        557.0,
+        565.0,
+        579.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.661520190023753,
+        0.9492289032785197,
+        0.6876484560570071
+      ],
+      "text": " \n(iii) \nPhotograph C on Paper X shows a stele. \n \n ",
+      "image": "shared-stele-stem-own-original.png",
+      "sha256": "cb336b694f54ef20b0d329f208862ca6cba9ac03bae498c6b581e5f3d523b31d"
+    }
+  ],
+  "originalFigures": [
+    {
+      "role": "figure",
+      "pdfPage": 1,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        24.0,
+        180.0,
+        435.0,
+        617.0
+      ],
+      "normalizedXYXY": [
+        0.040321227749884024,
+        0.21377672209026127,
+        0.7308222529666479,
+        0.7327790973871734
+      ],
+      "text": " \nA.  \n \n    \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+      "image": "paperx-A-own-original.png",
+      "sha256": "392c221361aca645841606c3b81d9d333ab36470827d75ee9439ff9e3fa7a5f9",
+      "label": "A",
+      "fileid": "LC008ALP004EV",
+      "fullPhotographRequired": true
+    },
+    {
+      "role": "figure",
+      "pdfPage": 2,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        24.0,
+        20.0,
+        538.0,
+        309.0
+      ],
+      "normalizedXYXY": [
+        0.040321227749884024,
+        0.023752969121140142,
+        0.9038675220599002,
+        0.3669833729216152
+      ],
+      "text": "B. \n \n ",
+      "image": "paperx-B-own-original.png",
+      "sha256": "052b2ff9817638cfff6d7fe093dfab7858e83c5f06d044870632b469b0cb225a",
+      "label": "B",
+      "fileid": "LC008ALP004EV",
+      "fullPhotographRequired": true
+    },
+    {
+      "role": "figure",
+      "pdfPage": 3,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        24.0,
+        43.0,
+        214.0,
+        707.0
+      ],
+      "normalizedXYXY": [
+        0.040321227749884024,
+        0.0510688836104513,
+        0.3595309474364659,
+        0.8396674584323041
+      ],
+      "text": " \nC.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n ",
+      "image": "paperx-C-own-original.png",
+      "sha256": "7e6f448d5de831d6a3bb52bce170085ca19ec66f64e5add68100bd6517ca7e6f",
+      "label": "C",
+      "fileid": "LC008ALP004EV",
+      "fullPhotographRequired": true
+    },
+    {
+      "role": "figure",
+      "pdfPage": 3,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        275.0,
+        43.0,
+        548.0,
+        537.0
+      ],
+      "normalizedXYXY": [
+        0.4620140679674211,
+        0.0510688836104513,
+        0.920668033622352,
+        0.6377672209026128
+      ],
+      "text": "D. \n \n ",
+      "image": "paperx-D-own-original.png",
+      "sha256": "8b6c2b48dd5a95bf759631749c69b286d94fc43ab0601a4ff1a303a8f53c5339",
+      "label": "D",
+      "fileid": "LC008ALP004EV",
+      "fullPhotographRequired": true
+    }
+  ],
+  "attribution": {
+    "role": "attribution",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "rectPoints": [
+      24.0,
+      726.0,
+      570.0,
+      756.0
+    ],
+    "normalizedXYXY": [
+      0.040321227749884024,
+      0.8622327790973872,
+      0.9576291590597455,
+      0.8978622327790974
+    ],
+    "text": " \nPhotographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. \nPhotographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. \n ",
+    "image": "paperx-attribution-own-original.png",
+    "sha256": "42603a010730f484229698470852f5a298fd4353e72e7cdae5a77e760f35bd72"
+  },
+  "remaining": "Own42crop actual inspection, filing/25categoryfreeze, authorcomparison and Charioteer tier reconciliation; taxonomy/control/ownruntime/approvedUI/latestmainCI/live."
+}

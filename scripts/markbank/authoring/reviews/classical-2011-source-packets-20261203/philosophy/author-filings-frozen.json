@@ -1,0 +1,122 @@
+{
+  "at": "2026-12-03T18:23:42.065885+00:00",
+  "status": "AUTHOR_TOPIC9_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "fe6b5a22d91c5a59ab5dc6344d1d8321f893bdb4009fca3d2d73ee51331329f9",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "filings": [
+    {
+      "id": "clas-2011-hl-t9ia",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Socrates ideal-state politicalphilosophy, mythasphilosophicaldevice ratherthanstandalonemythology."
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Philosophicaljustificationofideal-statebelief andsocialorder."
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Ethicalargument aboutdeceptionwithinSocraticideal-statephilosophy."
+    },
+    {
+      "id": "clas-2011-hl-t9ii",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "AssessmentofPlatoasphilosopher/personthroughprescribedLifeofDion withinphilosopherinsociety; notanart ormilitarytask."
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "PlatoRepublicphilosophyofeducation/censorship; gods/heroesillustrativestories notseparatemythologytask."
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Philosophicaljustificationofeducation/storycensorship."
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Personaltext-basedargumentaboutPlatoseducationalphilosophy."
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "PhilosophicalfeasibilityofIdealState; paintingisananalogy notartassessment."
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "topicId": "classical-studies-legacy-9",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "ReasonedopiniononthefeasibilityofSocratesIdealState."
+    }
+  ]
+}

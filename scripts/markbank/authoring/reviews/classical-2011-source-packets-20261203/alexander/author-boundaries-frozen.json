@@ -1,0 +1,93 @@
+{
+  "at": "2026-12-03T17:01:04.695203+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC2_AUTHORING_OR_CURRENT_FILINGS",
+  "sourcePagesSha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e",
+  "sourceExposure": "Originalpaper2/generalnote3 actually inspected duringAthens; new scheme5/6 actually viewed now. Neighborpaper3 andstartTopic3scheme6 incidentallyread asoriginalonly. NoTopic2authored/runtime/currentper-questionfilings used.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t2i",
+      "ref": "Topic 2(i)",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "assessmentBoundaryReason": "Alexander through his dealings with women; include Olympias and full indicative alternatives, assess what they show, not narrative only. Paper has no finite choice pool; scheme possible inclusions/two or three do not create combinations.",
+      "necessaryContext": "Own complete question; prescribed-text instruction remains."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2iia",
+      "ref": "Topic 2(ii) Q(a)",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Open evaluation of Arrian judgement of Darius, either stance with support and full allowance for Alexander superior command.",
+      "necessaryContext": "Must carry full shared Arrian quotation and attribution because this judgement depends on it."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2iib",
+      "ref": "Topic 2(ii) Q(b)",
+      "marks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Darius capture and death, both/either historical accounts accepted; preserve odd printed both or either wording and unlikely report.",
+      "necessaryContext": "Ownquestion namesDarius; Arrian incompetence judgement is not needed to answer death account."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2iiia",
+      "ref": "Topic 2(iii) Q(a)",
+      "marks": 10,
+      "publishedAllocations": [],
+      "assessmentBoundaryReason": "One developed point on Aornos importance; complete alternatives are guidance, not separately priced sentences. Published10/One developed point preserved; no invented intermediate bands.",
+      "necessaryContext": "Ownquestion namesRockofAornos andAlexander."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2iiib",
+      "ref": "Topic 2(iii) Q(b)",
+      "marks": 40,
+      "publishedAllocations": [
+        14,
+        13,
+        13
+      ],
+      "assessmentBoundaryReason": "Specific challenges and qualities of Alexander genius; full narrative and analytical guidance. Printed600feet/three days retained as source, no silent historical edit.",
+      "necessaryContext": "Requires neutral identification of this formidable fortress as the Rock of Aornos from sibling(a), without importing its10-mark command."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2iva",
+      "ref": "Topic 2(iv) Q(a)",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Whole account of unopposed Hydaspes crossing; full camp/ploys/boats/threearmy groups/weather/islands guidance.",
+      "necessaryContext": "Ownquestion complete."
+    },
+    {
+      "proposedId": "clas-2011-hl-t2ivb",
+      "ref": "Topic 2(iv) Q(b)",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Analysis for high marks; full strategy/Coenus/cavalry/elephants/Porus qualifications.",
+      "necessaryContext": "Ownquestion namesAlexander/Porus/BattleHydaspes; prior(a)answer not required."
+    }
+  ],
+  "selection": "Seven separately marked tasks; no finite within-task choose-N selection. Wholepaper/two-group selection separate. Scheme possible exemplars do not generate candidate combinations.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "independentReview": "Required original-first freeze before sharing our decisions/proposals; no runtime/UI approval."
+}

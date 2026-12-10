@@ -1,0 +1,1029 @@
+{
+  "status": "PASS_SOURCE_AND_FILINGS_RUNTIME_UI_LIVE_PENDING",
+  "at": "2026-12-03T20:03:53.377432+00:00",
+  "independence": "OriginalPDFs only. Candidate14counts/markssummary andownerheadercorrection known fromSTATUS; no blindness claim. No authorpacket/current per-question map opened.",
+  "scope": "Fourteen separatelypricedtasks acrossfouroptional50questions,200practice not300wholepaper.",
+  "sourceOriginals": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+  },
+  "actualViews": {
+    "fullOriginalPages": 7,
+    "ownCrops": 38,
+    "authorCrops": 38,
+    "ownNativeSheets": 9,
+    "authorNativeSheets": 5
+  },
+  "sourceRegionVerification": [
+    {
+      "key": "t10ia-question",
+      "imageSha256": "ef776f9fb298c2a477c571a15a41a347708ecbad068469845ab8d086e8589914",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ib-question",
+      "imageSha256": "70c024e46424b58726104a3ac0cbd9d3ae3a978d92fbc3699ec550fda3b80abc",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ic-question",
+      "imageSha256": "acfbcb12023b475da8fd73571bdba743f4aa0328e337167d801eac4f314d04d5",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iia-question",
+      "imageSha256": "f12596fa86de64bde88cbff14b795f48018af0919b13ba181d20d00c5cdae85f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iib-question",
+      "imageSha256": "e771d7ac050c772cc5dd7dca7debb8837841a2160d8f7ad9ba4f1cc33bce2f98",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iic-question",
+      "imageSha256": "978a0f6b4d81594e07deb4e6ce138df088a89121748afbd6318785f1f58137b4",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iid-question",
+      "imageSha256": "faee5632b199fde32eef5800a9ce343268876d93ce996865fa81b0aa30320fea",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiia-question",
+      "imageSha256": "4be3470ffea13ab8205b4ba6e49f8a58e4e290f2a7e700157d77971adbfa073f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiib-question",
+      "imageSha256": "3ba8ad9ab06df137fbc8544f9ea7a78ce327766cbf5bb401382ccbf4ec63a5fd",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiic-question",
+      "imageSha256": "e98f1862ab0462ac632541db041f73b88e0e64129f3dc854f529f8f1ded755a4",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiid-question",
+      "imageSha256": "36ffa7633b70e4b6c8b6b1e965e3e58da4bee135356570e34a3fffc840ed5e2f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iva-question",
+      "imageSha256": "7e9eba7f2294cb2287fa868eaafcee1188c61000e868fc0ccffdf23167a7eee2",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ivb-question",
+      "imageSha256": "200715d2ecbf45a7110450f94fe1a676cb09a7432cbc16a9c0f3086e38a7ea69",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ivc-question",
+      "imageSha256": "9ba291dea2416d62902209e552af173290df2d57a0647535a31a99e94e199fae",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10i-stem",
+      "imageSha256": "952ef042a95c6604a7e4550d32299711c23b97e2cacf1e9b0d7e13673386af95",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ii-stem",
+      "imageSha256": "74ed19cbf08badb3733344300fcda50e7d5d8d91766e2641233da8ec99e9d691",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iii-stem",
+      "imageSha256": "88f71c7b557ce4147fa085e4bf6b8f640d493c91bb0988997eacc7d18a3c154c",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iv-stem",
+      "imageSha256": "b3953775694a5e5b787473bd0f30125685dd9cfdb207d0dfb9a9a30041798f35",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ia-scheme",
+      "imageSha256": "c658ab38255bcde89701bb259b64ab010085062ee496b31b1b3449edfd09af84",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ib-scheme",
+      "imageSha256": "993740e41ce435f8b2c97b19da8dd8e58731ff20f92da28ecdcd0e084160e841",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ic-scheme",
+      "imageSha256": "8aa7246a90aeb6f5d4ef1bc58886ff3ad1c546615b9b96873a5befcf52e5d698",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iia-scheme",
+      "imageSha256": "294fdaf035ae3c8995fbf627e646384aa47105a77e9240f13852191ef395bfac",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iib-scheme",
+      "imageSha256": "9ca2896259c163f43976681c3179e379f9e82bd01ef6a54321cb667c053beebb",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iic-scheme",
+      "imageSha256": "fe665805a814e1776992a206114e93b9f929f3ab5883f5dda821f949150d1853",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iid-scheme",
+      "imageSha256": "c2db0f66081d502af498bdb808162b8e05265d86b4d1e223173ec8451397c037",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiia-scheme",
+      "imageSha256": "ac0d61f90f380c2668bb404cc6da6f4d1f96ea82e7bbf4c223f19f6a19861e9d",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiib-scheme",
+      "imageSha256": "506d20ea9b53ab9adfc5024c0c9aac6191c3c91e9994fe487b5026934d9cc6b6",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiic-scheme",
+      "imageSha256": "679a7c1015bf96bcd827375896ebf4d8a00cef4c57e088a17e10380e83e1ec4e",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iiid-scheme",
+      "imageSha256": "2ed12b7b61fc945bd878330ee1d0e433d2389d118007c084b23be949ed23b6e4",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10iva-scheme",
+      "imageSha256": "1ece9f5967424803c6a067d5605489a25717f277add28aef2b230d0ba94c11c5",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ivb-scheme",
+      "imageSha256": "bb654a08c3e66d3b2b24cd42c4b0ee703dea2d2075c07455181900225d089570",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t10ivc-scheme",
+      "imageSha256": "ce90f8c956fd01b0eeca939d6871d4985c92994d79fbd21e466a25bf2b3ac43d",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "photo-E",
+      "imageSha256": "0e8a267f13081959c56e09effbd45a3a022d4654c65afd59f0fbcca2ee64cfcd",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "photo-F",
+      "imageSha256": "4191d0e97d00811ddae659fd731e06b10bc91623242c9f70aba1f8b7c3ee1394",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "photo-G",
+      "imageSha256": "8a30db4db1f2043654beafc553aba5e4add08ade9d2914b2903e41d28caaf00c",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "photo-H",
+      "imageSha256": "b6abfc138753bef3ed06705abb1fd109f2366c2970eaa3f1ca493e212f07fdd3",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "photo-attribution",
+      "imageSha256": "c4e3bc62da2a4ea67b2ce7bd8a45d3dbb0112a8cc608cb57f2917351264a4bc2",
+      "originalPixelsAndTextExact": true
+    }
+  ],
+  "actualAuthorNativeSheets": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-01.png",
+      "sha256": "3c048f68043f0dfa7dc0d5122e1b978ee17e8045c1640c9191fa3e030089d00b",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "t10ia-question",
+          "x": 10,
+          "y": 30,
+          "width": 1176,
+          "height": 32
+        },
+        {
+          "key": "t10ib-question",
+          "x": 10,
+          "y": 92,
+          "width": 1176,
+          "height": 56
+        },
+        {
+          "key": "t10ic-question",
+          "x": 10,
+          "y": 178,
+          "width": 1176,
+          "height": 32
+        },
+        {
+          "key": "t10iia-question",
+          "x": 10,
+          "y": 240,
+          "width": 1176,
+          "height": 28
+        },
+        {
+          "key": "t10iib-question",
+          "x": 10,
+          "y": 298,
+          "width": 1176,
+          "height": 29
+        },
+        {
+          "key": "t10iic-question",
+          "x": 10,
+          "y": 357,
+          "width": 1176,
+          "height": 29
+        },
+        {
+          "key": "t10iid-question",
+          "x": 10,
+          "y": 416,
+          "width": 1176,
+          "height": 59
+        },
+        {
+          "key": "t10iiia-question",
+          "x": 10,
+          "y": 505,
+          "width": 1176,
+          "height": 32
+        },
+        {
+          "key": "t10iiib-question",
+          "x": 10,
+          "y": 567,
+          "width": 1176,
+          "height": 29
+        },
+        {
+          "key": "t10iiic-question",
+          "x": 10,
+          "y": 626,
+          "width": 1176,
+          "height": 29
+        },
+        {
+          "key": "t10iiid-question",
+          "x": 10,
+          "y": 685,
+          "width": 1176,
+          "height": 30
+        },
+        {
+          "key": "t10iva-question",
+          "x": 10,
+          "y": 745,
+          "width": 1176,
+          "height": 32
+        },
+        {
+          "key": "t10ivb-question",
+          "x": 10,
+          "y": 807,
+          "width": 1176,
+          "height": 56
+        },
+        {
+          "key": "t10ivc-question",
+          "x": 10,
+          "y": 893,
+          "width": 1176,
+          "height": 59
+        },
+        {
+          "key": "t10i-stem",
+          "x": 10,
+          "y": 982,
+          "width": 1233,
+          "height": 36
+        },
+        {
+          "key": "t10ii-stem",
+          "x": 10,
+          "y": 1048,
+          "width": 1233,
+          "height": 33
+        },
+        {
+          "key": "t10iii-stem",
+          "x": 10,
+          "y": 1111,
+          "width": 1233,
+          "height": 39
+        },
+        {
+          "key": "t10iv-stem",
+          "x": 10,
+          "y": 1180,
+          "width": 1233,
+          "height": 36
+        },
+        {
+          "key": "general-valid-points",
+          "x": 10,
+          "y": 1246,
+          "width": 907,
+          "height": 82
+        },
+        {
+          "key": "t10ia-scheme",
+          "x": 10,
+          "y": 1358,
+          "width": 907,
+          "height": 179
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-02.png",
+      "sha256": "974bfd6854d7ac34bc09b169b60e00466d45db0ae48e0cf455a0c69d55dfc8dc",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "t10ib-scheme",
+          "x": 10,
+          "y": 30,
+          "width": 907,
+          "height": 236
+        },
+        {
+          "key": "t10ic-scheme",
+          "x": 10,
+          "y": 296,
+          "width": 907,
+          "height": 181
+        },
+        {
+          "key": "t10iia-scheme",
+          "x": 10,
+          "y": 507,
+          "width": 907,
+          "height": 40
+        },
+        {
+          "key": "t10iib-scheme",
+          "x": 10,
+          "y": 577,
+          "width": 907,
+          "height": 181
+        },
+        {
+          "key": "t10iic-scheme",
+          "x": 10,
+          "y": 788,
+          "width": 907,
+          "height": 210
+        },
+        {
+          "key": "t10iid-scheme",
+          "x": 10,
+          "y": 1028,
+          "width": 907,
+          "height": 155
+        },
+        {
+          "key": "t10iiia-scheme",
+          "x": 10,
+          "y": 1213,
+          "width": 907,
+          "height": 38
+        },
+        {
+          "key": "t10iiib-scheme",
+          "x": 10,
+          "y": 1281,
+          "width": 907,
+          "height": 153
+        },
+        {
+          "key": "t10iiic-scheme",
+          "x": 10,
+          "y": 1464,
+          "width": 907,
+          "height": 210
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-03.png",
+      "sha256": "b4164446a5d4a7d5b9c41b23b945507d4f1c93d54026e6458e06cb513ec8b70b",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "t10iiid-scheme",
+          "x": 10,
+          "y": 30,
+          "width": 907,
+          "height": 238
+        },
+        {
+          "key": "t10iva-scheme",
+          "x": 10,
+          "y": 298,
+          "width": 907,
+          "height": 155
+        },
+        {
+          "key": "t10ivb-scheme",
+          "x": 10,
+          "y": 483,
+          "width": 907,
+          "height": 270
+        },
+        {
+          "key": "t10ivc-scheme",
+          "x": 10,
+          "y": 783,
+          "width": 907,
+          "height": 767
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-04.png",
+      "sha256": "accec7d15c932e63ff439fec1a0fa4668b8dfd0504801fa67da5886e0ff98ed0",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photo-E",
+          "x": 10,
+          "y": 30,
+          "width": 1187,
+          "height": 759
+        },
+        {
+          "key": "photo-F",
+          "x": 10,
+          "y": 819,
+          "width": 1145,
+          "height": 677
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-05.png",
+      "sha256": "4d70206471eb440e875c52c2e4e8d73c46ff2fc18a20514cc35bd3b25e09b691",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photo-G",
+          "x": 10,
+          "y": 30,
+          "width": 509,
+          "height": 608
+        },
+        {
+          "key": "photo-H",
+          "x": 10,
+          "y": 668,
+          "width": 1002,
+          "height": 685
+        },
+        {
+          "key": "photo-attribution",
+          "x": 10,
+          "y": 1383,
+          "width": 1097,
+          "height": 37
+        }
+      ]
+    }
+  ],
+  "taskReconciliation": [
+    {
+      "id": "clas-2011-hl-t10ia",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "sourceQualifications": "Five namedmaplabels a–e,3each; wholemapwithalllabels/north/scale/shading. Exactbasilica/townhallalternative.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10i-stem",
+        "t10ia-question",
+        "photo-E",
+        "t10ia-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteOscanshading,grid/rightangles/insulae/nucleus/coastaloption. No namedfeatureprices.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10i-stem",
+        "t10ib-question",
+        "photo-E",
+        "t10ib-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t10ic",
+      "marks": 20,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Literal Three developed points aftervector; complete large/smalltheatre,amphitheatre,palaestra,baths,odeon/beasts/gladiators. Pompeiiowncontext.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10i-stem",
+        "t10ic-question",
+        "photo-E",
+        "t10ic-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iia",
+      "marks": 5,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        0,
+        2,
+        5
+      ],
+      "sourceQualifications": "Scaenaefrons5; anyreferencetostage/auditorium2. No1/3/4.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10ii-stem",
+        "t10iia-question",
+        "photo-F",
+        "t10iia-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iib",
+      "marks": 20,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sourceQualifications": "Full Dshape/frontwall/seating/decoration/cavea/walkways/summa-media-ima/orchestra/roofedstage pool; no fixedfourfeaturecheckboxes.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10ii-stem",
+        "t10iib-question",
+        "photo-F",
+        "t10iib-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iic",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "Both Greek/Roman theatre differences, full open/enclosed/highfrontwall/fullcircle/horseshoe guidance.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10ii-stem",
+        "t10iic-question",
+        "photo-F",
+        "t10iic-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle",
+        "classical-studies-higher-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iid",
+      "marks": 10,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        7,
+        3
+      ],
+      "sourceQualifications": "CompleteWheelerquoteandcommand, holes/ropes andcorbels/masts evidence; source7/3 notwhole10reference.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10ii-stem",
+        "t10iid-question",
+        "photo-F",
+        "t10iid-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiia",
+      "marks": 5,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        0,
+        5
+      ],
+      "sourceQualifications": "Commoduswhole5. NeutralRomanEmperorstem/photo, noidentifiedanswerbeforeattempt.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iii-stem",
+        "t10iiia-question",
+        "photo-G",
+        "t10iiia-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiib",
+      "marks": 10,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [],
+      "sourceQualifications": "LiteralOne developed point,fullHerculesNemeanLion/club/selfimage/vanity andoptionalallegedbeggarviolence. Whole10 no childprices.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iii-stem",
+        "t10iiib-question",
+        "photo-G",
+        "t10iiib-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiic",
+      "marks": 20,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Fulloriginalportraitcharacter guidance,sourcehistoriclanguage retained literally, whole20 allocation header distinct fromparagraph.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iii-stem",
+        "t10iiic-question",
+        "photo-G",
+        "t10iiic-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiid",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteCommodus/AugustusAraPacis comparison,primusinterpares,veiled/wreathed/quietconfidence/personalitycult. Both referents preserved.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iii-stem",
+        "t10iiid-question",
+        "photo-G",
+        "t10iiid-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "ThreewomenANDsmallgirlbringofferings,crownindifferentDionysos; exactscene,notguessedritual checkboxes.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iv-stem",
+        "t10iva-question",
+        "photo-H",
+        "t10iva-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteWheelerhighlyimpressionisticstylequoteandloosebrushwork/lightshade/colour/contrast/vaguefaces and19thcentury comparison.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iv-stem",
+        "t10ivb-question",
+        "photo-H",
+        "t10ivb-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "marks": 20,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "BothWoodfordquotelines; agree/disagree/combination,atleastTHREEindividualpaintings (H optional). Allfourfor andfouragainst arguments, examplesandqualification intact. No forcedH orall8examples.",
+      "sourceContractAccepted": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t10iv-stem",
+        "t10ivc-question",
+        "photo-H",
+        "t10ivc-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": []
+    }
+  ],
+  "regionReferences": 70,
+  "all25SourceCategoriesReconciled": true,
+  "categoryDispositions": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Three exact2011HL originals:main000,scheme000,PaperX004; no recording."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own question6/scheme17–19/general3/PaperX4–5; correct positiveXYXY and complete original imagebounds."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own14questions/fullstems readable; tightlyspacedparts requireactualfinalcrops."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Shared EplanPompeii,FOrange,GunnamedRomanEmperor,HHerculaneum statements. PreserveWheeler/Woodfordquotes; noansweridentity leaked."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Fourteen independentlypricedparts,4optional50questions;5maplabelsrequiredone15card."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Fivelettera–emappings each3,fullplan/scale/north/shading. Publishedvectors stayfulloriginalorder."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Agree/disagree/combination allowed inivc; atleastthreepaintings,Hoptional,allfor/againstguidance retained."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Namedmapitems fixed3each; flexiblearchitecture/portrait/artarguments notfixedkeywordcheckboxes."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exactminimumthreepaintings,One/Three developedpoints andsourcequalifications. Noauthornotesstudentflow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Totals15/15/20/5/20/15/10/5/10/20/15/15/15/20 total200practice not300paper."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "Original E/F/G/H questionfigures beforeattempt; no solutiondiagram invented."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Everytask haspublishedmarks/guidance. Whole10One developedpoint no inventedchildprices orfalseunscoredlabel."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Fullcapitaldetails/comparebothGreekRoman/CommodusAugustus/paintingstyle andall8argumentexamples."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "FullWheelerandWoodfordquotes,iiicallocationheader separatefromparagraph,icgladiatorending retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Completeplanlabels/fullportrait/painting andlongivc guidance readableviaapprovedzoom/layout. Allcontrols reachable."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "OriginalGreekterms/scaenae frons,quotes,sourcehistoricalwording,bulletlists and19thsuperscript retained."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccountingcontent."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Ownsource38cropsactuallyviewed; apprevealedviews remainrequired."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No decorativeunderlines orsourceemphasisremoval."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own taskmaxima only; 5mapitems3eachsum15. No parent50 substitutions."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No separatelypricedopinion,stance ornamedtraits inferred. 7/3awningallocationliteral,whole10Herculesclaimnotbinaryonefact."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Tenliteral flexiblevectors plusfixed5x3,whole10,Commodus0/5 andScaenae0/2/5; no inventedpartials."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Exact sourceScaenae0/2/5 versusCommodus0/5 controls; zero/partial/full,pending,normal/Study approvedfourmode testsstillneeded."
+    }
+  ],
+  "discoveryTaxonomyGaps": 5,
+  "knownO1UiGate": {
+    "id": "clas-2011-hl-t10ivc",
+    "rawPdfBulletCodePoint": "U+F0B7",
+    "count": 8,
+    "sourcePixels": "Eight proper printed bullets visible in source",
+    "required": "Original raw extracted text preserved. Text rendering must correctly show eight bullets or map the PDF glyph to ordinary Unicode bullets while retaining all words and source crops; verify every list item and both pro/con headings in own approved UI. No claim current renderer passes."
+  },
+  "remaining": [
+    "Ten exact flexible allocations require own component and approved normal/Study phone/laptop light/dark tests; suffixThree developedpoints and four-slotallocation are not blanket approved by four-Athens314.",
+    "Source-explicit fivefixed3markmaplabels, discrete0/2/5identity, binary5Commodus andwhole10manualcriterion require exact independent controls and own UI proof.",
+    "Resolve five discoverytaxonomy gaps through authorized shared work. Preserve explicitGreek/Romandoublefiling.",
+    "Full maplabels/north/shading/scale andallphotographs, wholequote/listguidance andnumericcontrols readable inapprovedUI. H isoptionalexampleinivc andcannotbe forced asoneofminimumthreepaintings.",
+    "Whole runtime objects/order/routing/source links, originalpublicassets, latestCI andowner/independentlive checks."
+  ],
+  "pins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-roman-art-independent-20261203/original-boundaries-frozen.json",
+      "sha256": "c499bda9971f2992e6dd42248c8ae24d01b451d71848c92cc857ac947467991f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-roman-art-independent-20261203/independent-filings-categories-frozen.json",
+      "sha256": "d4fbe92f9715dfd4c5e6dc7639cdcfea7a8d1d8c21046807ba75096ee30cbfed"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-roman-art-independent-20261203/verify-source-reconciliation.py",
+      "sha256": "b834ac64cbd58cf64b9b02edb3104195f4e315a48a7abad04ee7e27845c00003"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-roman-art-independent-20261203/own-native-sheets-actual-review.json",
+      "sha256": "56c976f776c1717f3777b3432c113f752bb00443c28884bc42a8d0601ae61afc"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/cards-source-proposal.json",
+      "sha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/assessment-contracts.json",
+      "sha256": "324c029ebc2343422ddb3de59c67a9abd51405d9130c73d29f9bbaf73e18a308"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/regions.json",
+      "sha256": "5f97de6be32bc67b45da960b7684d5b7c4943d81d55dd2dd2a5d74ec164c59b4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-filings-frozen.json",
+      "sha256": "4e4c651acec3d4babb5ed70b6bb783f7492e3a4bfdf6735d7b1f3c6b9d4cd182"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/audit-25-source-checks.json",
+      "sha256": "8127e22aa87f88cdc3a593dbd5de4e76b2d77ea7bde2c94e9450be5e8612d9fa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-manifest.json",
+      "sha256": "7234e69bbbf4d56de27105c2b02354e217092414f35703cdad8a746fd909fa68"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-proposal-spacing-correction.json",
+      "sha256": "1dae89528704d136f0557ec319f554dd4066a0e43d3a99f01832f99060401146"
+    }
+  ]
+}

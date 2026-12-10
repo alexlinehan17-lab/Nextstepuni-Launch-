@@ -1,0 +1,180 @@
+{
+  "at": "2026-12-03T19:16:22.375695+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC10_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019",
+  "sourceExposure": "Original-only 2011 Higher Topic10. Paper6 and scheme17 lower section previously exposed during Topic9; PaperX5 G/H exposed during Topic8. Census question labels accidentally printed18:42 before this freeze; no Topic10 authored contents, current per-question filings or peer proposals consulted. Original decisions must be independently derived from these full originals and scheme.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t10ia",
+      "ref": "Topic 10(i) Q(a)",
+      "marks": 15,
+      "publishedAllocations": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "assessmentBoundaryReason": "Five fixed map labels a–e are required, not a choice pool: a forum, b market, c Temple of the Lares, d basilica/town hall, e Temple of Apollo. Published3 each; retain one independently priced15mark card with five named rows.",
+      "necessaryContext": "Preserve complete printed shared Photograph E stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "E"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10ib",
+      "ref": "Topic 10(i) Q(b)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Two published allocations, complete earliest Oscan settlement to Roman grid development guidance; no price assigned to individual illustrative facts.",
+      "necessaryContext": "Preserve complete printed shared Photograph E stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "E"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10ic",
+      "ref": "Topic 10(i) Q(c)",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Three developed points as printed after vector; full theatre/odeon/amphitheatre/palaestra/baths activity pool. One task, not combinations.",
+      "necessaryContext": "Preserve complete printed shared Photograph E stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "E"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iia",
+      "ref": "Topic 10(ii) Q(a)",
+      "marks": 5,
+      "publishedAllocations": [],
+      "assessmentBoundaryReason": "One identification, Scaenae frons5; any reference to stage/auditorium2. Permitted0,2,5, not additive.",
+      "necessaryContext": "Preserve complete printed shared Photograph F stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "F"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iib",
+      "ref": "Topic 10(ii) Q(b)",
+      "marks": 20,
+      "publishedAllocations": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Four equal allocations with full D-shape, scaenae frons, decoration, cavea, walkways/sections, orchestra and raised roofed stage guidance, not four fixed named feature prices.",
+      "necessaryContext": "Preserve complete printed shared Photograph F stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "F"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iic",
+      "ref": "Topic 10(ii) Q(c)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Whole Greek/Roman theatre comparison, full enclosure/orchestra/scaenae frons alternatives; two allocations without an invented comparative aspect tariff.",
+      "necessaryContext": "Preserve complete printed shared Photograph F stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "F"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iid",
+      "ref": "Topic 10(ii) Q(d)",
+      "marks": 10,
+      "publishedAllocations": [
+        7,
+        3
+      ],
+      "assessmentBoundaryReason": "Full quoted Wheeler statement and two published allocations for evidence of awnings. Both seat holes/ropes and masonry corbels/masts retained. Neutral allocations, not invented named-factprices.",
+      "necessaryContext": "Preserve complete printed shared Photograph F stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "F"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iiia",
+      "ref": "Topic 10(iii) Q(a)",
+      "marks": 5,
+      "publishedAllocations": [],
+      "assessmentBoundaryReason": "Single fixed identification Commodus,5. No published partial-credit bands.",
+      "necessaryContext": "Preserve complete printed shared Photograph G stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "G"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iiib",
+      "ref": "Topic 10(iii) Q(b)",
+      "marks": 10,
+      "publishedAllocations": [],
+      "assessmentBoundaryReason": "One developed point,10. One whole criterion with manual0..10; Hercules/Nemean lion/club, desired image/vanity and optional beggar reference are unpriced guidance, not separate scored facts.",
+      "necessaryContext": "Preserve complete printed shared Photograph G stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "G"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iiic",
+      "ref": "Topic 10(iii) Q(c)",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Three published allocations with full hair/beard/hands, complexion/arms/face and Hercules depiction/character discussion; no atomised prices.",
+      "necessaryContext": "Preserve complete printed shared Photograph G stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "G"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iiid",
+      "ref": "Topic 10(iii) Q(d)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Whole comparison of this portrait with Augustus on Ara Pacis: retain complete primus inter pares, wreath/veil, quiet manners and later personality-cult guidance.",
+      "necessaryContext": "Preserve complete printed shared Photograph G stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "G"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10iva",
+      "ref": "Topic 10(iv) Q(a)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Two allocations for full image-scene description: three women and small girl offering homage to seated Dionysos, wreath and indifference. Not fixed prices on named figures.",
+      "necessaryContext": "Preserve complete printed shared Photograph H stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "H"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10ivb",
+      "ref": "Topic 10(iv) Q(b)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Full Wheeler quote and own opinion on impressionistic style; full loose brushwork, light/shade, colour, costumes/background/highlights/facial detail and19thcentury comparison guidance.",
+      "necessaryContext": "Preserve complete printed shared Photograph H stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "H"
+    },
+    {
+      "proposedId": "clas-2011-hl-t10ivc",
+      "ref": "Topic 10(iv) Q(c)",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Whole opinion with full Woodford quote. Agree/disagree/mixed all valid; at least three individual paintings, possibly Photograph H. Retain every pro/con example and no finite painting-combination cards.",
+      "necessaryContext": "Preserve complete printed shared Photograph H stem and full own Paper X image; preserve own task verbatim. Sibling commands remain excluded.",
+      "photo": "H"
+    }
+  ],
+  "selection": "14 separately priced tasks across four optional50mark questions. Fixed map labels remain one15mark task; no feature, painting or opinion combination cards.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "additionalControlCases": "Five named map rows; identification0/2/5; single5 identity; whole10 One developed point; 2–4 neutral allocation vectors including7/3 and descriptor suffix. All independent source/control/own approved UI gates remain."
+}

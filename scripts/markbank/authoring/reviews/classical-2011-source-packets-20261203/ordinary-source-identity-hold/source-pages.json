@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-03T19:32:48.343996+00:00",
+  "scope": "Original-only2011 Ordinary Athens. No current authored/runtime/per-questionfilings or peer consulted before source review. Prior Higher2011 originals reviewed separately; no Ordinary source boundaries inferred from them.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 1,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "21b4253741ef812cc20bffd445e5bf224047dd377d293e932b163f9bc6c206b3",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/paper-01.png",
+      "imageSha256": "72e78564be6a9bce652c9828f5b2719c29e6027a97dc108fda5df151c9f20216",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": true
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 2,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "21b4253741ef812cc20bffd445e5bf224047dd377d293e932b163f9bc6c206b3",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/paper-02.png",
+      "imageSha256": "b0dab6eaad1979b9ba21c52511590475199a6b88c7b43e5c325ad48b989bb1b9",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": true
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 1,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/scheme-01.png",
+      "imageSha256": "f93a247c5f3728de463c87480c0483445a324c749b97247bb651e9253a64e5de",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": false
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 2,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/scheme-02.png",
+      "imageSha256": "2a7bf504d5d8dbd0aea33c7734be3329113869148d22c80382003f07a428580c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": false
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/scheme-03.png",
+      "imageSha256": "55ac64807aa7926e515f1a6ea3a5a60339076591dd34fd072723fbb1fa8e8613",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": false
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 4,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/scheme-04.png",
+      "imageSha256": "78aeec9499e16124a06016a1a64d95fb85f36be992cfbfa8871345c492ee4c32",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": false
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008GLP000EV",
+      "pdfPage": 5,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sourceSha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/scheme-05.png",
+      "imageSha256": "87f363e6e2cec8874f586aae8a6a209a5e3e1bfde30ffd48f0b9262d5aeb4d35",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:33:40.315822+00:00",
+      "actualDocumentKind": "question-paper",
+      "claimedDocumentIdentityValid": false
+    }
+  ],
+  "warning": "The corpus markingschemes/2011/LC008GLP000EV.pdf contains an eight-page question paper, not marking guidance. Do not derive scoring guidance or freeze accepted boundaries from it. Its viewed pages1\u20135 expose Ordinary questionsTopics1\u20138; record this original-only exposure for later freezes."
+}

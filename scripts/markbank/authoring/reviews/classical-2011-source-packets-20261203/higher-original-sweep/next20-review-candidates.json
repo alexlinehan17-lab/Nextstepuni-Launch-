@@ -1,0 +1,231 @@
+{
+  "at": "2026-12-03T19:30:50.861179+00:00",
+  "status": "NEXT20_CANDIDATES_FOR_CONTROL_AND_OWN_UI_REVIEW_NOT_IMPORT_OR_RELEASE_AUTHORIZATION",
+  "sourceInventorySha256": "aa4b76f37008e7ceb5ba74958b7b1ca4e48a42c3e80b369559524cc051367c36",
+  "batches": [
+    {
+      "topic": "alexander",
+      "sourceReconciliationSha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801",
+      "filingFreezeSha256": "29a3f1ce502628c2e2a5a179e96ca32ad232bfe1111cd4fd4407930572953daf",
+      "candidates": [
+        {
+          "id": "clas-2011-hl-t2i",
+          "wholeSourceProposalSha256": "182db25d1f2b4c79bd3e1db2d37f937572e0809f08b21d3efd2e72e604d628ef",
+          "controlFamily": "published-allocations",
+          "totalMarks": 50,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2iia",
+          "wholeSourceProposalSha256": "6a381c25053ee67f10f56e3f8c291989bacd9793ecad9583243d96350c0ec17c",
+          "controlFamily": "published-allocations",
+          "totalMarks": 30,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2iib",
+          "wholeSourceProposalSha256": "f8164e7ae6c2e678208a32b02ea0079f62e4adfc8b3e9b54a46dde9ec371c9e7",
+          "controlFamily": "published-allocations",
+          "totalMarks": 20,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2iiia",
+          "wholeSourceProposalSha256": "c668e1330cb56d73c8b05094c13708cc00b821c7431ef2982151902c5894f425",
+          "controlFamily": "whole-criterion",
+          "totalMarks": 10,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2iiib",
+          "wholeSourceProposalSha256": "e3b78e435fec54b68fa6e78b3591028c8742d56cc3e737b0d97c5702bcbb1d15",
+          "controlFamily": "published-allocations",
+          "totalMarks": 40,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2iva",
+          "wholeSourceProposalSha256": "da9fc5d7e20a489febfa184f597157eaac424f8b8e41e770b8504c45a2a5ea23",
+          "controlFamily": "published-allocations",
+          "totalMarks": 20,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t2ivb",
+          "wholeSourceProposalSha256": "06ec2ab7329e15278f8fbd6a9f39ba2c3884d80d99ec595775eb332463fc463b",
+          "controlFamily": "published-allocations",
+          "totalMarks": 30,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "republic",
+      "sourceReconciliationSha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864",
+      "filingFreezeSha256": "3113b7a020adc8c981be6aba35951bd051f359e2ce4d7ad8ea387c2c7e1c7f5e",
+      "candidates": [
+        {
+          "id": "clas-2011-hl-t3ia",
+          "wholeSourceProposalSha256": "7128aba40328c81adf60c91b12fef7252b9b811362460f7ca330ae473ddd3701",
+          "controlFamily": "published-allocations",
+          "totalMarks": 30,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t3ib",
+          "wholeSourceProposalSha256": "cab05f463bc00d0df8f2df805e3641ea793475b767bbdd1738cb0ac3dd814b14",
+          "controlFamily": "published-allocations",
+          "totalMarks": 20,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t3iiia",
+          "wholeSourceProposalSha256": "d8d09d835b7bc9a8bb794e90feefced2f775e7a9eb19e4d0c4313986e812e71b",
+          "controlFamily": "published-allocations",
+          "totalMarks": 15,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t3iiib",
+          "wholeSourceProposalSha256": "32982f5731c7bce28e7ee1c1f125d3ee0778fe30d60cc4dbdf207e88c7d6b287",
+          "controlFamily": "published-allocations",
+          "totalMarks": 25,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t3iiic",
+          "wholeSourceProposalSha256": "831b72b270c9e35c76c2d521a0078ce55c198726581058a8e66cdb5cecd2a6ea",
+          "controlFamily": "published-allocations",
+          "totalMarks": 10,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t3iv",
+          "wholeSourceProposalSha256": "16106de1ddd2bbb8073a7dcf8ff576701904a97c1d30f19fd7c8a003e2905128",
+          "controlFamily": "published-allocations",
+          "totalMarks": 50,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "historians",
+      "sourceReconciliationSha256": "993f11a47ccf6485ebc4f1f557f68cb4879311889e23dcd825a1963b70d07ed8",
+      "filingFreezeSha256": "fc44d24ada36dd9a73b05a6bdaea1ca6cd86aced7abf27264be4e9b2b9d81ffd",
+      "candidates": [
+        {
+          "id": "clas-2011-hl-t4ib",
+          "wholeSourceProposalSha256": "97a3d310b05b56214920960853ac9ccd27f866e877b270cdab60fca3f768aa97",
+          "controlFamily": "published-allocations",
+          "totalMarks": 15,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t4iiib",
+          "wholeSourceProposalSha256": "61dac43e5e2e3c82de6aa90c4ea39e0ffb55ebb5459e41853b3508c9513b9187",
+          "controlFamily": "whole-question-reference",
+          "totalMarks": 10,
+          "headings": [
+            "classical-studies-higher-power-and-identity"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "drama",
+      "sourceReconciliationSha256": "ef5fc8b296465fb3c93ff022755dee91bfb9c2ccd6f3b4cca7f97a1ab93902dc",
+      "filingFreezeSha256": "1d5ce600276630bc2ef4739d95336fe470ba1cacb2101c8d313812bcac8e7206",
+      "candidates": [
+        {
+          "id": "clas-2011-hl-t5ib",
+          "wholeSourceProposalSha256": "5ec7ad4902a1723f3cf6a567525df213780e9c40fd49022ec5848a24ea13ff3f",
+          "controlFamily": "published-allocations",
+          "totalMarks": 30,
+          "headings": [
+            "classical-studies-higher-greek-drama"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t5iii",
+          "wholeSourceProposalSha256": "bb56ede351865535283157694e3acc61203f922fc90b447b36b562ac78073742",
+          "controlFamily": "published-allocations",
+          "totalMarks": 50,
+          "headings": [
+            "classical-studies-higher-greek-drama"
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "epic",
+      "sourceReconciliationSha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a",
+      "filingFreezeSha256": "bbf070c66566b61a8834ebbd89af485a465e3bb97ff6fbfb801fa8bf7154cfff",
+      "candidates": [
+        {
+          "id": "clas-2011-hl-t6ia",
+          "wholeSourceProposalSha256": "d1ca2973d3467fd6262fe31e9856fcce338167f5c8bfcaf241f18bd544fcff71",
+          "controlFamily": "published-allocations",
+          "totalMarks": 30,
+          "headings": [
+            "classical-studies-higher-world-of-heroes"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t6ib",
+          "wholeSourceProposalSha256": "62aff41457657cce170419b0fa08e3b5bc6e4ac9486a0168425eef9d26fc4532",
+          "controlFamily": "published-allocations",
+          "totalMarks": 20,
+          "headings": [
+            "classical-studies-higher-world-of-heroes"
+          ]
+        },
+        {
+          "id": "clas-2011-hl-t6iia",
+          "wholeSourceProposalSha256": "63766a2d857a813f50a944a7fc4a04e3cc889bb464a2bf8e4f40dfaec5185037",
+          "controlFamily": "published-allocations",
+          "totalMarks": 25,
+          "headings": [
+            "classical-studies-higher-world-of-heroes"
+          ]
+        }
+      ]
+    }
+  ],
+  "total": 20,
+  "reason": "These source-reviewed tasks have proposed supported discovery headings and either structurally recognized2\u20134allocation grammar or whole reference/criterion shapes. Excludes unresolved taxonomy, independent-source-pending topics and16unrecognized allocation cases.",
+  "remaining": [
+    "Shared owner must explicitly accept eligibility of these exact source fixtures; four-Athens approval is not automatically extended.",
+    "Canonical import and complete preservation/source/runtime checks.",
+    "Own current-approved-design phone/laptop light/dark controls, full content and source readers.",
+    "Latest main integration, required CI, serialized production owner and independent live verification."
+  ],
+  "priority": "Combined516 must finish first. No additional release branch created."
+}

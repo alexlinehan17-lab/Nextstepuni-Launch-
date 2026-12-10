@@ -1,0 +1,2351 @@
+[
+  {
+    "id": "clas-2011-hl-t8ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ia",
+    "questionRef": "2011 HL Topic 8(i) Q(a)",
+    "questionText": "(a) Identify the type of vase shown in Photograph A on Paper X and say what its function was.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "type",
+        "kind": "point",
+        "verbatim": "Lekythos (5)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      },
+      {
+        "id": "function",
+        "kind": "point",
+        "verbatim": "used for storing oil (also a grave offering) (5).",
+        "marks": 5
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.40973872,
+            0.94082865,
+            0.42992874
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH A",
+        "title": "The photograph from Paper X",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.04368133,
+              0.21377672,
+              0.73082225,
+              0.7327791
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.21969697,
+              0.83986928,
+              0.24368687
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ib",
+    "questionRef": "2011 HL Topic 8(i) Q(b)",
+    "questionText": "(b) Name the painter of this vase.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Amasis was the painter of the vase. The Amasis Painter. (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The vase is shown in Photograph A on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.43586698,
+            0.94082865,
+            0.45605701
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH A",
+        "title": "The photograph from Paper X",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.04368133,
+              0.21377672,
+              0.73082225,
+              0.7327791
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.26893939,
+              0.83986928,
+              0.29292929
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ic",
+    "questionRef": "2011 HL Topic 8(i) Q(c)",
+    "questionText": "(c) Describe the scene depicted on the vase and comment on its artistic quality.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 5, 5, 5\n\nThe vase depicts a wedding procession with standing figures, horses and people seated on a cart. Examiners will expect at least one comment on artistic quality e.g. mannered grace, attention to detail including the beauty of garments, the embellishment of carefully combed hair which extends even to the manes and tails of horses. Elegance of composition, beautiful decoration with a specific example of same.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The vase is shown in Photograph A on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.46199525,
+            0.94082865,
+            0.48218527
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH A",
+        "title": "The photograph from Paper X",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.04368133,
+              0.21377672,
+              0.73082225,
+              0.7327791
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.31818182,
+              0.83986928,
+              0.43939394
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8id",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8id",
+    "questionRef": "2011 HL Topic 8(i) Q(d)",
+    "questionText": "(d) Briefly outline the technique used in the production of Black Figure vases.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6\n\nDecoration was applied while the clay was hard. The surface was covered with a thin wash which gave it a glossy reddish colour. The design was painted in black silhouette with incised details and white and dark red accessory colours. See Richter p.319.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.48812352,
+            0.94082865,
+            0.50831354
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.44823232,
+              0.83986928,
+              0.53787879
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iia",
+    "questionRef": "2011 HL Topic 8(ii) Q(a)",
+    "questionText": "(a) Where is this theatre located?",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Epidauros. (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Photograph B on Paper X shows a Greek theatre.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.52137767,
+            0.94082865,
+            0.54275534
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.55225653,
+            0.94082865,
+            0.57244656
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH B",
+        "title": "The photograph from Paper X",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.02850356,
+              0.90386752,
+              0.36698337
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.59469697,
+              0.83986928,
+              0.61868687
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iib",
+    "questionRef": "2011 HL Topic 8(ii) Q(b)",
+    "questionText": "(b) Name the architect of this theatre.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Polykleitos the Younger. (5 marks) Polykleitos (3 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes",
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ]
+      }
+    ],
+    "stem": "Photograph B on Paper X shows a Greek theatre.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.52137767,
+            0.94082865,
+            0.54275534
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.57719715,
+            0.94082865,
+            0.59857482
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH B",
+        "title": "The photograph from Paper X",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.02850356,
+              0.90386752,
+              0.36698337
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.62752525,
+              0.83986928,
+              0.65151515
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iic",
+    "questionRef": "2011 HL Topic 8(ii) Q(c)",
+    "questionText": "(c) Explain the terms: Skene, Orchestra, Parados, Theatron.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "skene",
+        "kind": "point",
+        "verbatim": "Skene: stage building with podium and changing area;",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      },
+      {
+        "id": "orchestra",
+        "kind": "point",
+        "verbatim": "orchestra: circular area in front of the skene;",
+        "marks": 5
+      },
+      {
+        "id": "parodos",
+        "kind": "point",
+        "verbatim": "parodos: two entrance passages with doorways through which the audience and chorus entered;",
+        "marks": 5
+      },
+      {
+        "id": "theatron",
+        "kind": "point",
+        "verbatim": "theatron: the viewing area in the theatre.",
+        "marks": 5
+      }
+    ],
+    "stem": "Photograph B on Paper X shows a Greek theatre.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.52137767,
+            0.94082865,
+            0.54275534
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.60332542,
+            0.94082865,
+            0.62470309
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH B",
+        "title": "The photograph from Paper X",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.02850356,
+              0.90386752,
+              0.36698337
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.66035354,
+              0.83986928,
+              0.75
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(ii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iid",
+    "questionRef": "2011 HL Topic 8(ii) Q(d)",
+    "questionText": "(d) In what ways was this theatre suited to the staging of drama in ancient Greece?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks Three developed points 7, 7, 6\n\nCandidates should mention the huge capacity of the theatre as drama was a central part of the life of the polis and had a huge audience; the design which enabled clarity of viewing and of listening for 14,000 people; the raised area for the actors and space in the orchestra possibly for choral dancing or for extra seating; the well-designed seating area with radial axes for easy movement of the audience to their seats. Candidates might also mention how this design has lasted down through the centuries for public performance areas.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Photograph B on Paper X shows a Greek theatre.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.52137767,
+            0.94082865,
+            0.54275534
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.62945368,
+            0.94082865,
+            0.65083135
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH B",
+        "title": "The photograph from Paper X",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.04368133,
+              0.02850356,
+              0.90386752,
+              0.36698337
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 14,
+            "r": [
+              0.16666667,
+              0.75757576,
+              0.83986928,
+              0.91287879
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iiia",
+    "questionRef": "2011 HL Topic 8(iii) Q(a)",
+    "questionText": "(a) What was the function of a stele?",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "A stele was a grave monument. (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Photograph C on Paper X shows a stele.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.66389549,
+            0.94082865,
+            0.68408551
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.6935867,
+            0.94082865,
+            0.71496437
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH C",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.04368133,
+              0.05106888,
+              0.35953095,
+              0.83847981
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.10606061,
+              0.83986928,
+              0.13005051
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iiib",
+    "questionRef": "2011 HL Topic 8(iii) Q(b)",
+    "questionText": "(b) Give a full description of this piece.",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks 9,8,8.\n\nCandidates should describe the sculpture using the following terms: large and elaborate Sphinx carved fully in the round typical of its period; cavetto capital; finial; shallow relief carving. Hair, stance, smile, side view similar to kouros. (Stele over four metres high. A youth accompanied by a small girl. Youth holds a pomegranate in his left hand, while the aryballos that characterises him as an athlete hangs from his wrist. )",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Photograph C on Paper X shows a stele.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.66389549,
+            0.94082865,
+            0.68408551
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.71971496,
+            0.94082865,
+            0.74109264
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH C",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.04368133,
+              0.05106888,
+              0.35953095,
+              0.83847981
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.15530303,
+              0.83986928,
+              0.27651515
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iiic",
+    "questionRef": "2011 HL Topic 8(iii) Q(c)",
+    "questionText": "(c) Name the period of Greek sculpture to which this stele belongs.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "5 marks\n\nThe stele belongs to the Middle Archaic Period 580 – 535 BC. 2 marks for just “archaic”.",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes",
+        "permittedMarks": [
+          0,
+          2,
+          5
+        ]
+      }
+    ],
+    "stem": "Photograph C on Paper X shows a stele.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.66389549,
+            0.94082865,
+            0.68408551
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.74584323,
+            0.94082865,
+            0.7672209
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH C",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.04368133,
+              0.05106888,
+              0.35953095,
+              0.83847981
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.28535354,
+              0.83986928,
+              0.35858586
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iiid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iiid",
+    "questionRef": "2011 HL Topic 8(iii) Q(d)",
+    "questionText": "(d) What are the features of this stele that are typical of its period?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 5, 5, 5\n\nThree of the following should be referred to: The Sphinx, instead of being seated flat on the capital, has a more realistic cat-like crouched position than the sphinxes of the early archaic era; the capital of the stele is taller in contrast to earlier stelai. The relief carving is very lively and shows some rounded or contoured modelling of musculature, unlike early archaic sculpture; the faces of the sphinx and of the two figures are definitely archaic with pronounced archaic smiles; bulbous eyes; hair is extremely stylised and decorative; a middle archaic feature is the displacement of the plaits of the Sphinx’s hair.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Photograph C on Paper X shows a stele.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.66389549,
+            0.94082865,
+            0.68408551
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.7719715,
+            0.94082865,
+            0.79216152
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH C",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.04368133,
+              0.05106888,
+              0.35953095,
+              0.83847981
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.36616162,
+              0.83986928,
+              0.52146465
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8iva",
+    "questionRef": "2011 HL Topic 8(iv) Q(a)",
+    "questionText": "(a) Identify the statue shown in Photograph D on Paper X.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "The bronze charioteer (3) at Delphi. Charioteer = 2; (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes",
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05880179,
+            0.80522565,
+            0.94082865,
+            0.82660333
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH D",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.46705422,
+              0.05106888,
+              0.92066803,
+              0.63657957
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.57828283,
+              0.83986928,
+              0.60353535
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ivb",
+    "questionRef": "2011 HL Topic 8(iv) Q(b)",
+    "questionText": "(b) What was its purpose?",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "point",
+        "verbatim": "Its purpose was to commemorate a victory in a chariot race. Richter says ‘erected as a votive offering after a race’. (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The statue is shown in Photograph D on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.83135392,
+            0.94082865,
+            0.85273159
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH D",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.46705422,
+              0.05106888,
+              0.92066803,
+              0.63657957
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.61111111,
+              0.83986928,
+              0.65151515
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ivc",
+    "questionRef": "2011 HL Topic 8(iv) Q(c)",
+    "questionText": "(c) To which period of Greek sculpture does this statue belong?",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "It belongs to the Early Classical period of Greek sculpture 480-450 BC. Two marks for just “classical”. (5 marks)",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes",
+        "permittedMarks": [
+          0,
+          2,
+          5
+        ]
+      }
+    ],
+    "stem": "Context: The statue is shown in Photograph D on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.85748219,
+            0.94082865,
+            0.87885986
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH D",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.46705422,
+              0.05106888,
+              0.92066803,
+              0.63657957
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.66035354,
+              0.83986928,
+              0.70075758
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ivd",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ivd",
+    "questionRef": "2011 HL Topic 8(iv) Q(d)",
+    "questionText": "(d) What features of this statue are typical of its period?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6\n\nTypical of its period are: the fact that it is hollow-cast bronze; the extremely realistic observation of the human form; the noble, solemn mood and expression; the simple, natural rendering of drapery; suspended motion.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The statue is shown in Photograph D on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.88361045,
+            0.94082865,
+            0.90498812
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH D",
+        "title": "The photograph from Paper X",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.46705422,
+              0.05106888,
+              0.92066803,
+              0.63657957
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph needed for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.70959596,
+              0.83986928,
+              0.79924242
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t8ive",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 8(iv)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2011-higher-greek-art-t8ive",
+    "questionRef": "2011 HL Topic 8(iv) Q(e)",
+    "questionText": "(e) Describe the method of “hollow casting” used in making bronze statues.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 5, 5, 5\n\nHollow bronze casting involved the creation of a clay statue; coating it with melted wax; covering that with a layer of clay thick and strong enough to withstand the pressure of the molten metal and held in place by iron rods that ran through to the core of the clay model. The wax was then melted out, leaving a gap between the clay model core and the\n\nouter mould. Molten bronze (an alloy of copper and tin) was poured into the gap to fill the space originally occupied by the wax. After the bronze had cooled and solidified, the mould was chipped away and the completed bronze figure was cooled and finished.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.10248312,
+            0.90973872,
+            0.94082865,
+            0.93111639
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          15,
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 15,
+            "r": [
+              0.16666667,
+              0.82323232,
+              0.83986928,
+              0.92929293
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.14646465
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

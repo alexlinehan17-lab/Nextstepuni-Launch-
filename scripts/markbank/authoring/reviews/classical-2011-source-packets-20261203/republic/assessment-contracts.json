@@ -1,0 +1,149 @@
+[
+  {
+    "id": "clas-2011-hl-t3ia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t3ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3ia-scheme-1",
+      "t3ia-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3ib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t3ib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3ii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t3ii-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3ii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      15,
+      15,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Both themes, unequal length allowed, at least four prescribed poems. The four allocation maxima are not fixed poem/theme prices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiia",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t3iiia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiib",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t3iiib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t3iiia-question"
+    ],
+    "schemeRegions": [
+      "t3iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiic",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t3iiic-question"
+    ],
+    "contextEvidenceRegions": [
+      "t3iiia-question",
+      "t3iiib-question"
+    ],
+    "schemeRegions": [
+      "t3iiic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      5,
+      5
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Two qualities assessed in one response; all possible qualities retained. Two5-mark allocation controls, not five priced compulsory facts.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iv",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t3iv-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3iv-scheme-1",
+      "t3iv-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Any three/four factors discussed with understanding; four published maxima are not a requirement for exactly four named factors.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

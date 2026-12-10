@@ -1,0 +1,606 @@
+{
+  "status": "PASS_SOURCE_AND_FILINGS_WITH_CHARIOTEER_ASSESSMENT_HELD",
+  "at": "2026-12-03T19:45:12.669209+00:00",
+  "scope": "Seventeen source proposals only; no runtime/UI/live acceptance. Four optional50 questions cover200practice marks, not the300mark examination.",
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate17 tasks, PaperX004 dependency, partial-credit notation and proposed taxonomy gaps visible in STATUS summaries; no blindness claim. Question5/scheme14/general3 already actually viewed during Topic7; other full source pages first read here. Eight standalone discovery labels already known.",
+  "sourceVerificationReceipt": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/author-source-verification.json",
+    "sha256": "cc14cdd863782cffb6699a1703b21947e534b0d68913772c3a46e04d76f0f16a"
+  },
+  "sourceOriginals": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+  },
+  "actualViews": {
+    "fullOriginalPages": 9,
+    "ownOriginalCrops": 42,
+    "authorCrops": 42,
+    "authorNativeSheets": 7,
+    "authorSheetPixelsFreshlyBoundToOriginals": true
+  },
+  "taskReconciliation": [
+    {
+      "id": "clas-2011-hl-t8ia",
+      "marks": 10,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ia-question",
+        "photograph-A",
+        "t8ia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "fixedParts",
+      "sourceValues": [
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ib-question",
+        "photograph-A",
+        "t8ib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ic-question",
+        "photograph-A",
+        "t8ic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8id-question",
+        "t8id-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iia-question",
+        "photograph-B",
+        "t8iia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iib-question",
+        "photograph-B",
+        "t8iib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        3,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iic-question",
+        "photograph-B",
+        "t8iic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "fixedParts",
+      "sourceValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iid-question",
+        "photograph-B",
+        "t8iid-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiia-question",
+        "photograph-C",
+        "t8iiia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-funerary-practices"
+      ],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "marks": 25,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiib-question",
+        "photograph-C",
+        "t8iiib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        9,
+        8,
+        8
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiic-question",
+        "photograph-C",
+        "t8iiic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        2,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiid-question",
+        "photograph-C",
+        "t8iiid-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8iva-question",
+        "photograph-D",
+        "t8iva-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTierReconciliationRequired",
+      "sourceValues": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": false,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivb-question",
+        "photograph-D",
+        "t8ivb-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivc-question",
+        "photograph-D",
+        "t8ivc-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        2,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivd-question",
+        "photograph-D",
+        "t8ivd-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ive-question",
+        "t8ive-1-scheme",
+        "t8ive-2-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [],
+      "sourceBoundaryWordingFiguresAndGuidanceAccepted": true,
+      "sourceAssessmentContractAccepted": true,
+      "runtimeAssessmentAccepted": false
+    }
+  ],
+  "heldAssessment": {
+    "id": "clas-2011-hl-t8iva",
+    "status": "ASSESSMENT_SEMANTICS_HELD_SOURCE_LITERAL_ACCEPTED",
+    "literal": "The bronze charioteer (3) at Delphi. Charioteer = 2; (5 marks)",
+    "reason": "Author contract remains partialCreditInterpretationPending. The original supports printed 2,3 and whole5 values; no separate Delphi2 rubric or additive generic2+bronze3 is printed. The independently proposed whole-response tier interpretation is plausible but must be expressed as a concrete matching source contract and then proved by shared/own controls before import. No automatic entity matching approved.",
+    "allowedPrintedValues": [
+      0,
+      2,
+      3,
+      5
+    ]
+  },
+  "filings": {
+    "canonicalLegacyTopic": "classical-studies-legacy-8",
+    "acceptedDiscovery": {
+      "Greek Drama": 4,
+      "Funerary Practices": 1
+    },
+    "unresolvedDiscoveryTaxonomyGaps": 12,
+    "rules": "Do not force art identity/style/technique into unrelated headings or silently drop the tasks."
+  },
+  "all25SourceCategoriesReconciled": true,
+  "categoryDispositions": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Question000 and PaperX004 are distinct original PDFs. PaperX hash8edf verified, not missing blank mainpaper appendix. Public routes later required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Nine full original pages and42 own crops viewed. Questions5; scheme14/15/16;general3; PaperX1/2/3/5. Correct A/B/C/D labels and attribution; D has two original image objects retained as wholephoto."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions legible. Approved phone/laptop inline photograph and text proof still required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Shared B Greek-theatre and C stele statements retained. A vase and D statue dependent parts need neutral labelled photograph identity without sibling commands or answer identities. General BlackFigure/hollowcasting questions self-contained."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Seventeen separately priced tasks; i(a) whole10 contains explicit two5 components and ii(c) whole20 contains four required5 definitions. No artificial choice combinations or sourceexample tasks."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid; original5+5,4x5,flexible allocations and partial-credit notation retained literally."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Scene AND artistic quality with at leastone qualitycomment. Stele THREE features from full pool. Full source alternatives and general valid-other-points; no forced allfeatures."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete whole guidance. Four named theatre definitions each5 are explicitly priced; flexible art descriptions are not named-feature checkbox prices."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep exact artistic/period/technique commands and original spelling Parados versus scheme parodos. No answer identity leaked through neutral source context."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Seventeen totals200practice across four optional50 questions, not wholepaper300. Explicit maxima/printedpartialtiers preserved, no invented intermediate values."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "Original photographs are necessary question stimuli before attempt, with provenance. Marking guidance follows attempt. No new student drawing task invented."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All tasks have published guidance. Charioteer literal2/3/5 must be reconciled as whole-response tiers, not additive generic2+bronze3 or unprinted standaloneDelphi2."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Full artistic-quality commentary, historical-period partialvalues, all sculpture details and hollowcasting process retained. No keyword automatic credit."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Hollowcasting15-to16 continuation ends with cooling/finishing. Ownphoto C completeSphinx/base and D completebody. Fullcopyright attribution retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Tall C and D and wide B must remain readable/zoomable in approved phone/laptop source handling. Full guidance and all scoring controls must be reachable."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no Maths-specific issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Exact original images, labels and wording; no cosmetic redraw or source correction."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All42 own source crops actually legible; app figure/answer/control proof remains required."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful emphasis omitted; original boldPhotograph labels retained, no decorativeunderline."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own card totals preserved, including5-mark partialcredit cases andwhole20 definitions; no parent50 substitution."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No unsupported fact decomposition. Vase type/function5each and fourdefinitions5each explicit; no inferredscene10/quality5 orDelphi2 split."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Four partialcredit cases: architect0/3/5, steleperiod0/2/5, statueidentity0/2/3/5 provisionalwholetiers, statueperiod0/2/5. Flexible publishedvectors remainmanualwhole-response allocations with fullguidance."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full and numeric choices need actual approved normal/Study phone/laptop light/dark checks; explicitprintedtiers must not degrade tobinaryorallowunpublishedscores."
+    }
+  ],
+  "remaining": [
+    "Exact shared assessment semantics and zero/partial/full tests for these own tasks; prior four-Athens314 approval does not blanket-approve this packet.",
+    "Explicit three partial-tier controls and pending charioteer semantics, seven flexible allocation controls including the Three developed points descriptor, two fixed-point tasks.",
+    "Own current approved phone/laptop light/dark normal and Study review, including full tallC and wholeD photographs, source navigation, complete marking text, numeric controls and save/return behaviour.",
+    "Public originalPDF/figure delivery, own Atlas entry/Practice/back route, immutable runtime membership and whole-object preservation, latest CI and owner/independent live proof.",
+    "Resolve twelve actual discovery taxonomy gaps through authorized shared taxonomy work."
+  ],
+  "pins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/original-boundaries-frozen.json",
+      "sha256": "570ab40f0188c33b564fbead52c99bedbae08db25d42887466148b740d785299"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/independent-filings-categories-frozen.json",
+      "sha256": "650dab0614e289fb312145810f617e35721883485c656ba0dbb8fc17398d15b6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/verify-author-source.py",
+      "sha256": "c249e0209b0a7107ba349491cebd67fa9df2740f45f168c57eaeefcec2a87cdb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/verification-harness-context-diagnostic.json",
+      "sha256": "18b9a523e7f0519ff914000f0098cd9c6b83e31d6b724bca10e442a0679b573a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/cards-source-proposal.json",
+      "sha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/assessment-contracts.json",
+      "sha256": "ee72f6b84fcf4fd66cfa62e307748c5227f2d5feb0a6d6c8f7c4a5c6bd250a3f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/regions.json",
+      "sha256": "6aba09bd425c3b31032db87de2fff596b77f8ee03de81b87c9a7fc6cf04c952e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b3fd6279e50720c043e967d78e5cf9e37cb07a23528f5947586fe911d27eaa49"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/author-filings-frozen.json",
+      "sha256": "f44c8a39bc3cc7e1fb066bc6d9cf27b5d311b05e1e6f88bc2a4aff35504045f1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/review-packet.json",
+      "sha256": "e4669218b15dfc0c75fbff6678203d15e8f6faa39b74bff8e45085477bfd5348"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/audit-25-source-checks.json",
+      "sha256": "763b0e982a044f2da9b52c70cd39a505ee07e01fd1a3412898b5b2f0fc5f353c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/manifest.json",
+      "sha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+    }
+  ]
+}

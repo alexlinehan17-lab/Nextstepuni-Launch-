@@ -1,0 +1,281 @@
+[
+  {
+    "id": "clas-2011-hl-t10ia",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10i-stem",
+      "t10ia-question"
+    ],
+    "illustrationRegion": "photo-E",
+    "schemeRegions": [
+      "t10ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "proposedAssessment": "Five fixed map labels a–e are required, not a choice pool: a forum, b market, c Temple of the Lares, d basilica/town hall, e Temple of Apollo. Published3 each; retain one independently priced15mark card with five named rows.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10ib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10i-stem",
+      "t10ib-question"
+    ],
+    "illustrationRegion": "photo-E",
+    "schemeRegions": [
+      "t10ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Two published allocations, complete earliest Oscan settlement to Roman grid development guidance; no price assigned to individual illustrative facts.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10ic",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t10i-stem",
+      "t10ic-question"
+    ],
+    "illustrationRegion": "photo-E",
+    "schemeRegions": [
+      "t10ic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Three developed points as printed after vector; full theatre/odeon/amphitheatre/palaestra/baths activity pool. One task, not combinations.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iia",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t10ii-stem",
+      "t10iia-question"
+    ],
+    "illustrationRegion": "photo-F",
+    "schemeRegions": [
+      "t10iia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "One identification, Scaenae frons5; any reference to stage/auditorium2. Permitted0,2,5, not additive.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t10ii-stem",
+      "t10iib-question"
+    ],
+    "illustrationRegion": "photo-F",
+    "schemeRegions": [
+      "t10iib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "proposedAssessment": "Four equal allocations with full D-shape, scaenae frons, decoration, cavea, walkways/sections, orchestra and raised roofed stage guidance, not four fixed named feature prices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iic",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10ii-stem",
+      "t10iic-question"
+    ],
+    "illustrationRegion": "photo-F",
+    "schemeRegions": [
+      "t10iic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Whole Greek/Roman theatre comparison, full enclosure/orchestra/scaenae frons alternatives; two allocations without an invented comparative aspect tariff.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iid",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t10ii-stem",
+      "t10iid-question"
+    ],
+    "illustrationRegion": "photo-F",
+    "schemeRegions": [
+      "t10iid-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      3
+    ],
+    "proposedAssessment": "Full quoted Wheeler statement and two published allocations for evidence of awnings. Both seat holes/ropes and masonry corbels/masts retained. Neutral allocations, not invented named-factprices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iiia",
+    "totalMarks": 5,
+    "questionRegions": [
+      "t10iii-stem",
+      "t10iiia-question"
+    ],
+    "illustrationRegion": "photo-G",
+    "schemeRegions": [
+      "t10iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Single fixed identification Commodus,5. No published partial-credit bands.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iiib",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t10iii-stem",
+      "t10iiib-question"
+    ],
+    "illustrationRegion": "photo-G",
+    "schemeRegions": [
+      "t10iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "One developed point,10. One whole criterion with manual0..10; Hercules/Nemean lion/club, desired image/vanity and optional beggar reference are unpriced guidance, not separate scored facts.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iiic",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t10iii-stem",
+      "t10iiic-question"
+    ],
+    "illustrationRegion": "photo-G",
+    "schemeRegions": [
+      "t10iiic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Three published allocations with full hair/beard/hands, complexion/arms/face and Hercules depiction/character discussion; no atomised prices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iiid",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10iii-stem",
+      "t10iiid-question"
+    ],
+    "illustrationRegion": "photo-G",
+    "schemeRegions": [
+      "t10iiid-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Whole comparison of this portrait with Augustus on Ara Pacis: retain complete primus inter pares, wreath/veil, quiet manners and later personality-cult guidance.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10iva",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10iv-stem",
+      "t10iva-question"
+    ],
+    "illustrationRegion": "photo-H",
+    "schemeRegions": [
+      "t10iva-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Two allocations for full image-scene description: three women and small girl offering homage to seated Dionysos, wreath and indifference. Not fixed prices on named figures.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10ivb",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t10iv-stem",
+      "t10ivb-question"
+    ],
+    "illustrationRegion": "photo-H",
+    "schemeRegions": [
+      "t10ivb-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Full Wheeler quote and own opinion on impressionistic style; full loose brushwork, light/shade, colour, costumes/background/highlights/facial detail and19thcentury comparison guidance.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t10ivc",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t10iv-stem",
+      "t10ivc-question"
+    ],
+    "illustrationRegion": "photo-H",
+    "schemeRegions": [
+      "t10ivc-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Whole opinion with full Woodford quote. Agree/disagree/mixed all valid; at least three individual paintings, possibly Photograph H. Retain every pro/con example and no finite painting-combination cards.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

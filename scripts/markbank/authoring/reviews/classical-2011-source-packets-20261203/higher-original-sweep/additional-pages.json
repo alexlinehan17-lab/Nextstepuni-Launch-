@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-03T19:24:17.925807+00:00",
+  "pages": [
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 1,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/markingschemes-LC008ALP000EV-01.png",
+      "imageSha256": "e1c73f732a7d4d2a055dd67f1d0035d0e95fcaa5e751a509f0a38883a1a80e8a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:25:07.328791+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 2,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/markingschemes-LC008ALP000EV-02.png",
+      "imageSha256": "bf50df3b6a3d2df790129a515f21f6d5dbaee48f271f34d108ce3063a30077a6",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:25:07.328791+00:00"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-06.png",
+      "imageSha256": "4afa60bb0f8a25f8ecde0ee5de2380d09e03766e31152992925ca4c37b276402",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:25:07.328791+00:00"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 7,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-07.png",
+      "imageSha256": "d379e339f6c1ff51b7d45d3ee9d409db9843d7b5f130948e43cf4ccc5ebcaf6c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:25:07.328791+00:00"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 8,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-08.png",
+      "imageSha256": "c6d87143ed9a7f63b909adde6f363b6e8ef83ad867212361222e5cdf8b32b332",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:25:07.328791+00:00"
+    }
+  ]
+}

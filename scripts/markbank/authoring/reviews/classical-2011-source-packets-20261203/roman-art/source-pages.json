@@ -1,0 +1,94 @@
+{
+  "at": "2026-12-03T19:14:47.130533+00:00",
+  "scope": "Original-only 2011 Higher Topic10. Paper6 and scheme17 lower section previously exposed during Topic9; PaperX5 G/H exposed during Topic8. Census question labels accidentally printed18:42 before this freeze; no Topic10 authored contents, current per-question filings or peer proposals consulted. Original decisions must be independently derived from these full originals and scheme.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paper-06.png",
+      "imageSha256": "361ef849eded59c4b32f65d85bedd442f48b01754cd88039b0266f8480302733",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-03.png",
+      "imageSha256": "3e4f9da9356c1ddc810a3e39978b0b6bd01b1ac25760d512e1e015605b544cb5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-17.png",
+      "imageSha256": "de64be45ac7b2a28c55fb22cbe59249a1278576f79aaa0f82737468805dcf9e2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 18,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-18.png",
+      "imageSha256": "a6756496a87e6cd874be5234024a630d92ef1878fd4e5edd7945f6ff941937ae",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-19.png",
+      "imageSha256": "1bd6e2c8520efcde648c667a7a4b0fbf081471fbce453606a86cba753980ab42",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 20,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-20.png",
+      "imageSha256": "a553bdebaeee6d03ef8f96a97898c60702b6c470d50bb626559b95944fcdb30c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 4,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-04.png",
+      "imageSha256": "bebbd3902d1154d36d2aefbaccd0d320463328e04f26a9893d2de7715c955aa3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 5,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-05.png",
+      "imageSha256": "ce5bd0418f9bdd89940b0e23778b4fa7203ea6adbfd01da9b16bab97273a782f",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:16:22.375695+00:00"
+    }
+  ]
+}

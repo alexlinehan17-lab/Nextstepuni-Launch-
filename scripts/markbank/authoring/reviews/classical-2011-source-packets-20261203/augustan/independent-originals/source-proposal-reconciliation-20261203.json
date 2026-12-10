@@ -1,0 +1,258 @@
+{
+  "at": "2026-12-03T18:27:40.514837+00:00",
+  "status": "PASS_SEVEN_SOURCE_ASSESSMENT_CONTEXT_CANONICAL_CONTRACTS_SIX_DISCOVERY_FILINGS_UNRESOLVED",
+  "pins": {
+    "cards-source-proposal.json": "257c38550af9dc02897215e1a65f2046818e88ee441d93221906f2adb295c29d",
+    "assessment-contracts.json": "45a3dc734a337e062992337cbaad267ecbf73e905961dfc4f9eb0b1877053273",
+    "regions.json": "6d5eb3e4a18b77dc008d8287070fc1de8c0974e5ac0a702aee1206224ece0fee"
+  },
+  "boundaryFreezeSha256": "705aa40bfc71db3f5f94f40e8efef7e78ea69b6c66c478b5769c53c298c85916",
+  "filings25CategoryFreezeSha256": "f9813b9b0e9d70a94d4b8fcf604950ffde8a2d9511d365ac320dc83aa51ee144",
+  "authorBoundarySha256": "45b36a1c2196f8307ffd5431e7d51630967e25b398c99d40c7c0225d3bc60c8a",
+  "authorFilingsSha256": "d1a9261f0325b22750f31381256f3700efb852d669d788e10775f2d88a2fe735",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "t7ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ia-question.png",
+      "sha256": "bf640fcd28ec173d419a63e9747d143f5c46c38e3cc01ca9c415e33c87a6c742",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ib-question.png",
+      "sha256": "aa1f20e805bfd0a2fa637d048e768deea2eb25e1692abe333eed05c012ed6d36",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ii-question.png",
+      "sha256": "8ec5f716f715a4a360005892a2a1db779cc9ace65e1e29a6f0d1ad5c3f77a2a3",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iiia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iiia-question.png",
+      "sha256": "b71f6405799caaeb44ab58e0fe5e5e1c7cb907b988f67c59d5e902a41a9ac5f3",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iiib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iiib-question.png",
+      "sha256": "5990e8a95c1a581100096db82fc759e80d25b118d4db6b54f88226e6bfb284d1",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "ovid-stem",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/ovid-stem.png",
+      "sha256": "708b763a3ea643efceed3b84b6bf02fd3a8a109cb61b91af31f4896fa49296f8",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iva-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iva-question.png",
+      "sha256": "ae60f0260e31303be5a8e485822b559a4849e69d08bfda7f07f50386eac1c302",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ivb-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ivb-question.png",
+      "sha256": "2dc3e4614e30246cc2d18a7c3787dd8c7d07918d804eee37480a90383c2dd9b3",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ia-scheme.png",
+      "sha256": "bdee3b6cc45f7e93f5099909baf727245fa7286f3532f85133c3e099f4e1d8d5",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ib-scheme.png",
+      "sha256": "14e4042f6238f82bff16d0be125b52954b8246e634fd31ab52badb596b54d61d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ii-scheme.png",
+      "sha256": "4bf657f15ce94d11d3959bf3ebf4acc1e3aecfc715157dc183561a0981379d4e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iiia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iiia-scheme.png",
+      "sha256": "39bc3dc8b574df890745eccd17102d2a990f7749464822319b70975062c6677c",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iiib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iiib-scheme.png",
+      "sha256": "8b2b6ea0eaa254ece4fc4c735e8a0c5e40e0b5954bc7c2f9ff0db1b4ecce6484",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7iva-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7iva-scheme.png",
+      "sha256": "42e7fd780a411961efa2459a11b0a11f150508ad28e6f003e80c89b192255ec2",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ivb-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ivb-scheme-1.png",
+      "sha256": "f7a8412b89077d9fd40675afd395a2626418e7bf294e74d30dac0e1814498f94",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t7ivb-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/t7ivb-scheme-2.png",
+      "sha256": "acf974aad054b421d58f3ea0652944a40054730f208507b4a32c679f9260e35e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 24,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t7ia",
+      "totalMarks": 35,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        12,
+        12,
+        11
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "totalMarks": 15,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        8,
+        7
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7ii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "totalMarks": 35,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "totalMarks": 15,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: The poem is Horace’s The Journey to Brundisium.",
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        8,
+        7
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "totalMarks": 25,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Ovid’s Misery in Exile was written after he was banished to the Black Sea in AD 8.",
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        9,
+        8,
+        8
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "totalMarks": 25,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Ovid’s Misery in Exile was written after he was banished to the Black Sea in AD 8.",
+      "sourceRegionReferences": 5,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "publishedAllocationMaxima": [
+        9,
+        8,
+        8
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance and minimum text-count requirements before flexible published maxima, without fixed named-poem/trait prices. Shared descriptor implementation and own approved UI still pending."
+    }
+  ],
+  "contextReconciliation": "Both Ovid tasks retain exact shared Misery in Exile/banishment/BlackSea/AD8 statement; Horace(b) neutral poem identity is exact own-derived context, without sibling command or total.",
+  "all25Categories": "All25 source dispositions in f9813 applied. Propertius THREE poems and humour at leastTWO; Livy at leastTHREE extracts; Ovid comparison at leastTHREE other poems. All pools, exact descriptors and Ovid13-to14 continuation/Unfair exception retained.",
+  "filingsDecision": "All seven canonicallegacy7 accepted. Livy civic virtues/history supports Power and Identity. Six poetry tasks have no suitable discovery heading among eight. Both independent source-derived filings agree; shared Topic Atlas owner must resolve taxonomy before import, without forcing a misleading heading or dropping tasks.",
+  "sharedControlRequirements": [
+    "Literal Three poems12,12,11; Four points9,9,9,8; Four developed points13,13,12,12 remain exact. Required poem/extract counts are supporting requirements, not additional priced tasks.",
+    "All seven need own faithful runtime and approved pending/zero/partial/full proof after relevant shared descriptor implementation acceptance. Current314 approval is only its exact four Athens fixtures, not blanket approval of new descriptors."
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, poetry discovery gap and Ovid13-to14 continuation were visible in STATUS summaries; no blindness claim. Scheme12/general3 already actually viewed during Topic6 review; paper5 andscheme13/14 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No runtime import or UI/live acceptance; six discovery gaps explicit. All tasks still require owncanonical/runtime/approvedUI/latestmainCI/live."
+}

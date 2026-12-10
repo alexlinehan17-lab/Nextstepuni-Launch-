@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-03T19:50:14.287653+00:00",
+  "status": "CONCRETE_SOURCE_CONTRACT_PROPOSAL_PENDING_INDEPENDENT_ACCEPTANCE",
+  "id": "clas-2011-hl-t8iva",
+  "totalMarks": 5,
+  "assessmentKind": "manualWholeResponsePrintedTiers",
+  "publishedLiteral": "The bronze charioteer (3) at Delphi. Charioteer = 2; (5 marks)",
+  "original": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iva-scheme.png",
+    "sha256": "d54e354b54063c9b7c6942666a415d151d0912ee44ae85193a2640ec93d7d547",
+    "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "physicalPdfPage": 15,
+    "actuallyReViewedAt": "2026-12-03T19:50:14.287679+00:00"
+  },
+  "existingProposalSha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
+  "existingContractsSha256": "ee72f6b84fcf4fd66cfa62e307748c5227f2d5feb0a6d6c8f7c4a5c6bd250a3f",
+  "peerReceiptSha256": "104a02d31c8d1007bfeef92b90018049d775a196a739b30236e3b17f997f9b07",
+  "state": {
+    "initial": null,
+    "allowedSelectedMarks": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "oneSelectionForWholeResponse": true,
+    "selectionReplacesPreviousValue": true,
+    "pendingDistinctFromZero": true
+  },
+  "interpretation": [
+    {
+      "marks": 0,
+      "meaning": "No credit awarded after manual comparison with the full published guidance."
+    },
+    {
+      "marks": 2,
+      "meaning": "Generic identification as Charioteer, as expressly printed."
+    },
+    {
+      "marks": 3,
+      "meaning": "Identification as the bronze charioteer, corresponding to the printed (3) after that phrase."
+    },
+    {
+      "marks": 5,
+      "meaning": "Full identification of the pictured statue: the bronze charioteer at Delphi, as the complete published answer. Accept source-consistent equivalent wording through manual judgement, not exact keyword matching."
+    }
+  ],
+  "sourceScope": "These are mutually exclusive whole-response credit levels. The original does not separately price Delphi at2 or make generic Charioteer2 additive to bronze charioteer3. Preserve the exact published wording, PaperX D, and general valid-other-points guidance. No automatic entity matching.",
+  "requiredChecks": [
+    {
+      "sequence": [
+        null,
+        2,
+        3,
+        5,
+        0,
+        null
+      ],
+      "expectedTotals": [
+        null,
+        2,
+        3,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "sequence": [
+        3,
+        2
+      ],
+      "expectedTotals": [
+        3,
+        2
+      ],
+      "reason": "Replacement; never additive5."
+    },
+    {
+      "rejectNumericValues": [
+        1,
+        4,
+        -1,
+        6,
+        2.5
+      ]
+    },
+    {
+      "unpricedComponent": "Delphi alone",
+      "reason": "No invented separate2mark control or automatic credit."
+    },
+    {
+      "statePersistence": "After selection and save/return in normal and Study, preserve exactly one selected whole value; reset returns to pending."
+    }
+  ],
+  "independentAcceptance": false,
+  "runtimeImportGate": "SOURCE_CONTRACT_RECONCILIATION_AND_SHARED_CONTROL_OWN_APPROVED_UI_RUNTIME_LIVE_REQUIRED",
+  "doesNotModify": [
+    "Existing source proposal",
+    "Original assessment-contracts snapshot",
+    "Source boundaries and filings",
+    "Canonical/runtime cards or shared code"
+  ]
+}
