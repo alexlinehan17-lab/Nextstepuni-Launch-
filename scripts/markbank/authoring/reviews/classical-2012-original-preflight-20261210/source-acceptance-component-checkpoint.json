@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-10T19:20:14.834459+00:00",
+  "status": "SOURCE_ACCEPTANCE_RECORDED_COMPONENT_CHECKS_PREPARED",
+  "independent": {
+    "guardians": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical2012-ordinary-art-philosophy34-independent-20261210/independent-guardians-successor-acceptance.json",
+      "sha256": "f6c51a6ced23b0690f2e8f5dcd4530d43b2144607cfc9acf551d25fe9b6450cb",
+      "status": "PASS_GUARDIANS_SUCCESSOR_ALL34_SOURCE_UNITS_AND_FILINGS_ACCEPTED"
+    },
+    "proposals31": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical2012-existing31-independent-20261210/independent-source-proposal-review.json",
+      "sha256": "e4d097837201da2bb07a313dc16dd6c2d40c1a27d7f42d88b1276d9d106aa439",
+      "status": "PASS31_EXACT_SOURCE_TO_PROPOSAL_COMPARISONS_30_FILINGS_READY_ONE_HELD"
+    }
+  },
+  "sourceUnitsAccepted": {
+    "higher": 82,
+    "ordinary": 90
+  },
+  "sourceCountsDoNotProveWholeSubjectCompletion": true,
+  "proposalCards": 31,
+  "readyFilings": 30,
+  "heldFiling": "clas-2012-hl-t7ib",
+  "componentMain": "dbeb2b009059b23d4794481a8244a79dc902a68d",
+  "componentTestSha256": "5ec13eb8f055d5785b1fac0a8096b17687af5a1f15fe7ec8734269a666baa5d1",
+  "componentTestScope": "Current actual SessionScreen with PDF drawing mocked. Named5/5/15; four numeric responses; six fixed5 identifications; twenty whole-total references. Source wording/reader inputs, normal/Study states, callbacks and revisit. No UI/source-hosting/release acceptance."
+}

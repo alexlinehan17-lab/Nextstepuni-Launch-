@@ -1,0 +1,61 @@
+name: Classical2012 reviewed proposal component checks
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2012-source-review-20261210]
+    paths:
+      - .github/workflows/classical-2012-existing31-components.yml
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/existing31-components.test.tsx
+jobs:
+  actual-components:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: source
+          sparse-checkout: scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: dbeb2b009059b23d4794481a8244a79dc902a68d
+          path: product
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22.23.5
+      - name: Pin source proposals and stage only isolated tests
+        shell: python
+        run: |
+          import pathlib,hashlib,json,shutil,os
+          source=pathlib.Path('source/scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210')
+          product=pathlib.Path('product')
+          expected={
+            'higher-existing-shapes13-cards-proposal.json':'5c4e3dd74bdf200df87aeb2d6f64d69f9443c74525b2e4b4dd97f0bf7f5dd24a',
+            'ordinary-literature-whole18-cards-proposal.json':'0a448f4d610669eddf246cdd47960b0c9d555bd79e4f3b63d52f21c9fd6f9195',
+          }
+          dest=product/'test/classical2012-proposal-inputs';dest.mkdir(exist_ok=True)
+          for name,sha in expected.items():
+            data=(source/name).read_bytes();assert hashlib.sha256(data).hexdigest()==sha
+            (dest/name).write_bytes(data)
+          shutil.copyfile(source/'existing31-components.test.tsx',product/'test/classical2012ReviewedProposals.test.tsx')
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'classical2012-components';out.mkdir()
+          receipt={'sourceHead':os.environ['GITHUB_SHA'],'productMain':'dbeb2b009059b23d4794481a8244a79dc902a68d','proposalBindings':expected,'testSha256':hashlib.sha256((source/'existing31-components.test.tsx').read_bytes()).hexdigest(),'scope':'Actual SessionScreen components with mocked PDF drawing. No source pixels, hosted source availability, visual design, runtime import or release acceptance.','mutations':'Runner-only test inputs; no authored or shared product edits.'}
+          (out/'bindings.json').write_text(json.dumps(receipt,indent=2)+'\n')
+      - run: npm ci
+        working-directory: product
+      - name: Check complete guidance, named criteria, whole references and callbacks
+        working-directory: product
+        run: npx vitest run test/classical2012ReviewedProposals.test.tsx --maxWorkers=2 --reporter=json --outputFile="$RUNNER_TEMP/classical2012-components/results.json"
+      - name: Enforce small diagnostic artifact
+        if: always()
+        shell: python
+        run: |
+          import pathlib,os
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'classical2012-components'
+          assert sum(f.stat().st_size for f in p.rglob('*') if f.is_file())<8*1024*1024
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: classical2012-existing31-components
+          path: ${{ runner.temp }}/classical2012-components
+          retention-days: 14

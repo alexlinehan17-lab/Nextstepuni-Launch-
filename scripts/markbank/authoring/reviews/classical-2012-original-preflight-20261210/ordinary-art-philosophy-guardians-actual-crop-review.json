@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-10T19:08:52.027282+00:00",
+  "status": "OWNER_ACTUAL_CORRECTED_CONTEXT_VIEWED_PENDING_INDEPENDENT_SUCCESSOR_ACCEPTANCE",
+  "sourceHead": "8861f4075a12793f797b4bc89003ddf56b6aaca5",
+  "run": 48623746250,
+  "artifact": 16444086310,
+  "zipBytes": 7459,
+  "zipSha256": "c0f247d7328a6864a11a2cb6b045856f34de8397e58ad952264ba500028ff290",
+  "manifestSha256": "84a6bf9673eb95d7217dc7b9c3db80477e14a5dbf775de11e2096574250de3fa",
+  "image": {
+    "at": "2026-12-10T19:04:51.073290+00:00",
+    "head": "8861f4075a12793f797b4bc89003ddf56b6aaca5",
+    "file": "corrected-t9iib-guardians-context.png",
+    "sha256": "5b3a6e2f62da19299f2d242f001eb02a1ecb00c45c05082360d5d1cc87efd9b1",
+    "bytes": 6677,
+    "sourcePdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+    "regionsSha256": "cd749d1e80589536a7e180fe93f982b29dea4711d4e2f6783d8c1e9ee94b0320",
+    "region": {
+      "p": 6,
+      "x0": 0.40056338214478054,
+      "y0": 0.21044715283319107,
+      "x1": 0.8464163147077076,
+      "y1": 0.2272581340581391
+    },
+    "expectedText": "for his Guardians about food, housing and private property?",
+    "width": 532,
+    "height": 29,
+    "actuallyViewed": false
+  },
+  "actuallyViewed": true,
+  "observation": "Complete original for his Guardians about food, housing and private property? is legible; no sibling command,40tariff, clipping or neighbouring text.",
+  "contractsSha256": "47f5f2a65c1a490c8534c5eab882ae08607463a458e12c601a4e1d2a15e6dcbf",
+  "regionsSha256": "cd749d1e80589536a7e180fe93f982b29dea4711d4e2f6783d8c1e9ee94b0320",
+  "exactDeltaVerified": {
+    "contracts": [
+      "t9iib"
+    ],
+    "regions": [
+      "t9iib-necessary-context-1"
+    ],
+    "other33ContractsIdentical": true,
+    "other88FinalImagesInputsIdentical": true,
+    "allOriginalQuestionAndGuidanceWordsAndTotalsIdentical": true
+  },
+  "independentPriorReceiptSha256": "425d913826e10d8a6046a0c1a0ee79257f3f5ab2c6c6dc490b9f35861763e520",
+  "productImported": false,
+  "releaseAccepted": false
+}
