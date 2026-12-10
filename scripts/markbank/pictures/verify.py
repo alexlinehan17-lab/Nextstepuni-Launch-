@@ -200,6 +200,7 @@ def main():
     import sheets
     from layout import corpus_path, page_count
     from choices import PAGE_CHOICES
+    from own_regions import own_figure_cuts, same_cuts
     cards = {}
     for deck in json.load(open(runtime)):
         for c in deck['cards']:
@@ -233,7 +234,7 @@ def main():
     files, neighbours, unreadable, unread = {}, {}, {}, 0
     furniture, lead_ins = {}, {}
     moved = collections.Counter()
-    checked = 0
+    checked = author_cut = 0
     for name in sorted(f for f in os.listdir(OUT) if f.endswith('.json')):
         subject = name[:-5]
         raw = open(os.path.join(OUT, name), 'rb').read()
@@ -269,6 +270,12 @@ def main():
                 stray = stray_furniture(path, cuts)
                 if stray:
                     furniture[cid] = stray
+                if index >= 0 and same_cuts(cuts, own_figure_cuts(card, source)):
+                    # The figures and tables its author cut to the question's own regions (build.py rule 4): its
+                    # boundary is the author's, taken as written like a source the author cut and the build left as
+                    # it stands. A numbered note in the figures ("(i) Stock on 31/12/2013 is €90,000.") is not a part.
+                    author_cut += 1
+                    continue
                 if cid not in PAGE_CHOICES:                # a cut read off the paper by hand is taken as written
                     wrong = lead_in_wrong(card, path, sorted(set(source.get('pages') or []) | {c[0] for c in cuts}), cuts)
                     if wrong:
@@ -284,9 +291,9 @@ def main():
     with open(os.path.join(HERE, 'verify-receipt.json'), 'w') as f:
         json.dump(receipt, f, indent=1, ensure_ascii=False, sort_keys=True)
         f.write('\n')
-    print('attached sources %d, not loadable %d | cuts checked %d (reference not read %d) | wrong page repaired %d | neighbour %d | unreadable %d'
-          ' | turn-over line %d | lead-in on the wrong card %d'
-          % (attached, len(missing), checked, unread, sum(moved.values()), len(neighbours), len(unreadable), len(furniture), len(lead_ins)))
+    print('attached sources %d, not loadable %d | cuts checked %d (reference not read %d; as their author cut them %d) | wrong page repaired %d'
+          ' | neighbour %d | unreadable %d | turn-over line %d | lead-in on the wrong card %d'
+          % (attached, len(missing), checked, unread, author_cut, sum(moved.values()), len(neighbours), len(unreadable), len(furniture), len(lead_ins)))
     if a.report:
         json.dump(receipt, open(a.report, 'w'))
 
