@@ -180,6 +180,11 @@ LEDGER = {
     # A drawing: the scheme's line is what it marks on it, [5].
     'Q6(b)(vi)': {'rows': [('crit', 0, 5)]},
     # Line 0 is descenders.
+    # (ii) asks for "this time" and Q8(a)(iv) for "this increase": each names what the part before it asks, so
+    # the earlier ask's words are the card's context (CARD-STANDARD 11: context the student needs stays).
+    'Q6(d)(ii)': {'stem': ['The graph on the right shows the decay curve for a particular radioactive substance.',
+                           'What term is used to describe the time taken for the activity (count rate) of a '
+                           'radioactive isotope to reduce by 50%?']},
     'Q6(d)(iv)': {'rows': [('pt', 1, 3), ('pt', 2, 3, {'note': 0})]},
 
     # ---------------------------------------------------------------- Q7 --
@@ -234,6 +239,9 @@ LEDGER = {
 
     # ---------------------------------------------------------------- Q8 --
     # Lines 3-5 are (ii)'s lead-in and equation, read as answers.
+    'Q8(a)(iv)': {'stem': ['The first 10 successive ionisation energies of element X are shown on the right.',
+                           'Explain why there is such a large increase in energy from the fifth to the sixth '
+                           'ionisation energies.']},
     'Q8(a)(i)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3, {'note': 0})]},
     'Q8(a)(ii)': {'rows': [('ask', 9, {'note': 'The scheme writes the equation, shown below, and prices it '
                                                '"[3 + 3 + 3]". [state symbols omitted ..(-1)]'})],

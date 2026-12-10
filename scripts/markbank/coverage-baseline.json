@@ -663,19 +663,19 @@
     "refsHash": "c8412e48ab29b939"
   },
   "physics-and-chemistry": {
-    "cards": 640,
-    "contentHash": "54bb59a1d5e21a63",
-    "coveragePct": 18.3,
-    "covered": 651,
+    "cards": 1284,
+    "contentHash": "5f2546e72c3090c5",
+    "coveragePct": 36.0,
+    "covered": 1282,
     "excluded": 0,
-    "leaves": 3550,
-    "open": 2899,
+    "leaves": 3560,
+    "open": 2278,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "ca91ccb9ea534750"
     },
-    "refsHash": "0c8b399fae7342b1"
+    "refsHash": "67efbf6b09d9deaa"
   },
   "polish": {
     "cards": 805,

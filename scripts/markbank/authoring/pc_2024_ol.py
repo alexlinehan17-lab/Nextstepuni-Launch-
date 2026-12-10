@@ -42,6 +42,14 @@ def _list(cell):
 
 
 LEDGER = {
+    # The ask names the angle labelled X: the card carries Figure 6 with its label (build-deck drops a card that
+    # names a lettered part without one). Crop opened and looked at, 10 Dec 2026.
+    'Q3(b)(i)': {'qfigure': {'page': 4, 'rect': (385, 219, 545, 333),
+                             'alt': 'Figure 6: a semicircular glass block, flat side up, with a dashed normal at the '
+                                    'centre of the flat face. A ray inside the glass meets the flat face at the centre '
+                                    'and leaves along the face; the angle between the ray in the glass and the normal '
+                                    'is marked X.',
+                             'labels': [('X', 'the angle between the ray in the glass and the dashed normal', True)]}},
     # ---------------------------------------------------------------- Q1 --
     # "one law" names no answer; "[accept F=ma]" is printed under it.
     'Q1(c)': {'rows': [('unprinted', 6, _only('one law', '[6]', 'It adds "[accept F=ma]". ' + _P4))]},
