@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-10T18:37:16.479252+00:00",
+  "status": "ORIGINAL_PARAGRAPH_GEOMETRY_AND_ACTUAL_PAGE_REVIEW_PASS_CROPS_PENDING",
+  "sourceContractSha256": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "geometrySha256": "ab050112fd78f84a92d74777a832a5ba944327a5f64dd30e1dcd178d47d76dd0",
+  "guidanceBlocksChecked": 34,
+  "ownSeparators": 0,
+  "generalSeparators": 7,
+  "allSourceParagraphSignalsSerialized": true,
+  "pageBoundaryBreaksInvented": false,
+  "originalsActuallyReViewed": [
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 5,
+      "image": "exampapers-LC008GLP000EV/page-5.png",
+      "sha256": "db5daca2214704cd8b37113a0b61a75b2df2cd5d4440312afdde5844f96c866b",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 6,
+      "image": "exampapers-LC008GLP000EV/page-6.png",
+      "sha256": "7a4c1c35e2dac30efc360c7ee10d08760f94bbb8d4914c054f3c02e9be60444e",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 10,
+      "image": "markingschemes-LC008GLP000EV/page-10.png",
+      "sha256": "17aaa4199dbc7c845f7a1e6128a828d3ab5768c1827abf439a8dd04c9ba4f0a7",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 11,
+      "image": "markingschemes-LC008GLP000EV/page-11.png",
+      "sha256": "56b66f6809401d624642e98f4cd6d45a5b9be3fd1fcd8c9d9b5a5b8a3a04a8cd",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 12,
+      "image": "markingschemes-LC008GLP000EV/page-12.png",
+      "sha256": "ce93a7e0c3b93b8de4dda5b70a007dce3a7a98f79cb3422f9154608087d19bf3",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 1,
+      "image": "exampapers-LC008GLP004EV/page-1.png",
+      "sha256": "f05b8234980655626a6b6999a66bd36a6fa83cb7795669af962c7b80dfd21061",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 2,
+      "image": "exampapers-LC008GLP004EV/page-2.png",
+      "sha256": "bafaf04867d4794ef7cbdf4cc5c88f91b7c66b81a3ce7bcce32ca9b3caa09a60",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 3,
+      "image": "exampapers-LC008GLP004EV/page-3.png",
+      "sha256": "7d979605fb0a6d494b142760ec4aa70f5a74c54e4665b4e1f9ac26375231d778",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 4,
+      "image": "exampapers-LC008GLP004EV/page-4.png",
+      "sha256": "97b3ddcc6eb2b145e464dbbeb1d1a15d02cb5ef16b9bdbf280e8625c59879a7a",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 5,
+      "image": "exampapers-LC008GLP004EV/page-5.png",
+      "sha256": "4161d8bea69016f1b9c64d0d05f1849a9a48a57ad8575facb1d076e173fd57c5",
+      "actuallyViewed": true
+    }
+  ],
+  "observations": [
+    "All8 original figures re-viewed on5PaperXpages. A has vector labels/arrows outside the photograph; D/G have multiple bitmap components; E central dark seam is original.",
+    "Single30→20cap atT10iic; exclusive10or7 atT8iib; Achilles5plusDiomedesOROdysseus5; credit for overlap atT10ivb.",
+    "Ordinary cumulative-credit guidance remains applicable to the published allocations. No new source paragraphs inferred at physical-page crossings."
+  ],
+  "limits": "Not independent source, cropped-image, control, app or release acceptance."
+}

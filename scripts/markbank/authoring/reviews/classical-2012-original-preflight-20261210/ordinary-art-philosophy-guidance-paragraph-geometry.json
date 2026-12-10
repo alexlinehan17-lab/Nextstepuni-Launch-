@@ -1,0 +1,152 @@
+{
+  "status": "ORIGINAL_GEOMETRY_CANDIDATES_FOR_REVIEW_NOT_AUTOMATIC_ACCEPTANCE",
+  "inputs": {
+    "ordinary-art-philosophy-source-contracts.json": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+    "ordinary-general-guidance.json": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10"
+  },
+  "guidanceBlocksChecked": 34,
+  "generalIntroductionChecked": true,
+  "pageBoundaries": "No paragraph break is inferred solely because a paragraph crosses a physical PDF page.",
+  "candidates": [
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "Introduction",
+      "newParagraphLine": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0301,
+      "precedingBBox": [
+        77.6173324584961,
+        77.68082427978516,
+        141.96920776367188,
+        92.7301254272461
+      ],
+      "nextBBox": [
+        77.6173324584961,
+        103.76026153564453,
+        537.78955078125,
+        118.59505462646484
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "individual topics and questions.",
+      "newParagraphLine": "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.61734008789062,
+        155.7159423828125,
+        223.49282836914062,
+        170.55075073242188
+      ],
+      "nextBBox": [
+        77.61734008789062,
+        181.69378662109375,
+        502.9263610839844,
+        196.52859497070312
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "   fulfil all of the above at some length.",
+      "newParagraphLine": "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.1458,
+      "precedingBBox": [
+        74.55780029296875,
+        314.71630859375,
+        266.3124694824219,
+        329.5511169433594
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        340.69696044921875,
+        538.2415161132812,
+        355.5317687988281
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "topics correct technical terms are expected for full or high marks.",
+      "newParagraphLine": "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.6177978515625,
+        379.635498046875,
+        375.38623046875,
+        394.4703063964844
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        405.61334228515625,
+        530.0675659179688,
+        420.4481506347656
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "In addition, as a general principal, the following may be observed:",
+      "newParagraphLine": "Where a specified number of points are required, and where candidates have not developed the",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0866,
+      "precedingBBox": [
+        77.6177978515625,
+        418.6304931640625,
+        380.297119140625,
+        433.4653015136719
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        444.5518798828125,
+        508.59423828125,
+        459.3866882324219
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "rewarded on a cumulative scale.",
+      "newParagraphLine": "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.143,
+      "precedingBBox": [
+        77.6177978515625,
+        470.52972412109375,
+        225.6722412109375,
+        485.3645324707031
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        496.507568359375,
+        528.4755249023438,
+        511.3423767089844
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "not set out in the marking scheme but which are equally valid.",
+      "newParagraphLine": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "serializedBlankBefore": true,
+      "blankGapPdfPoints": 11.0866,
+      "precedingBBox": [
+        77.6177978515625,
+        522.4854125976562,
+        366.9863586425781,
+        537.3201904296875
+      ],
+      "nextBBox": [
+        77.6177978515625,
+        548.4067993164062,
+        511.8007507324219,
+        563.2415771484375
+      ]
+    }
+  ]
+}
