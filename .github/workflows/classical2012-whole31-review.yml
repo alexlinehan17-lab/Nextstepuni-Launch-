@@ -1,0 +1,72 @@
+name: Classical2012 Ordinary whole31 actual-screen checks
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2012-ordinary31-current-qa-20261210]
+jobs:
+  scoring-regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Stage only isolated proposal tests and check the current component
+        run: |
+          mkdir -p test/classical2012-proposal-inputs
+          cp classical2012-whole31-review-inputs/ordinary-history-art-whole31-cards-proposal.json test/classical2012-proposal-inputs/
+          cp classical2012-whole31-review-inputs/whole31-components.test.tsx test/classical2012ReviewedProposals.test.tsx
+          npx --no-install vitest run test/classical2012ReviewedProposals.test.tsx --maxWorkers=1
+  conditional-review:
+    needs: scoring-regressions
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: true
+      max-parallel: 2
+      matrix:
+        batch: [0, 1, 2, 3, 4, 5, 6, 7]
+        width: [390, 1280]
+        theme: [light, dark]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 64
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/conditional-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/conditional-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify named criteria, whole guidance, inline Paper X and original readers in four approved modes
+        run: node classical2012-whole31-review-inputs/verify.mjs
+        env:
+          REVIEW_BATCH: ${{ matrix.batch }}
+          REVIEW_WIDTH: ${{ matrix.width }}
+          REVIEW_THEME: ${{ matrix.theme }}
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/conditional-browser/node_modules/playwright/index.mjs
+          CONDITIONAL_BROWSER_OUTPUT: ${{ runner.temp }}/conditional-assessment
+      - name: Retain actual views and callbacks
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical2012-ordinary31-batch${{ matrix.batch }}-${{ matrix.width }}-${{ matrix.theme }}
+          path: ${{ runner.temp }}/conditional-assessment
+          retention-days: 14
+      - name: Prepare lossless native-size inspection sheets on the runner
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/native-review-python" Pillow==11.3.0
+          PYTHONPATH="$RUNNER_TEMP/native-review-python" python3 classical2012-whole31-review-inputs/prepare-native-review.py --captures "$RUNNER_TEMP/conditional-assessment" --output "$RUNNER_TEMP/conditional-native-review"
+      - name: Retain the small native review pack
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical2012-ordinary31-batch${{ matrix.batch }}-${{ matrix.width }}-${{ matrix.theme }}-native
+          path: ${{ runner.temp }}/conditional-native-review
+          retention-days: 14
