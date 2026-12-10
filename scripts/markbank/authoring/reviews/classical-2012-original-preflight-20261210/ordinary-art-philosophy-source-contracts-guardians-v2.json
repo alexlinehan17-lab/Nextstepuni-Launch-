@@ -1,0 +1,2876 @@
+{
+  "at": "2026-12-10T19:03:57.200789+00:00",
+  "status": "ORIGINAL_FIRST_SOURCE_CONTRACTS_NO_CARD_IMPORT_OR_CONTROL_ACCEPTANCE",
+  "scope": "Ordinary2012Topics8–10:34 separately marked tasks;600optionalmarks.",
+  "originalVisualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "paperTextSha256": "965b522175860dfd9d40b0563218919127b15aa2d6a411728a6c5b407a57c049",
+  "schemeTextSha256": "9053ca5d15ea1b277181dd5579bc1363113da5c27ce2ffd9581703ccae962ed9",
+  "generalGuidanceSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "paperXSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+  "priorExposure": "Full original72-page review, accepted Higher2012 sources, OrdinaryTopics1–7 source work. No existing2012Ordinary art/philosophy filings or card implementations inspected. Original question5–6, scheme10–12 and PaperX1–5 re-viewed before this freeze.",
+  "contracts": [
+    {
+      "sourceKey": "t8ia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "In which order of Greek Architecture is this temple built?",
+        "textSha256": "ddd4666ff6fc677453b173f11c7c6fdfe770675d1b0afdead1db07ec26a153e7",
+        "lines": [
+          {
+            "page": 5,
+            "text": "In which order of Greek Architecture is this temple built?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)    In which order of Greek Architecture is this temple built?                                               (10)",
+        "textSha256": "1a593c9e6e58368ad721633bde2bb988f1069c4e973a1e2ba6c88740c1f20f4c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)    In which order of Greek Architecture is this temple built?                                               (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+        "textSha256": "0362315d4f8d74983a10651b30a8cb9f34a49f4b837923fa688e0fe9fc2a71c5",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 10 marks. Doric",
+        "textSha256": "d547faf1a14f23cceb4de14c020b54801e3759b85618260fdbd3af28693f416b",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 10 marks. Doric",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Doric: whole identification10. FigureA includes all original vector labels and arrows."
+      ],
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What evidence is there that this temple is earlier in date than the Parthenon in Athens?",
+        "textSha256": "b92a35b0603b5b2f5607dd17198ca575f21b9c614a04feef8a6dbfb14cd5824a",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What evidence is there that this temple is earlier in date than the Parthenon in Athens?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   What evidence is there that this temple is earlier in date than the Parthenon in Athens?                    (25)",
+        "textSha256": "d2f59ef8c9d7c0810cf6043623ec71c2bdcab35101215ae45d2ddcb33b1acace",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   What evidence is there that this temple is earlier in date than the Parthenon in Athens?                    (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+        "textSha256": "0362315d4f8d74983a10651b30a8cb9f34a49f4b837923fa688e0fe9fc2a71c5",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(b) 25 (13, 12)\nExaminers will look for two pieces of evidence such as the much greater level of sculpture on the\nParthenon the proportions, the size, the material.",
+        "textSha256": "ac5f58344cc258a8139d5f5c84708406b99440da9a6acc2967d92b4fbe1d7b87",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(b) 25 (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Examiners will look for two pieces of evidence such as the much greater level of sculpture on the",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "Parthenon the proportions, the size, the material.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two pieces of evidence13/12. All published examples retained; no fixed feature prices."
+      ],
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(c)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Identify the features marked a, b and c on Photograph A.",
+        "textSha256": "d5523e2a6863b5d211b42b86eada2d8314c13541efa4fe8755cd2ff9943062cd",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Identify the features marked a, b and c on Photograph A.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)    Identify the features marked a, b and c on Photograph A.                                               (15)",
+        "textSha256": "f8240afffedef7941388a37ba1d84e1ba5875d26166d3fe8f1ec4b3ed0f7b936",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)    Identify the features marked a, b and c on Photograph A.                                               (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+        "textSha256": "0362315d4f8d74983a10651b30a8cb9f34a49f4b837923fa688e0fe9fc2a71c5",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(c) 3 x 5 = 15 marks\na (pediment), b (triglyph) c (architrave)",
+        "textSha256": "518f96ef91e24373d75bf821b42c524e8be0fea19f882bbd24476a9a171970c8",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(c) 3 x 5 = 15 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "a (pediment), b (triglyph) c (architrave)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": {
+        "a": 5,
+        "b": 5,
+        "c": 5
+      },
+      "assessmentKind": "published-named-components",
+      "requirements": [
+        "Three named labels a/pediment,b/triglyph,c/architrave at5each. Preserve the printed vector letters/arrows with the photograph."
+      ],
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What name is given to this type of statue?",
+        "textSha256": "dda42f2a3eb75bea71a2e4bb84875dc2fcfb99cd78d200d6eb2d804dbdaeb409",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What name is given to this type of statue?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   What name is given to this type of statue?                                                              (10)",
+        "textSha256": "2c5b05e0744be3e5510ab6d166288c2acc66b706f2cedc72ecb80da8af8f73f3",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   What name is given to this type of statue?                                                              (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph B on Paper X.",
+        "textSha256": "78440a388395f0be8d085a22d010c40d04784aaa6272d16ce98fcf5286a6e42f",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph B on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 10 marks. Kouros",
+        "textSha256": "4682e373b9064c7344663f024563bb539a98df60d3efa08490a31d79a188f757",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 10 marks. Kouros",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Kouros: whole identification10. Do not reveal identification in necessary context."
+      ],
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "To which period of Greek sculpture does it belong?",
+        "textSha256": "b54ff4e75337315340841b5a21d2bb65b75df0f99e1093dedb1d723eb41808b4",
+        "lines": [
+          {
+            "page": 5,
+            "text": "To which period of Greek sculpture does it belong?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   To which period of Greek sculpture does it belong?                                                     (10)",
+        "textSha256": "8679709de82670701d1ce274bf13eaa881303c457d4f2e32d1658525ac1172ed",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   To which period of Greek sculpture does it belong?                                                     (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph B on Paper X.",
+        "textSha256": "78440a388395f0be8d085a22d010c40d04784aaa6272d16ce98fcf5286a6e42f",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph B on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(b) 10 marks. Early Archaic. 7 marks Archaic.",
+        "textSha256": "92d63c85934a4271cfb7c3eddf583eb0c30ad985a6a023ef27d8817abe8f19f9",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(b) 10 marks. Early Archaic. 7 marks Archaic.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-exclusive-alternatives",
+      "requirements": [
+        "Exclusive alternative: Early Archaic10 OR Archaic7. Maximum10, never17; these are not two cumulative components."
+      ],
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "exclusiveAlternatives": {
+        "Early Archaic": 10,
+        "Archaic": 7,
+        "maximum": 10
+      }
+    },
+    {
+      "sourceKey": "t8iic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(c)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What features of the statue are typical of this period?",
+        "textSha256": "05ee142a7697fb2c7866f8f6dd7bccffcfdf68a67992769bb5588cb49b90a206",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What features of the statue are typical of this period?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   What features of the statue are typical of this period?                                                    (30)",
+        "textSha256": "54b33f88bbd881793134799fc75864a63b81a0d6aaedbff2b91459cce7c2a34c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   What features of the statue are typical of this period?                                                    (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph B on Paper X.",
+        "textSha256": "78440a388395f0be8d085a22d010c40d04784aaa6272d16ce98fcf5286a6e42f",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph B on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(c) 30 marks (10, 10, 10)\nAny three correctly chosen features.",
+        "textSha256": "6503688a372dcdce572435940cb6863f0af33eaf83f0f33648c1320444464e28",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(c) 30 marks (10, 10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Any three correctly chosen features.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Any THREE correctly chosen features10each; no printed finite choice pool or substantive illustrative features. Retain the complete honest guidance."
+      ],
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Which two gods are shown in this sculpture?",
+        "textSha256": "8eea5832117db8264d0e2d69fa8be87ee6ea17cbbe43c54aa2bf00d58d08dca9",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Which two gods are shown in this sculpture?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   Which two gods are shown in this sculpture?                                                            (10)",
+        "textSha256": "a1574dfac82e58eb37ad2a4fac560b5cd3957335a9c38e0ca365ff2d34db693d",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   Which two gods are shown in this sculpture?                                                            (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph C on Paper X.",
+        "textSha256": "dc9a0b8d91df63fde3b1d7ff2b57c8a35b52501e2c17fff2c23853111bc2e560",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph C on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 10 marks (5, 5 Hermes and Dionysos).",
+        "textSha256": "529be833abbe1d77ede140af6ad249202a5dacfe6a382e8836182dce2de24185",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 10 marks (5, 5 Hermes and Dionysos).",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": {
+        "Hermes": 5,
+        "Dionysos": 5
+      },
+      "assessmentKind": "published-named-components",
+      "requirements": [
+        "Hermes5 AND Dionysos5, two named identities within whole10."
+      ],
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Who created this sculpture?",
+        "textSha256": "53ce2a423f520b1d8427c56f0638b2e9330881de608b5e7272ceae99d79c0a07",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Who created this sculpture?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)  Who created this sculpture?                                                                            (10)",
+        "textSha256": "a977de482d854fb72dddb945de2669636e1a18b2746b4da559ce0bb485547cde",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)  Who created this sculpture?                                                                            (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph C on Paper X.",
+        "textSha256": "dc9a0b8d91df63fde3b1d7ff2b57c8a35b52501e2c17fff2c23853111bc2e560",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph C on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 10 marks. Praxiteles",
+        "textSha256": "8bb68a168193dcea6b30fcc7a0206bfb37c3408c44f8f4ebc0f0b8c0e26f09cc",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 10 marks. Praxiteles",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Praxiteles: whole10. FigureC/shared stem supplies the referent without revealing identities."
+      ],
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "To which period of Greek sculpture does it belong?",
+        "textSha256": "b54ff4e75337315340841b5a21d2bb65b75df0f99e1093dedb1d723eb41808b4",
+        "lines": [
+          {
+            "page": 5,
+            "text": "To which period of Greek sculpture does it belong?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   To which period of Greek sculpture does it belong?                                                     (10)",
+        "textSha256": "7887b64205acb727f88eecc203b82158aca7b691c0e4e305d4b274c0d8322ab0",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   To which period of Greek sculpture does it belong?                                                     (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph C on Paper X.",
+        "textSha256": "dc9a0b8d91df63fde3b1d7ff2b57c8a35b52501e2c17fff2c23853111bc2e560",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph C on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(c) 10 marks. 4th Century.",
+        "textSha256": "c9f213768081c9d54186038e669262416607b8a22ea7790604f49c54a8b145cb",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(c) 10 marks. 4th Century.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10: 4th Century, including original superscript th in the PDF."
+      ],
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiid",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(d)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What features of this sculpture are typical of this period?",
+        "textSha256": "7e6de361919451134eeaf5736f5f8cc426bba5eb1f4e24226db2c616d005f914",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What features of this sculpture are typical of this period?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(d)   What features of this sculpture are typical of this period?                                                (20)",
+        "textSha256": "5448a1dc1344de55543fa5d97a80bd97f14ea900edda0c9850dfa170c1840438",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(d)   What features of this sculpture are typical of this period?                                                (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph C on Paper X.",
+        "textSha256": "dc9a0b8d91df63fde3b1d7ff2b57c8a35b52501e2c17fff2c23853111bc2e560",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph C on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(d) 20 marks (10, 10)\nExaminers will look for a knowledge of the softer, more gentle style, the dreamlike quality of the\nfacial  expression, the very nature rendering of the drapery.",
+        "textSha256": "0d212f6fce57dc9e9bd2b73e289957784450835eb8cd0ad8bdea71a856df1643",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(d) 20 marks (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "Examiners will look for a knowledge of the softer, more gentle style, the dreamlike quality of the",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "facial  expression, the very nature rendering of the drapery.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two10-mark responses; retain the exact source wording very nature rendering of the drapery."
+      ],
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iva",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What scene is shown in this sculpture?",
+        "textSha256": "4367fe24de58d8e5fe0c04e7aca5193f36f6db4e0605275f569633860d3056ea",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What scene is shown in this sculpture?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   What scene is shown in this sculpture?                                                                 (15)",
+        "textSha256": "8e0e9ec09fae4e2df3a5dd3a4fd33bfda6bbba81ca8faf95b48087de9f76147c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   What scene is shown in this sculpture?                                                                 (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph D on Paper X.",
+        "textSha256": "d655d8e87858a85362352c51672df19a8db252af8944659ff9a573e91cc217f6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph D on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 15 marks Gaul killing himself and his wife.",
+        "textSha256": "af3e670e6bba89c21a595ada03aa7bba6309bbd38b7d16e0a372e69501162159",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 15 marks Gaul killing himself and his wife.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15: Gaul killing himself and his wife. Retain both figures in full, including the raised blade and fallen wife."
+      ],
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ivb",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "In what ways is this sculpture typical of Hellenistic sculpture?",
+        "textSha256": "1fe59832a6d7c5195959da2333cbbe8e35388cdf6dd4699fe1095b084bf192aa",
+        "lines": [
+          {
+            "page": 5,
+            "text": "In what ways is this sculpture typical of Hellenistic sculpture?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   In what ways is this sculpture typical of Hellenistic sculpture?                                           (25)",
+        "textSha256": "b6cc5427be2cee955bdb31e1a795a2b4f62eef26af9d03991db795f95f2f5a83",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   In what ways is this sculpture typical of Hellenistic sculpture?                                           (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph D on Paper X.",
+        "textSha256": "d655d8e87858a85362352c51672df19a8db252af8944659ff9a573e91cc217f6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph D on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 25 marks (13, 12)\nImportant points include the highly drama and emotional treatment of a powerful theme, the\nextraordinary naturalistic skill shown the realism in movement in different directions, the\ntreatment of garment.",
+        "textSha256": "2d0dd957844240b29ee2e13816706342b29e0482e8088c081e9d07cab2ec9770",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 25 marks (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "Important points include the highly drama and emotional treatment of a powerful theme, the",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "extraordinary naturalistic skill shown the realism in movement in different directions, the",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "treatment of garment.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "13/12; complete published stylistic guidance retained, including original grammatical irregularities."
+      ],
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ivc",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Does this sculpture appeal to you? Explain your answer.",
+        "textSha256": "d72acd5ba325cd30071d3bcf2ac05d870ec9ec4896bcff7c4675dbcb23a4e1f6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Does this sculpture appeal to you? Explain your answer.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   Does this sculpture appeal to you? Explain your answer.                                                (10)",
+        "textSha256": "07a4ce14f36a2858e66ad62f05c9b9656a0f920c70c9421e8bd410d238702b26",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   Does this sculpture appeal to you? Explain your answer.                                                (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Look at Photograph D on Paper X.",
+        "textSha256": "d655d8e87858a85362352c51672df19a8db252af8944659ff9a573e91cc217f6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Look at Photograph D on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(c) 10 marks\nAn informed explanation.",
+        "textSha256": "24d3fdfc39da7fd545b8377fbc14cc5cd978b540ef9a617c39133ab69bfccc97",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(c) 10 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "An informed explanation.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for an informed explanation of personal response. No required positive opinion."
+      ],
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ia",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(a)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?",
+        "textSha256": "e319f1bd00ad8408df2caf48e1b654cb775ae37b0b20beec9526f5242bbbc8a9",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)  What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?           (25)",
+        "textSha256": "6115c5120a798787bb5564eb3caedd079ef68c44fa4cbaa989171142fb2b7452",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)  What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?           (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Plato divided the citizens of his ideal state into three classes.",
+        "textSha256": "027a2d89d322adf9a7b208255fd5340e8a2ead1fe78afd97eb1ab95bd308ad1d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Plato divided the citizens of his ideal state into three classes.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 25 marks. Impression.\nAll elements of the myth should be covered.",
+        "textSha256": "9a56c1c5f74883491065a0b384268b3df31ed525ea61b7bee318661602d67b9f",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 25 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "All elements of the myth should be covered.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole25 impression; all elements of the Magnificent Myth required, but no substantive narrative is published locally."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ib",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(b)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Explain the role of each of the three classes.",
+        "textSha256": "0bb074110b29789a4cbe66f8b0d1031e30e2c3187c15a7d4ff631d067f75061c",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Explain the role of each of the three classes.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Explain the role of each of the three classes.                                                            (15)",
+        "textSha256": "193a1672c77331130c0fd6988aca2db93fe7144d66e04324da68e8e407b8f550",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Explain the role of each of the three classes.                                                            (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Plato divided the citizens of his ideal state into three classes.",
+        "textSha256": "027a2d89d322adf9a7b208255fd5340e8a2ead1fe78afd97eb1ab95bd308ad1d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Plato divided the citizens of his ideal state into three classes.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 15 marks. (5, 5, 5,)",
+        "textSha256": "dfa86405c23bba0a5d75874c2ab9449677dd5cbd98db5bb7aec2b02c8e0e1f6c",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 15 marks. (5, 5, 5,)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": {
+        "role of first class": 5,
+        "role of second class": 5,
+        "role of third class": 5
+      },
+      "assessmentKind": "published-named-components-limited-guidance",
+      "requirements": [
+        "Three named class roles5each. Entire local guidance is the tariff heading; no substantive model answer published. Shared three-classes stem retained."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ic",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?\nGive a reason for your answer.",
+        "textSha256": "67e2740473c300daf197961f772f9b955c7140aac408e3d064cc6ce31c77d6fa",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Give a reason for your answer.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)   Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?\nGive a reason for your answer.                                                                         (10)",
+        "textSha256": "e01174e73394c3eb36e837d175ef388a46d65d555717144ba5f41e93474d1454",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)   Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?",
+            "blankBefore": true
+          },
+          {
+            "page": 6,
+            "text": "Give a reason for your answer.                                                                         (10)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Plato divided the citizens of his ideal state into three classes.",
+        "textSha256": "027a2d89d322adf9a7b208255fd5340e8a2ead1fe78afd97eb1ab95bd308ad1d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Plato divided the citizens of his ideal state into three classes.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(c) 10 marks. Any one reason explained in an informed way.",
+        "textSha256": "15d9098f81f4a3dfc8a1508e6a7b3a77c956d0d60890912370e04b03bcdacb75",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(c) 10 marks. Any one reason explained in an informed way.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for any one informed reason; no required choice of class."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iia",
+      "topic": 9,
+      "paperAddress": "Topic 9 (ii)(a)",
+      "totalMarks": 40,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What rules does Socrates lay down for his Guardians about food, housing and private property?",
+        "textSha256": "1c398bd8e6c88875e95195aeff5a74a9d203bde3bf321828cfde7b948594ef27",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What rules does Socrates lay down for his Guardians about food, housing and private property?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)   What rules does Socrates lay down for his Guardians about food, housing and private property?           (40)",
+        "textSha256": "8e50a2cebf8aca3506ded72facfb3e905142f7698b191f33c99358d721f3e5a7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)   What rules does Socrates lay down for his Guardians about food, housing and private property?           (40)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 40 marks.\nImpression but examiners will look for adequate treatment of all three elements.",
+        "textSha256": "cd68ca611e20c659f5dd29598510361022cbce7d1c95cf858239e6e644274057",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 40 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "Impression but examiners will look for adequate treatment of all three elements.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole40 impression; adequate treatment of food, housing AND private property required. No invented split."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iib",
+      "topic": 9,
+      "paperAddress": "Topic 9 (ii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Why does Socrates insist on these rules?",
+        "textSha256": "358af2b2914c68a19c48ef2f975ed6230ef44685bb58d28369bac1ff30c1637c",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Why does Socrates insist on these rules?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)  Why does Socrates insist on these rules?                                                                (10)",
+        "textSha256": "748348693e5946f6aa17904f5de6fe8d91e77d795b8ca8df2aa8daf608e173a9",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)  Why does Socrates insist on these rules?                                                                (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t9iia",
+        "required": [
+          "for his Guardians about food, housing and private property?"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 10 marks. One reason.",
+        "textSha256": "4dc05d12f59992cd0a9c2d941ae1ad9d2d8185ae91ae84677238fa259d1845bb",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 10 marks. One reason.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10: one reason. Neutral context restores that the food, housing and private property rules apply to the Guardians, without borrowing the sibling command or marks."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iiia",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iii)(a)",
+      "totalMarks": 35,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Write an account of Plato’s Simile of the Cave.",
+        "textSha256": "b0139a9174e2beb36cd9aa86e001ed75bd52c694528339ea1d3dfaffa42bdfb8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Write an account of Plato’s Simile of the Cave.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)   Write an account of Plato’s Simile of the Cave.                                                         (35)",
+        "textSha256": "b5bfaa3f7d79e151aea5ba5cd841ce05bc4aaaea961c4dc4b32ff64fcf696acd",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)   Write an account of Plato’s Simile of the Cave.                                                         (35)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 35 marks. A clear account including all important elements of the myth.",
+        "textSha256": "b3f05a641a0f1f84b1356dbdcfeb6ed931869551249a332a81068418d091c42b",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 35 marks. A clear account including all important elements of the myth.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole35 for a clear Cave account including all important elements. Do not invent priced narrative steps."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iiib",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iii)(b)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "In your opinion, what is the meaning of this simile?",
+        "textSha256": "5ba193ee28107de5afd7ee489726feac1787cf23a920510b94313a8e12c81594",
+        "lines": [
+          {
+            "page": 6,
+            "text": "In your opinion, what is the meaning of this simile?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   In your opinion, what is the meaning of this simile?                                                     (15)",
+        "textSha256": "de6f15e41b868bbd6f017f87c8b959db3bfce1e9f32996695196a9684bb5195c",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   In your opinion, what is the meaning of this simile?                                                     (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t9iiia",
+        "required": [
+          "Plato’s Simile of the Cave"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 15 marks. A clear understanding should be shown.",
+        "textSha256": "a5f7544e86fd5242adb113ed44fadd9ebe822bb6328cebf5e96264c5fb2fefc5",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 15 marks. A clear understanding should be shown.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15 for a clear understanding. Neutral Cave context required; no substantive model answer published locally."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iva",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iv)(a)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "How does Socrates explain the origin of society?",
+        "textSha256": "74ea7618d7da9d7943477bac989cb0772362a3d3d7a5eeb2031185e2ab512bde",
+        "lines": [
+          {
+            "page": 6,
+            "text": "How does Socrates explain the origin of society?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)  How does Socrates explain the origin of society?                                                        (25)",
+        "textSha256": "60e095c0a166c09c80cbe29b4572779e0c2aa6b32121ff95365fb2b86168c943",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)  How does Socrates explain the origin of society?                                                        (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(a) 25 marks. A clear explanation is required.",
+        "textSha256": "cc6b0c87a61c2eb05ce13493ab8c625fce005a7fce8030c21210bbd704b6d040",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(a) 25 marks. A clear explanation is required.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole25 for a clear explanation of the origin of society; no substantive model answer published locally."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ivb",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iv)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "How does Socrates go on to show how this primitive society develops into a civilized society?",
+        "textSha256": "ce195eb008b558d95a10dffa1017503cf34fe697ab52c1364d3477bd40e83916",
+        "lines": [
+          {
+            "page": 6,
+            "text": "How does Socrates go on to show how this primitive society develops into a civilized society?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)  How does Socrates go on to show how this primitive society develops into a civilized society?            (25)",
+        "textSha256": "ef5f18ba7982c7f2efabd1e120c2bd35ca1ee76836cc70508afc4ef18cb46a6f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)  How does Socrates go on to show how this primitive society develops into a civilized society?            (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t9iva",
+        "required": [
+          "the origin of society"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 25 marks. (13, 12)\nSocrates reluctantly accepts that citizens will not be satisfied with the primitive society he has\noutlined. Glaucon says that they ought to have more civilised comforts. Socrates then includes\nprofessions like barbers, doctors, performers and other occupations. In this way, the population\nincreases and their need for luxuries have to be met.",
+        "textSha256": "7cece4479b33c869757e831520c5ecabbc08c51024b5c248726f22f5891dbcad",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 25 marks. (13, 12)",
+            "blankBefore": true
+          },
+          {
+            "page": 11,
+            "text": "Socrates reluctantly accepts that citizens will not be satisfied with the primitive society he has",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "outlined. Glaucon says that they ought to have more civilised comforts. Socrates then includes",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "professions like barbers, doctors, performers and other occupations. In this way, the population",
+            "blankBefore": false
+          },
+          {
+            "page": 11,
+            "text": "increases and their need for luxuries have to be met.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "13/12; complete primitive-to-civilized society account retained, with original primitive-society context."
+      ],
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Identify the aqueduct shown in Photograph E on Paper X.",
+        "textSha256": "0fd2a0c956fee93302885adde80bbafe4fe297ce6fba8cfd8c948f5a72feff87",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Identify the aqueduct shown in Photograph E on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)    Identify the aqueduct shown in Photograph E on Paper X.                                             (10)",
+        "textSha256": "abd309f7e202dc3fab59bc189fcd31ba840f2c22b55d9219b217b2412e9e1b39",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)    Identify the aqueduct shown in Photograph E on Paper X.                                             (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(a) 10 marks. Pont du Gard.",
+        "textSha256": "60327dd91442e349357dee8404743359190e9b65219f65b26c0bf0267de46118",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(a) 10 marks. Pont du Gard.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Pont du Gard: whole10. Include whole FigureE; its central dark fold seam belongs to the original photograph."
+      ],
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(b)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Give a full description of this aqueduct.",
+        "textSha256": "d6c7c6ea1567b7bce972774ef675b3a055bafffbffefa7ea9f014e71fdd7e8c1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Give a full description of this aqueduct.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Give a full description of this aqueduct.                                                                (30)",
+        "textSha256": "b0ca2c98c0623cde087920b8dfd898988b9dddbc44a910b97879098826df4a92",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Give a full description of this aqueduct.                                                                (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10ia",
+        "required": [
+          "the aqueduct shown in Photograph E on Paper X"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(b) 30 marks. Impression.\nExaminers will look for a comprehensive description; it is on three levels of arches; bottom level\nsupports a roadway; the conduit, at the top, is 2 metres high by 1 metre wide. Made of local\nlimestone; blocks purposely protruding from façade to facilitate maintenance workers;",
+        "textSha256": "9923e21101a00c2437da132c3160c358991fbff50bf67be778d4dd83858dfede",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(b) 30 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "Examiners will look for a comprehensive description; it is on three levels of arches; bottom level",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "supports a roadway; the conduit, at the top, is 2 metres high by 1 metre wide. Made of local",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "limestone; blocks purposely protruding from façade to facilitate maintenance workers;",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole30 impression: comprehensive description, all three levels, roadway, conduit dimensions2m by1m, local limestone and protruding maintenance blocks retained. No inferred feature split."
+      ],
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ic",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Why does Wheeler describe it as an example of “functional good taste”?",
+        "textSha256": "69a5a73dafc26d79b4a0c5ba7484dc180144f4137fe2cc04a5ac8b43f177f340",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Why does Wheeler describe it as an example of “functional good taste”?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)  Why does Wheeler describe it as an example of “functional good taste”?                                (10)",
+        "textSha256": "a415018440943a83af62c3c11437bf2dd378134f1ac8ec040ae0803f5f90bcaf",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)  Why does Wheeler describe it as an example of “functional good taste”?                                (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10ia",
+        "required": [
+          "the aqueduct shown in Photograph E on Paper X"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(c) 10 marks. Points made can be of a practical nature or of an aesthetic nature.",
+        "textSha256": "b60d4890d19f4c6db1a41cdf7eb22c17656a45d239e6dc175a135260e243698c",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(c) 10 marks. Points made can be of a practical nature or of an aesthetic nature.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10. Practical OR aesthetic points allowed, not both mandatory. Neutral aqueduct context and FigureE retained."
+      ],
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Identify the monument shown in Photograph F on Paper X.",
+        "textSha256": "9441b0370b8f0290d2aa6948ef4af13caddab7198511fd74de943827db3158ae",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Identify the monument shown in Photograph F on Paper X.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)    Identify the monument shown in Photograph F on Paper X.                                           (10)",
+        "textSha256": "6bad58709ab9c25da279c0e9adfe8143f9922fe7b126d4f634acc05fd5906a80",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)    Identify the monument shown in Photograph F on Paper X.                                           (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(a) 10 marks. Trajan’s Column.",
+        "textSha256": "ddd0523ee0c93c1d8c77cad35e689e4a4aeadeb4ad6e90af80b0e68a3bc895a5",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(a) 10 marks. Trajan’s Column.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Trajan’s Column: whole10. Include entire FigureF."
+      ],
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What campaign is commemorated by this monument?",
+        "textSha256": "b6c3b0a71692db90db91763a1f9dc4eb00cd0f2c31e7f6185a470ca4b2d81332",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What campaign is commemorated by this monument?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   What campaign is commemorated by this monument?                                                   (10)",
+        "textSha256": "36ef291f8c054ae28dd38a878d60f597d6d60078b728a2259eeba7907615960f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   What campaign is commemorated by this monument?                                                   (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10iia",
+        "required": [
+          "the monument shown in Photograph F on Paper X"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(b) 10 marks. The Dacian campaign.",
+        "textSha256": "2d4a4c48a958f3bd307544c2a08774b02bc86cc31874c1347c42c1cc2de833ec",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(b) 10 marks. The Dacian campaign.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Dacian campaign: whole10. Neutral monument context and FigureF retained without revealing the identification."
+      ],
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iic",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(c)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”",
+        "textSha256": "a959306a000824ab47dead170bc44c2e6b0fe5144d9e0213f37ce2f05b701a3d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)   Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”     (30)",
+        "textSha256": "cf7a3ee8a6c32f6d066dcdeb8260624d17e8262e00d34466885cac4f5b32b8a1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)   Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”     (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10iia",
+        "required": [
+          "the monument shown in Photograph F on Paper X"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(c) 30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.\nFeatures of the structure are accepted as relevant here as well the relief sculpture. A Doric\ncolumn, of Parian marble; it has a base which is the funerary chamber containing the ashes of\nTrajan and his wife. Wheeler points out the importance of the figure of Trajan who is present in\nall the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into\nanother in a continuous flow. There is “a long succession of mounting episodes”; “action flows\nunhesitatingly from episode to episode”. What at first glance looks like a confused jumble of\nfigures turns into a compelling narrative.",
+        "textSha256": "4956ea4dbc779712ddd95b39dc7781575b00dbb9d3e0164bdf3a8339266a9368",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(c) 30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "Features of the structure are accepted as relevant here as well the relief sculpture. A Doric",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "column, of Parian marble; it has a base which is the funerary chamber containing the ashes of",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "Trajan and his wife. Wheeler points out the importance of the figure of Trajan who is present in",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "all the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "another in a continuous flow. There is “a long succession of mounting episodes”; “action flows",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "unhesitatingly from episode to episode”. What at first glance looks like a confused jumble of",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "figures turns into a compelling narrative.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-with-single-conditional-cap",
+      "requirements": [
+        "Three10-mark responses, maximum20 if continuous style omitted. This is ONE named condition; never invent a second condition to fit a helper. Structure AND relief are relevant; full linking-figure/continuous-narrative guidance retained."
+      ],
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "conditionalCap": {
+        "maximumWhenRequiredAreaOmitted": 20,
+        "fullTaskMaximum": 30,
+        "requiredAreas": [
+          "continuous style"
+        ],
+        "requiredAreaCount": 1
+      }
+    },
+    {
+      "sourceKey": "t10iiia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iii)(a)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Name the two main figures in this painting.",
+        "textSha256": "f66c7414260fda002c4eb96afee3e4bf79b9b9bf03f17bbdf2fd5f45d54d1b41",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Name the two main figures in this painting.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)  Name the two main figures in this painting.                                                             (10)",
+        "textSha256": "667055ad93bc06abaaefe2969e77d99e72580df30b18439e2294dd10997ef032",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)  Name the two main figures in this painting.                                                             (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+        "textSha256": "b199ee9d1168c278106a8191079ddd3f0bbdff5963df98a273a7b149ec9c64f7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(a) 10 marks (5, 5)\nAchilles and Diomedes (or Odysseus)",
+        "textSha256": "4df3e68360d6d6a79d1e4f079235e1363ab52864e0d7e1cc1a2e61a06939f205",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(a) 10 marks (5, 5)",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "Achilles and Diomedes (or Odysseus)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": {
+        "Achilles": 5,
+        "Diomedes OR Odysseus": 5
+      },
+      "assessmentKind": "published-named-components",
+      "requirements": [
+        "Achilles5 AND (Diomedes OR Odysseus)5. Maximum10, not three names at5 each. FigureG full composition retained."
+      ],
+      "requiredPaperXFigure": "G",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "alternativeWithinComponent": {
+        "required": "Achilles",
+        "secondIdentityAnyOf": [
+          "Diomedes",
+          "Odysseus"
+        ],
+        "marksPerComponent": 5
+      }
+    },
+    {
+      "sourceKey": "t10iiib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Describe what is happening in this painting.",
+        "textSha256": "8f10deb558de46c1b9efbbb6cb13d640efd196439f1e1ad2bea178ac11fe8d97",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Describe what is happening in this painting.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Describe what is happening in this painting.                                                            (20)",
+        "textSha256": "bf9c59c9b6502fe6062e087cda000856ba38f68f6853a05abc69e9cc3b695d28",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Describe what is happening in this painting.                                                            (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+        "textSha256": "b199ee9d1168c278106a8191079ddd3f0bbdff5963df98a273a7b149ec9c64f7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(b) 20 marks. (10, 10)\nA simple narrative covering the story of how Achilles was disguised as a girl so that he would not\nhave to go to the war of Troy and how Odysseus and Diomedes saw through the trick and revealed\nhim.",
+        "textSha256": "f9e3485cf7e75c08c019609135ab106ae757de41a6c014bd02e94967c18da409",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(b) 20 marks. (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "A simple narrative covering the story of how Achilles was disguised as a girl so that he would not",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "have to go to the war of Troy and how Odysseus and Diomedes saw through the trick and revealed",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "him.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "10/10; the narrative covers disguise as a girl and discovery by Odysseus/Diomedes. Preserve both areas and full published narrative."
+      ],
+      "requiredPaperXFigure": "G",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iiic",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iii)(c)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "How has the artist captured the drama and the tension of the scene?",
+        "textSha256": "be100ed4c821d45d0e030b18b12d51bda619cfc34771ec6bc04d9bc5fc8de456",
+        "lines": [
+          {
+            "page": 6,
+            "text": "How has the artist captured the drama and the tension of the scene?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)  How has the artist captured the drama and the tension of the scene?                                      (20)",
+        "textSha256": "2ac0c07663e25cd865c4ad993d54691045f6a3b6a805df660ac5a0d8ad6db63b",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)  How has the artist captured the drama and the tension of the scene?                                      (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+        "textSha256": "b199ee9d1168c278106a8191079ddd3f0bbdff5963df98a273a7b149ec9c64f7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(c) 20 marks. (10, 10)\nCandidates should be able to point out the contrasting colours (white for the girls, dark brown for\nthe Greek warriors); the vivid expressions on the faces; the very strong lines formed by the arms\nand the spears; the items strewn on the ground.",
+        "textSha256": "bdeabed5164c168277282a0eebca5dcf37b40e924f4e86ba6e7b7fe0a9345db1",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(c) 20 marks. (10, 10)",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "Candidates should be able to point out the contrasting colours (white for the girls, dark brown for",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "the Greek warriors); the vivid expressions on the faces; the very strong lines formed by the arms",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "and the spears; the items strewn on the ground.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "10/10; full colour, expression, arms/spears and scattered-object examples retained as open examples."
+      ],
+      "requiredPaperXFigure": "G",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iva",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(a)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Give a description of the overall design of this theatre.",
+        "textSha256": "53e21a25b67b364a6ae1ff2160e1201aae98986b31bb67b5f316c2e1fa7846b1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Give a description of the overall design of this theatre.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)   Give a description of the overall design of this theatre.                                                  (20)",
+        "textSha256": "8be6e8619bf94c3eecf0fb1c8bf90d38d6306d37fd525365cd81c3383c398323",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)   Give a description of the overall design of this theatre.                                                  (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+        "textSha256": "a892acf885c3f5f2c0951838cd603e7a3a6393a7d75b93c645fd9933ca075966",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(a) 20 marks (7, 7, 6)\nKey features include the back scene (scaenae frons) with its elaborate architectural elements\n(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene\njoined to the side walls. The cavea where the spectators sat is just visible in the photo.",
+        "textSha256": "8b9a44041490192a78966c822e3adeb594e3915ca030009ab510a0e4cadeeaf5",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(a) 20 marks (7, 7, 6)",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "Key features include the back scene (scaenae frons) with its elaborate architectural elements",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "joined to the side walls. The cavea where the spectators sat is just visible in the photo.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "7/7/6; entire theatre design description retained, with original named location shared stem and full FigureH."
+      ],
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ivb",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Describe the scaenae frons (the back scene) of this theatre.",
+        "textSha256": "8417a799119b4c2928a4c20d5ccfdd315e2a9222ad79ba87312e83b20ee628b7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Describe the scaenae frons (the back scene) of this theatre.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Describe the scaenae frons (the back scene) of this theatre.                                              (20)",
+        "textSha256": "c3aca7e621273990cafff10a3a82e784df30ad72eb9226eb39a94c8bda01e04f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Describe the scaenae frons (the back scene) of this theatre.                                              (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+        "textSha256": "a892acf885c3f5f2c0951838cd603e7a3a6393a7d75b93c645fd9933ca075966",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(b) 20 marks (10, 10).\nIf there is any overlap with (a) here, candidates will be given credit for mention of the niches for\nstatues, the pillars, the alcoves and the tall, imposing nature of the back scene.",
+        "textSha256": "b71791264de727f56cc0008023deb4138febaa9135bcfc377f778f15b3f0240d",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(b) 20 marks (10, 10).",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "If there is any overlap with (a) here, candidates will be given credit for mention of the niches for",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "statues, the pillars, the alcoves and the tall, imposing nature of the back scene.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "namedComponents": null,
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "10/10; source explicitly credits overlap with part(a). Do not penalize repeated relevant description or remove that permission."
+      ],
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "overlapCreditedWith": "t10iva"
+    },
+    {
+      "sourceKey": "t10ivc",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "How were the spectators protected from the sun and rain in a theatre like this?",
+        "textSha256": "30a7bf47f39ec3142c68c1786fbf057e6ed75373087925c4f687032333054425",
+        "lines": [
+          {
+            "page": 6,
+            "text": "How were the spectators protected from the sun and rain in a theatre like this?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)  How were the spectators protected from the sun and rain in a theatre like this?                            (10)",
+        "textSha256": "9e2d0f56407bf8c295497585f8c92838ecba35127be6a1c86f74cf5570ab23a8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)  How were the spectators protected from the sun and rain in a theatre like this?                            (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+        "textSha256": "a892acf885c3f5f2c0951838cd603e7a3a6393a7d75b93c645fd9933ca075966",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph H on Paper X shows the Roman theatre at Orange in Southern France.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(c) 10 marks. One point\nCandidates should know that a canvas awning could be drawn across the theatre. Corbels may also\nbe mentioned for marks.",
+        "textSha256": "6093ee6f7a9d18d56c5848571e5026cbf98db32122f3b0c50d703f0b00392b6b",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(c) 10 marks. One point",
+            "blankBefore": true
+          },
+          {
+            "page": 12,
+            "text": "Candidates should know that a canvas awning could be drawn across the theatre. Corbels may also",
+            "blankBefore": false
+          },
+          {
+            "page": 12,
+            "text": "be mentioned for marks.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "namedComponents": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for one point about the canvas awning; corbels may also earn marks. Not separate compulsory points or an invented split."
+      ],
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    }
+  ],
+  "selectionScanHits": [
+    {
+      "sourceKey": "t8ib",
+      "field": "scheme",
+      "line": "Examiners will look for two pieces of evidence such as the much greater level of sculpture on the",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t8iic",
+      "field": "scheme",
+      "line": "Any three correctly chosen features.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t8iiia",
+      "field": "question",
+      "line": "Which two gods are shown in this sculpture?",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9ia",
+      "field": "question",
+      "line": "What story or ‘Magnificent Myth’ would he tell the citizens to get them to accept this division?",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9ia",
+      "field": "scheme",
+      "line": "All elements of the myth should be covered.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9ib",
+      "field": "question",
+      "line": "Explain the role of each of the three classes.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9ic",
+      "field": "question",
+      "line": "Imagine you were living in Plato’s ideal state. To which of the three classes would you wish to belong?",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9ic",
+      "field": "scheme",
+      "line": "(c) 10 marks. Any one reason explained in an informed way.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9iia",
+      "field": "scheme",
+      "line": "Impression but examiners will look for adequate treatment of all three elements.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9iib",
+      "field": "scheme",
+      "line": "(b) 10 marks. One reason.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t9iiia",
+      "field": "scheme",
+      "line": "(a) 35 marks. A clear account including all important elements of the myth.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10ib",
+      "field": "scheme",
+      "line": "Examiners will look for a comprehensive description; it is on three levels of arches; bottom level",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10ic",
+      "field": "scheme",
+      "line": "(c) 10 marks. Points made can be of a practical nature or of an aesthetic nature.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10iic",
+      "field": "scheme",
+      "line": "all the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10iiia",
+      "field": "question",
+      "line": "Name the two main figures in this painting.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10iiia",
+      "field": "scheme",
+      "line": "Achilles and Diomedes (or Odysseus)",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10iva",
+      "field": "scheme",
+      "line": "(pillars, statue, three storeys).  It is typically Roman in its enclosed nature with the back scene",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10ivb",
+      "field": "scheme",
+      "line": "If there is any overlap with (a) here, candidates will be given credit for mention of the niches for",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t10ivc",
+      "field": "scheme",
+      "line": "(c) 10 marks. One point",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    }
+  ],
+  "paragraphPolicy": "Original source blank separators retained; geometry audit required. No break inferred solely at physical-page boundary.",
+  "scriptSha256": "a4c9db4f729d066a2dfd1b0c74d3d1a2e495836e50a8b3563a517d023a914bf1",
+  "remaining": "Verify paragraph geometry and every actual source crop/figure; independent source comparison/filings, faithful controls including single cap, alternatives and cumulative credit; approvedUI/runtime and release.",
+  "successorOfSha256": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "contextFindingSha256": "ce79fca99e79c621cb937b131bd0037ffe9456e9c6226cbb23b2bf80cc533158"
+}

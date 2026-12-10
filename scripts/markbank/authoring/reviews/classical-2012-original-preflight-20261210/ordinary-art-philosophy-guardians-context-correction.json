@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-10T19:03:57.200789+00:00",
+  "status": "PREPARED_SOURCE_ONLY_CORRECTION_AWAITING_ACTUAL_CROP_VIEW_AND_INDEPENDENT_ACCEPTANCE",
+  "findingSha256": "ce79fca99e79c621cb937b131bd0037ffe9456e9c6226cbb23b2bf80cc533158",
+  "contractsBefore": "89670749134069b93a85f23d567fcd2cdeed6e633f58b4502cd235e93a8f963b",
+  "contractsAfter": "47f5f2a65c1a490c8534c5eab882ae08607463a458e12c601a4e1d2a15e6dcbf",
+  "regionsBefore": "3b53ee44851e17c93a01723db1ef38876a13d2a287b2e97cb5e7551584ab0252",
+  "regionsAfter": "cd749d1e80589536a7e180fe93f982b29dea4711d4e2f6783d8c1e9ee94b0320",
+  "scope": "Only t9iib neutral context extended to name the Guardians. Every question, guidance word, mark, other context and other source region unchanged. Previous88 final image acceptances retain exact inputs.",
+  "runtimeChanged": false
+}

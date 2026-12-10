@@ -6,7 +6,7 @@ on:
     branches: [codex/classical-2012-source-review-20261210]
     paths:
       - .github/workflows/classical-2012-ordinary-art-correction.yml
-      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-art-philosophy-source-regions-corrected.json
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-art-philosophy-source-regions-guardians-v2.json
       - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/render-ordinary-art-correction.py
 jobs:
   render-source-crops:
