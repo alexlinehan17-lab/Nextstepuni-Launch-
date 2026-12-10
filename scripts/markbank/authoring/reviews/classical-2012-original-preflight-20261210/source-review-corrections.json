@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-10T16:15:56.383346+00:00",
+  "id": "2012-higher-t10ia-reviewer-count-correction",
+  "priorSourceCommit": "e728cd17fa74858693abf755909fa54137ea0861",
+  "priorReviewSha256": "4e4aa2b7daf50cd21ddc67d67ed0eaebdd08af7628b48010bc6d8dc8f3acad31",
+  "priorFindingsSha256": "fc1e20936352b72529cebf04012843d82128ef0f9fc01651caac9949ba5e8597",
+  "document": "markingschemes-LC008ALP000EV.pdf",
+  "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+  "physicalPage": 19,
+  "printedPage": 17,
+  "imageSha256": "f8f088e2a5509650f3e8f3e7b0817cbfc54eef09997c3e9a5b152d01a28ca2ad",
+  "actuallyReopenedAndViewed": true,
+  "previousNote": "Printed page17 completes T9iii. T9iv(a)/(b)2 developed10,10 each; iv(c)1 developed10. T10i(a) SOURCE DISCREPANCY: heading15 marks prints SIX 3s (18), but only FIVE labels aa,c,f,g,k and five answers, matching paper five identifiers. Flag allocation typo; no invented sixth row. T10i(b)2 developed13,12 with main stages and possible bath credit; guidance continues page18.",
+  "correctObservation": "The original prints 15 marks: 3, 3, 3, 3, 3. Five awards total 15 and match the five labels aa, c, f, g, k. There is no source contradiction. The previous six-award observation was my counting error.",
+  "printedAwards": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "totalMarks": 15,
+  "productChanges": 0
+}

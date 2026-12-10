@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T16:01:16.459857+00:00",
+  "at": "2026-12-10T16:15:56.383346+00:00",
   "scope": "Original 2012 Classical Studies source review only; not authored-card acceptance.",
   "allOriginalPagesActuallyViewed": 72,
   "current2012AuthoredOrFilingsRead": false,
@@ -29,7 +29,6 @@
           3,
           3,
           3,
-          3,
           3
         ],
         "answerLabels": [
@@ -45,8 +44,9 @@
         "page": 3,
         "label": "E"
       },
-      "state": "Source discrepancy; scoring contract not yet approved.",
-      "constraint": "Do not create a sixth answer, total 18 marks, or silently change the original scheme. The two a labels are endpoints of one road."
+      "state": "WITHDRAWN_REVIEWER_ERROR: five printed awards total15; no source discrepancy.",
+      "constraint": "Five requested labels and five3-mark awards. Preserve aa as one road label. No invented sixth answer.",
+      "correctionReceiptSha256": "7a5c7aa232b9d0f1bdd6adccdfc68e2183a0391daf700ce2200f9c432d912b26"
     },
     {
       "id": "2012-ordinary-t4ii-combined-award",
@@ -65,8 +65,9 @@
         "a": "50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
         "b": "10 marks. One point"
       },
-      "state": "Combined-award contract needs resolution before authoring.",
-      "constraint": "Preserve the explicit joint award and both printed asks. Do not invent a separately published scheme award for part (a)."
+      "state": "Resolved for source preparation under CARD-STANDARD section5: one combined50 total with printed contradiction retained; not implemented or released.",
+      "constraint": "Preserve the explicit joint award and both printed asks. Do not invent a separately published scheme award for part (a).",
+      "resolutionSha256": "a4c1220fddcf307b3ab103039babe2a55d1241e11d4e7525d522a29ff158f44d"
     },
     {
       "id": "2012-higher-scheme-question-labels",

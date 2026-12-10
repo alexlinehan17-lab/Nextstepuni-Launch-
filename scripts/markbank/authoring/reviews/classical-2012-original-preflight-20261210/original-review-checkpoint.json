@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T16:01:16.459857+00:00",
+  "at": "2026-12-10T16:15:56.383346+00:00",
   "sourceBranch": "codex/classical-2012-source-review-20261210",
   "renderHead": "12f683028e33fe0f842efd829f4639be26da809b",
   "renderRun": 48582479466,
@@ -15,11 +15,20 @@
     "markingschemes-LC008GLP000EV.pdf": 16
   },
   "actualPages": 72,
-  "actualReviewSha256": "4e4aa2b7daf50cd21ddc67d67ed0eaebdd08af7628b48010bc6d8dc8f3acad31",
-  "findingsSha256": "fc1e20936352b72529cebf04012843d82128ef0f9fc01651caac9949ba5e8597",
-  "boundariesFrozen": false,
+  "actualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "findingsSha256": "8220c6a1157d7975ccd3965ba8e81db7d6a54f4f5e2497b499d8ff4056ce8154",
+  "boundariesFrozen": "Only the29 Higher Topics1–4 source tasks; other topics not yet frozen.",
   "current2012AuthoredOrFilingsRead": false,
   "sourceOnlyNeverMerge": true,
   "freeBytes": 6024220672,
-  "storage": "Verified ZIP retained; at most two page images staged for reading and then removed. No fetch, checkout or download during this review."
+  "storage": "Verified ZIP retained; at most two page images staged for reading and then removed. No fetch, checkout or download during this review.",
+  "reviewCorrectionSha256": "7a5c7aa232b9d0f1bdd6adccdfc68e2183a0391daf700ce2200f9c432d912b26",
+  "sourceContracts": {
+    "scope": "Higher2012 Topics1–4 only",
+    "tasks": 29,
+    "path": "higher-history-source-contracts.json",
+    "sha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+    "frozenBeforeCurrentAuthoredOrFilingsRead": true,
+    "priorVisualReceiptPinnedInContract": "4e4aa2b7daf50cd21ddc67d67ed0eaebdd08af7628b48010bc6d8dc8f3acad31"
+  }
 }

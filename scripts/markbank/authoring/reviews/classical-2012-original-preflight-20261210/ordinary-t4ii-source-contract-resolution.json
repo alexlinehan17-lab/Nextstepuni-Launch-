@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-10T16:15:56.383346+00:00",
+  "status": "SOURCE_CONTRACT_RESOLUTION_NOT_IMPLEMENTED_OR_RELEASE_ACCEPTED",
+  "findingId": "2012-ordinary-t4ii-combined-award",
+  "authority": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md",
+    "sha256": "4328be8166e1d2a8f04f66a3b66884b077c0ba2b66ea7947d384103639976368",
+    "section": "5. Splitting (R7) and holds (R3)",
+    "rule": "if two printed lines conflict, card the printed total and quote both lines in contextNote."
+  },
+  "paper": {
+    "document": "exampapers-LC008GLP000EV.pdf",
+    "physicalPage": 3,
+    "partMarks": {
+      "a": 40,
+      "b": 10
+    },
+    "totalMarks": 50,
+    "lines": [
+      "(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)",
+      "(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)"
+    ]
+  },
+  "scheme": {
+    "document": "markingschemes-LC008GLP000EV.pdf",
+    "physicalPage": 7,
+    "printedPage": 5,
+    "lines": [
+      "(ii)     (a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+      "(b) 10 marks. One point"
+    ]
+  },
+  "contract": {
+    "unit": "One explicitly combined50-mark response containing both printed asks and the shared Suetonius quotation.",
+    "totalMarks": 50,
+    "componentMarksAssignedByApp": null,
+    "presentation": "Whole published total and complete guidance, with the printed40/10 paper labels and conflicting combined50/separate10 scheme wording explicitly preserved.",
+    "contextNoteRequired": true,
+    "numericPartScoringForbidden": true,
+    "reason": "The scheme explicitly awards50 to the combined response, while separately printing10 for(b). Do not add these to60 or infer a new scheme40 for(a). The existing standard supplies the treatment; no additional permission is required."
+  },
+  "remaining": [
+    "Actual own-task and full combined scheme crops",
+    "Current authored-identity reconciliation after original-only freeze",
+    "Current design/controls and source review"
+  ]
+}

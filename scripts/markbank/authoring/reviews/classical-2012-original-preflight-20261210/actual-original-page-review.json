@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T15:59:56.532063+00:00",
+  "at": "2026-12-10T16:15:56.383346+00:00",
   "scope": "Actual source page inspection only; no source boundaries frozen or app acceptance",
   "images": [
     {
@@ -270,7 +270,9 @@
       "sha256": "f8f088e2a5509650f3e8f3e7b0817cbfc54eef09997c3e9a5b152d01a28ca2ad",
       "actuallyViewed": true,
       "viewedAt": "2026-12-10T15:50:06.469497+00:00",
-      "note": "Printed page17 completes T9iii. T9iv(a)/(b)2 developed10,10 each; iv(c)1 developed10. T10i(a) SOURCE DISCREPANCY: heading15 marks prints SIX 3s (18), but only FIVE labels aa,c,f,g,k and five answers, matching paper five identifiers. Flag allocation typo; no invented sixth row. T10i(b)2 developed13,12 with main stages and possible bath credit; guidance continues page18."
+      "note": "Printed page17 completes T9iii. T9iv(a)/(b)2 developed10,10 each; iv(c)1 developed10. T10i(a) prints FIVE 3-mark awards totalling15 for aa,c,f,g,k. The earlier claimed six-award discrepancy was a reviewer counting error, corrected after reopening the exact original render. T10i(b)2 developed13,12 with main stages and possible bath credit; guidance continues page18.",
+      "correctionReceiptSha256": "7a5c7aa232b9d0f1bdd6adccdfc68e2183a0391daf700ce2200f9c432d912b26",
+      "recheckedAt": "2026-12-10T16:15:56.383346+00:00"
     },
     {
       "document": "markingschemes-LC008ALP000EV.pdf",
