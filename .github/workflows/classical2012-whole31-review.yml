@@ -17,8 +17,8 @@ jobs:
       - run: npm ci
       - name: Stage only isolated proposal tests and check the current component
         run: |
-          mkdir -p test/classical2012-proposal-inputs
-          cp classical2012-whole31-review-inputs/ordinary-history-art-whole31-cards-proposal.json test/classical2012-proposal-inputs/
+          mkdir -p test/classical2012-whole31-inputs
+          cp classical2012-whole31-review-inputs/ordinary-history-art-whole31-cards-proposal.json test/classical2012-whole31-inputs/
           cp classical2012-whole31-review-inputs/whole31-components.test.tsx test/classical2012ReviewedProposals.test.tsx
           npx --no-install vitest run test/classical2012ReviewedProposals.test.tsx --maxWorkers=1
   conditional-review:
