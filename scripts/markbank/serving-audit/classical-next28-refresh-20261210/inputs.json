@@ -1,10 +1,10 @@
 {
-  "canonicalHead": "1edadeef4da77facae193146f1fe8d89c2cb941c",
-  "mergeBase": "db678e832810f2e8ba4e488feb3af84127b40e0b",
-  "main": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "canonicalHead": "b5580ec2cf09fd8c8c0c6952671b9b71a7353e04",
+  "mergeBase": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "main": "dbeb2b009059b23d4794481a8244a79dc902a68d",
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
-  "mergedStatusNoticeSha256": "752da2d0d955bc3327173ee9cb322e95bffb02c2dd1d07c4a63b8626629913d4",
-  "state": "CANDIDATE_PREPARATION_CONTINUES_WITH_EXPLICIT_SHARED_TEST_FAILURE_NO_RELEASE_ACCEPTANCE",
-  "locallyAvailableMain": "574178f7d4dfc99b9e9b30fd4007a2e36c6d8d2c",
-  "knownSharedTestFindingSha256": "3b25d48ab7523e9da0539df2d5d11025dc763c5e0a37bbb8d0c1c5077042e8ff"
+  "footerTestMerge": "dbeb2b009059b23d4794481a8244a79dc902a68d",
+  "mergedStatusNoticeSha256": "8c89b95b6c6b32c11a1b7512e31f025df8968bd293280bc5286db62574cb1e30",
+  "state": "ACTIVATED_AFTER572_REQUIRE_ALL_TARGETED_TESTS_PASS",
+  "locallyAvailableMain": "dbeb2b009059b23d4794481a8244a79dc902a68d"
 }
