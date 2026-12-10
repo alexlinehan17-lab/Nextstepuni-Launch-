@@ -68,6 +68,35 @@ class _Draft(PCC.Draft):
                 self.src.append((row, [a for u, a in pending if u.key == k]))
 
 
+SENTENCES = re.compile(r'(?<=[.?!])\s+(?=[A-Z‘“"])')
+
+
+ASK_WORD = PCC.ASK_WORD
+
+
+def _lead_phrase(t, colon=False):
+    """An unfinished lead-in a part's words complete: it asks, and ends on a word or a comma (or, before a part
+    printed in lower case, a colon: "Identify, in methane (CH₄), the type of:" over "(i) intramolecular bonding
+    present,", 2026 HL Q7(j)), never a sentence's close or an equation."""
+    return bool(t) and not re.search(r'[.?!;]$' if colon else r'[.?!:;]$', t) and not re.search(r'[→⇌=]', t) \
+        and bool(ASK_WORD.search(t))
+
+
+def _dangling(t):
+    """A lead-in phrase left over above a complete question: opens on an ask's word, eight words at most."""
+    return _lead_phrase(t) and bool(ASKS.match(t)) and len(t.split()) <= 8
+
+
+def _opening(text):
+    """A part's opening statements, before its first ask (a question, or a sentence opening on an ask's word)."""
+    out = []
+    for sent in SENTENCES.split(text):
+        if sent.rstrip().endswith('?') or ASKS.match(sent):
+            break
+        out.append(sent)
+    return ' '.join(out)
+
+
 def ledger_for(year, level, deferred=False):
     name = f'pc_{year}_{level}{"_deferred" if deferred else ""}'
     try:
@@ -162,23 +191,28 @@ def ledger_rows(u, spec):
     return rows
 
 
+# Ledger keys a jointly priced letter keeps its one card with (any other key on the letter or a part settles the
+# parts one by one): 'words' sets a part's words on the joint card, or on the letter all of them (see _words).
+JOINT_KEYS = {'drop', 'topic', 'note', 'picture', 'words'}
+
+
 class Sitting:
     def __init__(self, year, level, deferred=False):
         self.year, self.level, self.deferred = year, level, deferred
         self.mod = ledger_for(year, level, deferred)
         self.ledger = getattr(self.mod, 'LEDGER', {}) if self.mod else {}
-        self.draft = _Draft(year, level, deferred)
+        self.draft = _Draft(year, level, deferred, ledger=self.ledger)
         d = self.draft
         for parent, j in list(d.joint.items()):
             labels = [x.label for x in d.units if x.key in j['units'] or x.key == parent]
-            if any(l in self.ledger and set(self.ledger[l]) - {'drop', 'topic', 'note', 'picture'} for l in labels):
+            if any(l in self.ledger and set(self.ledger[l]) - JOINT_KEYS for l in labels):
                 del d.joint[parent]
                 for k in [k for k, v in d.in_joint.items() if v == parent] + j['units']:
                     d.in_joint.pop(k, None)
                     if not any(x.key == k and x.label in self.ledger for x in d.units):
                         d.problems[k] = 'a jointly priced part: its ledger must settle every part'
         for u in d.units:
-            if u.label in self.ledger and not (u.key in d.joint and not set(self.ledger[u.label]) - {'drop', 'topic', 'note', 'picture'}):
+            if u.label in self.ledger and not (u.key in d.joint and not set(self.ledger[u.label]) - JOINT_KEYS):
                 spec = self.ledger[u.label]
                 d.problems.pop(u.key, None)
                 if spec.get('skip'):
@@ -193,6 +227,7 @@ class Sitting:
         self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
         self.figures = {}     # figure key -> catalogue entry
         self.where = {}       # reprint text -> the paper token it was lifted from
+        self.at = {}          # unit key -> the paper token its ask was lifted from (its own reprint or ledger question)
         self.merged_words = {}  # letter key -> roman units whose rows (and words) its card carries
         self.split = {}       # census leaf -> the paper's subtotals, for a letter carded one card per subtotal
         self.unsplit = {}     # unit label -> why its printed subtotals were not made cards of their own
@@ -256,6 +291,7 @@ class Sitting:
         by_key = {u.key: u for u in d.units}
         after = 0
         lifted = {}
+        lead_at = {}    # unit key -> the paper token its lead-in was lifted from
         for u in d.units:
             text = ' '.join(t for _, t in u.reprint)
             if text and not RUBRIC.match(text):
@@ -263,18 +299,27 @@ class Sitting:
                 if got:
                     lifted[u.key] = got
                     after = pos
+                    self.at[u.key] = self.where[text]
                 else:
                     lifted[u.key] = None
             lead = d.lead.get(u.key)
             if lead:
                 got, _ = self.lift(' '.join(lead), max(0, after - 400))
                 lifted[('lead',) + u.key] = got
+                if got:
+                    lead_at[u.key] = self.where[' '.join(lead)]
+            # Lead-ins printed above an earlier part of the letter that head this one too (PCC._spread_leadins),
+            # each lifted where it is printed.
+            more = [self.draft.paper.lift(t, after=lead_at[k]) for k, t in d.lead_more.get(u.key, []) if k in lead_at]
+            lifted[('more',) + u.key] = [h[0] for h in more if h and h[1] >= 0.85]
         for u in d.units:
             rows = d.rows.get(u.key)
             if u.key in d.problems:
                 self.problems.append(f'{u.label}: {d.problems[u.key]}')
                 continue
-            if u.key in d.in_joint:
+            if u.key in d.in_joint and d.in_joint[u.key] != u.key:
+                # (A letter whose own lines share the cell with its parts is in its own joint, and is its card:
+                # "Define (i) an acid, (ii) a base." priced by one closing line, 2023 HL Q7(a).)
                 continue
             if rows is None:
                 if u.key in d.joint:
@@ -294,17 +339,29 @@ class Sitting:
                     self.problems.append(f'{u.label}: the ledger\'s question is not the paper\'s words')
                     continue
                 ask = got[0]
+                self.at[u.key] = got[2]
             if u.reprint and not ask:
                 self.problems.append(f'{u.label}: its reprint is not found in the paper')
                 continue
             stems = []
-            for k in [(q, None, None, None), (q, a, None, None), (q, a, r, None)]:
+            # (Each ancestor once: a letterless question's "letter" is the question itself, 2024 OL Q10.)
+            for k in dict.fromkeys([(q, None, None, None), (q, a, None, None), (q, a, r, None)]):
                 if k == u.key or k not in by_key:
                     continue
                 if lifted.get(('lead',) + k):
                     stems.append(lifted[('lead',) + k])
-                if lifted.get(k):
-                    stems.append(lifted[k])
+                words = lifted.get(k)
+                if words and d.scheme.era == 'A' and any(not x.note for x in by_key[k].answers):
+                    # An older question or letter that is itself an ask, its own answers printed under it, leads
+                    # its romans in with its opening statements only, never its asks (2015 OL Q8: "In the periodic
+                    # table ... Define the underlined terms. ... Why do ... have the same electron configuration?"
+                    # above "(i) ... state the charge on each lithium ion").
+                    words = _opening(words)
+                if words:
+                    stems.append(words)
+            for words in lifted.get(('more',) + u.key, []):
+                if words not in stems:
+                    stems.append(words)
             if lifted.get(('lead',) + u.key):
                 stems.append(lifted[('lead',) + u.key])
             for words in spec.get('lead', []):
@@ -313,7 +370,21 @@ class Sitting:
                 if not got or got[1] < 0.95:
                     self.problems.append(f'{u.label}: the ledger\'s lead-in is not the paper\'s words')
                     break
-                stems.append(got[0])
+                if got[0] not in stems or self.year in PCC.PP.LIVE_YEARS:
+                    # (Never twice: three live cards print a ledger's lead-in twice, 2026 OL Q5(a)(iv), 2025 HL
+                    # Q11(a)(iv), 2025 OL Q10(c)(iii); they keep it until re-carded, LIVE_YEARS.)
+                    stems.append(got[0])
+            if 'stem' in spec:
+                # The ledger gives the part's whole stem, each piece lifted from the paper: where the reader's lead-ins
+                # are wrong (2024 OL Q12(a), whose scheme page is set in overlapping strips) or carry a formula the
+                # paper's text layer garbles ("g=GM r²" for g = GM/r², 2024 OL Q2(c), shown as a crop instead).
+                stems = []
+                for words in spec['stem']:
+                    got = self.draft.paper.lift(words)
+                    if not got or got[1] < 0.95:
+                        self.problems.append(f'{u.label}: the ledger\'s stem is not the paper\'s words')
+                        break
+                    stems.append(got[0])
             if not ask and not d.joint.get(u.key):
                 # A part printed inline in its lead-in ("(i) protons and (ii) electrons"): the lead-in is the ask.
                 if stems:
@@ -323,10 +394,35 @@ class Sitting:
                     continue
             # A part that completes its lead-in's sentence ("Define" / "(i) velocity,"; "Explain why graphite is" /
             # "(i) a good electrical conductor,") is asked in the lead-in's words and its own, as printed.
-            if ask and stems and not d.joint.get(u.key) and (re.match(r'^[a-z]', ask) or len(ask) < 25):
+            # Only a lead-in phrase is glued on (it asks: "Calculate", "What term is used to describe the gas that"),
+            # never an equation, a list or a sentence that ends in a colon ("K Mg Zn Fe Ni Pb", 2024 HL Q10;
+            # "... in the following table:", 2023 OL), and never onto a complete short question ("Define pOH.",
+            # 2023 HL Q12(d)(v)). A ledger's 'glue': False keeps an ask apart from its stem (2024 HL Q7(j), whose
+            # nuclide the paper's text layer loses with the full stop after it).
+            # (The live 2025 and 2026 sittings keep the rules they were carded with, LIVE_YEARS: the nine cards this
+            # would change are listed in the reader report of 10 Dec 2026.)
+            live = self.year in PCC.PP.LIVE_YEARS
+            # (A part that ends on a comma is a fragment however it opens: "(iv) Calculate how many" over "(a) Faradays
+            # of electricity are transferred,", 2024 HL Q10(c).)
+            # (... and a short ask is complete only if it opens on an ask's word, "Define pOH."; "(i) Q₁, (ii) Q₂?"
+            # under "What type of charge, positive or negative, is" is not, 2021 HL Q1(m).)
+            fragment = re.match(r'^[a-z]', ask or '') \
+                or (len(ask or '') < 25 and (live or not re.search(r'[.?!]$', ask or '') or not ASKS.match(ask))) \
+                or (not live and re.search(r',$', ask or ''))
+            if ask and stems and not d.joint.get(u.key) and fragment and spec.get('glue', True):
                 last = stems[-1]
                 tail = re.split(r'(?<=[.?!:])\s+', last)
-                if tail and not re.search(r'[.?!]$', tail[-1].strip()):
+                t = tail[-1].strip() if tail else ''
+                # (A list or an equation printed without a stop before the ask's words stays in the stem: "CaO Al₂O₃
+                # SO₂ HCl NH₃ CH₄" before "Identify from the list" / "(i) an acidic oxide,", 2024 HL Q7(l); "C₃H₈ +
+                # 5O₂ → 3CO₂ + 4H₂O ΔH = –2,219 kJ mol⁻¹" before "When 5 moles of propane are completely burned,
+                # calculate", 2022 OL.)
+                cut = None if live else next((m.start() for m in re.finditer(r'(?<=\s)(?=[A-Z][a-z])', t)
+                                              if ASKS.match(t[m.start():])), None)
+                if tail and (not re.search(r'[.?!]$', t) if live else
+                             _lead_phrase(t[cut or 0:], colon=bool(re.match(r'^[a-z]', ask)))):
+                    if cut:
+                        tail = tail[:-1] + [t[:cut].strip(), t[cut:]]
                     ask = tail[-1].strip() + ' ' + ask
                     rest = ' '.join(tail[:-1]).strip()
                     if rest:
@@ -334,17 +430,19 @@ class Sitting:
                     else:
                         stems.pop()
             elif ask and stems and re.match(r'^[A-Z]', ask):
-                # ... and a dangling lead-in phrase ("Define") belongs to those parts only, never to a full question.
-                tail = re.split(r'(?<=[.?!:])\s+', stems[-1])
-                if tail and len(tail[-1].split()) <= 6 and not re.search(r'[.?!:]$', tail[-1].strip()):
-                    rest = ' '.join(tail[:-1]).strip()
-                    if rest:
-                        stems[-1] = rest
-                    else:
-                        stems.pop()
+                # ... and a dangling lead-in phrase ("Define", "Define, according to Brønsted-Lowry theory,")
+                # belongs to those parts only, never to a full question, in whichever stem it ends (2023 HL Q12(d)(vi):
+                # the letter's "Define, according to ..." above the lead-in of (vi)).
+                for i in range(len(stems) - 1, -1, -1):
+                    tail = re.split(r'(?<=[.?!:])\s+', stems[i])
+                    if (len(tail[-1].split()) <= 6 and not re.search(r'[.?!:]$', tail[-1].strip()) and
+                            i == len(stems) - 1) if live else _dangling(tail[-1].strip()):
+                        stems[i] = ' '.join(tail[:-1]).strip()
+                stems = [x for x in stems if x]
             for kid in self.merged_words.get(u.key, []):
                 words = lifted.get(kid.key)
-                if words and PCC.PP.fold(words).strip() not in PCC.PP.fold(ask):
+                # (A letter with no words of its own, in its own joint, is asked by the joint below.)
+                if words and ask and PCC.PP.fold(words).strip() not in PCC.PP.fold(ask):
                     ask = f'{ask}\n({kid.key[2]}) {words}'
             joint = d.joint.get(u.key)
             if joint:
@@ -352,17 +450,28 @@ class Sitting:
                 asks = []
                 for k in joint['units']:
                     words = lifted.get(k)
+                    part = self.ledger.get(by_key[k].label, {}) if k in by_key else {}
+                    if part.get('words') and k != u.key:
+                        words = self._words(by_key[k], part['words'])
+                        if words and re.match(r'^\(', words):
+                            asks.append(words)
+                            continue
                     if not words:
                         self.problems.append(f'{u.label}: part {k} of a jointly priced letter has no words')
                         break
                     asks.append(f'({k[2]}) {words}' if k[2] else words)
                 else:
-                    if ask and ask not in stems:
+                    if ask and ask not in stems and u.key not in joint['units']:
+                        # (A letter in its own joint asks its words first, below: never its stem too.)
                         stems.append(ask)
                     ask = '\n'.join(asks)
                     for k in joint['units']:
                         if k != u.key and lifted.get(('lead',) + k):
                             ask = ask.replace(f'({k[2]}) ', f'{lifted[("lead",) + k]}\n({k[2]}) ', 1)
+                    if spec.get('words'):
+                        # The letter's ledger gives the joint card's words whole, as the paper prints them.
+                        ask = self._words(u, spec['words'])
+                        stems = [x for x in stems if x != lifted.get(u.key)]
                 if any(p.startswith(f'{u.label}: part') for p in self.problems):
                     continue
                 drop = set(spec.get('drop', []))
@@ -580,6 +689,18 @@ class Sitting:
         self.split[leaf] = subs
         return pieces
 
+    def _words(self, u, words):
+        """A ledger's 'words' for a jointly priced part or letter, lifted from the paper (95%+), a printed marker
+        they open with kept ("(i) State the principle of conservation of energy. Define (ii) work, (iii) potential
+        energy.", 2024 OL Q2(a), whose (ii) the scheme prints among the answers). None, with a PROBLEM, if not the
+        paper's."""
+        m = re.match(r'^\(\s*(?:[ivx]+|[a-r])\s*\)\s*', words)
+        got = self.draft.paper.lift(words[m.end():] if m else words)
+        if not got or got[1] < 0.95:
+            self.problems.append(f'{u.label}: the ledger\'s words are not the paper\'s')
+            return None
+        return (m.group(0) if m else '') + got[0]
+
     def _figure(self, card, spec, which):
         """Crop a region of the scheme (a solution) or the paper (the question's own figure) to a PNG,
         catalogued with the alt text the ledger wrote after the crop was opened and looked at."""
@@ -616,6 +737,10 @@ class Sitting:
         """The paper page the card's own words were lifted from (in paper order, so a part worded like an
         earlier one, "Identify A and B.", is found on its own page)."""
         text = ' '.join(t for _, t in u.reprint)
+        if u.key in self.at and self.year not in PCC.PP.LIVE_YEARS:
+            # Keyed by the unit, not its words: two parts printing the same words ("Calculate", 2023 OL Q3(a)(i) and
+            # Q6(c)(iv)) each get their own page, and a part asked in a ledger's 'question' gets the page it is on.
+            return self.draft.paper.page_of(self.at[u.key])
         if text in self.where:
             return self.draft.paper.page_of(self.where[text])
         hit = self.draft.paper.lift(text) if text else None
@@ -698,18 +823,45 @@ class Sitting:
         totals = {}
         for leaf in leaves:
             t = ' '.join(texts.get(leaf, []) if isinstance(texts.get(leaf), list) else [texts.get(leaf) or ''])
-            m = re.search(r'\((\d{1,3})\)\s*$', t)
-            if m:
+            live = self.year in PCC.PP.LIVE_YEARS
+            # The total at the leaf's end, a figure's labels after it or not ("How was A rinsed before filling it
+            # with the HCl? (36) A B", 2023 OL Q10(a); three short words at most, outside the live sittings).
+            m = re.search(r'\((\d{1,3})\)\s*$' if live else r'(?<=[.?!])\s*\((\d{1,3})\)(?:\s+[\w°]{1,10}){0,3}\s*$|'
+                          r'\((\d{1,3})\)\s*$', t)
+            # ... and in the later layout a subtotal printed after an ask's closing stop with the next group's words
+            # after it, in the same leaf: 2024 HL Q9(b) prints "(15)" after (vi), "(18)" after (x) and "(15)" after
+            # (xi)(c), the lead-ins of (vii) and (xi) read into (vi)'s and (x)'s leaves (a check of the end alone held
+            # the letter to 15). Not for the live 2025 and 2026 sittings, carded under the end-only check.
+            inner = [] if live or self.draft.scheme.era != 'B' else \
+                [int(x.group(1)) for x in re.finditer(r'(?<=[.?!])\s*\((\d{1,3})\)(?=\s+\S)', t)
+                 if not m or x.start() < m.start()]
+            if m or inner:
                 # The older papers print a subtotal after each group of asks in a letter ((6), (12), (6)): add them
                 # (every one a leaf prints, where its groups were carded apart, _split).
                 totals[(leaf[-3], leaf[-2])] = totals.get((leaf[-3], leaf[-2]), 0) + (
-                    sum(self.split[leaf]) if leaf in self.split else int(m.group(1)))
+                    sum(self.split[leaf]) if leaf in self.split else int(m.group(1) or m.group(2)) if m else 0) + (
+                    0 if leaf in self.split else sum(inner))
         sums = {}
+        letters = {(leaf[-3], leaf[-2]) for leaf in leaves}
         for c in self.cards:
             m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)(?:\(([a-r])\))?', c['questionRef'])
-            sums[(int(m.group(1)), m.group(2))] = sums.get((int(m.group(1)), m.group(2)), 0) + c['totalMarks']
-        bad_totals = [f'Q{q}({a}): cards {sums.get((q, a))} vs printed {v}' for (q, a), v in totals.items()
-                      if sums.get((q, a)) != v]
+            q, a = int(m.group(1)), m.group(2)
+            if a and (q, a) not in letters and (q, None) in letters:
+                a = None        # a letterless question's roman (i), "2024 OL Q10(i)"
+            sums[(q, a)] = sums.get((q, a), 0) + c['totalMarks']
+        # A ledger's TOTALS names a letter whose printed total the scheme's own tariffs do not reach (the cards follow
+        # the scheme; a total is never made up): {'Q10(a)': 'why'}. Reported as NOTED, not TOTAL.
+        noted = getattr(self.mod, 'TOTALS', {}) if self.mod else {}
+        self.noted = {}
+        bad_totals = []
+        for (q, a), v in totals.items():
+            if sums.get((q, a)) == v:
+                continue
+            label = f'Q{q}' + (f'({a})' if a else '')
+            if label in noted:
+                self.noted[label] = f'cards {sums.get((q, a))} vs printed {v}: {noted[label]}'
+            else:
+                bad_totals.append(f'Q{q}({a}): cards {sums.get((q, a))} vs printed {v}')
         return leaves, missing, bad_totals
 
     def write(self):
@@ -765,6 +917,8 @@ def main():
         print('  UNCOVERED', m)
     for b in bad_totals:
         print('  TOTAL', b)
+    for label, why in getattr(s, 'noted', {}).items():
+        print(f'  NOTED {label}: {why}')
     for label, why in s.unsplit.items():
         print(f'  UNSPLIT {label}: {why} (one card for its printed subtotals)')
     if args.write:

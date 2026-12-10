@@ -126,6 +126,11 @@ def ref_of(year, level, key, deferred=False):
         (' — Deferred sitting' if deferred else '')
 
 
+# The words an ask is made with, anywhere in a lead-in: "Calculate", "When 15 moles ... react ..., calculate".
+ASK_WORD = re.compile(r'\b(?:account|arrange|balance|calculate|classify|compare|complete|construct|convert|copy|'
+                      r'deduce|define|describe|determine|distinguish|draw|estimate|explain|express|find|give|how|'
+                      r'identify|indicate|justify|label|list|mark|match|name|outline|plot|predict|read|show|sketch|'
+                      r'state|suggest|use|using|what|when|where|which|who|why|write)\b', re.I)
 ANYCELL_ONLY = re.compile(r'[\[(]\s*any\s+(?:\d|one|two|three|four|five|six)(?:\s+correct)?\s*[\])]', re.I)
 NUMBER_WORD = re.compile(r'\b(two|three|four|five|six)\b', re.I)
 RUBRIC = re.compile(r'^(?:Answer|Any)\b', re.I)
@@ -154,9 +159,14 @@ class Draft:
         self.rows = {}        # unit key -> [row dict]
         self.problems = {}    # unit key -> reason
         self.lead = {}        # unit key -> [lead-in text carried from the unit before]
+        self.lead_more = {}   # unit key -> [lead-in printed above an EARLIER part of its letter that heads it too]
         self.joint = {}       # letter key -> one card for parts one cell prices together
         self.in_joint = {}    # unit key -> its joint letter key
+        if self.scheme.era == 'B':
+            self._answers_in_reprint_type()
         self._carry_leadins()
+        if year not in PP.LIVE_YEARS:
+            self._spread_leadins()
         if self.scheme.era == 'A':
             self._mark_routes()
         self._price()
@@ -204,6 +214,63 @@ class Draft:
                 u.answers += tail
             for a in u.answers:
                 a.reprint_like = False
+
+    def _spread_leadins(self):
+        """A lead-in printed once above several parts heads each of them, not only the first (_carry_leadins): its
+        statements ("Figure 4 shows how an architect incorporated an access ramp ...", above 2023 HL Q2(a)(v)) are
+        given for every later roman of its letter, and an unfinished ask it ends on ("Calculate", "When 15 moles of
+        methane react completely according to the equation above, calculate", 2023 OL Q5(b), Q11(b)) for the run of
+        romans after it that complete it, their words opening in lower case. Each is lifted from the paper where it
+        is printed (pc_all), ahead of the part's own lead-in. (Not for the live 2025 and 2026 sittings, LIVE_YEARS.)"""
+        sentences = re.compile(r'(?<=[.?!:])\s+')
+        for n, u in enumerate(self.units):
+            lead = self.lead.get(u.key)
+            if not lead or u.key[2] is None or u.key[3] is not None:
+                continue
+            text = ' '.join(lead).strip()
+            sents = sentences.split(text)
+            # (Unfinished only where it asks: a table's or an equation's lines after "The following data were
+            # collected:" are statements, 2024 OL Q5(a).)
+            unfinished = not re.search(r'[.?!:]$', sents[-1].strip()) and bool(ASK_WORD.search(sents[-1])) \
+                and not re.search(r'[→⇌=]', sents[-1])
+            context = ' '.join(sents[:-1] if unfinished else sents).strip()
+            run = unfinished
+            for v in self.units[n + 1:]:
+                if v.key[:2] != u.key[:2]:
+                    break
+                if v.key[2] is None or v.key[3] is not None:
+                    continue
+                # (A part with a lead-in of its own ends the run: "Find" above (i) and (ii), then "Describe" above
+                # (iii) and (iv), 2021 HL Q6(b).)
+                run = run and v.key not in self.lead and re.match(r'^[a-z]', self.question_words(v).strip()) is not None
+                words = text if run else context
+                if words:
+                    self.lead_more.setdefault(v.key, []).append((u.key, words))
+
+    def _answers_in_reprint_type(self):
+        """Era B: an answer set in the reprint's regular type reads as a further line of the question ("State one
+        characteristic of metallic bonding." over "delocalized electrons / malleability / ductility / lustre,/high
+        thermal conductivity ..etc..", 2024 Ordinary Q7(e); "State two properties of this type of bonding." over
+        "low melting point/ low boiling point / ...", Q8(b)(ii)). The paper prints no such line: a unit's last
+        reprint lines that the paper does not hold, under a reprint it does, are its first answer lines. A unit
+        whose ledger reads an answer inside the reprint ('rp', 2026 Higher Q12(b)(i) "13kg = 13000g [2]") keeps
+        the reprint as the ledger names it."""
+        for u in self.units:
+            spec = self.ledger.get(u.label, {})
+            if len(u.reprint) < 2 or any(r[0] in ('rp', 'rpwords') for r in spec.get('rows', [])):
+                continue
+            full = self.paper.lift(self.question_words(u))
+            if full and full[1] >= 0.85:
+                continue
+            for k in range(1, len(u.reprint)):
+                hit = self.paper.lift(' '.join(t for _, t in u.reprint[:-k]))
+                if not hit or hit[1] < 0.85:
+                    continue
+                tail = u.reprint[-k:]
+                if all(not h or h[1] < 0.5 for h in (self.paper.lift(t) for _, t in tail)):
+                    u.answers[:0] = [PS.Answer(t, None, p) for p, t in tail]
+                    del u.reprint[-k:]
+                break
 
     def question_words(self, u):
         return ' '.join(t for _, t in u.reprint)
@@ -296,9 +363,28 @@ class Draft:
                 return WORDS[m.group(1).lower()], True
         return len(lines), False
 
-    def _assign(self, u, lines, take, is_menu, notes=None):
+    def _assign(self, u, lines, take, is_menu, notes=None, cut=False):
         if is_menu:
             row = {'kind': 'anyN', 'options': options_of(lines), 'claim': len(take), 'steps': take, 'lines': lines}
+            if (cut or len(row['options']) < len(take)) and '//' not in ' '.join(lines):
+                # A menu printed as ONE run of items cut by "/" or "," with no "//" ("image is behind the mirror
+                # /virtual /erect /magnified any 3[6 + 2 + 1]", 2024 Higher p9; "coil of wire, metal (iron core),
+                # source of EMF any 2[4 + 2]", 2024 Ordinary): the items are the options, as the scheme cuts them.
+                # A line opening in lower case under one that does not end on "/" goes on in it ("... / straight
+                # line" over "motion / collisions occur ...", 2024 Ordinary Q1(f)).
+                runs = []
+                for t in lines:
+                    if runs and re.match(r'^[a-z(]', t.strip()) and not runs[-1].rstrip().endswith('/'):
+                        runs[-1] += ' ' + t.strip()
+                    else:
+                        runs.append(t.strip())
+                for sep in (r'\s*/\s*', r',\s+'):
+                    items = [re.sub(r'\s*\.{0,2}\s*\betc\b\.*$', '', o.strip(' /,')).strip(' /,')
+                             for t in runs for o in re.split(sep, strip_any(t))]
+                    items = [o for o in items if o]
+                    if len(items) >= max(len(take), 2 if cut else 1):
+                        row['options'] = items
+                        break
             if len(row['options']) < len(take):
                 return False
             self.rows[u.key] = self.rows.get(u.key, []) + [row]
@@ -374,7 +460,10 @@ class Draft:
             return self._refuse(units, 'alternative answers printed either side of OR')
         n_any = menu_of(cell, [])
         if n_any:
-            if len(units) == 1 and n_any == len(adds) and self._assign(units[0], texts, adds, True):
+            # A closing in words ("Any one method [6]", "etc any one use[6]": pc_scheme's GLUED_MENU and ANY_LINE)
+            # over a list of "/" alternatives with no "//": any one of the items, as the scheme cuts them.
+            cut = n_any == 1 and not cell.strip().startswith(('[', '(')) and '//' not in ' '.join(texts)
+            if len(units) == 1 and n_any == len(adds) and self._assign(units[0], texts, adds, True, cut=cut):
                 return
             return self._refuse(units, f'menu "any {n_any}" against {cell!r} over {len(texts)} lines')
         per = []
@@ -415,6 +504,13 @@ class Draft:
             self.rows[u.key] = self.rows.get(u.key, []) + [
                 {'kind': 'point', 'text': ' '.join(texts), 'marks': adds[0], 'lines': texts, 'joined': len(texts) > 1}]
             return
+        if len(units) == 1 and len(texts) == 1 and len(adds) > 1 and '//' not in texts[0]:
+            # One line of "/" alternatives against a cell of several addends, where the ask names how many ("State
+            # two properties of this type of bonding." over "low melting point/ low boiling point / low solubility
+            # (in water)..etc", "[4+2]", 2024 Ordinary Q8(b)(ii)): a menu of the items, as the scheme cuts them.
+            m = NUMBER_WORD.search(self.question_words(units[0]))
+            if m and WORDS[m.group(1).lower()] == len(adds) and self._assign(units[0], texts, adds, True):
+                return
         if len(units) > 1 and len({u.key[:2] for u in units}) == 1:
             # ONE cell priced several parts and its marks cannot be laid on their
             # lines one to one: the parts are one card at their letter, scored on
@@ -427,13 +523,21 @@ class Draft:
         """One card at the letter for parts one cell (or one closing line) prices together."""
         parent = units[0].key[:2] + (None, None)
         jrows = []
+        last = None
         for u, a in pending:
             t = strip_any(a.text)
             prev = jrows[-1] if jrows else None
+            # (... and, outside the live sittings, a line opening in lower case under one that ran to the right
+            # margin, "/" or not: "... (images are) same size as" over "object / image distances from mirror equal,
+            # etc.", 2023 OL Q3(b)(iv).)
+            margin = self.year not in PP.LIVE_YEARS and last is not None and last.bbox and a.bbox \
+                and last.page == a.page and last.bbox[2] >= 0.8 * self.scheme.width
             if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and \
-                    not re.search(r'(?:/|//|;)\s*$', prev['text']) and '/' not in t:
+                    not re.search(r'(?:/|//|;)\s*$', prev['text']) and ('/' not in t or margin):
                 prev['text'] += ' ' + t        # a wrapped line
+                last = a
                 continue
+            last = a
             jrows.append({'kind': 'point', 'text': t, 'marks': None, 'unit': u.key,
                           'notes': a.__dict__.get('notes')})
         if parent in self.joint:

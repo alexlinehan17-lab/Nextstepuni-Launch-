@@ -329,6 +329,18 @@ WELDED_HEADS = {
 # gametes as "(B), (b) X (b)", and the "(b)" opening a line re-opened part
 # (b) and filed all six of (c)'s romans under it.
 BACKWARD_LETTER_IS_TEXT = {'biology'}
+# Subjects whose papers print a run of SUB-letters inside a roman: 2024 Physics
+# and Chemistry sets "(i) State two assumptions of the kinetic theory that are
+# obeyed" over "(a) by all gases," and "(b) by only some gases." (Higher paper
+# p5; letter column x 85, roman x 113, sub-letter x 142). Read as letters, the
+# "(b)" opened Q4(b) and Q4(a)'s romans (ii)-(v) filed under it (census Q4(b)(v)
+# for (a)(v)); 2024 OL Q12(b)(iii)(c) opened a Q12(c) that took (b)(iv). Inside
+# an open roman, an "(a)" whose words open in lower case, and the letters that
+# follow it in order the same way, are that roman's own words. Every one of
+# these subjects' sub-letters (34, all in 2024) follows a roman whose sentence
+# is unfinished ("Calculate how many") or opens in lower case; a letter of
+# theirs never does either.
+SUB_LETTER_SUBJECTS = {'physics-and-chemistry'}
 # Subjects whose answer tables set several bare part markers in one block:
 # 2020 OL Biology Q5 labels the boxes under its cell drawings "(a)", "(b) (c)",
 # "(d)", "(e)", "(f) (g)", and a block reading "(b) (c)" was taken as one
@@ -1206,6 +1218,7 @@ class Paper:
         # from the branch that asked it. It changes no part's text.
         self.after_or = set()
         q = letter = roman = None
+        sub_run = None           # the last sub-letter read inside the open roman (SUB_LETTER_SUBJECTS)
         open_key = None          # the part a continuation block may extend
         or_pending = False       # a standalone OR announces a choice variant
         or_part = False          # ... of a PART, and of everything under it
@@ -1501,6 +1514,20 @@ class Paper:
                 # their (b) for the electronics option on the next page.
                 self.parts[open_key].append(text)
                 continue
+            if self.subject in SUB_LETTER_SUBJECTS and found_letter and not found_roman \
+                    and roman is not None and (q, letter, roman) in self.parts \
+                    and found_letter == (chr(ord(sub_run) + 1) if sub_run else 'a') \
+                    and (re.match(r'[a-z]', rest or (blocks[index + 1] if index + 1 < len(blocks) else ''))
+                         or re.search(r'\b[A-Za-z]{2,}$', ' '.join(self.parts[(q, letter, roman)]).strip())):
+                # (See SUB_LETTER_SUBJECTS: "(a) by all gases," inside 2024 HL Q4(a)(i); and where the
+                # sub-letter's word is a capitalised unit, the roman's own sentence, unfinished on a word,
+                # says it: "(iv) Calculate how many" over "(a) Faradays of electricity are transferred,",
+                # Q10(c). A roman ending in a figure's labels or a page number is not unfinished: the
+                # garbled 2011 Higher paper, its Question 8 head unread, ends Q7(h)(ii) "page 6 of 12 2".)
+                sub_run = found_letter
+                open_key = (q, letter, roman)
+                self.parts[open_key].append(text)
+                continue
             if found_roman == 'i' and not found_letter and letter == 'h' \
                     and _i_is_letter(blocks, index, letters):
                 # Not gated on (h) being roman-free: Physics 2025 HL Q6 sets
@@ -1563,6 +1590,7 @@ class Paper:
                         f'({found_letter}) {rest}')
                 continue
             if found_letter or found_roman:
+                sub_run = None
                 if qkind.get(q) is None:
                     qkind[q] = 'letter' if found_letter else 'roman'
                 if qkind.get(q) == 'roman' and found_letter and not found_roman:

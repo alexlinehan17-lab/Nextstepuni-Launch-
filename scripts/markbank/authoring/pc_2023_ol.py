@@ -9,27 +9,15 @@ Lists closed by "first correct …4, second …2" are the reader's menus and are
 the first addend, whichever answer it is. Where the scheme reprints an ask in words the paper does not use ("SI"
 for the paper's "S.I."), the ask is lifted from the paper with 'question'. Where a roman's lead-in ("Calculate",
 "State", "When 15 moles of methane react completely ..., calculate") is printed once above several romans, each
-roman under it carries it with 'lead', lifted from the paper.
+roman under it carries it with 'lead', lifted from the paper, where the reader does not carry it itself (a lead-in
+the scheme sets among the answers, "Calculate" in Q5(b), "State" in Q8(b)).
 
-Not settled here (reader defects, see the helper's report): Q3(b)(iv) and (v) are one jointly priced pair, "9, 3"
-beside "State" and "first correct …9, second …3" after (v), so they stay the reader's joint card on 12; its card
-cannot be made because the scheme reprints (iv) as "one similarity, and" and the paper has no "and", and a ledger
-'question' on a part dissolves the joint. Q7(a)'s closing "any two …4, 2" is printed on the answer line's right and
-read into the line, so no menu can be cut from it without two junk options.
+Q10(a): the paper prints "(36)" after (iv); the scheme's tariffs for (i) to (iv) are 3, 3×3, "6, 3" and "6, 3", 30
+marks, and no line of the scheme gives the other 6. The cards follow the scheme (TOTALS below).
 """
-TROLLEY_A = ('Figure 11a above shows a trolley A held against spring-loaded trolley B on a smooth level bench. Both '
-             'trolleys were initially at rest. Trolley A had a mass of 1.5 kg and spring-loaded trolley B had a mass '
-             'of 3.0 kg.')
-TROLLEY_B = ('When the spring was released, trolley A moved to the left at a speed of 2.8 m s–1 while trolley B and its '
-             'spring moved to the right at a speed of 1.4 m s–1, as shown in Figure 11b below.')
-TRACTOR = 'A force of 5,025 N applied by the tractor engine caused this acceleration. Calculate'
-CURRENT = 'Identify the type of current, direct or alternating, supplied'
-SODIUM = 'Which type of radiation from the decay of sodium–24'
-HALF_LIFE = 'The half-life of sodium–24 is 15 hours.'
-PHOTO = ('The photoelectric effect was demonstrated using the arrangement shown in Figure 13. The results of the '
-         'demonstration are given in the table below:')
-METHANE = 'When 15 moles of methane react completely according to the equation above, calculate'
-LIMESCALE = 'When 8.1 g of Ca(HCO3)2 decompose completely, calculate'
+# Letters whose printed total the scheme's tariffs do not reach (pc_all reports them as NOTED).
+TOTALS = {'Q10(a)': 'the scheme\'s tariffs for (i)-(iv) are 3 + 3×3 + 6, 3 + 6, 3 = 30 against the paper\'s (36); '
+                    'no scheme line prices the other 6'}
 G_ROUTES = 'The scheme accepts either method, each priced "…3"; its pendulum formulas are printed as fractions, so its answer is shown in the solution.'
 
 LEDGER = {
@@ -57,8 +45,7 @@ LEDGER = {
     # ---------------------------------------------------------------- Q2 --
     # The scheme prints "SI" for the paper's "S.I.".
     'Q2(a)(iii)': {'question': 'State the S.I. unit of mass.'},
-    # The force is printed once above (iii) and (iv), with "Calculate"; (iv) needs (iii)'s mass.
-    'Q2(b)(iv)': {'lead': [TRACTOR], 'topic': 'physics-and-chemistry-0-9'},
+    'Q2(b)(iv)': {'topic': 'physics-and-chemistry-0-9'},
     # Three apparatus routes, "or or" between them; "[no diagram max …3]" holds for each.
     'Q2(c)(i)': {'rows': [('crit', [0, 1], 3, {'route': 'A'}), ('crit', 2, 3, {'route': 'A', 'note': 0}),
                           ('crit', [4, 5], 3, {'route': 'B'}), ('crit', 6, 3, {'route': 'B', 'note': 0}),
@@ -97,6 +84,10 @@ LEDGER = {
     # The scheme prints "65" for the paper's "65°" and adds "in the plane mirror".
     'Q3(a)(iv)': {'question': 'State the value of the angle of reflection when a ray strikes a plane mirror at an '
                               'angle of incidence of 65°.'},
+    # (iv) and (v) are one jointly priced pair: "9, 3" beside "State" and "first correct …9, second …3" after (v),
+    # so they are the reader's joint card at the letter on 12. The scheme reprints (iv) as "one similarity, and";
+    # the paper prints "one similarity": its words on the joint card are the paper's.
+    'Q3(b)(iv)': {'words': 'one similarity'},
     # One line priced "…2×6", and the scheme's completed figure.
     'Q3(b)(ii)': {'rows': [('crit', 0, 12, {'note': 'The scheme prices this line "…2×6".'})],
                   'solution': {'page': 10, 'rect': (335, 165, 500, 293),
@@ -130,7 +121,6 @@ LEDGER = {
 
     # ---------------------------------------------------------------- Q5 --
     'Q5(a)(i)': {'topic': 'physics-and-chemistry-6-12'},
-    'Q5(a)(iv)': {'lead': [CURRENT]},
     # Line 1 of (i), "Calculate", is the lead-in printed once above (ii), (iii) and (iv).
     'Q5(b)(i)': {'rows': [('pt', 0, 6)]},
     'Q5(b)(ii)': {'rows': [('pt', 0, 4), ('pt', 1, 2, {'note': 0})], 'lead': ['Calculate'], 'picture': True},
@@ -140,9 +130,9 @@ LEDGER = {
     # ---------------------------------------------------------------- Q6 --
     # The scheme prints "SI" for the paper's "S.I.".
     'Q6(a)(ii)': {'question': 'Give the S.I. unit for momentum.'},
-    # The trolleys' masses and speeds are printed once above (iii).
-    'Q6(a)(iv)': {'lead': [TROLLEY_A, TROLLEY_B], 'picture': True},
-    'Q6(a)(v)': {'lead': [TROLLEY_A, TROLLEY_B], 'picture': True},
+    # The trolleys' masses and speeds are printed once above (iii) (the reader carries them to (iv) and (v)).
+    'Q6(a)(iv)': {'picture': True},
+    'Q6(a)(v)': {'picture': True},
     'Q6(b)(iii)': {'qfigure': {'page': 5, 'rect': (360, 535, 558, 668),
                                'alt': 'Figure 12: a transformer drawn as a square grey frame with a coil of wire wound '
                                       'round its left side, joined to two leads labelled input, and a coil wound round '
@@ -153,12 +143,11 @@ LEDGER = {
                                           ('B', 'the square grey frame that both coils are wound on', True),
                                           ('C', 'the coil wound round the right side of the frame, on the output side',
                                            True)]}},
-    'Q6(c)(iii)': {'lead': [SODIUM]},
     # "the underlined term" is seen only on the page. The scheme's note is printed with a stacked fraction the
     # reader reads as "[allow t½ = for …2]" and a stray line "λ".
     'Q6(c)(iv)': {'rows': [('pt', 0, 4), ('pt', 1, 2, {'note': 'The scheme adds "[allow t½ = 0.693/λ for …2]".'})],
                   'picture': True},
-    'Q6(c)(v)': {'rows': [('pt', 0, 6), ('pt', 1, 3)], 'lead': [HALF_LIFE]},
+    'Q6(c)(v)': {'rows': [('pt', 0, 6), ('pt', 1, 3)]},
     # Line 0, "wavelength", is the label of the scheme's drawn wave.
     'Q6(d)(i)': {'rows': [('crit', 1, 6), ('crit', 2, 6)],
                  'solution': {'page': 16, 'rect': (140, 138, 430, 264),
@@ -166,14 +155,13 @@ LEDGER = {
                                      'and a double-headed arrow labelled wavelength drawn from the top of one crest to '
                                      'the top of the next.'}},
     'Q6(d)(iii)': {'topic': 'physics-and-chemistry-7-2'},
-    'Q6(d)(iv)': {'lead': [PHOTO], 'topic': 'physics-and-chemistry-7-2'},
+    'Q6(d)(iv)': {'topic': 'physics-and-chemistry-7-2'},
 
     # ---------------------------------------------------------------- Q7 --
     'Q7(f)': {'topic': 'physics-and-chemistry-8-1'},
     'Q7(g)': {'topic': 'physics-and-chemistry-8-0'},
     # Line 0 is the reprint's data bracket ("T = 48", sic) with the tariff "4, 2", read as an answer line.
-    'Q7(h)': {'rows': [('pt', 1, 4), ('pt', 2, 2)],
-              'question': 'Calculate the percentage by mass of oxygen in titanium dioxide (TiO2). [O = 16; Ti = 48]'},
+    'Q7(h)': {'question': 'Calculate the percentage by mass of oxygen in titanium dioxide (TiO2). [O = 16; Ti = 48]'},
     # The equation, then "correct products …3" and "balanced …3".
     'Q7(l)': {'rows': [('pt', 0, 3, {'note': 'The scheme prices this equation "correct products …3", then '
                                              '"balanced …3".'}),
@@ -198,6 +186,9 @@ LEDGER = {
     'Q8(b)(iii)': {'lead': ['State']},
 
     # ---------------------------------------------------------------- Q10 --
+    # The paper prints (36) for (a); the scheme's tariffs add to 30 (TOTALS above). Said on the card (CARD-STANDARD 10f).
+    'Q10(a)(i)': {'rows': [('pt', 0, 3, {'note': 'The paper prints (36) for Question 10(a); the marking scheme\'s '
+                                                 'marks for (i) to (iv) add up to 30 (3, 3×3, 6 + 3, 6 + 3).'})]},
     'Q10(a)(ii)': {'qfigure': {'page': 9, 'rect': (400, 114, 550, 390),
                                'alt': 'Figure 18: three pieces of apparatus side by side: A, a long upright graduated '
                                       'glass tube with a tap near its narrow lower end; B, a long thin glass tube with '
@@ -232,7 +223,7 @@ LEDGER = {
                                       'bonded to each other, each also bonded to three hydrogen atoms.'}},
     'Q11(b)(i)': {'topic': 'physics-and-chemistry-8-5'},
     'Q11(b)(ii)': {'topic': 'physics-and-chemistry-8-5'},
-    'Q11(b)(iii)': {'lead': [METHANE], 'topic': 'physics-and-chemistry-8-5'},
+    'Q11(b)(iii)': {'topic': 'physics-and-chemistry-8-5'},
     'Q11(b)(iv)': {'topic': 'physics-and-chemistry-8-5'},
 
     # ---------------------------------------------------------------- Q12 --
@@ -271,8 +262,7 @@ LEDGER = {
                                    'reaction, reduction; G, species reduced during the electrolysis, Na+.'},
                'picture': True},
     # The calculations' lead-in is printed once above (iv); the data bracket is printed after (vi), read as a note.
-    'Q12(c)(v)': {'lead': [LIMESCALE]},
-    'Q12(c)(vi)': {'rows': [('pt', 0, 4), ('pt', 1, 2)], 'lead': [LIMESCALE],
+    'Q12(c)(vi)': {'rows': [('pt', 0, 4), ('pt', 1, 2)],
                    'question': 'the volume of the carbon dioxide formed, measured at s.t.p. [H = 1; C = 12; O = 16; '
                                'Ca = 40; molar volume at s.t.p. = 22.4 litres]'},
 }

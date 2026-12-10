@@ -44,6 +44,9 @@ MARKER = re.compile(rf'^\(\s*({ROMAN_RE}|{LETTER_RE})\s*\)\s*')
 # A marker printed without its opening bracket ("b)", 2025 Higher scheme p24), read only where it stands alone.
 BARE_MARKER = re.compile(rf'^({ROMAN_RE}|{LETTER_RE})\)$')
 QHEAD = re.compile(r'^(?:QUESTION|Question)\s+(\d{1,2})\b\.?\s*|^(\d{1,2})\s*\.\s*(?=\(|[A-Z]|$)')
+# ... a closing alone on its row: "Any one method", "Any one other use", "Any two" (2024 Ordinary). A criterion
+# ("Any six points plotted correctly  [6]", 2024 Ordinary Q5(a)(ii)) names more than the thing counted.
+ANY_LINE = re.compile(r'^(?:\.{0,2}etc\.?\s+)?any\s+(?:\d|one|two|three|four|five|six)\b(?:\s+[a-z]+){0,2}$', re.I)
 # Era A cells: "…3", "...3", "…(–1)", and the ordered closing line.
 DOT_CELL = re.compile(r'(?:…|\.{2,4})\s*\(?\s*([–-]?\d{1,2})\s*\)?\s*$')
 # ... and in the older era also a count of items at a price, "any two reflected rays correctly drawn …2×6"
@@ -55,8 +58,9 @@ ORDERED_ALL = re.compile(r'(first|second|third|fourth|fifth|sixth|next|1st|2nd|3
 # The closing line as the older schemes also word it (era A only): "first part correct...4, second part correct
 # …2" (2016 Higher p19), "= 50 (J) first correct …4, second …2" (2023 Ordinary p5, the answer before it on the
 # same line), "first correct from either …6" over "second correct from other …3" (2023 Higher p16).
+# ... and "any two …4, 2", the steps listed in order (2023 Ordinary p17, Q7(a), at the answer line's right).
 ANY_CLOSE_A = re.compile(r'\bany\s+(one|two|three|four|five|six|\d)(?:\s+correct)?\s*(?:…\.?|\.{2,4})\s*'
-                         r'(?:\d\s*[×x]\s*)?(\d{1,2})$', re.I)
+                         r'(?:\d\s*[×x]\s*)?(\d{1,2}(?:\s*,\s*\d{1,2})*)$', re.I)
 ORDERED_A = re.compile(r'\b(first|1st)(?:\s+part)?\s+correct\b[^…\d]{0,25}?(?:…|\.{2,4})\s*(\d{1,2})', re.I)
 ORDERED_ALL_A = re.compile(r'\b(first|second|third|fourth|fifth|sixth|next|1st|2nd|3rd|4th|other|each other|remaining)'
                            r'(?:\s+(?:two|three))?(?:\s+part)?(?:\s+correct\b)?[^…\d]{0,25}?(?:…|\.{2,4})\s*(\d{1,2})',
@@ -65,6 +69,11 @@ ORDERED_ALL_A = re.compile(r'\b(first|second|third|fourth|fifth|sixth|next|1st|2
 # "[2 × 3]", "[3 + 3 + 2 + 2]".
 SUMCELL = re.compile(r'^[\[(]\s*(\d{1,2}(?:\s*[+×x]\s*\d{1,2})*)\s*[\])]$')
 ANYCELL = re.compile(r'^[\[(]\s*any\s+(\d|one|two|three|four|five|six)\s*[\])]$', re.I)
+# Era B: a menu's closing set in the answer's own text object, its cell glued on: "/magnified any 3[6 + 2 + 1]"
+# (2024 Higher p9), "the walls of the container any 2[4+2]" (p11), "any 2 [4+2]" on a row of its own, "/ etc any one
+# use[6]", "any one law[6]" (2024 Ordinary pp6, 9). The closing words and the cell are the row's cell, as printed.
+GLUED_MENU = re.compile(r'(?:^|(?<=[\s/]))((?:\.{0,2}etc\.?\s+)?any\s+(?:\d|one|two|three|four|five|six)\b'
+                        r'(?:\s+[a-z]+){0,2}\s*\[\s*\d{1,2}(?:\s*[+×x]\s*\d{1,2})*\s*\])\s*$', re.I)
 # Era A tariffs beside the reprint: "2×3", "4, 2", "5, 1 or 6", "6", "11×6", "3×2".
 TARIFF = re.compile(r'^\d{1,2}(?:\s*[×x]\s*\d{1,2})?(?:\s*,\s*\d{1,2})*(?:\s*or\s*\d{1,2})?(?:\s*,\s*\d{1,2})*$')
 # The same tariffs as one alternation of terms, for the older era's split below ("6 or 2×3", 2023 Higher
@@ -236,6 +245,16 @@ def _underlines(page):
             if r.height < 2 and 3 < r.width < 70 and r.x0 > 0.6 * page.rect.width:
                 out.append(r)
     return out
+
+
+def _closes_at(text):
+    """The index of the bracket that closes the one `text` opens with (None if it never closes)."""
+    depth = 0
+    for i, c in enumerate(text):
+        depth += (c == '(') - (c == ')')
+        if depth == 0:
+            return i
+    return None
 
 
 def page_segments(page, pno, glyphs=None, split_tariff=False):
@@ -520,6 +539,7 @@ class Scheme:
         q = letter = roman = sub = None
         started = False
         roman_x = None
+        letter_x = None                 # the column the open letter's marker is printed at
 
         def unit():
             k = (q, letter, roman, sub)
@@ -554,6 +574,14 @@ class Scheme:
                 # "(c) In the equation g = d² what does G represent?", 2013 Ordinary p4), or in a note ("W" over
                 # "[Allow P = ₜ for …(3) ...]", 2021 Higher p5): not this part's answer.
                 continue
+            if self.era == 'B' and q is not None and segs and segs[0].x0 < 0.1 * self.width:
+                # The later schemes re-head a letter with its question's number and no dot: "6(b)The diagram
+                # shows the electric field ...", "12(c)(i) Define heat of combustion.", "12 (d) In crystalline
+                # solids ..." (2024 Higher pp16-32, at the head column, x 22-36). QHEAD wants "6." and the
+                # letters were read into Q6(a) and Q12(a). The number is the open question's; the letter opens.
+                nh = re.match(rf'^(\d{{1,2}})\s*(?=\(\s*{LETTER_RE}\s*\))', segs[0].text.strip())
+                if nh and int(nh.group(1)) == q:
+                    segs[0] = Seg(**{**segs[0].__dict__, 'text': segs[0].text.strip()[nh.end():]})
             # A question head: "QUESTION 1", "Question 1", "1.", "3. (a) (i)".
             m = QHEAD.match(segs[0].text.strip()) if segs else None
             if m and segs[0].x0 < 0.2 * self.width:
@@ -595,6 +623,11 @@ class Scheme:
                     # conjugate acid, (ii) the conjugate base" then "(i) Copy, complete and balance", p21).
                     leaves = self._leaves()
                     is_roman = roman is None and not ((q, 'i', None) in leaves and (q, 'h', 'i') not in leaves)
+                elif is_roman and is_letter and self.era == 'B' and letter == 'h' and letter_x is not None:
+                    # The later schemes set a letter's own romans indented from its marker: (h)'s "(i) amplitude
+                    # = 8 (m)" and "(ii) frequency" at x 64 under "(h)" at x 36, then the letter "(i) What
+                    # thermometric property ..." back at x 36 (2024 Higher pp5-6). The column says which.
+                    is_roman = segs[0].x0 > letter_x + 15
                 elif is_roman and is_letter:          # "(i)": letter i or roman i
                     is_roman = not (letter == 'h' and roman is None and (q, 'h', 'i') not in self.census) \
                         and not (letter == 'h' and (q, 'i', None) in self.census and (q, 'h', 'i') not in self.census)
@@ -617,6 +650,7 @@ class Scheme:
                 else:
                     letter, roman, sub = tok, None, None
                     roman_x = None
+                    letter_x = segs[0].x0
                 rest = head[mm.end():].strip()
                 if rest:
                     segs[0] = Seg(**{**segs[0].__dict__, 'text': rest})
@@ -653,6 +687,15 @@ class Scheme:
                 # A cell set at the left on a row of its own ("[6]", 2026 OL Q1(k)) is still a cell.
                 btext, ctext = '', btext
                 cells = [body[0]]
+            gm = GLUED_MENU.search(btext) if self.era == 'B' and not ctext and any(s.bold for s in body) else None
+            if gm:
+                # (See GLUED_MENU.) The options keep their words; "any N" makes pc_cards read the run as a menu.
+                btext, ctext = btext[:gm.start()].rstrip(' /'), gm.group(1)
+                cells = [body[-1]]
+            elif self.era == 'B' and ctext and ANY_LINE.match(btext) and any(s.bold for s in body):
+                # ... and the closing on a row of its own beside its cell: "Any one method  [6]" under "Geiger Muller
+                # tube / ... / scintillations..etc" (2024 Ordinary Q1(q)). The closing and the cell are the cell.
+                btext, ctext = '', f'{btext} {ctext}'
             if not btext and ctext:
                 # A cell printed on a row of its own: it belongs to the line above.
                 if self.era == 'A' and cells[0].bold:
@@ -692,6 +735,23 @@ class Scheme:
                     if self.era == 'A':
                         u.tariffs.append(ctext)
                 continue
+            mid = re.search(rf'\s\(({ROMAN_RE})\)\s', btext) if self.era == 'A' and reprint and u.answers \
+                and roman in ROMANS[:-1] else None
+            if mid and mid.group(1) == ROMANS[ROMANS.index(roman) + 1] and (q, letter, mid.group(1)) in self._leaves():
+                # The next roman printed mid-line after a lead-in it shares with the romans after it: "What is meant
+                # by (ii) the frequency,  3" under (i)'s answers, then "(iii) the wavelength, of a wave?" (2023 Higher
+                # scheme p18). The words before it are the next part's lead-in (pc_cards carries them); the rest, with
+                # the tariff, is roman (ii)'s own ask. (S3, narrow: the census must count that roman.)
+                if btext[:mid.start()].strip():
+                    u.answers.append(Answer(btext[:mid.start()].strip(), None, r.page, None, reprint_like=True))
+                roman, sub, roman_x = mid.group(1), None, None
+                u = unit()
+                u.pages.add(r.page)
+                u.reprint.append((r.page, btext[mid.end():].strip()))
+                if ctext:
+                    u.tariff = ctext
+                    u.tariffs.append(ctext)
+                continue
             if self.era == 'A' and reprint and u.answers and ctext and cells[0].bold and not btext.startswith('['):
                 # A further ask printed inside the same part after its answers, with its own tariff ("What is
                 # the SI unit of potential difference?  3" under (a)'s answers, 2016 Higher scheme p11; the
@@ -710,6 +770,11 @@ class Scheme:
             wordy = len(re.findall(r'[A-Za-z]{3,}', btext)) >= 1
             note = wordy and '=' not in btext and (btext.startswith('[') or (
                 btext.startswith('(') and btext.endswith(')') and not re.match(r'^\(\s*[\w.]{1,6}\s*\)', btext)))
+            if note and self.era == 'B' and btext.startswith('(') and _closes_at(btext) != len(btext) - 1:
+                # ... only where ONE bracket holds the whole line: "(It provides) oxygen (to breathe)" (2024 Ordinary
+                # Q12(b)(iv)) and "(in a closed system ) momentum before equals momentum after / (in a closed
+                # system)" (Q6(a)(i)) are answers with their optional words bracketed.
+                note = False
             ordered = None
             if self.era == 'A':
                 full = btext + (' ' + ctext if ctext else '')
@@ -717,11 +782,15 @@ class Scheme:
                 prev = u.answers[-1] if u.answers else None
                 anyk = ANY_CLOSE_A.search(full)
                 if anyk:
+                    k = anyk.group(1).lower()
+                    k = int(k) if k.isdigit() else WORD[k]
+                    steps = [int(x) for x in re.split(r'\s*,\s*', anyk.group(2))]
+                    ordered = steps if len(steps) == k else [steps[0]] * k if len(steps) == 1 else None
+                    anyk = anyk if ordered else None
+                if anyk:
                     # "any two… 6" closing a list of accepted answers (2013 Ordinary p13, tariff "2×6"; also
                     # "any two…. 2×6" and, at the end of the list's last line, "..., etc any one…. 6"): a menu of
                     # the lines above, each of the correct ones earning the price, as an ordered closing does.
-                    k = anyk.group(1).lower()
-                    ordered = [int(anyk.group(2))] * (int(k) if k.isdigit() else WORD[k])
                     if full[:anyk.start()].strip():
                         u.answers.append(Answer(full[:anyk.start()].strip(), None, r.page, box))
                     u.answers.append(Answer(full[anyk.start():], None, r.page, box, ordered=ordered))

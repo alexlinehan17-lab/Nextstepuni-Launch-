@@ -37,9 +37,6 @@ LEDGER = {
     # ---------------------------------------------------------------- Q2
     # (vi) needs the child's mass and the height, printed before (v). (The letter's "Define" stays at the head of
     # the stem when a lead-in follows it, as it does on (v): reported.)
-    'Q2(a)(vi)': {'lead': ['Figure 4 shows how an architect incorporated an access ramp into a building design. A '
-                           'child of mass 21.0 kg used the ramp to enter the building, the floor of which is 2.5 m '
-                           'vertically above the ground.']},
     'Q2(b)(i)': {'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3, {'note': 0})],
                  'solution': {'page': 8, 'rect': (180, 250, 425, 610),
                               'alt': 'The marking scheme\'s graph of work (J), 0 to 2500, against force (N), 0 to 80: '
@@ -87,8 +84,6 @@ LEDGER = {
     # ---------------------------------------------------------------- Q4
     # "State whether a change occurs in (iv) its speed, (v) its frequency, (vi) its wavelength, ...": each part
     # carries the sentence's opening (the closing words can only be lifted with the other parts' words).
-    'Q4(a)(v)': {'lead': ['State whether a change occurs in']},
-    'Q4(a)(vi)': {'lead': ['State whether a change occurs in']},
     'Q4(b)(ii)': {'rows': [('crit', 0, 2), ('crit', 1, 2)],
                   'solution': {'page': 13, 'rect': (40, 556, 400, 714),
                                'alt': 'The marking scheme\'s ray diagram: an upright object arrow between a convex '
@@ -98,8 +93,6 @@ LEDGER = {
                                       'lens.'}},
 
     # ---------------------------------------------------------------- Q5
-    'Q5(b)(iii)': {'lead': ['Calculate the current flowing']},
-    'Q5(b)(iv)': {'lead': ['Calculate the current flowing']},
     # Figure 7 is drawn beside Q5(b), so a cut of the page holds (b)'s parts: (i) shows the drawing alone, and
     # (ii) and (iii) do not ask about it.
     'Q5(c)(i)': {'picture': False,
@@ -118,8 +111,6 @@ LEDGER = {
     # "first correct from either …6 second correct from other …3": a statement about mass and one about weight.
     'Q6(a)(i)': {'rows': [('any', [[0, 1, 2], [3, 4, 5]], 2, [6, 3])],
                  'note': 'The scheme prices this "first correct from either …6 second correct from other …3".'},
-    # "What is meant by (ii) the frequency, (iii) the wavelength, of a wave?"
-    'Q6(b)(iii)': {'lead': ['What is meant by']},
     # The tariff "4×3, or 2×6" was read into the reprint. Two routes either side of "or or", each 12.
     'Q6(b)(iv)': {'question': 'Calculate the wavelength of the wave associated with photons of energy 7.5 × 10–19 J.',
                   'rows': [('pt', 0, 3, {'route': 'frequency-first'}), ('pt', 1, 3, {'route': 'frequency-first'}),
@@ -130,7 +121,6 @@ LEDGER = {
     'Q6(c)(ii)': {'rows': [('crit', 0, 6)]},
     # The scheme reprints "around the sphere"; the paper prints "around this sphere".
     'Q6(c)(iii)': {'question': 'the electrical field around this sphere.',
-                   'lead': ['Draw separate diagrams to show'],
                    'rows': [('crit', 0, 3), ('crit', 1, 3)]},
     # (v) and (vi) were read as one run because (v)'s bracketed deduction has no cell: each has its own.
     'Q6(c)(v)': {'rows': [('pt', 0, 3, {'route': 'in-words'}), ('pt', 1, 3, {'route': 'in-words'}),
@@ -139,12 +129,12 @@ LEDGER = {
                                                 'F = q₁q₂/d².'})]},
     'Q6(c)(vi)': {'rows': [('pt', 0, 6, {'note': 0})]},
     # The nuclear equations are set in nuclide notation the text layer cannot hold; line 0 is the reprint.
-    'Q6(d)(i)': {'rows': [('pt', 1, 6)], 'picture': False,
+    'Q6(d)(i)': {'picture': False,
                  'qfigure': {'page': 6, 'rect': (80, 590, 360, 610),
                              'alt': 'The paper\'s reaction (i): uranium-235 (mass number 235, atomic number 92) plus '
                                     'a neutron gives krypton-92 (atomic number 36) plus barium-141 (atomic number '
                                     '56) plus three neutrons plus energy.'}},
-    'Q6(d)(ii)': {'rows': [('pt', 1, 6)], 'picture': False,
+    'Q6(d)(ii)': {'picture': False,
                   'qfigure': {'page': 6, 'rect': (80, 609, 330, 628),
                               'alt': 'The paper\'s reaction (ii): two helium-3 nuclei (mass number 3, atomic number '
                                      '2) give a helium-4 nucleus (mass number 4, atomic number 2) plus two '
@@ -169,6 +159,10 @@ LEDGER = {
     'Q7(d)': {'picture': False},
     # Figure 10 is a photograph beside (g), (h) and (i); the ask does not need it.
     'Q7(j)': {'picture': False},
+    # The scheme's reprint drops the paper's opening words ("Starting with the metal most likely to donate electrons,"),
+    # so the lift began mid-sentence at "arrange": the paper's words.
+    'Q7(k)': {'question': 'Starting with the metal most likely to donate electrons, arrange the elements Ag, Cu, Fe, '
+                          'Na and Zn in order of their decreasing tendency to donate electrons.'},
     # Figure 11 is drawn beside (p) and (q).
     'Q7(o)': {'picture': False,
               'qfigure': {'page': 7, 'rect': (440, 575, 560, 703),
@@ -191,7 +185,7 @@ LEDGER = {
     # (reported). Figure 12 is a photograph beside (i) to (iii) that no part needs.
     'Q8(b)(i)': {'picture': False},
     'Q8(b)(ii)': {'picture': False},
-    'Q8(b)(iii)': {'lead': ['Write the s, p, electron configuration for'], 'picture': False},
+    'Q8(b)(iii)': {'picture': False},
     # The flame test is a table of three methods, each three steps priced …3 ("3×3"); the reader reads only
     # fragments of its cells, so the table is shown as printed.
     'Q8(b)(iv)': {'rows': [('ask', 9, {'note': 'The scheme prints three methods in a table, shown below; each of the '
@@ -227,16 +221,9 @@ LEDGER = {
     'Q9(b)(ii)': {'rows': [('any', [0, 1, 2, 3, 4, 5, 6, 7], 3, [3, 3, 3],
                             {'sep': 'any three in appropriate order'})],
                   'note': 'The scheme accepts any three of these, "in appropriate order".'},
-    # (vi) and (vii) took the stem's equation as their opening; their own opening is the sentence above (v).
-    'Q9(c)(vi)': {'lead': ['On average, 18.65 cm3 of the diluted vinegar were required to neutralise 25.0 cm3 of '
-                           'this KOH solution. Calculate the concentration of CH3COOH']},
-    'Q9(c)(vii)': {'lead': ['On average, 18.65 cm3 of the diluted vinegar were required to neutralise 25.0 cm3 of '
-                            'this KOH solution. Calculate the concentration of CH3COOH']},
 
     # ---------------------------------------------------------------- Q10
     # The cathode reaction, printed before (iv), is what (v) and (vi) are worked from.
-    'Q10(b)(v)': {'lead': ['The balanced equation for the cathode reaction is: 2H2O (l) + 2e– → H2 (g) + 2OH– (aq)']},
-    'Q10(b)(vi)': {'lead': ['The balanced equation for the cathode reaction is: 2H2O (l) + 2e– → H2 (g) + 2OH– (aq)']},
     'Q10(b)(vii)': {'qfigure': {'page': 9, 'rect': (125, 390, 530, 585),
                                 'alt': 'Figure 15: a solar panel, its terminals marked – and +, wired to two '
                                        'electrodes standing in a dish of acidified water, X on the left and Y on '
@@ -283,7 +270,6 @@ LEDGER = {
                             'dipole moment. X is in the second period of the periodic table.', 'State']},
     # The rule above the result is its own line.
     'Q12(c)(ii)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3), ('pt', 4, 3)]},
-    'Q12(c)(iv)': {'lead': ['Use the heats of reaction given above to calculate']},
 }
 
 # Figure 16, the reaction scheme every part of Q11 works from: X is named in (b)(iii) and (b)(iv).
