@@ -75,6 +75,12 @@ SUBJECTS = {
     # independently reviewed against every paper and marking-scheme page.
     # Deferred sittings are a separate remaining inventory/review workstream.
     'physics': {'mode': 'merged', 'from': 2010},
+    # Physics and Chemistry (LC023): one booklet per sitting, Section I
+    # Physics (Q1-Q6) and Section II Chemistry (Q7-Q12) numbered straight
+    # through at both levels, so the generic merged walker reads it. Q1 and Q7
+    # are short items run to (o) or (r), hence the letter run. Its own deck,
+    # never Physics' or Chemistry's cards (PLAN 4, item 4).
+    'physics-and-chemistry': {'mode': 'merged', 'from': 2010, 'letters': 'abcdefghijklmnopqr'},
     'agricultural-science': {'mode': 'merged'},
     'economics': {'mode': 'merged'},
     'construction-studies': {'mode': 'merged'},

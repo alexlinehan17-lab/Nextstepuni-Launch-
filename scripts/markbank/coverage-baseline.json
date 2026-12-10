@@ -662,6 +662,21 @@
     },
     "refsHash": "c8412e48ab29b939"
   },
+  "physics-and-chemistry": {
+    "cards": 640,
+    "contentHash": "54bb59a1d5e21a63",
+    "coveragePct": 18.3,
+    "covered": 651,
+    "excluded": 0,
+    "leaves": 3550,
+    "open": 2899,
+    "orphans": 0,
+    "papers": {
+      "count": 33,
+      "hash": "ca91ccb9ea534750"
+    },
+    "refsHash": "0c8b399fae7342b1"
+  },
   "polish": {
     "cards": 805,
     "contentHash": "84e0dbb540a3ee24",
