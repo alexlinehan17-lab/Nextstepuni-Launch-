@@ -1,0 +1,726 @@
+{
+  "at": "2026-12-10T15:59:56.532063+00:00",
+  "scope": "Actual source page inspection only; no source boundaries frozen or app acceptance",
+  "images": [
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 1,
+      "image": "exampapers-LC008ALP000EV/page-1.png",
+      "sha256": "ae326b1ad2f0ac58c389123c989674d3b31f0f000efa2c52b76ceff4506f8922",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:42:39.534478+00:00",
+      "note": "Higher cover: six50-mark questions across four topics; Paper X for Topics8 and10. Page2 visually confirms all printed Topic1 and Topic2 asks, marks and shared context; original typography/lines checked. No current authored cards or filings consulted."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 2,
+      "image": "exampapers-LC008ALP000EV/page-2.png",
+      "sha256": "43cf683952e55b9a86979b1939194105396b6a7a23e473db55d1dddb8e7504e8",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:42:39.534893+00:00",
+      "note": "Higher cover: six50-mark questions across four topics; Paper X for Topics8 and10. Page2 visually confirms all printed Topic1 and Topic2 asks, marks and shared context; original typography/lines checked. No current authored cards or filings consulted."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 3,
+      "image": "exampapers-LC008ALP000EV/page-3.png",
+      "sha256": "ae14221566c0dd705e166fe49c6af23a9ffa63613ed4a7258c6fa5f335d6f00c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:15.682146+00:00",
+      "note": "Visually checked complete printed Topics3-6, their quotations, named texts, asks and separate marks. Topic5(i)(b) refers to the play identified in(i)(a); Topic6 asks retain their named Homer/Virgil/Tain context. No source-to-card decisions frozen."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 4,
+      "image": "exampapers-LC008ALP000EV/page-4.png",
+      "sha256": "b35be5ef7ae0ed787d70b442866b04164ec751799ba12b76dae2df83efc09a63",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:15.682558+00:00",
+      "note": "Visually checked complete printed Topics3-6, their quotations, named texts, asks and separate marks. Topic5(i)(b) refers to the play identified in(i)(a); Topic6 asks retain their named Homer/Virgil/Tain context. No source-to-card decisions frozen."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 5,
+      "image": "exampapers-LC008ALP000EV/page-5.png",
+      "sha256": "46159fdaf125f90952b807c575e2322ae8cd37c5d4b92f064be405c06ae2aace",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:30.807576+00:00",
+      "note": "Visually checked complete Topics7-10, printed marks and all photograph references A-H. Topic8 and10 inherit printed picture/context across subparts. Topic9 physical-education and ideal-state references require their original context. Page6 ends the printed question paper."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 6,
+      "image": "exampapers-LC008ALP000EV/page-6.png",
+      "sha256": "bbe8ee2ba1dcac72a381f1fe82120cffa6eb2e39d5b47da82e57389d672ee633",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:30.807844+00:00",
+      "note": "Visually checked complete Topics7-10, printed marks and all photograph references A-H. Topic8 and10 inherit printed picture/context across subparts. Topic9 physical-education and ideal-state references require their original context. Page6 ends the printed question paper."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 7,
+      "image": "exampapers-LC008ALP000EV/page-7.png",
+      "sha256": "9d7b86d8489b2927922d64720da4989c9926e111031ac99f8a33f998d1523144",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:50.676374+00:00",
+      "note": "Both physical pages are explicitly labelled Blank Page; no extra questions or marks. All8 physical Higher question-paper pages have now been inspected."
+    },
+    {
+      "document": "exampapers-LC008ALP000EV.pdf",
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "page": 8,
+      "image": "exampapers-LC008ALP000EV/page-8.png",
+      "sha256": "33fc5f5b75eff40301e20a4e0e540bace7bece1615403474026f00bf0491dc38",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:43:50.676614+00:00",
+      "note": "Both physical pages are explicitly labelled Blank Page; no extra questions or marks. All8 physical Higher question-paper pages have now been inspected."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 1,
+      "image": "markingschemes-LC008ALP000EV/page-01.png",
+      "sha256": "532fe5b731e4c87bcf85663763f6bef1bb721371cfa82d637756efe082464cfe",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:44:05.836118+00:00",
+      "note": "The cover visibly identifies State Examinations Commission Leaving Certificate2012 Classical Studies Higher Level Marking Scheme. Physical page2 is blank."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 2,
+      "image": "markingschemes-LC008ALP000EV/page-02.png",
+      "sha256": "6932690e253a1aea3103b8cf6b2f98972e7950c8e06ac0740fd9e6bac2400079",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:44:05.836393+00:00",
+      "note": "The cover visibly identifies State Examinations Commission Leaving Certificate2012 Classical Studies Higher Level Marking Scheme. Physical page2 is blank."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 3,
+      "image": "markingschemes-LC008ALP000EV/page-03.png",
+      "sha256": "b93027f6fd2cd1e9308c61218af9779b5dfdae96a98a35f2b4f65fe6cbfcfafc",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:44:24.405037+00:00",
+      "note": "Introduction explicitly requires developed discussion and accepts equally valid material. Topic1(i)(a) prints20(10,10)/20(10,10), two points on each speech; (i)(b) is impression out of10. Topics1(ii) and(iii) print13,13,12,12, with discussion required. Topic1(iii) guidance continues onto the next physical page."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 4,
+      "image": "markingschemes-LC008ALP000EV/page-04.png",
+      "sha256": "1bdad545d4af145b527547fe7873e5609974b026dcb0a57bc34f4bd4e3fc55e8",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:44:24.405576+00:00",
+      "note": "Introduction explicitly requires developed discussion and accepts equally valid material. Topic1(i)(a) prints20(10,10)/20(10,10), two points on each speech; (i)(b) is impression out of10. Topics1(ii) and(iii) print13,13,12,12, with discussion required. Topic1(iii) guidance continues onto the next physical page."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 5,
+      "image": "markingschemes-LC008ALP000EV/page-05.png",
+      "sha256": "c0ed5eb515dcb4ff5becaa34f44364177ed830557ca1afa95d432bcdf255d16e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:45:04.464255+00:00",
+      "note": "Visually checked Topic1(iii) continuation and(iv)(a)/(b) allocations10+10+10 and10+10. Printed lo9nger and duplicated destruction wording are present in the originals. Topic2 covers orientalism7+7+6, reaction10+10+10, Tyre8+7/9+8+8/5+5, Persepolis impression25 and comparison8+7; complete guidance checked."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 6,
+      "image": "markingschemes-LC008ALP000EV/page-06.png",
+      "sha256": "4e5774fb9e9f9efe5ffcd8cf742708c99244024b422202615140c1011e8d3ca4",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:45:04.464851+00:00",
+      "note": "Visually checked Topic1(iii) continuation and(iv)(a)/(b) allocations10+10+10 and10+10. Printed lo9nger and duplicated destruction wording are present in the originals. Topic2 covers orientalism7+7+6, reaction10+10+10, Tyre8+7/9+8+8/5+5, Persepolis impression25 and comparison8+7; complete guidance checked."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 7,
+      "image": "markingschemes-LC008ALP000EV/page-07.png",
+      "sha256": "517ec30dc65f5f61c406bd16d770fc1eab7ebf83b2aaa0fc58d3652825636105",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:01.996586+00:00",
+      "note": "Printed page 5: T2iii(c) 10 marks 7,3; opinion/reasons and both texts required. Following 50-mark military-qualities answer is printed (iii), although paper places it at T2iv; four developed points 13,13,12,12, both texts not equal length, own view required. T3i(a) three qualities 7,7,6; i(b) three developed points 10,10,10; ii(a) three explained points 9,8,8. Preserve source numbering anomaly explicitly, not silent renumbering."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 8,
+      "image": "markingschemes-LC008ALP000EV/page-08.png",
+      "sha256": "dc272358f920f06ea5b92151d655b8021b2e3a171628a03a1d63e7054c6b84fd",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:02.084944+00:00",
+      "note": "Printed page 6: T3ii(b) two explained reasons 8,7; ii(c) brief account 10 unsplit. T3iii four developed points 13,13,12,12 at least one per Caesar/Pompey, unequal treatment allowed, discussion/judgement. Next Cicero self-promotion answer is printed (i) although paper T3iv; four developed points 13,13,12,12 at least one per writer, guidance continues onto next page. Preserve mislabel and page continuation."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 9,
+      "image": "markingschemes-LC008ALP000EV/page-09.png",
+      "sha256": "64c019ebc440bd53b818fc130c6a7046f35b90c446df08818b33d4988d7f544e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:24.541049+00:00",
+      "note": "Printed page 7 completes T3iv Cicero guidance. T4i(a) three specific aesthetic improvements 7,7,6; i(b) safety two examples 8,7; i(c) two measures 8,7. T4ii(a) two developed points 10,10; ii(b) three developed points 10,10,10, guidance continues onto page 8."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 10,
+      "image": "markingschemes-LC008ALP000EV/page-10.png",
+      "sha256": "72ad0c9eb38686adf77e5b83100a46a6bbe2e46596ff09889fcd9d745e038b74",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:24.626057+00:00",
+      "note": "Printed page 8 finishes T4ii(b), allows credit for questioning source bias but not necessary for high marks. T4iii and iv four developed points 13,13,12,12; iv requires opinion and clear Annals references, with full Tacitus guidance. T5i(a) explicit semantic 25-mark allocation: immediate danger 5; politicians 5; poet influence impression 15. Preserve these semantic awards and do not price illustrative examples."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 11,
+      "image": "markingschemes-LC008ALP000EV/page-11.png",
+      "sha256": "b458feb772c90417aa4b02f9c398826ac1066491e02330aa992a03d39041e9d4",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:46.438577+00:00",
+      "note": "Printed page 9: T5i(b) three developed points 9,8,8. T5ii four developed points 13,13,12,12 requires discussion of irony, not plot description; narration must connect each point to irony. T5iii four developed points 13,13,12,12; full Prometheus dramatic-interest guidance continues onto page 10."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 12,
+      "image": "markingschemes-LC008ALP000EV/page-12.png",
+      "sha256": "d3adf418d9f2fef1924bed8d644e150439c31a6856eb6144e4bcdd03313f2c62",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:48:46.526947+00:00",
+      "note": "Printed page 10 completes T5iii. T5iv 13,13,12,12 must comment on manipulation and at least one point on Jason. T6i(a) one developed point 10; i(b) two points 10,5 with any other valid point explicitly allowed; i(c) three developed points 9,8,8. T6ii four developed points 13,13,12,12, Underworld comparison guidance continues onto page 11."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 13,
+      "image": "markingschemes-LC008ALP000EV/page-13.png",
+      "sha256": "52aa897346ee5250cb27938504307476ab1411f6dfa2b0c8ee87102a5d6e8cfc",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:04.345543+00:00",
+      "note": "Printed page 11 completes T6ii comparison, allowing any other valid points. T6iii four developed points 13,13,12,12. T6iv 13,13,12,12 supported by text and discussion; developed how/why points accepted and candidates may disagree. Whole illustrative guidance is retained without assigning examples fixed marks."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 14,
+      "image": "markingschemes-LC008ALP000EV/page-14.png",
+      "sha256": "326ac21316e7ea14d94afa46e2eb3a3fa68d6ee697682b86853214f1903fcb21",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:04.435012+00:00",
+      "note": "Printed page 12: T7i(a) two developed points 10,10; conflation of war/death accepted with explicit connection. i(b) clear account 15 unsplit. i(c) two text-supported points 8,7. T7ii(a) three explanation points 9,8,8, optional sketch allowed; ii(b) two developed points 13,12, EACH contrasting both consuls. Do not assign 13 to one consul and 12 to the other."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 15,
+      "image": "markingschemes-LC008ALP000EV/page-15.png",
+      "sha256": "d9b1ca0a46a7e80e22ee173397287aaaf23e1eb60b0584b2ab282a7f9b7d3338",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:25.295745+00:00",
+      "note": "Printed page 13: T7iii(a) three developed points 10,10,10 with at least two extracts, nature/countryside may conflate; iii(b) two developed points 10,10 with examples and opinion, either stance accepted. T7iv four developed points 13,13,12,12, both storytelling and moral purpose and direct discussion required. Full Ovid illustrative answer visible."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 16,
+      "image": "markingschemes-LC008ALP000EV/page-16.png",
+      "sha256": "abd8ece48cf1c6db44171007f4af559ed40b7021e5075b300c2707d67513b98d",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:25.375801+00:00",
+      "note": "Printed page 14: T8i(a) 5,5 identification/use; i(b) four descriptive elements 5 each covering upper/lower; i(c) period 7 plus three features 5,4,4. T8ii(a) MAX10 for EITHER designer Libon of Elis OR Early Classical; Classical alone7, alternatives not additive. ii(b) four descriptions5 each with correct architectural terms; ii(c) three aspects7,7,6, east/west pediments and metopes, later Zeus statue also accepted; guidance continues page15."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 17,
+      "image": "markingschemes-LC008ALP000EV/page-17.png",
+      "sha256": "ac84f202ff891b44d3e8cc70f72555f3999ecf17bf947438d38fecb50c3b7b17",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:44.490834+00:00",
+      "note": "Printed page 15 finishes T8ii(c) guidance. T8iii(a) 5,5 identification/recognition; iii(b)5 Hellenistic, around200BC,130BC acceptable; iii(c)3 developed points10 each; iii(d)5 Aphrodite of Melos. T8iv(a)5 frieze location and sketch allowed; iv(b)5 Panathenaic procession; iv(c)3 fully described aspects7,7,6, full guidance visible."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 18,
+      "image": "markingschemes-LC008ALP000EV/page-18.png",
+      "sha256": "652481f3e3d0b49d9d8f7c1e78ae2f7fe7bdc0d06e4f725d91fd2b16b1c5564c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:49:44.622708+00:00",
+      "note": "Printed page16: T8iv(d)2 developed reasons10,10 direct Parthenon reference, other art allowed as support and either stance. T9i(a)3 explanation points10 each; i(b)2 diet aspects5 each; i(c)7,3 requires multiple reasons, either stance with valid reference. T9ii4 developed13,13,12,12, austerity reference mandatory; iii4 developed13,13,12,12, full guidance continues onto page17."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 19,
+      "image": "markingschemes-LC008ALP000EV/page-19.png",
+      "sha256": "f8f088e2a5509650f3e8f3e7b0817cbfc54eef09997c3e9a5b152d01a28ca2ad",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:06.469497+00:00",
+      "note": "Printed page17 completes T9iii. T9iv(a)/(b)2 developed10,10 each; iv(c)1 developed10. T10i(a) SOURCE DISCREPANCY: heading15 marks prints SIX 3s (18), but only FIVE labels aa,c,f,g,k and five answers, matching paper five identifiers. Flag allocation typo; no invented sixth row. T10i(b)2 developed13,12 with main stages and possible bath credit; guidance continues page18."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 20,
+      "image": "markingschemes-LC008ALP000EV/page-20.png",
+      "sha256": "f2e0606a0789b1a6edb4816640ddfc29ccc336eebf7933dfe62d0f6a6215415a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:06.588799+00:00",
+      "note": "Printed page18 completes T10i(b); i(c)one developed10. T10ii(a)Constantine5; ii(b)full description five features5 each; ii(c)two uses5 each; ii(d)one distinctive feature10. T10iii(a)three typically Roman elements9,8,8, full illustrative statue guidance visible. Printed scheme wording remains source evidence."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 21,
+      "image": "markingschemes-LC008ALP000EV/page-21.png",
+      "sha256": "d3b58afa7a7f14188121e661986f5ff28785c47198e5d2147315b715de8036f8",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:26.369687+00:00",
+      "note": "Printed page19: T10iii(b)25 impression13,12 for TWO fully discussed examples, both range/vitality treated. Final wall-painting question is mislabelled (iii) in scheme, paper T10iv; (a)5 Garden of Livia; (b)15 fresco technique unsplit; (c)three developed reasons10 each, direct painting reference, other paintings allowed and disagreement accepted. Preserve full guidance and explicit source numbering anomaly."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 22,
+      "image": "markingschemes-LC008ALP000EV/page-22.png",
+      "sha256": "5e8cdcb3e1017aa80d7e1756e574489ce20f8f07e34679f758f59fac3704147c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:26.460014+00:00",
+      "note": "Printed page20: blank except page number; no further scoring guidance."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 23,
+      "image": "markingschemes-LC008ALP000EV/page-23.png",
+      "sha256": "6932690e253a1aea3103b8cf6b2f98972e7950c8e06ac0740fd9e6bac2400079",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:43.851072+00:00",
+      "note": "Physical23 blank white page, physical24 blank pink back cover. Neither contains further questions or marking guidance. Higher marking scheme all24 physical pages now actually inspected."
+    },
+    {
+      "document": "markingschemes-LC008ALP000EV.pdf",
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "page": 24,
+      "image": "markingschemes-LC008ALP000EV/page-24.png",
+      "sha256": "3fbc8268b91c6ce22726ebab71e90526518c2e598ce2a30d581e176e564376cf",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:50:43.851278+00:00",
+      "note": "Physical23 blank white page, physical24 blank pink back cover. Neither contains further questions or marking guidance. Higher marking scheme all24 physical pages now actually inspected."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 1,
+      "image": "exampapers-LC008ALP004EV/page-1.png",
+      "sha256": "c0b3a4f644e086235109bb99d0a60a56fd46a8fe73dc2ba25f20d61db2b8dd52",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:05.629532+00:00",
+      "note": "Higher Paper X cover 2012 M87, printed page1 of5. Photograph A full krater with upper/lower scenes and geometric patterns visible; usable source for T8i(a-c). Must retain complete vessel for shape/period and both scene bands for description, without paper cover in own image region."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 2,
+      "image": "exampapers-LC008ALP004EV/page-2.png",
+      "sha256": "680b91d88916d9f3d11e0222808f677165b55955b25f334e4e6f878e10b718ec",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:05.711777+00:00",
+      "note": "Printed page2 of5: B plan of temple, complete outer/inner columns, entrance and0-20m scale; C complete Poseidon statue photo with raised arm, drapery and dolphin beside leg. Separate B/C image regions required for respective T8ii and T8iii; do not include sibling image."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 3,
+      "image": "exampapers-LC008ALP004EV/page-3.png",
+      "sha256": "e272694abaa2d0af81a17a436c8708109e149a48b1ccfd7217c692383811f790",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:26.647837+00:00",
+      "note": "Printed page3 of5: D frieze with three seated deities, whole photo; E complete Leptis Magna plan with aa road ends,c,f,g,k labels, harbour,north arrow and scale. aa refers two ends of same road, not two independent answers; five identification targets in T10i(a). Separate D/E regions, preserve all map labels and harbour context."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 4,
+      "image": "exampapers-LC008ALP004EV/page-4.png",
+      "sha256": "b843fa5c5271dcebfbd4c0c886e5eb7e0745e1c22202ad1cf7457aaf629b67ae",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:26.730187+00:00",
+      "note": "Printed page4 of5: F basilica interior reconstruction, arches,vaults,columns,windows,niches; G complete togatus statue holding ancestor portraits with full drapery and base. Separate F/G regions for T10ii/iii, no sibling imagery."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 5,
+      "image": "exampapers-LC008ALP004EV/page-5.png",
+      "sha256": "a760a6e37a544f8516747111a8b82ac8ab745bb297f80917f6926bfe9c73ff07",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:48.648910+00:00",
+      "note": "Printed page5 of5: H complete colour Garden of Livia wall painting; garden fence, birds, fruit, foliage and depth visible. Photograph sources credited below; own H region must preserve whole painting and colour without unrelated credit/footer text. T10iv context."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 6,
+      "image": "exampapers-LC008ALP004EV/page-6.png",
+      "sha256": "c0f69f1e141526def0e099e654b5393ea7b0cb370a959a6f8570d3a9967f5a4c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:51:48.740546+00:00",
+      "note": "Physicalpage6 explicitly BLANK PAGE. No further figure or question."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 7,
+      "image": "exampapers-LC008ALP004EV/page-7.png",
+      "sha256": "3b521f10ba7e0d8ac3edb12e1eea30e3e3a95b8e857cb86ecaabfcbb42221931",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:08.933942+00:00",
+      "note": "Both physical pages explicitly BLANK PAGE. Higher Paper X complete:8 physical pages,5 printed figure pages,A-H; no missing images."
+    },
+    {
+      "document": "exampapers-LC008ALP004EV.pdf",
+      "pdfSha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "page": 8,
+      "image": "exampapers-LC008ALP004EV/page-8.png",
+      "sha256": "b36b2ceffcac829d9a2e90bd8d0aadc3f06ad1d50344a8168137123c09e50f95",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:08.934253+00:00",
+      "note": "Both physical pages explicitly BLANK PAGE. Higher Paper X complete:8 physical pages,5 printed figure pages,A-H; no missing images."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 1,
+      "image": "exampapers-LC008GLP000EV/page-1.png",
+      "sha256": "3e5e1cbe8f61dabce2bef20203b80edefac4ccc87db57e84c20f0971ad445c8f",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:34.253605+00:00",
+      "note": "2012 M86 Ordinary Classical paper;300marks,15June14-17. Six questions from four topics,one topic per group plus fourth any,two questions from two chosen topics and one each from other two;50 per question. Topics8/10 require accompanying PaperX. Eight printed pages."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 2,
+      "image": "exampapers-LC008GLP000EV/page-2.png",
+      "sha256": "842b7d1b82d0732584cfa79064959db621cbe3094d67dfcebd336da5a5c77608",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:34.362513+00:00",
+      "note": "Paperp2 T1: i30/20; ii10/40 with415BC Hermae/Sicilian Expedition stem; iii20/20/10 with416BC Melos surrender stem; iv notes ANY TWO of Demosthenes/Brasidas/Archidamus25 each. T2 i15/25/10 GordianKnot(c inherits incident); ii20/20/10 Hydaspes(b/c inherit river,battle context); iii50 temper discussion; iv15/35 with324BC Opis mutiny stem and speech context. All own leaf wording/marks visible."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 3,
+      "image": "exampapers-LC008GLP000EV/page-3.png",
+      "sha256": "412153266918622d82f47c9115fcb39070ceacfe1e6251903fc520e502403af5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:57.430022+00:00",
+      "note": "Paperp3 T3 i10/30/10 with Plutarch Life of Pompey Sertorius quotation; ii30/20 Cicero Romes Natural Advantages inherited source; iiiANY TWO headings methods of warfare/geography/appearance and clothing25 each, Caesar Britain commonstem; iv40/10 Catullus/Lesbia inherited context. T4 i35/15 Julia; ii40/10 Suetonius Varus quotation and disaster context; iii35/15 marriage measures/Livia; iv50 Tiberius career through death of Augustus. All asks visible."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 4,
+      "image": "exampapers-LC008GLP000EV/page-4.png",
+      "sha256": "5fc128236bb5c5ffe0c8b0a46271e9dac60f9bdd5041cef7ed48e86f37ed4175",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:52:57.533669+00:00",
+      "note": "Paperp4 T5 i25/25 Oedipus/Tiresias commonstem; ii30/20 Medea/Aegeus scene inherited; iii30/20 Oedipus selfblinding/daughters; iv50 children in Medea. T6 i15/25/10 Laocoon in Aeneid common source; ii15/25/10 Penelope in Odyssey; iii40/10 Cyclops encounter inherited; iv15/10/25 Book6 Aeneid Underworld commonstem and River Styx scene inherited into(b). Preserve every necessary text/scene context while excluding sibling asks."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 5,
+      "image": "exampapers-LC008GLP000EV/page-5.png",
+      "sha256": "db5daca2214704cd8b37113a0b61a75b2df2cd5d4440312afdde5844f96c866b",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:53:26.732757+00:00",
+      "note": "Paperp5 T7 i35/15 Livy Sabine Women; ii30/10/10 Virgil Orpheus/Eurydice poem context must survive(c); iii50 Propertius women/Cynthia; iv50 Horace life/death. T8 i10/25/15 TempleHeraPaestum PhotoA with a,b,c; ii10/10/30 PhotoB; iii10/10/10/20 PhotoC two gods/sculptor/period/features; iv15/25/10 PhotoD scene/Hellenistic/appeal. Every image-dependent leaf needs corresponding whole image plus shared stem."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 6,
+      "image": "exampapers-LC008GLP000EV/page-6.png",
+      "sha256": "7a4c1c35e2dac30efc360c7ee10d08760f94bbb8d4914c054f3c02e9be60444e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:53:26.821334+00:00",
+      "note": "Paperp6 T9 i25/15/10 with Plato idealstate threeclasses stem; ii40/10 Guardians rules, rules context inherited; iii35/15 Cave simile inherited; iv25/25 primitive/civilized society. T10 i10/30/10 PhotoE aqueduct inheritance; ii10/10/30 PhotoF monument,campaign,continuous style; iii10/20/20 PhotoG Pompeii painting sharedstem; iv20/20/10 PhotoH Orange theatre SouthernFrance sharedstem. Full asks/marks visible."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 7,
+      "image": "exampapers-LC008GLP000EV/page-7.png",
+      "sha256": "0bb98099265c811d5c8d6622ed49bc32c390cf5cff5ec4acbd82e25f395c1213",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:53:52.281669+00:00",
+      "note": "Both pages explicitly BLANK PAGE, printed7/8 and8/8. All8 Ordinary question-paper pages actually inspected; no further questions."
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 8,
+      "image": "exampapers-LC008GLP000EV/page-8.png",
+      "sha256": "8ea90d00a3a9ef15af8adc969b9c983e83d5ac68664c6d9686f8f8a51139b087",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:53:52.281924+00:00",
+      "note": "Both pages explicitly BLANK PAGE, printed7/8 and8/8. All8 Ordinary question-paper pages actually inspected; no further questions."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 1,
+      "image": "exampapers-LC008GLP004EV/page-1.png",
+      "sha256": "f05b8234980655626a6b6999a66bd36a6fa83cb7795669af962c7b80dfd21061",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:54:18.999872+00:00",
+      "note": "Ordinary PaperX 2012M86. PhotoA TempleHera atPaestum full temple; a arrow pediment,b triglyph,c architrave. Labels and arrow extents exceed photo rectangle: own region must include all three labels/arrows plus whole temple. Needed for T8i allleaves."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 2,
+      "image": "exampapers-LC008GLP004EV/page-2.png",
+      "sha256": "bafaf04867d4794ef7cbdf4cc5c88f91b7c66b81a3ce7bcce32ca9b3caa09a60",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:54:19.081749+00:00",
+      "note": "PaperXp2: B entire kouros statue from head through feet/base, frontal stance,hair,arms,anatomy; C entire Hermes and infantDionysus statue with support/drapery and base. Separate B/C regions, both complete for T8ii/iii period/features; no sibling image."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 3,
+      "image": "exampapers-LC008GLP004EV/page-3.png",
+      "sha256": "7d979605fb0a6d494b142760ec4aa70f5a74c54e4665b4e1f9ac26375231d778",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:54:43.196039+00:00",
+      "note": "PaperXp3 D Gaul and wife sculptural group, complete bodies,sword,arms,base; E aqueduct whole span with three tiers and valley, central print-gutter artifact present in original. Separate D/E regions for T8iv andT10i; retain source appearance without invented reconstruction."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 4,
+      "image": "exampapers-LC008GLP004EV/page-4.png",
+      "sha256": "97b3ddcc6eb2b145e464dbbeb1d1a15d02cb5ef16b9bdbf280e8625c59879a7a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:54:43.284332+00:00",
+      "note": "PaperXp4 F whole column monument including top/base and context in colour; G whole dramatic wallpainting with principal and background figures in colour. Separate F/G regions for T10ii/iii. No replacement imagery or inferred details required."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 5,
+      "image": "exampapers-LC008GLP004EV/page-5.png",
+      "sha256": "4161d8bea69016f1b9c64d0d05f1849a9a48a57ad8575facb1d076e173fd57c5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:12.109066+00:00",
+      "note": "PaperXp5 H complete surviving backscene of Orange theatre with doors,niches,statue,column remains; retain whole image for T10iv. This is a frontal photo, not an invented whole-theatre aerial. Photo source credits below separate from own region."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 6,
+      "image": "exampapers-LC008GLP004EV/page-6.png",
+      "sha256": "3e6c0029d87fe8d040a811f59716cbe15a2bbaa4a4e2e7fc0aa05b12b3c4a182",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:12.198464+00:00",
+      "note": "PaperXp6 explicitly Blank Page; no further figure."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 7,
+      "image": "exampapers-LC008GLP004EV/page-7.png",
+      "sha256": "ecb003f478bd326b80870bb3d0964c71532cbbe5d66cdc8fc5a0f10cb3bfcc99",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:32.365941+00:00",
+      "note": "Both explicitly Blank Page. All8 Ordinary PaperX pages inspected; A-H on pages1-5, remaining3blank. No missing diagram."
+    },
+    {
+      "document": "exampapers-LC008GLP004EV.pdf",
+      "pdfSha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702",
+      "page": 8,
+      "image": "exampapers-LC008GLP004EV/page-8.png",
+      "sha256": "32a09fa41c659f1d253640dd5c40c2b83a773c6ee62708686705e7b29cadcf7e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:32.366218+00:00",
+      "note": "Both explicitly Blank Page. All8 Ordinary PaperX pages inspected; A-H on pages1-5, remaining3blank. No missing diagram."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 1,
+      "image": "markingschemes-LC008GLP000EV/page-01.png",
+      "sha256": "1f0f6487e73e7991ca93abbf992cb34fbb8602f01dea0b19ae111668ed1084df",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:56.164510+00:00",
+      "note": "Physical1 blue SEC LeavingCertificate2012 ClassicalStudies OrdinaryLevel MarkingScheme cover; physical2 blankwhite. Correct2012 Ordinary scheme identity confirmed, unlike held2011 wrongfile."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 2,
+      "image": "markingschemes-LC008GLP000EV/page-02.png",
+      "sha256": "6932690e253a1aea3103b8cf6b2f98972e7950c8e06ac0740fd9e6bac2400079",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:55:56.164751+00:00",
+      "note": "Physical1 blue SEC LeavingCertificate2012 ClassicalStudies OrdinaryLevel MarkingScheme cover; physical2 blankwhite. Correct2012 Ordinary scheme identity confirmed, unlike held2011 wrongfile."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 3,
+      "image": "markingschemes-LC008GLP000EV/page-03.png",
+      "sha256": "908507077c9421468a9498f072e1488ae4caa1276b7d60af94067bcd44508cfd",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:56:36.835916+00:00",
+      "note": "Printedp1 introduction: Ordinary development less demanding thanHigher; respond to commandwords,addressquestion,link prescribed material,express argument/information at length. Art/architecture may accept singleword or briefpoint and expects correcttechnicalterms. Additional less-developed points may cumulatively replace specified number; equallyvalid unlistedmaterial accepted; fullrangeofmarks. Preserve this rubric context, do not require exact illustrative answers."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 4,
+      "image": "markingschemes-LC008GLP000EV/page-04.png",
+      "sha256": "ebddcca22239baa75f8d2b8673c46abfb9cb680fc3166a5a727578f056492f90",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:56:36.922006+00:00",
+      "note": "Printedp2 T1i(a)10,10,10; i(b)10,10 anytwo for/against/mixed. ii(a)10 ANY ONE Hermae point suffices; ii(b)14,13,13 full causal sequence guidance. iii(a)10,10 anytwo Athenianarguments with six bullets visible. Keypoints/examples not mandatory checklist."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 5,
+      "image": "markingschemes-LC008GLP000EV/page-05.png",
+      "sha256": "96ac12a65ff494350314a7b61732ea89cd417162db8393eb7e1a1ab5814d050c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:57:14.815915+00:00",
+      "note": "Printedp3 T1iii(b)anytwo10,10; iii(c)10unsplit. T1iv EACH named alternative25(13,12), two points from guidance, not one50 task. T2i(a)15unsplit,historynotneeded; i(b)25unsplit,highmarks require two Arrian methods but no published per-methodsplit; i(c)twoqualities5,5. T2ii(a)20unsplit, examples keytricks not priced."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 6,
+      "image": "markingschemes-LC008GLP000EV/page-06.png",
+      "sha256": "24a853ecddbccbe0236935385c25e95cead6200b64f2334a9f4aadca2b56c978",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:57:14.907725+00:00",
+      "note": "Printedp4 T2ii(b)7,7,6 threepoints,atleastonecrossing/onebattle; ii(c)10onepoint meetingknowledge. iii17,17,16 threeinstances; iv(a)8,7 causesmustinclude returntoGreece andepigonai; iv(b)12,12,11 mustcoverPhilip+Alexander. T3i(a)10onepoint; i(b)10,10,10 with visible source typo like Mention; i(c)10 murderbyownparty,namesnotrequired. T3ii(a)10,10,10 securityANDmorality; ii(b)10,10. T3iii(a)25(13,12)chariots; further alternatives nextpage."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 7,
+      "image": "markingschemes-LC008GLP000EV/page-07.png",
+      "sha256": "1d766d434bbaca9a76d12eb1eda01ea0841ba9948a3e64ea494256eda7b47542",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:57:47.931864+00:00",
+      "note": "Printedp5 T3iii(b)/(c)each25(13,12); iv(a)impression40; iv(b)10one valid explanationwithpoems. T4i(a)35three developed12,12,11; i(b)15onepointtextsupported. T4ii SOURCE COMBINED-AWARD ISSUE: scheme(a)explicit50 for(a)and(b)combined, then(b)10onepoint; paper40/10. Preserve joint50 wording and do not invent40 allocation; resolve contract before authoring. T4iii(a)12,12,11; iii(b)impression15; iv17,17,16."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 8,
+      "image": "markingschemes-LC008GLP000EV/page-08.png",
+      "sha256": "6a6cccb8b883ec83fad47b71faac65a015da17e6c44e4869125fe44007c3e337",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:57:48.017069+00:00",
+      "note": "Printedp6 T5i(a)impression25 bothreaction/accusation; i(b)13,12 at leasttwo disclosed/hinteditems. ii(a)impression30 comprehensive meeting; ii(b)impression20 oneimportantpoint sanctuary enablesrevenge. iii(a)15,15; iii(b)10,10. ivimpression50 knowledgeatleastthreecharacters but NO per-character publishedawards. Preserve allguidance withoutinventedpointprices."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 9,
+      "image": "markingschemes-LC008GLP000EV/page-09.png",
+      "sha256": "8619e1ddd35f69cf05b2df4fe45cd39d8567ce4b6dfecfb0910e8123944046c2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:58:22.400119+00:00",
+      "note": "Printedp7 T6i(a)impression15 despite two stated points, no8/7 invented; i(b)impression25; i(c)onepoint10. ii(a)15accountunsplit; ii(b)impression25; ii(c)anyonevalidreference10. iii(a)impression40; iii(b)one reason10. iv(a)impression15; iv(b)10unsplit; iv(c)25(13,12) hisownfutureanddescendants. Full source guidance visible,including printed singular son."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 10,
+      "image": "markingschemes-LC008GLP000EV/page-10.png",
+      "sha256": "17aaa4199dbc7c845f7a1e6128a828d3ab5768c1827abf439a8dd04c9ba4f0a7",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:58:22.486142+00:00",
+      "note": "Printedp8 T7i(a)impression35; i(b)impression15 nofurtherguidance. ii(a)30unsplit; ii(b)10unsplit; ii(c)oneexplainedreference10. iii printed(a)althoughpaperunsplit: impression50 MAX35 ifeitherpartomitted; ivimpression50 sameMAX35, allpoemnamesnotrequired. T8i(a)Doric10;i(b)13,12; i(c)a pediment,btriglyph,carchitrave5each. ii(a)Kouros10;ii(b)EarlyArchaic10 OR Archaic7; ii(c)anythreecorrectfeatures10each."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 11,
+      "image": "markingschemes-LC008GLP000EV/page-11.png",
+      "sha256": "56b66f6809401d624642e98f4cd6d45a5b9be3fd1fcd8c9d9b5a5b8a3a04a8cd",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:58:55.333650+00:00",
+      "note": "Printedp9 T8iii(a)Hermes/Dionysos5each;bPraxiteles10;c4thCentury10;d10,10. iv(a)scene15unsplit;b13,12;c10informedexplanation. T9i(a)impression25 allmythelements;i(b)5,5,5 threeclasses;i(c)10oneinformedreason. ii(a)impression40 allthreeelements,noinventedprices;ii(b)10one reason. iii(a)clearaccount35;iii(b)understanding15. iv(a)clearexplanation25;iv(b)13,12."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 12,
+      "image": "markingschemes-LC008GLP000EV/page-12.png",
+      "sha256": "ce93a7e0c3b93b8de4dda5b70a007dce3a7a98f79cb3422f9154608087d19bf3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:58:55.419479+00:00",
+      "note": "Printedp10 T10i(a)PontduGard10;bimpression30;c10practicalORaesthetic. ii(a)TrajanColumn10;bDacian10;c10,10,10 MAX20 if continuous nottreated,structureandreliefbothvalid. iii(a)Achilles5,DiomedesOROdysseus5 alternatives;b10,10;c10,10. iv(a)7,7,6;b10,10 explicitcreditforoverlapwith(a);c10onepoint awning,corbelsalsoacceptable. Fullsourceguidancevisible; noextra mandatory examples."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 13,
+      "image": "markingschemes-LC008GLP000EV/page-13.png",
+      "sha256": "91ce169914b966fd71aedabf6353d48c7a245c64a9b18ac248732d75d64ba5f6",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:59:23.294318+00:00",
+      "note": "Physical13/14 contain only printed page11/12 respectively,otherwiseblank. No additional scheme guidance."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 14,
+      "image": "markingschemes-LC008GLP000EV/page-14.png",
+      "sha256": "c8dc31b89913a845d1e39bf8bb1e91a0953fa9d6dc4dd2b721275e622f3dee7e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:59:23.294453+00:00",
+      "note": "Physical13/14 contain only printed page11/12 respectively,otherwiseblank. No additional scheme guidance."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 15,
+      "image": "markingschemes-LC008GLP000EV/page-15.png",
+      "sha256": "6932690e253a1aea3103b8cf6b2f98972e7950c8e06ac0740fd9e6bac2400079",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:59:56.531899+00:00",
+      "note": "Physical15 blankwhite;physical16 bluebackcover. All16 Ordinary marking-scheme pages nowactuallyinspected. Sixoriginaldocuments complete72/72 physicalpages; no2012currentauthoredcards/filings used."
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 16,
+      "image": "markingschemes-LC008GLP000EV/page-16.png",
+      "sha256": "d78119be1c1d0eb1597036c420f0c86f5d853d25808ad41be11ebc48bb15dada",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T15:59:56.532061+00:00",
+      "note": "Physical15 blankwhite;physical16 bluebackcover. All16 Ordinary marking-scheme pages nowactuallyinspected. Sixoriginaldocuments complete72/72 physicalpages; no2012currentauthoredcards/filings used."
+    }
+  ]
+}

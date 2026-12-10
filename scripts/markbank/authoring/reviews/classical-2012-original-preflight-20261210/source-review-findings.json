@@ -1,0 +1,119 @@
+{
+  "at": "2026-12-10T16:01:16.459857+00:00",
+  "scope": "Original 2012 Classical Studies source review only; not authored-card acceptance.",
+  "allOriginalPagesActuallyViewed": 72,
+  "current2012AuthoredOrFilingsRead": false,
+  "boundariesFrozen": false,
+  "findings": [
+    {
+      "id": "2012-higher-t10ia-extra-printed-award",
+      "paper": {
+        "document": "exampapers-LC008ALP000EV.pdf",
+        "page": 6,
+        "marks": 15,
+        "targets": [
+          "aa",
+          "c",
+          "f",
+          "g",
+          "k"
+        ]
+      },
+      "scheme": {
+        "document": "markingschemes-LC008ALP000EV.pdf",
+        "page": 19,
+        "printedPage": 17,
+        "headingMarks": 15,
+        "printedAwards": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "answerLabels": [
+          "aa",
+          "c",
+          "f",
+          "g",
+          "k"
+        ]
+      },
+      "image": {
+        "document": "exampapers-LC008ALP004EV.pdf",
+        "page": 3,
+        "label": "E"
+      },
+      "state": "Source discrepancy; scoring contract not yet approved.",
+      "constraint": "Do not create a sixth answer, total 18 marks, or silently change the original scheme. The two a labels are endpoints of one road."
+    },
+    {
+      "id": "2012-ordinary-t4ii-combined-award",
+      "paper": {
+        "document": "exampapers-LC008GLP000EV.pdf",
+        "page": 3,
+        "partMarks": {
+          "a": 40,
+          "b": 10
+        }
+      },
+      "scheme": {
+        "document": "markingschemes-LC008GLP000EV.pdf",
+        "page": 7,
+        "printedPage": 5,
+        "a": "50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+        "b": "10 marks. One point"
+      },
+      "state": "Combined-award contract needs resolution before authoring.",
+      "constraint": "Preserve the explicit joint award and both printed asks. Do not invent a separately published scheme award for part (a)."
+    },
+    {
+      "id": "2012-higher-scheme-question-labels",
+      "state": "Explicit source label anomalies recorded; paper identity remains authoritative.",
+      "items": [
+        {
+          "page": 7,
+          "printedPage": 5,
+          "printed": "(iii)",
+          "paperTask": "Topic 2 (iv)",
+          "subject": "Alexander military qualities"
+        },
+        {
+          "page": 8,
+          "printedPage": 6,
+          "printed": "(i)",
+          "paperTask": "Topic 3 (iv)",
+          "subject": "Cicero self-promotion; guidance continues page 9"
+        },
+        {
+          "page": 21,
+          "printedPage": 19,
+          "printed": "(iii)",
+          "paperTask": "Topic 10 (iv)",
+          "subject": "Garden of Livia wall painting"
+        }
+      ]
+    },
+    {
+      "id": "2012-ordinary-scheme-question-label",
+      "state": "Source label anomaly recorded.",
+      "page": 10,
+      "printedPage": 8,
+      "printed": "Topic 7 (iii) (a)",
+      "paperTask": "Topic 7 (iii), unsplit"
+    },
+    {
+      "id": "2012-published-scoring-constraints",
+      "state": "Must survive future card contracts.",
+      "items": [
+        "Higher T8ii(a): designer OR Early Classical earns 10; Classical alone earns 7. Alternatives are not additive.",
+        "Ordinary T7iii and T7iv: impression 50, maximum 35 if either part is omitted.",
+        "Ordinary T10ii(c): 10,10,10; maximum 20 if continuous style is not treated.",
+        "Ordinary T8ii(b): Early Archaic 10 or Archaic 7.",
+        "Ordinary T1iv and T3iii: printed any-two choices; retain full pool and selection rule unless a later explicit Alex ruling supersedes the current plan.",
+        "Impression awards and unpriced illustrative examples must not be converted into invented fixed-price checklists."
+      ]
+    }
+  ]
+}

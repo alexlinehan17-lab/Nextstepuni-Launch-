@@ -4,6 +4,10 @@ permissions:
 on:
   push:
     branches: [codex/classical-2012-source-review-20261210]
+    paths:
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/*.pdf
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/source-manifest.json
+      - scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/render-originals.py
 jobs:
   render-originals:
     runs-on: ubuntu-latest

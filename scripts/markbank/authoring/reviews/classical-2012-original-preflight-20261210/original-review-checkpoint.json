@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-10T16:01:16.459857+00:00",
+  "sourceBranch": "codex/classical-2012-source-review-20261210",
+  "renderHead": "12f683028e33fe0f842efd829f4639be26da809b",
+  "renderRun": 48582479466,
+  "artifact": 16423351326,
+  "archiveSha256": "0969c7612f3459e144f908263b73b4b88a69dbae40da85792ad7fb4ca56ae9f9",
+  "archiveBytes": 25810811,
+  "actualPageCounts": {
+    "exampapers-LC008ALP000EV.pdf": 8,
+    "markingschemes-LC008ALP000EV.pdf": 24,
+    "exampapers-LC008ALP004EV.pdf": 8,
+    "exampapers-LC008GLP000EV.pdf": 8,
+    "exampapers-LC008GLP004EV.pdf": 8,
+    "markingschemes-LC008GLP000EV.pdf": 16
+  },
+  "actualPages": 72,
+  "actualReviewSha256": "4e4aa2b7daf50cd21ddc67d67ed0eaebdd08af7628b48010bc6d8dc8f3acad31",
+  "findingsSha256": "fc1e20936352b72529cebf04012843d82128ef0f9fc01651caac9949ba5e8597",
+  "boundariesFrozen": false,
+  "current2012AuthoredOrFilingsRead": false,
+  "sourceOnlyNeverMerge": true,
+  "freeBytes": 6024220672,
+  "storage": "Verified ZIP retained; at most two page images staged for reading and then removed. No fetch, checkout or download during this review."
+}
