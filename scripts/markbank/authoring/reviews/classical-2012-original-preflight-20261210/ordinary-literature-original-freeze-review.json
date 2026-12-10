@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-10T18:15:23.526211+00:00",
+  "status": "ORIGINAL_PARAGRAPH_GEOMETRY_AND_ACTUAL_PAGE_REVIEW_PASS_CROPS_PENDING",
+  "sourceContractSha256": "3a5b38374315aae5095212111db6673a74f48e0351cdb9a186d95f5a947abcc9",
+  "geometrySha256": "6c9dbe290aed05f8fdf7ed2fdbcb6f62d1b6a56763afd91ea05c7c1eddb196c0",
+  "guidanceBlocksChecked": 25,
+  "ownSeparators": 2,
+  "generalSeparators": 7,
+  "allSourceParagraphSignalsSerialized": true,
+  "pageBoundaryBreaksInvented": false,
+  "originalsActuallyReViewed": [
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 4,
+      "image": "exampapers-LC008GLP000EV/page-4.png",
+      "sha256": "5fc128236bb5c5ffe0c8b0a46271e9dac60f9bdd5041cef7ed48e86f37ed4175",
+      "actuallyViewed": true
+    },
+    {
+      "document": "exampapers-LC008GLP000EV.pdf",
+      "pdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "page": 5,
+      "image": "exampapers-LC008GLP000EV/page-5.png",
+      "sha256": "db5daca2214704cd8b37113a0b61a75b2df2cd5d4440312afdde5844f96c866b",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 8,
+      "image": "markingschemes-LC008GLP000EV/page-08.png",
+      "sha256": "6a6cccb8b883ec83fad47b71faac65a015da17e6c44e4869125fe44007c3e337",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 9,
+      "image": "markingschemes-LC008GLP000EV/page-09.png",
+      "sha256": "8619e1ddd35f69cf05b2df4fe45cd39d8567ce4b6dfecfb0910e8123944046c2",
+      "actuallyViewed": true
+    },
+    {
+      "document": "markingschemes-LC008GLP000EV.pdf",
+      "pdfSha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d",
+      "page": 10,
+      "image": "markingschemes-LC008GLP000EV/page-10.png",
+      "sha256": "17aaa4199dbc7c845f7a1e6128a828d3ab5768c1827abf439a8dd04c9ba4f0a7",
+      "actuallyViewed": true
+    }
+  ],
+  "observations": [
+    "Paper physical4–5 and scheme physical8–10 actually re-viewed before contracts were frozen.",
+    "T7iii/iv each preserve separate whole50 impression headings, conditional35 cap and the following paragraph.",
+    "T7ib local guidance is only15marks Impression; no substantive model answer is invented.",
+    "T5iv at leastthreecharacters is a requirement inside one whole50 analytical response.",
+    "All published whole-response marks stay whole; only four tasks have printed numeric splits.",
+    "Complete Ordinary general guidance, including cumulative-credit rules, remains applicable."
+  ],
+  "limits": "Not independent source, cropped-image, control, app or release acceptance."
+}

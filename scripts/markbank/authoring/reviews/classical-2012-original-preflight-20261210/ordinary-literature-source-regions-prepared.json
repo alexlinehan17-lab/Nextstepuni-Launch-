@@ -1,0 +1,1581 @@
+{
+  "at": "2026-12-10T18:14:48.070060+00:00",
+  "status": "TEXT_AND_GEOMETRY_PREPARATION_ONLY_CROPS_NOT_YET_VIEWED",
+  "sourceContractSha256": "3a5b38374315aae5095212111db6673a74f48e0351cdb9a186d95f5a947abcc9",
+  "generalSupplementSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "scriptSha256": "916d7699297761391619a968df346a269dfa37f8b683d4c1cc14e79e9d114e08",
+  "coordinates": "Normalized x0,y0,x1,y1 endpoints, physical PDF pages one-based.",
+  "tasks": [
+    {
+      "sourceKey": "t5ia",
+      "paper": [
+        {
+          "label": "t5ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032123415877058,
+            "y0": 0.10627437600613773,
+            "x1": 0.9579987210938709,
+            "y1": 0.13770963800208302
+          },
+          "expectedText": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,\nhe refuses to say what he knows.",
+          "originalRows": [
+            "(i) In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,",
+            "he refuses to say what he knows."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t5ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.15156351302411947,
+            "x1": 0.9579987210938709,
+            "y1": 0.16778067908207764
+          },
+          "expectedText": "(a)   What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?   (25)",
+          "originalRows": [
+            "(a) What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?     (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.122126106479228,
+            "x1": 0.9580026744585923,
+            "y1": 0.18796771035919316
+          },
+          "expectedText": "(a) 25 marks. Impression\nCandidates should cover both aspects of the question. The best answers will document the\nstages of Oedipus’ reaction from surprise and puzzlement to anger and threats. Oedipus\nvery quickly moves to accusing Tiresias of conspiring with Creon to take over power in  Thebes.",
+          "originalRows": [
+            "(i) (a) 25 marks.  Impression",
+            "Candidates should cover both aspects of the question.  The best answers will document the",
+            "stages of Oedipus’ reaction from surprise and puzzlement to anger and threats.  Oedipus",
+            "very quickly moves to accusing Tiresias of conspiring with Creon to take over power in  Thebes."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5ib",
+      "paper": [
+        {
+          "label": "t5ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032123415877058,
+            "y0": 0.10627437600613773,
+            "x1": 0.9579987210938709,
+            "y1": 0.13770963800208302
+          },
+          "expectedText": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,\nhe refuses to say what he knows.",
+          "originalRows": [
+            "(i) In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,",
+            "he refuses to say what he knows."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t5ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.18156288128850578,
+            "x1": 0.9579987210938709,
+            "y1": 0.1977800382854253
+          },
+          "expectedText": "(b)   What does Tiresias eventually tell Oedipus when he is forced to speak?                             (25)",
+          "originalRows": [
+            "(b) What does Tiresias eventually tell Oedipus when he is forced to speak? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.1992340283405418,
+            "x1": 0.9580026744585923,
+            "y1": 0.28053744198546476
+          },
+          "expectedText": "(b) 25 marks (13, 12.)\nExaminers will look for at least two items disclosed or even hinted at by Tiresias. He firstly calls\nOedipus the curse, the corruption of the land”. In other words, the killer of Laius. He goes on to\ndrop hints about the strange relationships between Oedipus and Jocasta and their children. Finally,\nhe foretells Oedipus’ blindness.",
+          "originalRows": [
+            "(b) 25 marks  (13, 12.)",
+            "Examiners will look for at least two items disclosed or even hinted at by Tiresias.  He firstly calls",
+            "Oedipus the curse, the corruption of the land”.  In other words, the killer of Laius.  He goes on to",
+            "drop hints about the strange relationships between Oedipus and Jocasta and their children. Finally,",
+            "he foretells Oedipus’ blindness."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5iia",
+      "paper": [
+        {
+          "label": "t5iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.040319381990557096,
+            "y0": 0.22666945650005568,
+            "x1": 0.9579987210938709,
+            "y1": 0.2428866134969752
+          },
+          "expectedText": "(a)    In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus.         (30)",
+          "originalRows": [
+            "(ii) (a) In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.29181717205593405,
+            "x1": 0.9580026744585923,
+            "y1": 0.3730535252552538
+          },
+          "expectedText": "(a) 30 marks. Impression.\nExaminers will look for a reasonably comprehensive account of the meeting. The essential\ninformation includes Aegeus’ childless state and his efforts to change that; Medea’s disclosure of\nJason’s and Creon’s treatment of her; her offer to cure his infertility; his agreement to give her\nsanctuary in Athens and his taking a solemn oath to do so.",
+          "originalRows": [
+            "(ii) (a) 30 marks. Impression.",
+            "Examiners will look for a reasonably comprehensive account of the meeting.  The essential",
+            "information includes Aegeus’ childless state and his efforts to change that; Medea’s disclosure of",
+            "Jason’s and Creon’s treatment of her; her offer to cure his infertility; his agreement to give her",
+            "sanctuary in Athens and his taking a solemn oath to do so."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5iib",
+      "paper": [
+        {
+          "label": "t5iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.15780985377074275,
+            "y0": 0.22643192680884427,
+            "x1": 0.33134648963236984,
+            "y1": 0.24134267050410108
+          },
+          "expectedText": "Euripides’ play Medea,",
+          "requiredNeutralContext": "Euripides’ play Medea",
+          "originalRows": [
+            "Euripides’ play Medea,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t5iib-necessary-context-2",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.47610292323158826,
+            "y0": 0.22643192680884427,
+            "x1": 0.8221833199960131,
+            "y1": 0.24134267050410108
+          },
+          "expectedText": "the meeting between Medea and King Aegeus.",
+          "requiredNeutralContext": "the meeting between Medea and King Aegeus",
+          "originalRows": [
+            "the meeting between Medea and King Aegeus."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t5iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.25666881570340333,
+            "x1": 0.9579987210938709,
+            "y1": 0.2728859727003229
+          },
+          "expectedText": "(b)   What is the importance of this scene in Medea’s plans for revenge?                                 (20)",
+          "originalRows": [
+            "(b) What is the importance of this scene in Medea’s plans for revenge? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.3843198251121577,
+            "x1": 0.9580026744585923,
+            "y1": 0.4501614380543452
+          },
+          "expectedText": "(b) 20 marks. Impression\nJust one important point. Medea can now go ahead with her plans to kill Creon, Glauce and\nher own children, secure in the knowledge that she can escape to Athens and triumph over\nJason.",
+          "originalRows": [
+            "(b) 20 marks.  Impression",
+            "Just one important point.  Medea can now go ahead with her plans to kill Creon, Glauce and",
+            "her own children, secure in the knowledge that she can escape to Athens and triumph over",
+            "Jason."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5iiia",
+      "paper": [
+        {
+          "label": "t5iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.040319381990557096,
+            "y0": 0.30177539091495326,
+            "x1": 0.9579987210938709,
+            "y1": 0.3330280729823894
+          },
+          "expectedText": "(a)    In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not\ncommitting suicide?                                                                              (30)",
+          "originalRows": [
+            "(iii) (a) In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not",
+            "committing suicide? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.4614277379112491,
+            "x1": 0.9580026744585923,
+            "y1": 0.5426641092350136
+          },
+          "expectedText": "(a) 30 marks (15, 15  )\nThe Chorus suggests “Better to die than be alive and blind”. Oedipus rejects this with the\nfollowing reasons: how could he look his parents in the eyes after death? Worse still he cannot\nlook at his children born as they were born; he could not bear to look at his city Thebes “I her best\nson” nor at his fellow citizens.",
+          "originalRows": [
+            "(iii) (a) 30 marks  (15, 15  )",
+            "The Chorus suggests “Better to die than be alive and blind”.  Oedipus rejects this with the",
+            "following reasons: how could he look his parents in the eyes after death? Worse still he cannot",
+            "look at his children born as they were born; he could not bear to look at his city Thebes “I her best",
+            "son” nor at his fellow citizens."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5iiib",
+      "paper": [
+        {
+          "label": "t5iiib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.1578578178776967,
+            "y0": 0.3015378612237418,
+            "x1": 0.41561775923997374,
+            "y1": 0.3164486049189987
+          },
+          "expectedText": "Sophocles’ play Oedipus the King,",
+          "requiredNeutralContext": "Sophocles’ play Oedipus the King",
+          "originalRows": [
+            "Sophocles’ play Oedipus the King,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t5iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.3468102751888176,
+            "x1": 0.9579987210938709,
+            "y1": 0.3630274321857371
+          },
+          "expectedText": "(b)   What future does Oedipus predict for his two daughters after his departure?                         (20)",
+          "originalRows": [
+            "(b) What future does Oedipus predict for his two daughters after his departure? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.5539304090919175,
+            "x1": 0.9580026744585923,
+            "y1": 0.6197719857852154
+          },
+          "expectedText": "(b) 20 marks. (10, 10)\nHe predicts that they will be helpless. They will have bitter days, excluded from public\ngatherings, coming home in tears. No man will want to marry them; they must bear the\ndisgrace. They will “wither away to nothing, single without a child”. Creon is their only hope.",
+          "originalRows": [
+            "(b) 20 marks. (10, 10)",
+            "He predicts that they will be helpless.  They will have bitter days, excluded from public",
+            "gatherings, coming home in tears.  No man will want to marry them; they must bear the",
+            "disgrace.  They will “wither away to nothing, single without a child”. Creon is their only  hope."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5iv",
+      "paper": [
+        {
+          "label": "t5iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04031937558167054,
+            "y0": 0.39191688664452196,
+            "x1": 0.9579987210938709,
+            "y1": 0.4081340436414415
+          },
+          "expectedText": "Show the ways in which children are important to the characters in Euripides’ play Medea.                 (50)",
+          "originalRows": [
+            "(iv) Show the ways in which children are important to the characters in Euripides’ play Medea. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t5iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 8,
+            "x0": 0.050396790649689195,
+            "y0": 0.6618278749030524,
+            "x1": 0.9580026744585923,
+            "y1": 0.758525992556218
+          },
+          "expectedText": "50 marks. Impression.\nExaminers will look for knowledge in the case of at least three characters. Children are important\nto Medea’s manipulation of Creon and Aegeus. Her children are important to her as a mother. She\ndoes not kill them on a whim. His child is important to Creon. He says so. Aegeus is desperate to\nfather a child. Jason has regard for his sons. He agrees to bring them up in the palace. He plans to\nhave other sons.",
+          "originalRows": [
+            "(iv) 50 marks.  Impression.",
+            "Examiners will look for knowledge in the case  of at least three characters.  Children are important",
+            "to Medea’s  manipulation of Creon and Aegeus. Her children are important to her as a mother. She",
+            "does not kill them on a whim. His child is important to Creon. He says so. Aegeus is desperate to",
+            "father a child. Jason has regard for his sons. He agrees to bring them up in the palace. He plans to",
+            "have other sons."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6ia",
+      "paper": [
+        {
+          "label": "t6ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.044958794192092685,
+            "y0": 0.49702236148353995,
+            "x1": 0.9579987210938709,
+            "y1": 0.5132395184804595
+          },
+          "expectedText": "(a)    In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?   (15)",
+          "originalRows": [
+            "(i)      (a)      In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?     (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.1067355529688348,
+            "x1": 0.9580026744585923,
+            "y1": 0.15718239846722296
+          },
+          "expectedText": "(a) 15 marks. Impression\nThe two points are: do not trust the horse because it is a trick of the Greeks and destroy the\nhorse by any means.",
+          "originalRows": [
+            "(i) (a) 15 marks.  Impression",
+            "The two points are: do not trust the horse because it is a trick of the Greeks and destroy the",
+            "horse by any means."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6ib",
+      "paper": [
+        {
+          "label": "t6ib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.16052892643254507,
+            "y0": 0.4967848317923286,
+            "x1": 0.2792319877474394,
+            "y1": 0.5116955754875854
+          },
+          "expectedText": "Virgil’s Aeneid,",
+          "requiredNeutralContext": "Virgil’s Aeneid",
+          "originalRows": [
+            "Virgil’s Aeneid,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.5270934841128823,
+            "x1": 0.9579987210938709,
+            "y1": 0.5433106411098018
+          },
+          "expectedText": "(b)   Describe how Laocoon met his death.                                                             (25)",
+          "originalRows": [
+            "(b) Describe how Laocoon met his death. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.16838165600296834,
+            "x1": 0.9580026744585923,
+            "y1": 0.21882849243913413
+          },
+          "expectedText": "(b) 25 marks. Impression.\nExaminers will look for a reasonably detailed account of the arrival of the two serpents and their\nattack on Laocoon and his son.",
+          "originalRows": [
+            "(b) 25 marks.  Impression.",
+            "Examiners will look for a reasonably detailed account of the arrival of the two serpents and their",
+            "attack on Laocoon and his son."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6ic",
+      "paper": [
+        {
+          "label": "t6ic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.16052892643254507,
+            "y0": 0.4967848317923286,
+            "x1": 0.2792319877474394,
+            "y1": 0.5116955754875854
+          },
+          "expectedText": "Virgil’s Aeneid,",
+          "requiredNeutralContext": "Virgil’s Aeneid",
+          "originalRows": [
+            "Virgil’s Aeneid,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6ic-necessary-context-2",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.7176898496772588,
+            "y0": 0.4967848317923286,
+            "x1": 0.8649599203616376,
+            "y1": 0.5116955754875854
+          },
+          "expectedText": "the Wooden Horse?",
+          "requiredNeutralContext": "the Wooden Horse",
+          "originalRows": [
+            "the Wooden Horse?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.5571646067422246,
+            "x1": 0.9579987210938709,
+            "y1": 0.5733817637391442
+          },
+          "expectedText": "(c)   What effect did Laocoon’s death have on the Trojans?                                              (10)",
+          "originalRows": [
+            "(c) What effect did Laocoon’s death have on the Trojans? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.23009481042048277,
+            "x1": 0.9580026744585923,
+            "y1": 0.26507982802946833
+          },
+          "expectedText": "(c) 10 marks.\nOne point – his death convinced them that they should bring the horse into Troy.",
+          "originalRows": [
+            "(c) 10 marks.",
+            "One point – his death convinced them that they should bring the horse into Troy."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iia",
+      "paper": [
+        {
+          "label": "t6iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.040321227749884024,
+            "y0": 0.6020170016979661,
+            "x1": 0.9579987210938709,
+            "y1": 0.6334522818159887
+          },
+          "expectedText": "(a)    In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors\nas her husband?                                                                                  (15)",
+          "originalRows": [
+            "(ii) (a) In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors",
+            "as her husband? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.276346146010817,
+            "x1": 0.9580026744585923,
+            "y1": 0.31139822406540574
+          },
+          "expectedText": "(a) 15 marks.\nA straightforward account of the funeral shroud trick will suffice.",
+          "originalRows": [
+            "(ii) (a) 15 marks.",
+            "A straightforward account of the funeral shroud trick will suffice."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iib",
+      "paper": [
+        {
+          "label": "t6iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.6473062474484115,
+            "x1": 0.9579987210938709,
+            "y1": 0.6635234769336401
+          },
+          "expectedText": "(b)   Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.   (25)",
+          "originalRows": [
+            "(b) Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.     (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.32259746347670637,
+            "x1": 0.9580026744585923,
+            "y1": 0.38850613686449714
+          },
+          "expectedText": "(b) 25 marks. Impression\nThe best answers will include Penelope’s initial reluctance to accept Odysseus; his calm re-action;\nhis change of appearance after a bath; Telemachus’ intervention and Penelope’s testing question\nabout their bed.",
+          "originalRows": [
+            "(b) 25 marks. Impression",
+            "The best answers will include Penelope’s initial reluctance to accept Odysseus; his calm re-action;",
+            "his change of appearance after a bath; Telemachus’ intervention and Penelope’s testing question",
+            "about their bed."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iic",
+      "paper": [
+        {
+          "label": "t6iic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.15778958887146582,
+            "y0": 0.6019620338131866,
+            "x1": 0.293749756462311,
+            "y1": 0.6168728137525981
+          },
+          "expectedText": "Homer’s Odyssey,",
+          "requiredNeutralContext": "Homer’s Odyssey",
+          "originalRows": [
+            "Homer’s Odyssey,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.6773056066517592,
+            "x1": 0.9579987210938709,
+            "y1": 0.6935228361369878
+          },
+          "expectedText": "(c)   What is your opinion of Penelope? Explain your answer.                                          (10)",
+          "originalRows": [
+            "(c) What is your opinion of Penelope?  Explain your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.3997053762757978,
+            "x1": 0.9580026744585923,
+            "y1": 0.4347574724548314
+          },
+          "expectedText": "(c) 10 marks\nAny one valid point supported by reference. Loyal, enduring, clever etc.",
+          "originalRows": [
+            "(c) 10 marks",
+            "Any one valid point supported by reference. Loyal, enduring, clever etc."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iiia",
+      "paper": [
+        {
+          "label": "t6iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032307350921095,
+            "y0": 0.7224122543516182,
+            "x1": 0.9579987210938709,
+            "y1": 0.7386294838368468
+          },
+          "expectedText": "(a)    Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.                        (40)",
+          "originalRows": [
+            "(iii) (a) Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey. (40)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.445956711866132,
+            "x1": 0.9580026744585923,
+            "y1": 0.5426549020170767
+          },
+          "expectedText": "(a) 40 marks. Impression.\nExaminers will look for a reasonably full and accurate account of this famous episode: His\ndecision to investigate the land of the Cyclopes; investigation of the cave; his men’s anxiety to\nleave; the return to the cave of Polyphemus; Odysseus’ emergence to confront the monster;\nClaiming his name as ‘Nobody’; plying his host with wine; blinding the giant; his super plan of\nescape.",
+          "originalRows": [
+            "(iii) (a) 40 marks.  Impression.",
+            "Examiners will look for a reasonably full and accurate account of this famous episode: His",
+            "decision to investigate the land of the Cyclopes; investigation of the cave; his men’s anxiety to",
+            "leave; the return to the cave of Polyphemus; Odysseus’ emergence to confront the monster;",
+            "Claiming his name as ‘Nobody’; plying his host with wine; blinding the giant; his super plan of",
+            "escape."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iiib",
+      "paper": [
+        {
+          "label": "t6iiib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.260941297265282,
+            "y0": 0.7221747246604067,
+            "x1": 0.7049010549950144,
+            "y1": 0.7370855408439727
+          },
+          "expectedText": "Odysseus’ encounter with the Cyclops in Homer’s Odyssey.",
+          "requiredNeutralContext": "Odysseus’ encounter with the Cyclops in Homer’s Odyssey",
+          "originalRows": [
+            "Odysseus’ encounter with the Cyclops in Homer’s Odyssey."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.7524116860432749,
+            "x1": 0.9579987210938709,
+            "y1": 0.7836644405990202
+          },
+          "expectedText": "(b)  Do you think that Odysseus was in any way to blame for what happened in this encounter?\nGive a reason for your answer.                                                                    (10)",
+          "originalRows": [
+            "(b) Do you think that Odysseus was in any way to blame for what happened in this encounter?",
+            "Give a reason for your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.5539212018739806,
+            "x1": 0.9580026744585923,
+            "y1": 0.6043680564345911
+          },
+          "expectedText": "(b) 10 marks.\nOne reason is required. Odysseus did insist on waiting for the owner of the cave to return and he\nprovoked the Cyclops at the end.",
+          "originalRows": [
+            "(b) 10 marks.",
+            "One reason is required.  Odysseus did insist on waiting for the owner of the cave to return and he",
+            "provoked the Cyclops at the end."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6iva",
+      "paper": [
+        {
+          "label": "t6iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032312478030337,
+            "y0": 0.8125539313019596,
+            "x1": 0.9579987210938709,
+            "y1": 0.8287711607871883
+          },
+          "expectedText": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+          "originalRows": [
+            "(iv) In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t6iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.8425533629936164,
+            "x1": 0.9579987210938709,
+            "y1": 0.858770592478845
+          },
+          "expectedText": "(a)   Describe the scene that greets Aeneas when he reaches the bank of the River Styx.                   (15)",
+          "originalRows": [
+            "(a) Describe the scene that greets Aeneas when he reaches the bank of the River Styx. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.6309620904763582,
+            "x1": 0.9580026744585923,
+            "y1": 0.6814088725391898
+          },
+          "expectedText": "(a) 15 marks. Impression.\nThe huge throngs milling around and the different treatment meted out to the buried and the\nunburied are the key points. Boys, unwed girls, high-hearted heroes, etc.",
+          "originalRows": [
+            "(iv) (a) 15 marks.  Impression.",
+            "The huge throngs milling around and the different treatment meted out to the buried and the",
+            "unburied are the key points. Boys, unwed girls, high-hearted heroes, etc."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6ivb",
+      "paper": [
+        {
+          "label": "t6ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032312478030337,
+            "y0": 0.8125539313019596,
+            "x1": 0.9579987210938709,
+            "y1": 0.8287711607871883
+          },
+          "expectedText": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+          "originalRows": [
+            "(iv) In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t6ivb-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.5479687931318065,
+            "y0": 0.8423158333024049,
+            "x1": 0.7476262817260393,
+            "y1": 0.8572266494859709
+          },
+          "expectedText": "the bank of the River Styx.",
+          "requiredNeutralContext": "the bank of the River Styx",
+          "originalRows": [
+            "the bank of the River Styx."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t6ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.8726244131346497,
+            "x1": 0.9579987210938709,
+            "y1": 0.8888416426198783
+          },
+          "expectedText": "(b)  How does the Sybil explain this scene to Aeneas?                                                  (10)",
+          "originalRows": [
+            "(b) How does the Sybil explain this scene to Aeneas? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.6926886569829933,
+            "x1": 0.9580026744585923,
+            "y1": 0.7585301974274018
+          },
+          "expectedText": "(b) 10 marks.\nThe Sybil explains that only those dead who have been properly buried are accepted by the\nferryman Charon to be carried over the river Styx. Those unburied are rejected and must wander\non the wrong side of the river for a hundred years.",
+          "originalRows": [
+            "(b) 10 marks.",
+            "The Sybil explains that only those dead who have been properly buried are accepted by the",
+            "ferryman Charon to be carried over the river Styx.  Those unburied are rejected and must wander",
+            "on the wrong side of the river for a hundred years."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t6ivc",
+      "paper": [
+        {
+          "label": "t6ivc-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.04032312478030337,
+            "y0": 0.8125539313019596,
+            "x1": 0.9579987210938709,
+            "y1": 0.8287711607871883
+          },
+          "expectedText": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+          "originalRows": [
+            "(iv) In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t6ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 4,
+            "x0": 0.05040153468735503,
+            "y0": 0.9026238448263064,
+            "x1": 0.9579987210938709,
+            "y1": 0.918841074311535
+          },
+          "expectedText": "(c)   What information about his future and that of his descendants does Anchises give to his son, Aeneas? (25)",
+          "originalRows": [
+            "(c) What information about his future and that of his descendants does Anchises give to his son, Aeneas? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t6ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 9,
+            "x0": 0.050396790649689195,
+            "y0": 0.7697294368387024,
+            "x1": 0.9580026744585923,
+            "y1": 0.8356380377287141
+          },
+          "expectedText": "(c) 25 marks. (13, 12) - his own future and that of his descendants.\nExaminers will look for a mention of some of the great Romans who will be Aeneas’ descendant\nespecially Augustus whose great achievements are covered. There is also Anchises’ statement\nabout, Rome’s missions in the world (Aeneid 6. 847 – 853).",
+          "originalRows": [
+            "(c) 25 marks.  (13, 12) -  his own future and that of his descendants.",
+            "Examiners will look for a mention of some of the great Romans who will be Aeneas’ descendant",
+            "especially Augustus whose great achievements are covered.  There is also Anchises’ statement",
+            "about,  Rome’s missions in the world (Aeneid 6. 847 – 853)."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7ia",
+      "paper": [
+        {
+          "label": "t7ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040321227749884024,
+            "y0": 0.06152299350910685,
+            "x1": 0.9579987210938709,
+            "y1": 0.092032434821412
+          },
+          "expectedText": "(a)   From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained\nwives.                                                                                               (35)",
+          "originalRows": [
+            "(i) (a) From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained",
+            "wives.                                                                                                                                                              (35)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.1041724664889891,
+            "x1": 0.9580026744585923,
+            "y1": 0.20087064757771145
+          },
+          "expectedText": "(a) 35 marks. Impression\nThe surrounding tribes were invited to the celebration of games called the Consualia. The Sabines\ncame with their wives and children. When their attention was taken by the entertainment, young\nRoman men alerted by a signal carried off the daughters of the Sabines. The games ended in\nuproar. Romulus addressed the seized women reassuring them. The affection of their new\nhusbands also eased the captives’ concerns. A clear account is required.",
+          "originalRows": [
+            "(i) (a) 35 marks. Impression",
+            "The surrounding tribes were invited to the celebration of games called the Consualia. The Sabines",
+            "came with their wives and children. When their attention was taken by the entertainment, young",
+            "Roman men alerted by a signal carried off the daughters of the Sabines. The games ended in",
+            "uproar. Romulus addressed the seized women reassuring them. The affection of their new",
+            "husbands also eased the captives’ concerns. A clear account is required."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7ib",
+      "paper": [
+        {
+          "label": "t7ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.10410505462429019,
+            "x1": 0.9600022928432528,
+            "y1": 0.13450232027828551
+          },
+          "expectedText": "(b)   From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and\nwomen in general?                                                                                    (15)",
+          "originalRows": [
+            "(b) From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and",
+            "women in general? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.20943562581460318,
+            "x1": 0.9580026744585923,
+            "y1": 0.229092945487615
+          },
+          "expectedText": "(b) 15 marks. Impression.",
+          "originalRows": [
+            "(b) 15 marks. Impression."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7iia",
+      "paper": [
+        {
+          "label": "t7iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040323067100324406,
+            "y0": 0.16068465352907882,
+            "x1": 0.9579987210938709,
+            "y1": 0.17690181052599838
+          },
+          "expectedText": "(a)    In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice.                           (30)",
+          "originalRows": [
+            "(ii) (a) In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.2506999841809846,
+            "x1": 0.9580026744585923,
+            "y1": 0.33193633738030437
+          },
+          "expectedText": "(a) 30 marks.\nEurydice was bitten by a water-snake on a river-bank. Having entered the underworld he secured\nthe release of the spirit of his beloved on one condition laid down by Persephone. Eurydice will\nfollow him to the upper air but Orpheus must not look back at her. In a moment of madness he\nlooked back and Eurydice was lost to him forever.",
+          "originalRows": [
+            "(ii) (a) 30 marks.",
+            "Eurydice was bitten by a water-snake on a river-bank.  Having entered the underworld he secured",
+            "the release of the spirit of his beloved on one condition laid down by Persephone. Eurydice will",
+            "follow him to the upper air but Orpheus must not look back at her. In a moment of madness he",
+            "looked back and Eurydice was lost to him forever."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7iib",
+      "paper": [
+        {
+          "label": "t7iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.15779510051390042,
+            "y0": 0.16044712383786744,
+            "x1": 0.39233583816546286,
+            "y1": 0.17535786753312424
+          },
+          "expectedText": "Virgil’s Orpheus and Eurydice,",
+          "requiredNeutralContext": "Virgil’s Orpheus and Eurydice",
+          "originalRows": [
+            "Virgil’s Orpheus and Eurydice,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t7iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.18897444845095382,
+            "x1": 0.9600649461181836,
+            "y1": 0.20519160544787338
+          },
+          "expectedText": "(b)   According to Virgil, how does Orpheus die?                                                            (10)",
+          "originalRows": [
+            "(b) According to Virgil, how does Orpheus die? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.343135576791605,
+            "x1": 0.9580026744585923,
+            "y1": 0.39358243135221554
+          },
+          "expectedText": "(b) 10 marks.\nThracian Bacchantes, offended by his neglect of them tore him limb from limb and scattered him\nover land. His severed head rolling down mid-stream on the Hebrus – crying out Eurydice’s name.",
+          "originalRows": [
+            "(b) 10 marks.",
+            "Thracian Bacchantes, offended by his neglect of them tore him limb from limb and scattered him",
+            "over land. His severed head rolling down mid-stream on the Hebrus – crying out Eurydice’s name."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7iic",
+      "paper": [
+        {
+          "label": "t7iic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.15779510051390042,
+            "y0": 0.16044712383786744,
+            "x1": 0.39233583816546286,
+            "y1": 0.17535786753312424
+          },
+          "expectedText": "Virgil’s Orpheus and Eurydice,",
+          "requiredNeutralContext": "Virgil’s Orpheus and Eurydice",
+          "originalRows": [
+            "Virgil’s Orpheus and Eurydice,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t7iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.21726424337282882,
+            "x1": 0.9600503851279378,
+            "y1": 0.23348140036974838
+          },
+          "expectedText": "(c)   Did you find this poem moving? Explain your answer with reference to the poem.                       (10)",
+          "originalRows": [
+            "(c) Did you find this poem moving?  Explain your answer with reference to the poem. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.40221615560807294,
+            "x1": 0.9580026744585923,
+            "y1": 0.42187349340552954
+          },
+          "expectedText": "(c) 10 marks. One point of explanation supported by reference.",
+          "originalRows": [
+            "(c)  10 marks. One point of explanation supported by reference."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7iii",
+      "paper": [
+        {
+          "label": "t7iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.04032302223811854,
+            "y0": 0.25973412882970237,
+            "x1": 0.9579987210938709,
+            "y1": 0.29006099021349835
+          },
+          "expectedText": "From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude\nto women in general and to Cynthia in particular?                                                            (50)",
+          "originalRows": [
+            "(iii) From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude",
+            "to women in general and to Cynthia in particular? (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.4614400625336843,
+            "x1": 0.9580026744585923,
+            "y1": 0.5272816754758718
+          },
+          "expectedText": "(a) 50 marks. Impression. Max 35 for omission of either part.\nExaminers will look for a knowledge of a range of Propertius’ poems on the course. Key poems\nare Susceptibility, Love and Peace, The God of Love, Cynthia’s is Dead.",
+          "originalRows": [
+            "(iii) (a) 50 marks. Impression. Max 35 for omission of either part.",
+            "Examiners will look for a knowledge of a range of Propertius’ poems on the course.  Key poems",
+            "are Susceptibility, Love and Peace, The God of Love, Cynthia’s is Dead."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t7iv",
+      "paper": [
+        {
+          "label": "t7iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.040323019033675266,
+            "y0": 0.31631371867345237,
+            "x1": 0.9600283385581995,
+            "y1": 0.3325308756703719
+          },
+          "expectedText": "What attitudes to life and death do you find in the poems of Horace on your course?                            (50)",
+          "originalRows": [
+            "(iv) What attitudes to life and death do you find in the poems of Horace on your course? (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t7iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 10,
+            "x0": 0.050396790649689195,
+            "y0": 0.5385613511730069,
+            "x1": 0.9580026744585923,
+            "y1": 0.6044029641151943
+          },
+          "expectedText": "50 marks. Impression. Max 35 for omission of either part.\nExaminers will look for a knowledge of a range of Horace’s poem which show the poets’\nattitudes. Candidates do not have to name all the poems.",
+          "originalRows": [
+            "(iv) 50 marks. Impression. Max 35 for omission of either part.",
+            "Examiners will look for a knowledge of a range of Horace’s poem which show the poets’",
+            "attitudes. Candidates do not have to name all the poems."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    }
+  ],
+  "generalScheme": [
+    {
+      "label": "general-marking-guidance",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.09226956363441806,
+        "x1": 0.9580026744585923,
+        "y1": 0.6708020849781267
+      },
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of\nhistory, historiography, philosophy, literature of different genres (including epic and lyric poetry) and\ndrama, art and architecture. The questions on the examination paper reflect this variety of\napproaches and skills; the marking scheme is therefore adapted to this differentiation between the\nindividual topics and questions.\nIn discursive questions examiners look for points in candidates’ answers which are somewhat\ndeveloped. The level of development is less demanding at Ordinary Level than at Higher Level. In\ngeneral, at Ordinary Level, examiners look for knowledge of the course and an ability to display that\nknowledge.\nFor high or full marks examiners expect that candidates will\n  respond to the command words in the question e.g. comment on, describe, analyse, discuss,\nevaluate, give an opinion, etc.\n  address the question\n   establish a link between the question asked and the prescribed material\n  attempt to express either argument or information\n   fulfil all of the above at some length.\nAs stated above, the variety inherent in the syllabus requires variety in the type of question asked and\nin within the marking scheme. This is particularly apparent in the Art and Architecture questions\n(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these\ntopics correct technical terms are expected for full or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking scheme below.\nIn addition, as a general principal, the following may be observed:\nWhere a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\nExaminers will make use of the full range of marks available for each question or sub-question.",
+      "originalRows": [
+        "Introduction",
+        "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+        "history, historiography, philosophy, literature of different genres (including epic and lyric poetry) and",
+        "drama, art and architecture.  The questions on the examination paper reflect this variety of",
+        "approaches and skills; the marking scheme is therefore adapted to this differentiation between the",
+        "individual topics and questions.",
+        "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+        "developed.  The level of development is less demanding at Ordinary Level than at Higher Level. In",
+        "general, at Ordinary Level, examiners look for knowledge of the course and an ability to display that",
+        "knowledge.",
+        "For high or full marks examiners expect that candidates will",
+        " respond to the command words in the question e.g. comment on, describe, analyse, discuss,",
+        "evaluate, give an opinion, etc.",
+        " address the question",
+        " establish a link between the question asked and the prescribed material",
+        " attempt to express either argument or information",
+        " fulfil all of the above at some length.",
+        "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+        "in within the marking scheme.  This is particularly apparent in the Art and Architecture questions",
+        "(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks.  In these",
+        "topics correct technical terms are expected for full or high marks.",
+        "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+        "In addition, as a general principal, the following may be observed:",
+        "Where a specified number of points are required, and where candidates have not developed the",
+        "required number of points but have presented additional less well developed points, they will be",
+        "rewarded on a cumulative scale.",
+        "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+        "open mind in the understanding that a candidate may present material, argument or views which are",
+        "not set out in the marking scheme but which are equally valid.",
+        "Examiners will make use of the full range of marks available for each question or sub-question."
+      ],
+      "wholeOwnTextMatched": true,
+      "wholeOwnTextBoxContained": true,
+      "neighbouringLinesExcluded": true,
+      "actuallyViewedAsCrop": false
+    }
+  ],
+  "counts": {
+    "tasks": 25,
+    "paperRegions": 41,
+    "schemeRegions": 25,
+    "generalRegions": 1
+  },
+  "remaining": "Render and inspect every actual crop and bind source material to current approved reader. No product files changed."
+}

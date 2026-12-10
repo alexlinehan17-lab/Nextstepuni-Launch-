@@ -1,0 +1,2191 @@
+{
+  "at": "2026-12-10T18:14:19.793967+00:00",
+  "status": "ORIGINAL_FIRST_SOURCE_CONTRACTS_NO_CARD_IMPORT_OR_CONTROL_ACCEPTANCE",
+  "scope": "Ordinary2012Topics5–7:25 separately marked tasks;600optionalmarks.",
+  "originalVisualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "paperTextSha256": "965b522175860dfd9d40b0563218919127b15aa2d6a411728a6c5b407a57c049",
+  "schemeTextSha256": "9053ca5d15ea1b277181dd5579bc1363113da5c27ce2ffd9581703ccae962ed9",
+  "generalGuidanceSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "priorExposure": "Full original72-page review, Higher2012 accepted sources, OrdinaryTopics1–4 source review. No existing2012Ordinary literature filings or card implementations inspected. Original paper4–5 and scheme8–10 re-viewed before this freeze.",
+  "contracts": [
+    {
+      "sourceKey": "t5ia",
+      "topic": 5,
+      "paperAddress": "Topic 5 (i)(a)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?",
+        "textSha256": "d432e626ad2c1a98e12c624f027d599ccba4dfb68c3eb2690b4d8a730e8ac4f9",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)   What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?   (25)",
+        "textSha256": "68544b97793c9e1faf80acd3d784d66347d9ecfd79414e6b8faedff8a6b26e77",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)   What is Oedipus’ reaction and what does he accuse Tiresias of when the prophet refuses to speak?   (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,\nhe refuses to say what he knows.",
+        "textSha256": "00419f8c578d40055e8695c0cf747f07edfddd96d948d75952a8a7113c3ed226",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "he refuses to say what he knows.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(a) 25 marks. Impression\nCandidates should cover both aspects of the question. The best answers will document the\nstages of Oedipus’ reaction from surprise and puzzlement to anger and threats. Oedipus\nvery quickly moves to accusing Tiresias of conspiring with Creon to take over power in  Thebes.",
+        "textSha256": "afe1a218e91b07b24c9be18e329680eb3a83fa20500814b4be6fb3dece8f8491",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(a) 25 marks. Impression",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "Candidates should cover both aspects of the question. The best answers will document the",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "stages of Oedipus’ reaction from surprise and puzzlement to anger and threats. Oedipus",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "very quickly moves to accusing Tiresias of conspiring with Creon to take over power in  Thebes.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole25 impression; both Oedipus’ reaction and his accusation required. No staged reaction prices."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5ib",
+      "topic": 5,
+      "paperAddress": "Topic 5 (i)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What does Tiresias eventually tell Oedipus when he is forced to speak?",
+        "textSha256": "fde5a0b431fe6246abe59d17d5364bfed933f2abb33ba6d424e5d2209de84857",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What does Tiresias eventually tell Oedipus when he is forced to speak?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   What does Tiresias eventually tell Oedipus when he is forced to speak?                             (25)",
+        "textSha256": "bccb6d56982996fb2f7521246bc268989a58fe6888978ad80ad35f48d178e9db",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   What does Tiresias eventually tell Oedipus when he is forced to speak?                             (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,\nhe refuses to say what he knows.",
+        "textSha256": "00419f8c578d40055e8695c0cf747f07edfddd96d948d75952a8a7113c3ed226",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Sophocles’ play Oedipus the King, when the prophet Tiresias is summoned to speak to Oedipus,",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "he refuses to say what he knows.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(b) 25 marks (13, 12.)\nExaminers will look for at least two items disclosed or even hinted at by Tiresias. He firstly calls\nOedipus the curse, the corruption of the land”. In other words, the killer of Laius. He goes on to\ndrop hints about the strange relationships between Oedipus and Jocasta and their children. Finally,\nhe foretells Oedipus’ blindness.",
+        "textSha256": "9c90b3e884e547e4b2f0c06e8643963cf2dbcac417d9b985cfd7a89289a81167",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(b) 25 marks (13, 12.)",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "Examiners will look for at least two items disclosed or even hinted at by Tiresias. He firstly calls",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "Oedipus the curse, the corruption of the land”. In other words, the killer of Laius. He goes on to",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "drop hints about the strange relationships between Oedipus and Jocasta and their children. Finally,",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "he foretells Oedipus’ blindness.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "At least two disclosures or hints by Tiresias; source13/12 retained without fixed prices for the illustrative revelations."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iia",
+      "topic": 5,
+      "paperAddress": "Topic 5 (ii)(a)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus.",
+        "textSha256": "2fc6db55cc6cea57e814ffabb1ce2d90ce47da16796643f4ec5fcb4be5100708",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus.         (30)",
+        "textSha256": "efa3ba4fc226523c05f8b934cc44142ac7faa15c29cd29ed0d9c4ae78ddacbac",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    In Euripides’ play Medea, give an account of the meeting between Medea and King Aegeus.         (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(a) 30 marks. Impression.\nExaminers will look for a reasonably comprehensive account of the meeting. The essential\ninformation includes Aegeus’ childless state and his efforts to change that; Medea’s disclosure of\nJason’s and Creon’s treatment of her; her offer to cure his infertility; his agreement to give her\nsanctuary in Athens and his taking a solemn oath to do so.",
+        "textSha256": "7dd350263fbd95d80dd70749c80690b8d93879fde3eccb435073f5f17c3e20c3",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(a) 30 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "Examiners will look for a reasonably comprehensive account of the meeting. The essential",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "information includes Aegeus’ childless state and his efforts to change that; Medea’s disclosure of",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "Jason’s and Creon’s treatment of her; her offer to cure his infertility; his agreement to give her",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "sanctuary in Athens and his taking a solemn oath to do so.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole30 impression for a reasonably comprehensive meeting account, with all essential details retained."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iib",
+      "topic": 5,
+      "paperAddress": "Topic 5 (ii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What is the importance of this scene in Medea’s plans for revenge?",
+        "textSha256": "5eac52eb84ccb44eecdff25c2db82f5156b3ad1717dc2ce39a3531e6870f7aba",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What is the importance of this scene in Medea’s plans for revenge?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   What is the importance of this scene in Medea’s plans for revenge?                                 (20)",
+        "textSha256": "70ea3fa6cfa8937daa8138228d74869c92526e4d4f6dff5c673eda3cdfad15bf",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   What is the importance of this scene in Medea’s plans for revenge?                                 (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t5iia",
+        "required": [
+          "Euripides’ play Medea",
+          "the meeting between Medea and King Aegeus"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(b) 20 marks. Impression\nJust one important point. Medea can now go ahead with her plans to kill Creon, Glauce and\nher own children, secure in the knowledge that she can escape to Athens and triumph over\nJason.",
+        "textSha256": "a1a8f0d585397e9b9b704dc7b79efd781c52a279e67e34133a0f5d9d7194c0e4",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(b) 20 marks. Impression",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "Just one important point. Medea can now go ahead with her plans to kill Creon, Glauce and",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "her own children, secure in the knowledge that she can escape to Athens and triumph over",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "Jason.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole20 impression; one important point linking asylum in Athens to the revenge plan. No borrowed component split."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iiia",
+      "topic": 5,
+      "paperAddress": "Topic 5 (iii)(a)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not\ncommitting suicide?",
+        "textSha256": "e8585333ed6d6a45e763cf9f3fb5ea0004fe431c03efe76c79fc6cd6dc06fc72",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "committing suicide?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not\ncommitting suicide?                                                                              (30)",
+        "textSha256": "fd273b1f7287fb1715a8fb3f9b6fb2ce6e9c035e55a8d901a93813942667cfd3",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    In Sophocles’ play Oedipus the King, what reasons does Oedipus give for blinding himself and not",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "committing suicide?                                                                              (30)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(a) 30 marks (15, 15  )\nThe Chorus suggests “Better to die than be alive and blind”. Oedipus rejects this with the\nfollowing reasons: how could he look his parents in the eyes after death? Worse still he cannot\nlook at his children born as they were born; he could not bear to look at his city Thebes “I her best\nson” nor at his fellow citizens.",
+        "textSha256": "63c910b5b2d57ab85612f844ee3b9f7dda04b5625978a6fef93b3792c2a54371",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(a) 30 marks (15, 15  )",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "The Chorus suggests “Better to die than be alive and blind”. Oedipus rejects this with the",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "following reasons: how could he look his parents in the eyes after death? Worse still he cannot",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "look at his children born as they were born; he could not bear to look at his city Thebes “I her best",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "son” nor at his fellow citizens.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        15,
+        15
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two reasons at15/15; complete source examples and the Chorus quotation retained."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iiib",
+      "topic": 5,
+      "paperAddress": "Topic 5 (iii)(b)",
+      "totalMarks": 20,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What future does Oedipus predict for his two daughters after his departure?",
+        "textSha256": "070564a570b12a1b918e3d6b09caa557b371ee5ca3b840cf3b0cec4587b27572",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What future does Oedipus predict for his two daughters after his departure?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   What future does Oedipus predict for his two daughters after his departure?                         (20)",
+        "textSha256": "dd142285bcec421e65a4716ce777bd8266ce228a7ee67294f11a1f134cd90124",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   What future does Oedipus predict for his two daughters after his departure?                         (20)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t5iiia",
+        "required": [
+          "Sophocles’ play Oedipus the King"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "(b) 20 marks. (10, 10)\nHe predicts that they will be helpless. They will have bitter days, excluded from public\ngatherings, coming home in tears. No man will want to marry them; they must bear the\ndisgrace. They will “wither away to nothing, single without a child”. Creon is their only hope.",
+        "textSha256": "00350e4f3ceae9eeab68ca4a10f270baa2bd01cf97dfdce9f7e2e2339d4935ea",
+        "lines": [
+          {
+            "page": 8,
+            "text": "(b) 20 marks. (10, 10)",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "He predicts that they will be helpless. They will have bitter days, excluded from public",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "gatherings, coming home in tears. No man will want to marry them; they must bear the",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "disgrace. They will “wither away to nothing, single without a child”. Creon is their only hope.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentKind": "published-allocation-response",
+      "requirements": [
+        "Two points at10/10 about the daughters’ future; open source examples retained."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iv",
+      "topic": 5,
+      "paperAddress": "Topic 5 (iv)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Show the ways in which children are important to the characters in Euripides’ play Medea.",
+        "textSha256": "a07996bdbc1b0cf013525afaebd0dc1064f4a2991c32665d25e41eddaa4eebdb",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Show the ways in which children are important to the characters in Euripides’ play Medea.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Show the ways in which children are important to the characters in Euripides’ play Medea.                 (50)",
+        "textSha256": "f566084ef598c465246cb760bb068815fa4f76cf636cb41bae370bccb21a0c98",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Show the ways in which children are important to the characters in Euripides’ play Medea.                 (50)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          8
+        ],
+        "text": "50 marks. Impression.\nExaminers will look for knowledge in the case of at least three characters. Children are important\nto Medea’s manipulation of Creon and Aegeus. Her children are important to her as a mother. She\ndoes not kill them on a whim. His child is important to Creon. He says so. Aegeus is desperate to\nfather a child. Jason has regard for his sons. He agrees to bring them up in the palace. He plans to\nhave other sons.",
+        "textSha256": "56e0f89af4c2c691955f7dd5199a8077359631d53364b0838f42448706355919",
+        "lines": [
+          {
+            "page": 8,
+            "text": "50 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 8,
+            "text": "Examiners will look for knowledge in the case of at least three characters. Children are important",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "to Medea’s manipulation of Creon and Aegeus. Her children are important to her as a mother. She",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "does not kill them on a whim. His child is important to Creon. He says so. Aegeus is desperate to",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "father a child. Jason has regard for his sons. He agrees to bring them up in the palace. He plans to",
+            "blankBefore": false
+          },
+          {
+            "page": 8,
+            "text": "have other sons.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole50 impression; knowledge of at least THREE characters. This is a whole analytical response, not a finite printed selection pool or character subcards."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ia",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?",
+        "textSha256": "001ac4a40adf1be2076386d8cde835c7bcf64b99754543dd101f066d5c03aed0",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?   (15)",
+        "textSha256": "f91a75316394d7f9d6f7a3f5f5691cdb5521f672924d890b8d13e65f1783f35e",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    In Virgil’s Aeneid, what advice did the priest Laocoon give the Trojans about the Wooden Horse?   (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(a) 15 marks. Impression\nThe two points are: do not trust the horse because it is a trick of the Greeks and destroy the\nhorse by any means.",
+        "textSha256": "01b59ecf9baa22765ac6cc597fc3b32f077925042c40c0cf1fa652e6df499830",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(a) 15 marks. Impression",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "The two points are: do not trust the horse because it is a trick of the Greeks and destroy the",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "horse by any means.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15 impression; both distrust and destruction of the Horse are required, with no published division of15."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ib",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Describe how Laocoon met his death.",
+        "textSha256": "a162cb46e3cdb32148683185669c3655bfd7412677c3a745607a63aefeeb47f3",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Describe how Laocoon met his death.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   Describe how Laocoon met his death.                                                             (25)",
+        "textSha256": "1da0c6b95faf536fb6c57581a523b2927bc1e160f9aae763c13065d2c883c914",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   Describe how Laocoon met his death.                                                             (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6ia",
+        "required": [
+          "Virgil’s Aeneid"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(b) 25 marks. Impression.\nExaminers will look for a reasonably detailed account of the arrival of the two serpents and their\nattack on Laocoon and his son.",
+        "textSha256": "b5dbf42ecbe5447a980f5636d13d9ef89947c380913ea76604502fc20078fb35",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(b) 25 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "Examiners will look for a reasonably detailed account of the arrival of the two serpents and their",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "attack on Laocoon and his son.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole25 impression; reasonably detailed serpent attack. Original source says his son; preserve that wording."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ic",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What effect did Laocoon’s death have on the Trojans?",
+        "textSha256": "95205629fdbde73ed92dfbfab9c31aae482e67e4a12e09c28e1b794933f4d89c",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What effect did Laocoon’s death have on the Trojans?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(c)   What effect did Laocoon’s death have on the Trojans?                                              (10)",
+        "textSha256": "b7a499838a0c729f81dcf5d289493648531e785322d4079c8f4ee049a670bd74",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(c)   What effect did Laocoon’s death have on the Trojans?                                              (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6ia",
+        "required": [
+          "Virgil’s Aeneid",
+          "the Wooden Horse"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(c) 10 marks.\nOne point – his death convinced them that they should bring the horse into Troy.",
+        "textSha256": "55cdd820725eaf9adb950af005ec0d8bdf3a4a5177e5a7582cd880940f7cd607",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(c) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "One point – his death convinced them that they should bring the horse into Troy.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "One whole10 point: Laocoon’s death persuaded the Trojans to bring the Horse inside."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iia",
+      "topic": 6,
+      "paperAddress": "Topic 6 (ii)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors\nas her husband?",
+        "textSha256": "79efd9c8373930fe3755880822dd7b5abbf64edd5ac4c84fe25fbb7e89d66f17",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "as her husband?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors\nas her husband?                                                                                  (15)",
+        "textSha256": "e9042133dee088de6b5673755555156b29015e1e993050afe611eabe470c9a80",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "as her husband?                                                                                  (15)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(a) 15 marks.\nA straightforward account of the funeral shroud trick will suffice.",
+        "textSha256": "c8532475c66805a0c3e3309296c344849e9b27bb1f533c9059a7f3e0142cb89b",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(a) 15 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "A straightforward account of the funeral shroud trick will suffice.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15 for a straightforward account of the funeral-shroud trick."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iib",
+      "topic": 6,
+      "paperAddress": "Topic 6 (ii)(b)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.",
+        "textSha256": "8db2b59a1a783bb7468e158d21df791c07f8116dc98a3383d28400073756f293",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.   (25)",
+        "textSha256": "d3dc22033ea6c0e9cb67b8904ee15d8cd0733a4564d2ab23dfb33f58b1a774fb",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   Describe the scene at the end of the Odyssey in which Penelope and Odysseus are finally reunited.   (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(b) 25 marks. Impression\nThe best answers will include Penelope’s initial reluctance to accept Odysseus; his calm re-action;\nhis change of appearance after a bath; Telemachus’ intervention and Penelope’s testing question\nabout their bed.",
+        "textSha256": "c853dc07ae5bcae3529cbf688145eb5b908d11a408ca0d64db35733f515e2d5f",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(b) 25 marks. Impression",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "The best answers will include Penelope’s initial reluctance to accept Odysseus; his calm re-action;",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "his change of appearance after a bath; Telemachus’ intervention and Penelope’s testing question",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "about their bed.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole25 impression; complete reunion/test guidance retained without invented priced steps."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iic",
+      "topic": 6,
+      "paperAddress": "Topic 6 (ii)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What is your opinion of Penelope? Explain your answer.",
+        "textSha256": "d398b14ec3a98f99b430659ef1ce31724a9bd3cb6f9eb120612b4cdf0561cea7",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What is your opinion of Penelope? Explain your answer.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(c)   What is your opinion of Penelope? Explain your answer.                                          (10)",
+        "textSha256": "3dba083b9c6455d958e309de2ef27fd56a4daa1f41a85a86ee144200e3bec905",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(c)   What is your opinion of Penelope? Explain your answer.                                          (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6iia",
+        "required": [
+          "Homer’s Odyssey"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(c) 10 marks\nAny one valid point supported by reference. Loyal, enduring, clever etc.",
+        "textSha256": "342fcf5798f3492350e3c10227de42208c08dd748e5b5c7295ad60c059296111",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(c) 10 marks",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "Any one valid point supported by reference. Loyal, enduring, clever etc.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Any one valid opinion supported by reference, whole10. Examples are not compulsory qualities."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iiia",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iii)(a)",
+      "totalMarks": 40,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.",
+        "textSha256": "73cb35647a1c30b816be94f7cdfdd0885629efd4d4408821aa3f881154f81f1d",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.                        (40)",
+        "textSha256": "30e727055571a45d33d7c83d142cb2e7c9c7850f6e6f33df84d8ed0e815f42a8",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    Tell the story of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.                        (40)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(a) 40 marks. Impression.\nExaminers will look for a reasonably full and accurate account of this famous episode: His\ndecision to investigate the land of the Cyclopes; investigation of the cave; his men’s anxiety to\nleave; the return to the cave of Polyphemus; Odysseus’ emergence to confront the monster;\nClaiming his name as ‘Nobody’; plying his host with wine; blinding the giant; his super plan of\nescape.",
+        "textSha256": "7b3c229be7029a75fb7d48f757ce21a19e34d604f3b09c1a337dc2e538e807c1",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(a) 40 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "Examiners will look for a reasonably full and accurate account of this famous episode: His",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "decision to investigate the land of the Cyclopes; investigation of the cave; his men’s anxiety to",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "leave; the return to the cave of Polyphemus; Odysseus’ emergence to confront the monster;",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "Claiming his name as ‘Nobody’; plying his host with wine; blinding the giant; his super plan of",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "escape.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole40 impression for a reasonably full and accurate Cyclops encounter. Do not assign equal prices to narrative events."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iiib",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Do you think that Odysseus was in any way to blame for what happened in this encounter?\nGive a reason for your answer.",
+        "textSha256": "9af2f3d34bec3a6aa885036022bd19b064e445444b7c011a4d72e74e26786fb4",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Do you think that Odysseus was in any way to blame for what happened in this encounter?",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "Give a reason for your answer.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)  Do you think that Odysseus was in any way to blame for what happened in this encounter?\nGive a reason for your answer.                                                                    (10)",
+        "textSha256": "80175eb4291eadc8df3984656f365da13c7ad8f13711906780386c5bf178d0c5",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)  Do you think that Odysseus was in any way to blame for what happened in this encounter?",
+            "blankBefore": true
+          },
+          {
+            "page": 4,
+            "text": "Give a reason for your answer.                                                                    (10)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6iiia",
+        "required": [
+          "Odysseus’ encounter with the Cyclops in Homer’s Odyssey"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(b) 10 marks.\nOne reason is required. Odysseus did insist on waiting for the owner of the cave to return and he\nprovoked the Cyclops at the end.",
+        "textSha256": "c4ff6675a67672b747617b17552c93208dbde40d07affa0d73560884b5a57e6a",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(b) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "One reason is required. Odysseus did insist on waiting for the owner of the cave to return and he",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "provoked the Cyclops at the end.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10; ONE supported reason is required, not both illustrative reasons. Keep the question’s evaluative wording."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iva",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iv)(a)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Describe the scene that greets Aeneas when he reaches the bank of the River Styx.",
+        "textSha256": "1f7b6d17c151fc0d98a786795a3c6a79907c5bae82ab651934055d01a83cda9c",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Describe the scene that greets Aeneas when he reaches the bank of the River Styx.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)   Describe the scene that greets Aeneas when he reaches the bank of the River Styx.                   (15)",
+        "textSha256": "c3dc5766f71c10a09dfc529e3ce2c4ed5fc3f61217b8c4fd80d77afdb807f55c",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)   Describe the scene that greets Aeneas when he reaches the bank of the River Styx.                   (15)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+        "textSha256": "f4804bda19598a4833001a339b516310de9f649ef04a9717b8642bf15d1a066d",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(a) 15 marks. Impression.\nThe huge throngs milling around and the different treatment meted out to the buried and the\nunburied are the key points. Boys, unwed girls, high-hearted heroes, etc.",
+        "textSha256": "adabe491b39a8f2743e01327e5c2d590bf672848e0ddbf15eae325c9a9851d9a",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(a) 15 marks. Impression.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "The huge throngs milling around and the different treatment meted out to the buried and the",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "unburied are the key points. Boys, unwed girls, high-hearted heroes, etc.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole15 impression; throngs and different treatment of buried/unburied are required, no invented named split."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ivb",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iv)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "How does the Sybil explain this scene to Aeneas?",
+        "textSha256": "8dff876b124b27575db4fc3148200b58de6b845d8f4f74eaa339dc8a674afbc1",
+        "lines": [
+          {
+            "page": 4,
+            "text": "How does the Sybil explain this scene to Aeneas?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)  How does the Sybil explain this scene to Aeneas?                                                  (10)",
+        "textSha256": "11fa3cab1f1b1873536f11b4493cff87ffa1095c8d837ad479ad39503da5cb67",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)  How does the Sybil explain this scene to Aeneas?                                                  (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+        "textSha256": "f4804bda19598a4833001a339b516310de9f649ef04a9717b8642bf15d1a066d",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": {
+        "from": "t6iva",
+        "required": [
+          "the bank of the River Styx"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(b) 10 marks.\nThe Sybil explains that only those dead who have been properly buried are accepted by the\nferryman Charon to be carried over the river Styx. Those unburied are rejected and must wander\non the wrong side of the river for a hundred years.",
+        "textSha256": "43b9b5a284da36e22e9b7cfadb8de152ad2c7c4b41edcebf3e277dae4fde7ea0",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(b) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "The Sybil explains that only those dead who have been properly buried are accepted by the",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "ferryman Charon to be carried over the river Styx. Those unburied are rejected and must wander",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "on the wrong side of the river for a hundred years.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10; complete burial condition, ferryman, rejection and hundred-year wandering guidance retained."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ivc",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iv)(c)",
+      "totalMarks": 25,
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "What information about his future and that of his descendants does Anchises give to his son, Aeneas?",
+        "textSha256": "d3dc8486f7928f564d482c339cc25a868fcf7f53f8f402171af18665a2ac417e",
+        "lines": [
+          {
+            "page": 4,
+            "text": "What information about his future and that of his descendants does Anchises give to his son, Aeneas?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(c)   What information about his future and that of his descendants does Anchises give to his son, Aeneas? (25)",
+        "textSha256": "b6e688a0c884eeaea7bd0efadf0983d580251d624496e34e6705723c94ce7a2b",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(c)   What information about his future and that of his descendants does Anchises give to his son, Aeneas? (25)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+        "textSha256": "f4804bda19598a4833001a339b516310de9f649ef04a9717b8642bf15d1a066d",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          9
+        ],
+        "text": "(c) 25 marks. (13, 12) - his own future and that of his descendants.\nExaminers will look for a mention of some of the great Romans who will be Aeneas’ descendant\nespecially Augustus whose great achievements are covered. There is also Anchises’ statement\nabout, Rome’s missions in the world (Aeneid 6. 847 – 853).",
+        "textSha256": "7d7392e075e0b45102126c0c6cf963747162953879668a9dd4bcabda41c752b1",
+        "lines": [
+          {
+            "page": 9,
+            "text": "(c) 25 marks. (13, 12) - his own future and that of his descendants.",
+            "blankBefore": true
+          },
+          {
+            "page": 9,
+            "text": "Examiners will look for a mention of some of the great Romans who will be Aeneas’ descendant",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "especially Augustus whose great achievements are covered. There is also Anchises’ statement",
+            "blankBefore": false
+          },
+          {
+            "page": 9,
+            "text": "about, Rome’s missions in the world (Aeneid 6. 847 – 853).",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "assessmentKind": "published-allocation-with-named-required-areas",
+      "requirements": [
+        "Source13/12 explicitly accompanies his own future AND that of his descendants. Preserve both required areas and the complete named/nested source wording; faithful control representation needs assessment."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7ia",
+      "topic": 7,
+      "paperAddress": "Topic 7 (i)(a)",
+      "totalMarks": 35,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained\nwives.",
+        "textSha256": "4aed9024c9cd51ce2a460c261cbad2f58511798ea5cbdd1bf668e7c18af8c273",
+        "lines": [
+          {
+            "page": 5,
+            "text": "From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "wives.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained\nwives.                                                                                               (35)",
+        "textSha256": "7720177b249add2608dc2daf2d8f467e9c30389b14b821f152c41fb466aa3e85",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   From your reading of Livy’s The Sabine Women, describe how Romulus and the other Roman men gained",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "wives.                                                                                               (35)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 35 marks. Impression\nThe surrounding tribes were invited to the celebration of games called the Consualia. The Sabines\ncame with their wives and children. When their attention was taken by the entertainment, young\nRoman men alerted by a signal carried off the daughters of the Sabines. The games ended in\nuproar. Romulus addressed the seized women reassuring them. The affection of their new\nhusbands also eased the captives’ concerns. A clear account is required.",
+        "textSha256": "1864bcb62852394bd7cbe36efea45b96bf47370bd52323ae23b0382a7442eb1d",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 35 marks. Impression",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "The surrounding tribes were invited to the celebration of games called the Consualia. The Sabines",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "came with their wives and children. When their attention was taken by the entertainment, young",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "Roman men alerted by a signal carried off the daughters of the Sabines. The games ended in",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "uproar. Romulus addressed the seized women reassuring them. The affection of their new",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "husbands also eased the captives’ concerns. A clear account is required.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole35 impression for the complete Sabine-women account. No implied price per event."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7ib",
+      "topic": 7,
+      "paperAddress": "Topic 7 (i)(b)",
+      "totalMarks": 15,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and\nwomen in general?",
+        "textSha256": "17101158db24fef45080fd1dbf629fe4c3d2da9f87b93071b93e6980f02ff29d",
+        "lines": [
+          {
+            "page": 5,
+            "text": "From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "women in general?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and\nwomen in general?                                                                                    (15)",
+        "textSha256": "835c229dfc5fc9710409e6e7352e82d834e5306877c1806c05cdfdfb24e5381f",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   From your reading of The Sabine Women, what did you learn about the early Roman attitude to wives and",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "women in general?                                                                                    (15)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(b) 15 marks. Impression.",
+        "textSha256": "e9a64105667b0f1d5e0cb377b3009cef191a117933560369c2db5cd66ecd671d",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(b) 15 marks. Impression.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total-limited-guidance",
+      "requirements": [
+        "The entire local published guidance is (b)15 marks.Impression. No substantive model answer is published here. Preserve the honest whole15 and do not borrow the preceding narrative as this question’s answer."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iia",
+      "topic": 7,
+      "paperAddress": "Topic 7 (ii)(a)",
+      "totalMarks": 30,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice.",
+        "textSha256": "e407a28a49ee1891d10559e09404b9d9433b63f242fb6953106b0fa196aa134c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)    In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice.                           (30)",
+        "textSha256": "c01ba31cf9a9382d39221142df6da4d02982490bfa29e5900644975165a24505",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)    In Virgil’s Orpheus and Eurydice, describe how Orpheus loses his wife twice.                           (30)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 30 marks.\nEurydice was bitten by a water-snake on a river-bank. Having entered the underworld he secured\nthe release of the spirit of his beloved on one condition laid down by Persephone. Eurydice will\nfollow him to the upper air but Orpheus must not look back at her. In a moment of madness he\nlooked back and Eurydice was lost to him forever.",
+        "textSha256": "608fd0846afe7c244659017654d9ec291a05ac5a4c460399b0c5cd07a846b7a4",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 30 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Eurydice was bitten by a water-snake on a river-bank. Having entered the underworld he secured",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "the release of the spirit of his beloved on one condition laid down by Persephone. Eurydice will",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "follow him to the upper air but Orpheus must not look back at her. In a moment of madness he",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "looked back and Eurydice was lost to him forever.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole30: both losses of Eurydice are required; the condition imposed by Persephone remains complete. No invented15/15 split."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iib",
+      "topic": 7,
+      "paperAddress": "Topic 7 (ii)(b)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "According to Virgil, how does Orpheus die?",
+        "textSha256": "5e02ecb4a4d42a83c7dc081f82f72798a556fa60a30fa253159ba41b45fd1932",
+        "lines": [
+          {
+            "page": 5,
+            "text": "According to Virgil, how does Orpheus die?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   According to Virgil, how does Orpheus die?                                                            (10)",
+        "textSha256": "1131d55ae998f586ef47718877392f0876d6b71f6c8dd109d4f607ca625cfdc4",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   According to Virgil, how does Orpheus die?                                                            (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t7iia",
+        "required": [
+          "Virgil’s Orpheus and Eurydice"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(b) 10 marks.\nThracian Bacchantes, offended by his neglect of them tore him limb from limb and scattered him\nover land. His severed head rolling down mid-stream on the Hebrus – crying out Eurydice’s name.",
+        "textSha256": "4e64e17103e4dbae02652f24896b0defb5cbcccaec33eee887cd34133dcf189a",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(b) 10 marks.",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Thracian Bacchantes, offended by his neglect of them tore him limb from limb and scattered him",
+            "blankBefore": false
+          },
+          {
+            "page": 10,
+            "text": "over land. His severed head rolling down mid-stream on the Hebrus – crying out Eurydice’s name.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for Orpheus’ death; complete published narrative retained without extra prices."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iic",
+      "topic": 7,
+      "paperAddress": "Topic 7 (ii)(c)",
+      "totalMarks": 10,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Did you find this poem moving? Explain your answer with reference to the poem.",
+        "textSha256": "47d27dd01cc9a23d2ac2d4569948cb93ae1662b0b5803531f13019130bfcb5c1",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Did you find this poem moving? Explain your answer with reference to the poem.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   Did you find this poem moving? Explain your answer with reference to the poem.                       (10)",
+        "textSha256": "f1e66ada39463a56156a2b1637608b5470c5ba85cb6e0c6237ee721c3dc24b4c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   Did you find this poem moving? Explain your answer with reference to the poem.                       (10)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t7iia",
+        "required": [
+          "Virgil’s Orpheus and Eurydice"
+        ]
+      },
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(c) 10 marks. One point of explanation supported by reference.",
+        "textSha256": "9f8ac20e82d8c3826c93c64bc3620baa38333f6199cea7d1de5bf264b63cdd0b",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(c) 10 marks. One point of explanation supported by reference.",
+            "blankBefore": true
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "published-whole-total",
+      "requirements": [
+        "Whole10 for one explanation supported by reference to this exact poem. Either supported reaction is allowed."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iii",
+      "topic": 7,
+      "paperAddress": "Topic 7 (iii)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude\nto women in general and to Cynthia in particular?",
+        "textSha256": "77c10cf6650384c805788b489469cdd411d79e3ba494cdd9b0da1b735a6bd78d",
+        "lines": [
+          {
+            "page": 5,
+            "text": "From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "to women in general and to Cynthia in particular?",
+            "blankBefore": false
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude\nto women in general and to Cynthia in particular?                                                            (50)",
+        "textSha256": "2ed3f291160f31eb2147e68e507d9dd5649c90494006e31c88c6973da62508fb",
+        "lines": [
+          {
+            "page": 5,
+            "text": "From your reading of the poems of Propertius on your course, how would you describe the poet’s attitude",
+            "blankBefore": true
+          },
+          {
+            "page": 5,
+            "text": "to women in general and to Cynthia in particular?                                                            (50)",
+            "blankBefore": false
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 50 marks. Impression. Max 35 for omission of either part.\n\nExaminers will look for a knowledge of a range of Propertius’ poems on the course. Key poems\nare Susceptibility, Love and Peace, The God of Love, Cynthia’s is Dead.",
+        "textSha256": "3617a81651bae8b93048741cbb5ff6e6e99789e9fa72bb769922f55b38c1d335",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 50 marks. Impression. Max 35 for omission of either part.",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Examiners will look for a knowledge of a range of Propertius’ poems on the course. Key poems",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "are Susceptibility, Love and Peace, The God of Love, Cynthia’s is Dead.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "conditional-cap-whole-impression",
+      "requirements": [
+        "Whole50 impression, maximum35 if either women in general OR Cynthia in particular is omitted. Preserve this conditional cap and all cited poems; no inferred25/25. The scheme prints an extraneous(a) label, retained."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "conditionalCap": {
+        "maximumWhenEitherRequiredAreaOmitted": 35,
+        "fullTaskMaximum": 50,
+        "requiredAreas": [
+          "women in general",
+          "Cynthia in particular"
+        ]
+      },
+      "sourceLabelNote": "Scheme prints(iii)(a) for the unlettered paper question. Preserve printed label in source while attaching to Topic7(iii)."
+    },
+    {
+      "sourceKey": "t7iv",
+      "topic": 7,
+      "paperAddress": "Topic 7 (iv)",
+      "totalMarks": 50,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What attitudes to life and death do you find in the poems of Horace on your course?",
+        "textSha256": "28005a62549d8289a1a5ca23d3a399ef3678fdb68d6263bc82332727492007d3",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What attitudes to life and death do you find in the poems of Horace on your course?",
+            "blankBefore": true
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What attitudes to life and death do you find in the poems of Horace on your course?                            (50)",
+        "textSha256": "0a093be445cac672a4a8e8cd7a82ddb8212db8cb6963bf55cbffdbff1e9b904d",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What attitudes to life and death do you find in the poems of Horace on your course?                            (50)",
+            "blankBefore": true
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "50 marks. Impression. Max 35 for omission of either part.\n\nExaminers will look for a knowledge of a range of Horace’s poem which show the poets’\nattitudes. Candidates do not have to name all the poems.",
+        "textSha256": "10b547b8c93ee23db2e4354f8a1b3513d6b9cef83406b9812c0fdd95bcca95f7",
+        "lines": [
+          {
+            "page": 10,
+            "text": "50 marks. Impression. Max 35 for omission of either part.",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "Examiners will look for a knowledge of a range of Horace’s poem which show the poets’",
+            "blankBefore": true
+          },
+          {
+            "page": 10,
+            "text": "attitudes. Candidates do not have to name all the poems.",
+            "blankBefore": false
+          }
+        ]
+      },
+      "publishedAllocations": null,
+      "assessmentKind": "conditional-cap-whole-impression",
+      "requirements": [
+        "Whole50 impression, maximum35 if either life OR death is omitted. Range of Horace poems required but naming every poem explicitly unnecessary. No inferred25/25."
+      ],
+      "finiteSelection": false,
+      "paragraphGeometryChecked": false,
+      "visualCropAcceptance": false,
+      "independentAcceptance": false,
+      "runtimeAccepted": false,
+      "releaseAccepted": false,
+      "conditionalCap": {
+        "maximumWhenEitherRequiredAreaOmitted": 35,
+        "fullTaskMaximum": 50,
+        "requiredAreas": [
+          "life",
+          "death"
+        ]
+      }
+    }
+  ],
+  "selectionScanHits": [
+    {
+      "sourceKey": "t5ia",
+      "field": "scheme",
+      "line": "Candidates should cover both aspects of the question. The best answers will document the",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t5ib",
+      "field": "scheme",
+      "line": "Examiners will look for at least two items disclosed or even hinted at by Tiresias. He firstly calls",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t5iib",
+      "field": "scheme",
+      "line": "Just one important point. Medea can now go ahead with her plans to kill Creon, Glauce and",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t5iiib",
+      "field": "question",
+      "line": "What future does Oedipus predict for his two daughters after his departure?",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t5iv",
+      "field": "scheme",
+      "line": "Examiners will look for knowledge in the case of at least three characters. Children are important",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6ia",
+      "field": "scheme",
+      "line": "The two points are: do not trust the horse because it is a trick of the Greeks and destroy the",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6ia",
+      "field": "scheme",
+      "line": "horse by any means.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6ib",
+      "field": "scheme",
+      "line": "Examiners will look for a reasonably detailed account of the arrival of the two serpents and their",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6ic",
+      "field": "scheme",
+      "line": "One point – his death convinced them that they should bring the horse into Troy.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6iia",
+      "field": "question",
+      "line": "In Homer’s Odyssey, what trick does Penelope use to avoid having to choose any of the Suitors",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6iic",
+      "field": "scheme",
+      "line": "Any one valid point supported by reference. Loyal, enduring, clever etc.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6iiib",
+      "field": "question",
+      "line": "Do you think that Odysseus was in any way to blame for what happened in this encounter?",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t6iiib",
+      "field": "scheme",
+      "line": "One reason is required. Odysseus did insist on waiting for the owner of the cave to return and he",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t7iia",
+      "field": "scheme",
+      "line": "the release of the spirit of his beloved on one condition laid down by Persephone. Eurydice will",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t7iic",
+      "field": "scheme",
+      "line": "(c) 10 marks. One point of explanation supported by reference.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t7iii",
+      "field": "scheme",
+      "line": "(a) 50 marks. Impression. Max 35 for omission of either part.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t7iv",
+      "field": "scheme",
+      "line": "50 marks. Impression. Max 35 for omission of either part.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    },
+    {
+      "sourceKey": "t7iv",
+      "field": "scheme",
+      "line": "attitudes. Candidates do not have to name all the poems.",
+      "classification": "SOURCE_REQUIREMENT_OR_OPEN_EXAMPLES_NOT_A_FINITE_PAPER_CHOICE_POOL"
+    }
+  ],
+  "paragraphPolicy": "Original source blank separators retained by extraction; geometry audit still required before acceptance. No break is inferred at a physical-page boundary.",
+  "scriptSha256": "5f478784994c49ae1c8624d1d02868eb33e1f89708432545cb9734041f098525",
+  "remaining": "Verify paragraph geometry and every actual source crop, independent source comparison/filings, faithful controls including35caps and limited-guidance case, approved UI/runtime and release."
+}
