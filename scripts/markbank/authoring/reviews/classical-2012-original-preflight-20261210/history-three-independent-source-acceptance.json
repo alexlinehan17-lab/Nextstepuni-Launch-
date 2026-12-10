@@ -1,0 +1,125 @@
+{
+  "at": "2026-12-10T16:48:41.500088+00:00",
+  "status": "PASS_THREE_SOURCE_CONTRACTS_CROPS_AND_PROPOSED_FILINGS_ONLY",
+  "scope": [
+    "clas-2012-hl-t1ib",
+    "clas-2012-hl-t2iiia",
+    "clas-2012-hl-t3iic"
+  ],
+  "sourceCheckpoint": "e727639cd643a7deafff5a3f49738ccf2cd7c3d4",
+  "originalSourceFreezeSha256": "6c29a8a750bc98372dd93e4617fcafcb4a9bce4f6921c01333e9af905a729464",
+  "originalPagesActuallyViewed": 10,
+  "uniqueCropsActuallyViewed": 8,
+  "cropReferencesCompared": 10,
+  "originalPDFs": {
+    "question": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+    "scheme": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e"
+  },
+  "officialArtifactDigestsIndependentlyRead": {
+    "16423351326": "0969c7612f3459e144f908263b73b4b88a69dbae40da85792ad7fb4ca56ae9f9",
+    "16427310998": "d6011d7d535668ab55490993cadd7bbb306fddc8592986b44b3bb7fa4efebbda"
+  },
+  "ownerPins": {
+    "higher-history-source-contracts.json": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+    "higher-history-source-regions-prepared.json": "419e19f20912d9ebc0ad9bac3e2ed6fcb0bd43b149de3a3ea534bfa529786569",
+    "history-cards-source-proposal.json": "eb0749504a73981dd0d0d61bd73049ba20d85495333afffe3114d54a064dd247",
+    "history-filings-source-proposal.json": "46827d3ef68d990c3ce7bf0d37974baa17146ccfde9e3db1dd44f03d6bccb931",
+    "higher-history-filings-and25-source-categories.json": "c15041b1c51ba8b3acec28020be7b558407d0d64e47084aa117d4ee4efe7c294"
+  },
+  "tasks": [
+    {
+      "id": "clas-2012-hl-t1ib",
+      "totalMarks": 10,
+      "legacyTopicId": "classical-studies-legacy-1",
+      "questionContextAndCompleteGuidanceMatchIndependentOriginalFreeze": true,
+      "referenceRowsAllUnpriced": true,
+      "sourceCropFiles": [
+        "crop-000.png",
+        "crop-003.png",
+        "crop-004.png",
+        "crop-068.png"
+      ],
+      "completeProposalSha256": "843e80dbf44c6076777117e4b425da0a76d5aa418d3aec82fe3ed3509673cb1f"
+    },
+    {
+      "id": "clas-2012-hl-t2iiia",
+      "totalMarks": 25,
+      "legacyTopicId": "classical-studies-legacy-2",
+      "questionContextAndCompleteGuidanceMatchIndependentOriginalFreeze": true,
+      "referenceRowsAllUnpriced": true,
+      "sourceCropFiles": [
+        "crop-026.png",
+        "crop-027.png",
+        "crop-068.png"
+      ],
+      "completeProposalSha256": "d09e8dff14104466f7012611379d61490683a48dac36d37db5c54986c4e3a2d4"
+    },
+    {
+      "id": "clas-2012-hl-t3iic",
+      "totalMarks": 10,
+      "legacyTopicId": "classical-studies-legacy-3",
+      "questionContextAndCompleteGuidanceMatchIndependentOriginalFreeze": true,
+      "referenceRowsAllUnpriced": true,
+      "sourceCropFiles": [
+        "crop-045.png",
+        "crop-046.png",
+        "crop-068.png"
+      ],
+      "completeProposalSha256": "d1bde2678161c2ebcd80516bb6eb816c13610e1fd4d58428b9444a6b0ef4901d"
+    }
+  ],
+  "proposedFilings": [
+    {
+      "id": "clas-2012-hl-t1ib",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2012-hl-t2iiia",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2012-hl-t3iic",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    }
+  ],
+  "filingReview": "LegacyTopic1/2/3 follow the printed paper. Power and Identity is an existing Higher heading on main929; each concerns civic decision or historical military power, so these proposed discovery filings fit the independently frozen semantics. No current2012 filing data was used to derive original boundaries.",
+  "categories": {
+    "S1": "Question and scheme PDF identities/hashes and sourceFileid/documentKind checked; live reader opening remains a runtime gate.",
+    "S2": "All own question/stem/guidance crop references inspected; no neighbouring task in selected crops.",
+    "S3": "Original pages and source crops legible; phone/laptop readability remains a runtime gate.",
+    "S4": "Mytilene427BC/Assembly shared stem retained. Persepolis and Crassus asks self-contained.",
+    "S5": "Printed part labels retained. Individual task totals10/25/10 remain distinct from the50-mark parent questions.",
+    "S6": "Not applicable: no gap-fill.",
+    "S7": "Not applicable: no required table, grid or list in these tasks.",
+    "S8": "No independently priced facts are invented; complete response guidance retained.",
+    "S9": "Full specific guidance and unpriced equally-valid/full-range general instruction retained.",
+    "S10": "Question/stem/guidance have no authoring notes; source labels are explicit. Final rendered view remains a gate.",
+    "S11": "Exact printed wording and10/25/10 awards match the originals, including54BC as printed.",
+    "S12": "Not applicable: no scheme drawing required by these tasks.",
+    "S13": "Whole-response published guidance retained with null child marks; reference presentation declared.",
+    "S14": "Reference treatment is explicit; no invented model-answer claim.",
+    "S15": "Each complete guidance paragraph belongs to the correct task; no sibling guidance imported.",
+    "S16": "Own source and complete general guidance available; no original narrative truncated. Reader behavior remains a runtime gate.",
+    "MATHS": "Not applicable: no mathematical print.",
+    "O1": "Viewed original/crop glyphs and proposed text; final application font rendering remains a gate.",
+    "O2": "Original typographic apostrophes retained.",
+    "O3": "Revealed-answer readability is a future app visual gate; source crops are readable.",
+    "O4": "No source underlining treatment introduced; app styling not reviewed here.",
+    "T1": "Whole task totals retained; no combined parent/sibling tally or pooled invented score.",
+    "T2": "Not applicable: no paired position/reason allocation.",
+    "T3": "No inferred or provisional child prices. Specific and general rows remain unpriced reference guidance.",
+    "T4": "No numeric options introduced in these proposals. Final scoring/skip semantics require runtime checks."
+  },
+  "priorExposure": "Owner STATUS summary, original inventory and control-eligibility metadata including the other26 headers read before independent review. Owner task source contracts/proposed cards and filing contracts not yet read.",
+  "limits": [
+    "Only these three of29 proposals accepted at source/crop/filing level. The other26 allocation candidates and recognizer extension are not accepted here.",
+    "No product import, canonical runtime build, whole-bank preservation, current-frame visual/scoring acceptance, CI acceptance, merge or live release claimed.",
+    "Original files were already on disk; selected existing archive images extracted. pdftotext was absent, so existing PyMuPDF read source text; no new renderer/install/network download used."
+  ]
+}

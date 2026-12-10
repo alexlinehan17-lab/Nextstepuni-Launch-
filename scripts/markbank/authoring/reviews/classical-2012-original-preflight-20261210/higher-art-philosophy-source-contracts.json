@@ -1,0 +1,3535 @@
+{
+  "at": "2026-12-10T16:50:23.535062+00:00",
+  "status": "SOURCE_ONLY34_HIGHER_ART_PHILOSOPHY_CONTRACTS_NO_CROPS_OR_IMPORT",
+  "scope": "2012Higher Topics8–10;34 candidate source tasks across12 optional50-mark questions,600 available marks, not the300 examination total.",
+  "originalVisualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2012/LC008ALP000EV.pdf",
+      "bytes": 159336,
+      "sha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "pages": 8,
+      "textSha256": "f922ae2cfc17d1658d2b2e6377d2ccfc31cd7984f70fdadeacc38f7230366cd4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2012/LC008ALP004EV.pdf",
+      "bytes": 4446915,
+      "sha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b",
+      "pages": 8,
+      "textSha256": "d7e03ae56af901684163c32f462f42a76e0693826a8dbfd382434030da7bb96c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2012/LC008ALP000EV.pdf",
+      "bytes": 865338,
+      "sha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "pages": 24,
+      "textSha256": "41f23001a7ca6d212c995e8664cf207e981f773cc1e07769b3df55cd8aa906b0"
+    }
+  ],
+  "generalScheme": {
+    "physicalPages": [
+      3
+    ],
+    "text": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+    "textSha256": "400add5daa1602ce49eb20e0b6f64add72b9a607fc28d1c97f3350e35731ea20",
+    "lines": [
+      {
+        "page": 3,
+        "text": "Introduction"
+      },
+      {
+        "page": 3,
+        "text": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It"
+      },
+      {
+        "page": 3,
+        "text": "presents a study of history, historiography, philosophy, literature of different genres"
+      },
+      {
+        "page": 3,
+        "text": "(including drama, epic and lyric poetry) as well as art and architecture. The questions on"
+      },
+      {
+        "page": 3,
+        "text": "the examination paper reflect this variety of approaches and skills; the marking scheme"
+      },
+      {
+        "page": 3,
+        "text": "is therefore adapted to this differentiation between the individual topics and questions."
+      },
+      {
+        "page": 3,
+        "text": "In discursive questions examiners look for developed points in candidates’ answers and"
+      },
+      {
+        "page": 3,
+        "text": "award marks to the degree in which these points are developed. These points must be"
+      },
+      {
+        "page": 3,
+        "text": "individual and substantial. In general, a substantial and well-developed point is one"
+      },
+      {
+        "page": 3,
+        "text": "which"
+      },
+      {
+        "page": 3,
+        "text": "   takes due cognisance of the command words in the question e.g. comment on,"
+      },
+      {
+        "page": 3,
+        "text": "describe, analyse, discuss, evaluate, give an opinion, etc."
+      },
+      {
+        "page": 3,
+        "text": "  addresses the question directly"
+      },
+      {
+        "page": 3,
+        "text": "   establishes a clear link between the question asked and the prescribed material"
+      },
+      {
+        "page": 3,
+        "text": "   clearly expresses either argument or information"
+      },
+      {
+        "page": 3,
+        "text": "   fulfils all of the above at some length. This length depends on the context of the"
+      },
+      {
+        "page": 3,
+        "text": "question but would generally comprise a substantial paragraph."
+      },
+      {
+        "page": 3,
+        "text": "It is important to note that at Higher Level, where questions call for analysis, evaluation,"
+      },
+      {
+        "page": 3,
+        "text": "comment or discussion candidates are required to engage with that aspect of the question"
+      },
+      {
+        "page": 3,
+        "text": "and not just present a narrative of the story. A display of knowledge which is not"
+      },
+      {
+        "page": 3,
+        "text": "applied to answering the question directly, while garnering some marks, will not be"
+      },
+      {
+        "page": 3,
+        "text": "rewarded with high marks."
+      },
+      {
+        "page": 3,
+        "text": "As stated above, the variety inherent in the syllabus requires variety in the type of"
+      },
+      {
+        "page": 3,
+        "text": "question asked and within the marking scheme. This is particularly apparent in the Art"
+      },
+      {
+        "page": 3,
+        "text": "and Architecture questions (Topics 8 and 10) where occasionally a single word or brief"
+      },
+      {
+        "page": 3,
+        "text": "point may suffice for full marks. In these topics correct technical terms are expected for"
+      },
+      {
+        "page": 3,
+        "text": "full or high marks."
+      },
+      {
+        "page": 3,
+        "text": "The allocation of marks for each question and sub-question is set out in the marking"
+      },
+      {
+        "page": 3,
+        "text": "scheme below."
+      },
+      {
+        "page": 3,
+        "text": "In marking a candidate’s work, examiners will approach the marking of a candidate’s"
+      },
+      {
+        "page": 3,
+        "text": "work with an open mind in the understanding that a candidate may present material,"
+      },
+      {
+        "page": 3,
+        "text": "argument or views which are not set out in the marking scheme but which are equally"
+      },
+      {
+        "page": 3,
+        "text": "valid."
+      },
+      {
+        "page": 3,
+        "text": "Examiners will make use of the full range of marks available for each question or sub-"
+      },
+      {
+        "page": 3,
+        "text": "question."
+      }
+    ]
+  },
+  "scriptSha256": "d5f678ef3874e110f9582d9833a51153efab61fa21434f4a9fa892d734bdc615",
+  "priorExposure": "All72 original physical pages reviewed; current authored inventory revealed zero2012cards. Current shared heading labels/provider catalogue read, but no current2012 authored content,2012 per-card filings or old2012 proposals.",
+  "contracts": [
+    {
+      "sourceKey": "t8ia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(a)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Identify the type of vase shown in Photograph A on Paper X and say what it was used for.",
+        "textSha256": "b73fd67a3ac7cbed75eb4c5227ac5ac14702145c6e3f860a7683ad42f681a5ea",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Identify the type of vase shown in Photograph A on Paper X and say what it was used for."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)    Identify the type of vase shown in Photograph A on Paper X and say what it was used for.       (10)",
+        "textSha256": "1416e4654b56d50e2fb008718b3fa4f9a2da3426909156a8175901ea31644091",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)    Identify the type of vase shown in Photograph A on Paper X and say what it was used for.       (10)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          16
+        ],
+        "text": "(a) 10 marks: 5, 5.\nA krater; it was used as a monument on a tomb; there was a hole in the bottom for\npouring drink offerings to the dead.",
+        "textSha256": "50a567fe9098a4d987125f7c67fcca0bbddd1b3e8607f5c7e15d3a0fb86db62f",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(a) 10 marks: 5, 5."
+          },
+          {
+            "page": 16,
+            "text": "A krater; it was used as a monument on a tomb; there was a hole in the bottom for"
+          },
+          {
+            "page": 16,
+            "text": "pouring drink offerings to the dead."
+          }
+        ]
+      },
+      "requirements": "Type and use,5 each; retain named relationship, not interchangeable slots. Complete guidance mentions monument and drink offerings without giving each use another5.",
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "namedCriteria": [
+        {
+          "label": "vase type",
+          "marks": 5
+        },
+        {
+          "label": "use",
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(b)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Describe the scene depicted on the vase.",
+        "textSha256": "c7295e30df865562ae2d92e83abae46ab4c491fccfc7792e8b90a17e1d2e7ea3",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Describe the scene depicted on the vase."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   Describe the scene depicted on the vase.                                                        (20)",
+        "textSha256": "559d3463fb4242e94ed4e380a65b9212ef9faa1e94680f614d8eb8c5070e61c8",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   Describe the scene depicted on the vase.                                                        (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t8ia",
+        "required": "the type of vase shown in Photograph A on Paper X",
+        "reason": "the vase and its image must be identified; carry neutral source context without sibling command/marks"
+      },
+      "scheme": {
+        "physicalPages": [
+          16
+        ],
+        "text": "(b) 20 marks. Four elements of description featuring both the upper and lower\npart of the scene: 5, 5, 5, 5.\nThe scene shown is the prothesis (or lying in state) and funeral procession with the\ndead person lying on a bier and mourners, horses, chariots, warriors along with\ngeometric patterns.",
+        "textSha256": "244733bb620c32648d6a77f85c0f7001c1659a68a721862c78be1d8133ec8200",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(b) 20 marks. Four elements of description featuring both the upper and lower"
+          },
+          {
+            "page": 16,
+            "text": "part of the scene: 5, 5, 5, 5."
+          },
+          {
+            "page": 16,
+            "text": "The scene shown is the prothesis (or lying in state) and funeral procession with the"
+          },
+          {
+            "page": 16,
+            "text": "dead person lying on a bier and mourners, horses, chariots, warriors along with"
+          },
+          {
+            "page": 16,
+            "text": "geometric patterns."
+          }
+        ]
+      },
+      "requirements": "Four descriptive elements, including BOTH upper and lower scene; retain funerary scene and geometric patterns.",
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (i)(c)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        7,
+        5,
+        4,
+        4
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "To which period of vase painting does it belong? Give reasons for your answer.",
+        "textSha256": "f277bff0d4dee305be2cf6d72a82b66326d90a2d827e25821a5eed02ad215dba",
+        "lines": [
+          {
+            "page": 5,
+            "text": "To which period of vase painting does it belong? Give reasons for your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)  To which period of vase painting does it belong? Give reasons for your answer.                   (20)",
+        "textSha256": "17fca4c0ff13a984f0631c751cb39994e0c0d23c09065d4f1b9219b9856cef23",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)  To which period of vase painting does it belong? Give reasons for your answer.                   (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t8ia",
+        "required": "the type of vase shown in Photograph A on Paper X",
+        "reason": "it refers to the same pictured vase"
+      },
+      "scheme": {
+        "physicalPages": [
+          16
+        ],
+        "text": "(c) 20 marks. 7 for the period.\nThree examples of this period’s features: 5, 4, 4.\nIt belongs to the Geometric Period (Eighth Century BC). The typical features are:\nprofusion of geometric ornament covering the whole vessel (including friezes of\nzigzags and meanders filling in the blank spaces of earlier with strips of simple\npatterns). The zones are broken into panels with individual motifs of chequers,\ndiamonds and wavy lines. Stylised animal and human figures in silhouette (very\ntwo-dimensional), heads in profile with a dot for the eye; glazed with a dark brown\nwash.",
+        "textSha256": "ce3632d1bfbe26e79539b4e48a6cbb2998b4332637b59a80bd1442bd119a5aec",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(c) 20 marks. 7 for the period."
+          },
+          {
+            "page": 16,
+            "text": "Three examples of this period’s features: 5, 4, 4."
+          },
+          {
+            "page": 16,
+            "text": "It belongs to the Geometric Period (Eighth Century BC). The typical features are:"
+          },
+          {
+            "page": 16,
+            "text": "profusion of geometric ornament covering the whole vessel (including friezes of"
+          },
+          {
+            "page": 16,
+            "text": "zigzags and meanders filling in the blank spaces of earlier with strips of simple"
+          },
+          {
+            "page": 16,
+            "text": "patterns). The zones are broken into panels with individual motifs of chequers,"
+          },
+          {
+            "page": 16,
+            "text": "diamonds and wavy lines. Stylised animal and human figures in silhouette (very"
+          },
+          {
+            "page": 16,
+            "text": "two-dimensional), heads in profile with a dot for the eye; glazed with a dark brown"
+          },
+          {
+            "page": 16,
+            "text": "wash."
+          }
+        ]
+      },
+      "requirements": "Named period7 plus three features5,4,4. Preserve nested structure and complete examples; do not make all four slots interchangeable.",
+      "requiredPaperXFigure": "A",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "publishedGroups": [
+        {
+          "scope": "period",
+          "marks": 7
+        },
+        {
+          "scope": "three typical features",
+          "marks": 13,
+          "allocations": [
+            5,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(a)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Who designed this temple and when was it built?",
+        "textSha256": "66c88c43a61b71a9c09e21d4709826988fb849357ad110abed25b3368168fa17",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Who designed this temple and when was it built?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)  Who designed this temple and when was it built?                                                (10)",
+        "textSha256": "f53ead57a775f216389b1ea37520a7d1426b9e3f6c1a5218a7e98fe95727a511",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)  Who designed this temple and when was it built?                                                (10)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+        "textSha256": "10f41154765439bb71176ad6dac48bcd71e912aee1cd564d28d0bf4abedcfbdc",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          16
+        ],
+        "text": "(a) 10 marks for either period or designer: Libon of Elis 10; Early Classical 10.\nClassical 7.\nIt was designed by Libon of Elis and it was built in the early classical period – about\n470-460 BC.",
+        "textSha256": "18132a3ca4b5ed0031811f4fb65fdec0aea5337b0bc528742ae4739d9fc25433",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(a) 10 marks for either period or designer: Libon of Elis 10; Early Classical 10."
+          },
+          {
+            "page": 16,
+            "text": "Classical 7."
+          },
+          {
+            "page": 16,
+            "text": "It was designed by Libon of Elis and it was built in the early classical period – about"
+          },
+          {
+            "page": 16,
+            "text": "470-460 BC."
+          }
+        ]
+      },
+      "requirements": "Paper asks designer AND time, but scheme explicitly awards10 for EITHER. Libon of Elis10 OR Early Classical10; Classical7. Maximum10, never20. Retain the discrepancy and exact source wording.",
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "exclusiveAwardRoutes": [
+        {
+          "answer": "Libon of Elis",
+          "marks": 10
+        },
+        {
+          "answer": "Early Classical",
+          "marks": 10
+        },
+        {
+          "answer": "Classical",
+          "marks": 7
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(b)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Using the correct architectural terms, give a full description of the temple. In your answer,\nrefer to both the plan and the temple itself.",
+        "textSha256": "51fb06dc3610c2fe7dc363e202d04a376b1fb90af7d84d0df8a4ca0710926dcc",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Using the correct architectural terms, give a full description of the temple. In your answer,"
+          },
+          {
+            "page": 5,
+            "text": "refer to both the plan and the temple itself."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   Using the correct architectural terms, give a full description of the temple. In your answer,\nrefer to both the plan and the temple itself.                                                     (20)",
+        "textSha256": "59ee0e19f3706f3ea9bb6c5f944bfa821e44d23281ceab90864f6e6a37f99b40",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   Using the correct architectural terms, give a full description of the temple. In your answer,"
+          },
+          {
+            "page": 5,
+            "text": "refer to both the plan and the temple itself.                                                     (20)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+        "textSha256": "10f41154765439bb71176ad6dac48bcd71e912aee1cd564d28d0bf4abedcfbdc",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          16
+        ],
+        "text": "(b) 20 marks. Four points of description: 5, 5, 5, 5. The correct architectural\nterms are required.\nThe temple is a peripteral temple in the Doric order.  It has 6 columns along the\nfront and back and 13 along each side, the standard proportions for a Doric temple\nof the era.   It has a ramp, a pronaos, and an opisthodomos.   It has two rows of\ncolumns in the naos/cella and a stairs leading to a gallery for viewing the statue of\nZeus made by Phidias.   It has a stylobate on which the column shafts are placed\ndirectly. The column capitals are made of or abacus and echinus. The columns are\nfluted in the Doric style and topped by the entablature. This consists of architrave,\nfrieze of metopes and triglyphs above the taenia and regula with guttae below.\nAbove the frieze there are more guttae below the mutule above which there is the\ncornice and the slanting cornice.\nThe temple was built of coarse local limestone (conglomerate) covered in stucco,\nbut its tiles and decorative features were made of Parian marble.",
+        "textSha256": "c78f043f4498402cf359911ddd4ca408f7bb831174c70e6aa3b5785650f90535",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(b) 20 marks. Four points of description: 5, 5, 5, 5. The correct architectural"
+          },
+          {
+            "page": 16,
+            "text": "terms are required."
+          },
+          {
+            "page": 16,
+            "text": "The temple is a peripteral temple in the Doric order.  It has 6 columns along the"
+          },
+          {
+            "page": 16,
+            "text": "front and back and 13 along each side, the standard proportions for a Doric temple"
+          },
+          {
+            "page": 16,
+            "text": "of the era.   It has a ramp, a pronaos, and an opisthodomos.   It has two rows of"
+          },
+          {
+            "page": 16,
+            "text": "columns in the naos/cella and a stairs leading to a gallery for viewing the statue of"
+          },
+          {
+            "page": 16,
+            "text": "Zeus made by Phidias.   It has a stylobate on which the column shafts are placed"
+          },
+          {
+            "page": 16,
+            "text": "directly. The column capitals are made of or abacus and echinus. The columns are"
+          },
+          {
+            "page": 16,
+            "text": "fluted in the Doric style and topped by the entablature. This consists of architrave,"
+          },
+          {
+            "page": 16,
+            "text": "frieze of metopes and triglyphs above the taenia and regula with guttae below."
+          },
+          {
+            "page": 16,
+            "text": "Above the frieze there are more guttae below the mutule above which there is the"
+          },
+          {
+            "page": 16,
+            "text": "cornice and the slanting cornice."
+          },
+          {
+            "page": 16,
+            "text": "The temple was built of coarse local limestone (conglomerate) covered in stucco,"
+          },
+          {
+            "page": 16,
+            "text": "but its tiles and decorative features were made of Parian marble."
+          }
+        ]
+      },
+      "requirements": "Four descriptive points using correct architectural terms; both plan and temple required. Full source includes materials and decorative architectural detail.",
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (ii)(c)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Give a description of the sculptural decoration of this temple.",
+        "textSha256": "354d86aa8a39bd7bd0bf2ef332d1ae73f452b54cd51c048aa0d175ccd53330db",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Give a description of the sculptural decoration of this temple."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   Give a description of the sculptural decoration of this temple.                                   (20)",
+        "textSha256": "7c5b7865622e79bd5288396d9df4ea4b44152cb597d7c4ce6aea28d87bd5f382",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   Give a description of the sculptural decoration of this temple.                                   (20)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+        "textSha256": "10f41154765439bb71176ad6dac48bcd71e912aee1cd564d28d0bf4abedcfbdc",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          16,
+          17
+        ],
+        "text": "(c) 20 marks. Three aspects of the sculptures fully described –  east and west\npediments and metopes: 7, 7, 6. Reference could also be made to the later\nstatue of Zeus for marks.\nThe main decorative features are the two pediments and the twelve sculpted\nmetopes over the entrance, (all made of marble). On the east pediment there are\nfigures representing the tense moments before the start of the chariot race of Pelops\nand Oenomaos. Zeus unseen by the contestants stands between the two,  his\ncommanding presence towering over the mortals. To the left stands Oenomaos,\nexplaining the conditions of the race. He is flanked by his wife with her arms\nanxiously folded. Oenomaos has his hand placed confidently on his hip. On the right\nis Pelops, head bowed modestly as he listens. Next to him is the prospective bride\nadjusting her veil. Horses, chariots and gods representing the two rivers flank the\nprincipal figures.  The more famous west pediment shows Apollo calming the riot\nof Centaurs at the Lapith wedding. He dominates the scene which includes the\nwomen being manhandled by Centaurs, writhing  figures and,  in the  corners,\nreclining women.   It is a very successful composition where all the figures inter-\nrelated. The metopes show each of the tasks of Heracles, again, a mix of quiet and\naction-packed scenes. The one shown is the Golden Apples of the Hesperides being\nhanded over by Atlas to Heracles, with the stately Athena looking on.",
+        "textSha256": "cd94369df9c3ef8aeb1aeaa92ca2ec53b3c825d87e03b4438ad76a8788ce4a7b",
+        "lines": [
+          {
+            "page": 16,
+            "text": "(c) 20 marks. Three aspects of the sculptures fully described –  east and west"
+          },
+          {
+            "page": 16,
+            "text": "pediments and metopes: 7, 7, 6. Reference could also be made to the later"
+          },
+          {
+            "page": 16,
+            "text": "statue of Zeus for marks."
+          },
+          {
+            "page": 16,
+            "text": "The main decorative features are the two pediments and the twelve sculpted"
+          },
+          {
+            "page": 16,
+            "text": "metopes over the entrance, (all made of marble). On the east pediment there are"
+          },
+          {
+            "page": 16,
+            "text": "figures representing the tense moments before the start of the chariot race of Pelops"
+          },
+          {
+            "page": 16,
+            "text": "and Oenomaos. Zeus unseen by the contestants stands between the two,  his"
+          },
+          {
+            "page": 16,
+            "text": "commanding presence towering over the mortals. To the left stands Oenomaos,"
+          },
+          {
+            "page": 16,
+            "text": "explaining the conditions of the race. He is flanked by his wife with her arms"
+          },
+          {
+            "page": 17,
+            "text": "anxiously folded. Oenomaos has his hand placed confidently on his hip. On the right"
+          },
+          {
+            "page": 17,
+            "text": "is Pelops, head bowed modestly as he listens. Next to him is the prospective bride"
+          },
+          {
+            "page": 17,
+            "text": "adjusting her veil. Horses, chariots and gods representing the two rivers flank the"
+          },
+          {
+            "page": 17,
+            "text": "principal figures.  The more famous west pediment shows Apollo calming the riot"
+          },
+          {
+            "page": 17,
+            "text": "of Centaurs at the Lapith wedding. He dominates the scene which includes the"
+          },
+          {
+            "page": 17,
+            "text": "women being manhandled by Centaurs, writhing  figures and,  in the  corners,"
+          },
+          {
+            "page": 17,
+            "text": "reclining women.   It is a very successful composition where all the figures inter-"
+          },
+          {
+            "page": 17,
+            "text": "related. The metopes show each of the tasks of Heracles, again, a mix of quiet and"
+          },
+          {
+            "page": 17,
+            "text": "action-packed scenes. The one shown is the Golden Apples of the Hesperides being"
+          },
+          {
+            "page": 17,
+            "text": "handed over by Atlas to Heracles, with the stately Athena looking on."
+          }
+        ]
+      },
+      "requirements": "Three fully described sculptural aspects7,7,6. East/west pediments and metopes are named; later Zeus statue also permitted for marks. Preserve the entire physical16→17 continuation.",
+      "requiredPaperXFigure": "B",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiia",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(a)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Which god is shown here and what reveals his identity?",
+        "textSha256": "ef4fefc042301cdc2d459ab777bc4566c2c68d1e481413f8c0f6a478d894a31e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Which god is shown here and what reveals his identity?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   Which god is shown here and what reveals his identity?                                         (10)",
+        "textSha256": "b95c3e4a7698c5ca7370feed59b3c2105c31f6918fe944f0416d2cea0873bc48",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   Which god is shown here and what reveals his identity?                                         (10)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph C on Paper X shows a statue of a god from Melos.",
+        "textSha256": "04ee677953f432a9048db257b51182a679874b57f648cd94f7fda1e167c4944e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph C on Paper X shows a statue of a god from Melos."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(a)10 marks: 5, 5.\nPoseidon – recognisable from either his trident (incomplete) and the dolphin beside\nhim.",
+        "textSha256": "1662d629669208bc63e4b2deea6a88716fe8c4712ad39b5f9762eb378501cbc1",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(a)10 marks: 5, 5."
+          },
+          {
+            "page": 17,
+            "text": "Poseidon – recognisable from either his trident (incomplete) and the dolphin beside"
+          },
+          {
+            "page": 17,
+            "text": "him."
+          }
+        ]
+      },
+      "requirements": "Poseidon5 plus identification evidence5. Preserve source evidence from incomplete trident/dolphin without additional awards.",
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "namedCriteria": [
+        {
+          "label": "god",
+          "marks": 5
+        },
+        {
+          "label": "identifying evidence",
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiib",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(b)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "To what period of Greek sculpture does this statue belong?",
+        "textSha256": "50bd794aab8a791092aad041e2c9792f1a9b3685e3476cc46103f386c3469cf2",
+        "lines": [
+          {
+            "page": 5,
+            "text": "To what period of Greek sculpture does this statue belong?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   To what period of Greek sculpture does this statue belong?                                         (5)",
+        "textSha256": "ccb43c1928822aeb2d1de80387e90acb8c81c7b384efbb4e4c84dd1c30632a5c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   To what period of Greek sculpture does this statue belong?                                         (5)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph C on Paper X shows a statue of a god from Melos.",
+        "textSha256": "04ee677953f432a9048db257b51182a679874b57f648cd94f7fda1e167c4944e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph C on Paper X shows a statue of a god from Melos."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(b) 5 marks\nHellenistic – around 200 BC. Date of 130 B.C. is acceptable as Boardman supports\nthis view.",
+        "textSha256": "4fdeb846f933bda7d5c3ca98e4a09f4ae9090b71d6555f89e51675ca324f5d1d",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(b) 5 marks"
+          },
+          {
+            "page": 17,
+            "text": "Hellenistic – around 200 BC. Date of 130 B.C. is acceptable as Boardman supports"
+          },
+          {
+            "page": 17,
+            "text": "this view."
+          }
+        ]
+      },
+      "requirements": "Whole5. Hellenistic around200BC;130BC also explicitly accepted. Period/date alternatives are not cumulative.",
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiic",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(c)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What features of the period of Greek sculpture can be seen in this statue?",
+        "textSha256": "e0e17178febc8370aae48d2229003b30ea8c992c90e08faeea1c8a11132b5889",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What features of the period of Greek sculpture can be seen in this statue?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   What features of the period of Greek sculpture can be seen in this statue?                         (30)",
+        "textSha256": "ae292195b08f09ed2a901f6cc4b392ae63b12e4efeb960a911cb4bf28c57eb90",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   What features of the period of Greek sculpture can be seen in this statue?                         (30)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph C on Paper X shows a statue of a god from Melos.",
+        "textSha256": "04ee677953f432a9048db257b51182a679874b57f648cd94f7fda1e167c4944e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph C on Paper X shows a statue of a god from Melos."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(c) 30 marks. Three developed points: 10, 10, 10.\nAlthough it is in stance very classical with the contraposto shift from one foot to\nanother, there is a very Hellenistic sway and shift in the parts of the body going in\ndifferent directions. The strong contrast in the folds of drapery make for a “restless\nimpression”. His elaborate hair and beard are typical of the period too.",
+        "textSha256": "73270a14373cf5526e30e41e96d380a90c4f6ed774c555444390b20e54a35180",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(c) 30 marks. Three developed points: 10, 10, 10."
+          },
+          {
+            "page": 17,
+            "text": "Although it is in stance very classical with the contraposto shift from one foot to"
+          },
+          {
+            "page": 17,
+            "text": "another, there is a very Hellenistic sway and shift in the parts of the body going in"
+          },
+          {
+            "page": 17,
+            "text": "different directions. The strong contrast in the folds of drapery make for a “restless"
+          },
+          {
+            "page": 17,
+            "text": "impression”. His elaborate hair and beard are typical of the period too."
+          }
+        ]
+      },
+      "requirements": "Three developed points10,10,10. Current statue sourceC required; do not treat narrative details as compulsory fact prices.",
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iiid",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iii)(d)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Name one other sculpture from Melos.",
+        "textSha256": "c9a3ad53de0e64243dda11a468423f19bba9cf20dab4f002c189ac204f13befd",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Name one other sculpture from Melos."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(d)  Name one other sculpture from Melos.                                                              (5)",
+        "textSha256": "cc6dfe2063e1868b6b928aeedad5341f8b042bff834625f6bac46e6ddddec5e7",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(d)  Name one other sculpture from Melos.                                                              (5)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph C on Paper X shows a statue of a god from Melos.",
+        "textSha256": "04ee677953f432a9048db257b51182a679874b57f648cd94f7fda1e167c4944e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph C on Paper X shows a statue of a god from Melos."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(d) 5 marks.\nThe Aphrodite of Melos.",
+        "textSha256": "e1a563a6527486b5ac4adda9d8d53e84a47810abfc6e3fd9d3c033f225fcdb5f",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(d) 5 marks."
+          },
+          {
+            "page": 17,
+            "text": "The Aphrodite of Melos."
+          }
+        ]
+      },
+      "requirements": "One other sculpture from Melos; open named example, not a finite choice pool. Scheme gives Aphrodite of Melos for5.",
+      "requiredPaperXFigure": "C",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8iva",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(a)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Where on the Parthenon was the frieze located?",
+        "textSha256": "e0b713376246672537a6fa4d0d5c6ce81c43c55acbe9fa4bdc690acbebf7d141",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Where on the Parthenon was the frieze located?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   Where on the Parthenon was the frieze located?                                                      (5)",
+        "textSha256": "b79322d165f5763700c2e551dfe73f178494bfd4846da8e9d8ec493093eb8780",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   Where on the Parthenon was the frieze located?                                                      (5)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+        "textSha256": "c4995bbfecebcc3e64b3e31c3fa330a7ce317306b6111b9f8bd0a671ef3dd019",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(a) 5 marks.\nThe  frieze  was  located  above  the  inner  row  of  columns,  inside  the\nperistyle/colonnade. (Candidates may use a sketch to indicate the position)",
+        "textSha256": "d25dfa4564eddb6eaea2fdd1869d86232014e1bdcd730c2371c9a4b2779eca30",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(a) 5 marks."
+          },
+          {
+            "page": 17,
+            "text": "The  frieze  was  located  above  the  inner  row  of  columns,  inside  the"
+          },
+          {
+            "page": 17,
+            "text": "peristyle/colonnade. (Candidates may use a sketch to indicate the position)"
+          }
+        ]
+      },
+      "requirements": "Whole5 for location; a sketch is optional, not compulsory.",
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ivb",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(b)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What important event is thought to be depicted on the Parthenon frieze?",
+        "textSha256": "4142450fa0200e827af99c91e3998ba9d385ba59ade18036ff66abbeffa90ed2",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What important event is thought to be depicted on the Parthenon frieze?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   What important event is thought to be depicted on the Parthenon frieze?                            (5)",
+        "textSha256": "903cf3d39200ee71c5fba9b13968207bcc229a1dbb520a920c5cfc7912487cd4",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   What important event is thought to be depicted on the Parthenon frieze?                            (5)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+        "textSha256": "c4995bbfecebcc3e64b3e31c3fa330a7ce317306b6111b9f8bd0a671ef3dd019",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(b) 5 marks.\nIt is thought to depict the procession of the Great Panathenaic Procession where the\nfolded peplos is being presented to Athene.",
+        "textSha256": "ba0bacbaa8e7d5367657016aea85af46bbc33d4ebd2d30cab052e639244553e1",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(b) 5 marks."
+          },
+          {
+            "page": 17,
+            "text": "It is thought to depict the procession of the Great Panathenaic Procession where the"
+          },
+          {
+            "page": 17,
+            "text": "folded peplos is being presented to Athene."
+          }
+        ]
+      },
+      "requirements": "Whole5 for the Great Panathenaic Procession. Peplos context retained; no additional priced task.",
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ivc",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(c)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Give a description of the Parthenon frieze.",
+        "textSha256": "f97f4cc609187776bb1af17a1d11942789a6a16c79402b537f18ae59236ac18c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Give a description of the Parthenon frieze."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   Give a description of the Parthenon frieze.                                                       (20)",
+        "textSha256": "c777368bdbf893286bd8e87176dd9beb4e185eca5c18eca62583208a604f7c9a",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   Give a description of the Parthenon frieze.                                                       (20)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+        "textSha256": "c4995bbfecebcc3e64b3e31c3fa330a7ce317306b6111b9f8bd0a671ef3dd019",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          17
+        ],
+        "text": "(c) 20 marks. Three aspects fully described: 7, 7, 6.\nIt shows the seated deities above the east (entrance) side. They are in relaxed, easy\nand varied poses, each with an identifying feature. Next to them are maidens and\nofficials (including the child with the peplos).However the procession was shown\nforming up in the west porch and proceeding along both north and south sides of the\ntemple towards the east. There are burghers, water-bearers, musicians, charioteers,\nanimal sacrifices and horsemen. Massed cavalcades thunder along. Overlapping\nranks of horses give the illusion of depth although it is carved in bas (or shallow\nrelief) at its deepest 6cm.A man wearing a helmet and carrying a shield leaps on and\noff one chariot as it races along. There is a more dignified feel to the procession as it\nnears end. Sacrificial victims are led at a stately pace. One heifer raises its head in\nmild protest. Women, girls and gods are depicted on the east frieze.",
+        "textSha256": "b9bb7c068eef24b037c977e5f45f8c794c58280bdefcd89cee80264235e07bcb",
+        "lines": [
+          {
+            "page": 17,
+            "text": "(c) 20 marks. Three aspects fully described: 7, 7, 6."
+          },
+          {
+            "page": 17,
+            "text": "It shows the seated deities above the east (entrance) side. They are in relaxed, easy"
+          },
+          {
+            "page": 17,
+            "text": "and varied poses, each with an identifying feature. Next to them are maidens and"
+          },
+          {
+            "page": 17,
+            "text": "officials (including the child with the peplos).However the procession was shown"
+          },
+          {
+            "page": 17,
+            "text": "forming up in the west porch and proceeding along both north and south sides of the"
+          },
+          {
+            "page": 17,
+            "text": "temple towards the east. There are burghers, water-bearers, musicians, charioteers,"
+          },
+          {
+            "page": 17,
+            "text": "animal sacrifices and horsemen. Massed cavalcades thunder along. Overlapping"
+          },
+          {
+            "page": 17,
+            "text": "ranks of horses give the illusion of depth although it is carved in bas (or shallow"
+          },
+          {
+            "page": 17,
+            "text": "relief) at its deepest 6cm.A man wearing a helmet and carrying a shield leaps on and"
+          },
+          {
+            "page": 17,
+            "text": "off one chariot as it races along. There is a more dignified feel to the procession as it"
+          },
+          {
+            "page": 17,
+            "text": "nears end. Sacrificial victims are led at a stately pace. One heifer raises its head in"
+          },
+          {
+            "page": 17,
+            "text": "mild protest. Women, girls and gods are depicted on the east frieze."
+          }
+        ]
+      },
+      "requirements": "Three fully described aspects7,7,6; complete procession account and relief-depth description retained.",
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t8ivd",
+      "topic": 8,
+      "paperAddress": "Topic 8 (iv)(d)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Do you agree with the general view that the frieze represents the high point of Classical Greek art?\nGive reasons for your answer.",
+        "textSha256": "3c25ce83ac12a04920eb5e9b97d2e40ce75d6f6a832b079f8ea0a2ec536aa4b0",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Do you agree with the general view that the frieze represents the high point of Classical Greek art?"
+          },
+          {
+            "page": 5,
+            "text": "Give reasons for your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(d)  Do you agree with the general view that the frieze represents the high point of Classical Greek art?\nGive reasons for your answer.                                                                   (20)",
+        "textSha256": "31ee9866d878800bea4cf02208ac281c8a9965cce2716723cb4f086a0f825239",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(d)  Do you agree with the general view that the frieze represents the high point of Classical Greek art?"
+          },
+          {
+            "page": 5,
+            "text": "Give reasons for your answer.                                                                   (20)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+        "textSha256": "c4995bbfecebcc3e64b3e31c3fa330a7ce317306b6111b9f8bd0a671ef3dd019",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          18
+        ],
+        "text": "(d) 20 marks. Two fully developed points 10,10, as to why they agree/disagree\nwith direct reference to the Parthenon frieze. Candidates may also make\nreference to other pieces of art to support their argument.\nIt is certainly open to candidates to argue with this, but on the assumption that they\nwill agree, the following points could be made: the varied and natural poses of the\nfigures, not all facing the same direction, some moving quickly, others slowly, some\nstatic;  the sense of perspective or 3D where, even though the relief is so shallow,\nthere is a great sense of depth (at its most obvious in the lines of horses); the drapery\nis beautifully depicted in flowing folds of great elegance, very  full, but also\nrevealing the bodies underneath.",
+        "textSha256": "9fa134a1d2c9c50862009746e9165338f76c239d07c66b8fe8b1f8f300abd566",
+        "lines": [
+          {
+            "page": 18,
+            "text": "(d) 20 marks. Two fully developed points 10,10, as to why they agree/disagree"
+          },
+          {
+            "page": 18,
+            "text": "with direct reference to the Parthenon frieze. Candidates may also make"
+          },
+          {
+            "page": 18,
+            "text": "reference to other pieces of art to support their argument."
+          },
+          {
+            "page": 18,
+            "text": "It is certainly open to candidates to argue with this, but on the assumption that they"
+          },
+          {
+            "page": 18,
+            "text": "will agree, the following points could be made: the varied and natural poses of the"
+          },
+          {
+            "page": 18,
+            "text": "figures, not all facing the same direction, some moving quickly, others slowly, some"
+          },
+          {
+            "page": 18,
+            "text": "static;  the sense of perspective or 3D where, even though the relief is so shallow,"
+          },
+          {
+            "page": 18,
+            "text": "there is a great sense of depth (at its most obvious in the lines of horses); the drapery"
+          },
+          {
+            "page": 18,
+            "text": "is beautifully depicted in flowing folds of great elegance, very  full, but also"
+          },
+          {
+            "page": 18,
+            "text": "revealing the bodies underneath."
+          }
+        ]
+      },
+      "requirements": "Two supported reasons10,10 for agreement OR disagreement, directly referring to the frieze. Other art may support the argument; no correct mandatory stance.",
+      "requiredPaperXFigure": "D",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ia",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(a)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Summarise Socrates’ views on physical education in his ideal state.",
+        "textSha256": "92069cb1d80ca1899031074c2ed3c264abfa650d6c7a90d0da943e90468fb811",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Summarise Socrates’ views on physical education in his ideal state."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)   Summarise Socrates’ views on physical education in his ideal state.                                (30)",
+        "textSha256": "c438f5f6b296d5d3143c34038a460507cf55b389bf90e590d50dd08c7fa2549f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)   Summarise Socrates’ views on physical education in his ideal state.                                (30)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          18
+        ],
+        "text": "(a) 30 marks. Three points of explanation of Socrates’ views: 10, 10, 10.\nPhysical education is seen as essential for the development of balanced people. The\nmind is more important, but when it is properly trained, physical training will follow\nnaturally.  It will result in discipline and resilience, drunkenness (and girlfriends and\nthe wrong kinds of music) will be avoided. Men will be fitter, more energetic and\nalert. Guardians should not train like ordinary athletes. A better-adjusted training\nregime is needed for soldier-athletes to make them watchful, observant, healthy,\nable  to endure the  inevitable changes of  diet and temperature on campaign.\nEmphasis on training for war. He urges looking after one’s health. He warns against\nthe idle life and filling our bodies with gases and fluids, like a stagnant pool, and\ndriving the medical profession to invent names for our diseases like flatulence and\ncatarrh.",
+        "textSha256": "bddda2c7ae29479ea2e789e9fe8c6df75bf04962cae847a34bfc52b4936901a4",
+        "lines": [
+          {
+            "page": 18,
+            "text": "(a) 30 marks. Three points of explanation of Socrates’ views: 10, 10, 10."
+          },
+          {
+            "page": 18,
+            "text": "Physical education is seen as essential for the development of balanced people. The"
+          },
+          {
+            "page": 18,
+            "text": "mind is more important, but when it is properly trained, physical training will follow"
+          },
+          {
+            "page": 18,
+            "text": "naturally.  It will result in discipline and resilience, drunkenness (and girlfriends and"
+          },
+          {
+            "page": 18,
+            "text": "the wrong kinds of music) will be avoided. Men will be fitter, more energetic and"
+          },
+          {
+            "page": 18,
+            "text": "alert. Guardians should not train like ordinary athletes. A better-adjusted training"
+          },
+          {
+            "page": 18,
+            "text": "regime is needed for soldier-athletes to make them watchful, observant, healthy,"
+          },
+          {
+            "page": 18,
+            "text": "able  to endure the  inevitable changes of  diet and temperature on campaign."
+          },
+          {
+            "page": 18,
+            "text": "Emphasis on training for war. He urges looking after one’s health. He warns against"
+          },
+          {
+            "page": 18,
+            "text": "the idle life and filling our bodies with gases and fluids, like a stagnant pool, and"
+          },
+          {
+            "page": 18,
+            "text": "driving the medical profession to invent names for our diseases like flatulence and"
+          },
+          {
+            "page": 18,
+            "text": "catarrh."
+          }
+        ]
+      },
+      "requirements": "Three explanatory points10,10,10 on physical education; all guidance and soldier-athlete distinction retained.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ib",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(b)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What kind of diet does Socrates recommend for those in training?",
+        "textSha256": "89021b0d7ffc5a2f44017dbd2428b4a018278c99ef2298c23aab0fc92bf00daa",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What kind of diet does Socrates recommend for those in training?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   What kind of diet does Socrates recommend for those in training?                                 (10)",
+        "textSha256": "01007c8aacdcc3260255e4ddd6cbf00d48179269942f9319b12d861de122cd7e",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   What kind of diet does Socrates recommend for those in training?                                 (10)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t9ia",
+        "required": "physical education in his ideal state",
+        "reason": "training is the physical education described by Socrates in the parent task"
+      },
+      "scheme": {
+        "physicalPages": [
+          18
+        ],
+        "text": "(b) 10 marks. Reference must be made to two aspects of the diet: 5, 5.\nRoast meat, no Syracusan spices or Attic confectionary. Nothing too fussy and all in\nmoderation.",
+        "textSha256": "a1388226e5cbc6fc4b406f40ad12d4d4736d9b8a5706c28d1369ed92fdfad3dc",
+        "lines": [
+          {
+            "page": 18,
+            "text": "(b) 10 marks. Reference must be made to two aspects of the diet: 5, 5."
+          },
+          {
+            "page": 18,
+            "text": "Roast meat, no Syracusan spices or Attic confectionary. Nothing too fussy and all in"
+          },
+          {
+            "page": 18,
+            "text": "moderation."
+          }
+        ]
+      },
+      "requirements": "Two aspects of the diet5,5. Carry physical-education/ideal-state context from(a); examples are not all compulsory.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ic",
+      "topic": 9,
+      "paperAddress": "Topic 9 (i)(c)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        7,
+        3
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Do you think Socrates’ views on physical education would be acceptable in today’s world?\nGive reasons for your answer.",
+        "textSha256": "520ad463592843980ec77ef958ff8d56ed4190089bb8c1cc9a966129ba1c0cf6",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Do you think Socrates’ views on physical education would be acceptable in today’s world?"
+          },
+          {
+            "page": 6,
+            "text": "Give reasons for your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)  Do you think Socrates’ views on physical education would be acceptable in today’s world?\nGive reasons for your answer.                                                                    (10)",
+        "textSha256": "248f3fb01922a057a0ad2a2320539137f1fc7d0400f14e82f068ffce2174d750",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)  Do you think Socrates’ views on physical education would be acceptable in today’s world?"
+          },
+          {
+            "page": 6,
+            "text": "Give reasons for your answer.                                                                    (10)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t9ia",
+        "required": "physical education in his ideal state",
+        "reason": "keep the scope of the views being evaluated"
+      },
+      "scheme": {
+        "physicalPages": [
+          18
+        ],
+        "text": "(c) 10 marks: 7, 3. This question calls for ‘reasons’ so more than one point is\nrequired.\nCandidates may agree or not as long as it is backed up with a valid reference.",
+        "textSha256": "fa21a79a49190ac7a1dfbdeaa5e9aa3f80dce0c7aa8c6f18de18155513b3c67b",
+        "lines": [
+          {
+            "page": 18,
+            "text": "(c) 10 marks: 7, 3. This question calls for ‘reasons’ so more than one point is"
+          },
+          {
+            "page": 18,
+            "text": "required."
+          },
+          {
+            "page": 18,
+            "text": "Candidates may agree or not as long as it is backed up with a valid reference."
+          }
+        ]
+      },
+      "requirements": "Published7,3; source requires more than one reason and valid reference. It does NOT assign7 to agreement and3 to explanation. Either conclusion is permitted.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ii",
+      "topic": 9,
+      "paperAddress": "Topic 9 (ii)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?\nGive reasons for your answer.",
+        "textSha256": "ca90f4a4705466711fff6e7b70809bfa39d1257a90dc32fb149f7f6bd9d8d753",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?"
+          },
+          {
+            "page": 6,
+            "text": "Give reasons for your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?\nGive reasons for your answer.                                                                         (50)",
+        "textSha256": "fd16173ae8046a91878f13c63f3fa6a65173a2c0533976912846af4f6c7e08a6",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?"
+          },
+          {
+            "page": 6,
+            "text": "Give reasons for your answer.                                                                         (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          18
+        ],
+        "text": "50 marks.  Four developed points: 13, 13, 12, 12.  Answers must include\nreference to his austerity for full marks.\nCandidates may agree or disagree. Main points might include: Dion meant well and\nwanted the best for his people. He was clever, principled and brave as well as\ndevoted to Plato’s ideas. He did do his best. He lived a modest, frugal life and tried\nto get Dionysius I and Dionysius II to rule according to Plato’s principles. He was\ngood to the Syracusans and forgave them their poor treatment of him “overcoming\nanger, envy and the spirit of rivalry”.  However, on the other side, he was very\npriggish, austere and unbending. He was extremely critical of others who did not\nmeet his own high standards.",
+        "textSha256": "88b96cc4ea6bdc4978cdc373f1a687aa414374e6a71a86a9f8fe6e3acc908e1f",
+        "lines": [
+          {
+            "page": 18,
+            "text": "50 marks.  Four developed points: 13, 13, 12, 12.  Answers must include"
+          },
+          {
+            "page": 18,
+            "text": "reference to his austerity for full marks."
+          },
+          {
+            "page": 18,
+            "text": "Candidates may agree or disagree. Main points might include: Dion meant well and"
+          },
+          {
+            "page": 18,
+            "text": "wanted the best for his people. He was clever, principled and brave as well as"
+          },
+          {
+            "page": 18,
+            "text": "devoted to Plato’s ideas. He did do his best. He lived a modest, frugal life and tried"
+          },
+          {
+            "page": 18,
+            "text": "to get Dionysius I and Dionysius II to rule according to Plato’s principles. He was"
+          },
+          {
+            "page": 18,
+            "text": "good to the Syracusans and forgave them their poor treatment of him “overcoming"
+          },
+          {
+            "page": 18,
+            "text": "anger, envy and the spirit of rivalry”.  However, on the other side, he was very"
+          },
+          {
+            "page": 18,
+            "text": "priggish, austere and unbending. He was extremely critical of others who did not"
+          },
+          {
+            "page": 18,
+            "text": "meet his own high standards."
+          }
+        ]
+      },
+      "requirements": "Four developed points13,13,12,12; reference to Dion’s austerity required for full marks. Either judgement accepted.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iii",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iii)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”\nHow does Socrates refute Adeimantus’ allegation against philosophers?",
+        "textSha256": "af985c6ddb8784fc8a81e7aede67c3b082618e70fe98a98985633a39cccd061d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”"
+          },
+          {
+            "page": 6,
+            "text": "How does Socrates refute Adeimantus’ allegation against philosophers?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”\nHow does Socrates refute Adeimantus’ allegation against philosophers?                                  (50)",
+        "textSha256": "f97ca24bc541a2d28ab534e03ef65b9d78905fbec3b5b1b4b4d81efcacbb09fe",
+        "lines": [
+          {
+            "page": 6,
+            "text": "In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”"
+          },
+          {
+            "page": 6,
+            "text": "How does Socrates refute Adeimantus’ allegation against philosophers?                                  (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          18,
+          19
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12.\nSocrates blames democratic society for the uselessness of philosophy. He uses the\nSea Captain simile to show how society does not value its philosophers. He says\nthat the study of philosophy is very difficult and takes a long time; therefore  it\nshould be undertaken only by those who are exceptional.  He says that even\npotentially good philosophers may be corrupted by the evils of society – good looks,\nmoney, public acclaim and the lures of popular success. He says there are bad\nphilosophers who give philosophy itself a bad name and singles out the Sophists\nwho claim to teach philosophy but do not. Thus true philosophers are highly useful,\nbut those who just pretend to study it give all of them a bad reputation. The Large\nand Powerful Animal myth may be included here too.",
+        "textSha256": "51146d79b51647a1c588bddb2ebe98ec6623f586d079f80dc91d7f3f630e2429",
+        "lines": [
+          {
+            "page": 18,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12."
+          },
+          {
+            "page": 18,
+            "text": "Socrates blames democratic society for the uselessness of philosophy. He uses the"
+          },
+          {
+            "page": 18,
+            "text": "Sea Captain simile to show how society does not value its philosophers. He says"
+          },
+          {
+            "page": 18,
+            "text": "that the study of philosophy is very difficult and takes a long time; therefore  it"
+          },
+          {
+            "page": 18,
+            "text": "should be undertaken only by those who are exceptional.  He says that even"
+          },
+          {
+            "page": 18,
+            "text": "potentially good philosophers may be corrupted by the evils of society – good looks,"
+          },
+          {
+            "page": 19,
+            "text": "money, public acclaim and the lures of popular success. He says there are bad"
+          },
+          {
+            "page": 19,
+            "text": "philosophers who give philosophy itself a bad name and singles out the Sophists"
+          },
+          {
+            "page": 19,
+            "text": "who claim to teach philosophy but do not. Thus true philosophers are highly useful,"
+          },
+          {
+            "page": 19,
+            "text": "but those who just pretend to study it give all of them a bad reputation. The Large"
+          },
+          {
+            "page": 19,
+            "text": "and Powerful Animal myth may be included here too."
+          }
+        ]
+      },
+      "requirements": "Four developed points13,13,12,12; complete physical18→19 continuation including Sophists and Large and Powerful Animal myth.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9iva",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iv)(a)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "According to Socrates, how did primitive society originate?",
+        "textSha256": "64b30443921ca9a96715126d787d11aa7d976eed7706b39ecad09202513f2649",
+        "lines": [
+          {
+            "page": 6,
+            "text": "According to Socrates, how did primitive society originate?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)   According to Socrates, how did primitive society originate?                                        (20)",
+        "textSha256": "262f992f575683314747af28723c55eaf9aee91713ba34262ab0bc154c68ad0d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)   According to Socrates, how did primitive society originate?                                        (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          19
+        ],
+        "text": "(a) 20 marks. Two developed points: 10, 10.\nSocrates explains that all humans are dependent; none of us is fully self-sufficient.\nTherefore, it makes sense for us to gather into groups and to each use our personal\naptitude for the good of the community.  Essentially he says that there should be\nonly a few types of worker: farmer; shoemaker; weaver and maybe a few others.\nThe common good is paramount.",
+        "textSha256": "e6beed937b85e1bc5e76b6e7872ccc51847e4d0051af8a7cbe5ff79933e10277",
+        "lines": [
+          {
+            "page": 19,
+            "text": "(a) 20 marks. Two developed points: 10, 10."
+          },
+          {
+            "page": 19,
+            "text": "Socrates explains that all humans are dependent; none of us is fully self-sufficient."
+          },
+          {
+            "page": 19,
+            "text": "Therefore, it makes sense for us to gather into groups and to each use our personal"
+          },
+          {
+            "page": 19,
+            "text": "aptitude for the good of the community.  Essentially he says that there should be"
+          },
+          {
+            "page": 19,
+            "text": "only a few types of worker: farmer; shoemaker; weaver and maybe a few others."
+          },
+          {
+            "page": 19,
+            "text": "The common good is paramount."
+          }
+        ]
+      },
+      "requirements": "Two developed points10,10 on the origin of primitive society; listed occupations are illustrative, not extra cards.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ivb",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iv)(b)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Summarise Socrates’ explanation of how the primitive community developed into a\n“civilised community.”",
+        "textSha256": "dc8d4cc9d5856481072d35c5ea013b8c5e0a9b04d7c4a675bf99cce208dbd783",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Summarise Socrates’ explanation of how the primitive community developed into a"
+          },
+          {
+            "page": 6,
+            "text": "“civilised community.”"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Summarise Socrates’ explanation of how the primitive community developed into a\n“civilised community.”                                                                           (20)",
+        "textSha256": "2591866c5bab2d3a55da9d596eaf27fd5daae2ac96d75c76b9c891aded9efbe2",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Summarise Socrates’ explanation of how the primitive community developed into a"
+          },
+          {
+            "page": 6,
+            "text": "“civilised community.”                                                                           (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          19
+        ],
+        "text": "(b) 20 marks. Two developed points: 10, 10.\nGlaucon says that this society would be too basic so Socrates says that typically, we\ngo on to improve our standards to include more refined and luxurious items (food,\nfurniture, perfume ...etc). This, in turn, leads to the formation of larger cities, bigger\ncommunities and the need for more land.  It also leads to a greater specialisation and\nvariety of professions and trades.",
+        "textSha256": "fb9b59a77537d6c957dc019453b8ad230b779f897710e05cf4153d7beb87a3ea",
+        "lines": [
+          {
+            "page": 19,
+            "text": "(b) 20 marks. Two developed points: 10, 10."
+          },
+          {
+            "page": 19,
+            "text": "Glaucon says that this society would be too basic so Socrates says that typically, we"
+          },
+          {
+            "page": 19,
+            "text": "go on to improve our standards to include more refined and luxurious items (food,"
+          },
+          {
+            "page": 19,
+            "text": "furniture, perfume ...etc). This, in turn, leads to the formation of larger cities, bigger"
+          },
+          {
+            "page": 19,
+            "text": "communities and the need for more land.  It also leads to a greater specialisation and"
+          },
+          {
+            "page": 19,
+            "text": "variety of professions and trades."
+          }
+        ]
+      },
+      "requirements": "Two developed points10,10 on transition from primitive to civilised community; preserve source expansion and trade context.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t9ivc",
+      "topic": 9,
+      "paperAddress": "Topic 9 (iv)(c)",
+      "schemePrintedQuestionLabel": "iv",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "According to Socrates, why is war inevitable in this “civilised community”?",
+        "textSha256": "d2c9cc2147d53155e92949487c24adfe60b94a2edc0de2f27fe89e5a07545dcd",
+        "lines": [
+          {
+            "page": 6,
+            "text": "According to Socrates, why is war inevitable in this “civilised community”?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)   According to Socrates, why is war inevitable in this “civilised community”?                        (10)",
+        "textSha256": "1cce9e0f912b70a9ef6eb6d1726489b4a47d4fbe3ab14864137dad2b4611af19",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)   According to Socrates, why is war inevitable in this “civilised community”?                        (10)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          19
+        ],
+        "text": "(c)10 marks. One developed point.\nThe growth of large cities means there is a greater demand for food and other goods,\nthis leads to a desire for more land (which belongs to one’s neighbour and has to be\nfought for) and also for competition with neighbouring communities for trade.\nHence the need for armies.",
+        "textSha256": "dcb89485b15264a2489eeb79289bc5df997a362c4677b458947ed4cc08896bba",
+        "lines": [
+          {
+            "page": 19,
+            "text": "(c)10 marks. One developed point."
+          },
+          {
+            "page": 19,
+            "text": "The growth of large cities means there is a greater demand for food and other goods,"
+          },
+          {
+            "page": 19,
+            "text": "this leads to a desire for more land (which belongs to one’s neighbour and has to be"
+          },
+          {
+            "page": 19,
+            "text": "fought for) and also for competition with neighbouring communities for trade."
+          },
+          {
+            "page": 19,
+            "text": "Hence the need for armies."
+          }
+        ]
+      },
+      "requirements": "One developed point10 on the causes of war. Do not separately price demand,land,trade and armies.",
+      "requiredPaperXFigure": null,
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(a)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 15,
+      "publishedAllocations": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Identify the features at aa, c, f, g, k.",
+        "textSha256": "e36b3b21ab44e3bd9c6c3daddb27b98bca47ccdae73d2fd514dd6e49de948ce1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Identify the features at aa, c, f, g, k."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)    Identify the features at aa, c, f, g, k.                                                             (15)",
+        "textSha256": "9cdb089fcefd8c5e975340e261d7b00a02c096c5e4fcc5e1bc4ea70e09ab99a9",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)    Identify the features at aa, c, f, g, k.                                                             (15)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+        "textSha256": "c9790cf7655f6d46edbb714bb48269a53d2ac8ac540005c4123523157c0ada5b",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          19
+        ],
+        "text": "(a) 15 marks: 3, 3, 3, 3, 3.\naa= the decumanus; c = the forum; f = market; g = theatre; k = Severan forum.",
+        "textSha256": "82d73e61debf8456e1ac4a2cf05cf40b453fc4ccb2e34c30dd19fe772b1a87f4",
+        "lines": [
+          {
+            "page": 19,
+            "text": "(a) 15 marks: 3, 3, 3, 3, 3."
+          },
+          {
+            "page": 19,
+            "text": "aa= the decumanus; c = the forum; f = market; g = theatre; k = Severan forum."
+          }
+        ]
+      },
+      "requirements": "FIVE identified features at3 each:aa decumanus,c forum,f market,g theatre,k Severan forum. aa are the two endpoints of one road label. Preserve the corrected five-award reading; total15.",
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "namedCriteria": [
+        {
+          "label": "aa",
+          "marks": 3
+        },
+        {
+          "label": "c",
+          "marks": 3
+        },
+        {
+          "label": "f",
+          "marks": 3
+        },
+        {
+          "label": "g",
+          "marks": 3
+        },
+        {
+          "label": "k",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(b)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 25,
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Using the plan, give a brief history of the two main stages in the development of the town and its\npublic buildings.",
+        "textSha256": "8b503fe23942cc21a15a583d3675cd9c6d730f04bdf05883307c010133b10e83",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Using the plan, give a brief history of the two main stages in the development of the town and its"
+          },
+          {
+            "page": 6,
+            "text": "public buildings."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Using the plan, give a brief history of the two main stages in the development of the town and its\npublic buildings.                                                                                (25)",
+        "textSha256": "a2fb05defb62e6c7a159c5f488bb1168652b1a705883fe8e48cdd395d3082e4a",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Using the plan, give a brief history of the two main stages in the development of the town and its"
+          },
+          {
+            "page": 6,
+            "text": "public buildings.                                                                                (25)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+        "textSha256": "c9790cf7655f6d46edbb714bb48269a53d2ac8ac540005c4123523157c0ada5b",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          19,
+          20
+        ],
+        "text": "(b) 25 marks. Two developed points: 13, 12.\nThe two obvious ‘main stages’ are the development which took place during\nthe reigns of Augustus and Tiberius and the development which took place in\nthe reign of Septimius Severus. Some marks will also be awarded for the\ndevelopment of the baths of Hadrian and the Hunting Baths.\nFirst built on the site of a Phoenician settlement on the coast of Tripolitania. A\npromontory by a harbour.  Early town was built in chessboard pattern in the\nAugustan era.  Forum, basilica with four sided colonnade.  Opposite side of the\nforum had three temples, central one dedicated to Augustus and Rome.  It stood on a\nhigh podium. Near this was the market (with its two circular halls and stones with\nmeasures marked on them) and the theatre.\nThen there was the southerly extension which goes in line with the bend in the\ncardo.  It is more rectangular in shape.  Its fortifications are maybe as early as AD\n69 (a local Berber tribe attacked then). But the main building work was from about\n109 -10 when the city received the rank of colonia. Under Hadrian, a fine new bath\nbuilding was built but  it was under Septimius Severus that the rally splendid\ncolonnaded street, forum and basilica were built. He came from Lepcis. Forum is\nenormous – 1,000 by 600 ft. Columns with arches, huge basilica with two apses,\n100 ft high. Columns of red Egyptian granite and green Euboean marble, pilasters of\nwhite marble, carvings of Dionysus and Hercules.  There  is also a four way\ntriumphal arch at the junction of cardo and decumanus. The hunting baths are also\nof interest, with notable domes and vaults.",
+        "textSha256": "fa78d328407360023966e699dd5bf94cc1fa2473144de8e45f21f57ca6249a39",
+        "lines": [
+          {
+            "page": 19,
+            "text": "(b) 25 marks. Two developed points: 13, 12."
+          },
+          {
+            "page": 19,
+            "text": "The two obvious ‘main stages’ are the development which took place during"
+          },
+          {
+            "page": 19,
+            "text": "the reigns of Augustus and Tiberius and the development which took place in"
+          },
+          {
+            "page": 19,
+            "text": "the reign of Septimius Severus. Some marks will also be awarded for the"
+          },
+          {
+            "page": 19,
+            "text": "development of the baths of Hadrian and the Hunting Baths."
+          },
+          {
+            "page": 19,
+            "text": "First built on the site of a Phoenician settlement on the coast of Tripolitania. A"
+          },
+          {
+            "page": 19,
+            "text": "promontory by a harbour.  Early town was built in chessboard pattern in the"
+          },
+          {
+            "page": 19,
+            "text": "Augustan era.  Forum, basilica with four sided colonnade.  Opposite side of the"
+          },
+          {
+            "page": 19,
+            "text": "forum had three temples, central one dedicated to Augustus and Rome.  It stood on a"
+          },
+          {
+            "page": 19,
+            "text": "high podium. Near this was the market (with its two circular halls and stones with"
+          },
+          {
+            "page": 19,
+            "text": "measures marked on them) and the theatre."
+          },
+          {
+            "page": 19,
+            "text": "Then there was the southerly extension which goes in line with the bend in the"
+          },
+          {
+            "page": 19,
+            "text": "cardo.  It is more rectangular in shape.  Its fortifications are maybe as early as AD"
+          },
+          {
+            "page": 19,
+            "text": "69 (a local Berber tribe attacked then). But the main building work was from about"
+          },
+          {
+            "page": 19,
+            "text": "109 -10 when the city received the rank of colonia. Under Hadrian, a fine new bath"
+          },
+          {
+            "page": 19,
+            "text": "building was built but  it was under Septimius Severus that the rally splendid"
+          },
+          {
+            "page": 19,
+            "text": "colonnaded street, forum and basilica were built. He came from Lepcis. Forum is"
+          },
+          {
+            "page": 19,
+            "text": "enormous – 1,000 by 600 ft. Columns with arches, huge basilica with two apses,"
+          },
+          {
+            "page": 19,
+            "text": "100 ft high. Columns of red Egyptian granite and green Euboean marble, pilasters of"
+          },
+          {
+            "page": 20,
+            "text": "white marble, carvings of Dionysus and Hercules.  There  is also a four way"
+          },
+          {
+            "page": 20,
+            "text": "triumphal arch at the junction of cardo and decumanus. The hunting baths are also"
+          },
+          {
+            "page": 20,
+            "text": "of interest, with notable domes and vaults."
+          }
+        ]
+      },
+      "requirements": "Two developed points13,12 on two main development stages; Hadrian/Hunting Baths may also earn marks. Complete physical19→20 continuation required.",
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ic",
+      "topic": 10,
+      "paperAddress": "Topic 10 (i)(c)",
+      "schemePrintedQuestionLabel": "i",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.”",
+        "textSha256": "2de2d9dcb2a256baeb53437b1e8e86b1eb0946fe52ebbe986153599ff710a0b3",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.”"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)   Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.”    (10)",
+        "textSha256": "59a1005581ad339ab2c2d54922d6103cfd9508c6b4d3d04ed1cba12d637355c4",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)   Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.”    (10)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+        "textSha256": "c9790cf7655f6d46edbb714bb48269a53d2ac8ac540005c4123523157c0ada5b",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(c) 10 marks. One developed point.\nAt the same period, the harbour at the mouth of the Wadi Lebda was reconstructed\n(24 acres of a basin with quays, warehouses, temple, watchtower, lighthouse), but\nthere are no signs of use, the harbour quickly silted up.",
+        "textSha256": "4ff48c3caf53aee6793646b784622a89638e983d8d8981d2203ab9798ede63d5",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(c) 10 marks. One developed point."
+          },
+          {
+            "page": 20,
+            "text": "At the same period, the harbour at the mouth of the Wadi Lebda was reconstructed"
+          },
+          {
+            "page": 20,
+            "text": "(24 acres of a basin with quays, warehouses, temple, watchtower, lighthouse), but"
+          },
+          {
+            "page": 20,
+            "text": "there are no signs of use, the harbour quickly silted up."
+          }
+        ]
+      },
+      "requirements": "One developed point10; complete harbour history and silting explanation retained.",
+      "requiredPaperXFigure": "E",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(a)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Name the emperor whose colossal statue is located in the apse.",
+        "textSha256": "7804ab45edc066ad9c7caf9b47f615fe68cec4e17270a05596e9b852a32811f8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Name the emperor whose colossal statue is located in the apse."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)  Name the emperor whose colossal statue is located in the apse.                                        (5)",
+        "textSha256": "30f8a48370dabbcd24639a81018c877290317c696013fe2e7d3d5dbecaa19bec",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)  Name the emperor whose colossal statue is located in the apse.                                        (5)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+        "textSha256": "cc49a0cc82992a0449dc82640e288f099ad84a3122d1d68335eb37983edf6cf5",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(a) 5 marks.\nThe Emperor Constantine.",
+        "textSha256": "4e48ed5a5012b1e9af909ff8136463c055819612407f97396497b6e3acbfb5b0",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(a) 5 marks."
+          },
+          {
+            "page": 20,
+            "text": "The Emperor Constantine."
+          }
+        ]
+      },
+      "requirements": "Constantine,5. Reconstructed interior and common Basilica Nova stem retained.",
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(b)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 25,
+      "publishedAllocations": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Give a full description of the Basilica Nova.",
+        "textSha256": "1a6ef609cd35f423df432930b5930e4803ab02d938a72430df375bff8b0a659f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Give a full description of the Basilica Nova."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Give a full description of the Basilica Nova.                                                      (25)",
+        "textSha256": "3f8c48642651482631db0f9bfbe2556fa3dd5821189b93cb266e6c9981b6bf03",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Give a full description of the Basilica Nova.                                                      (25)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+        "textSha256": "cc49a0cc82992a0449dc82640e288f099ad84a3122d1d68335eb37983edf6cf5",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(b) 25 marks. A full description to include five features: 5, 5, 5, 5, 5.\nIt is in the Roman Forum.  Begun by Maxentius and finished after AD 313 by\nConstantine. Three massive cross vaults of the nave rise to 114 ft. A broad aisle on\neach side consists of three arched bays, the partition walls of which support the\ncross vaults. These walls are fronted on the nave side by massive Corinthian\ncolumns. The arched bays are linked by arched doorways flanked by arched niches\nwhich contained statuary. The many arched windows provide great natural light\nwhich must have lit the splendid interior with a kaleidoscope of coloured marble.\nThe ceilings were decorated with octagonal coffering.  There was an apse at the\nwestern end, and at the east end there was an entrance lobby with five doorways.\nThe structure was roofed with bronze tiles.  Constantine added an apse on the north\nside and another entrance on the south side.",
+        "textSha256": "1e87f459c0643e283e076fa3d7c8b6b51fb1cd6cc3c388c99e06ee629ca19fe1",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(b) 25 marks. A full description to include five features: 5, 5, 5, 5, 5."
+          },
+          {
+            "page": 20,
+            "text": "It is in the Roman Forum.  Begun by Maxentius and finished after AD 313 by"
+          },
+          {
+            "page": 20,
+            "text": "Constantine. Three massive cross vaults of the nave rise to 114 ft. A broad aisle on"
+          },
+          {
+            "page": 20,
+            "text": "each side consists of three arched bays, the partition walls of which support the"
+          },
+          {
+            "page": 20,
+            "text": "cross vaults. These walls are fronted on the nave side by massive Corinthian"
+          },
+          {
+            "page": 20,
+            "text": "columns. The arched bays are linked by arched doorways flanked by arched niches"
+          },
+          {
+            "page": 20,
+            "text": "which contained statuary. The many arched windows provide great natural light"
+          },
+          {
+            "page": 20,
+            "text": "which must have lit the splendid interior with a kaleidoscope of coloured marble."
+          },
+          {
+            "page": 20,
+            "text": "The ceilings were decorated with octagonal coffering.  There was an apse at the"
+          },
+          {
+            "page": 20,
+            "text": "western end, and at the east end there was an entrance lobby with five doorways."
+          },
+          {
+            "page": 20,
+            "text": "The structure was roofed with bronze tiles.  Constantine added an apse on the north"
+          },
+          {
+            "page": 20,
+            "text": "side and another entrance on the south side."
+          }
+        ]
+      },
+      "requirements": "FIVE features5each, total25; existing generic allocation helper only allows2–4 parts, so a separate shared extension is needed before numeric import. Full description preserved.",
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iic",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(c)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What were basilicas used for?",
+        "textSha256": "de08f8d4c7ad4da456f764ef811c120d45e7ef53cfa2b846f8ad6a3a3f193a7e",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What were basilicas used for?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)  What were basilicas used for?                                                                    (10)",
+        "textSha256": "a543430846443253df545e3b83e72a78b98c316f9f938deab2d4c5f83f517c0d",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)  What were basilicas used for?                                                                    (10)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+        "textSha256": "cc49a0cc82992a0449dc82640e288f099ad84a3122d1d68335eb37983edf6cf5",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(c) 10 marks: 5, 5 for two uses.\nThe function of basilicas was basically as an indoor extension to the forum or\nmarket area. Its rough equivalent today would be the town hall.   It usually held\noffices and an area which could be used as a law court, a general business centre.",
+        "textSha256": "8b960edecda62cdebe9eaa964f5176d3499d7a4df502e49084127692a869abe0",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(c) 10 marks: 5, 5 for two uses."
+          },
+          {
+            "page": 20,
+            "text": "The function of basilicas was basically as an indoor extension to the forum or"
+          },
+          {
+            "page": 20,
+            "text": "market area. Its rough equivalent today would be the town hall.   It usually held"
+          },
+          {
+            "page": 20,
+            "text": "offices and an area which could be used as a law court, a general business centre."
+          }
+        ]
+      },
+      "requirements": "Two uses5,5, with all source alternatives retained. Not three compulsory uses or extra marks for each example.",
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iid",
+      "topic": 10,
+      "paperAddress": "Topic 10 (ii)(d)",
+      "schemePrintedQuestionLabel": "ii",
+      "labelAnomaly": false,
+      "totalMarks": 10,
+      "publishedAllocations": [
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "What was distinctive about the basilicas in British towns?",
+        "textSha256": "237e875f96fc5696dca46448da6c38f79a99a7937db140c86f55864afff94edf",
+        "lines": [
+          {
+            "page": 6,
+            "text": "What was distinctive about the basilicas in British towns?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(d)  What was distinctive about the basilicas in British towns?                                         (10)",
+        "textSha256": "5fb6ec110954d14f7f22e0f4186c0c90dcdd3fdc917735de4cbd439712e309cb",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(d)  What was distinctive about the basilicas in British towns?                                         (10)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+        "textSha256": "cc49a0cc82992a0449dc82640e288f099ad84a3122d1d68335eb37983edf6cf5",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(d) 10 marks. One distinctive feature.\nBasilicas in Britain tended to form one side of a square, enclosed forum.  It usually\nhad a range of offices at the back and its entrance was on the long side. It has its\nentrance on one of its long sides. Apse with tribunal at either end. This combination\nof hall and courtyard may have developed from the basic design of the headquarters\nof a typical military camp.",
+        "textSha256": "8cc2289a79b0ee034d58cef7ea5cfb3c422affced17604fc59f44b57c0349995",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(d) 10 marks. One distinctive feature."
+          },
+          {
+            "page": 20,
+            "text": "Basilicas in Britain tended to form one side of a square, enclosed forum.  It usually"
+          },
+          {
+            "page": 20,
+            "text": "had a range of offices at the back and its entrance was on the long side. It has its"
+          },
+          {
+            "page": 20,
+            "text": "entrance on one of its long sides. Apse with tribunal at either end. This combination"
+          },
+          {
+            "page": 20,
+            "text": "of hall and courtyard may have developed from the basic design of the headquarters"
+          },
+          {
+            "page": 20,
+            "text": "of a typical military camp."
+          }
+        ]
+      },
+      "requirements": "One distinctive feature10. The multiple source characteristics are alternatives/guidance, not separate10-mark awards.",
+      "requiredPaperXFigure": "F",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iiia",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iii)(a)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "In what ways is this sculpture typically Roman?",
+        "textSha256": "9c4ea8f2f0ceca8ae01492daac4c6b072c89af3b7b01b9a456ef4e193c12ebdf",
+        "lines": [
+          {
+            "page": 6,
+            "text": "In what ways is this sculpture typically Roman?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)    In what ways is this sculpture typically Roman?                                                  (25)",
+        "textSha256": "ea75340b77407fa15ea38cf7b8fdaf01918b49f92376b1f69e6ba5b989274dea",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)    In what ways is this sculpture typically Roman?                                                  (25)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Study Photograph G on Paper X.",
+        "textSha256": "5b3b4b0d6064183b32227acadb8097bb806e6f72ae41290e0cb04f8533bf3244",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Study Photograph G on Paper X."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          20
+        ],
+        "text": "(a) 25 marks. Three typically Roman elements well developed: 9, 8, 8.\nCandidates might mention: the very personal, deeply individual faces showing the\ndistinct character of each face – not just a generic type.  This is very Roman as\nopposed to Greek; the clothing of the main figure in his Roman toga in all its\ndignified folds; the fact that the man is depicted carrying his ancestors’ images\nwhich was a Roman custom and reminds us of the strong link between sculpture and\nfuneral customs. The  ‘dignitas’ and  ‘gravitas’ which pervade Roman  portrait\nsculpture is evident here.\nSuch a portrait is intended to convey something other than a likeness to the person –\nit ‘conveys a magisterial dignity and pomp and the Roman quality of gravitas’ (VP).",
+        "textSha256": "71680974595a9f118157042d7e9f4e77d0520466068866348b1b6db548ba9c9f",
+        "lines": [
+          {
+            "page": 20,
+            "text": "(a) 25 marks. Three typically Roman elements well developed: 9, 8, 8."
+          },
+          {
+            "page": 20,
+            "text": "Candidates might mention: the very personal, deeply individual faces showing the"
+          },
+          {
+            "page": 20,
+            "text": "distinct character of each face – not just a generic type.  This is very Roman as"
+          },
+          {
+            "page": 20,
+            "text": "opposed to Greek; the clothing of the main figure in his Roman toga in all its"
+          },
+          {
+            "page": 20,
+            "text": "dignified folds; the fact that the man is depicted carrying his ancestors’ images"
+          },
+          {
+            "page": 20,
+            "text": "which was a Roman custom and reminds us of the strong link between sculpture and"
+          },
+          {
+            "page": 20,
+            "text": "funeral customs. The  ‘dignitas’ and  ‘gravitas’ which pervade Roman  portrait"
+          },
+          {
+            "page": 20,
+            "text": "sculpture is evident here."
+          },
+          {
+            "page": 20,
+            "text": "Such a portrait is intended to convey something other than a likeness to the person –"
+          },
+          {
+            "page": 20,
+            "text": "it ‘conveys a magisterial dignity and pomp and the Roman quality of gravitas’ (VP)."
+          }
+        ]
+      },
+      "requirements": "Three developed typically Roman elements9,8,8, using sculptureG; ancestor portraits and funerary relationship remain guidance.",
+      "requiredPaperXFigure": "G",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10iiib",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iii)(b)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": false,
+      "totalMarks": 25,
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Wheeler remarks on the “range and vitality” of Roman portrait sculpture. Discuss this comment\nwith reference to two other examples of portrait sculpture on your course.",
+        "textSha256": "6659d2151cf19d186a5d83263d7274028ec38b534eadefea1d79a2557aeaf9d7",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Wheeler remarks on the “range and vitality” of Roman portrait sculpture. Discuss this comment"
+          },
+          {
+            "page": 6,
+            "text": "with reference to two other examples of portrait sculpture on your course."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   Wheeler remarks on the “range and vitality” of Roman portrait sculpture. Discuss this comment\nwith reference to two other examples of portrait sculpture on your course.                         (25)",
+        "textSha256": "b032f42eba7d617255c31382b742bea050179546424879c42af97a39adf2e015",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   Wheeler remarks on the “range and vitality” of Roman portrait sculpture. Discuss this comment"
+          },
+          {
+            "page": 6,
+            "text": "with reference to two other examples of portrait sculpture on your course.                         (25)"
+          }
+        ]
+      },
+      "sharedStem": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Study Photograph G on Paper X.",
+        "textSha256": "5b3b4b0d6064183b32227acadb8097bb806e6f72ae41290e0cb04f8533bf3244",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Study Photograph G on Paper X."
+          }
+        ]
+      },
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          21
+        ],
+        "text": "(b) 25 marks. Impression out of 13, 12 for two examples fully discussed. Range\nand vitality must be treated.\nThe outstanding qualities might include: astonishing realism in the depiction of\nindividuals’ faces showing an ability to reveal character; expressions, intimate\nemotions and  vitality are  all present; an amazing range of characters include\nwomen, young and old, Roman and foreign; skill in the rendering of drapery, skin,\nlines/wrinkles on faces and hair, contours in ears are all in evidence.",
+        "textSha256": "040b649abbc373e1c324565fa21d92a0ba406d07a065317a23862b35af6ae189",
+        "lines": [
+          {
+            "page": 21,
+            "text": "(b) 25 marks. Impression out of 13, 12 for two examples fully discussed. Range"
+          },
+          {
+            "page": 21,
+            "text": "and vitality must be treated."
+          },
+          {
+            "page": 21,
+            "text": "The outstanding qualities might include: astonishing realism in the depiction of"
+          },
+          {
+            "page": 21,
+            "text": "individuals’ faces showing an ability to reveal character; expressions, intimate"
+          },
+          {
+            "page": 21,
+            "text": "emotions and  vitality are  all present; an amazing range of characters include"
+          },
+          {
+            "page": 21,
+            "text": "women, young and old, Roman and foreign; skill in the rendering of drapery, skin,"
+          },
+          {
+            "page": 21,
+            "text": "lines/wrinkles on faces and hair, contours in ears are all in evidence."
+          }
+        ]
+      },
+      "requirements": "Two OTHER examples of portrait sculpture, impression13,12, fully discussed for range AND vitality. Open examples, no finite pool or combinatorial expansion; sourceG remains the comparison context.",
+      "requiredPaperXFigure": "G",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "publishedGroups": [
+        {
+          "scope": "first other portrait chosen",
+          "marks": 13
+        },
+        {
+          "scope": "second other portrait chosen",
+          "marks": 12
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iva",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(a)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": true,
+      "totalMarks": 5,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "Identify the wall painting shown in Photograph H on Paper X.",
+        "textSha256": "c641a48dbfc3908d49715100bb36d3b7c6b9107ccc2984b528e403a0a715f74f",
+        "lines": [
+          {
+            "page": 6,
+            "text": "Identify the wall painting shown in Photograph H on Paper X."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(a)    Identify the wall painting shown in Photograph H on Paper X.                                       (5)",
+        "textSha256": "9b3ab081908c348d30fd60fbc557cf16300f7491564a4fce47f416b087602dee",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(a)    Identify the wall painting shown in Photograph H on Paper X.                                       (5)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          21
+        ],
+        "text": "(a) 5 marks.\nThe wall painting is the Garden of Livia (from Prima Porta).",
+        "textSha256": "9d889842a60e0828dea0d36f1d5d3a39734891dbc7bae916055cb9eb7019f699",
+        "lines": [
+          {
+            "page": 21,
+            "text": "(a) 5 marks."
+          },
+          {
+            "page": 21,
+            "text": "The wall painting is the Garden of Livia (from Prima Porta)."
+          }
+        ]
+      },
+      "requirements": "Garden of Livia at Prima Porta,5. Scheme repeats(iii) but paper identity is(iv).",
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ivb",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(b)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": true,
+      "totalMarks": 15,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "This painting is a fresco. Explain the basic process of painting a fresco.",
+        "textSha256": "daf3b00331c5918b3fbf3f1f4c320d015e53abc5a2c782717f05ff4313d4d727",
+        "lines": [
+          {
+            "page": 6,
+            "text": "This painting is a fresco. Explain the basic process of painting a fresco."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(b)   This painting is a fresco. Explain the basic process of painting a fresco.                            (15)",
+        "textSha256": "6bea1e4a7f23e7aafd077aa8ec38794cf1d07bab9ad2d350fa72a5ce2f60a2f8",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(b)   This painting is a fresco. Explain the basic process of painting a fresco.                            (15)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10iva",
+        "required": "the wall painting shown in Photograph H on Paper X",
+        "reason": "This painting must retain its illustration and original caption"
+      },
+      "scheme": {
+        "physicalPages": [
+          21
+        ],
+        "text": "(b) 15 marks.\nA wall is plastered and while the plaster is still wet, the colour is applied quickly.\nWhole walls were plastered in this way. Frescoes were painted directly onto walls\nbut also onto portable panels. Walls were also divided into panels presumably for\naesthetic purposes but also for practicality given the speed with which the paint\nneeded to be applied. A wall was prepared by the application of 1-3 coats of mortar\n(lime and sand) followed by 1-3 coats of lime mixed with finely powdered marble;\ncoloured pigments were applied while the wall was still damp. Sometimes tempera\nand liquid wax were added after the wall had dried.\nOnly light, sketchy brushwork could be applied to such a soft surface. This hindered\nrefinement of detail. Therefore frescoes tended to be impressionistic in style.",
+        "textSha256": "8b66bbb2abdec4dbe3dd9c7337d96ef5b5470ebf28235945220c8413f35b8e11",
+        "lines": [
+          {
+            "page": 21,
+            "text": "(b) 15 marks."
+          },
+          {
+            "page": 21,
+            "text": "A wall is plastered and while the plaster is still wet, the colour is applied quickly."
+          },
+          {
+            "page": 21,
+            "text": "Whole walls were plastered in this way. Frescoes were painted directly onto walls"
+          },
+          {
+            "page": 21,
+            "text": "but also onto portable panels. Walls were also divided into panels presumably for"
+          },
+          {
+            "page": 21,
+            "text": "aesthetic purposes but also for practicality given the speed with which the paint"
+          },
+          {
+            "page": 21,
+            "text": "needed to be applied. A wall was prepared by the application of 1-3 coats of mortar"
+          },
+          {
+            "page": 21,
+            "text": "(lime and sand) followed by 1-3 coats of lime mixed with finely powdered marble;"
+          },
+          {
+            "page": 21,
+            "text": "coloured pigments were applied while the wall was still damp. Sometimes tempera"
+          },
+          {
+            "page": 21,
+            "text": "and liquid wax were added after the wall had dried."
+          },
+          {
+            "page": 21,
+            "text": "Only light, sketchy brushwork could be applied to such a soft surface. This hindered"
+          },
+          {
+            "page": 21,
+            "text": "refinement of detail. Therefore frescoes tended to be impressionistic in style."
+          }
+        ]
+      },
+      "requirements": "Whole15 for fresco process; no per-step allocation is printed. Retain full original including mortar/lime/marble layers, pigments, panels,tempera/wax and style.",
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t10ivc",
+      "topic": 10,
+      "paperAddress": "Topic 10 (iv)(c)",
+      "schemePrintedQuestionLabel": "iii",
+      "labelAnomaly": true,
+      "totalMarks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          6
+        ],
+        "text": "In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for\nyour answer.",
+        "textSha256": "44dc2d21d36b48a84a57a36a39f6c57c4d4050599d0bf22b89f4be0222577fa1",
+        "lines": [
+          {
+            "page": 6,
+            "text": "In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for"
+          },
+          {
+            "page": 6,
+            "text": "your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          6
+        ],
+        "text": "(c)    In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for\nyour answer.                                                                                    (30)",
+        "textSha256": "7a495add885231cd6ba61a4f34d2717e97d808bb06870e8b66242468791df3fa",
+        "lines": [
+          {
+            "page": 6,
+            "text": "(c)    In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for"
+          },
+          {
+            "page": 6,
+            "text": "your answer.                                                                                    (30)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t10iva",
+        "required": "the wall painting shown in Photograph H on Paper X",
+        "reason": "this painting must retain its illustration and original caption"
+      },
+      "scheme": {
+        "physicalPages": [
+          21
+        ],
+        "text": "(c)  30  marks.  Three  developed  reasons:  10,  10,  10 why  candidates\nagree/disagree with direct reference to the painting. Other paintings may be\nreferred to in support of argument.\nA love of landscape, especially gardens with great attention to the detail of the\nnatural world; freshness of the depiction of a profusion of leaves, blossoms and fruit\nand flowers; birds in the bushes/trees. A desire to bring the outside indoors in a kind\nof optical illusion with a sense of depth (the wall built around the tree); a love of\nsubtle colour (faded greens and blues); elegance and grace and a keen observance of\nnature by the artist; a division of the plane of the painting into three distinct areas\n(garden fence, greenery and background landscape).\nA candidate may disagree with this statement and choose an/other painting/s to\nsupport his/her argument.\nDetailed study has shown that  all the species of plant and bird are accurately\nportrayed but all four seasons are shown together so the painting is both real and\nimpossible – a fantasy world drawn from life.",
+        "textSha256": "096b6b6dadbcead5c8ee1d9d9793e150a0635292251a53aad3fb6c61ca14334d",
+        "lines": [
+          {
+            "page": 21,
+            "text": "(c)  30  marks.  Three  developed  reasons:  10,  10,  10 why  candidates"
+          },
+          {
+            "page": 21,
+            "text": "agree/disagree with direct reference to the painting. Other paintings may be"
+          },
+          {
+            "page": 21,
+            "text": "referred to in support of argument."
+          },
+          {
+            "page": 21,
+            "text": "A love of landscape, especially gardens with great attention to the detail of the"
+          },
+          {
+            "page": 21,
+            "text": "natural world; freshness of the depiction of a profusion of leaves, blossoms and fruit"
+          },
+          {
+            "page": 21,
+            "text": "and flowers; birds in the bushes/trees. A desire to bring the outside indoors in a kind"
+          },
+          {
+            "page": 21,
+            "text": "of optical illusion with a sense of depth (the wall built around the tree); a love of"
+          },
+          {
+            "page": 21,
+            "text": "subtle colour (faded greens and blues); elegance and grace and a keen observance of"
+          },
+          {
+            "page": 21,
+            "text": "nature by the artist; a division of the plane of the painting into three distinct areas"
+          },
+          {
+            "page": 21,
+            "text": "(garden fence, greenery and background landscape)."
+          },
+          {
+            "page": 21,
+            "text": "A candidate may disagree with this statement and choose an/other painting/s to"
+          },
+          {
+            "page": 21,
+            "text": "support his/her argument."
+          },
+          {
+            "page": 21,
+            "text": "Detailed study has shown that  all the species of plant and bird are accurately"
+          },
+          {
+            "page": 21,
+            "text": "portrayed but all four seasons are shown together so the painting is both real and"
+          },
+          {
+            "page": 21,
+            "text": "impossible – a fantasy world drawn from life."
+          }
+        ]
+      },
+      "requirements": "Three developed supported reasons10,10,10; either opinion and other paintings allowed. Retain all-four-seasons observation and complete source ending.",
+      "requiredPaperXFigure": "H",
+      "finiteSelection": false,
+      "selectionReason": "No finite task-internal answer-choice pool. Required named features remain within the original task. One other sculpture/two other portraits are open examples, not fixed pools.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    }
+  ],
+  "selectionScanHits": [],
+  "remaining": [
+    "Derive and inspect own source crops, including all eight PaperX images and necessary context.",
+    "Validate picture labels/caps, particularly E aa as one road; reconcile own regions with shared image augmentation.",
+    "Independently review source boundaries, every published constraint and all25 categories.",
+    "Decide truthful current discovery filings without changing shared taxonomy.",
+    "Current approved reader/control/runtime/UI acceptance and serialized release remain open."
+  ]
+}

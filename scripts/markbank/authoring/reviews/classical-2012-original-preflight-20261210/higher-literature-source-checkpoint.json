@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-10T16:56:36.530457+00:00",
+  "status": "19_LITERATURE_SOURCE_CONTRACTS_AND_CROPS_OWNER_REVIEWED_NO_IMPORT",
+  "sourceContractsSha256": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+  "actualCropReviewSha256": "e8d63957ae33dd4831401737e3f7e9ac12ef56965d77a1830b0b7958e3279830",
+  "acceptedRegionsSha256": "a468deb97a841dafb845991d7e99a6e1f806604c3b3dbf3bf54e09b8d0dd6c3a",
+  "filingsAnd25CategoriesSha256": "7acf88e4b8896b3f0a3de8607806cc4466fc67f0d89718e597451ba23fb1b593",
+  "run": 48596558792,
+  "artifact": 16429853581,
+  "archiveBytes": 4938916,
+  "archiveSha256": "6cd39d9d0e255cf652a825ee1d0f4ec2d5b234f463b13fc8826c006711254404",
+  "sourceRenderHead": "83c642bd7558f7ae70f20d42b75be0894e678d17",
+  "actualInspection": {
+    "sheets": 5,
+    "initialDistinctImages": 47,
+    "initialRejectedImages": 2,
+    "correctedImagesActuallyViewed": 2,
+    "finalAcceptedDistinctImages": 47,
+    "finalAcceptedSourceReferences": 48
+  },
+  "assessmentContracts": {
+    "genericMultipleAllocations": 16,
+    "namedCriteria": 1,
+    "singleDevelopedPoint": 1,
+    "wholeTotalReference": 1
+  },
+  "discoveryGaps": [
+    "t7ia",
+    "t7ib",
+    "t7ic",
+    "t7iiia",
+    "t7iiib"
+  ],
+  "higherAdditional34": {
+    "contractsSha256": "c9c65ad948f9df6f43867d0a68c6dcd12c81840e7d371d7333576fbb71dca7ad",
+    "sourceOnly": true,
+    "cropsPrepared": false,
+    "pictureTasks": 26,
+    "requiredPaperXFigures": 8
+  },
+  "historyIndependentAcceptance": {
+    "receiptSha256": "99033cf8df6403bee4c29c8004713277a1d2ab7ab7b67116790aaeeab727c9c5",
+    "ids": [
+      "clas-2012-hl-t1ib",
+      "clas-2012-hl-t2iiia",
+      "clas-2012-hl-t3iic"
+    ],
+    "scope": "Only source contracts, original crops and proposed filings; no app/runtime/control/release acceptance."
+  },
+  "limitations": "No product files changed. 82 Higher source candidates now frozen in three batches; this count is not independent proof of corpus completeness. Literature needs independent review and control eligibility; five poetry headings need Claude shared taxonomy. Art/philosophy own crops and filing review remain open."
+}

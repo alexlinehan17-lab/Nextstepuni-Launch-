@@ -1,0 +1,545 @@
+{
+  "scope": "Actual original-source crop inspection only; no app/runtime/control/release acceptance.",
+  "run": 48596558792,
+  "artifact": 16429853581,
+  "archiveSha256": "6cd39d9d0e255cf652a825ee1d0f4ec2d5b234f463b13fc8826c006711254404",
+  "sourceHead": "83c642bd7558f7ae70f20d42b75be0894e678d17",
+  "sourceContractsSha256": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+  "sourceRegionsSha256": "b196522ad1f17c15274a1be01cb440fdc00a9872be5c7556a1dae1b5fdeaea0a",
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "08a8afcfdbb9fe24e2ebd1ab17202b4302c117b174126e1993691c280ed04416",
+      "images": [
+        {
+          "file": "crop-000.png",
+          "sha256": "9957763df470a2f3ff8543b737c74ea488e148736f374f95d5b7e92bab786943",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-001.png",
+          "sha256": "429c748d69067f2c00ba492b8d213665aedcc3e6b558044431eb1cad78fe4ff2",
+          "x": 20,
+          "y": 152,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-002.png",
+          "sha256": "f5540772ab2a68f25f6b7da26112d747f42b94cecc82a708c0f7b37e806f6bae",
+          "x": 20,
+          "y": 409,
+          "width": 59,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-003.png",
+          "sha256": "9ffcf5c885249b041ecde337a27bf3aa0ea6dc07b3dd4babdafa99d0268179be",
+          "x": 20,
+          "y": 500,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-004.png",
+          "sha256": "6e292c7e681aa884ba3552a522f5d2d3c2fa304745a4193fe7fe0730f51a436b",
+          "x": 20,
+          "y": 597,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-005.png",
+          "sha256": "2a4e871c01b62f9a9f23c9d84ceb489670d534eaa8496d74fa1968688f3e465a",
+          "x": 20,
+          "y": 983,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-006.png",
+          "sha256": "18062ad16f2cd23759107bb4d34dfecb6be637b8582e1a82bab59ce4bc649d05",
+          "x": 20,
+          "y": 1079,
+          "width": 1081,
+          "height": 606,
+          "scale": 1
+        },
+        {
+          "file": "crop-007.png",
+          "sha256": "92a22fe670f8d2c2d17d6a4f253b86c06c5a0e5ae2b5f99e83c5bb7118475896",
+          "x": 20,
+          "y": 1750,
+          "width": 1081,
+          "height": 107,
+          "scale": 1
+        },
+        {
+          "file": "crop-008.png",
+          "sha256": "4f00f7da08cfd5fe296516a71306c7925dfa0ce120483de16c92cf2aa4110a85",
+          "x": 20,
+          "y": 1922,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-009.png",
+          "sha256": "7779e62322d7895756cbd43c2f6d70a0ea6072559d8b82296fd22ea9c6ccb329",
+          "x": 20,
+          "y": 2308,
+          "width": 1081,
+          "height": 88,
+          "scale": 1
+        },
+        {
+          "file": "crop-010.png",
+          "sha256": "ef9759517f56174179be876c0d989b1251baf373e6cc6b4bf18a423a699182aa",
+          "x": 20,
+          "y": 2461,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:52:19.588605+00:00",
+      "note": "Crops000–010: both Frogs asks, complete named5/5/15 criteria and Aeschylus preference guidance. Necessary Frogs title retains its full comma. Oedipus irony discussion and narrative connection condition complete. Prometheus physical11→12 continuation includes violent ending. Own labels/marks intact, no neighbouring asks or clipping."
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "645517060b352c86cf1f535b4690298d3521b978021df0b573d06dbd56d6286c",
+      "images": [
+        {
+          "file": "crop-011.png",
+          "sha256": "cd9c29d81c07758b5a0f0fcf24cbcd227c7ca385a990ec23bb16ec9a52ef25ef",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 295,
+          "scale": 1
+        },
+        {
+          "file": "crop-012.png",
+          "sha256": "9e6dbfca43f2c8f9cef536e0236820fc17408745fa39d715661677a73ad833d2",
+          "x": 20,
+          "y": 415,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-013.png",
+          "sha256": "fed29c06c7162c0131b55e2b6a1b270cabc7ce850f699f0de6034b2995a00aab",
+          "x": 20,
+          "y": 511,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-014.png",
+          "sha256": "c30258a15209df1e2a27793d896263714f52a5d00f2263649a4773336b4b1bd6",
+          "x": 20,
+          "y": 742,
+          "width": 163,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-015.png",
+          "sha256": "b571c7e416255b6cbb1aad366a67eb20d63ef126ca40d245becbd7769656534b",
+          "x": 20,
+          "y": 833,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-016.png",
+          "sha256": "6989ce58ef0a8cd0d6ab74d2c018c78487db7acb2016c345d1dfa9863c4bd225",
+          "x": 20,
+          "y": 929,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-017.png",
+          "sha256": "13d92a6edbf09a402afe2f04e8bc90996039dd12002d1e7819b4738a62460dba",
+          "x": 20,
+          "y": 1108,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-018.png",
+          "sha256": "1f5e49039df185229bbb4971af2e347324f434141bdb0c9017368bb406f9798b",
+          "x": 20,
+          "y": 1230,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-019.png",
+          "sha256": "ebc4a69d03d4464a80c38a9f7c701842e34462f24283bd005f47617178beb491",
+          "x": 20,
+          "y": 1435,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-020.png",
+          "sha256": "9ef9cf148229de82c6204320af420a1c8d52081256469edfcc86da8463bd11b6",
+          "x": 20,
+          "y": 1557,
+          "width": 1081,
+          "height": 372,
+          "scale": 1
+        },
+        {
+          "file": "crop-021.png",
+          "sha256": "80031d546ed9d452155c3cd92237cfe0e5d109f7834c8bd8ae9a8d58d9a46aa1",
+          "x": 20,
+          "y": 1994,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-022.png",
+          "sha256": "7a3c95b983e6cf7cfe9bcd0322f3edb6de2edd2820beb07c34ca2bb9533623c8",
+          "x": 20,
+          "y": 2328,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:52:19.590096+00:00",
+      "note": "Crops011–022: complete Medea/Jason requirement; Poseidon one10-mark point,15-point guidance and Athena25. Odyssey neutral context complete and shared by two tasks. Underworld comparison includes entire physical12→13 continuation and other-valid-points statement. Cúchulainn question complete. No clipping or adjacent task material."
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "ce9fdf85bd9c912ce6371e09590cd62da350675b31299fec80dd998670b3c7f9",
+      "images": [
+        {
+          "file": "crop-023.png",
+          "sha256": "e7c555b82dafb75e989bc8788765faa77a136ffd88c6e9dad720ea25f9046be7",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 347,
+          "scale": 1
+        },
+        {
+          "file": "crop-024.png",
+          "sha256": "d9e12357f3d4142dc591466add1dc863104dd7f0c9ed1d7a2b5b9d155d6e4d6d",
+          "x": 20,
+          "y": 467,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-025.png",
+          "sha256": "cd683f3be22e6239347d1a989511dc73441608b07239148a20755e75040b2a31",
+          "x": 20,
+          "y": 589,
+          "width": 1081,
+          "height": 398,
+          "scale": 1
+        },
+        {
+          "file": "crop-026.png",
+          "sha256": "aa265d66b4638f188575391b57bdb663a5234c53160a6f88913a5f006a683fb8",
+          "x": 20,
+          "y": 1052,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-027.png",
+          "sha256": "0991dd9c682671f918f753aa4c3b24e78a780625df5f26206348c268b085f189",
+          "x": 20,
+          "y": 1148,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-028.png",
+          "sha256": "980bc47b776f93ff596a51fd85172fd5086175a821b78c70cbd3e9fe05532496",
+          "x": 20,
+          "y": 1482,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-029.png",
+          "sha256": "18a0e8d53b6ca770e789cc4ed556f53da78a471dc79f6c653873ee461ff40567",
+          "x": 20,
+          "y": 1578,
+          "width": 1081,
+          "height": 88,
+          "scale": 1
+        },
+        {
+          "file": "crop-030.png",
+          "sha256": "eaadac67d9685061adff147127049919c7df21609dc4d230f802007f2586a86c",
+          "x": 20,
+          "y": 1731,
+          "width": 147,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-031.png",
+          "sha256": "e3fa32174fbaa582d86b04f6bc42f5c35fb6b300c4576d352d35ef27fc5f0913",
+          "x": 20,
+          "y": 1822,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-032.png",
+          "sha256": "8793f57736bfa1c5d213277646eb897a73b0af6aabdd41930ab7cf410ceeed7b",
+          "x": 20,
+          "y": 1918,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-033.png",
+          "sha256": "95606946be136aaa8ec91ebd7388abbdf27f8117847ba92a2afad8b4cab9fcec",
+          "x": 20,
+          "y": 2149,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-034.png",
+          "sha256": "898d57812f9bf218fe00f13e0a0e65365dcc82a469645c5508215b0ed3765e5b",
+          "x": 20,
+          "y": 2406,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:53:05.356746+00:00",
+      "note": "Crops023–034: complete Cúchulainn/Aeneas contrast, Roman-celebration discussion including disagreement, Propertius20 and whole15, poem-title context and own15guidance. FOUND:crop033 includes a thin fragment of the preceding sibling header above the desired paragraph; reject that crop boundary pending correction. Remaining crops readable and complete."
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "4e0f441f8d8b957364d05d4d77e7bf0b7d3b702c89e8e9378456b3e238f11553",
+      "images": [
+        {
+          "file": "crop-035.png",
+          "sha256": "4179151aea10439c851de54c100f1c7d5d0ee532ad5cebbaac610bee46a77d7a",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 217,
+          "scale": 1
+        },
+        {
+          "file": "crop-036.png",
+          "sha256": "4e49bd7bddb21fa8a31b5fab27c6e1e6a21206b7ff0138d628df21ab90aad970",
+          "x": 20,
+          "y": 337,
+          "width": 155,
+          "height": 27,
+          "scale": 1
+        },
+        {
+          "file": "crop-037.png",
+          "sha256": "495477a05770dca317e1d9cc693b8527a21cd2599b589e1a4f8d4d4a9e8225f2",
+          "x": 20,
+          "y": 429,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-038.png",
+          "sha256": "8ce270a796ab4148c431d7b866f8831fcd20c9d9ad2baabeacddfbd1e944605b",
+          "x": 20,
+          "y": 550,
+          "width": 1081,
+          "height": 450,
+          "scale": 1
+        },
+        {
+          "file": "crop-039.png",
+          "sha256": "7d9ce79d8475e816b8d4cea85479ce37a0bb64882952ab70a9cf2ae6761c283e",
+          "x": 20,
+          "y": 1065,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-040.png",
+          "sha256": "e4a047cdb248e1987e217c11e029fcde8b1ba125e29e760b9021c75b7393ca9e",
+          "x": 20,
+          "y": 1187,
+          "width": 1081,
+          "height": 347,
+          "scale": 1
+        },
+        {
+          "file": "crop-041.png",
+          "sha256": "77594808a01e482ca244660e2c6a87577684670f9b8c3797e8b2facb0df5eefd",
+          "x": 20,
+          "y": 1599,
+          "width": 287,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-042.png",
+          "sha256": "7065c9ccba7ecc75978fb43f21790eaf57a850b11702903f245317e6adcaaf4d",
+          "x": 20,
+          "y": 1690,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-043.png",
+          "sha256": "2f4181eaed0dbae6b705caf7466ffaa3b077e926e3d746793786533417e64910",
+          "x": 20,
+          "y": 1787,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-044.png",
+          "sha256": "31f591e224ed2b39693456208538f56835246ea177251ebb0bfb1a803808c82e",
+          "x": 20,
+          "y": 2121,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:53:05.358226+00:00",
+      "note": "Crops035–044: complete Hannibal guidance with optional sketch; both-consuls-in-each-contrast condition and full comparison; Virgil at-least-two-extracts, nature/countryside conflation, neutral extract context and either-opinion guidance; Ovid question complete. FOUND:crop036 has a tiny preceding-line fragment above Battle of Cannae; reject that crop boundary pending correction. Remaining crops readable and complete."
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "dbe9c1a6f60ecf4e48b6ba4849c4ecb1eaa0d0d7167a1260926dbf5fb4f3444e",
+      "images": [
+        {
+          "file": "crop-045.png",
+          "sha256": "143dc47d5d5b3ea056ab6de344e16ba7a60c0027d7a50afa9a1ce2e9ce1612ab",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 631,
+          "scale": 1
+        },
+        {
+          "file": "crop-046.png",
+          "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+          "x": 20,
+          "y": 751,
+          "width": 1081,
+          "height": 1156,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:53:34.974664+00:00",
+      "note": "Crops045–046: complete Baucis/Philemon guidance includes both story-telling and moral-purpose requirements and the closing emphasis. Full introduction retained, including developed points, art exceptions, openness to other valid arguments and full mark range. No clipping or adjacent task material."
+    }
+  ],
+  "rejectedInitialCrops": [
+    "crop-033.png",
+    "crop-036.png"
+  ],
+  "corrections": [
+    {
+      "label": "t7ic-see-above-guidance",
+      "kind": "scheme",
+      "originalRegion": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.19121883701092818,
+        "x1": 0.9580026744585923,
+        "y1": 0.30425358606639086
+      },
+      "correctedRegion": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.19537614965165542,
+        "x1": 0.9580026744585923,
+        "y1": 0.30425358606639086
+      },
+      "trimTopPdfPoints": 3.5,
+      "reason": "Actually viewed original crop shows preceding-line ink above the desired text. Move top boundary into verified whitespace; preserve all desired source glyphs.",
+      "file": "corrected-t7ic-see-above-guidance.png",
+      "sha256": "1e15e56f0825747a674839bf4bf3e5b671b736d40f27ef29f8146bb4551780a1",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:54:25.802071+00:00",
+      "result": "PASS_COMPLETE_OWN_TEXT_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t7iib-necessary-context",
+      "kind": "paper",
+      "originalRegion": {
+        "p": 5,
+        "x0": 0.15681534839117464,
+        "y0": 0.16686038200758982,
+        "x1": 0.28633388001990134,
+        "y1": 0.18177112570284662
+      },
+      "correctedRegion": {
+        "p": 5,
+        "x0": 0.15681534839117464,
+        "y0": 0.16864185469167534,
+        "x1": 0.28633388001990134,
+        "y1": 0.18177112570284662
+      },
+      "trimTopPdfPoints": 1.5,
+      "reason": "Actually viewed original crop shows preceding-line ink above the desired text. Move top boundary into verified whitespace; preserve all desired source glyphs.",
+      "file": "corrected-t7iib-necessary-context.png",
+      "sha256": "487132dc78b83a26a5af7635f9fa7c0e167b5d1245193d9c63911faa8f056790",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T16:54:25.802310+00:00",
+      "result": "PASS_COMPLETE_OWN_TEXT_NO_NEIGHBOUR_FRAGMENT"
+    }
+  ],
+  "acceptedRegionsPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2012-original-preflight-20261210/higher-literature-source-regions-corrected.json",
+  "acceptedRegionsSha256": "a468deb97a841dafb845991d7e99a6e1f806604c3b3dbf3bf54e09b8d0dd6c3a",
+  "all5SheetsActuallyViewed": true,
+  "allInitial47ImagesActuallyViewed": true,
+  "all48FinalReferencesCovered": true,
+  "acceptedUniqueImages": 47,
+  "additionalReplacementImagesViewed": 2,
+  "ownerSourceCropAccepted": true,
+  "independentAcceptance": false,
+  "releaseAccepted": false
+}

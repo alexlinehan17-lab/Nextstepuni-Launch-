@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-10T16:51:54.877570+00:00",
+  "run": 48596558792,
+  "artifact": 16429853581,
+  "archiveBytes": 4938916,
+  "archiveSha256": "6cd39d9d0e255cf652a825ee1d0f4ec2d5b234f463b13fc8826c006711254404",
+  "freeBytesBefore": 8613711872,
+  "limitBytes": 6291456,
+  "sourceHead": "83c642bd7558f7ae70f20d42b75be0894e678d17",
+  "referenceRegions": 48,
+  "uniqueImages": 47,
+  "sheets": 5,
+  "actuallyReviewed": false
+}

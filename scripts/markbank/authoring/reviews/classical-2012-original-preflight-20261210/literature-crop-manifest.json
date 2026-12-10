@@ -1,0 +1,1416 @@
+{
+  "at": "2026-12-10T16:50:21.148973+00:00",
+  "head": "83c642bd7558f7ae70f20d42b75be0894e678d17",
+  "status": "RENDERED_SOURCE_CROPS_NOT_YET_ACTUALLY_INSPECTED",
+  "sourceRegionsSha256": "b196522ad1f17c15274a1be01cb440fdc00a9872be5c7556a1dae1b5fdeaea0a",
+  "sourceContractsSha256": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+  "rendererSha256": "f3a04a632dc2b466a8d42b589f74093e53adcffbc915816c73ff21684ad12bfb",
+  "regionReferences": 48,
+  "uniqueImages": 47,
+  "nativeScale": 2,
+  "images": [
+    {
+      "file": "crop-000.png",
+      "sha256": "9957763df470a2f3ff8543b737c74ea488e148736f374f95d5b7e92bab786943",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.10385022197370009,
+        "x1": 0.9579987210938709,
+        "y1": 0.12203143158321426
+      },
+      "usages": [
+        "t5ia-question"
+      ],
+      "expectedText": "(a)    In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?         (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-001.png",
+      "sha256": "429c748d69067f2c00ba492b8d213665aedcc3e6b558044431eb1cad78fe4ff2",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 10,
+        "x0": 0.050396790649689195,
+        "y0": 0.7892636734073651,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026187357750295
+      },
+      "usages": [
+        "t5ia-scheme"
+      ],
+      "expectedText": "(a) 25 marks.  5: immediate danger; 5: politicians; 15: (impression) poet’s\ninfluence.\nThe whole premise of the play is that Athens is in terrible danger.  The city’s\npoliticians and leaders have failed to find a solution, so only a wise and good poet\ncan be relied upon to do so. “A poet should ... make people into better citizens.” A\nfine poet is seen as having the potential to change the course of events by having a\ngood effect on the thinking of his audience.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-002.png",
+      "sha256": "f5540772ab2a68f25f6b7da26112d747f42b94cecc82a708c0f7b37e806f6bae",
+      "width": 59,
+      "height": 26,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.23957635106506467,
+        "y0": 0.10557672677300604,
+        "x1": 0.2889114572844122,
+        "y1": 0.12048748859034016
+      },
+      "usages": [
+        "t5ib-necessary-context"
+      ],
+      "expectedText": "Frogs,",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-003.png",
+      "sha256": "9ffcf5c885249b041ecde337a27bf3aa0ea6dc07b3dd4babdafa99d0268179be",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.13392127211473334,
+        "x1": 0.9579987210938709,
+        "y1": 0.1521024817242475
+      },
+      "usages": [
+        "t5ib-question"
+      ],
+      "expectedText": "(b)   Explain why Aeschylus is preferred to Euripides in the play.                                     (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-004.png",
+      "sha256": "6e292c7e681aa884ba3552a522f5d2d3c2fa304745a4193fe7fe0730f51a436b",
+      "width": 1081,
+      "height": 321,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.14501333814138603,
+        "x1": 0.9580026744585923,
+        "y1": 0.33498610145078206
+      },
+      "usages": [
+        "t5ib-scheme"
+      ],
+      "expectedText": "(b) 25 marks. Three developed points 9, 8, 8.\nEuripides associates with criminal elements in Hades, he has usurped Aeschylus’\nchair.  His characters are described as corrupt, immoral, idle and disloyal. He is\ndescribed as a “slippery customer” and  is confusing.  He sows doubt and his\ncharacter is not beyond reproach. He is not the man the city needs. Aeschylus is\ngiven the stronger moral arguments.  He is angry, but nobly so.  The beloved\nSophocles sides with him.  He is shown as giving the people good models of\nheroism and patriotism which is the patriotic duty of the poet. His language is grand\nand not cheap, everyday language. See the contrast in their answers on Alcibiades\nand saving the city.  Overall, Aeschylus’ advice is more admirable and has more\nintegrity. Given that the play was performed during the Peloponnesian War, those\nqualities would probably have been important.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-005.png",
+      "sha256": "2a4e871c01b62f9a9f23c9d84ceb489670d534eaa8496d74fa1968688f3e465a",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.17913872725606814,
+        "x1": 0.9579987210938709,
+        "y1": 0.19713735693707318
+      },
+      "usages": [
+        "t5ii-question"
+      ],
+      "expectedText": "Discuss Sophocles’ use of irony in Oedipus the King.                                                  (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-006.png",
+      "sha256": "18062ad16f2cd23759107bb4d34dfecb6be637b8582e1a82bab59ce4bc649d05",
+      "width": 1081,
+      "height": 606,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.3443612604927848,
+        "x1": 0.9580026744585923,
+        "y1": 0.7032170019471453
+      },
+      "usages": [
+        "t5ii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points 13, 13, 12, 12.\nThis question calls for a ‘discussion’ of the use of irony and not simply a\ndescription. This may be covered by reference to the different types of irony\nand to the manner in which irony adds significantly to the complexity and\nsuccess of the play.\nCandidates should make some reference to the verbal irony in the play (examples\ninclude Oedipus’ claim that he will solve the problem of the plague; he sets himself\nup as the doctor (searching for a cure); he is the source of the disease. The detective\nbecomes the detected one. His resolve to run away from his parents; his accusation\nof blindness to Tiresias; Jocasta’s assertion that the oracle she and Laius received\nwas wrong; her attempt to calm the upset Oedipus by asserting that there is no truth\nin prophecies. In doing so she mentions the location of Laius’ death; “at a place\nwhere three roads meet”. This startles Oedipus. Oedipus fighting for Laius as if he\nwere his own father – and so on). Candidates should also discuss the dramatic irony\nin the play where the saviour, helmsman and hero is, in a sudden reversal of fortune,\nturned into the polluter and cause of plague. Probably the most obvious example of\nirony is the twin themes of sight and blindness. It is only when Oedipus becomes\nblind that he begins to see his former failings; humble now, formerly arrogant;\naccepts his destiny, earlier tried to reject  it; accepts the word of Apollo, once,\nrejected it.\nWhere candidates narrate the plot of the play, a direct connection with irony must\nsupport each point.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-007.png",
+      "sha256": "92a22fe670f8d2c2d17d6a4f253b86c06c5a0e5ae2b5f99e83c5bb7118475896",
+      "width": 1081,
+      "height": 107,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.22424530246761804,
+        "x1": 0.9579987210938709,
+        "y1": 0.28727881642248737
+      },
+      "usages": [
+        "t5iii-question"
+      ],
+      "expectedText": "The principal character of Prometheus Bound is fastened to a rock for most of the play.\nIn your view, how does Aeschylus succeed in overcoming the static setting of his play to make it intensely\ndramatic to the very end.                                                                             (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-008.png",
+      "sha256": "4f00f7da08cfd5fe296516a71306c7925dfa0ce120483de16c92cf2aa4110a85",
+      "width": 1081,
+      "height": 321,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 11,
+        "x0": 0.050396790649689195,
+        "y0": 0.7125921972380376,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026454149577128
+      },
+      "usages": [
+        "t5iii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nPoints that could be made here include the very physical and violent opening of the\nplay where Prometheus is dragged on and tortured. The main character is static, but\nthe constant arrivals and departures liven up the action of the play. The main drama\nis derived from the interaction of the characters which varies widely including: kind\n(Prometheus and Io), critical (Prometheus and Oceanus) and downright antagonistic\n(Prometheus and Hermes).  Another valid point  is  that, although the play  is\nphysically static, the text includes a side-ranging account of travels and exotic\nplaces (The  central  character’s account of what he did  for the human  race.\nPrometheus describing Io’s treatment by Zeus and her travels. The connected story\nof Prometheus’ deliverer). There is scope for two points in relation to the Io scene.\nAeschylus makes the central struggle between Prometheus and Zeus compelling",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-009.png",
+      "sha256": "7779e62322d7895756cbd43c2f6d70a0ea6072559d8b82296fd22ea9c6ccb329",
+      "width": 1081,
+      "height": 88,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.11454757833493771,
+        "x1": 0.9580026744585923,
+        "y1": 0.16629067506016953
+      },
+      "usages": [
+        "t5iii-scheme"
+      ],
+      "expectedText": "enough,  through  the  unfolding  of  the  story and  the  gradual  revelation  of\nPrometheus’ character for the static setting to be irrelevant. The violent assault on\nPrometheus and the Oceanides at the end of the play.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-010.png",
+      "sha256": "ef9759517f56174179be876c0d989b1251baf373e6cc6b4bf18a423a699182aa",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.31431507101534667,
+        "x1": 0.9579987210938709,
+        "y1": 0.34734922576686833
+      },
+      "usages": [
+        "t5iv-question"
+      ],
+      "expectedText": "Above all else Medea is a brilliant manipulator of people.\nDiscuss this view. Support your answer with reference to Euripides’ Medea.                           (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-011.png",
+      "sha256": "cd9c29d81c07758b5a0f0fcf24cbcd227c7ca385a990ec23bb16ec9a52ef25ef",
+      "width": 1081,
+      "height": 295,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.17573253205888037,
+        "x1": 0.9580026744585923,
+        "y1": 0.3503123494311752
+      },
+      "usages": [
+        "t5iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12. Candidates must be able to\ncomment on her abilities as a manipulator. At least one point should refer to\nthe manipulation of Jason.\nPoints to include here are:  Medea’s securing the Nurse’s silence;  getting the\nChorus to promise their silence; her tricking of Creon into allowing her and the boys\none more day; her manipulating Aegeus into promising an oath that will guarantee\nher sanctuary in Athens; her using of the boys  to give the gifts to Glauce. But the\nmost important is her manipulation of Jason in their second encounter where she\nplays on his conceited and gullible nature in order to get him to think that she has\ncome around to his view. Candidates should explain the various tricks she uses to\ndeceive the other characters.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-012.png",
+      "sha256": "9e6dbfca43f2c8f9cef536e0236820fc17408745fa39d715661677a73ad833d2",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.43082603762665156,
+        "x1": 0.9579987210938709,
+        "y1": 0.44882466730765663
+      },
+      "usages": [
+        "t6ia-question"
+      ],
+      "expectedText": "(a)   Explain how Poseidon became a bitter enemy of Odysseus in Homer’s Odyssey.                  (10)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-013.png",
+      "sha256": "fed29c06c7162c0131b55e2b6a1b270cabc7ce850f699f0de6034b2995a00aab",
+      "width": 1081,
+      "height": 166,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.4057196832775028,
+        "x1": 0.9580026744585923,
+        "y1": 0.5037618372561157
+      },
+      "usages": [
+        "t6ia-scheme"
+      ],
+      "expectedText": "(a) 10 marks. One developed point.\nIt was through the Cyclops episode that Odysseus earned the enmity of Poseidon.\nPolyphemus, the son of Poseidon was blinded by Odysseus and his men who then\nescaped, using his sheep as cover. When they are leaving by ship, Odysseus cannot\nresist telling Polyphemus who has blinded him and so the Cyclops calls out to his\nfather, Poseidon, to avenge this deed.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-014.png",
+      "sha256": "c30258a15209df1e2a27793d896263714f52a5d00f2263649a4773336b4b1bd6",
+      "width": 163,
+      "height": 26,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.6134070625314548,
+        "y0": 0.4323699806195257,
+        "x1": 0.7494798342590158,
+        "y1": 0.4472807243147825
+      },
+      "usages": [
+        "t6ib-necessary-context",
+        "t6ic-necessary-context"
+      ],
+      "expectedText": "Homer’s Odyssey.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-015.png",
+      "sha256": "b571c7e416255b6cbb1aad366a67eb20d63ef126ca40d245becbd7769656534b",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.4608971602559939,
+        "x1": 0.9579987210938709,
+        "y1": 0.47889578993699894
+      },
+      "usages": [
+        "t6ib-question"
+      ],
+      "expectedText": "(b)  How did Poseidon show his enmity for Odysseus on his journey from Troy to Ithaca?             (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-016.png",
+      "sha256": "6989ce58ef0a8cd0d6ab74d2c018c78487db7acb2016c345d1dfa9863c4bd225",
+      "width": 1081,
+      "height": 114,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.5131370687958975,
+        "x1": 0.9580026744585923,
+        "y1": 0.5804466167678953
+      },
+      "usages": [
+        "t6ib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. Two points: 10, 5.\nPoseidon sends the storm which leads to Odysseus’ arrival at the land of the\nPhaeacians. He also punishes the Phaeacians for helping Odysseus and turns their\nship to stone. Any other valid point.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-017.png",
+      "sha256": "13d92a6edbf09a402afe2f04e8bc90996039dd12002d1e7819b4738a62460dba",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.4909682828853362,
+        "x1": 0.9579987210938709,
+        "y1": 0.5239307466991724
+      },
+      "usages": [
+        "t6ic-question"
+      ],
+      "expectedText": "(c)  How important to Odysseus was the help he received from Athena in enabling him to\ntriumph over the Suitors?                                                                      (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-018.png",
+      "sha256": "1f5e49039df185229bbb4971af2e347324f434141bdb0c9017368bb406f9798b",
+      "width": 1081,
+      "height": 140,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.5898218483076771,
+        "x1": 0.9580026744585923,
+        "y1": 0.6724710563491887
+      },
+      "usages": [
+        "t6ic-scheme"
+      ],
+      "expectedText": "(c) 25 marks. Three developed points: 9, 8, 8.\nAthene is crucial in helping Odysseus overcoming the Suitors in the following\nways: she sets up his beggar disguise and instructs him what to do in Ithaca. She\ninspires Penelope to set up the archery contest. She actively intervenes in the great\nbattle in the hall, helping to kill the Suitors and protect Odysseus and Telemachus.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-019.png",
+      "sha256": "ebc4a69d03d4464a80c38a9f7c701842e34462f24283bd005f47617178beb491",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.550856239155749,
+        "x1": 0.9579987210938709,
+        "y1": 0.584072991957857
+      },
+      "usages": [
+        "t6ii-question"
+      ],
+      "expectedText": "Odysseus and Aeneas both visit the Underworld. In your view, what are the main differences\nbetween the accounts in Homer’s Odyssey and Virgil’s Aeneid?                                        (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-020.png",
+      "sha256": "9ef9cf148229de82c6204320af420a1c8d52081256469edfcc86da8463bd11b6",
+      "width": 1081,
+      "height": 372,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 12,
+        "x0": 0.050396790649689195,
+        "y0": 0.681912949596789,
+        "x1": 0.9580026744585923,
+        "y1": 0.9026187357750295
+      },
+      "usages": [
+        "t6ii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nThere are several key differences, including: The entrance to the realm of the dead\nsouls for Odysseus is out in the west, on the banks of Oceanus near the fog bound\ncity of the Cimmerians; For Aeneas it is a cave entrance near lake Avernus, a long\nsea voyage is not necessary. Aeneas is at the end of his voyage at this stage where as\nOdysseus has still much of the seas to travel. Aeneas is accompanied by the Sybil,\nbut Odysseus has no such guide with him on his journey to Hades. The Aeneid Book\n6 is a very graphic and atmospheric, detailed description of the physical place that is\nthe Underworld whereas Homer’s Book  of the Dead has the souls come  to\nOdysseus.It is much more difficult for Aeneas to access the dead souls than  it\nappears for Odysseus; finding the golden bough and then going down the dark paths\nof decay past many frightening creatures and apparitions and then crossing the river\nAcheron. While both heroes meet people from their past, there is no parallel in the\nOdyssey  for Aeneas’ meeting with Dido.  The detailed account  in Virgil of",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-021.png",
+      "sha256": "80031d546ed9d452155c3cd92237cfe0e5d109f7834c8bd8ae9a8d58d9a46aa1",
+      "width": 1081,
+      "height": 269,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 13,
+        "x0": 0.050396790649689195,
+        "y0": 0.11433416299791656,
+        "x1": 0.9580026744585923,
+        "y1": 0.27362776928828786
+      },
+      "usages": [
+        "t6ii-scheme"
+      ],
+      "expectedText": "Anchises’ explanation of death and reincarnation is unique to the Aeneid and also\nthe parade of his descendants shown to Aeneas.  In Virgil’s account there is a sense\nof an ordered underground kingdom where different categories of souls reside.\nThere is disorder in Homer’s account of how the countless different souls flit about\nhim. Differences in beliefs about life after death. Odysseus quits the world of the\nDead souls in fear of some dreadful creatures which Persephone may send his way.\nAeneas’ departure  is calm, through the Ivory gates, reassured by the ghost of\nAnchises. The elements of contemporary relevance and even of propaganda makes\nthe Aeneid’s Underworld completely different to the Odyssey’s. And any other valid\npoints.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-022.png",
+      "sha256": "7a3c95b983e6cf7cfe9bcd0322f3edb6de2edd2820beb07c34ca2bb9533623c8",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.6109267572325935,
+        "x1": 0.9579987210938709,
+        "y1": 0.6441435825230107
+      },
+      "usages": [
+        "t6iii-question"
+      ],
+      "expectedText": "Compare and contrast the character of Cúchulainn in the Táin with the character of Aeneas in\nVirgil’s Aeneid.                                                                                      (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-023.png",
+      "sha256": "e7c555b82dafb75e989bc8788765faa77a136ffd88c6e9dad720ea25f9046be7",
+      "width": 1081,
+      "height": 347,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 13,
+        "x0": 0.050396790649689195,
+        "y0": 0.2830029283302906,
+        "x1": 0.9580026744585923,
+        "y1": 0.4883955342528082
+      },
+      "usages": [
+        "t6iii-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nBoth are heroes and great warriors but there the similarity ends. Cúchulainn’s aim\nis simple: to keep the men of Ireland out of Ulster and to defend the honour of the\nmen of Ulster. He fights brilliantly and happily – it is what he was born to do and\nhas no other interest. Aeneas is a far more complex character. He is a leader of\ncomrades to whom he is devoted, Cúchulainn is a one-man operation.  Aeneas’\nmission is also more onerous – he has to found a new race of people in a new land.\nUnlike Cúchulainn, he is weighed down by Fate which makes demands of him.\nAeneas is not such a willing fighter, often he fights reluctantly because he must. He\nis not a warmonger. We do not hear about Cúchulainn’s emotions in general\n(except on the death of Ferdia) but Aeneas’ emotions are described in detail and\noften throughout the poem (eg Dido episode; feelings towards his father; comrades\nand so on).",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-024.png",
+      "sha256": "d9e12357f3d4142dc591466add1dc863104dd7f0c9ed1d7a2b5b9d155d6e4d6d",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 4,
+        "x0": 0.05040153468735503,
+        "y0": 0.6709973115535927,
+        "x1": 0.9579987210938709,
+        "y1": 0.7042140643557007
+      },
+      "usages": [
+        "t6iv-question"
+      ],
+      "expectedText": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome.\nDiscuss this statement supporting your answer with reference to the Aeneid.                            (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-025.png",
+      "sha256": "cd683f3be22e6239347d1a989511dc73441608b07239148a20755e75040b2a31",
+      "width": 1081,
+      "height": 398,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 13,
+        "x0": 0.050396790649689195,
+        "y0": 0.49783746374929805,
+        "x1": 0.9580026744585923,
+        "y1": 0.7338829099970522
+      },
+      "usages": [
+        "t6iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points: 13, 13, 12, 12, supported by reference to the\ntext. The question calls for ‘discussion’ so examiners will require that element\nfor full marks.\nThere are several obvious and important elements to be mentioned here including:\nJupiter’s speech to Venus in Book 1; Creusa’s ghost makes reference to the Western\nland where the gentle current of the Lydian Tiber flows and citing this as being part\nof a divine plan when addressing Aeneas. Anchises’ speech to Aeneas in Book 6;\nBook 8 – the site of the future city of Rome and Aeneas’ shield and Juno’s\nacceptance of Rome’s destiny in Book 12.   Other aspects could include the\ngreatness of Rome’s destiny being achieved at such cost to Aeneas and others\n(especially Dido and Turnus);  references to many great events and figures from\nRome’s past (eg the Punic Wars, Julius Caesar and others, allusions to many Roman\ninstitutions and  customs).These  are examples  of How?  Virgil  illustrates  the\ngreatness of Rome. Why Virgil does this is also a valid point/s,  if developed.\nCandidates may disagree.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-026.png",
+      "sha256": "aa265d66b4638f188575391b57bdb663a5234c53160a6f88913a5f006a683fb8",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.05714553325589649,
+        "x1": 0.9579987210938709,
+        "y1": 0.07514418105897881
+      },
+      "usages": [
+        "t7ia-question"
+      ],
+      "expectedText": "(a)    In his poem Love and Peace, what has Propertius to say about war and death?                     (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-027.png",
+      "sha256": "0991dd9c682671f918f753aa4c3b24e78a780625df5f26206348c268b085f189",
+      "width": 1081,
+      "height": 269,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.14499999855004442,
+        "x1": 0.9580026744585923,
+        "y1": 0.30425358606639086
+      },
+      "usages": [
+        "t7ia-scheme"
+      ],
+      "expectedText": "(a) 20 marks. Two developed points: 10, 10, connected to the relevant aspects of\npoem. Candidates may conflate war and death and this will be accepted once\nthe connection is made explicit by the candidate.\nPropertius says that the only wars that interest him are wars of love. He dismisses\nwar as of no interest to him and says that man was made imperfectly by Prometheus\nto be too ready for war “any foe will do”. The loot of war cannot be brought with\nyou after death. The only good death is after a long life of love (implication being\nthat an early death in war is not worthwhile). He finally says that anyone who is\nbothered, let them go off to get back the lost standards of Crassus (lost against the\nParthians). He has no time for war.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-028.png",
+      "sha256": "980bc47b776f93ff596a51fd85172fd5086175a821b78c70cbd3e9fe05532496",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.08614788825608206,
+        "x1": 0.9579987210938709,
+        "y1": 0.10414653605916438
+      },
+      "usages": [
+        "t7ib-question"
+      ],
+      "expectedText": "(b)   According to Love and Peace, how does Propertius intend to spend his old age?                   (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-029.png",
+      "sha256": "18a0e8d53b6ca770e789cc4ed556f53da78a471dc79f6c653873ee461ff40567",
+      "width": 1081,
+      "height": 88,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.31369542494065694,
+        "x1": 0.9580026744585923,
+        "y1": 0.36561191822888506
+      },
+      "usages": [
+        "t7ib-scheme"
+      ],
+      "expectedText": "(b) 15 marks. A clear account of what Propertius intends to do in his old age.\nPropertius intends to spend his old age studying the universe,  stars, seasons,\ngeography, the afterlife, tides, rainbows and so on - all the important matters of life.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-030.png",
+      "sha256": "eaadac67d9685061adff147127049919c7df21609dc4d230f802007f2586a86c",
+      "width": 147,
+      "height": 26,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.24864800180146113,
+        "y0": 0.05868947624877059,
+        "x1": 0.37186316278653875,
+        "y1": 0.0736002380661047
+      },
+      "usages": [
+        "t7ic-necessary-context"
+      ],
+      "expectedText": "Love and Peace,",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-031.png",
+      "sha256": "e3fa32174fbaa582d86b04f6bc42f5c35fb6b300c4576d352d35ef27fc5f0913",
+      "width": 1081,
+      "height": 31,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.11614724745942974,
+        "x1": 0.9579987210938709,
+        "y1": 0.13414589526251205
+      },
+      "usages": [
+        "t7ic-question"
+      ],
+      "expectedText": "(c)   What impression of Propertius do you get from your reading of this poem?                        (15)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-032.png",
+      "sha256": "8793f57736bfa1c5d213277646eb897a73b0af6aabdd41930ab7cf410ceeed7b",
+      "width": 1081,
+      "height": 166,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.3750537752275959,
+        "x1": 0.9580026744585923,
+        "y1": 0.47301589165815905
+      },
+      "usages": [
+        "t7ic-scheme"
+      ],
+      "expectedText": "(c) 15 marks. Two points supported by reference to the poem: 8, 7.\nHis lack of interest in war and material wealth is clear (see above) and his very\nstrong interest in love, wine, flowers – basically a hedonistic lifestyle is stated\nclearly. He does say that when he is old he will interest himself in geography etc\nbut as of now, he just wants to have a lovely time.  Perhaps this indicates that he\nfeels he should be interested in these weighty matters.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-033.png",
+      "sha256": "95606946be136aaa8ec91ebd7388abbdf27f8117847ba92a2afad8b4cab9fcec",
+      "width": 1081,
+      "height": 192,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.19121883701092818,
+        "x1": 0.9580026744585923,
+        "y1": 0.30425358606639086
+      },
+      "usages": [
+        "t7ic-see-above-guidance"
+      ],
+      "expectedText": "Propertius says that the only wars that interest him are wars of love. He dismisses\nwar as of no interest to him and says that man was made imperfectly by Prometheus\nto be too ready for war “any foe will do”. The loot of war cannot be brought with\nyou after death. The only good death is after a long life of love (implication being\nthat an early death in war is not worthwhile). He finally says that anyone who is\nbothered, let them go off to get back the lost standards of Crassus (lost against the\nParthians). He has no time for war.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-034.png",
+      "sha256": "898d57812f9bf218fe00f13e0a0e65365dcc82a469645c5508215b0ed3765e5b",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.15028091394419907,
+        "x1": 0.9579987210938709,
+        "y1": 0.18331514118402983
+      },
+      "usages": [
+        "t7iia-question"
+      ],
+      "expectedText": "(a)   Explain the tactics used by Hannibal to defeat the Romans in Livy’s account of the\nBattle of Cannae.                                                                               (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-035.png",
+      "sha256": "4179151aea10439c851de54c100f1c7d5d0ee532ad5cebbaac610bee46a77d7a",
+      "width": 1081,
+      "height": 217,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.4824578211546489,
+        "x1": 0.9580026744585923,
+        "y1": 0.6110725422926668
+      },
+      "usages": [
+        "t7iia-scheme"
+      ],
+      "expectedText": "(a)  25 marks. Three points of explanation: 9, 8, 8.\nAn explanation of Hannibal’s tactics would have to include his initial attempt to\ngoad the Romans into action. He places the slingers and light archers in front. A\nclear description (with an optional sketch) of his deployment of troops in a long,\nnarrow phalanx with weighted flanks designed to draw in the Romans and funnel\nthem into a pincer movement where his African flanks would encircle them. Also\nthe trick of the 500 Numidians who pretended to surrender and then attacked the\nRomans from behind.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-036.png",
+      "sha256": "4e49bd7bddb21fa8a31b5fab27c6e1e6a21206b7ff0138d628df21ab90aad970",
+      "width": 155,
+      "height": 27,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.15681534839117464,
+        "y0": 0.16686038200758982,
+        "x1": 0.28633388001990134,
+        "y1": 0.18177112570284662
+      },
+      "usages": [
+        "t7iib-necessary-context"
+      ],
+      "expectedText": "Battle of Cannae.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-037.png",
+      "sha256": "495477a05770dca317e1d9cc693b8527a21cd2599b589e1a4f8d4d4a9e8225f2",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.19538756164405804,
+        "x1": 0.9579987210938709,
+        "y1": 0.22842171639557973
+      },
+      "usages": [
+        "t7iib-question"
+      ],
+      "expectedText": "(b)   Contrast the behaviour of the two consuls, Terentius Varro and Aemilius Paulus, in Livy’s\naccount of the battle.                                                                            (25)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-038.png",
+      "sha256": "8ce270a796ab4148c431d7b866f8831fcd20c9d9ad2baabeacddfbd1e944605b",
+      "width": 1081,
+      "height": 450,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 14,
+        "x0": 0.050396790649689195,
+        "y0": 0.6205144355402672,
+        "x1": 0.9580026744585923,
+        "y1": 0.8872658086119531
+      },
+      "usages": [
+        "t7iib-scheme"
+      ],
+      "expectedText": "(b) 25 marks. Two developed points: 13, 12 – each point containing the\ncontrasting behaviour of both consuls.\nThe two consuls Paulus and Varro speak and behave in contrasting manners both\nbefore and during the battle. The two men argue whether or not to engage in battle\nwith Hannibal.  Paulus  is in favour of Fabian tactics and above  all wants to\nminimise the loss of life of his men. He cites the disaster of Flaminius at Lake\nTrasimene. Varro is loud and aggressive. He ridicules the feeble, indecisive Fabius\nand calls of action, which the men also desire. On his day of command, Varro,\nwithout consulting Paulus, puts out the banner to signify battle.  Paulus can better\ndisapprove of this than deprive it of his support. He reluctantly goes along with it.\nHe hopes that those who talk the bravest will also fight as bravely.  In the battle\nitself, Paulus fights nobly and fends off defeat for as long as he can. He gets badly\nwounded and refuses the offer of a horse to escape on; he would rather die with his\nmen and will not go to Rome where he would have to condemn his fellow consul\nwith his account. This is in stark contrast to Varro who had escaped earlier with 50\nof his men. So, in sum, Varro had talked bravely and aggressively, but Paulus, who\nhad preached caution, had acted with great personal bravery and nobility.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-039.png",
+      "sha256": "7d9ce79d8475e816b8d4cea85479ce37a0bb64882952ab70a9cf2ae6761c283e",
+      "width": 1081,
+      "height": 57,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.24042244591792236,
+        "x1": 0.9579987210938709,
+        "y1": 0.27345660066944405
+      },
+      "usages": [
+        "t7iiia-question"
+      ],
+      "expectedText": "(a)  From your reading of the prescribed extracts of Virgil, what evidence do you find of Virgil’s\nlove for nature and the countryside?                                                              (30)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-040.png",
+      "sha256": "e4a047cdb248e1987e217c11e029fcde8b1ba125e29e760b9021c75b7393ca9e",
+      "width": 1081,
+      "height": 347,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 15,
+        "x0": 0.050396790649689195,
+        "y0": 0.1143608421805998,
+        "x1": 0.9580026744585923,
+        "y1": 0.31965985347038894
+      },
+      "usages": [
+        "t7iiia-scheme"
+      ],
+      "expectedText": "(a) 30 marks.  Three developed points: 10, 10, 10 supported by reference.\nCandidates must refer to at least two extracts for full marks. Nature and the\ncountryside may be conflated.\nThere is much evidence from two of the prescribed excerpts of Virgil’s love of\nnature. Obvious examples would include: the image of the sun going down and the\nstar-spangled sky in The Song of Silenus; the lovely description of the wildflowers\nin the hedgerows in The Birth of the Saviour; the icy wilderness in Orpheus and\nEurydice; the famous similes (autumn leaves and birds) in The Underworld of The\nAeneid.  But the two best examples to use are A Farmer’s Calendar and Rustic\nHappiness.  Rustic Happiness is like a hymn to the countryside and all of its joys.\nLikewise in the Farmer’s Calendar, Virgil dwells on the ease, pleasure and even joy\nin hard work that goes with the country life. Specific references to a number of the\npoems are needed.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-041.png",
+      "sha256": "77594808a01e482ca244660e2c6a87577684670f9b8c3797e8b2facb0df5eefd",
+      "width": 287,
+      "height": 26,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.31468065697547315,
+        "y0": 0.24196638891079647,
+        "x1": 0.5549104478591448,
+        "y1": 0.25687713260605327
+      },
+      "usages": [
+        "t7iiib-necessary-context"
+      ],
+      "expectedText": "the prescribed extracts of Virgil,",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-042.png",
+      "sha256": "7065c9ccba7ecc75978fb43f21790eaf57a850b11702903f245317e6adcaaf4d",
+      "width": 1081,
+      "height": 32,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.28552902112947226,
+        "x1": 0.9579987210938709,
+        "y1": 0.3035276508104773
+      },
+      "usages": [
+        "t7iiib-question"
+      ],
+      "expectedText": "(b)  In your opinion, is Virgil’s view of country life unrealistic? Give reasons for your answer.           (20)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-043.png",
+      "sha256": "2f4181eaed0dbae6b705caf7466ffaa3b077e926e3d746793786533417e64910",
+      "width": 1081,
+      "height": 269,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 15,
+        "x0": 0.050396790649689195,
+        "y0": 0.3290350125123917,
+        "x1": 0.9580026744585923,
+        "y1": 0.48838219466146654
+      },
+      "usages": [
+        "t7iiib-scheme"
+      ],
+      "expectedText": "(b) 20 marks. Two developed points supported by examples: 10, 10. This calls\nfor an opinion.\nCandidates may argue for or against this.  Certainly, there are clear examples of\nwhere he has a rose-tinted view of country life eg in A Farmer’s Calendar and\nRustic Happiness he lists only the positive aspects, there is no mention of hardship,\ndrought, failed crops, bitter winters or the unpredictability that attends farming life.\nOnly the loveliest and most appealing elements are described.  If a candidate wishes\nto argue that this is realistic, s/he could make the point that Virgil’s descriptions are\nprobably accurate enough, even if they do not dwell on the tougher side of farming\nlife.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-044.png",
+      "sha256": "31f591e224ed2b39693456208538f56835246ea177251ebb0bfb1a803808c82e",
+      "width": 1081,
+      "height": 56,
+      "pdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "kind": "paper",
+      "region": {
+        "p": 5,
+        "x0": 0.05040153468735503,
+        "y0": 0.31552838033281994,
+        "x1": 0.9579987210938709,
+        "y1": 0.3485625350843416
+      },
+      "usages": [
+        "t7iv-question"
+      ],
+      "expectedText": "Ovid’s Baucis and Philemon  is a wonderful example of storytelling with a moral purpose.\nDiscuss this statement. Support your answer with reference to the text.                                   (50)",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-045.png",
+      "sha256": "143dc47d5d5b3ea056ab6de344e16ba7a60c0027d7a50afa9a1ce2e9ce1612ab",
+      "width": 1081,
+      "height": 631,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 15,
+        "x0": 0.050396790649689195,
+        "y0": 0.4978241241579564,
+        "x1": 0.9580026744585923,
+        "y1": 0.8719261485424394
+      },
+      "usages": [
+        "t7iv-scheme"
+      ],
+      "expectedText": "50 marks. Four developed points supported by examples: 13, 13, 12, 12. Specific\nreference must be made to both the wonderful story-telling and the moral\npurpose. This question calls for a discussion so candidates will be required to\nengage with that aspect of the question for  full marks and must connect\nexamples which they give directly to the question.\nCandidates need to deal with two elements here. One is the quality of Ovid’s story-\ntelling and the other is the moral purpose of the tale. The story is a simple one,\nbeginning with a description of two trees intertwined.  Ovid describes the gods,\nJupiter and Mercury visiting the people of Phrygia and receiving no welcome. They\nare warmly received by Baucis and Philemon, an elderly couple. Most of the story\nis taken up with a lovingly detailed account of the very plain, but generous\nhospitality of the old couple, complete with homely touches about the food and\nfurnishings. The twist in the tale is when the couple notice that the wine-jug keeps\nrefilling itself and they realise that the pair are gods. They go to kill their goose, but\nthe gods stop them. They lead them to the top of the hill and they watch the whole\nplain being flooded but their own humble cottage is turned into a magnificent\ntemple. The gods offer the old couple a wish and they confer. In keeping with their\nhumility, they just wish to serve the gods and, in a lovely, romantic touch, they wish\nto die together, so neither has to go to the other’s funeral.  It is a simply told tale, its\nmoral element lies in the couple’s acceptance of their humble condition and making\nthe best of it and especially in their willingness to offer hospitality “beyond their\nmeans”. These qualities are rewarded by the gods, while their mean neighbours are\ndrowned. Ovid’s power to engage the reader while making a moral point should be\nemphasised.",
+      "actuallyViewed": false
+    },
+    {
+      "file": "crop-046.png",
+      "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+      "width": 1081,
+      "height": 1156,
+      "pdfSha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.1500710731976726,
+        "x1": 0.9580026744585923,
+        "y1": 0.8357937629580717
+      },
+      "usages": [
+        "general-marking-guidance"
+      ],
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+      "actuallyViewed": false
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "08a8afcfdbb9fe24e2ebd1ab17202b4302c117b174126e1993691c280ed04416",
+      "images": [
+        {
+          "file": "crop-000.png",
+          "sha256": "9957763df470a2f3ff8543b737c74ea488e148736f374f95d5b7e92bab786943",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-001.png",
+          "sha256": "429c748d69067f2c00ba492b8d213665aedcc3e6b558044431eb1cad78fe4ff2",
+          "x": 20,
+          "y": 152,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-002.png",
+          "sha256": "f5540772ab2a68f25f6b7da26112d747f42b94cecc82a708c0f7b37e806f6bae",
+          "x": 20,
+          "y": 409,
+          "width": 59,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-003.png",
+          "sha256": "9ffcf5c885249b041ecde337a27bf3aa0ea6dc07b3dd4babdafa99d0268179be",
+          "x": 20,
+          "y": 500,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-004.png",
+          "sha256": "6e292c7e681aa884ba3552a522f5d2d3c2fa304745a4193fe7fe0730f51a436b",
+          "x": 20,
+          "y": 597,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-005.png",
+          "sha256": "2a4e871c01b62f9a9f23c9d84ceb489670d534eaa8496d74fa1968688f3e465a",
+          "x": 20,
+          "y": 983,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-006.png",
+          "sha256": "18062ad16f2cd23759107bb4d34dfecb6be637b8582e1a82bab59ce4bc649d05",
+          "x": 20,
+          "y": 1079,
+          "width": 1081,
+          "height": 606,
+          "scale": 1
+        },
+        {
+          "file": "crop-007.png",
+          "sha256": "92a22fe670f8d2c2d17d6a4f253b86c06c5a0e5ae2b5f99e83c5bb7118475896",
+          "x": 20,
+          "y": 1750,
+          "width": 1081,
+          "height": 107,
+          "scale": 1
+        },
+        {
+          "file": "crop-008.png",
+          "sha256": "4f00f7da08cfd5fe296516a71306c7925dfa0ce120483de16c92cf2aa4110a85",
+          "x": 20,
+          "y": 1922,
+          "width": 1081,
+          "height": 321,
+          "scale": 1
+        },
+        {
+          "file": "crop-009.png",
+          "sha256": "7779e62322d7895756cbd43c2f6d70a0ea6072559d8b82296fd22ea9c6ccb329",
+          "x": 20,
+          "y": 2308,
+          "width": 1081,
+          "height": 88,
+          "scale": 1
+        },
+        {
+          "file": "crop-010.png",
+          "sha256": "ef9759517f56174179be876c0d989b1251baf373e6cc6b4bf18a423a699182aa",
+          "x": 20,
+          "y": 2461,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "645517060b352c86cf1f535b4690298d3521b978021df0b573d06dbd56d6286c",
+      "images": [
+        {
+          "file": "crop-011.png",
+          "sha256": "cd9c29d81c07758b5a0f0fcf24cbcd227c7ca385a990ec23bb16ec9a52ef25ef",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 295,
+          "scale": 1
+        },
+        {
+          "file": "crop-012.png",
+          "sha256": "9e6dbfca43f2c8f9cef536e0236820fc17408745fa39d715661677a73ad833d2",
+          "x": 20,
+          "y": 415,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-013.png",
+          "sha256": "fed29c06c7162c0131b55e2b6a1b270cabc7ce850f699f0de6034b2995a00aab",
+          "x": 20,
+          "y": 511,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-014.png",
+          "sha256": "c30258a15209df1e2a27793d896263714f52a5d00f2263649a4773336b4b1bd6",
+          "x": 20,
+          "y": 742,
+          "width": 163,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-015.png",
+          "sha256": "b571c7e416255b6cbb1aad366a67eb20d63ef126ca40d245becbd7769656534b",
+          "x": 20,
+          "y": 833,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-016.png",
+          "sha256": "6989ce58ef0a8cd0d6ab74d2c018c78487db7acb2016c345d1dfa9863c4bd225",
+          "x": 20,
+          "y": 929,
+          "width": 1081,
+          "height": 114,
+          "scale": 1
+        },
+        {
+          "file": "crop-017.png",
+          "sha256": "13d92a6edbf09a402afe2f04e8bc90996039dd12002d1e7819b4738a62460dba",
+          "x": 20,
+          "y": 1108,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-018.png",
+          "sha256": "1f5e49039df185229bbb4971af2e347324f434141bdb0c9017368bb406f9798b",
+          "x": 20,
+          "y": 1230,
+          "width": 1081,
+          "height": 140,
+          "scale": 1
+        },
+        {
+          "file": "crop-019.png",
+          "sha256": "ebc4a69d03d4464a80c38a9f7c701842e34462f24283bd005f47617178beb491",
+          "x": 20,
+          "y": 1435,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-020.png",
+          "sha256": "9ef9cf148229de82c6204320af420a1c8d52081256469edfcc86da8463bd11b6",
+          "x": 20,
+          "y": 1557,
+          "width": 1081,
+          "height": 372,
+          "scale": 1
+        },
+        {
+          "file": "crop-021.png",
+          "sha256": "80031d546ed9d452155c3cd92237cfe0e5d109f7834c8bd8ae9a8d58d9a46aa1",
+          "x": 20,
+          "y": 1994,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-022.png",
+          "sha256": "7a3c95b983e6cf7cfe9bcd0322f3edb6de2edd2820beb07c34ca2bb9533623c8",
+          "x": 20,
+          "y": 2328,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "ce9fdf85bd9c912ce6371e09590cd62da350675b31299fec80dd998670b3c7f9",
+      "images": [
+        {
+          "file": "crop-023.png",
+          "sha256": "e7c555b82dafb75e989bc8788765faa77a136ffd88c6e9dad720ea25f9046be7",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 347,
+          "scale": 1
+        },
+        {
+          "file": "crop-024.png",
+          "sha256": "d9e12357f3d4142dc591466add1dc863104dd7f0c9ed1d7a2b5b9d155d6e4d6d",
+          "x": 20,
+          "y": 467,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-025.png",
+          "sha256": "cd683f3be22e6239347d1a989511dc73441608b07239148a20755e75040b2a31",
+          "x": 20,
+          "y": 589,
+          "width": 1081,
+          "height": 398,
+          "scale": 1
+        },
+        {
+          "file": "crop-026.png",
+          "sha256": "aa265d66b4638f188575391b57bdb663a5234c53160a6f88913a5f006a683fb8",
+          "x": 20,
+          "y": 1052,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-027.png",
+          "sha256": "0991dd9c682671f918f753aa4c3b24e78a780625df5f26206348c268b085f189",
+          "x": 20,
+          "y": 1148,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-028.png",
+          "sha256": "980bc47b776f93ff596a51fd85172fd5086175a821b78c70cbd3e9fe05532496",
+          "x": 20,
+          "y": 1482,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-029.png",
+          "sha256": "18a0e8d53b6ca770e789cc4ed556f53da78a471dc79f6c653873ee461ff40567",
+          "x": 20,
+          "y": 1578,
+          "width": 1081,
+          "height": 88,
+          "scale": 1
+        },
+        {
+          "file": "crop-030.png",
+          "sha256": "eaadac67d9685061adff147127049919c7df21609dc4d230f802007f2586a86c",
+          "x": 20,
+          "y": 1731,
+          "width": 147,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-031.png",
+          "sha256": "e3fa32174fbaa582d86b04f6bc42f5c35fb6b300c4576d352d35ef27fc5f0913",
+          "x": 20,
+          "y": 1822,
+          "width": 1081,
+          "height": 31,
+          "scale": 1
+        },
+        {
+          "file": "crop-032.png",
+          "sha256": "8793f57736bfa1c5d213277646eb897a73b0af6aabdd41930ab7cf410ceeed7b",
+          "x": 20,
+          "y": 1918,
+          "width": 1081,
+          "height": 166,
+          "scale": 1
+        },
+        {
+          "file": "crop-033.png",
+          "sha256": "95606946be136aaa8ec91ebd7388abbdf27f8117847ba92a2afad8b4cab9fcec",
+          "x": 20,
+          "y": 2149,
+          "width": 1081,
+          "height": 192,
+          "scale": 1
+        },
+        {
+          "file": "crop-034.png",
+          "sha256": "898d57812f9bf218fe00f13e0a0e65365dcc82a469645c5508215b0ed3765e5b",
+          "x": 20,
+          "y": 2406,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "4e0f441f8d8b957364d05d4d77e7bf0b7d3b702c89e8e9378456b3e238f11553",
+      "images": [
+        {
+          "file": "crop-035.png",
+          "sha256": "4179151aea10439c851de54c100f1c7d5d0ee532ad5cebbaac610bee46a77d7a",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 217,
+          "scale": 1
+        },
+        {
+          "file": "crop-036.png",
+          "sha256": "4e49bd7bddb21fa8a31b5fab27c6e1e6a21206b7ff0138d628df21ab90aad970",
+          "x": 20,
+          "y": 337,
+          "width": 155,
+          "height": 27,
+          "scale": 1
+        },
+        {
+          "file": "crop-037.png",
+          "sha256": "495477a05770dca317e1d9cc693b8527a21cd2599b589e1a4f8d4d4a9e8225f2",
+          "x": 20,
+          "y": 429,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        },
+        {
+          "file": "crop-038.png",
+          "sha256": "8ce270a796ab4148c431d7b866f8831fcd20c9d9ad2baabeacddfbd1e944605b",
+          "x": 20,
+          "y": 550,
+          "width": 1081,
+          "height": 450,
+          "scale": 1
+        },
+        {
+          "file": "crop-039.png",
+          "sha256": "7d9ce79d8475e816b8d4cea85479ce37a0bb64882952ab70a9cf2ae6761c283e",
+          "x": 20,
+          "y": 1065,
+          "width": 1081,
+          "height": 57,
+          "scale": 1
+        },
+        {
+          "file": "crop-040.png",
+          "sha256": "e4a047cdb248e1987e217c11e029fcde8b1ba125e29e760b9021c75b7393ca9e",
+          "x": 20,
+          "y": 1187,
+          "width": 1081,
+          "height": 347,
+          "scale": 1
+        },
+        {
+          "file": "crop-041.png",
+          "sha256": "77594808a01e482ca244660e2c6a87577684670f9b8c3797e8b2facb0df5eefd",
+          "x": 20,
+          "y": 1599,
+          "width": 287,
+          "height": 26,
+          "scale": 1
+        },
+        {
+          "file": "crop-042.png",
+          "sha256": "7065c9ccba7ecc75978fb43f21790eaf57a850b11702903f245317e6adcaaf4d",
+          "x": 20,
+          "y": 1690,
+          "width": 1081,
+          "height": 32,
+          "scale": 1
+        },
+        {
+          "file": "crop-043.png",
+          "sha256": "2f4181eaed0dbae6b705caf7466ffaa3b077e926e3d746793786533417e64910",
+          "x": 20,
+          "y": 1787,
+          "width": 1081,
+          "height": 269,
+          "scale": 1
+        },
+        {
+          "file": "crop-044.png",
+          "sha256": "31f591e224ed2b39693456208538f56835246ea177251ebb0bfb1a803808c82e",
+          "x": 20,
+          "y": 2121,
+          "width": 1081,
+          "height": 56,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "dbe9c1a6f60ecf4e48b6ba4849c4ecb1eaa0d0d7167a1260926dbf5fb4f3444e",
+      "images": [
+        {
+          "file": "crop-045.png",
+          "sha256": "143dc47d5d5b3ea056ab6de344e16ba7a60c0027d7a50afa9a1ce2e9ce1612ab",
+          "x": 20,
+          "y": 55,
+          "width": 1081,
+          "height": 631,
+          "scale": 1
+        },
+        {
+          "file": "crop-046.png",
+          "sha256": "1bb24d5d0f600210a0ef56150fac9fb1a393cfab99fc7dd7975842465175f0ba",
+          "x": 20,
+          "y": 751,
+          "width": 1081,
+          "height": 1156,
+          "scale": 1
+        }
+      ],
+      "actuallyViewed": false
+    }
+  ],
+  "totalPngBytes": 5134252,
+  "limits": "Original-source regions only, not current app/UI or card acceptance. No image resized on a sheet."
+}
