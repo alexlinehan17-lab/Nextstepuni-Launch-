@@ -85,7 +85,8 @@ def rebuild():
 import { build } from 'esbuild';
 import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
-const outfile = join(process.env.RUNNER_TEMP, 'accounting-refresh', 'authored-binding.mjs');
+import { rm } from 'node:fs/promises';
+const outfile = join(process.env.RUNNER_TEMP, 'accounting-authored-binding.mjs');
 await build({stdin:{resolveDir:process.cwd(),loader:'ts',contents:`
   import { readFile, writeFile } from 'node:fs/promises';
   import { deepStrictEqual } from 'node:assert';
@@ -95,12 +96,15 @@ await build({stdin:{resolveDir:process.cwd(),loader:'ts',contents:`
   const loaded = (await Promise.all(['higher','ordinary'].map(level => loadCards('accounting', level)))).flat();
   const selected = expected.cards.map(wanted => {
     const actual = authored.find(c => c.id === wanted.id);
-    deepStrictEqual(actual, wanted, wanted.id);
+    // The accepted fixture is JSON: compare the complete serialized object,
+    // so an optional undefined property is represented consistently.
+    deepStrictEqual(JSON.parse(JSON.stringify(actual)), wanted, wanted.id);
     return { authored: actual, loaded: loaded.find(c => c.id === wanted.id) };
   });
   await writeFile(process.env.RUNNER_TEMP + '/accounting-refresh/accepted24-runtime-binding.json', JSON.stringify({status:'PASS', cards:selected}, null, 2));
 `},bundle:true,platform:'node',format:'esm',outfile,logLevel:'warning'});
-await import(pathToFileURL(outfile).href);
+try { await import(pathToFileURL(outfile).href); }
+finally { await rm(outfile, { force: true }); }
 '''
     run('accepted-authored24-binding', ['node', '--input-type=module', '--eval', binding_script])
     run('current-all-decks', ['node', 'scripts/markbank/serving-audit/capture-source.mjs', str(OUT / 'current-all-decks.json')])
