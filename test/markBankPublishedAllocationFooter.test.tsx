@@ -51,7 +51,9 @@ const fixtures2011 = sourceFixtures2011.map(source => ({ ...source, source: 'sec
 })) as unknown as SecQuestionCard[];
 const allocationRow = (card: SecCard) => isPointCard(card) ? card.rows.find(isPublishedAllocationRow) : undefined;
 const liveAllocationCards = corpus.map(({ card }) => card).filter(card => allocationRow(card)) as SecPointCard[];
-const allocationCards = [t2i, ...fixtures2011, ...liveAllocationCards]
+// Live cards first, so a card that is live is tested as it ships; a fixture
+// only stands in for an id no deck publishes yet (t2i, until #521 lands).
+const allocationCards = [...liveAllocationCards, t2i, ...fixtures2011]
   .filter((card, index, all) => all.findIndex(other => other.id === card.id) === index);
 
 describe('a published allocation is never named as a missing item', () => {
@@ -61,9 +63,15 @@ describe('a published allocation is never named as a missing item', () => {
     expect(unclaimedName(t2iGuidance)).toMatch(/^mother of his child\. His encounter with the Py/);
   });
 
-  it('finds the live published-allocation cards in the decks', () => {
+  // Every live card and every reviewed fixture id is covered once, whether or
+  // not the fixture's card is live yet (Codex Classical finding 3b25d48a).
+  it('covers every live published-allocation card and every reviewed fixture', () => {
     expect(liveAllocationCards.length).toBeGreaterThanOrEqual(5);
-    expect(allocationCards.length).toBeGreaterThan(liveAllocationCards.length);
+    const ids = allocationCards.map(card => card.id);
+    expect(ids).toEqual(expect.arrayContaining(liveAllocationCards.map(card => card.id)));
+    expect(ids).toEqual(expect.arrayContaining([t2i.id, ...fixtures2011.map(card => card.id)]));
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const live of liveAllocationCards) expect(allocationCards.find(card => card.id === live.id)).toBe(live);
   });
 
   describe.each(allocationCards.map(card => ({ id: card.id, card })))('$id', ({ card }) => {
