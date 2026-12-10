@@ -1,0 +1,2378 @@
+{
+  "at": "2026-12-10T16:39:17.501196+00:00",
+  "status": "SOURCE_ONLY19_HIGHER_LITERATURE_CONTRACTS_NO_CROPS_OR_IMPORT",
+  "scope": "2012Higher Topics5–7,19 source tasks across12 optional50-mark questions.600 available optional marks, not the300 examination total.",
+  "originalVisualReviewSha256": "c8452160c9293e9e8273ec648bf436541148dfa5a02d218f2f1008110ee49ec4",
+  "paperTextSha256": "f922ae2cfc17d1658d2b2e6377d2ccfc31cd7984f70fdadeacc38f7230366cd4",
+  "schemeTextSha256": "41f23001a7ca6d212c995e8664cf207e981f773cc1e07769b3df55cd8aa906b0",
+  "priorCurrent2012AuthoredExposure": "Read-only inventory has shown zero2012cards. No existing2012 card content exists in that inventory; no2012filings or old2012sourceproposals read.",
+  "contracts": [
+    {
+      "sourceKey": "t5ia",
+      "topic": 5,
+      "paperAddress": "Topic 5 (i)(a)",
+      "totalMarks": 25,
+      "publishedAllocations": [
+        5,
+        5,
+        15
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?",
+        "textSha256": "f8c185f63b04b19f67c9597043000829cd184a33c7be92e4a79be9f337fc80ed",
+        "lines": [
+          {
+            "page": 4,
+            "text": "In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)    In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?         (25)",
+        "textSha256": "3d161274fdb888e0a04953740e6b0e4aaf006994915384fb81aca1ac3743b7c2",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)    In his play Frogs, why does Aristophanes believe that Athens is in urgent need of a poet?         (25)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          10
+        ],
+        "text": "(a) 25 marks.  5: immediate danger; 5: politicians; 15: (impression) poet’s\ninfluence.\nThe whole premise of the play is that Athens is in terrible danger.  The city’s\npoliticians and leaders have failed to find a solution, so only a wise and good poet\ncan be relied upon to do so. “A poet should ... make people into better citizens.” A\nfine poet is seen as having the potential to change the course of events by having a\ngood effect on the thinking of his audience.",
+        "textSha256": "c3683830a92c4d0d658c937acbb2a00da4e78625360dbf3e89c43ce1aaf790db",
+        "lines": [
+          {
+            "page": 10,
+            "text": "(a) 25 marks.  5: immediate danger; 5: politicians; 15: (impression) poet’s"
+          },
+          {
+            "page": 10,
+            "text": "influence."
+          },
+          {
+            "page": 10,
+            "text": "The whole premise of the play is that Athens is in terrible danger.  The city’s"
+          },
+          {
+            "page": 10,
+            "text": "politicians and leaders have failed to find a solution, so only a wise and good poet"
+          },
+          {
+            "page": 10,
+            "text": "can be relied upon to do so. “A poet should ... make people into better citizens.” A"
+          },
+          {
+            "page": 10,
+            "text": "fine poet is seen as having the potential to change the course of events by having a"
+          },
+          {
+            "page": 10,
+            "text": "good effect on the thinking of his audience."
+          }
+        ]
+      },
+      "requirements": "Three NAMED criteria: immediate danger5,politicians5,poet’s influence15(impression). These are not three interchangeable developed-point slots.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "namedCriteria": [
+        {
+          "label": "immediate danger",
+          "marks": 5
+        },
+        {
+          "label": "politicians",
+          "marks": 5
+        },
+        {
+          "label": "poet’s influence",
+          "marks": 15,
+          "method": "impression"
+        }
+      ]
+    },
+    {
+      "sourceKey": "t5ib",
+      "topic": 5,
+      "paperAddress": "Topic 5 (i)(b)",
+      "totalMarks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Explain why Aeschylus is preferred to Euripides in the play.",
+        "textSha256": "f58edd691ec97f73d0ac3c8290232e9330f58d4f2c28e63a8f6bea2062349464",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Explain why Aeschylus is preferred to Euripides in the play."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)   Explain why Aeschylus is preferred to Euripides in the play.                                     (25)",
+        "textSha256": "ec61a3c99424c1b1ff24b409486f86fcfb63331769fc10d8ab8eed7b68c2ce1a",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)   Explain why Aeschylus is preferred to Euripides in the play.                                     (25)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t5ia",
+        "required": "Frogs",
+        "reason": "the play is otherwise unnamed when the ask is isolated"
+      },
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "(b) 25 marks. Three developed points 9, 8, 8.\nEuripides associates with criminal elements in Hades, he has usurped Aeschylus’\nchair.  His characters are described as corrupt, immoral, idle and disloyal. He is\ndescribed as a “slippery customer” and  is confusing.  He sows doubt and his\ncharacter is not beyond reproach. He is not the man the city needs. Aeschylus is\ngiven the stronger moral arguments.  He is angry, but nobly so.  The beloved\nSophocles sides with him.  He is shown as giving the people good models of\nheroism and patriotism which is the patriotic duty of the poet. His language is grand\nand not cheap, everyday language. See the contrast in their answers on Alcibiades\nand saving the city.  Overall, Aeschylus’ advice is more admirable and has more\nintegrity. Given that the play was performed during the Peloponnesian War, those\nqualities would probably have been important.",
+        "textSha256": "77cdd9eac6c3c94f4a044a066638e9e202a997f54374fe23c94da30ed002186d",
+        "lines": [
+          {
+            "page": 11,
+            "text": "(b) 25 marks. Three developed points 9, 8, 8."
+          },
+          {
+            "page": 11,
+            "text": "Euripides associates with criminal elements in Hades, he has usurped Aeschylus’"
+          },
+          {
+            "page": 11,
+            "text": "chair.  His characters are described as corrupt, immoral, idle and disloyal. He is"
+          },
+          {
+            "page": 11,
+            "text": "described as a “slippery customer” and  is confusing.  He sows doubt and his"
+          },
+          {
+            "page": 11,
+            "text": "character is not beyond reproach. He is not the man the city needs. Aeschylus is"
+          },
+          {
+            "page": 11,
+            "text": "given the stronger moral arguments.  He is angry, but nobly so.  The beloved"
+          },
+          {
+            "page": 11,
+            "text": "Sophocles sides with him.  He is shown as giving the people good models of"
+          },
+          {
+            "page": 11,
+            "text": "heroism and patriotism which is the patriotic duty of the poet. His language is grand"
+          },
+          {
+            "page": 11,
+            "text": "and not cheap, everyday language. See the contrast in their answers on Alcibiades"
+          },
+          {
+            "page": 11,
+            "text": "and saving the city.  Overall, Aeschylus’ advice is more admirable and has more"
+          },
+          {
+            "page": 11,
+            "text": "integrity. Given that the play was performed during the Peloponnesian War, those"
+          },
+          {
+            "page": 11,
+            "text": "qualities would probably have been important."
+          }
+        ]
+      },
+      "requirements": "Full Frogs guidance includes moral models,language,Alcibiades and saving the city; three developed points9,8,8.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5ii",
+      "topic": 5,
+      "paperAddress": "Topic 5 (ii)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Discuss Sophocles’ use of irony in Oedipus the King.",
+        "textSha256": "25cbe99086cfbf6cd6eb9c8466d8515b767772617fc7798c7180a02024157797",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Discuss Sophocles’ use of irony in Oedipus the King."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Discuss Sophocles’ use of irony in Oedipus the King.                                                  (50)",
+        "textSha256": "4b63c6b22e40762d7fd0aa701de0e02efc6ee2e818f98448de37ac728178d30a",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Discuss Sophocles’ use of irony in Oedipus the King.                                                  (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11
+        ],
+        "text": "50 marks. Four developed points 13, 13, 12, 12.\nThis question calls for a ‘discussion’ of the use of irony and not simply a\ndescription. This may be covered by reference to the different types of irony\nand to the manner in which irony adds significantly to the complexity and\nsuccess of the play.\nCandidates should make some reference to the verbal irony in the play (examples\ninclude Oedipus’ claim that he will solve the problem of the plague; he sets himself\nup as the doctor (searching for a cure); he is the source of the disease. The detective\nbecomes the detected one. His resolve to run away from his parents; his accusation\nof blindness to Tiresias; Jocasta’s assertion that the oracle she and Laius received\nwas wrong; her attempt to calm the upset Oedipus by asserting that there is no truth\nin prophecies. In doing so she mentions the location of Laius’ death; “at a place\nwhere three roads meet”. This startles Oedipus. Oedipus fighting for Laius as if he\nwere his own father – and so on). Candidates should also discuss the dramatic irony\nin the play where the saviour, helmsman and hero is, in a sudden reversal of fortune,\nturned into the polluter and cause of plague. Probably the most obvious example of\nirony is the twin themes of sight and blindness. It is only when Oedipus becomes\nblind that he begins to see his former failings; humble now, formerly arrogant;\naccepts his destiny, earlier tried to reject  it; accepts the word of Apollo, once,\nrejected it.\n\nWhere candidates narrate the plot of the play, a direct connection with irony must\nsupport each point.",
+        "textSha256": "f16e2178adb0027458efb316e2a807989ff6b42ec7628752e9dda86bed67312e",
+        "lines": [
+          {
+            "page": 11,
+            "text": "50 marks. Four developed points 13, 13, 12, 12."
+          },
+          {
+            "page": 11,
+            "text": "This question calls for a ‘discussion’ of the use of irony and not simply a"
+          },
+          {
+            "page": 11,
+            "text": "description. This may be covered by reference to the different types of irony"
+          },
+          {
+            "page": 11,
+            "text": "and to the manner in which irony adds significantly to the complexity and"
+          },
+          {
+            "page": 11,
+            "text": "success of the play."
+          },
+          {
+            "page": 11,
+            "text": "Candidates should make some reference to the verbal irony in the play (examples"
+          },
+          {
+            "page": 11,
+            "text": "include Oedipus’ claim that he will solve the problem of the plague; he sets himself"
+          },
+          {
+            "page": 11,
+            "text": "up as the doctor (searching for a cure); he is the source of the disease. The detective"
+          },
+          {
+            "page": 11,
+            "text": "becomes the detected one. His resolve to run away from his parents; his accusation"
+          },
+          {
+            "page": 11,
+            "text": "of blindness to Tiresias; Jocasta’s assertion that the oracle she and Laius received"
+          },
+          {
+            "page": 11,
+            "text": "was wrong; her attempt to calm the upset Oedipus by asserting that there is no truth"
+          },
+          {
+            "page": 11,
+            "text": "in prophecies. In doing so she mentions the location of Laius’ death; “at a place"
+          },
+          {
+            "page": 11,
+            "text": "where three roads meet”. This startles Oedipus. Oedipus fighting for Laius as if he"
+          },
+          {
+            "page": 11,
+            "text": "were his own father – and so on). Candidates should also discuss the dramatic irony"
+          },
+          {
+            "page": 11,
+            "text": "in the play where the saviour, helmsman and hero is, in a sudden reversal of fortune,"
+          },
+          {
+            "page": 11,
+            "text": "turned into the polluter and cause of plague. Probably the most obvious example of"
+          },
+          {
+            "page": 11,
+            "text": "irony is the twin themes of sight and blindness. It is only when Oedipus becomes"
+          },
+          {
+            "page": 11,
+            "text": "blind that he begins to see his former failings; humble now, formerly arrogant;"
+          },
+          {
+            "page": 11,
+            "text": "accepts his destiny, earlier tried to reject  it; accepts the word of Apollo, once,"
+          },
+          {
+            "page": 11,
+            "text": "rejected it."
+          },
+          {
+            "page": 11,
+            "text": "Where candidates narrate the plot of the play, a direct connection with irony must"
+          },
+          {
+            "page": 11,
+            "text": "support each point."
+          }
+        ],
+        "paragraphBreaksBefore": [
+          {
+            "lineIndex": 20,
+            "page": 11,
+            "anchor": "Where candidates narrate the plot of the play, a direct connection with irony must",
+            "blankGapPdfPoints": 11.0502
+          }
+        ]
+      },
+      "requirements": "Discuss the use of irony. Plot narration must connect directly to irony; no compulsory per-example checklist.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iii",
+      "topic": 5,
+      "paperAddress": "Topic 5 (iii)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "The principal character of Prometheus Bound is fastened to a rock for most of the play.\nIn your view, how does Aeschylus succeed in overcoming the static setting of his play to make it intensely\ndramatic to the very end.",
+        "textSha256": "1669eba72a23d7ec11680af3023de70a16e5443a84d75a2d037ab66888281fab",
+        "lines": [
+          {
+            "page": 4,
+            "text": "The principal character of Prometheus Bound is fastened to a rock for most of the play."
+          },
+          {
+            "page": 4,
+            "text": "In your view, how does Aeschylus succeed in overcoming the static setting of his play to make it intensely"
+          },
+          {
+            "page": 4,
+            "text": "dramatic to the very end."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "The principal character of Prometheus Bound is fastened to a rock for most of the play.\nIn your view, how does Aeschylus succeed in overcoming the static setting of his play to make it intensely\ndramatic to the very end.                                                                             (50)",
+        "textSha256": "aea749fdaab253260d937951071086d941f63b79a340c936d0c04635c874b833",
+        "lines": [
+          {
+            "page": 4,
+            "text": "The principal character of Prometheus Bound is fastened to a rock for most of the play."
+          },
+          {
+            "page": 4,
+            "text": "In your view, how does Aeschylus succeed in overcoming the static setting of his play to make it intensely"
+          },
+          {
+            "page": 4,
+            "text": "dramatic to the very end.                                                                             (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          11,
+          12
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12.\nPoints that could be made here include the very physical and violent opening of the\nplay where Prometheus is dragged on and tortured. The main character is static, but\nthe constant arrivals and departures liven up the action of the play. The main drama\nis derived from the interaction of the characters which varies widely including: kind\n(Prometheus and Io), critical (Prometheus and Oceanus) and downright antagonistic\n(Prometheus and Hermes).  Another valid point  is  that, although the play  is\nphysically static, the text includes a side-ranging account of travels and exotic\nplaces (The  central  character’s account of what he did  for the human  race.\nPrometheus describing Io’s treatment by Zeus and her travels. The connected story\nof Prometheus’ deliverer). There is scope for two points in relation to the Io scene.\nAeschylus makes the central struggle between Prometheus and Zeus compelling\nenough,  through  the  unfolding  of  the  story and  the  gradual  revelation  of\nPrometheus’ character for the static setting to be irrelevant. The violent assault on\nPrometheus and the Oceanides at the end of the play.",
+        "textSha256": "ba8760751b866144146ad8be4fba79043f31857fcb69c742b445873e78851dc3",
+        "lines": [
+          {
+            "page": 11,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12."
+          },
+          {
+            "page": 11,
+            "text": "Points that could be made here include the very physical and violent opening of the"
+          },
+          {
+            "page": 11,
+            "text": "play where Prometheus is dragged on and tortured. The main character is static, but"
+          },
+          {
+            "page": 11,
+            "text": "the constant arrivals and departures liven up the action of the play. The main drama"
+          },
+          {
+            "page": 11,
+            "text": "is derived from the interaction of the characters which varies widely including: kind"
+          },
+          {
+            "page": 11,
+            "text": "(Prometheus and Io), critical (Prometheus and Oceanus) and downright antagonistic"
+          },
+          {
+            "page": 11,
+            "text": "(Prometheus and Hermes).  Another valid point  is  that, although the play  is"
+          },
+          {
+            "page": 11,
+            "text": "physically static, the text includes a side-ranging account of travels and exotic"
+          },
+          {
+            "page": 11,
+            "text": "places (The  central  character’s account of what he did  for the human  race."
+          },
+          {
+            "page": 11,
+            "text": "Prometheus describing Io’s treatment by Zeus and her travels. The connected story"
+          },
+          {
+            "page": 11,
+            "text": "of Prometheus’ deliverer). There is scope for two points in relation to the Io scene."
+          },
+          {
+            "page": 11,
+            "text": "Aeschylus makes the central struggle between Prometheus and Zeus compelling"
+          },
+          {
+            "page": 12,
+            "text": "enough,  through  the  unfolding  of  the  story and  the  gradual  revelation  of"
+          },
+          {
+            "page": 12,
+            "text": "Prometheus’ character for the static setting to be irrelevant. The violent assault on"
+          },
+          {
+            "page": 12,
+            "text": "Prometheus and the Oceanides at the end of the play."
+          }
+        ]
+      },
+      "requirements": "Four developed points; two points may concern Io. Preserve the continuation across physical11→12, including the violent ending.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t5iv",
+      "topic": 5,
+      "paperAddress": "Topic 5 (iv)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Above all else Medea is a brilliant manipulator of people.\nDiscuss this view. Support your answer with reference to Euripides’ Medea.",
+        "textSha256": "1b279eee7ba85876d299629da5ffd01c3cb6d5806a358d3c3886d0c7f13a43bd",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Above all else Medea is a brilliant manipulator of people."
+          },
+          {
+            "page": 4,
+            "text": "Discuss this view. Support your answer with reference to Euripides’ Medea."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Above all else Medea is a brilliant manipulator of people.\nDiscuss this view. Support your answer with reference to Euripides’ Medea.                           (50)",
+        "textSha256": "11e1f5b2b3e0ad9e49f0d679cb4431e7cccebb35aa39439ef64086efc60b6d38",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Above all else Medea is a brilliant manipulator of people."
+          },
+          {
+            "page": 4,
+            "text": "Discuss this view. Support your answer with reference to Euripides’ Medea.                           (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12. Candidates must be able to\ncomment on her abilities as a manipulator. At least one point should refer to\nthe manipulation of Jason.\nPoints to include here are:  Medea’s securing the Nurse’s silence;  getting the\nChorus to promise their silence; her tricking of Creon into allowing her and the boys\none more day; her manipulating Aegeus into promising an oath that will guarantee\nher sanctuary in Athens; her using of the boys  to give the gifts to Glauce. But the\nmost important is her manipulation of Jason in their second encounter where she\nplays on his conceited and gullible nature in order to get him to think that she has\ncome around to his view. Candidates should explain the various tricks she uses to\ndeceive the other characters.",
+        "textSha256": "336d5b340ebd9c901745829bdbe04c550bbbdc88bef6129cb6f70cb600fcd5aa",
+        "lines": [
+          {
+            "page": 12,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12. Candidates must be able to"
+          },
+          {
+            "page": 12,
+            "text": "comment on her abilities as a manipulator. At least one point should refer to"
+          },
+          {
+            "page": 12,
+            "text": "the manipulation of Jason."
+          },
+          {
+            "page": 12,
+            "text": "Points to include here are:  Medea’s securing the Nurse’s silence;  getting the"
+          },
+          {
+            "page": 12,
+            "text": "Chorus to promise their silence; her tricking of Creon into allowing her and the boys"
+          },
+          {
+            "page": 12,
+            "text": "one more day; her manipulating Aegeus into promising an oath that will guarantee"
+          },
+          {
+            "page": 12,
+            "text": "her sanctuary in Athens; her using of the boys  to give the gifts to Glauce. But the"
+          },
+          {
+            "page": 12,
+            "text": "most important is her manipulation of Jason in their second encounter where she"
+          },
+          {
+            "page": 12,
+            "text": "plays on his conceited and gullible nature in order to get him to think that she has"
+          },
+          {
+            "page": 12,
+            "text": "come around to his view. Candidates should explain the various tricks she uses to"
+          },
+          {
+            "page": 12,
+            "text": "deceive the other characters."
+          }
+        ]
+      },
+      "requirements": "At least one point must concern Jason; explain the manipulation rather than merely narrating encounters.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ia",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(a)",
+      "totalMarks": 10,
+      "publishedAllocations": [
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Explain how Poseidon became a bitter enemy of Odysseus in Homer’s Odyssey.",
+        "textSha256": "6b4469853cac2ac38c49c7d1edfdb52452215ab8101bb8280ff36e0994641168",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Explain how Poseidon became a bitter enemy of Odysseus in Homer’s Odyssey."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(a)   Explain how Poseidon became a bitter enemy of Odysseus in Homer’s Odyssey.                  (10)",
+        "textSha256": "39651be145eb0b156ecd6246a27dc705ecc20a285d0de6ce4a15802bce710884",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(a)   Explain how Poseidon became a bitter enemy of Odysseus in Homer’s Odyssey.                  (10)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(a) 10 marks. One developed point.\nIt was through the Cyclops episode that Odysseus earned the enmity of Poseidon.\nPolyphemus, the son of Poseidon was blinded by Odysseus and his men who then\nescaped, using his sheep as cover. When they are leaving by ship, Odysseus cannot\nresist telling Polyphemus who has blinded him and so the Cyclops calls out to his\nfather, Poseidon, to avenge this deed.",
+        "textSha256": "d4ba15c78dbd8e89cb319b510c0107f17f2a6396487a59b033baa763d6d6ac10",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(a) 10 marks. One developed point."
+          },
+          {
+            "page": 12,
+            "text": "It was through the Cyclops episode that Odysseus earned the enmity of Poseidon."
+          },
+          {
+            "page": 12,
+            "text": "Polyphemus, the son of Poseidon was blinded by Odysseus and his men who then"
+          },
+          {
+            "page": 12,
+            "text": "escaped, using his sheep as cover. When they are leaving by ship, Odysseus cannot"
+          },
+          {
+            "page": 12,
+            "text": "resist telling Polyphemus who has blinded him and so the Cyclops calls out to his"
+          },
+          {
+            "page": 12,
+            "text": "father, Poseidon, to avenge this deed."
+          }
+        ]
+      },
+      "requirements": "One developed point10, with full Cyclops narrative as guidance. No invented separate prices for blinding/escape/name/curse.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ib",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(b)",
+      "totalMarks": 15,
+      "publishedAllocations": [
+        10,
+        5
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "How did Poseidon show his enmity for Odysseus on his journey from Troy to Ithaca?",
+        "textSha256": "be22da93422b3d8de5f6907248fa1aeb2c470010ac85a5646c47573cced34eca",
+        "lines": [
+          {
+            "page": 4,
+            "text": "How did Poseidon show his enmity for Odysseus on his journey from Troy to Ithaca?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(b)  How did Poseidon show his enmity for Odysseus on his journey from Troy to Ithaca?             (15)",
+        "textSha256": "78c16a76563a9d8af5e1dc3fdf9a18dc4d1af53a740ddc822392d56524d0ff38",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(b)  How did Poseidon show his enmity for Odysseus on his journey from Troy to Ithaca?             (15)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6ia",
+        "required": "Homer’s Odyssey",
+        "reason": "prescribed epic named in sibling(a); retain book context without its command/marks"
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(b) 15 marks. Two points: 10, 5.\nPoseidon sends the storm which leads to Odysseus’ arrival at the land of the\nPhaeacians. He also punishes the Phaeacians for helping Odysseus and turns their\nship to stone. Any other valid point.",
+        "textSha256": "3ed75c8e1aa2dfffd86bb345f30f3ed266bfaed1b628b43c18b9c968438fec9d",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(b) 15 marks. Two points: 10, 5."
+          },
+          {
+            "page": 12,
+            "text": "Poseidon sends the storm which leads to Odysseus’ arrival at the land of the"
+          },
+          {
+            "page": 12,
+            "text": "Phaeacians. He also punishes the Phaeacians for helping Odysseus and turns their"
+          },
+          {
+            "page": 12,
+            "text": "ship to stone. Any other valid point."
+          }
+        ]
+      },
+      "requirements": "Two points10,5; any other valid point explicitly allowed. The storm and the punishment are illustrative guidance, not a closed prescribed pool.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ic",
+      "topic": 6,
+      "paperAddress": "Topic 6 (i)(c)",
+      "totalMarks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "How important to Odysseus was the help he received from Athena in enabling him to\ntriumph over the Suitors?",
+        "textSha256": "4046fbcbab6d8e23a3250ae6082316f1539ad4ad8290125b67cb06dc45d019c7",
+        "lines": [
+          {
+            "page": 4,
+            "text": "How important to Odysseus was the help he received from Athena in enabling him to"
+          },
+          {
+            "page": 4,
+            "text": "triumph over the Suitors?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "(c)  How important to Odysseus was the help he received from Athena in enabling him to\ntriumph over the Suitors?                                                                      (25)",
+        "textSha256": "e98fd3e07d0e4544ce3cec66f1b2b4e0fa3c3f33c296d201f65e0343e6f84026",
+        "lines": [
+          {
+            "page": 4,
+            "text": "(c)  How important to Odysseus was the help he received from Athena in enabling him to"
+          },
+          {
+            "page": 4,
+            "text": "triumph over the Suitors?                                                                      (25)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t6ia",
+        "required": "Homer’s Odyssey",
+        "reason": "prescribed epic named in sibling(a); retain book context without its command/marks"
+      },
+      "scheme": {
+        "physicalPages": [
+          12
+        ],
+        "text": "(c) 25 marks. Three developed points: 9, 8, 8.\nAthene is crucial in helping Odysseus overcoming the Suitors in the following\nways: she sets up his beggar disguise and instructs him what to do in Ithaca. She\ninspires Penelope to set up the archery contest. She actively intervenes in the great\nbattle in the hall, helping to kill the Suitors and protect Odysseus and Telemachus.",
+        "textSha256": "cae88c01d89e5fd7f73956bcdaba1655a329e7f142885a8b9e810d1e1f50fcb7",
+        "lines": [
+          {
+            "page": 12,
+            "text": "(c) 25 marks. Three developed points: 9, 8, 8."
+          },
+          {
+            "page": 12,
+            "text": "Athene is crucial in helping Odysseus overcoming the Suitors in the following"
+          },
+          {
+            "page": 12,
+            "text": "ways: she sets up his beggar disguise and instructs him what to do in Ithaca. She"
+          },
+          {
+            "page": 12,
+            "text": "inspires Penelope to set up the archery contest. She actively intervenes in the great"
+          },
+          {
+            "page": 12,
+            "text": "battle in the hall, helping to kill the Suitors and protect Odysseus and Telemachus."
+          }
+        ]
+      },
+      "requirements": "Three developed points9,8,8 about Athena’s importance; keep full account and reference to protection of Telemachus.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6ii",
+      "topic": 6,
+      "paperAddress": "Topic 6 (ii)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Odysseus and Aeneas both visit the Underworld. In your view, what are the main differences\nbetween the accounts in Homer’s Odyssey and Virgil’s Aeneid?",
+        "textSha256": "fde8f66302239aa33a0e4c1b2d39ce0269b41fd0c68cbb246d463d6f9f4b3d66",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Odysseus and Aeneas both visit the Underworld. In your view, what are the main differences"
+          },
+          {
+            "page": 4,
+            "text": "between the accounts in Homer’s Odyssey and Virgil’s Aeneid?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Odysseus and Aeneas both visit the Underworld. In your view, what are the main differences\nbetween the accounts in Homer’s Odyssey and Virgil’s Aeneid?                                        (50)",
+        "textSha256": "2f6bc441be4d933c7daaaa00589ace07a3009e71c219e30a78eb0d465e0f9ab6",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Odysseus and Aeneas both visit the Underworld. In your view, what are the main differences"
+          },
+          {
+            "page": 4,
+            "text": "between the accounts in Homer’s Odyssey and Virgil’s Aeneid?                                        (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          12,
+          13
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12.\nThere are several key differences, including: The entrance to the realm of the dead\nsouls for Odysseus is out in the west, on the banks of Oceanus near the fog bound\ncity of the Cimmerians; For Aeneas it is a cave entrance near lake Avernus, a long\nsea voyage is not necessary. Aeneas is at the end of his voyage at this stage where as\nOdysseus has still much of the seas to travel. Aeneas is accompanied by the Sybil,\nbut Odysseus has no such guide with him on his journey to Hades. The Aeneid Book\n6 is a very graphic and atmospheric, detailed description of the physical place that is\nthe Underworld whereas Homer’s Book  of the Dead has the souls come  to\nOdysseus.It is much more difficult for Aeneas to access the dead souls than  it\nappears for Odysseus; finding the golden bough and then going down the dark paths\nof decay past many frightening creatures and apparitions and then crossing the river\nAcheron. While both heroes meet people from their past, there is no parallel in the\nOdyssey  for Aeneas’ meeting with Dido.  The detailed account  in Virgil of\nAnchises’ explanation of death and reincarnation is unique to the Aeneid and also\nthe parade of his descendants shown to Aeneas.  In Virgil’s account there is a sense\nof an ordered underground kingdom where different categories of souls reside.\nThere is disorder in Homer’s account of how the countless different souls flit about\nhim. Differences in beliefs about life after death. Odysseus quits the world of the\nDead souls in fear of some dreadful creatures which Persephone may send his way.\nAeneas’ departure  is calm, through the Ivory gates, reassured by the ghost of\nAnchises. The elements of contemporary relevance and even of propaganda makes\nthe Aeneid’s Underworld completely different to the Odyssey’s. And any other valid\npoints.",
+        "textSha256": "96812c760bc9c52dcf77e4814b270f765f288ea53bb53dde424c6060746cca76",
+        "lines": [
+          {
+            "page": 12,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12."
+          },
+          {
+            "page": 12,
+            "text": "There are several key differences, including: The entrance to the realm of the dead"
+          },
+          {
+            "page": 12,
+            "text": "souls for Odysseus is out in the west, on the banks of Oceanus near the fog bound"
+          },
+          {
+            "page": 12,
+            "text": "city of the Cimmerians; For Aeneas it is a cave entrance near lake Avernus, a long"
+          },
+          {
+            "page": 12,
+            "text": "sea voyage is not necessary. Aeneas is at the end of his voyage at this stage where as"
+          },
+          {
+            "page": 12,
+            "text": "Odysseus has still much of the seas to travel. Aeneas is accompanied by the Sybil,"
+          },
+          {
+            "page": 12,
+            "text": "but Odysseus has no such guide with him on his journey to Hades. The Aeneid Book"
+          },
+          {
+            "page": 12,
+            "text": "6 is a very graphic and atmospheric, detailed description of the physical place that is"
+          },
+          {
+            "page": 12,
+            "text": "the Underworld whereas Homer’s Book  of the Dead has the souls come  to"
+          },
+          {
+            "page": 12,
+            "text": "Odysseus.It is much more difficult for Aeneas to access the dead souls than  it"
+          },
+          {
+            "page": 12,
+            "text": "appears for Odysseus; finding the golden bough and then going down the dark paths"
+          },
+          {
+            "page": 12,
+            "text": "of decay past many frightening creatures and apparitions and then crossing the river"
+          },
+          {
+            "page": 12,
+            "text": "Acheron. While both heroes meet people from their past, there is no parallel in the"
+          },
+          {
+            "page": 12,
+            "text": "Odyssey  for Aeneas’ meeting with Dido.  The detailed account  in Virgil of"
+          },
+          {
+            "page": 13,
+            "text": "Anchises’ explanation of death and reincarnation is unique to the Aeneid and also"
+          },
+          {
+            "page": 13,
+            "text": "the parade of his descendants shown to Aeneas.  In Virgil’s account there is a sense"
+          },
+          {
+            "page": 13,
+            "text": "of an ordered underground kingdom where different categories of souls reside."
+          },
+          {
+            "page": 13,
+            "text": "There is disorder in Homer’s account of how the countless different souls flit about"
+          },
+          {
+            "page": 13,
+            "text": "him. Differences in beliefs about life after death. Odysseus quits the world of the"
+          },
+          {
+            "page": 13,
+            "text": "Dead souls in fear of some dreadful creatures which Persephone may send his way."
+          },
+          {
+            "page": 13,
+            "text": "Aeneas’ departure  is calm, through the Ivory gates, reassured by the ghost of"
+          },
+          {
+            "page": 13,
+            "text": "Anchises. The elements of contemporary relevance and even of propaganda makes"
+          },
+          {
+            "page": 13,
+            "text": "the Aeneid’s Underworld completely different to the Odyssey’s. And any other valid"
+          },
+          {
+            "page": 13,
+            "text": "points."
+          }
+        ]
+      },
+      "requirements": "Four developed points comparing the Underworld visits; preserve full physical12→13continuation and any other valid points.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iii",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iii)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Compare and contrast the character of Cúchulainn in the Táin with the character of Aeneas in\nVirgil’s Aeneid.",
+        "textSha256": "08c42c5eb33c11fbdd4c1eb9e5a73970a203d6e6b162308f7358981faa1a2f25",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Compare and contrast the character of Cúchulainn in the Táin with the character of Aeneas in"
+          },
+          {
+            "page": 4,
+            "text": "Virgil’s Aeneid."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Compare and contrast the character of Cúchulainn in the Táin with the character of Aeneas in\nVirgil’s Aeneid.                                                                                      (50)",
+        "textSha256": "b2ecfb2d31448c8a2bc2ec342f0f9f2caf12a9e6bd735736e0a0489462dd59b0",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Compare and contrast the character of Cúchulainn in the Táin with the character of Aeneas in"
+          },
+          {
+            "page": 4,
+            "text": "Virgil’s Aeneid.                                                                                      (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          13
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12.\nBoth are heroes and great warriors but there the similarity ends. Cúchulainn’s aim\nis simple: to keep the men of Ireland out of Ulster and to defend the honour of the\nmen of Ulster. He fights brilliantly and happily – it is what he was born to do and\nhas no other interest. Aeneas is a far more complex character. He is a leader of\ncomrades to whom he is devoted, Cúchulainn is a one-man operation.  Aeneas’\nmission is also more onerous – he has to found a new race of people in a new land.\nUnlike Cúchulainn, he is weighed down by Fate which makes demands of him.\nAeneas is not such a willing fighter, often he fights reluctantly because he must. He\nis not a warmonger. We do not hear about Cúchulainn’s emotions in general\n(except on the death of Ferdia) but Aeneas’ emotions are described in detail and\noften throughout the poem (eg Dido episode; feelings towards his father; comrades\nand so on).",
+        "textSha256": "81bf3df37b541c32a40762a5824be8ea7d41dbfff2a5365bbaa6379ebc1a539c",
+        "lines": [
+          {
+            "page": 13,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12."
+          },
+          {
+            "page": 13,
+            "text": "Both are heroes and great warriors but there the similarity ends. Cúchulainn’s aim"
+          },
+          {
+            "page": 13,
+            "text": "is simple: to keep the men of Ireland out of Ulster and to defend the honour of the"
+          },
+          {
+            "page": 13,
+            "text": "men of Ulster. He fights brilliantly and happily – it is what he was born to do and"
+          },
+          {
+            "page": 13,
+            "text": "has no other interest. Aeneas is a far more complex character. He is a leader of"
+          },
+          {
+            "page": 13,
+            "text": "comrades to whom he is devoted, Cúchulainn is a one-man operation.  Aeneas’"
+          },
+          {
+            "page": 13,
+            "text": "mission is also more onerous – he has to found a new race of people in a new land."
+          },
+          {
+            "page": 13,
+            "text": "Unlike Cúchulainn, he is weighed down by Fate which makes demands of him."
+          },
+          {
+            "page": 13,
+            "text": "Aeneas is not such a willing fighter, often he fights reluctantly because he must. He"
+          },
+          {
+            "page": 13,
+            "text": "is not a warmonger. We do not hear about Cúchulainn’s emotions in general"
+          },
+          {
+            "page": 13,
+            "text": "(except on the death of Ferdia) but Aeneas’ emotions are described in detail and"
+          },
+          {
+            "page": 13,
+            "text": "often throughout the poem (eg Dido episode; feelings towards his father; comrades"
+          },
+          {
+            "page": 13,
+            "text": "and so on)."
+          }
+        ]
+      },
+      "requirements": "Comparison of Cúchulainn and Aeneas as heroes; keep complete contrasts. Required pair, not choose-one.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t6iv",
+      "topic": 6,
+      "paperAddress": "Topic 6 (iv)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome.\nDiscuss this statement supporting your answer with reference to the Aeneid.",
+        "textSha256": "f30c9cd076ca532ba851e8ad632414272b1f1a250835968ef719ff52714779f2",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome."
+          },
+          {
+            "page": 4,
+            "text": "Discuss this statement supporting your answer with reference to the Aeneid."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          4
+        ],
+        "text": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome.\nDiscuss this statement supporting your answer with reference to the Aeneid.                            (50)",
+        "textSha256": "836da1ac9c128a18df7c84b81e1f87110421b9427899a955bc645a79fc5cdec6",
+        "lines": [
+          {
+            "page": 4,
+            "text": "Virgil’s Aeneid is, above all, a celebration of the greatness of Rome."
+          },
+          {
+            "page": 4,
+            "text": "Discuss this statement supporting your answer with reference to the Aeneid.                            (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          13
+        ],
+        "text": "50 marks. Four developed points: 13, 13, 12, 12, supported by reference to the\ntext. The question calls for ‘discussion’ so examiners will require that element\nfor full marks.\nThere are several obvious and important elements to be mentioned here including:\nJupiter’s speech to Venus in Book 1; Creusa’s ghost makes reference to the Western\nland where the gentle current of the Lydian Tiber flows and citing this as being part\nof a divine plan when addressing Aeneas. Anchises’ speech to Aeneas in Book 6;\nBook 8 – the site of the future city of Rome and Aeneas’ shield and Juno’s\nacceptance of Rome’s destiny in Book 12.   Other aspects could include the\ngreatness of Rome’s destiny being achieved at such cost to Aeneas and others\n(especially Dido and Turnus);  references to many great events and figures from\nRome’s past (eg the Punic Wars, Julius Caesar and others, allusions to many Roman\ninstitutions and  customs).These  are examples  of How?  Virgil  illustrates  the\ngreatness of Rome. Why Virgil does this is also a valid point/s,  if developed.\nCandidates may disagree.",
+        "textSha256": "914096d7de8cea256c26971e6061c8fe6865266bb865545a882f2358070df9eb",
+        "lines": [
+          {
+            "page": 13,
+            "text": "50 marks. Four developed points: 13, 13, 12, 12, supported by reference to the"
+          },
+          {
+            "page": 13,
+            "text": "text. The question calls for ‘discussion’ so examiners will require that element"
+          },
+          {
+            "page": 13,
+            "text": "for full marks."
+          },
+          {
+            "page": 13,
+            "text": "There are several obvious and important elements to be mentioned here including:"
+          },
+          {
+            "page": 13,
+            "text": "Jupiter’s speech to Venus in Book 1; Creusa’s ghost makes reference to the Western"
+          },
+          {
+            "page": 13,
+            "text": "land where the gentle current of the Lydian Tiber flows and citing this as being part"
+          },
+          {
+            "page": 13,
+            "text": "of a divine plan when addressing Aeneas. Anchises’ speech to Aeneas in Book 6;"
+          },
+          {
+            "page": 13,
+            "text": "Book 8 – the site of the future city of Rome and Aeneas’ shield and Juno’s"
+          },
+          {
+            "page": 13,
+            "text": "acceptance of Rome’s destiny in Book 12.   Other aspects could include the"
+          },
+          {
+            "page": 13,
+            "text": "greatness of Rome’s destiny being achieved at such cost to Aeneas and others"
+          },
+          {
+            "page": 13,
+            "text": "(especially Dido and Turnus);  references to many great events and figures from"
+          },
+          {
+            "page": 13,
+            "text": "Rome’s past (eg the Punic Wars, Julius Caesar and others, allusions to many Roman"
+          },
+          {
+            "page": 13,
+            "text": "institutions and  customs).These  are examples  of How?  Virgil  illustrates  the"
+          },
+          {
+            "page": 13,
+            "text": "greatness of Rome. Why Virgil does this is also a valid point/s,  if developed."
+          },
+          {
+            "page": 13,
+            "text": "Candidates may disagree."
+          }
+        ]
+      },
+      "requirements": "Discussion supported by Aeneid references; how AND why are valid approaches, and candidates may disagree.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7ia",
+      "topic": 7,
+      "paperAddress": "Topic 7 (i)(a)",
+      "totalMarks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "In his poem Love and Peace, what has Propertius to say about war and death?",
+        "textSha256": "a3f374a7c689c5ba896a3fd5394912b1f5525804401f06d836a00ae6acc05355",
+        "lines": [
+          {
+            "page": 5,
+            "text": "In his poem Love and Peace, what has Propertius to say about war and death?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)    In his poem Love and Peace, what has Propertius to say about war and death?                     (20)",
+        "textSha256": "0632d545f44bd3f83f850ae68429546ce10602cf8e3b86a380834037d53813f6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)    In his poem Love and Peace, what has Propertius to say about war and death?                     (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          14
+        ],
+        "text": "(a) 20 marks. Two developed points: 10, 10, connected to the relevant aspects of\npoem. Candidates may conflate war and death and this will be accepted once\nthe connection is made explicit by the candidate.\nPropertius says that the only wars that interest him are wars of love. He dismisses\nwar as of no interest to him and says that man was made imperfectly by Prometheus\nto be too ready for war “any foe will do”. The loot of war cannot be brought with\nyou after death. The only good death is after a long life of love (implication being\nthat an early death in war is not worthwhile). He finally says that anyone who is\nbothered, let them go off to get back the lost standards of Crassus (lost against the\nParthians). He has no time for war.",
+        "textSha256": "e921e63193d89b9eaaf531e01fb98d7b5a4bcc52de6e6b5bfaa5ec2f414a6e68",
+        "lines": [
+          {
+            "page": 14,
+            "text": "(a) 20 marks. Two developed points: 10, 10, connected to the relevant aspects of"
+          },
+          {
+            "page": 14,
+            "text": "poem. Candidates may conflate war and death and this will be accepted once"
+          },
+          {
+            "page": 14,
+            "text": "the connection is made explicit by the candidate."
+          },
+          {
+            "page": 14,
+            "text": "Propertius says that the only wars that interest him are wars of love. He dismisses"
+          },
+          {
+            "page": 14,
+            "text": "war as of no interest to him and says that man was made imperfectly by Prometheus"
+          },
+          {
+            "page": 14,
+            "text": "to be too ready for war “any foe will do”. The loot of war cannot be brought with"
+          },
+          {
+            "page": 14,
+            "text": "you after death. The only good death is after a long life of love (implication being"
+          },
+          {
+            "page": 14,
+            "text": "that an early death in war is not worthwhile). He finally says that anyone who is"
+          },
+          {
+            "page": 14,
+            "text": "bothered, let them go off to get back the lost standards of Crassus (lost against the"
+          },
+          {
+            "page": 14,
+            "text": "Parthians). He has no time for war."
+          }
+        ]
+      },
+      "requirements": "Two developed points10,10 linked to poem. War and death may be conflated when the connection is explicit; do not make separately priced war/death cards.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7ib",
+      "topic": 7,
+      "paperAddress": "Topic 7 (i)(b)",
+      "totalMarks": 15,
+      "publishedAllocations": null,
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "According to Love and Peace, how does Propertius intend to spend his old age?",
+        "textSha256": "6d19c6373bb65bef1da1d059821f7f5b01f66e94049359f335ff7d73afcae55a",
+        "lines": [
+          {
+            "page": 5,
+            "text": "According to Love and Peace, how does Propertius intend to spend his old age?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   According to Love and Peace, how does Propertius intend to spend his old age?                   (15)",
+        "textSha256": "a8191f78f1bb3e8bed79639fb8650e7797032ce7bf23467304e9a70be2dd76c2",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   According to Love and Peace, how does Propertius intend to spend his old age?                   (15)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          14
+        ],
+        "text": "(b) 15 marks. A clear account of what Propertius intends to do in his old age.\nPropertius intends to spend his old age studying the universe,  stars, seasons,\ngeography, the afterlife, tides, rainbows and so on - all the important matters of life.",
+        "textSha256": "357674cd0a25ef13a281913e5eadee3efd14e34ff78d5dd9c60bf28c48c8412d",
+        "lines": [
+          {
+            "page": 14,
+            "text": "(b) 15 marks. A clear account of what Propertius intends to do in his old age."
+          },
+          {
+            "page": 14,
+            "text": "Propertius intends to spend his old age studying the universe,  stars, seasons,"
+          },
+          {
+            "page": 14,
+            "text": "geography, the afterlife, tides, rainbows and so on - all the important matters of life."
+          }
+        ]
+      },
+      "requirements": "Whole15 for a clear account, no component split. The subjects of study are unpriced examples.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7ic",
+      "topic": 7,
+      "paperAddress": "Topic 7 (i)(c)",
+      "totalMarks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "What impression of Propertius do you get from your reading of this poem?",
+        "textSha256": "e07a14eb0ea5000feeffe9c9eda123ec6a3766bc35d4532ac9cb8a6a3d37cf2c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "What impression of Propertius do you get from your reading of this poem?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(c)   What impression of Propertius do you get from your reading of this poem?                        (15)",
+        "textSha256": "31913be5249ae9aad98ebaee7f072ec1ecb710fb9902d003fee37f3a11dcccb6",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(c)   What impression of Propertius do you get from your reading of this poem?                        (15)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t7ia",
+        "required": "Love and Peace",
+        "reason": "this poem must be identified"
+      },
+      "scheme": {
+        "physicalPages": [
+          14
+        ],
+        "text": "(c) 15 marks. Two points supported by reference to the poem: 8, 7.\nHis lack of interest in war and material wealth is clear (see above) and his very\nstrong interest in love, wine, flowers – basically a hedonistic lifestyle is stated\nclearly. He does say that when he is old he will interest himself in geography etc\nbut as of now, he just wants to have a lovely time.  Perhaps this indicates that he\nfeels he should be interested in these weighty matters.",
+        "textSha256": "5050dd27fca3228d3ac216850c79f313b0a88febf3205265a8f5b3fce3f5f567",
+        "lines": [
+          {
+            "page": 14,
+            "text": "(c) 15 marks. Two points supported by reference to the poem: 8, 7."
+          },
+          {
+            "page": 14,
+            "text": "His lack of interest in war and material wealth is clear (see above) and his very"
+          },
+          {
+            "page": 14,
+            "text": "strong interest in love, wine, flowers – basically a hedonistic lifestyle is stated"
+          },
+          {
+            "page": 14,
+            "text": "clearly. He does say that when he is old he will interest himself in geography etc"
+          },
+          {
+            "page": 14,
+            "text": "but as of now, he just wants to have a lovely time.  Perhaps this indicates that he"
+          },
+          {
+            "page": 14,
+            "text": "feels he should be interested in these weighty matters."
+          }
+        ]
+      },
+      "requirements": "Two points8,7 supported by reference to the poem; preserve guidance including the earlier war/material-wealth references.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false,
+      "additionalSchemeContext": {
+        "from": "t7ia",
+        "reason": "Resolve the explicit (see above) cross-reference without the separately priced sibling heading or command.",
+        "physicalPages": [
+          14
+        ],
+        "text": "Propertius says that the only wars that interest him are wars of love. He dismisses\nwar as of no interest to him and says that man was made imperfectly by Prometheus\nto be too ready for war “any foe will do”. The loot of war cannot be brought with\nyou after death. The only good death is after a long life of love (implication being\nthat an early death in war is not worthwhile). He finally says that anyone who is\nbothered, let them go off to get back the lost standards of Crassus (lost against the\nParthians). He has no time for war.",
+        "textSha256": "3e8aee4e70e9d989d57704e6dd7f49aafc15688dae1d8a24a44af439a599aacb",
+        "lines": [
+          {
+            "page": 14,
+            "text": "Propertius says that the only wars that interest him are wars of love. He dismisses"
+          },
+          {
+            "page": 14,
+            "text": "war as of no interest to him and says that man was made imperfectly by Prometheus"
+          },
+          {
+            "page": 14,
+            "text": "to be too ready for war “any foe will do”. The loot of war cannot be brought with"
+          },
+          {
+            "page": 14,
+            "text": "you after death. The only good death is after a long life of love (implication being"
+          },
+          {
+            "page": 14,
+            "text": "that an early death in war is not worthwhile). He finally says that anyone who is"
+          },
+          {
+            "page": 14,
+            "text": "bothered, let them go off to get back the lost standards of Crassus (lost against the"
+          },
+          {
+            "page": 14,
+            "text": "Parthians). He has no time for war."
+          }
+        ]
+      }
+    },
+    {
+      "sourceKey": "t7iia",
+      "topic": 7,
+      "paperAddress": "Topic 7 (ii)(a)",
+      "totalMarks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Explain the tactics used by Hannibal to defeat the Romans in Livy’s account of the\nBattle of Cannae.",
+        "textSha256": "a08408e4f64dc01d793fdb025ba6e78706f2e1a16daadd2602ac938e3e9be89c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Explain the tactics used by Hannibal to defeat the Romans in Livy’s account of the"
+          },
+          {
+            "page": 5,
+            "text": "Battle of Cannae."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)   Explain the tactics used by Hannibal to defeat the Romans in Livy’s account of the\nBattle of Cannae.                                                                               (25)",
+        "textSha256": "ff638c2d2c0051b8e83f01d7009f17c4ba22506b5e64fc37eacac64e2cfc41e2",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)   Explain the tactics used by Hannibal to defeat the Romans in Livy’s account of the"
+          },
+          {
+            "page": 5,
+            "text": "Battle of Cannae.                                                                               (25)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          14
+        ],
+        "text": "(a)  25 marks. Three points of explanation: 9, 8, 8.\nAn explanation of Hannibal’s tactics would have to include his initial attempt to\ngoad the Romans into action. He places the slingers and light archers in front. A\nclear description (with an optional sketch) of his deployment of troops in a long,\nnarrow phalanx with weighted flanks designed to draw in the Romans and funnel\nthem into a pincer movement where his African flanks would encircle them. Also\nthe trick of the 500 Numidians who pretended to surrender and then attacked the\nRomans from behind.",
+        "textSha256": "81ad5cfbb96987b6d4708b6eb959cbbce170f54c487d8631175eeaf33f990bef",
+        "lines": [
+          {
+            "page": 14,
+            "text": "(a)  25 marks. Three points of explanation: 9, 8, 8."
+          },
+          {
+            "page": 14,
+            "text": "An explanation of Hannibal’s tactics would have to include his initial attempt to"
+          },
+          {
+            "page": 14,
+            "text": "goad the Romans into action. He places the slingers and light archers in front. A"
+          },
+          {
+            "page": 14,
+            "text": "clear description (with an optional sketch) of his deployment of troops in a long,"
+          },
+          {
+            "page": 14,
+            "text": "narrow phalanx with weighted flanks designed to draw in the Romans and funnel"
+          },
+          {
+            "page": 14,
+            "text": "them into a pincer movement where his African flanks would encircle them. Also"
+          },
+          {
+            "page": 14,
+            "text": "the trick of the 500 Numidians who pretended to surrender and then attacked the"
+          },
+          {
+            "page": 14,
+            "text": "Romans from behind."
+          }
+        ]
+      },
+      "requirements": "Three points of explanation9,8,8; a sketch is optional, not a compulsory source or additional task.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iib",
+      "topic": 7,
+      "paperAddress": "Topic 7 (ii)(b)",
+      "totalMarks": 25,
+      "publishedAllocations": [
+        13,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Contrast the behaviour of the two consuls, Terentius Varro and Aemilius Paulus, in Livy’s\naccount of the battle.",
+        "textSha256": "58acccd61fe72673c97e2311cd2719a60d4d6f1a2ad5f138d70b6619115ce64c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Contrast the behaviour of the two consuls, Terentius Varro and Aemilius Paulus, in Livy’s"
+          },
+          {
+            "page": 5,
+            "text": "account of the battle."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)   Contrast the behaviour of the two consuls, Terentius Varro and Aemilius Paulus, in Livy’s\naccount of the battle.                                                                            (25)",
+        "textSha256": "dfb1aa81dcaf68384b3de6cc947ea4f79cf672f42606bbfb3122b09466496e3d",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)   Contrast the behaviour of the two consuls, Terentius Varro and Aemilius Paulus, in Livy’s"
+          },
+          {
+            "page": 5,
+            "text": "account of the battle.                                                                            (25)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t7iia",
+        "required": "Battle of Cannae",
+        "reason": "the battle is otherwise unnamed"
+      },
+      "scheme": {
+        "physicalPages": [
+          14
+        ],
+        "text": "(b) 25 marks. Two developed points: 13, 12 – each point containing the\ncontrasting behaviour of both consuls.\nThe two consuls Paulus and Varro speak and behave in contrasting manners both\nbefore and during the battle. The two men argue whether or not to engage in battle\nwith Hannibal.  Paulus  is in favour of Fabian tactics and above  all wants to\nminimise the loss of life of his men. He cites the disaster of Flaminius at Lake\nTrasimene. Varro is loud and aggressive. He ridicules the feeble, indecisive Fabius\nand calls of action, which the men also desire. On his day of command, Varro,\nwithout consulting Paulus, puts out the banner to signify battle.  Paulus can better\ndisapprove of this than deprive it of his support. He reluctantly goes along with it.\nHe hopes that those who talk the bravest will also fight as bravely.  In the battle\nitself, Paulus fights nobly and fends off defeat for as long as he can. He gets badly\nwounded and refuses the offer of a horse to escape on; he would rather die with his\nmen and will not go to Rome where he would have to condemn his fellow consul\nwith his account. This is in stark contrast to Varro who had escaped earlier with 50\nof his men. So, in sum, Varro had talked bravely and aggressively, but Paulus, who\nhad preached caution, had acted with great personal bravery and nobility.",
+        "textSha256": "303115d40acd98c54d77087040a14e8347ac7aff41d3bdd70b3e9a0cc20c15f5",
+        "lines": [
+          {
+            "page": 14,
+            "text": "(b) 25 marks. Two developed points: 13, 12 – each point containing the"
+          },
+          {
+            "page": 14,
+            "text": "contrasting behaviour of both consuls."
+          },
+          {
+            "page": 14,
+            "text": "The two consuls Paulus and Varro speak and behave in contrasting manners both"
+          },
+          {
+            "page": 14,
+            "text": "before and during the battle. The two men argue whether or not to engage in battle"
+          },
+          {
+            "page": 14,
+            "text": "with Hannibal.  Paulus  is in favour of Fabian tactics and above  all wants to"
+          },
+          {
+            "page": 14,
+            "text": "minimise the loss of life of his men. He cites the disaster of Flaminius at Lake"
+          },
+          {
+            "page": 14,
+            "text": "Trasimene. Varro is loud and aggressive. He ridicules the feeble, indecisive Fabius"
+          },
+          {
+            "page": 14,
+            "text": "and calls of action, which the men also desire. On his day of command, Varro,"
+          },
+          {
+            "page": 14,
+            "text": "without consulting Paulus, puts out the banner to signify battle.  Paulus can better"
+          },
+          {
+            "page": 14,
+            "text": "disapprove of this than deprive it of his support. He reluctantly goes along with it."
+          },
+          {
+            "page": 14,
+            "text": "He hopes that those who talk the bravest will also fight as bravely.  In the battle"
+          },
+          {
+            "page": 14,
+            "text": "itself, Paulus fights nobly and fends off defeat for as long as he can. He gets badly"
+          },
+          {
+            "page": 14,
+            "text": "wounded and refuses the offer of a horse to escape on; he would rather die with his"
+          },
+          {
+            "page": 14,
+            "text": "men and will not go to Rome where he would have to condemn his fellow consul"
+          },
+          {
+            "page": 14,
+            "text": "with his account. This is in stark contrast to Varro who had escaped earlier with 50"
+          },
+          {
+            "page": 14,
+            "text": "of his men. So, in sum, Varro had talked bravely and aggressively, but Paulus, who"
+          },
+          {
+            "page": 14,
+            "text": "had preached caution, had acted with great personal bravery and nobility."
+          }
+        ]
+      },
+      "requirements": "Each of two developed points13,12 must contain contrast between BOTH consuls. Do not assign13 to one consul and12 to the other.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iiia",
+      "topic": 7,
+      "paperAddress": "Topic 7 (iii)(a)",
+      "totalMarks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "From your reading of the prescribed extracts of Virgil, what evidence do you find of Virgil’s\nlove for nature and the countryside?",
+        "textSha256": "e4cee1b286997ea99c362d7765eae200b1beac3af71148750edea2a14e038da4",
+        "lines": [
+          {
+            "page": 5,
+            "text": "From your reading of the prescribed extracts of Virgil, what evidence do you find of Virgil’s"
+          },
+          {
+            "page": 5,
+            "text": "love for nature and the countryside?"
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(a)  From your reading of the prescribed extracts of Virgil, what evidence do you find of Virgil’s\nlove for nature and the countryside?                                                              (30)",
+        "textSha256": "f71f63f685772c0ef4dccb9ba2dfd613fef8d1391af77ea95077da206465957f",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(a)  From your reading of the prescribed extracts of Virgil, what evidence do you find of Virgil’s"
+          },
+          {
+            "page": 5,
+            "text": "love for nature and the countryside?                                                              (30)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          15
+        ],
+        "text": "(a) 30 marks.  Three developed points: 10, 10, 10 supported by reference.\nCandidates must refer to at least two extracts for full marks. Nature and the\ncountryside may be conflated.\nThere is much evidence from two of the prescribed excerpts of Virgil’s love of\nnature. Obvious examples would include: the image of the sun going down and the\nstar-spangled sky in The Song of Silenus; the lovely description of the wildflowers\nin the hedgerows in The Birth of the Saviour; the icy wilderness in Orpheus and\nEurydice; the famous similes (autumn leaves and birds) in The Underworld of The\nAeneid.  But the two best examples to use are A Farmer’s Calendar and Rustic\nHappiness.  Rustic Happiness is like a hymn to the countryside and all of its joys.\nLikewise in the Farmer’s Calendar, Virgil dwells on the ease, pleasure and even joy\nin hard work that goes with the country life. Specific references to a number of the\npoems are needed.",
+        "textSha256": "52997bbcc83f32af6a28d1304cd66910ee50a1f9624e9e6c9aafafae618ec78c",
+        "lines": [
+          {
+            "page": 15,
+            "text": "(a) 30 marks.  Three developed points: 10, 10, 10 supported by reference."
+          },
+          {
+            "page": 15,
+            "text": "Candidates must refer to at least two extracts for full marks. Nature and the"
+          },
+          {
+            "page": 15,
+            "text": "countryside may be conflated."
+          },
+          {
+            "page": 15,
+            "text": "There is much evidence from two of the prescribed excerpts of Virgil’s love of"
+          },
+          {
+            "page": 15,
+            "text": "nature. Obvious examples would include: the image of the sun going down and the"
+          },
+          {
+            "page": 15,
+            "text": "star-spangled sky in The Song of Silenus; the lovely description of the wildflowers"
+          },
+          {
+            "page": 15,
+            "text": "in the hedgerows in The Birth of the Saviour; the icy wilderness in Orpheus and"
+          },
+          {
+            "page": 15,
+            "text": "Eurydice; the famous similes (autumn leaves and birds) in The Underworld of The"
+          },
+          {
+            "page": 15,
+            "text": "Aeneid.  But the two best examples to use are A Farmer’s Calendar and Rustic"
+          },
+          {
+            "page": 15,
+            "text": "Happiness.  Rustic Happiness is like a hymn to the countryside and all of its joys."
+          },
+          {
+            "page": 15,
+            "text": "Likewise in the Farmer’s Calendar, Virgil dwells on the ease, pleasure and even joy"
+          },
+          {
+            "page": 15,
+            "text": "in hard work that goes with the country life. Specific references to a number of the"
+          },
+          {
+            "page": 15,
+            "text": "poems are needed."
+          }
+        ]
+      },
+      "requirements": "At least two prescribed extracts required. Nature/countryside may be conflated; no forced poem choice or separate nature/countryside tariff.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iiib",
+      "topic": 7,
+      "paperAddress": "Topic 7 (iii)(b)",
+      "totalMarks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "In your opinion, is Virgil’s view of country life unrealistic? Give reasons for your answer.",
+        "textSha256": "460c30614d789b5256c3e85e9d3710e27938cc4ee8b7426d065bf0c089f29b5c",
+        "lines": [
+          {
+            "page": 5,
+            "text": "In your opinion, is Virgil’s view of country life unrealistic? Give reasons for your answer."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "(b)  In your opinion, is Virgil’s view of country life unrealistic? Give reasons for your answer.           (20)",
+        "textSha256": "4045b55c4749bce8c61577391487d6a3fbe7ca8fb14f2cd41e5793564360983e",
+        "lines": [
+          {
+            "page": 5,
+            "text": "(b)  In your opinion, is Virgil’s view of country life unrealistic? Give reasons for your answer.           (20)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": {
+        "from": "t7iiia",
+        "required": "the prescribed extracts of Virgil",
+        "reason": "scope of the opinion; not a request to answer the sibling(a)"
+      },
+      "scheme": {
+        "physicalPages": [
+          15
+        ],
+        "text": "(b) 20 marks. Two developed points supported by examples: 10, 10. This calls\nfor an opinion.\nCandidates may argue for or against this.  Certainly, there are clear examples of\nwhere he has a rose-tinted view of country life eg in A Farmer’s Calendar and\nRustic Happiness he lists only the positive aspects, there is no mention of hardship,\ndrought, failed crops, bitter winters or the unpredictability that attends farming life.\nOnly the loveliest and most appealing elements are described.  If a candidate wishes\nto argue that this is realistic, s/he could make the point that Virgil’s descriptions are\nprobably accurate enough, even if they do not dwell on the tougher side of farming\nlife.",
+        "textSha256": "a2eb74152aa11d998637812af947d2ec900c9031cdc6caa3d9af96cdc35d97ce",
+        "lines": [
+          {
+            "page": 15,
+            "text": "(b) 20 marks. Two developed points supported by examples: 10, 10. This calls"
+          },
+          {
+            "page": 15,
+            "text": "for an opinion."
+          },
+          {
+            "page": 15,
+            "text": "Candidates may argue for or against this.  Certainly, there are clear examples of"
+          },
+          {
+            "page": 15,
+            "text": "where he has a rose-tinted view of country life eg in A Farmer’s Calendar and"
+          },
+          {
+            "page": 15,
+            "text": "Rustic Happiness he lists only the positive aspects, there is no mention of hardship,"
+          },
+          {
+            "page": 15,
+            "text": "drought, failed crops, bitter winters or the unpredictability that attends farming life."
+          },
+          {
+            "page": 15,
+            "text": "Only the loveliest and most appealing elements are described.  If a candidate wishes"
+          },
+          {
+            "page": 15,
+            "text": "to argue that this is realistic, s/he could make the point that Virgil’s descriptions are"
+          },
+          {
+            "page": 15,
+            "text": "probably accurate enough, even if they do not dwell on the tougher side of farming"
+          },
+          {
+            "page": 15,
+            "text": "life."
+          }
+        ]
+      },
+      "requirements": "Opinion with supported examples, either view accepted. Scope is Virgil’s prescribed countryside extracts.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    },
+    {
+      "sourceKey": "t7iv",
+      "topic": 7,
+      "paperAddress": "Topic 7 (iv)",
+      "totalMarks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "question": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Ovid’s Baucis and Philemon  is a wonderful example of storytelling with a moral purpose.\nDiscuss this statement. Support your answer with reference to the text.",
+        "textSha256": "11a50fac4837c7e5ea61c5d6e02b79ec79929f51253444354e973851377d9224",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Ovid’s Baucis and Philemon  is a wonderful example of storytelling with a moral purpose."
+          },
+          {
+            "page": 5,
+            "text": "Discuss this statement. Support your answer with reference to the text."
+          }
+        ]
+      },
+      "printedQuestionWithMark": {
+        "physicalPages": [
+          5
+        ],
+        "text": "Ovid’s Baucis and Philemon  is a wonderful example of storytelling with a moral purpose.\nDiscuss this statement. Support your answer with reference to the text.                                   (50)",
+        "textSha256": "de2fc4c3fe1c737b5f3af99c66ed0f2eba878e82e3d4666622eb41748cf20752",
+        "lines": [
+          {
+            "page": 5,
+            "text": "Ovid’s Baucis and Philemon  is a wonderful example of storytelling with a moral purpose."
+          },
+          {
+            "page": 5,
+            "text": "Discuss this statement. Support your answer with reference to the text.                                   (50)"
+          }
+        ]
+      },
+      "sharedStem": null,
+      "additionalContext": null,
+      "scheme": {
+        "physicalPages": [
+          15
+        ],
+        "text": "50 marks. Four developed points supported by examples: 13, 13, 12, 12. Specific\nreference must be made to both the wonderful story-telling and the moral\npurpose. This question calls for a discussion so candidates will be required to\nengage with that aspect of the question for  full marks and must connect\nexamples which they give directly to the question.\nCandidates need to deal with two elements here. One is the quality of Ovid’s story-\ntelling and the other is the moral purpose of the tale. The story is a simple one,\nbeginning with a description of two trees intertwined.  Ovid describes the gods,\nJupiter and Mercury visiting the people of Phrygia and receiving no welcome. They\nare warmly received by Baucis and Philemon, an elderly couple. Most of the story\nis taken up with a lovingly detailed account of the very plain, but generous\nhospitality of the old couple, complete with homely touches about the food and\nfurnishings. The twist in the tale is when the couple notice that the wine-jug keeps\nrefilling itself and they realise that the pair are gods. They go to kill their goose, but\nthe gods stop them. They lead them to the top of the hill and they watch the whole\nplain being flooded but their own humble cottage is turned into a magnificent\ntemple. The gods offer the old couple a wish and they confer. In keeping with their\nhumility, they just wish to serve the gods and, in a lovely, romantic touch, they wish\nto die together, so neither has to go to the other’s funeral.  It is a simply told tale, its\nmoral element lies in the couple’s acceptance of their humble condition and making\nthe best of it and especially in their willingness to offer hospitality “beyond their\nmeans”. These qualities are rewarded by the gods, while their mean neighbours are\ndrowned. Ovid’s power to engage the reader while making a moral point should be\nemphasised.",
+        "textSha256": "e18c33eccd23f39bd6a3c4f6fdc9b2c4b0167cb5f8d23415017954b054db683b",
+        "lines": [
+          {
+            "page": 15,
+            "text": "50 marks. Four developed points supported by examples: 13, 13, 12, 12. Specific"
+          },
+          {
+            "page": 15,
+            "text": "reference must be made to both the wonderful story-telling and the moral"
+          },
+          {
+            "page": 15,
+            "text": "purpose. This question calls for a discussion so candidates will be required to"
+          },
+          {
+            "page": 15,
+            "text": "engage with that aspect of the question for  full marks and must connect"
+          },
+          {
+            "page": 15,
+            "text": "examples which they give directly to the question."
+          },
+          {
+            "page": 15,
+            "text": "Candidates need to deal with two elements here. One is the quality of Ovid’s story-"
+          },
+          {
+            "page": 15,
+            "text": "telling and the other is the moral purpose of the tale. The story is a simple one,"
+          },
+          {
+            "page": 15,
+            "text": "beginning with a description of two trees intertwined.  Ovid describes the gods,"
+          },
+          {
+            "page": 15,
+            "text": "Jupiter and Mercury visiting the people of Phrygia and receiving no welcome. They"
+          },
+          {
+            "page": 15,
+            "text": "are warmly received by Baucis and Philemon, an elderly couple. Most of the story"
+          },
+          {
+            "page": 15,
+            "text": "is taken up with a lovingly detailed account of the very plain, but generous"
+          },
+          {
+            "page": 15,
+            "text": "hospitality of the old couple, complete with homely touches about the food and"
+          },
+          {
+            "page": 15,
+            "text": "furnishings. The twist in the tale is when the couple notice that the wine-jug keeps"
+          },
+          {
+            "page": 15,
+            "text": "refilling itself and they realise that the pair are gods. They go to kill their goose, but"
+          },
+          {
+            "page": 15,
+            "text": "the gods stop them. They lead them to the top of the hill and they watch the whole"
+          },
+          {
+            "page": 15,
+            "text": "plain being flooded but their own humble cottage is turned into a magnificent"
+          },
+          {
+            "page": 15,
+            "text": "temple. The gods offer the old couple a wish and they confer. In keeping with their"
+          },
+          {
+            "page": 15,
+            "text": "humility, they just wish to serve the gods and, in a lovely, romantic touch, they wish"
+          },
+          {
+            "page": 15,
+            "text": "to die together, so neither has to go to the other’s funeral.  It is a simply told tale, its"
+          },
+          {
+            "page": 15,
+            "text": "moral element lies in the couple’s acceptance of their humble condition and making"
+          },
+          {
+            "page": 15,
+            "text": "the best of it and especially in their willingness to offer hospitality “beyond their"
+          },
+          {
+            "page": 15,
+            "text": "means”. These qualities are rewarded by the gods, while their mean neighbours are"
+          },
+          {
+            "page": 15,
+            "text": "drowned. Ovid’s power to engage the reader while making a moral point should be"
+          },
+          {
+            "page": 15,
+            "text": "emphasised."
+          }
+        ]
+      },
+      "requirements": "Four supported points, both story-telling and moral purpose required, with discussion and connected examples. Neither is separately priced.",
+      "finiteSelection": false,
+      "selectionReason": "No printed finite answer pool in this task. Required paired works or named dimensions, optional sketches, illustrative examples and any valid alternatives remain one response.",
+      "sourceCropAccepted": false,
+      "controlEligible": false,
+      "independentAcceptance": false,
+      "releaseAccepted": false
+    }
+  ],
+  "selectionScanHits": [],
+  "remaining": [
+    "Derive and inspect own source crops, including six sibling-context dependencies.",
+    "Freeze part-level filing; Propertius lyric poetry requires a truthful discovery heading, not a forced World of Heroes placement.",
+    "Preserve named5/5/15 criteria and single10criterion separately from interchangeable published-allocation sequences.",
+    "Independent source and current control/UI/runtime/release checks before import."
+  ],
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2012/LC008ALP000EV.pdf",
+      "bytes": 159336,
+      "sha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "pages": 8,
+      "textSha256": "f922ae2cfc17d1658d2b2e6377d2ccfc31cd7984f70fdadeacc38f7230366cd4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2012/LC008ALP000EV.pdf",
+      "bytes": 865338,
+      "sha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e",
+      "pages": 24,
+      "textSha256": "41f23001a7ca6d212c995e8664cf207e981f773cc1e07769b3df55cd8aa906b0"
+    }
+  ],
+  "generalScheme": {
+    "physicalPages": [
+      3
+    ],
+    "text": "Introduction\n\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\n\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\n\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\n\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\n\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\n\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+    "textSha256": "dd3da0dc4147d40999e72be4fef683c7c54d78739919d27cf0dd05313357d4e2",
+    "lines": [
+      {
+        "page": 3,
+        "text": "Introduction"
+      },
+      {
+        "page": 3,
+        "text": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It"
+      },
+      {
+        "page": 3,
+        "text": "presents a study of history, historiography, philosophy, literature of different genres"
+      },
+      {
+        "page": 3,
+        "text": "(including drama, epic and lyric poetry) as well as art and architecture. The questions on"
+      },
+      {
+        "page": 3,
+        "text": "the examination paper reflect this variety of approaches and skills; the marking scheme"
+      },
+      {
+        "page": 3,
+        "text": "is therefore adapted to this differentiation between the individual topics and questions."
+      },
+      {
+        "page": 3,
+        "text": "In discursive questions examiners look for developed points in candidates’ answers and"
+      },
+      {
+        "page": 3,
+        "text": "award marks to the degree in which these points are developed. These points must be"
+      },
+      {
+        "page": 3,
+        "text": "individual and substantial. In general, a substantial and well-developed point is one"
+      },
+      {
+        "page": 3,
+        "text": "which"
+      },
+      {
+        "page": 3,
+        "text": "   takes due cognisance of the command words in the question e.g. comment on,"
+      },
+      {
+        "page": 3,
+        "text": "describe, analyse, discuss, evaluate, give an opinion, etc."
+      },
+      {
+        "page": 3,
+        "text": "  addresses the question directly"
+      },
+      {
+        "page": 3,
+        "text": "   establishes a clear link between the question asked and the prescribed material"
+      },
+      {
+        "page": 3,
+        "text": "   clearly expresses either argument or information"
+      },
+      {
+        "page": 3,
+        "text": "   fulfils all of the above at some length. This length depends on the context of the"
+      },
+      {
+        "page": 3,
+        "text": "question but would generally comprise a substantial paragraph."
+      },
+      {
+        "page": 3,
+        "text": "It is important to note that at Higher Level, where questions call for analysis, evaluation,"
+      },
+      {
+        "page": 3,
+        "text": "comment or discussion candidates are required to engage with that aspect of the question"
+      },
+      {
+        "page": 3,
+        "text": "and not just present a narrative of the story. A display of knowledge which is not"
+      },
+      {
+        "page": 3,
+        "text": "applied to answering the question directly, while garnering some marks, will not be"
+      },
+      {
+        "page": 3,
+        "text": "rewarded with high marks."
+      },
+      {
+        "page": 3,
+        "text": "As stated above, the variety inherent in the syllabus requires variety in the type of"
+      },
+      {
+        "page": 3,
+        "text": "question asked and within the marking scheme. This is particularly apparent in the Art"
+      },
+      {
+        "page": 3,
+        "text": "and Architecture questions (Topics 8 and 10) where occasionally a single word or brief"
+      },
+      {
+        "page": 3,
+        "text": "point may suffice for full marks. In these topics correct technical terms are expected for"
+      },
+      {
+        "page": 3,
+        "text": "full or high marks."
+      },
+      {
+        "page": 3,
+        "text": "The allocation of marks for each question and sub-question is set out in the marking"
+      },
+      {
+        "page": 3,
+        "text": "scheme below."
+      },
+      {
+        "page": 3,
+        "text": "In marking a candidate’s work, examiners will approach the marking of a candidate’s"
+      },
+      {
+        "page": 3,
+        "text": "work with an open mind in the understanding that a candidate may present material,"
+      },
+      {
+        "page": 3,
+        "text": "argument or views which are not set out in the marking scheme but which are equally"
+      },
+      {
+        "page": 3,
+        "text": "valid."
+      },
+      {
+        "page": 3,
+        "text": "Examiners will make use of the full range of marks available for each question or sub-"
+      },
+      {
+        "page": 3,
+        "text": "question."
+      }
+    ],
+    "paragraphBreaksBefore": [
+      {
+        "lineIndex": 1,
+        "page": 3,
+        "anchor": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It",
+        "blankGapPdfPoints": 11.0501
+      },
+      {
+        "lineIndex": 6,
+        "page": 3,
+        "anchor": "In discursive questions examiners look for developed points in candidates’ answers and",
+        "blankGapPdfPoints": 23.9531
+      },
+      {
+        "lineIndex": 17,
+        "page": 3,
+        "anchor": "It is important to note that at Higher Level, where questions call for analysis, evaluation,",
+        "blankGapPdfPoints": 11.1063
+      },
+      {
+        "lineIndex": 22,
+        "page": 3,
+        "anchor": "As stated above, the variety inherent in the syllabus requires variety in the type of",
+        "blankGapPdfPoints": 11.0501
+      },
+      {
+        "lineIndex": 27,
+        "page": 3,
+        "anchor": "The allocation of marks for each question and sub-question is set out in the marking",
+        "blankGapPdfPoints": 24.0093
+      },
+      {
+        "lineIndex": 29,
+        "page": 3,
+        "anchor": "In marking a candidate’s work, examiners will approach the marking of a candidate’s",
+        "blankGapPdfPoints": 11.1062
+      },
+      {
+        "lineIndex": 33,
+        "page": 3,
+        "anchor": "Examiners will make use of the full range of marks available for each question or sub-",
+        "blankGapPdfPoints": 11.1063
+      }
+    ]
+  },
+  "contractReview": {
+    "at": "2026-12-10T16:43:23.019785+00:00",
+    "priorDraftSha256": "7ae91def7ef362365992904fc905b91064fe96b274e14ff8f6c001692a2d3fb5",
+    "sourceBindings": "Exact already visually reviewed original PDFs and general guidance from history source freeze.",
+    "crossReferenceReview": "Added preceding Propertius guidance for t7ic (see above); excluded its sibling tariff.",
+    "counts": {
+      "tasks": 19,
+      "marks": 600,
+      "additionalQuestionContexts": 6,
+      "additionalSchemeContexts": 1
+    },
+    "independentAcceptance": false
+  },
+  "paragraphRevision": {
+    "at": "2026-12-10T17:20:53.057821+00:00",
+    "previousSourceContractsSha256": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+    "geometrySha256": "0cbf40cb2838d71aef5f397054a688985399e7311eb5c3b441d0da524d1b9899",
+    "scope": "Restore verified original blank paragraph separators only. No normalized words, marks, context, task boundaries or source-region coordinates change. No automatic break at a physical page continuation.",
+    "ownGuidanceChanged": [
+      {
+        "sourceKey": "t5ii",
+        "breaks": [
+          {
+            "lineIndex": 20,
+            "page": 11,
+            "anchor": "Where candidates narrate the plot of the play, a direct connection with irony must",
+            "blankGapPdfPoints": 11.0502
+          }
+        ]
+      }
+    ],
+    "generalIntroductionBreaks": 7,
+    "independentSuccessorAcceptance": false
+  }
+}

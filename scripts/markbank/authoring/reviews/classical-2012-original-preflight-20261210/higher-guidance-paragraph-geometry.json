@@ -1,0 +1,564 @@
+{
+  "status": "ORIGINAL_GEOMETRY_CANDIDATES_FOR_REVIEW_NOT_AUTOMATIC_ACCEPTANCE",
+  "inputs": {
+    "higher-history-source-contracts.json": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+    "higher-literature-source-contracts.json": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+    "higher-art-philosophy-source-contracts.json": "c9c65ad948f9df6f43867d0a68c6dcd12c81840e7d371d7333576fbb71dca7ad"
+  },
+  "guidanceBlocksChecked": 82,
+  "generalIntroductionChecked": true,
+  "pageBoundaries": "No paragraph break is inferred solely because a paragraph crosses a physical PDF page.",
+  "candidates": [
+    {
+      "label": "t1ia",
+      "page": 4,
+      "precedingLine": "(a) 40 marks ex 20 (10, 10)/20 (10, 10). Two developed points on each speech.",
+      "newParagraphLine": "Cleon, responsible for putting forward the original motion to kill the Mytilenians",
+      "blankGapPdfPoints": 10.264,
+      "precedingBBox": [
+        97.23779296875,
+        123.57405090332031,
+        489.0567321777344,
+        139.3182373046875
+      ],
+      "nextBBox": [
+        114.09371948242188,
+        149.58221435546875,
+        500.7581787109375,
+        164.3381805419922
+      ]
+    },
+    {
+      "label": "t1ia",
+      "page": 4,
+      "precedingLine": "to make tough decisions, you should give up the empire.",
+      "newParagraphLine": "Diodotus’ arguments against include: discussion  is crucial to big decisions, the",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        114.09371948242188,
+        265.7542724609375,
+        370.5597839355469,
+        280.5102233886719
+      ],
+      "nextBBox": [
+        114.09371948242188,
+        291.560302734375,
+        500.8140563964844,
+        306.3162536621094
+      ]
+    },
+    {
+      "label": "t1ib",
+      "page": 4,
+      "precedingLine": "(b) Impression out of 10 marks",
+      "newParagraphLine": "Diodotus’ argument narrowly won the vote and a second ship was sent, arriving just",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        114.09371948242188,
+        394.73968505859375,
+        267.7735595703125,
+        409.7090148925781
+      ],
+      "nextBBox": [
+        114.09371948242188,
+        420.7591552734375,
+        500.7915344238281,
+        435.5151062011719
+      ]
+    },
+    {
+      "label": "t1ii",
+      "page": 4,
+      "precedingLine": "marks.",
+      "newParagraphLine": "The main point here  is Pericles’ strategy of fighting a land war by sea.  The",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        114.09371948242188,
+        498.07635498046875,
+        153.03868103027344,
+        513.0457153320312
+      ],
+      "nextBBox": [
+        114.09371948242188,
+        524.0958251953125,
+        500.38775634765625,
+        538.851806640625
+      ]
+    },
+    {
+      "label": "t1iii",
+      "page": 4,
+      "precedingLine": "marks.",
+      "newParagraphLine": "The main aspect which the candidate must deal with here is a discussion of the",
+      "blankGapPdfPoints": 10.9827,
+      "precedingBBox": [
+        114.09370422363281,
+        691.8466186523438,
+        150.27613830566406,
+        706.8159790039062
+      ],
+      "nextBBox": [
+        114.09371185302734,
+        717.7987060546875,
+        500.20806884765625,
+        732.5546875
+      ]
+    },
+    {
+      "label": "t1iii",
+      "page": 5,
+      "precedingLine": "loyalty to anyone except his own self. Points which could be included are:",
+      "newParagraphLine": "His reaching a position of inordinate power and influence at a very young age; his",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        114.09371948242188,
+        110.8394775390625,
+        453.10992431640625,
+        125.5954360961914
+      ],
+      "nextBBox": [
+        114.09371948242188,
+        136.6455078125,
+        500.4211120605469,
+        151.40147399902344
+      ]
+    },
+    {
+      "label": "t1iva",
+      "page": 5,
+      "precedingLine": "(a) 30 marks. Three reasons: 10, 10, 10.",
+      "newParagraphLine": "The reasons given by Thucydides are as follows:",
+      "blankGapPdfPoints": 10.264,
+      "precedingBBox": [
+        97.22662353515625,
+        330.1907653808594,
+        313.5462341308594,
+        345.9349670410156
+      ],
+      "nextBBox": [
+        114.08255004882812,
+        356.1990051269531,
+        336.0281982421875,
+        370.9549560546875
+      ]
+    },
+    {
+      "label": "t1iva",
+      "page": 5,
+      "precedingLine": "The reasons given by Thucydides are as follows:",
+      "newParagraphLine": "The previous greatest war was the Persian War, but its outcome was resolved by",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        114.08255004882812,
+        356.1990051269531,
+        336.0281982421875,
+        370.9549560546875
+      ],
+      "nextBBox": [
+        117.0809097290039,
+        382.0050964355469,
+        500.36541748046875,
+        396.76104736328125
+      ]
+    },
+    {
+      "label": "t1ivb",
+      "page": 5,
+      "precedingLine": "their knowledge of Thucydides.",
+      "newParagraphLine": "Candidates  could  agree  using  the  parameters  of  Thucydides’ argument and",
+      "blankGapPdfPoints": 10.9827,
+      "precedingBBox": [
+        117.08090209960938,
+        523.9498291015625,
+        275.73565673828125,
+        538.919189453125
+      ],
+      "nextBBox": [
+        117.08090209960938,
+        549.9019165039062,
+        500.4436340332031,
+        564.6578979492188
+      ]
+    },
+    {
+      "label": "t2ia",
+      "page": 5,
+      "precedingLine": "(a) 20 marks. Three examples explained: 7, 7, 6.",
+      "newParagraphLine": "The two main aspects which would have to be described are his adoption of Persian",
+      "blankGapPdfPoints": 10.2079,
+      "precedingBBox": [
+        97.22661590576172,
+        640.1782836914062,
+        354.6025695800781,
+        655.9224853515625
+      ],
+      "nextBBox": [
+        117.09213256835938,
+        666.1304321289062,
+        500.4102478027344,
+        680.8864135742188
+      ]
+    },
+    {
+      "label": "t2ib",
+      "page": 6,
+      "precedingLine": "(b) Three developed points: 10, 10, 10.",
+      "newParagraphLine": "Two main events are relevant here: the first is the story of Callisthenes’ opposition",
+      "blankGapPdfPoints": 10.9827,
+      "precedingBBox": [
+        117.09210205078125,
+        110.68226623535156,
+        302.5074768066406,
+        125.6515884399414
+      ],
+      "nextBBox": [
+        117.09210205078125,
+        136.63427734375,
+        500.5225524902344,
+        151.39024353027344
+      ]
+    },
+    {
+      "label": "t2iia",
+      "page": 6,
+      "precedingLine": "(a) 15 marks. Two reasons: 8, 7.",
+      "newParagraphLine": "Its geographical situation – an island half a mile from the coast with massive walls",
+      "blankGapPdfPoints": 10.264,
+      "precedingBBox": [
+        97.23783111572266,
+        239.74610900878906,
+        270.31158447265625,
+        255.49029541015625
+      ],
+      "nextBBox": [
+        117.08089447021484,
+        265.7542724609375,
+        500.6685485839844,
+        280.5102233886719
+      ]
+    },
+    {
+      "label": "t2iib",
+      "page": 6,
+      "precedingLine": "(b) 25 marks. Three developed points: 9, 8, 8.",
+      "newParagraphLine": "The building of the mole (twice) with siege tower; fetching ships from Cyprus and",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        117.06969451904297,
+        330.1683044433594,
+        333.0526428222656,
+        345.13763427734375
+      ],
+      "nextBBox": [
+        117.06969451904297,
+        356.1877746582031,
+        500.57855224609375,
+        370.9437255859375
+      ]
+    },
+    {
+      "label": "t2iic",
+      "page": 6,
+      "precedingLine": "(c) 10 marks. Two aspects of Alexander’s character: 5, 5.",
+      "newParagraphLine": "The siege and capture must be covered here. Superstition (dream of Heracles);",
+      "blankGapPdfPoints": 10.9828,
+      "precedingBBox": [
+        117.05846405029297,
+        407.6988830566406,
+        390.0774230957031,
+        422.668212890625
+      ],
+      "nextBBox": [
+        117.12583923339844,
+        433.6509704589844,
+        500.3878479003906,
+        448.40692138671875
+      ]
+    },
+    {
+      "label": "t2iiia",
+      "page": 6,
+      "precedingLine": "(a) Impression out of 25 marks.",
+      "newParagraphLine": "Plutarch’s account of this episode is the more colourful, tabloid version.  It involves",
+      "blankGapPdfPoints": 10.9827,
+      "precedingBBox": [
+        97.20420837402344,
+        523.9273681640625,
+        267.26837158203125,
+        538.896728515625
+      ],
+      "nextBBox": [
+        117.0584945678711,
+        549.8794555664062,
+        500.3651428222656,
+        564.6354370117188
+      ]
+    },
+    {
+      "label": "t2iiib",
+      "page": 6,
+      "precedingLine": "(b) 15 marks. Two developed points: 8, 7.",
+      "newParagraphLine": "Arrian’s account is quite different. It is shorter.  It says that (against the advice of",
+      "blankGapPdfPoints": 11.0388,
+      "precedingBBox": [
+        117.05850982666016,
+        665.9619750976562,
+        322.7325134277344,
+        680.9313354492188
+      ],
+      "nextBBox": [
+        117.05850219726562,
+        691.9701538085938,
+        500.36541748046875,
+        706.7261352539062
+      ]
+    },
+    {
+      "label": "t2iiic",
+      "page": 7,
+      "precedingLine": "also be reference to both texts for full marks.",
+      "newParagraphLine": "Candidates may find either way, as long as their opinion is backed up by some",
+      "blankGapPdfPoints": 11.0388,
+      "precedingBBox": [
+        117.14825439453125,
+        123.58528137207031,
+        343.40643310546875,
+        138.5546112060547
+      ],
+      "nextBBox": [
+        117.08087921142578,
+        149.59344482421875,
+        500.38775634765625,
+        164.3494110107422
+      ]
+    },
+    {
+      "label": "t2iv",
+      "page": 7,
+      "precedingLine": "calls for ‘your view’ for full marks.",
+      "newParagraphLine": "This is a broad question and candidates may limit the number of examples they use",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        117.13706970214844,
+        278.51129150390625,
+        290.87335205078125,
+        293.4806213378906
+      ],
+      "nextBBox": [
+        117.08091735839844,
+        304.53070068359375,
+        500.6347961425781,
+        319.2866516113281
+      ]
+    },
+    {
+      "label": "t3iii",
+      "page": 8,
+      "precedingLine": "Sulla’s commanders two talents to allow him to escape.",
+      "newParagraphLine": "Pompey’s father had fought alongside Sulla against Marius. Pompey inherited his",
+      "blankGapPdfPoints": 11.1063,
+      "precedingBBox": [
+        117.12580871582031,
+        394.89697265625,
+        372.5926208496094,
+        409.6529235839844
+      ],
+      "nextBBox": [
+        117.05843353271484,
+        420.75921630859375,
+        500.45477294921875,
+        435.5151672363281
+      ]
+    },
+    {
+      "label": "t3iv",
+      "page": 8,
+      "precedingLine": "from each writer: 13, 13, 12, 12.",
+      "newParagraphLine": "Plutarch’s Life and Cicero’s Letter to Lucius are the two main sources here.",
+      "blankGapPdfPoints": 10.8705,
+      "precedingBBox": [
+        117.12580871582031,
+        562.6477661132812,
+        277.6671142578125,
+        577.6171264648438
+      ],
+      "nextBBox": [
+        117.06965637207031,
+        588.4876098632812,
+        503.4083557128906,
+        603.4232788085938
+      ]
+    },
+    {
+      "label": "t4iib",
+      "page": 10,
+      "precedingLine": "rejoiced when he died.",
+      "newParagraphLine": "Some candidates may question the bias of the sources and will receive credit for",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        117.15945434570312,
+        110.8394775390625,
+        221.65277099609375,
+        125.5954360961914
+      ],
+      "nextBBox": [
+        117.09207916259766,
+        136.6455078125,
+        500.5787048339844,
+        151.40147399902344
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "Introduction",
+      "newParagraphLine": "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        97.23780059814453,
+        127.84333801269531,
+        161.1241455078125,
+        142.8126678466797
+      ],
+      "nextBBox": [
+        97.23780059814453,
+        153.86273193359375,
+        468.6186218261719,
+        168.6186981201172
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "is therefore adapted to this differentiation between the individual topics and questions.",
+      "newParagraphLine": "In discursive questions examiners look for developed points in candidates’ answers and",
+      "blankGapPdfPoints": 23.9531,
+      "precedingBBox": [
+        97.23777770996094,
+        205.53094482421875,
+        488.147216796875,
+        220.2869110107422
+      ],
+      "nextBBox": [
+        97.23777770996094,
+        244.239990234375,
+        493.3800354003906,
+        258.9959411621094
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "question but would generally comprise a substantial paragraph.",
+      "newParagraphLine": "It is important to note that at Higher Level, where questions call for analysis, evaluation,",
+      "blankGapPdfPoints": 11.1063,
+      "precedingBBox": [
+        131.0057830810547,
+        377.4365539550781,
+        417.39947509765625,
+        392.1925048828125
+      ],
+      "nextBBox": [
+        97.2826919555664,
+        403.2987976074219,
+        497.56903076171875,
+        418.05474853515625
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "rewarded with high marks.",
+      "newParagraphLine": "As stated above, the variety inherent in the syllabus requires variety in the type of",
+      "blankGapPdfPoints": 11.0501,
+      "precedingBBox": [
+        97.28266906738281,
+        454.9671325683594,
+        220.49606323242188,
+        469.72308349609375
+      ],
+      "nextBBox": [
+        97.28266906738281,
+        480.7732238769531,
+        467.3271789550781,
+        495.5291748046875
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "full or high marks.",
+      "newParagraphLine": "The allocation of marks for each question and sub-question is set out in the marking",
+      "blankGapPdfPoints": 24.0093,
+      "precedingBBox": [
+        97.28266906738281,
+        532.3854370117188,
+        183.70721435546875,
+        547.1414184570312
+      ],
+      "nextBBox": [
+        97.28266906738281,
+        571.1506958007812,
+        477.298828125,
+        585.9066772460938
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "scheme below.",
+      "newParagraphLine": "In marking a candidate’s work, examiners will approach the marking of a candidate’s",
+      "blankGapPdfPoints": 11.1062,
+      "precedingBBox": [
+        97.28266906738281,
+        584.0537719726562,
+        169.62503051757812,
+        598.8097534179688
+      ],
+      "nextBBox": [
+        97.28266906738281,
+        609.9159545898438,
+        484.08197021484375,
+        624.6719360351562
+      ]
+    },
+    {
+      "label": "generalScheme",
+      "page": 3,
+      "precedingLine": "valid.",
+      "newParagraphLine": "Examiners will make use of the full range of marks available for each question or sub-",
+      "blankGapPdfPoints": 11.1063,
+      "precedingBBox": [
+        97.28268432617188,
+        648.6251220703125,
+        130.9945526123047,
+        663.381103515625
+      ],
+      "nextBBox": [
+        97.28268432617188,
+        674.4873657226562,
+        485.68780517578125,
+        689.2433471679688
+      ]
+    },
+    {
+      "label": "t5ii",
+      "page": 11,
+      "precedingLine": "rejected it.",
+      "newParagraphLine": "Where candidates narrate the plot of the play, a direct connection with irony must",
+      "blankGapPdfPoints": 11.0502,
+      "precedingBBox": [
+        117.08082580566406,
+        537.0100708007812,
+        167.24436950683594,
+        551.7660522460938
+      ],
+      "nextBBox": [
+        117.08082580566406,
+        562.8162231445312,
+        500.7244873046875,
+        577.5722045898438
+      ]
+    }
+  ]
+}

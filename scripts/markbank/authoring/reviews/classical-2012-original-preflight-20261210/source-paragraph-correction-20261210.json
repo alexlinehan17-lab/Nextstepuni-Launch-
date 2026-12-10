@@ -1,0 +1,118 @@
+{
+  "at": "2026-12-10T17:20:53.068758+00:00",
+  "status": "PARAGRAPH_ONLY_SUCCESSORS_AWAIT_INDEPENDENT_EXACT_COMPARISON",
+  "geometry": {
+    "path": "higher-guidance-paragraph-geometry.json",
+    "sha256": "0cbf40cb2838d71aef5f397054a688985399e7311eb5c3b441d0da524d1b9899",
+    "blocksChecked": 82,
+    "candidateGapsReviewed": 29,
+    "rangePdfPoints": [
+      10.2079,
+      24.0093
+    ]
+  },
+  "contracts": [
+    {
+      "input": "higher-history-source-contracts.json",
+      "inputSha256": "f276d7df6a04399af0a3649527bf3bb043659ecf3545e64cd96955b3ef625124",
+      "output": "higher-history-source-contracts-v2.json",
+      "outputSha256": "25209821f7ed9fbb7dce4ba23cbdccea59ac55d73c8e4cfd6b991be53b0d5a25",
+      "changedOwnTasks": [
+        "t1ia",
+        "t1ib",
+        "t1ii",
+        "t1iii",
+        "t1iva",
+        "t1ivb",
+        "t2ia",
+        "t2ib",
+        "t2iia",
+        "t2iib",
+        "t2iic",
+        "t2iiia",
+        "t2iiib",
+        "t2iiic",
+        "t2iv",
+        "t3iii",
+        "t3iv",
+        "t4iib"
+      ],
+      "ownBlankSeparatorsRestored": 21,
+      "generalBlankSeparatorsRestored": 7
+    },
+    {
+      "input": "higher-literature-source-contracts.json",
+      "inputSha256": "d058ff22f22d3697f458874a228084785ae4e8b27e1b4a9f79fb27e645fd946e",
+      "output": "higher-literature-source-contracts-v2.json",
+      "outputSha256": "55c8d9d4dfc624745ad9a4d02bfeb3fb46db93c318a88224eb32a1a0c731f243",
+      "changedOwnTasks": [
+        "t5ii"
+      ],
+      "ownBlankSeparatorsRestored": 1,
+      "generalBlankSeparatorsRestored": 7
+    },
+    {
+      "input": "higher-art-philosophy-source-contracts.json",
+      "inputSha256": "c9c65ad948f9df6f43867d0a68c6dcd12c81840e7d371d7333576fbb71dca7ad",
+      "output": "higher-art-philosophy-source-contracts-v2.json",
+      "outputSha256": "229998621be4a15bc4d8aed0e350ddae5724f7992fe4d372a6766218a1af754f",
+      "changedOwnTasks": [],
+      "ownBlankSeparatorsRestored": 0,
+      "generalBlankSeparatorsRestored": 7
+    }
+  ],
+  "proposal": {
+    "input": "history-cards-source-proposal.json",
+    "inputSha256": "eb0749504a73981dd0d0d61bd73049ba20d85495333afffe3114d54a064dd247",
+    "output": "history-cards-source-proposal-v2.json",
+    "outputSha256": "b0c6e4084e58a1fd10104b7636dd668c019efafea921b2d3fb910ac7650306a3",
+    "changedCards": [
+      "clas-2012-hl-t1ia",
+      "clas-2012-hl-t1ib",
+      "clas-2012-hl-t1ii",
+      "clas-2012-hl-t1iii",
+      "clas-2012-hl-t1iva",
+      "clas-2012-hl-t1ivb",
+      "clas-2012-hl-t2ia",
+      "clas-2012-hl-t2ib",
+      "clas-2012-hl-t2iia",
+      "clas-2012-hl-t2iib",
+      "clas-2012-hl-t2iic",
+      "clas-2012-hl-t2iiia",
+      "clas-2012-hl-t2iiib",
+      "clas-2012-hl-t2iiic",
+      "clas-2012-hl-t2iv",
+      "clas-2012-hl-t3iii",
+      "clas-2012-hl-t3iv",
+      "clas-2012-hl-t4iib"
+    ]
+  },
+  "preservation": {
+    "all29NormalizedGuidanceWordsAndOrderUnchanged": true,
+    "all29WholeObjectsUnchangedExceptGuideBlankSeparators": true,
+    "allQuestionStemMarkAllocationFilingAndSourceRegionFieldsUnchanged": true,
+    "allFirstLinesUsedBySharedRecognizerUnchanged": true
+  },
+  "priorThreeReferenceAcceptance": {
+    "wordAndMarkSemanticsUnchangedForAllThree": true,
+    "byteIdenticalIds": [
+      "clas-2012-hl-t3iic"
+    ],
+    "blankSeparatorOnlyIds": [
+      "clas-2012-hl-t1ib",
+      "clas-2012-hl-t2iiia"
+    ],
+    "scope": "Existing acceptance remains bound to v1. The two v2 reference guides gaining original heading/body spacing require exact successor comparison; no source words or score changed."
+  },
+  "cropRebinding": {
+    "scope": "All original region coordinates, selected lines and full original PDF render pixels are unchanged. Existing actual crop receipts bind v1; this receipt explicitly links v2 whitespace-only text to those same regions. No new render or visual app acceptance is claimed.",
+    "historyRegionsSha256": "419e19f20912d9ebc0ad9bac3e2ed6fcb0bd43b149de3a3ea534bfa529786569",
+    "historyActualReviewSha256": "07f2d5d8433a13bb6be5b827f3c19f971fff81441293bdc60b2b274054846470",
+    "literatureCorrectedRegionsSha256": "a468deb97a841dafb845991d7e99a6e1f806604c3b3dbf3bf54e09b8d0dd6c3a",
+    "literatureActualReviewSha256": "e8d63957ae33dd4831401737e3f7e9ac12ef56965d77a1830b0b7958e3279830",
+    "artPreparedRegionsSha256": "90f6243d45aa20f90e6b95a77740c7fb92ea6282bcba0bebaac92a5471a30019"
+  },
+  "productChanges": 0,
+  "scriptSha256": "610afa1a7b1b10c5a75774602ada3feafd41df312f15ab20cddd0ec4861375cf",
+  "limitations": "No shared-code, app data, runtime, control or release acceptance. V1 files remain byte-for-byte unchanged. Art/philosophy own guidance has no detected blank separator; only its full general-introduction transcript gains its original paragraphs."
+}
