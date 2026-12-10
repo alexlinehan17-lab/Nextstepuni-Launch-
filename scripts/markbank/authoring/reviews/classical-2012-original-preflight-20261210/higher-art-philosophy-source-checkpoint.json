@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-10T17:30:55.856541+00:00",
+  "status": "34_ART_PHILOSOPHY_SOURCE_CONTRACTS_AND_CROPS_OWNER_REVIEWED_NO_IMPORT",
+  "sourceContractsSha256": "229998621be4a15bc4d8aed0e350ddae5724f7992fe4d372a6766218a1af754f",
+  "sourceContractsV1Sha256": "c9c65ad948f9df6f43867d0a68c6dcd12c81840e7d371d7333576fbb71dca7ad",
+  "actualCropReviewSha256": "bc8e83e524bf9ae7f1e696632dfbcd480a5855c37130ef84c65a77d6a5a2be04",
+  "acceptedRegionsSha256": "cfcb6e53c05136717726666f4e4db0371de8e663c871f9a797166bc8e67d2113",
+  "filingsAnd25CategoriesSha256": "3a6c9172aec8b069cc3c86cde3a97549a897382c5be497bb3ee86175852d655f",
+  "run": 48601446012,
+  "artifact": 16431232087,
+  "archiveBytes": 18570390,
+  "archiveSha256": "fa9fd5b9bad2b7ae38717d8d44ca9867fb426867c55082ec4e5d3e000595380e",
+  "sourceRenderHead": "abb02b10d23b11359ed909fb6d65770198e6cae5",
+  "actualInspection": {
+    "sheets": 9,
+    "initialDistinctImages": 89,
+    "initialRejectedImages": 6,
+    "correctedImagesActuallyViewed": 6,
+    "finalAcceptedDistinctImages": 89,
+    "finalAcceptedSourceReferences": 124
+  },
+  "pictureTasks": 26,
+  "requiredPaperXFigures": 8,
+  "limits": "No product files changed. Independent source/crop/filing comparison, faithful published-control representation, runtime and current-frame acceptance remain open. No extension of shared code is implemented or assumed mandatory; Claude owns that assessment."
+}

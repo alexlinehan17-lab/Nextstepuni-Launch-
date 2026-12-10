@@ -1,0 +1,375 @@
+{
+  "at": "2026-12-10T17:30:55.856541+00:00",
+  "scope": "34 Higher2012 art/philosophy tasks: own original paper, scheme, necessary context, full Paper X figures and general guidance. This is source crop review only.",
+  "run": 48601446012,
+  "artifact": 16431232087,
+  "archiveBytes": 18570390,
+  "archiveSha256": "fa9fd5b9bad2b7ae38717d8d44ca9867fb426867c55082ec4e5d3e000595380e",
+  "sourceHead": "abb02b10d23b11359ed909fb6d65770198e6cae5",
+  "sourceContractsV1Sha256": "c9c65ad948f9df6f43867d0a68c6dcd12c81840e7d371d7333576fbb71dca7ad",
+  "sourceContractsV2Sha256": "229998621be4a15bc4d8aed0e350ddae5724f7992fe4d372a6766218a1af754f",
+  "paragraphSuccessorReceiptSha256": "546707241adcc062b095354bc8acc1a34ab1b447f50e4283d0b0a83cd7ff91a4",
+  "sourceRegionsSha256": "90f6243d45aa20f90e6b95a77740c7fb92ea6282bcba0bebaac92a5471a30019",
+  "manifestSha256": "393553d8ead6c05d8980c11eb0845aaf33d7354d79488dd15baa17f6168eb902",
+  "sheets": [
+    {
+      "file": "sheet-000.png",
+      "sha256": "5398821ea7c13689e276932ebc991975fa078c3469f03fa0f820f141f6e88b27",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-000.png",
+        "crop-001.png",
+        "crop-002.png",
+        "crop-003.png",
+        "crop-004.png",
+        "crop-005.png",
+        "crop-006.png",
+        "crop-007.png",
+        "crop-008.png",
+        "crop-009.png",
+        "crop-010.png"
+      ]
+    },
+    {
+      "file": "sheet-001.png",
+      "sha256": "e96a7f61b9e60ab269f8f28419c818d59712cec75e989425f2b7686a9d424cc8",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-011.png",
+        "crop-012.png",
+        "crop-013.png",
+        "crop-014.png",
+        "crop-015.png",
+        "crop-016.png",
+        "crop-017.png",
+        "crop-018.png",
+        "crop-019.png"
+      ]
+    },
+    {
+      "file": "sheet-002.png",
+      "sha256": "2165fac52e596e8d9a10ad1129ceba3aea86c43c9b01a17846cf82f106a4af8e",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-020.png",
+        "crop-021.png",
+        "crop-022.png",
+        "crop-023.png",
+        "crop-024.png",
+        "crop-025.png",
+        "crop-026.png",
+        "crop-027.png",
+        "crop-028.png",
+        "crop-029.png",
+        "crop-030.png",
+        "crop-031.png",
+        "crop-032.png"
+      ]
+    },
+    {
+      "file": "sheet-003.png",
+      "sha256": "15e5207edcd3093f34db46cc3c02c19f2e1c00351033232b245f9f7896b1ce08",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-033.png",
+        "crop-034.png",
+        "crop-035.png",
+        "crop-036.png",
+        "crop-037.png",
+        "crop-038.png",
+        "crop-039.png",
+        "crop-040.png",
+        "crop-041.png",
+        "crop-042.png",
+        "crop-043.png",
+        "crop-044.png",
+        "crop-045.png",
+        "crop-046.png"
+      ]
+    },
+    {
+      "file": "sheet-004.png",
+      "sha256": "fc12fb46afd816f692ea641d6d91022a3f35ebf2c9bd7f0bb5e976b38d16893b",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-047.png",
+        "crop-048.png",
+        "crop-049.png",
+        "crop-050.png",
+        "crop-051.png",
+        "crop-052.png",
+        "crop-053.png",
+        "crop-054.png",
+        "crop-055.png",
+        "crop-056.png",
+        "crop-057.png",
+        "crop-058.png",
+        "crop-059.png"
+      ]
+    },
+    {
+      "file": "sheet-005.png",
+      "sha256": "f16cc73800d6dbf05b8dde0529229bce21baaf8b9363abae2adb1ebacfb87652",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-060.png",
+        "crop-061.png",
+        "crop-062.png",
+        "crop-063.png",
+        "crop-064.png",
+        "crop-065.png",
+        "crop-066.png",
+        "crop-067.png",
+        "crop-068.png",
+        "crop-069.png",
+        "crop-070.png",
+        "crop-071.png"
+      ]
+    },
+    {
+      "file": "sheet-006.png",
+      "sha256": "4c70e815cd16ae873544707c1281965dd514d2e6d7f00c8456337e66a4f299e7",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-072.png",
+        "crop-073.png",
+        "crop-074.png",
+        "crop-075.png",
+        "crop-076.png",
+        "crop-077.png",
+        "crop-078.png",
+        "crop-079.png",
+        "crop-080.png",
+        "crop-081.png"
+      ]
+    },
+    {
+      "file": "sheet-007.png",
+      "sha256": "7795876e029c904eed466467ac061d3db30d371ffd8389f7a7a0c171982fe6d4",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-082.png",
+        "crop-083.png",
+        "crop-084.png",
+        "crop-085.png",
+        "crop-086.png",
+        "crop-087.png"
+      ]
+    },
+    {
+      "file": "sheet-008.png",
+      "sha256": "ee1d60b513a5a94f77c11a3934fd6db78b22215e87b8f21cbd97da1564b27a9a",
+      "actuallyViewed": true,
+      "nativeScale": 1,
+      "images": [
+        "crop-088.png"
+      ]
+    }
+  ],
+  "rejectedInitialCrops": [
+    "crop-062.png",
+    "crop-068.png",
+    "crop-070.png",
+    "crop-078.png",
+    "crop-084.png",
+    "crop-086.png"
+  ],
+  "corrections": [
+    {
+      "label": "t10ic-question",
+      "kind": "paper",
+      "originalFile": "crop-062.png",
+      "originalSha256": "00a4e1d1eaf9962986bb7da692682ef2b141340f08033d7d26a75ba7a5ce50bb",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5586220711823597,
+        "x1": 0.9579987210938709,
+        "y1": 0.5753797227583135
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5604035438664452,
+        "x1": 0.9579987210938709,
+        "y1": 0.5753797227583135
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ic-question.png",
+      "sha256": "016784254aea8c3e5bdddcc2c13411bb5fa84be720896fa1b5b289b08d060ca0",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iib-question",
+      "kind": "paper",
+      "originalFile": "crop-068.png",
+      "originalSha256": "8db93eb70a23b4b5ed6c907fb99d1d0c6bf1b31e19476be402044776bc8ccd84",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6487637843768557,
+        "x1": 0.9579987210938709,
+        "y1": 0.6642803128711402
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6505452570609411,
+        "x1": 0.9579987210938709,
+        "y1": 0.6642803128711402
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iib-question.png",
+      "sha256": "a7e93154adc11bc752f3df24e3ca4619f7fe8e40647c873a4d9c82841e0762bd",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iic-question",
+      "kind": "paper",
+      "originalFile": "crop-070.png",
+      "originalSha256": "a53bae4aa1cac3a71f2e83e52e6b31f45b0570c565ab2dc811d4d1c1b80f51cc",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6637993094473723,
+        "x1": 0.9579987210938709,
+        "y1": 0.6793159104299659
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6655807821314578,
+        "x1": 0.9579987210938709,
+        "y1": 0.6793159104299659
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iic-question.png",
+      "sha256": "a9de24813ef6e37d9a02ebe4944ca97dc113b68b12eb6758cd82af1ade85bbc2",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iiib-question",
+      "kind": "paper",
+      "originalFile": "crop-078.png",
+      "originalSha256": "313a152fb03d222472453362efdf5a8480952f173147a71d8d7d84d0e69c06bf",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7689765114682303,
+        "x1": 0.9579987210938709,
+        "y1": 0.8006980334211699
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7707579841523158,
+        "x1": 0.9579987210938709,
+        "y1": 0.8006980334211699
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iiib-question.png",
+      "sha256": "1bba056747a59b477714d24151e8d83addd304b9f12b24c23fc00fccee5bbb5d",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10ivb-question",
+      "kind": "paper",
+      "originalFile": "crop-084.png",
+      "originalSha256": "ad893b07e2c1937f3479c6ff9f83281f1a1b58f6cd3aaa7569a15e1358a7355a",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8591181884185718,
+        "x1": 0.9579987210938709,
+        "y1": 0.8745630259751708
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8608996611026573,
+        "x1": 0.9579987210938709,
+        "y1": 0.8745630259751708
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ivb-question.png",
+      "sha256": "d5dcedb5125c5b4e932dc1b8848080329b70769adf4acfc1574db5d1460c4588",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10ivc-question",
+      "kind": "paper",
+      "originalFile": "crop-086.png",
+      "originalSha256": "6b2f6bf61f441729b597c85e49574c3428ac9993d31225f674a0e7f282bb5426",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8740819500630937,
+        "x1": 0.9579987210938709,
+        "y1": 0.9058752354420279
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8758634227471792,
+        "x1": 0.9579987210938709,
+        "y1": 0.9058752354420279
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ivc-question.png",
+      "sha256": "1f854fbb9afd941bc18ba89c17c243f2d4210a044f636dd0903e914c8ca3e88e",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    }
+  ],
+  "acceptedRegionsPath": "higher-art-philosophy-source-regions-corrected.json",
+  "acceptedRegionsSha256": "cfcb6e53c05136717726666f4e4db0371de8e663c871f9a797166bc8e67d2113",
+  "all9SheetsActuallyViewed": true,
+  "allInitial89ImagesActuallyViewed": true,
+  "all124FinalReferencesCovered": true,
+  "acceptedUniqueImages": 89,
+  "additionalReplacementImagesViewed": 6,
+  "figureChecks": {
+    "A": "Whole krater, both handles, both scene bands and complete foot.",
+    "B": "Whole temple plan, north arrow and scale.",
+    "C": "Complete Poseidon statue, incomplete trident and dolphin retained.",
+    "D": "Whole original Parthenon frieze photograph.",
+    "E": "Whole town plan and frame, both a labels, c/f/g/k, scale, north arrow and harbour; PDF vector labels retained.",
+    "F": "Whole Basilica Nova interior reconstruction.",
+    "G": "Whole portrait sculpture, both ancestor busts and base.",
+    "H": "Whole colour Garden of Livia; original printed vertical white seam retained."
+  },
+  "sourceQuirks": [
+    "T8iia paper asks designer AND date; scheme permits either with maximum10 and Classical7 preserved.",
+    "T8iic two-page guidance retained; its reference to the one shown does not create an unpublished extra required image.",
+    "T10ia is exactly five awards of3, matching aa/c/f/g/k.",
+    "T10iv original scheme mislabelled iii retained."
+  ],
+  "ownerSourceCropAccepted": true,
+  "independentAcceptance": false,
+  "releaseAccepted": false
+}
