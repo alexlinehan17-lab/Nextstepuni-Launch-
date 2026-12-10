@@ -1,0 +1,58 @@
+name: Classical next28 bounded current-main refresh
+permissions:
+  contents: read
+  pull-requests: read
+on:
+  push:
+    branches: [codex/classical-next28-refresh-harness-20261210]
+    paths:
+      - .github/workflows/classical-next28-current-main-refresh.yml
+      - scripts/markbank/serving-audit/classical-next28-refresh-20261210/**
+jobs:
+  merge-rebuild-preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout only the external refresh harness
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: harness
+          sparse-checkout: scripts/markbank/serving-audit/classical-next28-refresh-20261210
+      - name: Checkout the exact canonical Classical head on the runner
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: app
+          ref: 1edadeef4da77facae193146f1fe8d89c2cb941c
+          filter: blob:none
+          fetch-depth: 1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Verify the merged footer, integrate main and rebuild generated data
+        run: >-
+          python3 "$GITHUB_WORKSPACE/harness/scripts/markbank/serving-audit/classical-next28-refresh-20261210/refresh.py"
+          --checkout "$GITHUB_WORKSPACE/app"
+          --config "$GITHUB_WORKSPACE/harness/scripts/markbank/serving-audit/classical-next28-refresh-20261210/inputs.json"
+          --helpers "$GITHUB_WORKSPACE/harness/scripts/markbank/serving-audit/classical-next28-refresh-20261210"
+          --output "$RUNNER_TEMP/classical-next28-refresh"
+      - name: Bound successful results or failure logs before upload
+        id: output-size
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import os, pathlib
+          root = pathlib.Path(os.environ['RUNNER_TEMP']) / 'classical-next28-refresh'
+          assert root.exists(), 'No refresh output was created'
+          assert sum(p.stat().st_size for p in root.rglob('*') if p.is_file()) < 256 * 1024**2
+          PY
+      - name: Upload the bounded result for inspection, never push or deploy
+        if: always() && steps.output-size.outcome == 'success'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-next28-current-main-refresh
+          path: ${{ runner.temp }}/classical-next28-refresh
+          retention-days: 14

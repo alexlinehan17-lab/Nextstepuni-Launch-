@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-10T17:26:53.370547+00:00",
+  "status": "ACTIVATED_AFTER_VERIFIED_CLAUDE_MERGED_NOTICE_RUN_PENDING",
+  "requires": "Claude571 MERGED line, verified footer merge/current main and exact unchanged521head before activation.",
+  "files": {
+    "merged-status-notice.txt": "752da2d0d955bc3327173ee9cb322e95bffb02c2dd1d07c4a63b8626629913d4",
+    "classical-next28-current-main-refresh.yml": "1715b1303a52dc000c1c2853130289ee350439b4113a35d16d43a513da22864b",
+    "inputs.json": "37ce3829f12b7e97e358126431d0c0bd68fac4006e9565af5b9b281c6cc6b446",
+    "refresh.py": "f1e55a03c4df48b4e49321f3e8bd884a4ff4199a7b9bd213a6de988eaaef4ff1",
+    "export-runtime-cards.mjs": "5e8aac5f431f19255de8d0416a67593727aff963ba660e70a91f6832719ec460",
+    "check-merge-mechanics.py": "e4c6922cabe75d689ce16f771d2b784dd2e0eef944d6d8d64ad92497aa5cf6b6",
+    "capture-current-source-20261210.py": "b6c9031c57eee25733698f3246cf336be7bee6db4be59193fe9b6f2776f65091"
+  },
+  "checks": [
+    "Python AST",
+    "Node syntax",
+    "Tiny isolated Git fixture proves merge-tree conflict parsing, generated-file replacement/rebuild, clean two-parent commit and bundle verification",
+    "YAML parse; read-only workflow permissions; bounded failure-log upload"
+  ],
+  "limits": "No app integration, product build, current-runtime capture or UI acceptance. No Mac fetch/full checkout/heavy job. Remote bundle32MiB maximum, all output256MiB maximum; inspect before importing. Git operations on actual app are disabled outside GitHub Actions."
+}
