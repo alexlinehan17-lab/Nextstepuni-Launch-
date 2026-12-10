@@ -11,6 +11,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -67,6 +68,25 @@ run('fetch-reviewed-main-and-base', ['git', '-c', 'gc.auto=0', 'fetch', '--no-ta
                                     '--depth=50', '--filter=blob:none', 'origin', main, base, known_main])
 subprocess.run(['git', 'merge-base', '--is-ancestor', known_main, main], cwd=root, check=True)
 run('checkout-main-baseline', ['git', 'checkout', '--detach', main])
+# The census's 66 original PDFs are ignored app inputs. Reproduce the complete
+# existing corpus on the runner; never replace it with a smaller denominator.
+inventory = json.loads((helpers / 'census-papers.json').read_text())
+papers = root / 'examiner-reports/classical-studies/papers'
+papers.mkdir(parents=True, exist_ok=True)
+assert not list(papers.iterdir())
+for item in inventory['files']:
+    source = (helpers if item['source'] == 'harness' else root) / item['path']
+    assert source.stat().st_size == item['bytes']
+    assert sha(source.read_bytes()) == item['sha256']
+    shutil.copyfile(source, papers / item['name'])
+actual_inventory = sorted(f'{p.name}:{p.stat().st_size}' for p in papers.iterdir())
+paper_binding = {'count': len(actual_inventory),
+                 'hash': sha('\n'.join(actual_inventory).encode())[:16]}
+assert paper_binding == inventory['baselineBinding']
+assert paper_binding == json.loads((root / 'scripts/markbank/coverage-baseline.json').read_text())['classical-studies']['papers']
+(out / 'census-inputs-receipt.json').write_text(json.dumps({
+    'files': inventory['files'], 'baselineBinding': paper_binding,
+    'allOriginalBytesVerified': True, 'source': 'Existing owner corpus; no network paper fetch or source substitution'}, indent=2) + '\n')
 run('dependencies', ['npm', 'ci'])
 run('callable-test-dependencies', ['npm', 'ci', '--prefix', 'functions'])
 assert not git('status', '--porcelain', '-uno')
