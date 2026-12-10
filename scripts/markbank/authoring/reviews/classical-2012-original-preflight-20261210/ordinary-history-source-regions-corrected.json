@@ -1,0 +1,1958 @@
+{
+  "at": "2026-12-10T18:06:01.919547+00:00",
+  "status": "TEXT_AND_GEOMETRY_PREPARATION_ONLY_CROPS_NOT_YET_VIEWED",
+  "sourceContractSha256": "4047ddb1743c6827321a2130e9e850bbb9dae15883fd850d83ae62a498d6779e",
+  "generalSupplementSha256": "08ea0419431ad9d7abeaccf25c6e06f23dc5dd6f5e2d568e2a066831c126ea10",
+  "scriptSha256": "44628e6c46113ae41b2355502b743f530f544f7655a4f3693ffe69451f13e7b4",
+  "coordinates": "Normalized x0,y0,x1,y1 endpoints, physical PDF pages one-based.",
+  "tasks": [
+    {
+      "sourceKey": "t1ia",
+      "paper": [
+        {
+          "label": "t1ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.11721616006520469,
+            "x1": 0.9600540766465916,
+            "y1": 0.1334333351842015
+          },
+          "expectedText": "(a)   What advice did Pericles give the Athenians about the conduct of the war against Sparta?                 (30)",
+          "originalRows": [
+            "(i) (a) What advice did Pericles give the Athenians about the conduct of the war against Sparta? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.1067355529688348,
+            "x1": 0.9580026744585923,
+            "y1": 0.24968506964789133
+          },
+          "expectedText": "(a)  30 marks. (10, 10, 10)\nOriginally, after the Spartan ultimatum, he urged the Athenians not to give in to any demands\nfrom Sparta (para. 140 – 145). He recommends going to war without fear. He points out the\nmany advantages Athens has (money, allies, ships etc.) and the many obstacles Sparta would\nhave to overcome.\nThe key he says is control of the sea, “…we must try to think of ourselves as islanders”\nAbandon land, safeguard the sea and the city. In other words, avoid land battles. Also, he advises\nthem “not to add to the empire” and “not to go out of your way to involve yourselves in new perils.",
+          "originalRows": [
+            "(i) (a)  30 marks. (10, 10, 10)",
+            "Originally, after the Spartan ultimatum, he urged the Athenians not to give in to any demands",
+            "from Sparta (para. 140 – 145).  He recommends going to war without fear.  He points out the",
+            "many advantages Athens has (money, allies, ships etc.) and the many obstacles Sparta would",
+            "have to overcome.",
+            "The key he says is control of the sea, “…we must try to think of ourselves as islanders”",
+            "Abandon land, safeguard the sea and the city.  In other words, avoid land battles.  Also, he  advises",
+            "them “not to add to the empire” and “not to go out of your way to involve yourselves in new perils."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1ib",
+      "paper": [
+        {
+          "label": "t1ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.14721551926855236,
+            "x1": 0.9601222671995032,
+            "y1": 0.16343268532651054
+          },
+          "expectedText": "(b)   In your opinion, was Pericles a good leader of Athens? Give reasons for your answer.                    (20)",
+          "originalRows": [
+            "(b) In your opinion, was Pericles a good leader of Athens?  Give reasons for your answer. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.2609647997183606,
+            "x1": 0.9580026744585923,
+            "y1": 0.37305773012643756
+          },
+          "expectedText": "(b)  20 marks. (10, 10)\nAny two points either in favour or against Pericles as leader (or a mixture). His wisdom and\ndecisiveness with regard to the conduct of the war; his understanding of the trials and\nsufferings of the people (Funeral Oration); his steadiness and consistency. The respect he enjoyed\namong most of the citizens is another factor.\nThucydides claims that his worth became clear after his death as “his successors did the exact\nopposite of what he advised with disastrous results.",
+          "originalRows": [
+            "(b) 20 marks. (10, 10)",
+            "Any two points either in favour or against Pericles as leader (or a mixture).  His wisdom and",
+            "decisiveness with regard to the conduct of the war; his understanding of the trials and",
+            "sufferings of the people (Funeral Oration); his steadiness and consistency.  The respect he enjoyed",
+            "among most of the citizens is another factor.",
+            "Thucydides claims that his worth became clear after his death as “his successors did the exact",
+            "opposite of what he advised with disastrous results."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iia",
+      "paper": [
+        {
+          "label": "t1iia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.19232210354114088,
+            "x1": 0.9579987210938709,
+            "y1": 0.22357478560857705
+          },
+          "expectedText": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the\nHermae had been mutilated.",
+          "originalRows": [
+            "(ii) In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the",
+            "Hermae had been mutilated."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.2373569878150052,
+            "x1": 0.959917387914214,
+            "y1": 0.25357414481192475
+          },
+          "expectedText": "(a)   What were the Hermae?                                                                               (10)",
+          "originalRows": [
+            "(a) What were the Hermae? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.3843374420724621,
+            "x1": 0.9580026744585923,
+            "y1": 0.4501790550146496
+          },
+          "expectedText": "(a)  10 marks\nThe Hermae were stone statues of the god Hermes which stood at the entrance of temples and\nprivate houses to ward off evil. Any one point will suffice.",
+          "originalRows": [
+            "(ii) (a) 10 marks",
+            "The Hermae were stone statues of the god Hermes which stood at the entrance of temples and",
+            "private houses to ward off evil.  Any one point will suffice."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iib",
+      "paper": [
+        {
+          "label": "t1iib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.19232210354114088,
+            "x1": 0.9579987210938709,
+            "y1": 0.22357478560857705
+          },
+          "expectedText": "In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the\nHermae had been mutilated.",
+          "originalRows": [
+            "(ii) In June 415 BC, just before the departure of the Sicilian Expedition, the people of Athens awoke to find that the",
+            "Hermae had been mutilated."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.2674280379560384,
+            "x1": 0.9615536535575371,
+            "y1": 0.283645194952958
+          },
+          "expectedText": "(b)   Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition.          (40)",
+          "originalRows": [
+            "(b) Explain how the mutilation of the Hermae led to Alcibiades abandoning the Sicilian Expedition. (40)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.4614453548715535,
+            "x1": 0.9580026744585923,
+            "y1": 0.6197896027455199
+          },
+          "expectedText": "(b)  40 marks. (14, 13, 13)\nThe key points are:\nAn investigation was launched into the mutilation and charges were brought against Alcibiades who\nwas known to be wild and sacrilegious.\nAlcibiades denied all charges and offered to stand trial immediately before the departure of the\nexpedition. However, the assembly decided to postpone the trial and Alcibiades left for Sicily.\nThe enquiry then went ahead in an atmosphere of hysteria stirred up by Alcibiades’ enemies.  It was\ndecided to send a ship to bring Alcibiades back to Athens to stand trial.\nAlcibiades agreed to follow this ship in his own ship and return to Athens. However, he knew of the\nlikely outcome of a trial and decided to escape. He went first to Italy and from there to Sparta.",
+          "originalRows": [
+            "(b) 40 marks. (14, 13, 13)",
+            "The key points are:",
+            "An investigation was launched into the mutilation and charges were brought against Alcibiades who",
+            "was known to be wild and sacrilegious.",
+            "Alcibiades denied all charges and offered to stand trial immediately before the departure of the",
+            "expedition.  However, the assembly decided to postpone the trial and Alcibiades left for Sicily.",
+            "The enquiry then went ahead in an atmosphere of hysteria stirred up by Alcibiades’ enemies.  It was",
+            "decided to send a ship to bring Alcibiades back to Athens to stand trial.",
+            "Alcibiades agreed to follow this ship in his own ship and return to Athens. However, he knew of the",
+            "likely outcome of a trial and decided to escape.  He went first to Italy and from there to Sparta."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iiia",
+      "paper": [
+        {
+          "label": "t1iiia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.31246292222990274,
+            "x1": 0.9579987210938709,
+            "y1": 0.3286800792268223
+          },
+          "expectedText": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+          "originalRows": [
+            "(iii) In 416 BC, the Athenians called on the people of the island of Melos to surrender."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.34235141056450413,
+            "x1": 0.9594377981157668,
+            "y1": 0.3587511293678555
+          },
+          "expectedText": "(a)   Outline the arguments made by the Athenians.                                                          (20)",
+          "originalRows": [
+            "(a) Outline the arguments made by the Athenians. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 4,
+            "x0": 0.050396790649689195,
+            "y0": 0.6464640730731214,
+            "x1": 0.9580026744585923,
+            "y1": 0.8263046011585435
+          },
+          "expectedText": "(a)  20 marks. (10, 10)\nAny two of the arguments of the Athenians.\n Be realistic, face facts. Justice depends on power.\n  Your city and people will be destroyed if you insist on resistance.\n  If we leave you free, our allies will see it as a sign of weakness. We need to control\nislanders more than land dwellers.\n You have not even the remotest chance of defeating us.\n  The Spartans will be of no use to you.\nThey look out for themselves only.\n  The gods are just as much on our side as on yours.",
+          "originalRows": [
+            "(iii) (a) 20 marks. (10, 10)",
+            "Any two of the arguments of the Athenians.",
+            "  Be realistic, face facts.  Justice depends on power.",
+            "  Your city and people will be destroyed if you insist on resistance.",
+            " If we leave you free, our allies will see it as a sign of weakness.  We need to control",
+            "islanders more than land dwellers.",
+            " You have not even the remotest chance of defeating us.",
+            " The Spartans will be of no use to you.",
+            "They look out for themselves only.",
+            " The gods are just as much on our side as on yours."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iiib",
+      "paper": [
+        {
+          "label": "t1iiib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.31246292222990274,
+            "x1": 0.9579987210938709,
+            "y1": 0.3286800792268223
+          },
+          "expectedText": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+          "originalRows": [
+            "(iii) In 416 BC, the Athenians called on the people of the island of Melos to surrender."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.3724224607055374,
+            "x1": 0.9592329188304777,
+            "y1": 0.3888221795088888
+          },
+          "expectedText": "(b)  How did the Melians answer the Athenians?                                                            (20)",
+          "originalRows": [
+            "(b) How did the Melians answer the Athenians? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.07595024107686461,
+            "x1": 0.9580026744585923,
+            "y1": 0.22105312303757574
+          },
+          "expectedText": "(b) 20 marks (10, 10)\nAny two of the arguments of the Melians.\n  Melians appeal to justice and fair play.\n Our neutrality is in your interests.\n  Think of the effect on other neutral states.\n Our friends the Spartans will come to our aid.\n The gods will support our just cause.",
+          "originalRows": [
+            "(b)  20 marks (10, 10)",
+            "Any two of the arguments of the Melians.",
+            " Melians appeal to justice and fair play.",
+            " Our neutrality is in your interests.",
+            " Think of the effect on other neutral states.",
+            " Our friends the Spartans will come to our aid.",
+            " The gods will support our just cause."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iiic",
+      "paper": [
+        {
+          "label": "t1iiic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.31246292222990274,
+            "x1": 0.9579987210938709,
+            "y1": 0.3286800792268223
+          },
+          "expectedText": "In 416 BC, the Athenians called on the people of the island of Melos to surrender.",
+          "originalRows": [
+            "(iii) In 416 BC, the Athenians called on the people of the island of Melos to surrender."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t1iiic-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.40107223257033103,
+            "x1": 0.9594746107601206,
+            "y1": 0.4174719513736824
+          },
+          "expectedText": "(c)  What happened to the Melians in the end?                                                               (10)",
+          "originalRows": [
+            "(c) What happened to the Melians in the end? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iiic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.22953331512189123,
+            "x1": 0.9580026744585923,
+            "y1": 0.27991309111245377
+          },
+          "expectedText": "(c) 10 marks.\nThe city of Melos was besieged and captured. All the men of military age were\nexecuted, the women and children sold into slavery.",
+          "originalRows": [
+            "(c)  10 marks.",
+            "The city of Melos was besieged and captured.  All the men of military age were",
+            "executed, the women and children sold into slavery."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t1iv",
+      "paper": [
+        {
+          "label": "t1iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321211727667644,
+            "y0": 0.4462897511389363,
+            "x1": 0.959369812647225,
+            "y1": 0.4925780307651982
+          },
+          "expectedText": "Write notes on any two of the following:\nDemosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.    (25, 25)",
+          "originalRows": [
+            "(iv) Write notes on any two of the following:",
+            "Demosthenes, the Athenian general;  Brasidas, the Spartan general;  Archidamus, the Spartan king.      (25, 25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t1iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.288543389848252,
+            "x1": 0.9580026744585923,
+            "y1": 0.5421004390030512
+          },
+          "expectedText": "Demosthenes 25 marks (13, 12)\nExaminers will look for two points from the following:\nDemosthenes’ role at Pylos and Sphacteria; his part in the Delium-Oropus campaign; his\nparticipation in the Sicilian Expedition.\nBrasidas 25 marks (13, 12)\nExaminers will look for the following two points:\nBrasidas’ part in the Spartan attempt to capture Pylos; Brasidas’ command at Amphipolis and his\nvictory and death there; his unusual personality (for a Spartan!).\nArchidamus 25 marks (13, 12)\nTwo points from the following:\nHis opposition to the war at that time and the strong arguments he put forward; his annual invasions\nof Attica; his role of Plataea.",
+          "originalRows": [
+            "(iv)  Demosthenes 25 marks (13, 12)",
+            "Examiners will look for two points from the following:",
+            "Demosthenes’ role at Pylos and Sphacteria; his part in the Delium-Oropus campaign; his",
+            "participation in the Sicilian Expedition.",
+            "Brasidas 25 marks (13, 12)",
+            "Examiners will look for the following two points:",
+            "Brasidas’ part in the Spartan attempt to capture Pylos; Brasidas’ command at Amphipolis and his",
+            "victory and death there; his unusual personality (for a Spartan!).",
+            "Archidamus  25 marks (13, 12)",
+            "Two points from the following:",
+            "His opposition to the war at that time and the strong arguments he put forward; his annual invasions",
+            "of Attica; his role of Plataea."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ia",
+      "paper": [
+        {
+          "label": "t2ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.04032123415877058,
+            "y0": 0.5613016957625074,
+            "x1": 0.9614410622385944,
+            "y1": 0.5775188527594269
+          },
+          "expectedText": "(a)   What was the Gordian Knot?                                                                           (15)",
+          "originalRows": [
+            "(i) (a) What was the Gordian Knot? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.6150262811698763,
+            "x1": 0.9580026744585923,
+            "y1": 0.6809348095621091
+          },
+          "expectedText": "(a) 15 marks.\nCandidates need not go into the history of the knot.\nIt was a knot in the cord which fixed the yoke of the wagon.  It was so cunningly tied that no\none could see where it began or ended.",
+          "originalRows": [
+            "(i) (a) 15 marks.",
+            "Candidates need not go into the history of the knot.",
+            "It was a knot in the cord which fixed the yoke of the wagon.  It was so cunningly tied that no",
+            "one could see where it began or ended."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ib",
+      "paper": [
+        {
+          "label": "t2ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.5913010912100096,
+            "x1": 0.9613692827092137,
+            "y1": 0.6075182482069292
+          },
+          "expectedText": "(b)   Describe how Alexander solved the puzzle of the Gordian Knot.                                         (25)",
+          "originalRows": [
+            "(b) Describe how Alexander solved the puzzle of the Gordian Knot. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.6895695125379834,
+            "x1": 0.9580026744585923,
+            "y1": 0.7528439066269205
+          },
+          "expectedText": "(b) 25 marks.\nFor high marks, candidates should know the two possible methods mentioned by Arrian (Book 2,\npara 3).",
+          "originalRows": [
+            "(b) 25 marks.",
+            "For high marks, candidates should know the two possible methods mentioned by Arrian (Book 2,",
+            "para 3)."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ic",
+      "paper": [
+        {
+          "label": "t2ic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.2445345989636677,
+            "y0": 0.5910635615187982,
+            "x1": 0.6136773227137912,
+            "y1": 0.605974305214055
+          },
+          "expectedText": "Alexander solved the puzzle of the Gordian Knot.",
+          "requiredNeutralContext": "Alexander solved the puzzle of the Gordian Knot.",
+          "originalRows": [
+            "Alexander solved the puzzle of the Gordian Knot."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.6213721775951975,
+            "x1": 0.9592035917656164,
+            "y1": 0.6375894070804261
+          },
+          "expectedText": "(c)   What does this incident tell us about the character of Alexander?                                        (10)",
+          "originalRows": [
+            "(c) What does this incident tell us about the character of Alexander?                                                                   (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.7615505273995931,
+            "x1": 0.9580026744585923,
+            "y1": 0.8119973094624247
+          },
+          "expectedText": "(c) 10 marks (5, 5)\nExaminers will look for two qualities. Superstitious; keen interest in oracles etc.; obsessed with\nbecoming ruler of Asia; can’t resist a challenge.",
+          "originalRows": [
+            "(c) 10 marks (5, 5)",
+            "Examiners will look for two qualities. Superstitious; keen interest in oracles etc.; obsessed with",
+            "becoming ruler of Asia; can’t resist a challenge."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iia",
+      "paper": [
+        {
+          "label": "t2iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.6664071343573709,
+            "x1": 0.9600982723282531,
+            "y1": 0.6826243638425995
+          },
+          "expectedText": "(a)  How did Alexander trick the Indian king Porus in order to cross the Hydaspes river?                      (20)",
+          "originalRows": [
+            "(ii) (a) How did Alexander trick the Indian king Porus in order to cross the Hydaspes river? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 5,
+            "x0": 0.050396790649689195,
+            "y0": 0.8206318674427409,
+            "x1": 0.9580026744585923,
+            "y1": 0.8710786495055723
+          },
+          "expectedText": "(a) 20 marks.\nThe important points include Alexander’s “dummy” runs, noisy comings and goings,\nconcealing boats. Roundabout route to actual crossing point.",
+          "originalRows": [
+            "(ii) (a) 20 marks.",
+            "The important points include Alexander’s “dummy” runs, noisy comings and goings,",
+            "concealing boats. Roundabout route to actual crossing point."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iib",
+      "paper": [
+        {
+          "label": "t2iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.32676935514501315,
+            "y0": 0.6661696046661594,
+            "x1": 0.48590627398205344,
+            "y1": 0.6810804208497254
+          },
+          "expectedText": "the Indian king Porus",
+          "requiredNeutralContext": "the Indian king Porus",
+          "originalRows": [
+            "the Indian king Porus"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iib-necessary-context-2",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.6140051398244724,
+            "y0": 0.6661696046661594,
+            "x1": 0.7616071908322365,
+            "y1": 0.6810804208497254
+          },
+          "expectedText": "the Hydaspes river?",
+          "requiredNeutralContext": "the Hydaspes river",
+          "originalRows": [
+            "the Hydaspes river?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.6964782569867132,
+            "x1": 0.9600281334738298,
+            "y1": 0.7126954864719418
+          },
+          "expectedText": "(b)   What were the major problems Alexander encountered in crossing the river and in the battle itself?        (20)",
+          "originalRows": [
+            "(b) What were the major problems Alexander encountered in crossing the river and in the battle itself? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.07587897576007759,
+            "x1": 0.9580026744585923,
+            "y1": 0.15718239846722296
+          },
+          "expectedText": "(b) 20 marks. (7, 7, 6)\nCandidates need three points, one on the crossing and one on the battle. River was swollen with\nmonsoon rains. He landed on an island in the river and mistook it for the opposite bank. Initially\nconfronted by a force under Porus’ son; Porus had bigger forces; elephants were among the enemy\nbattle lines.",
+          "originalRows": [
+            "(b) 20 marks. (7, 7, 6)",
+            "Candidates need three points, one on the crossing and one on the battle. River was swollen with",
+            "monsoon rains. He landed on an island in the river and mistook it for the opposite bank. Initially",
+            "confronted by a force under Porus’ son; Porus had bigger forces; elephants were among the enemy",
+            "battle lines."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iic",
+      "paper": [
+        {
+          "label": "t2iic-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.6140051398244724,
+            "y0": 0.6661696046661594,
+            "x1": 0.7616071908322365,
+            "y1": 0.6810804208497254
+          },
+          "expectedText": "the Hydaspes river?",
+          "requiredNeutralContext": "the Hydaspes river",
+          "originalRows": [
+            "the Hydaspes river?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t2iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.7265493796160555,
+            "x1": 0.9600890435316185,
+            "y1": 0.7427666091012841
+          },
+          "expectedText": "(c)  How did Alexander treat Porus after the battle?                                                         (10)",
+          "originalRows": [
+            "(c) How did Alexander treat Porus after the battle? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.16581951199425005,
+            "x1": 0.9580026744585923,
+            "y1": 0.18547683166726187
+          },
+          "expectedText": "(c) 10 marks. Examiners will look for one point. Some knowledge of their meeting required.",
+          "originalRows": [
+            "(c) 10 marks.  Examiners will look for one point. Some knowledge of their meeting required."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iii",
+      "paper": [
+        {
+          "label": "t2iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.7715843363782289,
+            "x1": 0.9599764522126758,
+            "y1": 0.8028371634222833
+          },
+          "expectedText": "Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?\nDiscuss this view with reference to the prescribed text.                                                        (50)",
+          "originalRows": [
+            "(iii) Do you agree that Alexander’s temper and behaviour got worse as he became more powerful?",
+            "Discuss this view with reference to the prescribed text. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.19667608920300728,
+            "x1": 0.9580026744585923,
+            "y1": 0.27797950284793027
+          },
+          "expectedText": "50 marks. (17, 17, 16)\nExaminers will look for three valid instances of Alexander’s increasingly violent behaviour.\nExamples could include his reaction to the allegations against Philotas and the execution of this\nman and his father Parmenio; the killing of Cleitus; the death of Callisthenes; his reaction to the\ntwo mutinies.",
+          "originalRows": [
+            "(iii) 50 marks. (17, 17, 16)",
+            "Examiners will look for three valid instances of Alexander’s increasingly violent behaviour.",
+            "Examples could include his reaction to the allegations against Philotas and the execution of this",
+            "man and his father Parmenio; the killing of Cleitus; the death of Callisthenes; his reaction to the",
+            "two mutinies."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2iva",
+      "paper": [
+        {
+          "label": "t2iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.8314736699265143,
+            "x1": 0.9579987210938709,
+            "y1": 0.8478734249740202
+          },
+          "expectedText": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+          "originalRows": [
+            "(iv) At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t2iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.8615447200675475,
+            "x1": 0.9599818869484718,
+            "y1": 0.8779444751150535
+          },
+          "expectedText": "(a) What was the cause of this mutiny?                                                                       (15)",
+          "originalRows": [
+            "(a) What was the cause of this mutiny? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.28925923291839956,
+            "x1": 0.9580026744585923,
+            "y1": 0.3397060693545653
+          },
+          "expectedText": "(a) 15 marks. (8, 7)\nExaminers will look for two causes of the mutiny which must include Alexander’s decision to\nsend them back to Greece and the enlisting of the epigonai",
+          "originalRows": [
+            "(iv) (a) 15 marks. (8, 7)",
+            "Examiners will look for two causes of the mutiny which must include Alexander’s decision to",
+            "send them back to Greece and the enlisting of the epigonai"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t2ivb",
+      "paper": [
+        {
+          "label": "t2ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.040321227749884024,
+            "y0": 0.8314736699265143,
+            "x1": 0.9579987210938709,
+            "y1": 0.8478734249740202
+          },
+          "expectedText": "At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him.",
+          "originalRows": [
+            "(iv) At Opis in 324 BC, Alexander’s Macedonian troops staged a mutiny against him."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t2ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 2,
+            "x0": 0.05040153468735503,
+            "y0": 0.8916159151851989,
+            "x1": 0.9600189046771952,
+            "y1": 0.9229794318772269
+          },
+          "expectedText": "(b) According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and\nto his father Philip?                                                                                      (35)",
+          "originalRows": [
+            "(b) According to Alexander in his speech to the troops, why should the Macedonian soldiers be grateful to him and",
+            "to his father Philip? (35)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t2ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.3508382483202627,
+            "x1": 0.9580026744585923,
+            "y1": 0.38589034449929627
+          },
+          "expectedText": "(b) 35 marks. (12, 12, 11)\nCandidates must cover both Philip and Alexander.",
+          "originalRows": [
+            "(b) 35 marks. (12, 12, 11)",
+            "Candidates must cover both Philip and Alexander."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ia",
+      "paper": [
+        {
+          "label": "t3ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.06412912944150367,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+          "originalRows": [
+            "(i) “Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.09420017958253693,
+            "x1": 0.9579987210938709,
+            "y1": 0.11041735470153374
+          },
+          "expectedText": "(a)  Who was Sertorius?                                                                                   (10)",
+          "originalRows": [
+            "(a) Who was Sertorius? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.4588027383281113,
+            "x1": 0.9580026744585923,
+            "y1": 0.5092495928887218
+          },
+          "expectedText": "(a) 10 marks.\nOne point will be sufficient.\nRoman general who led the Spanish in revolt.",
+          "originalRows": [
+            "(i) (a) 10 marks.",
+            "One point will be sufficient.",
+            "Roman general who led the Spanish in revolt."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ib",
+      "paper": [
+        {
+          "label": "t3ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.06412912944150367,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+          "originalRows": [
+            "(i) “Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.1241995387858846,
+            "x1": 0.9600632029010414,
+            "y1": 0.14041671390488142
+          },
+          "expectedText": "(b)   Describe Pompey’s campaign against Sertorius.                                                         (30)",
+          "originalRows": [
+            "(b) Describe Pompey’s campaign against Sertorius. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.5205292685858569,
+            "x1": 0.9580026744585923,
+            "y1": 0.6017656399096214
+          },
+          "expectedText": "(b) 30 marks. (10, 10, 10)\nExaminers will look for some appreciation of Sertorius’ tactics and some knowledge of the\ndecisive engagements. Sertorius had the better of this battle. In the second encounter mention may\nbe made of Sertorius’ tactic of dispersal of his men followed by rapid mobilisation of them again.\nlike Mention of the first indecisive engagement and Pompey’s lucky escape.",
+          "originalRows": [
+            "(b) 30 marks. (10, 10, 10)",
+            "Examiners will look for some appreciation of Sertorius’ tactics and some knowledge of the",
+            "decisive engagements. Sertorius had the better of this battle. In the second encounter mention may",
+            "be made of Sertorius’ tactic of dispersal of his men followed by rapid mobilisation of them again.",
+            "like Mention of the first indecisive engagement and Pompey’s lucky escape."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ic",
+      "paper": [
+        {
+          "label": "t3ic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.06412912944150367,
+            "x1": 0.9579987210938709,
+            "y1": 0.08034630456050049
+          },
+          "expectedText": "“Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)",
+          "originalRows": [
+            "(i) “Meanwhile there hung over Rome like a cloud the menace of Sertorius.” (Plutarch, Life of Pompey)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.15408801805944738,
+            "x1": 0.9582002164870607,
+            "y1": 0.17048775498487603
+          },
+          "expectedText": "(c)   How did Sertorius meet his death?                                                                     (10)",
+          "originalRows": [
+            "(c)      How did Sertorius meet his death?                                                                                                                  (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.6130320122643043,
+            "x1": 0.9580026744585923,
+            "y1": 0.6634787943271357
+          },
+          "expectedText": "(c) 10 marks.\nOne point: namely that he was murdered by members of his own party. Names are not\nnecessary.",
+          "originalRows": [
+            "(c) 10 marks.",
+            "One point: namely that he was murdered by members of his own party.  Names are not",
+            "necessary."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iia",
+      "paper": [
+        {
+          "label": "t3iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.04032118929656471,
+            "y0": 0.19930548226182082,
+            "x1": 0.9599120557206029,
+            "y1": 0.23055816432925696
+          },
+          "expectedText": "(a)   According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located\non the sea?                                                                                            (30)",
+          "originalRows": [
+            "(ii) (a) According to Cicero in Rome’s Natural Advantages, why is it better for cities not to be located",
+            "on the sea? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.6747585062731604,
+            "x1": 0.9580026744585923,
+            "y1": 0.7251874538823503
+          },
+          "expectedText": "(a) 30 marks. (10, 10, 10)\nCandidates must cover the security afforded by being inland as well as the dangers to morality of\ncoastal cities. There is also the temptation to idleness and luxury.",
+          "originalRows": [
+            "(ii) (a) 30 marks.  (10, 10, 10)",
+            "Candidates must cover the security afforded by being inland as well as the dangers to morality of",
+            "coastal cities.  There is also the temptation to idleness and luxury."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iib",
+      "paper": [
+        {
+          "label": "t3iib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.31225332964728364,
+            "y0": 0.1990679525706094,
+            "x1": 0.5259969869004409,
+            "y1": 0.21397869626586621
+          },
+          "expectedText": "Rome’s Natural Advantages,",
+          "requiredNeutralContext": "Rome’s Natural Advantages",
+          "originalRows": [
+            "Rome’s Natural Advantages,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t3iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.2444120574733707,
+            "x1": 0.9599210794328679,
+            "y1": 0.26062921447029025
+          },
+          "expectedText": "(b)   In Cicero’s view, what other natural advantages does Rome have?                                       (20)",
+          "originalRows": [
+            "(b) In Cicero’s view, what other natural advantages does Rome have? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.73638676579143,
+            "x1": 0.9580026744585923,
+            "y1": 0.8176901250630187
+          },
+          "expectedText": "(b) 20 (10, 10)\nAccording to Cicero, Romulus utilised the advantages of the sea by placing Rome on the banks of\na river facilitating trade. Rome can also get vital supplies from inland.\nFrom a defence point of view, Rome’s hills are an excellent protection from attack.  It is  also a\nvery healthy site.",
+          "originalRows": [
+            "(b) 20 (10, 10)",
+            "According to Cicero, Romulus utilised the advantages of the sea by placing Rome on the  banks of",
+            "a river facilitating trade.  Rome can also get vital supplies from inland.",
+            "From a defence point of view, Rome’s hills are an excellent protection from attack.  It is  also a",
+            "very healthy site."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iii",
+      "paper": [
+        {
+          "label": "t3iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040319381990557096,
+            "y0": 0.289446941747235,
+            "x1": 0.9596002249365366,
+            "y1": 0.39445517351961473
+          },
+          "expectedText": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:\na) methods of warfare\nb) geography\nc) physical appearance and clothing?                                                        (25, 25)",
+          "originalRows": [
+            "(iii) What does Julius Caesar tell us about Britain and the Britons under any two of the following headings:",
+            "a) methods of warfare",
+            "b) geography",
+            "c)  physical appearance and clothing? (25, 25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 6,
+            "x0": 0.050396790649689195,
+            "y0": 0.8289698370090433,
+            "x1": 0.9580026744585923,
+            "y1": 0.8639548727424735
+          },
+          "expectedText": "(a) 25 marks (13, 12)\nCandidates should focus on the use of chariots by the Britons.",
+          "originalRows": [
+            "(iii) (a) 25 marks (13, 12)",
+            "Candidates should focus on the use of chariots by the Britons."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        },
+        {
+          "label": "t3iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.07587897576007759,
+            "x1": 0.9580026744585923,
+            "y1": 0.18798532731949757
+          },
+          "expectedText": "(b) 25 marks (13, 12)\nExaminers will look for Caesar’s idea of the shape of Britain, its orientations, the length of its\ncoastline, distance from Gaul, mention of Ireland and the Isle of Man.\n(c) 25 marks (13, 12)\nThe wearing of skins, dying of bodies with woad, the shaving of all body hair except on the\nupper lip and long hair are all valid.",
+          "originalRows": [
+            "(b) 25 marks (13, 12)",
+            "Examiners will look for Caesar’s idea of the shape of Britain, its orientations, the length of its",
+            "coastline, distance from Gaul, mention of Ireland and the Isle of Man.",
+            "(c) 25 marks (13, 12)",
+            "The wearing of skins, dying of bodies with woad, the shaving of all body hair except on the",
+            "upper lip and long hair are all valid."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3iva",
+      "paper": [
+        {
+          "label": "t3iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.42334470046670875,
+            "x1": 0.9598973921881723,
+            "y1": 0.43956185746362825
+          },
+          "expectedText": "(a)   What did you learn of Catullus’ love affair with Lesbia from the poems on your course?                  (40)",
+          "originalRows": [
+            "(iv) (a) What did you learn of Catullus’ love affair with Lesbia from the poems on your course? (40)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.19925164530084621,
+            "x1": 0.9580026744585923,
+            "y1": 0.24969848173701198
+          },
+          "expectedText": "(a) Impression 40 marks\nLook for an answer which covers the course of the affair from the ecstatic happiness of\nThe Effects of Love to the bitterness of A Prayer.",
+          "originalRows": [
+            "(iv) (a) Impression  40 marks",
+            "Look for an answer which covers the course of the affair from the ecstatic happiness of",
+            "The Effects of Love to the bitterness of A Prayer."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t3ivb",
+      "paper": [
+        {
+          "label": "t3ivb-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.30458501998137016,
+            "y0": 0.42310717077549737,
+            "x1": 0.5455397328406933,
+            "y1": 0.43801791447075417
+          },
+          "expectedText": "Catullus’ love affair with Lesbia",
+          "requiredNeutralContext": "Catullus’ love affair with Lesbia",
+          "originalRows": [
+            "Catullus’ love affair with Lesbia"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t3ivb-necessary-context-2",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.5897731910430632,
+            "y0": 0.42310717077549737,
+            "x1": 0.7885970116746328,
+            "y1": 0.43801791447075417
+          },
+          "expectedText": "the poems on your course?",
+          "requiredNeutralContext": "the poems on your course",
+          "originalRows": [
+            "the poems on your course?"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t3ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.45334409591421093,
+            "x1": 0.9601131409450534,
+            "y1": 0.4695612529111305
+          },
+          "expectedText": "(b)  Do you sympathise with Catullus? Explain your answer.                                                (10)",
+          "originalRows": [
+            "(b) Do you sympathise with Catullus?  Explain your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t3ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.26097821180748126,
+            "x1": 0.9580026744585923,
+            "y1": 0.2959632294164668
+          },
+          "expectedText": "(b)    10 marks\nAn opinion supported by one valid explanation which shows knowledge of the poems.",
+          "originalRows": [
+            "(b) 10 marks",
+            "An opinion supported by one valid explanation which shows knowledge of the poems."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ia",
+      "paper": [
+        {
+          "label": "t4ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.5464802286687203,
+            "x1": 0.9613117565435244,
+            "y1": 0.5626973856656399
+          },
+          "expectedText": "(a)   Give an account of the life and death of Julia, Augustus’ only daughter.                                  (35)",
+          "originalRows": [
+            "(i) (a) Give an account of the life and death of Julia, Augustus’ only daughter. (35)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.3534808648637049,
+            "x1": 0.9580026744585923,
+            "y1": 0.43478429663307266
+          },
+          "expectedText": "(a)    35 marks. Three developed points (12, 12, 11).\nAnswers should cover the main aspects of Julia’s life as well, of course, as her sad death on her\nisland exile. Her strict upbringing with traditional values, her marriages arranged by her father\n(Marcellus, Tiberius, Agrippa), the scandals which drove Augustus to banish her.",
+          "originalRows": [
+            "(i) (a) 35 marks. Three developed points (12, 12, 11).",
+            "Answers should cover the main aspects of Julia’s life as well, of course, as her sad death on her",
+            "island exile.  Her strict upbringing with traditional values, her marriages arranged by her father",
+            "(Marcellus, Tiberius, Agrippa), the scandals which drove Augustus to banish her."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ib",
+      "paper": [
+        {
+          "label": "t4ib-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.4349938638756598,
+            "y0": 0.5462426989775089,
+            "x1": 0.6671658386043434,
+            "y1": 0.5611534426727657
+          },
+          "expectedText": "Julia, Augustus’ only daughter.",
+          "requiredNeutralContext": "Julia, Augustus’ only daughter",
+          "originalRows": [
+            "Julia, Augustus’ only daughter."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t4ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.5764796241162226,
+            "x1": 0.9614982807777291,
+            "y1": 0.5926967811131421
+          },
+          "expectedText": "(b)   What is your opinion of Augustus’ treatment of Julia?                                                   (15)",
+          "originalRows": [
+            "(b) What is your opinion of Augustus’ treatment of Julia? (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.4459835360443733,
+            "x1": 0.9580026744585923,
+            "y1": 0.46564087384182984
+          },
+          "expectedText": "(b) 15 marks One point supported by reference to the text.",
+          "originalRows": [
+            "(b)  15 marks One point supported by reference to the text."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4ii",
+      "paper": [
+        {
+          "label": "t4ii-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.6214037100096497,
+            "x1": 0.9587202079063306,
+            "y1": 0.7129096169369804
+          },
+          "expectedText": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back\nmy legions!”\n(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)\n(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+          "originalRows": [
+            "(ii) According to  Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give  me back",
+            "my legions!”",
+            "(a) Give an account of the disasters suffered by the Roman legions under Varus in Germany.                           (40)",
+            "(b) What effect did this disaster have on Augustus’ plan to conquer Germany?                                                   (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4ii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.49223487163470747,
+            "x1": 0.9580026744585923,
+            "y1": 0.6043948806128324
+          },
+          "expectedText": "(a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.\n(b) 10 marks. One point\nAugustus was devastated by the loss of three legions in Germany. His plan up to that disaster had\nbeen to bring large parts of Germany into the Roman Empire: specifically to make the river Elbe\nthe Eastern boundary rather than the Rhine. After this set-back, Augustus abandoned this plan\ncompletely.",
+          "originalRows": [
+            "(ii) (a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.",
+            "(b) 10 marks.  One point",
+            "Augustus was devastated by the loss of three legions in Germany.  His plan up to that disaster had",
+            "been to bring large parts of Germany into the Roman Empire: specifically to make the river Elbe",
+            "the Eastern boundary rather than the Rhine.  After this set-back, Augustus abandoned this plan",
+            "completely."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iiia",
+      "paper": [
+        {
+          "label": "t4iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.040321227749884024,
+            "y0": 0.7415448186516479,
+            "x1": 0.9579987210938709,
+            "y1": 0.7579445736991538
+          },
+          "expectedText": "(a)   What measures did the emperor Augustus take to encourage Romans to marry and to have large families? (35)",
+          "originalRows": [
+            "(iii) (a) What measures did the emperor Augustus take to encourage Romans to marry and to have large families? (35)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.6309889146545996,
+            "x1": 0.9580026744585923,
+            "y1": 0.7276870323077652
+          },
+          "expectedText": "(a) 35 marks: (12, 12, 11)\nHe proposed rigorous marriage laws which he was unable to implement because of opposition to\nthem. Therefore he introduced amended laws: penalties foe failure to marry; increased rewards for\nlarge families; allowing a widow or widower three years grace before remarrying; posing with\nGermanicus’ children (his great-grand-children) in public to show the knights who opposed his\nmeasures what he expected of them. He introduced a law aimed at long betrothal periods.",
+          "originalRows": [
+            "(iii) (a) 35 marks: (12, 12, 11)",
+            "He proposed rigorous marriage laws which he was unable to implement because of opposition to",
+            "them. Therefore he introduced amended laws: penalties foe failure to marry; increased rewards for",
+            "large families; allowing a widow or widower three years grace before remarrying; posing with",
+            "Germanicus’ children (his great-grand-children) in public to show the knights who opposed his",
+            "measures what he expected of them. He introduced a law aimed at long betrothal periods."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iiib",
+      "paper": [
+        {
+          "label": "t4iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.05040153468735503,
+            "y0": 0.7717983943549585,
+            "x1": 0.9599506115820987,
+            "y1": 0.7880156238401871
+          },
+          "expectedText": "(b)   Write a note on Livia, the wife of Augustus.                                                            (15)",
+          "originalRows": [
+            "(b)   Write a note on Livia, the wife of Augustus. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.7389533321646692,
+            "x1": 0.9580026744585923,
+            "y1": 0.7894001142275007
+          },
+          "expectedText": "(b) 15 marks. Impression.\nLivia’s life and/or her character. Wife of Augustus. Gave him no offspring. Mother of Tiberius.\nHer role in promoting Tiberius as heir to Augustus.",
+          "originalRows": [
+            "(b) 15 marks.  Impression.",
+            "Livia’s life and/or her character. Wife of Augustus. Gave him no offspring. Mother of Tiberius.",
+            "Her role in promoting Tiberius as heir to Augustus."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    },
+    {
+      "sourceKey": "t4iv",
+      "paper": [
+        {
+          "label": "t4iv-question",
+          "kind": "paper",
+          "region": {
+            "p": 3,
+            "x0": 0.04032124056765713,
+            "y0": 0.8168333511171318,
+            "x1": 0.9579987210938709,
+            "y1": 0.8330505806023605
+          },
+          "expectedText": "Outline the career of Tiberius up to the death of Augustus.                                                    (50)",
+          "originalRows": [
+            "(iv) Outline the career of Tiberius up to the death of Augustus. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t4iv-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 7,
+            "x0": 0.050396790649689195,
+            "y0": 0.8006798986713042,
+            "x1": 0.9580026744585923,
+            "y1": 0.8665214391157127
+          },
+          "expectedText": "50 marks. (17, 17, 16)\nAnswers should cover a range of points and could include his military exploits (Germany and the\nDanube), his sojourn on Rhodes, his marriages, his relations with Augustus). Suetonius, Life of\nTiberius (paras 1 – 21).",
+          "originalRows": [
+            "(iv) 50 marks.  (17, 17, 16)",
+            "Answers should cover a range of points and could include his military exploits (Germany  and the",
+            "Danube), his sojourn on Rhodes, his marriages, his relations with Augustus). Suetonius, Life of",
+            "Tiberius (paras 1 – 21)."
+          ],
+          "wholeOwnTextMatched": true,
+          "wholeOwnTextBoxContained": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false
+        }
+      ]
+    }
+  ],
+  "generalScheme": [
+    {
+      "label": "general-marking-guidance",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.09226956363441806,
+        "x1": 0.9580026744585923,
+        "y1": 0.6708020849781267
+      },
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of\nhistory, historiography, philosophy, literature of different genres (including epic and lyric poetry) and\ndrama, art and architecture. The questions on the examination paper reflect this variety of\napproaches and skills; the marking scheme is therefore adapted to this differentiation between the\nindividual topics and questions.\nIn discursive questions examiners look for points in candidates’ answers which are somewhat\ndeveloped. The level of development is less demanding at Ordinary Level than at Higher Level. In\ngeneral, at Ordinary Level, examiners look for knowledge of the course and an ability to display that\nknowledge.\nFor high or full marks examiners expect that candidates will\n  respond to the command words in the question e.g. comment on, describe, analyse, discuss,\nevaluate, give an opinion, etc.\n  address the question\n   establish a link between the question asked and the prescribed material\n  attempt to express either argument or information\n   fulfil all of the above at some length.\nAs stated above, the variety inherent in the syllabus requires variety in the type of question asked and\nin within the marking scheme. This is particularly apparent in the Art and Architecture questions\n(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks. In these\ntopics correct technical terms are expected for full or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking scheme below.\nIn addition, as a general principal, the following may be observed:\nWhere a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\nExaminers will make use of the full range of marks available for each question or sub-question.",
+      "originalRows": [
+        "Introduction",
+        "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It presents a study of",
+        "history, historiography, philosophy, literature of different genres (including epic and lyric poetry) and",
+        "drama, art and architecture.  The questions on the examination paper reflect this variety of",
+        "approaches and skills; the marking scheme is therefore adapted to this differentiation between the",
+        "individual topics and questions.",
+        "In discursive questions examiners look for points in candidates’ answers which are somewhat",
+        "developed.  The level of development is less demanding at Ordinary Level than at Higher Level. In",
+        "general, at Ordinary Level, examiners look for knowledge of the course and an ability to display that",
+        "knowledge.",
+        "For high or full marks examiners expect that candidates will",
+        " respond to the command words in the question e.g. comment on, describe, analyse, discuss,",
+        "evaluate, give an opinion, etc.",
+        " address the question",
+        " establish a link between the question asked and the prescribed material",
+        " attempt to express either argument or information",
+        " fulfil all of the above at some length.",
+        "As stated above, the variety inherent in the syllabus requires variety in the type of question asked and",
+        "in within the marking scheme.  This is particularly apparent in the Art and Architecture questions",
+        "(Topics 8 and 10) where occasionally single word or brief point may suffice for full marks.  In these",
+        "topics correct technical terms are expected for full or high marks.",
+        "The allocation of marks for each question and sub-question is set out in the marking scheme below.",
+        "In addition, as a general principal, the following may be observed:",
+        "Where a specified number of points are required, and where candidates have not developed the",
+        "required number of points but have presented additional less well developed points, they will be",
+        "rewarded on a cumulative scale.",
+        "In marking a candidate’s work, examiners will approach the marking of a candidate’s work with an",
+        "open mind in the understanding that a candidate may present material, argument or views which are",
+        "not set out in the marking scheme but which are equally valid.",
+        "Examiners will make use of the full range of marks available for each question or sub-question."
+      ],
+      "wholeOwnTextMatched": true,
+      "wholeOwnTextBoxContained": true,
+      "neighbouringLinesExcluded": true,
+      "actuallyViewedAsCrop": false
+    }
+  ],
+  "counts": {
+    "tasks": 31,
+    "paperRegions": 49,
+    "schemeRegions": 32,
+    "generalRegions": 1
+  },
+  "remaining": "Render and inspect every actual crop and bind source material to current approved reader. No product files changed.",
+  "supersedesRegionsSha256": "5cd2bd31dc7803375531c0830259773a4678a11322ae30bbf786185703e30204",
+  "correction": "Contain complete own PDF text boxes horizontally, restoring clipped left roman-label opening parentheses. Source text and vertical boundaries unchanged."
+}

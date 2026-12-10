@@ -75,7 +75,17 @@ def regions_for(kind, block, label):
         crop_top = top  # Original font box; omit padding that previously admitted neighbouring descenders.
         crop_bottom = min(bottom + 1.5, min(below) - .05 if below else page.rect.height)
         assert crop_top <= top and crop_bottom >= bottom
-        rect = fitz.Rect(30, crop_top, page.rect.width - 25, crop_bottom)
+        # Ordinary roman labels begin left of the Higher paper's 30pt margin.
+        # Contain the complete original row, including separate labels/tariffs.
+        # Text-line rectangles include trailing spaces, sometimes outside the
+        # page. Word rectangles bound the actual printed labels/text/tariffs.
+        own_words = [fitz.Rect(word[:4]) for word in page.get_text('words')
+                     if any(word[1] >= row['rect'].y0 - .01 and word[3] <= row['rect'].y1 + .01 for row in found)]
+        assert own_words
+        crop_left = max(0, min(30, min(word.x0 for word in own_words) - 1.5))
+        crop_right = min(page.rect.width, max(page.rect.width - 25, max(word.x1 for word in own_words) + 1.5))
+        rect = fitz.Rect(crop_left, crop_top, crop_right, crop_bottom)
+        assert all(rect.contains(word) for word in own_words), (label, 'own printed word clipped')
         included = [row for row in actual if row['rect'].y0 >= rect.y0 and row['rect'].y1 <= rect.y1]
         expected = {id(row) for row in found}
         assert all(id(row) in expected for row in included), (label, 'unrequested neighbouring line',
@@ -83,7 +93,7 @@ def regions_for(kind, block, label):
         region = normalize(number, rect, page)
         result.append({'label': label, 'kind': kind, 'region': region,
                        'expectedText': '\n'.join(wanted), 'originalRows': [row['text'] for row in included],
-                       'wholeOwnTextMatched': True, 'neighbouringLinesExcluded': True,
+                       'wholeOwnTextMatched': True, 'wholeOwnTextBoxContained': True, 'neighbouringLinesExcluded': True,
                        'actuallyViewedAsCrop': False})
     return result
 
@@ -143,7 +153,9 @@ result = {'at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
           'counts': {'tasks': len(output), 'paperRegions': sum(len(c['paper']) for c in output),
                      'schemeRegions': sum(len(c['scheme']) for c in output), 'generalRegions': len(general)},
           'remaining': 'Render and inspect every actual crop and bind source material to current approved reader. No product files changed.'}
-path = ROOT / 'ordinary-history-source-regions-prepared.json'
+result['supersedesRegionsSha256'] = sha(ROOT / 'ordinary-history-source-regions-prepared.json')
+result['correction'] = 'Contain complete own PDF text boxes horizontally, restoring clipped left roman-label opening parentheses. Source text and vertical boundaries unchanged.'
+path = ROOT / 'ordinary-history-source-regions-corrected.json'
 assert not path.exists(), 'Preserve prior region receipts'
 path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 print(json.dumps({'sha256': sha(path), **result['counts']}, indent=2))

@@ -15,7 +15,7 @@ here = pathlib.Path(__file__).resolve().parent
 out = pathlib.Path(sys.argv[1]).resolve()
 out.mkdir(parents=True, exist_ok=True)
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
-prepared = here / 'ordinary-history-source-regions-prepared.json'
+prepared = here / 'ordinary-history-source-regions-corrected.json'
 regions = json.loads(prepared.read_text())
 contracts = here / 'ordinary-history-source-contracts.json'
 assert sha(contracts) == regions['sourceContractSha256']
