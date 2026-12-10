@@ -4579,20 +4579,29 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "Part (b) 25 marks"
+                "Part (b) 25 marks",
+                "1. Write a brief note on…. What is expected here are two substantial points which are developed (13, 12 marks).",
+                "Marks are awarded for two relevant and well developed points."
           ],
           "criteria": [
                 {
-                      "id": "part-b",
-                      "label": "Part (b)",
-                      "maxMarks": 25,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "id": "point-1",
+                      "label": "Point 1",
+                      "maxMarks": 13,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                      "guidance": []
+                },
+                {
+                      "id": "point-2",
+                      "label": "Point 2",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
                       "guidance": []
                 }
           ],
           "markingGuideNote": "",
           "practiceNotes": [
-                "The scheme gives part (b) 25 marks and prints a split only for three kinds of question (a brief note, parsing, a title). This question is none of them, so the 25 marks are placed as one."
+                "The scheme prints its two-point grid for questions worded \"Write a brief note on…\"; a question worded \"Write a short note on…\" is marked the same way. Give each of your two points a mark on its row."
           ]
     },
     questionFigure: {
@@ -5565,20 +5574,29 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "Part (b) 25 marks"
+                "Part (b) 25 marks",
+                "1. Write a brief note on…. What is expected here are two substantial points which are developed (13, 12 marks).",
+                "Marks are awarded for two relevant and well developed points."
           ],
           "criteria": [
                 {
-                      "id": "part-b",
-                      "label": "Part (b)",
-                      "maxMarks": 25,
-                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "id": "point-1",
+                      "label": "Point 1",
+                      "maxMarks": 13,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                      "guidance": []
+                },
+                {
+                      "id": "point-2",
+                      "label": "Point 2",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
                       "guidance": []
                 }
           ],
           "markingGuideNote": "",
           "practiceNotes": [
-                "The scheme gives part (b) 25 marks and prints a split only for three kinds of question (a brief note, parsing, a title). This question is none of them, so the 25 marks are placed as one."
+                "The scheme prints its two-point grid for questions worded \"Write a brief note on…\"; a question worded \"Write a short note on…\" is marked the same way. Give each of your two points a mark on its row."
           ]
     },
     questionFigure: {
