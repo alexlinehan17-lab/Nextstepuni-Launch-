@@ -2011,7 +2011,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bc5563b4239aef6630ea0fb91f434c81",
           "alt": "A transformer: a square grey frame with a coil of wire wound round its left side, labelled primary coil, and a second coil round its right side, labelled secondary coil. An arrow labelled A points down at the top of the frame.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3239,7 +3240,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4a44a798afc6b3c38d69e8c79a3529bb",
           "alt": "Two pieces of glassware: on the left, labelled A, a long thin upright glass tube with a bulb part-way down and a mark near its top; on the right, labelled B, a vessel with a wide flat base narrowing to a short neck.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5775,6 +5777,6342 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-a", topicId: "physics-and-chemistry-0-9", conceptId: "2024-ol-q1-a",
+    section: "I", questionRef: "2024 OL Q1(a)",
+    questionText: "What is the SI unit of energy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "J / Nm", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-b", topicId: "physics-and-chemistry-0-0", conceptId: "2024-ol-q1-b",
+    section: "I", questionRef: "2024 OL Q1(b)",
+    questionText: "How long does it take a train, moving at a constant speed of 90 km/h, to travel 40 km?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.44 (hour) / 26.7(mins)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-c", topicId: "physics-and-chemistry-0-2", conceptId: "2024-ol-q1-c",
+    section: "I", questionRef: "2024 OL Q1(c)",
+    questionText: "State one of Newton’s laws of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints only \"one law\" for this part, priced \"[6]\". It adds \"[accept F=ma]\". [accept partial answer for 4]", unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-d", topicId: "physics-and-chemistry-4-0", conceptId: "2024-ol-q1-d",
+    section: "I", questionRef: "2024 OL Q1(d)",
+    questionText: "A loudspeaker produces sound waves with a frequency of 500 Hz. How many sound waves pass a point in 3 seconds?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1500", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-e", topicId: "physics-and-chemistry-1-2", conceptId: "2024-ol-q1-e",
+    section: "I", questionRef: "2024 OL Q1(e)",
+    questionText: "Pure zinc metal melts at 420 °C. What is this temperature on the absolute Kelvin scale?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "693 (K)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-f", topicId: "physics-and-chemistry-1-3", conceptId: "2024-ol-q1-f",
+    section: "I", questionRef: "2024 OL Q1(f)",
+    questionText: "State one assumption of the kinetic theory of gases.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(large number of) particles or molecules / rapid motion / random motion / straight line motion / collisions occur (between particles or molecules) / collisions occur with walls of container / collisions elastic or involve neither loss nor gain of energy / negligible volume occupied by particles or molecules / negligible duration of collisions / no forces (between particles except during collisions)", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["(large number of) particles or molecules","rapid motion","random motion","straight line motion","collisions occur (between particles or molecules)","collisions occur with walls of container","collisions elastic or involve neither loss nor gain of energy","negligible volume occupied by particles or molecules","negligible duration of collisions","no forces (between particles except during collisions)"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-g", topicId: "physics-and-chemistry-1-3", conceptId: "2024-ol-q1-g",
+    section: "I", questionRef: "2024 OL Q1(g)",
+    questionText: "State Charles’ law of gases.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "The volume (of a fixed mass of gas) is proportional to ( the absolute) temperature at constant pressure / V ∞ T", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-h", topicId: "physics-and-chemistry-5-1", conceptId: "2024-ol-q1-h",
+    section: "I", questionRef: "2024 OL Q1(h)",
+    questionText: "State one use for a convex mirror.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Rear view mirror / security / sunglasses / reflector", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Rear view mirror","security","sunglasses","reflector"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-i", topicId: "physics-and-chemistry-5-1", conceptId: "2024-ol-q1-i",
+    section: "I", questionRef: "2024 OL Q1(i)",
+    questionText: "What is the focal length of a concave mirror with a radius of curvature of 25 cm?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "12.5(cm)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-j", topicId: "physics-and-chemistry-5-0", conceptId: "2024-ol-q1-j",
+    section: "I", questionRef: "2024 OL Q1(j)",
+    questionText: "State a law of the reflection of light.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Incident (ray), reflected (ray) and normal (ray) are all on the same plane / Angle of incidence equals the angle of reflection", marks: 6, contextNote: "[refraction instead of reflection (-1)]; [accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-k", topicId: "physics-and-chemistry-6-5", conceptId: "2024-ol-q1-k",
+    section: "I", questionRef: "2024 OL Q1(k)",
+    questionText: "Figure 1 shows an isolated negatively‐charged conductor. Copy the diagram and sketch the electric field pattern around it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "radial lines", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "arrows towards the conductor", marks: 2, contextNote: "[incorrect direction …( -1 )]; [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-l", topicId: "physics-and-chemistry-6-11", conceptId: "2024-ol-q1-l",
+    section: "I", questionRef: "2024 OL Q1(l)",
+    questionText: "What is the effective resistance of two 50 Ω resistors connected in series?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "100 (Ω)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-m", topicId: "physics-and-chemistry-6-13", conceptId: "2024-ol-q1-m",
+    section: "I", questionRef: "2024 OL Q1(m)",
+    questionText: "Figure 2 shows a three‐pin plug which contains a removable fuse. Which effect of an electrical current may require the replacement of the fuse?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heating", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-n", topicId: "physics-and-chemistry-6-14", conceptId: "2024-ol-q1-n",
+    section: "I", questionRef: "2024 OL Q1(n)",
+    questionText: "List two items needed to make an electromagnet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "coil of wire / metal (iron core) / source of EMF", marks: null, group: {"claimMax":2,"perOption":4,"options":["coil of wire","metal (iron core)","source of EMF"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-o", topicId: "physics-and-chemistry-6-16", conceptId: "2024-ol-q1-o",
+    section: "I", questionRef: "2024 OL Q1(o)",
+    questionText: "An inductive mat can be used to charge smartphones wirelessly. State one law of electromagnetic induction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "The size of the induced EMF is directly proportional to the rate of change of flux / direction of the induced current is always such as to oppose the change producing it", marks: 6, contextNote: "The scheme prices any one law \"[6]\", and also accepts the law as the formula shown below. [accept partial answer for 4]" },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q1-o-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q1-o-scheme.png",
+          "srcHash": "4bb819b80abf941557d48902d0763ef8",
+          "alt": "The marking scheme's formula: E equals minus d phi over d t.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-p", topicId: "physics-and-chemistry-6-14", conceptId: "2024-ol-q1-p",
+    section: "I", questionRef: "2024 OL Q1(p)",
+    questionText: "Copy the diagram in Figure 3 and sketch the magnetic field pattern produced by a straight current carrying conductor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "shape", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "direction indicated", marks: 2, contextNote: "[incorrect direction…( -1 )]; [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-q", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q1-q",
+    section: "I", questionRef: "2024 OL Q1(q)",
+    questionText: "Identify one method of detecting nuclear radiation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Geiger Muller tube / Solid State Detector / Ionisation Chamber / radon Detector / photographic film / electroscope / scintillations", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Geiger Muller tube","Solid State Detector","Ionisation Chamber","radon Detector","photographic film","electroscope","scintillations"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q1-r", topicId: "physics-and-chemistry-7-7", conceptId: "2024-ol-q1-r",
+    section: "I", questionRef: "2024 OL Q1(r)",
+    questionText: "Name two types of nuclear reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "fission / fusion", marks: null, group: {"claimMax":2,"perOption":4,"options":["fission","fusion"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-i", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-i",
+    section: "II", questionRef: "2024 OL Q10(i)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised.",
+    questionText: "Explain what is meant by a standardised solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(a solution with) a known concentration", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-ii",
+    section: "II", questionRef: "2024 OL Q10(ii)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask.",
+    questionText: "Describe the correct procedure for rinsing, filling and emptying a pipette.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "rinse with deionised or distilled water /rinse with sodium hydroxide or solution it will contain", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "fill ( until bottom of meniscus is on graduation mark)with a pipette filler", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "allow to drain under gravity /tip the pipette tip gently against wall of conical flask to dislodge any drop clinging to outside", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-iii",
+    section: "II", questionRef: "2024 OL Q10(iii)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask.",
+    questionText: "Explain why a conical flask is used when reacting the solutions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "to avoid splashing / easier to swirl (without spilling)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-iv",
+    section: "II", questionRef: "2024 OL Q10(iv)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl).",
+    questionText: "Name the piece of glassware in Figure 20.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "burette", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-ix", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-ix",
+    section: "II", questionRef: "2024 OL Q10(ix)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl). The titration was completed when 17.8 cm³ of 0.12 M hydrochloric acid reacted with 20.0 cm³ of the sodium hydroxide solution.",
+    questionText: "State two safety precautions taken when carrying out a titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 12, contextNote: "The scheme prints only \"two precautions\" for this part, priced \"[6 + 6]\". [accept partial answer for 4]", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-v", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-v",
+    section: "II", questionRef: "2024 OL Q10(v)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl).",
+    questionText: "State one precaution when preparing the piece of glassware for use in the titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Rinse with deionised water/ rinse with HCl / fill using a funnel/ fill part below the tap", marks: 6, contextNote: "The scheme ends this list \"etc\" and prints \"one precaution [6]\". [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-vi", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-vi",
+    section: "II", questionRef: "2024 OL Q10(vi)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl). The titration was completed when 17.8 cm³ of 0.12 M hydrochloric acid reacted with 20.0 cm³ of the sodium hydroxide solution.",
+    questionText: "What additional substance was needed to show the end point?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "indicator", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-vii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-vii",
+    section: "II", questionRef: "2024 OL Q10(vii)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl). The titration was completed when 17.8 cm³ of 0.12 M hydrochloric acid reacted with 20.0 cm³ of the sodium hydroxide solution.",
+    questionText: "Copy and complete the equation below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "NaCl", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q10-viii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q10-viii",
+    section: "II", questionRef: "2024 OL Q10(viii)",
+    stem: "A titration involves the accurate measurement of the volumes of two solutions. One of these solutions must be previously standardised. In preparation for a titration 20.0 cm³ of a solution of sodium hydroxide (NaOH) was accurately measured and transferred into a conical flask. Before the start of the titration the piece of glassware in Figure 20 was filled with 0.12 M hydrochloric acid (HCl). The titration was completed when 17.8 cm³ of 0.12 M hydrochloric acid reacted with 20.0 cm³ of the sodium hydroxide solution.",
+    questionText: "Calculate the concentration of the sodium hydroxide solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Moles HClin17.8cm³ of 0.12M HCl = (17.8x0.12 /1000) = 2.136 x10⁻³", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "Moles NaOH in 20 cm³ = 2.136 x10⁻³", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "Moles NH₄OH in 1L = 0.107", marks: 3, contextNote: "The scheme also accepts the titration formula, its values substituted and the answer, shown below, each line priced [3]." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q10-viii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q10-viii-scheme.png",
+          "srcHash": "7efd36ece210f730a542ebc85448558e",
+          "alt": "The marking scheme's first route: M1V1/n1 = M2V2/n2; 17.8 x 0.12 over 1 = 20 x M2 over 1; M2 = 0.107 moles per litre; each line [3].",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-a-i", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-a-i",
+    section: "II", questionRef: "2024 OL Q11(a)(i)",
+    stem: "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    questionText: "Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "carbon atoms are in (branched, straight or closed) chains / does not contain a benzene ring", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-a-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-a-ii",
+    section: "II", questionRef: "2024 OL Q11(a)(ii)",
+    stem: "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    questionText: "Sketch the structural formula of a molecule of butane.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Sketch the structural formula of a molecule of butane.", marks: 6, contextNote: "The scheme draws the structure, shown below, and prices it \"structural formula shown [6]\". [accept partial answer for 4]", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q11-a-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q11-a-ii-scheme.png",
+          "srcHash": "abcff46905dde5e9c90ae45424f87219",
+          "alt": "The marking scheme's two structures, either side of \"Or\": a straight chain of four carbon atoms with ten hydrogen atoms; and a chain of three carbon atoms with a CH3 group on the middle one.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-a-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-a-iii",
+    section: "II", questionRef: "2024 OL Q11(a)(iii)",
+    stem: "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    questionText: "State another use of butane gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(fuel for) cigarette lighters / (fuel for)heating / (a propellant in)aerosols, a refrigerant", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["(fuel for) cigarette lighters","(fuel for)heating","(a propellant in)aerosols, a refrigerant"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-a-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-a-iv",
+    section: "II", questionRef: "2024 OL Q11(a)(iv)",
+    stem: "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    questionText: "In organic chemistry, what is meant by a homologous series?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "compounds with the same functional group /( successive members) differ by CH₂", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-a-v", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-a-v",
+    section: "II", questionRef: "2024 OL Q11(a)(v)",
+    stem: "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    questionText: "State the chemical formula of a compound before butane in its homologous series.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C₃H₈", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-b-i", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-b-i",
+    section: "II", questionRef: "2024 OL Q11(b)(i)",
+    stem: "Figure 22 is the symbol used to represent a molecule of benzene.",
+    questionText: "Why are benzene and butane both classified as hydrocarbons?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "composed of hydrogen and carbon atoms (only)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-b-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q11-b-ii",
+    section: "II", questionRef: "2024 OL Q11(b)(ii)",
+    stem: "Figure 22 is the symbol used to represent a molecule of benzene.",
+    questionText: "State one difference between the structure of a molecule of butane and a molecule of benzene.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "aromatic ring structure (in benzene) /more C in benzene / more H in butane", marks: 6, contextNote: "The scheme prices any one \"[6]\". [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q11-c-i",
+    section: "II", questionRef: "2024 OL Q11(c)(i)",
+    stem: "A heat of reaction equation for butane is given as follows:",
+    questionText: "What is the significance of the value of the heat of reaction being a negative quantity?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(indicates) an exothermic reaction / heat is given out", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-c-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q11-c-ii",
+    section: "II", questionRef: "2024 OL Q11(c)(ii)",
+    stem: "A heat of reaction equation for butane is given as follows:",
+    questionText: "Calculate the heat of combustion of butane.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2880( kJ mol⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-c-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q11-c-iii",
+    section: "II", questionRef: "2024 OL Q11(c)(iii)",
+    stem: "A heat of reaction equation for butane is given as follows:",
+    questionText: "How many moles of butane would release 28 800 kJ of heat energy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "10 (moles)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q11-c-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q11-c-iv",
+    section: "II", questionRef: "2024 OL Q11(c)(iv)",
+    stem: "A heat of reaction equation for butane is given as follows:",
+    questionText: "State one condition that could lead to the formation of carbon monoxide (CO) in the above reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "low levels of oxygen / poor ventilation", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-i",
+    section: "II", questionRef: "2024 OL Q12(a)(i)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas.",
+    questionText: "Identify solid A used in stage I.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "sodium sulfite", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q12-a-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-i-paper.png",
+          "srcHash": "65bef82334ceafaa660218045564c944",
+          "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-ii",
+    section: "II", questionRef: "2024 OL Q12(a)(ii)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas.",
+    questionText: "Identify liquid B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "sulphuric acid", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-iii",
+    section: "II", questionRef: "2024 OL Q12(a)(iii)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas. In stage II, a concentrated form of liquid B is used in the separation of a pure sample of the gas.",
+    questionText: "Which product in the reaction is removed by liquid B in stage II?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q12-a-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-iii-paper.png",
+          "srcHash": "65bef82334ceafaa660218045564c944",
+          "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-iv",
+    section: "II", questionRef: "2024 OL Q12(a)(iv)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas. In stage II, a concentrated form of liquid B is used in the separation of a pure sample of the gas. In stage III, samples of the gas are collected.",
+    questionText: "What does this method of collection tell you about the density of SO₂ compared to the density of air?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "density greater than air", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-v", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-v",
+    section: "II", questionRef: "2024 OL Q12(a)(v)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas. In stage II, a concentrated form of liquid B is used in the separation of a pure sample of the gas. In stage III, samples of the gas are collected.",
+    questionText: "Describe a chemical test to verify that SO₂ is an acidic gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Describe a chemical test to verify that SO₂ is an acidic gas.", marks: 6, contextNote: "The scheme's answer, shown below, is priced \"[6]\". [accept partial answer for 4]", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q12-a-v-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-v-scheme.png",
+          "srcHash": "75da77fe3ef5d62cc15a2a28c177ce1f",
+          "alt": "The marking scheme's answer: (It turns moist) blue litmus paper red / (mix with water and add) universal indicator.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-a-vi", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-a-vi",
+    section: "II", questionRef: "2024 OL Q12(a)(vi)",
+    stem: "Figure 23 shows laboratory apparatus used in the preparation of sulphur dioxide (SO₂) gas. In stage I, a dilute form of liquid B is used in the preparation of the gas. In stage II, a concentrated form of liquid B is used in the separation of a pure sample of the gas. In stage III, samples of the gas are collected.",
+    questionText: "Why is this preparation carried out in a fume cupboard?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "( SO₂ is) toxic/harmful", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-i",
+    section: "II", questionRef: "2024 OL Q12(b)(i)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "What is meant by a mole of a substance?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "amount of a substance that contains 6× 10²³ atoms or molecules", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-ii",
+    section: "II", questionRef: "2024 OL Q12(b)(ii)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "Calculate the mass of one mole of Li₂O₂.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "46( g)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-iii-a", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-iii-a",
+    section: "II", questionRef: "2024 OL Q12(b)(iii)(a)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "When 552 g of Li₂O₂ are completely reacted with CO₂, calculate the number of moles of Li₂O₂ reacted,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "12 (moles)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-iii-b", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-iii-b",
+    section: "II", questionRef: "2024 OL Q12(b)(iii)(b)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "When 552 g of Li₂O₂ are completely reacted with CO₂, calculate the number of moles of CO₂ absorbed,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "12 (moles)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-iii-c", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-iii-c",
+    section: "II", questionRef: "2024 OL Q12(b)(iii)(c)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "When 552 g of Li₂O₂ are completely reacted with CO₂, calculate the volume of CO₂ absorbed at STP.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "268.8(L)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-b-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-b-iv",
+    section: "II", questionRef: "2024 OL Q12(b)(iv)",
+    stem: "Lithium peroxide (Li₂O₂) is a chemical which absorbs carbon dioxide (CO₂) from an enclosed environment according to the equation:",
+    questionText: "Suggest a reason why this type of reaction would be useful in crewed space missions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(It provides) oxygen (to breathe)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-c-i",
+    section: "II", questionRef: "2024 OL Q12(c)(i)",
+    stem: "Some elements react with hydrogen to form hydrides.",
+    questionText: "Copy and complete the following table showing the hydrides formed:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Copy and complete the following table showing the hydrides formed:", marks: 21, contextNote: "The scheme completes the table, shown below, and prices the six entries \"[6+6+3+2+2+2]\".", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q12-c-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-c-i-scheme.png",
+          "srcHash": "785c00802336f577bd22407f88c8fe43",
+          "alt": "The marking scheme's completed table: for nitrogen, chlorine and sulfur, the formulas NH3, HCl and H2S; the names ammonia, hydrogen chloride and hydrogen sulfide; the shapes pyramidal, linear and v-shaped.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-c-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-c-ii",
+    section: "II", questionRef: "2024 OL Q12(c)(ii)",
+    stem: "Some elements react with hydrogen to form hydrides.",
+    questionText: "Identify one of the hydrides as acidic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "hydrogen sulphide or hydrogen chloride", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q12-c-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q12-c-iii",
+    section: "II", questionRef: "2024 OL Q12(c)(iii)",
+    stem: "Some elements react with hydrogen to form hydrides.",
+    questionText: "Sketch the shape of a molecule of any of the hydrides to show the position of the atoms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "correct bonds", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "correct shape", marks: 2, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-a", topicId: "physics-and-chemistry-0-9", conceptId: "2024-ol-q2-a",
+    section: "I", questionRef: "2024 OL Q2(a)",
+    questionText: "(i) State the principle of conservation of energy.\n(iii) potential energy.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 18,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "energy cannot be created or destroyed but can be converted from one form to another", marks: null, contextNote: "The scheme prices these parts together with one cell, [9+6+3], and prints no mark beside each part or line: the card is scored on its total, 18." },
+    { id: "r2", kind: "point", verbatim: "force × distance /Fxs", marks: null },
+    { id: "r3", kind: "point", verbatim: "mass×acceleration due to gravity×height /mgh /energy stored (in an object due to its position", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-b-i", topicId: "physics-and-chemistry-0-4", conceptId: "2024-ol-q2-b-i",
+    section: "I", questionRef: "2024 OL Q2(b)(i)",
+    stem: "Ten‐pin bowling was a competitive event at the Special Olympics held in Berlin during June 2023. Figure 4 shows a bowling ball used in such events.",
+    questionText: "Calculate the weight of a bowling ball of mass 6.1 kg.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "weight = (6.1)(9.8) = 59.8 N", marks: 6, contextNote: "The scheme prices this line \"[4+2]\". [no unit or incorrect unit (-1)] [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-b-ii", topicId: "physics-and-chemistry-0-9", conceptId: "2024-ol-q2-b-ii",
+    section: "I", questionRef: "2024 OL Q2(b)(ii)",
+    stem: "Ten‐pin bowling was a competitive event at the Special Olympics held in Berlin during June 2023. Figure 4 shows a bowling ball used in such events.",
+    questionText: "What type of energy has the bowling ball gained when it is lifted from the ground to a height of 85 cm?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "potential energy", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-b-iii", topicId: "physics-and-chemistry-0-8", conceptId: "2024-ol-q2-b-iii",
+    section: "I", questionRef: "2024 OL Q2(b)(iii)",
+    stem: "Ten‐pin bowling was a competitive event at the Special Olympics held in Berlin during June 2023. Figure 4 shows a bowling ball used in such events.",
+    questionText: "Calculate the work done on the bowling ball when it has been lifted from the ground to a height of 85 cm.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "work done = (59.8)(9.8)(0.85) = 50.8 J", marks: 6, contextNote: "The scheme prices this line \"[4+2]\". [no unit or incorrect unit (-1)] [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-b-iv", topicId: "physics-and-chemistry-0-2", conceptId: "2024-ol-q2-b-iv",
+    section: "I", questionRef: "2024 OL Q2(b)(iv)",
+    stem: "Ten‐pin bowling was a competitive event at the Special Olympics held in Berlin during June 2023. Figure 4 shows a bowling ball used in such events.",
+    questionText: "Sketch a diagram showing the forces acting on the bowling ball when it is held at this height.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "arrow up", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "equal arrow down", marks: 2, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-b-v", topicId: "physics-and-chemistry-0-9", conceptId: "2024-ol-q2-b-v",
+    section: "I", questionRef: "2024 OL Q2(b)(v)",
+    stem: "Ten‐pin bowling was a competitive event at the Special Olympics held in Berlin during June 2023. Figure 4 shows a bowling ball used in such events.",
+    questionText: "State two factors which affect the kinetic energy of a moving bowling ball.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "mass / speed", marks: null, group: {"claimMax":2,"perOption":4,"options":["mass","speed"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-c-i", topicId: "physics-and-chemistry-0-4", conceptId: "2024-ol-q2-c-i",
+    section: "I", questionRef: "2024 OL Q2(c)(i)",
+    questionText: "Copy and complete the statement of Newton’s law of gravitation: “The force of attraction between two bodies is proportional to the............ of their masses and inversely proportional to the............ of the............ between them.”",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "product / square / distance", marks: null, group: {"claimMax":3,"perOption":6,"options":["product","square","distance"],"perOptionSteps":[6,2,1]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-c-ii", topicId: "physics-and-chemistry-0-4", conceptId: "2024-ol-q2-c-ii",
+    section: "I", questionRef: "2024 OL Q2(c)(ii)",
+    stem: "The acceleration due to gravity, g, on the surface of the moon is given by the equation:",
+    questionText: "What do the symbols G and M stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "G = gravitational constant", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "M = mass", marks: 2, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q2-c-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q2-c-ii-paper.png",
+          "srcHash": "ebe8ebbd8916c05ffd67fe82a948671d",
+          "alt": "The paper's equation: g equals G M over r squared.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q2-c-iii", topicId: "physics-and-chemistry-0-4", conceptId: "2024-ol-q2-c-iii",
+    section: "I", questionRef: "2024 OL Q2(c)(iii)",
+    stem: "The acceleration due to gravity, g, on the surface of the moon is given by the equation:",
+    questionText: "Compare the vertical motion due to gravity of a feather and a bowling ball when dropped from the same height above the surface of the moon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "both fall at the same rate", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q2-c-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q2-c-iii-paper.png",
+          "srcHash": "ebe8ebbd8916c05ffd67fe82a948671d",
+          "alt": "The paper's equation: g equals G M over r squared.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-a-i", topicId: "physics-and-chemistry-5-2", conceptId: "2024-ol-q3-a-i",
+    section: "I", questionRef: "2024 OL Q3(a)(i)",
+    stem: "Figure 5 shows a ray of light emerging from a block of glass.",
+    questionText: "Copy Figure 5 and label r, the angle of refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "identify angle of refraction", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-a-ii", topicId: "physics-and-chemistry-5-2", conceptId: "2024-ol-q3-a-ii",
+    section: "I", questionRef: "2024 OL Q3(a)(ii)",
+    stem: "Figure 5 shows a ray of light emerging from a block of glass.",
+    questionText: "State one of the laws of refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Incident (ray),refracted ( ray) and normal (ray) are all on the same plane / the sin of the angle of incidence is proportional to the sine of the angle of refraction /sin i∞ sin r", marks: 6, contextNote: "The scheme prices any one law \"[6]\". [reflection instead of refraction..(-1)] [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-a-iii", topicId: "physics-and-chemistry-5-2", conceptId: "2024-ol-q3-a-iii",
+    section: "I", questionRef: "2024 OL Q3(a)(iii)",
+    stem: "Figure 5 shows a ray of light emerging from a block of glass.",
+    questionText: "Describe how to show the path of a light ray through a glass block.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pins", marks: 4, route: "pins" },
+    { id: "r2", kind: "point", verbatim: "lined up", marks: 2, route: "pins" },
+    { id: "r3", kind: "point", verbatim: "ray box", marks: 4, route: "ray-box" },
+    { id: "r4", kind: "point", verbatim: "ray shone through block", marks: 2, contextNote: "[accept partial answer for 4]", route: "ray-box" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-a-iv", topicId: "physics-and-chemistry-5-2", conceptId: "2024-ol-q3-a-iv",
+    section: "I", questionRef: "2024 OL Q3(a)(iv)",
+    stem: "Figure 5 shows a ray of light emerging from a block of glass.",
+    questionText: "What would you use to measure the angle of refraction?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "protractor", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-b-i", topicId: "physics-and-chemistry-5-3", conceptId: "2024-ol-q3-b-i",
+    section: "I", questionRef: "2024 OL Q3(b)(i)",
+    stem: "Figure 6 shows the path of another light ray in the glass block.",
+    questionText: "What name is given to the angle labelled X in this case?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "critical angle", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q3-b-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q3-b-i-paper.png",
+          "srcHash": "77083b826cd957c02162c0142584a1e0",
+          "alt": "Figure 6: a semicircular glass block, flat side up, with a dashed normal at the centre of the flat face. A ray inside the glass meets the flat face at the centre and leaves along the face; the angle between the ray in the glass and the normal is marked X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-b-ii", topicId: "physics-and-chemistry-5-3", conceptId: "2024-ol-q3-b-ii",
+    section: "I", questionRef: "2024 OL Q3(b)(ii)",
+    stem: "Figure 6 shows the path of another light ray in the glass block.",
+    questionText: "State the value of the angle of refraction in Figure 6.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "90°", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-b-iii", topicId: "physics-and-chemistry-5-3", conceptId: "2024-ol-q3-b-iii",
+    section: "I", questionRef: "2024 OL Q3(b)(iii)",
+    stem: "Figure 6 shows the path of another light ray in the glass block.",
+    questionText: "Describe, with the aid of a diagram, the path of the light ray when angle X is increased.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "incident ray", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "reflected ray showing total internal reflection", marks: 3, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-c-i", topicId: "physics-and-chemistry-5-4", conceptId: "2024-ol-q3-c-i",
+    section: "I", questionRef: "2024 OL Q3(c)(i)",
+    stem: "Figure 7 shows parallel rays of light approaching a glass lens.",
+    questionText: "Copy and complete the diagram showing the path of the rays after they pass through the lens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "converging rays shown", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-c-ii", topicId: "physics-and-chemistry-5-4", conceptId: "2024-ol-q3-c-ii",
+    section: "I", questionRef: "2024 OL Q3(c)(ii)",
+    stem: "Figure 7 shows parallel rays of light approaching a glass lens.",
+    questionText: "State the name of this type of lens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "converging / convex", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-c-iii", topicId: "physics-and-chemistry-5-4", conceptId: "2024-ol-q3-c-iii",
+    section: "I", questionRef: "2024 OL Q3(c)(iii)",
+    stem: "Figure 7 shows parallel rays of light approaching a glass lens.",
+    questionText: "State two uses of lenses.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 9, contextNote: "The scheme prints only \"two uses\" for this part, priced \"[6+3]\". [accept partial answer for 4]", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q3-c-iv", topicId: "physics-and-chemistry-5-4", conceptId: "2024-ol-q3-c-iv",
+    section: "I", questionRef: "2024 OL Q3(c)(iv)",
+    stem: "Figure 7 shows parallel rays of light approaching a glass lens.",
+    questionText: "What is the name given to the type of image that can be formed on a screen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "real", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-a-i", topicId: "physics-and-chemistry-1-1", conceptId: "2024-ol-q4-a-i",
+    section: "I", questionRef: "2024 OL Q4(a)(i)",
+    stem: "Figure 8 shows a thermistor which uses the thermometric property of electrical resistance.",
+    questionText: "Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "a property of a material that changes measurably with temperature", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-a-ii", topicId: "physics-and-chemistry-1-1", conceptId: "2024-ol-q4-a-ii",
+    section: "I", questionRef: "2024 OL Q4(a)(ii)",
+    stem: "Figure 8 shows a thermistor which uses the thermometric property of electrical resistance.",
+    questionText: "State one other example of a thermometric property.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "The scheme prints only \"any other example of a thermometric property\" for this part, priced \"[4]\". [accept partial answer for 2]", unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-a-iii", topicId: "physics-and-chemistry-1-2", conceptId: "2024-ol-q4-a-iii",
+    section: "I", questionRef: "2024 OL Q4(a)(iii)",
+    stem: "Figure 8 shows a thermistor which uses the thermometric property of electrical resistance.",
+    questionText: "Identify the two fixed points used to establish the Celsius scale.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "0 (°C) / freezing point of water / 100(°C ) / boiling point of water", marks: null, group: {"claimMax":2,"perOption":6,"options":["0 (°C) / freezing point of water","100(°C ) / boiling point of water"],"perOptionSteps":[6,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-b-i", topicId: "physics-and-chemistry-6-11", conceptId: "2024-ol-q4-b-i",
+    section: "I", questionRef: "2024 OL Q4(b)(i)",
+    stem: "An experiment was carried out to investigate the effect of temperature on the resistance of a thermistor. The following data were recorded using a digital multimeter. Temperature (°C) 0 10 20 30 40 50 60 Resistance (kΩ) 100 60 37 24 15 10 7",
+    questionText: "Draw a graph on graph paper of resistance (y‐axis) against temperature (x‐axis).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "labelled axes", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "six points plotted", marks: 6 },
+    { id: "r3", kind: "criterion", verbatim: "smooth curve", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-b-ii", topicId: "physics-and-chemistry-6-11", conceptId: "2024-ol-q4-b-ii",
+    section: "I", questionRef: "2024 OL Q4(b)(ii)",
+    stem: "An experiment was carried out to investigate the effect of temperature on the resistance of a thermistor. The following data were recorded using a digital multimeter. Temperature (°C) 0 10 20 30 40 50 60 Resistance (kΩ) 100 60 37 24 15 10 7",
+    questionText: "Use your graph to estimate the temperature when the resistance is 50 kΩ.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "14( °C)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-c-i", topicId: "physics-and-chemistry-1-3", conceptId: "2024-ol-q4-c-i",
+    section: "I", questionRef: "2024 OL Q4(c)(i)",
+    stem: "The following terms are used in stating Boyle’s law of gases:",
+    questionText: "Copy and complete the following statement of Boyle’s law in your answerbook: “The............ of a fixed............ of gas is............ proportional to the............ at constant.............”",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "volume / mass / inversely / pressure", marks: null, group: {"claimMax":4,"perOption":6,"options":["volume","mass","inversely","pressure"],"perOptionSteps":[6,2,2,2]} },
+    { id: "r2", kind: "point", verbatim: "constant temperature", marks: 2, contextNote: "The scheme fills the five blanks and prices them \"[6+2+2+2+2]\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-ol-q4-c-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q4-c-i-paper.png",
+          "srcHash": "2d06acf669864281597b9f46fc2ed7f3",
+          "alt": "The paper's list of five terms: temperature, pressure, mass, volume, inversely.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-c-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2024-ol-q4-c-ii",
+    section: "I", questionRef: "2024 OL Q4(c)(ii)",
+    stem: "Figure 9 shows a sealed syringe containing 20 cm³ of gas.",
+    questionText: "Use Boyle’s law to predict the volume of the gas, when the pressure applied to the syringe is doubled, if it remains at room temperature.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "10( cm³)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q4-c-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2024-ol-q4-c-iii",
+    section: "I", questionRef: "2024 OL Q4(c)(iii)",
+    stem: "Figure 9 shows a sealed syringe containing 20 cm³ of gas.",
+    questionText: "What term is given to the gas which obeys the gas laws over all conditions?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ideal gas", marks: 7, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-a-i", topicId: "physics-and-chemistry-6-11", conceptId: "2024-ol-q5-a-i",
+    section: "I", questionRef: "2024 OL Q5(a)(i)",
+    questionText: "State Ohm’s law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "current is proportional to voltage / voltage = current × resistance", marks: 6, contextNote: "[constant temperature omitted ..(-1)]; [accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-a-ii", topicId: "physics-and-chemistry-6-6", conceptId: "2024-ol-q5-a-ii",
+    section: "I", questionRef: "2024 OL Q5(a)(ii)",
+    stem: "In a circuit, a voltage was applied across a resistor and the current through it was measured. The following data were collected: Voltage (V) 0 2.0 4.0 6.0 8.0 10.0 12.0 Current (A) 0 0.15 0.30 0.45 0.60 0.75 0.90",
+    questionText: "Draw a graph on graph paper of current (y‐axis) against voltage (x‐axis).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "labelled axes", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "axes Scaled correctly", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "Any six points plotted correctly", marks: 6, contextNote: "[each point plotted incorrectly ...(-1)]" },
+    { id: "r4", kind: "criterion", verbatim: "line of best fit through the origin", marks: 3, contextNote: "[allow 9 max if graph paper not used]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-a-iii", topicId: "physics-and-chemistry-6-11", conceptId: "2024-ol-q5-a-iii",
+    section: "I", questionRef: "2024 OL Q5(a)(iii)",
+    stem: "In a circuit, a voltage was applied across a resistor and the current through it was measured. The following data were collected: Voltage (V) 0 2.0 4.0 6.0 8.0 10.0 12.0 Current (A) 0 0.15 0.30 0.45 0.60 0.75 0.90",
+    questionText: "How does the graph show that the resistor verified Ohm’s law?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "straight line through origin", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-a-iv", topicId: "physics-and-chemistry-6-6", conceptId: "2024-ol-q5-a-iv",
+    section: "I", questionRef: "2024 OL Q5(a)(iv)",
+    stem: "In a circuit, a voltage was applied across a resistor and the current through it was measured. The following data were collected: Voltage (V) 0 2.0 4.0 6.0 8.0 10.0 12.0 Current (A) 0 0.15 0.30 0.45 0.60 0.75 0.90",
+    questionText: "Use your graph to estimate the voltage across the resistor when the current is 0.55 A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "7.33( V)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-i", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-i",
+    section: "I", questionRef: "2024 OL Q5(b)(i)",
+    questionText: "Define capacitance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ratio of charge to its voltage", marks: 6, contextNote: "The scheme also accepts the definition written as a fraction, shown below. [accept partial answer for 4]" },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-ol-q5-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q5-b-i-scheme.png",
+          "srcHash": "a9a5e07f3c6498fbffb7d7031a8d4484",
+          "alt": "The marking scheme's fractions: charge over voltage, or Q over V.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-ii", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-ii",
+    section: "I", questionRef: "2024 OL Q5(b)(ii)",
+    stem: "Figure 10 shows the electric field between the plates of a parallel‐plate capacitor when connected to a d.c. power supply unit (PSU).",
+    questionText: "A battery can be used in place of the PSU to give the same result. Explain why.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "it provides d.c.", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-iii", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-iii",
+    section: "I", questionRef: "2024 OL Q5(b)(iii)",
+    stem: "Figure 10 shows the electric field between the plates of a parallel‐plate capacitor when connected to a d.c. power supply unit (PSU).",
+    questionText: "Identify which plate is positively charged.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "plate A", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-iv", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-iv",
+    section: "I", questionRef: "2024 OL Q5(b)(iv)",
+    stem: "Figure 10 shows the electric field between the plates of a parallel‐plate capacitor when connected to a d.c. power supply unit (PSU).",
+    questionText: "Why is an a.c. power supply necessary to ensure that the lamp remains lit?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "capacitor allows alternating current to flow", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-v", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-v",
+    section: "I", questionRef: "2024 OL Q5(b)(v)",
+    stem: "Figure 10 shows the electric field between the plates of a parallel‐plate capacitor when connected to a d.c. power supply unit (PSU). Figure 11 shows two arrangements of capacitors.",
+    questionText: "Which arrangement shows the capacitors connected in series?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "arrangement B", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q5-b-vi", topicId: "physics-and-chemistry-6-7", conceptId: "2024-ol-q5-b-vi",
+    section: "I", questionRef: "2024 OL Q5(b)(vi)",
+    stem: "Figure 10 shows the electric field between the plates of a parallel‐plate capacitor when connected to a d.c. power supply unit (PSU). Figure 11 shows two arrangements of capacitors.",
+    questionText: "Which arrangement has an effective capacitance of 1 µF?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "arrangement A", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-i", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-i",
+    section: "I", questionRef: "2024 OL Q6(a)(i)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "State the principle of conservation of momentum.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(in a closed system ) momentum before equals momentum after / (in a closed system)", marks: 6, contextNote: "[accept partial answer for 4]", route: "words" },
+    { id: "r2", kind: "point", verbatim: "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 6, contextNote: "[accept partial answer for 4]", route: "equation" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-ii", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-ii",
+    section: "I", questionRef: "2024 OL Q6(a)(ii)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "State the SI unit of mass.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "kilogram / kg", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-iii-a", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-iii-a",
+    section: "I", questionRef: "2024 OL Q6(a)(iii)(a)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "Calculate the momentum of ball A before the collision,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.140 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-iii-b", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-iii-b",
+    section: "I", questionRef: "2024 OL Q6(a)(iii)(b)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "Calculate the momentum of ball B before the collision,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-iii-c", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-iii-c",
+    section: "I", questionRef: "2024 OL Q6(a)(iii)(c)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "Calculate the momentum of ball A after the collision,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.092( kg m s⁻¹)", marks: 3, contextNote: "[accept partial answer for 2]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-a-iii-d", topicId: "physics-and-chemistry-0-3", conceptId: "2024-ol-q6-a-iii-d",
+    section: "I", questionRef: "2024 OL Q6(a)(iii)(d)",
+    stem: "Figure 12 shows two balls each of mass 165 g used in a game of pool. During a game, ball A moving at a velocity of 0.85 m s⁻¹ moves toward ball B which is at rest. After the collision both balls move in the same direction with ball A now moving at 0.56 m s⁻¹.",
+    questionText: "Calculate the velocity of ball B after the collision.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.29( m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-b-i", topicId: "physics-and-chemistry-5-5", conceptId: "2024-ol-q6-b-i",
+    section: "I", questionRef: "2024 OL Q6(b)(i)",
+    stem: "Figure 13 shows a wavefront of monochromatic light approaching a single narrow slit.",
+    questionText: "What is meant by the underlined term?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "one wavelength / one colour", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-b-ii", topicId: "physics-and-chemistry-5-5", conceptId: "2024-ol-q6-b-ii",
+    section: "I", questionRef: "2024 OL Q6(b)(ii)",
+    stem: "Figure 13 shows a wavefront of monochromatic light approaching a single narrow slit.",
+    questionText: "Identify a source of monochromatic light.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "laser / sodium vapour lamp", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["laser","sodium vapour lamp"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-b-iii", topicId: "physics-and-chemistry-5-5", conceptId: "2024-ol-q6-b-iii",
+    section: "I", questionRef: "2024 OL Q6(b)(iii)",
+    stem: "Figure 13 shows a wavefront of monochromatic light approaching a single narrow slit.",
+    questionText: "Copy the diagram and show the path of the wavefront after it passes through the narrow slit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "waves spreading out", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-b-iv", topicId: "physics-and-chemistry-5-5", conceptId: "2024-ol-q6-b-iv",
+    section: "I", questionRef: "2024 OL Q6(b)(iv)",
+    stem: "Figure 13 shows a wavefront of monochromatic light approaching a single narrow slit. Figure 14 shows the pattern formed if the single slit is replaced by a pair of narrow slits.",
+    questionText: "Which two wave phenomena occur in the formation of this pattern?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "diffraction / interference", marks: null, group: {"claimMax":2,"perOption":6,"options":["diffraction","interference"],"perOptionSteps":[6,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-b-v", topicId: "physics-and-chemistry-5-5", conceptId: "2024-ol-q6-b-v",
+    section: "I", questionRef: "2024 OL Q6(b)(v)",
+    stem: "Figure 13 shows a wavefront of monochromatic light approaching a single narrow slit. Figure 14 shows the pattern formed if the single slit is replaced by a pair of narrow slits.",
+    questionText: "What is observed if white light passes through this pair of narrow slits?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "spectra / white at the centre", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-c-i", topicId: "physics-and-chemistry-7-2", conceptId: "2024-ol-q6-c-i",
+    section: "I", questionRef: "2024 OL Q6(c)(i)",
+    stem: "Figure 15 shows a set‐up to demonstrate the photoelectric effect.",
+    questionText: "Match the following terms with the appropriate labels in your answerbook.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "ultraviolet light Electromagnetic radiation with greater energy than visible light / electroscope A device used to detect the presence of electrical charge / gold A suitable metal used for the leaves / zinc A metal which requires preparation and then is placed on the cap / electron The sub-atomic particle emitted", marks: null, group: {"claimMax":5,"perOption":6,"options":["ultraviolet light Electromagnetic radiation with greater energy than visible light","electroscope A device used to detect the presence of electrical charge","gold A suitable metal used for the leaves","zinc A metal which requires preparation and then is placed on the cap","electron The sub-atomic particle emitted"],"perOptionSteps":[6,6,2,2,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-c-ii", topicId: "physics-and-chemistry-7-2", conceptId: "2024-ol-q6-c-ii",
+    section: "I", questionRef: "2024 OL Q6(c)(ii)",
+    stem: "Figure 15 shows a set‐up to demonstrate the photoelectric effect.",
+    questionText: "How should the metal be prepared before it is placed on the cap?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "cleaned", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-c-iii", topicId: "physics-and-chemistry-7-2", conceptId: "2024-ol-q6-c-iii",
+    section: "I", questionRef: "2024 OL Q6(c)(iii)",
+    stem: "Figure 15 shows a set‐up to demonstrate the photoelectric effect.",
+    questionText: "State the overall type of charge that should be present on the leaves before switching on the lamp.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "negative", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-c-iv", topicId: "physics-and-chemistry-7-2", conceptId: "2024-ol-q6-c-iv",
+    section: "I", questionRef: "2024 OL Q6(c)(iv)",
+    stem: "Figure 15 shows a set‐up to demonstrate the photoelectric effect.",
+    questionText: "What will be observed during a successful demonstration of the photoelectric effect?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "leaves collapse", marks: 3, contextNote: "[Leaves move .(-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-i", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-i",
+    section: "I", questionRef: "2024 OL Q6(d)(i)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen.",
+    questionText: "Which sub‐atomic particle can be added to an atom to form an isotope?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "neutron", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-ii", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-ii",
+    section: "I", questionRef: "2024 OL Q6(d)(ii)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen.",
+    questionText: "Which sub‐atomic particle is emitted in beta emission?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "electron", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-iii",
+    section: "I", questionRef: "2024 OL Q6(d)(iii)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen. Tritium has a half‐life of 12.3 years.",
+    questionText: "What is meant by the underlined term?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "time taken for half of the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-iv", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-iv",
+    section: "I", questionRef: "2024 OL Q6(d)(iv)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen. Tritium has a half‐life of 12.3 years.",
+    questionText: "How many half‐lives have passed after 24.6 years?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "two half-lives", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-v", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-v",
+    section: "I", questionRef: "2024 OL Q6(d)(v)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen. Tritium has a half‐life of 12.3 years.",
+    questionText: "What fraction of tritium remains in a given sample after 24.6 years?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "quarter", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q6-d-vi", topicId: "physics-and-chemistry-7-6", conceptId: "2024-ol-q6-d-vi",
+    section: "I", questionRef: "2024 OL Q6(d)(vi)",
+    stem: "Beta emission occurs during the radioactive decay of tritium. Tritium is a naturally occurring unstable isotope of hydrogen. Tritium has a half‐life of 12.3 years.",
+    questionText: "State one precaution taken when working with radioactive isotopes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints only \"one precaution\" for this part, priced \"[6]\". [accept partial answer for 4]", unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-a", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q7-a",
+    section: "II", questionRef: "2024 OL Q7(a)",
+    questionText: "Explain what is meant by the atomic number of an atom of an element.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "number of protons in the nucleus", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-b", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q7-b",
+    section: "II", questionRef: "2024 OL Q7(b)",
+    questionText: "What is the maximum number of electrons in a p‐orbital?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "two", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-c", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q7-c",
+    section: "II", questionRef: "2024 OL Q7(c)",
+    questionText: "Select two alkali metals from the following list: potassium magnesium nitrogen lithium argon",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "potassium / lithium", marks: null, group: {"claimMax":2,"perOption":4,"options":["potassium","lithium"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-d", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q7-d",
+    section: "II", questionRef: "2024 OL Q7(d)",
+    questionText: "What is the difference between an atom and an ion?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "atom is neutral / ion has a charge", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-e", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q7-e",
+    section: "II", questionRef: "2024 OL Q7(e)",
+    questionText: "State one characteristic of metallic bonding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "delocalized electrons / malleability / ductility / lustre / high thermal conductivity", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["delocalized electrons","malleability","ductility","lustre","high thermal conductivity"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-f", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q7-f",
+    section: "II", questionRef: "2024 OL Q7(f)",
+    questionText: "Define the electronegativity of an atom of an element.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "measure of attraction for shared pair of) electrons in a covalent bond", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-g", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q7-g",
+    section: "II", questionRef: "2024 OL Q7(g)",
+    questionText: "Name a substance containing hydrogen bonding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Water / Ammonia / Hydrogen Fluoride", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Water","Ammonia","Hydrogen Fluoride"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-h", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q7-h",
+    section: "II", questionRef: "2024 OL Q7(h)",
+    questionText: "Calculate the percentage by mass of oxygen in beryllium oxide (BeO). [Be = 9, O = 16]",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "64%", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q7-i",
+    section: "II", questionRef: "2024 OL Q7(i)",
+    questionText: "The modelling balloon shown in Figure 17 was inflated with 0.033 mol of nitrogen gas. How many molecules of nitrogen does it contain?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1.98×10²² molecules", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-j", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q7-j",
+    section: "II", questionRef: "2024 OL Q7(j)",
+    questionText: "What is the purpose of a catalyst in the decomposition of hydrogen peroxide?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "increases the rate of reaction", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-k", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q7-k",
+    section: "II", questionRef: "2024 OL Q7(k)",
+    questionText: "State Hess’s law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heat change for a reaction independent of path followed / depends only on initial and final states", marks: 6, contextNote: "[evolved instead of change ...(-1)]; [accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-l", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q7-l",
+    section: "II", questionRef: "2024 OL Q7(l)",
+    questionText: "Copy and complete the following reaction between a metal and an acid:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ZnSO₄ ,H₂", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-m", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q7-m",
+    section: "II", questionRef: "2024 OL Q7(m)",
+    questionText: "Calculate the pH of 0.045 M solution of nitric acid (HNO₃).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1.3", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-n", topicId: "physics-and-chemistry-8-3", conceptId: "2024-ol-q7-n",
+    section: "II", questionRef: "2024 OL Q7(n)",
+    questionText: "Name two gases formed during the electrolysis of water.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "hydrogen / oxygen", marks: null, group: {"claimMax":2,"perOption":4,"options":["hydrogen","oxygen"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-o", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q7-o",
+    section: "II", questionRef: "2024 OL Q7(o)",
+    questionText: "Name a chemical used to test for unsaturation of a hydrocarbon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "bromine test / acidified potassium permanganate", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["bromine test","acidified potassium permanganate"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-p", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q7-p",
+    section: "II", questionRef: "2024 OL Q7(p)",
+    questionText: "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "six", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-q", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q7-q",
+    section: "II", questionRef: "2024 OL Q7(q)",
+    questionText: "State the name of the molecule represented by the structural formula in Figure 18.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethanol", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q7-r", topicId: "physics-and-chemistry-8-4", conceptId: "2024-ol-q7-r",
+    section: "II", questionRef: "2024 OL Q7(r)",
+    questionText: "State a property of an ester.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Polar / soluble in water / flammable", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Polar","soluble in water","flammable"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-a-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q8-a-i",
+    section: "II", questionRef: "2024 OL Q8(a)(i)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Hydrogen and helium have the same period number, but different group numbers on the periodic table of the elements. At room temperature, hydrogen gas exists as molecules and helium gas exists as atoms.",
+    questionText: "Define the underlined terms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "element: composed of only one type of atom", marks: 9 },
+    { id: "r2", kind: "point", verbatim: "molecule: smallest part of a compound / group of two or more atoms bonded together", marks: 6 },
+    { id: "r3", kind: "point", verbatim: "atom: smallest part of an element", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-a-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q8-a-ii",
+    section: "II", questionRef: "2024 OL Q8(a)(ii)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Hydrogen and helium have the same period number, but different group numbers on the periodic table of the elements. At room temperature, hydrogen gas exists as molecules and helium gas exists as atoms.",
+    questionText: "What are the group numbers of hydrogen and helium?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "18/8/0", marks: 2, contextNote: "The scheme prints \"1 and 18/8/0\" and prices it \"[4+2]\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-a-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q8-a-iii",
+    section: "II", questionRef: "2024 OL Q8(a)(iii)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Hydrogen and helium have the same period number, but different group numbers on the periodic table of the elements. At room temperature, hydrogen gas exists as molecules and helium gas exists as atoms. Electrons in the lowest energy state of hydrogen and helium occupy the 1s orbital.",
+    questionText: "Sketch an s‐orbital.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "orbital shape", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-a-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2024-ol-q8-a-iv",
+    section: "II", questionRef: "2024 OL Q8(a)(iv)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Hydrogen and helium have the same period number, but different group numbers on the periodic table of the elements. At room temperature, hydrogen gas exists as molecules and helium gas exists as atoms. Electrons in the lowest energy state of hydrogen and helium occupy the 1s orbital.",
+    questionText: "State the electron configuration of helium.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1s²", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-b-i", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q8-b-i",
+    section: "II", questionRef: "2024 OL Q8(b)(i)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Figure 19 represents the type of bonding present in a molecule of hydrogen.",
+    questionText: "What type of bonding is shown in Figure 19?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(pure) covalent bonding", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-b-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q8-b-ii",
+    section: "II", questionRef: "2024 OL Q8(b)(ii)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Figure 19 represents the type of bonding present in a molecule of hydrogen.",
+    questionText: "State two properties of this type of bonding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "low melting point / low boiling point / low solubility (in water)", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":2,"perOption":4,"options":["low melting point","low boiling point","low solubility (in water)"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-b-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-ol-q8-b-iii",
+    section: "II", questionRef: "2024 OL Q8(b)(iii)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Figure 19 represents the type of bonding present in a molecule of hydrogen.",
+    questionText: "State one use for hydrogen gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "fuel / production of ammonia", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["fuel","production of ammonia"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-b-iv", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q8-b-iv",
+    section: "II", questionRef: "2024 OL Q8(b)(iv)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Figure 19 represents the type of bonding present in a molecule of hydrogen.",
+    questionText: "Explain why helium does not combine with other atoms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "outermost shell is full / Helium is stable", marks: 6, contextNote: "[allow full energy level ...(6)]; [accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q8-b-v", topicId: "physics-and-chemistry-8-1", conceptId: "2024-ol-q8-b-v",
+    section: "II", questionRef: "2024 OL Q8(b)(v)",
+    stem: "Refer to page 79 of the Formulae and Tables booklet when answering this question. Figure 19 represents the type of bonding present in a molecule of hydrogen.",
+    questionText: "State one use for helium gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "balloons / air bags / production of semi conductor chips", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["balloons","air bags","production of semi conductor chips"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-a-i", topicId: "physics-and-chemistry-8-3", conceptId: "2024-ol-q9-a-i",
+    section: "II", questionRef: "2024 OL Q9(a)(i)",
+    stem: "Both reduction and oxidation occur during a redox reaction.",
+    questionText: "Explain the underlined word in terms of the movement of electrons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "loss of electrons", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-a-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-ol-q9-a-ii",
+    section: "II", questionRef: "2024 OL Q9(a)(ii)",
+    stem: "Both reduction and oxidation occur during a redox reaction.",
+    questionText: "Which substance is oxidised in the following reaction?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Mg", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-a-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-ol-q9-a-iii",
+    section: "II", questionRef: "2024 OL Q9(a)(iii)",
+    stem: "Both reduction and oxidation occur during a redox reaction.",
+    questionText: "Copy and complete the equation for the following redox reaction:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Cu", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-a-iv", topicId: "physics-and-chemistry-8-3", conceptId: "2024-ol-q9-a-iv",
+    section: "II", questionRef: "2024 OL Q9(a)(iv)",
+    stem: "Both reduction and oxidation occur during a redox reaction.",
+    questionText: "Identify the oxidising agent in the redox reaction from part (iii).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Cu / CuO", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-b-i", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q9-b-i",
+    section: "II", questionRef: "2024 OL Q9(b)(i)",
+    questionText: "What is a base according to the Brønsted‐Lowry theory?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "proton acceptor", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-b-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q9-b-ii",
+    section: "II", questionRef: "2024 OL Q9(b)(ii)",
+    questionText: "Identify the two bases in the following reaction: NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "OH⁻ / NH₃", marks: null, group: {"claimMax":2,"perOption":6,"options":["OH⁻","NH₃"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-b-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q9-b-iii",
+    section: "II", questionRef: "2024 OL Q9(b)(iii)",
+    questionText: "State one example of an acid‐base conjugate pair in this reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "NH₃&NH₄⁺ or OH⁻&H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-b-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q9-b-iv",
+    section: "II", questionRef: "2024 OL Q9(b)(iv)",
+    questionText: "What term is used to describe bases which do not fully dissociate?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "weak", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2024-ol-q9-b-v", topicId: "physics-and-chemistry-8-2", conceptId: "2024-ol-q9-b-v",
+    section: "II", questionRef: "2024 OL Q9(b)(v)",
+    questionText: "A base which dissolves in water will form an alkaline solution. State a typical pH value for such a solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "between 7 and 14", marks: 6, contextNote: "[accept partial answer for 4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-a", topicId: "physics-and-chemistry-0-0", conceptId: "2023-ol-q1-a",
+    section: "I", questionRef: "2023 OL Q1(a)",
+    questionText: "Figure 1 shows a tennis ball. During a game a tennis ball was served by a player at 140 km per hour. What was the speed of the ball in m s⁻¹?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "140,000 (m per hour) / 2.333 (km per minute) / 0.0388 (km per second)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "38.8 or 38.9 (m per second)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-b", topicId: "physics-and-chemistry-0-8", conceptId: "2023-ol-q1-b",
+    section: "I", questionRef: "2023 OL Q1(b)",
+    questionText: "A table is pushed 2.5 m along a floor by a force of 20 newtons. Calculate the work done.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(W =) F × s / (W =) 20 × 2.5 / = 50 (J)", marks: null, group: {"claimMax":2,"perOption":4,"options":["(W =) F × s / (W =) 20 × 2.5","= 50 (J)"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-c", topicId: "physics-and-chemistry-0-0", conceptId: "2023-ol-q1-c",
+    section: "I", questionRef: "2023 OL Q1(c)",
+    questionText: "In Figure 2, what is the displacement of point A from point B?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "5 m / north / above / up", marks: null, group: {"claimMax":2,"perOption":4,"options":["5 m","north / above / up"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-ol-q1-c-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q1-c-paper.png",
+          "srcHash": "3f242a01b5a26fe8c3a6766e1ba38ec3",
+          "alt": "Figure 2: a vertical line marked 5 m with point A at its top end and point B at its bottom end, beside a compass showing N up, S down, W to the left and E to the right.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-d", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q1-d",
+    section: "I", questionRef: "2023 OL Q1(d)",
+    questionText: "State Newton’s third law of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "for every action or force", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "there is an equal and opposite reaction or force / there is an equal reaction or force in opposite direction", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-e", topicId: "physics-and-chemistry-1-1", conceptId: "2023-ol-q1-e",
+    section: "I", questionRef: "2023 OL Q1(e)",
+    questionText: "What is the thermometric property associated with a liquid-in-glass thermometer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "volume (allow ‘amount’) or height or length or expansion (of liquid)", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-f", topicId: "physics-and-chemistry-1-2", conceptId: "2023-ol-q1-f",
+    section: "I", questionRef: "2023 OL Q1(f)",
+    questionText: "A room thermostat is set at 19 °C. What is this temperature on the Kelvin scale?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "19 + 273(.15) = 292(.15) (K)", marks: 6, contextNote: "[reference to 273(.15) without further work …4]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-g", topicId: "physics-and-chemistry-5-7", conceptId: "2023-ol-q1-g",
+    section: "I", questionRef: "2023 OL Q1(g)",
+    questionText: "How could you demonstrate dispersion of white light?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "prism / diffraction grating / rainbow / oil on water / spectrum, etc.", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-h", topicId: "physics-and-chemistry-3-1", conceptId: "2023-ol-q1-h",
+    section: "I", questionRef: "2023 OL Q1(h)",
+    questionText: "What term describes what happens when two waves with the same wavelength meet?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(constructive or destructive) interference / they add / they cancel", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-i", topicId: "physics-and-chemistry-5-4", conceptId: "2023-ol-q1-i",
+    section: "I", questionRef: "2023 OL Q1(i)",
+    questionText: "Figure 3 shows light passing through a glass lens. What type of lens is shown?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(bi)concave or diverging", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-j", topicId: "physics-and-chemistry-3-0", conceptId: "2023-ol-q1-j",
+    section: "I", questionRef: "2023 OL Q1(j)",
+    questionText: "Light from a laser is described as monochromatic. Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "one wavelength or one colour or one frequency", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-k", topicId: "physics-and-chemistry-3-0", conceptId: "2023-ol-q1-k",
+    section: "I", questionRef: "2023 OL Q1(k)",
+    questionText: "Give an example of a longitudinal wave.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "sound / ultrasound / ‘Slinky’ / spring / pressure / seismic (waves) or P-waves / explosions, etc.", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-l", topicId: "physics-and-chemistry-6-7", conceptId: "2023-ol-q1-l",
+    section: "I", questionRef: "2023 OL Q1(l)",
+    questionText: "Define capacitance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ratio of charge or Q", marks: 4, route: "A" },
+    { id: "r2", kind: "point", verbatim: "to potential difference or voltage or V", marks: 2, route: "A" },
+    { id: "r3", kind: "point", verbatim: "amount of charge that can be stored", marks: 4, route: "B" },
+    { id: "r4", kind: "point", verbatim: "at a given voltage (by a capacitor)", marks: 2, route: "B" },
+    { id: "r5", kind: "point", verbatim: "Q ÷", marks: 4, route: "C" },
+    { id: "r6", kind: "point", verbatim: "V", marks: 2, route: "C" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-m", topicId: "physics-and-chemistry-6-7", conceptId: "2023-ol-q1-m",
+    section: "I", questionRef: "2023 OL Q1(m)",
+    questionText: "Sketch a diagram to show two capacitors connected in parallel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "correct circuit symbol used for capacitor", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "parallel connection of two capacitors", marks: 2 },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q1-m-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q1-m-scheme.png",
+          "srcHash": "2650a13cce4bf90dc6ba2bf2d2c5eee9",
+          "alt": "The marking scheme's diagram: two capacitors, each drawn as a pair of short parallel lines, one in the top wire and one in the bottom wire of a rectangle, the two wires joined at a dot on each side with a lead going out from each dot.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-n", topicId: "physics-and-chemistry-0-10", conceptId: "2023-ol-q1-n",
+    section: "I", questionRef: "2023 OL Q1(n)",
+    questionText: "Figure 4 shows a 150 kW electric vehicle high power charge point. How long will it take this charger to deliver 75 kilowatt hours of energy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "P = E/t / 150 = 75/t / t = 75 ÷ 150 / (t =) 0.5 (hours) or 30 (minutes)", marks: null, group: {"claimMax":2,"perOption":4,"options":["P = E/t / 150 = 75/t / t = 75 ÷ 150","(t =) 0.5 (hours) or 30 (minutes)"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-o", topicId: "physics-and-chemistry-6-13", conceptId: "2023-ol-q1-o",
+    section: "I", questionRef: "2023 OL Q1(o)",
+    questionText: "What is the purpose of a fuse in a three-pin plug?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "safety / to melt or blow (if certain current is exceeded) / to protect (the circuit) / to prevent (electrical) overload", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-p", topicId: "physics-and-chemistry-6-15", conceptId: "2023-ol-q1-p",
+    section: "I", questionRef: "2023 OL Q1(p)",
+    questionText: "Copy and complete the following statement: “A wire carrying a.......... in a magnetic field experiences a..........”",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "current or charge / force / push / pull / movement", marks: null, group: {"claimMax":2,"perOption":4,"options":["current or charge","force / push / pull / movement"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-q", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q1-q",
+    section: "I", questionRef: "2023 OL Q1(q)",
+    questionText: "Taking the charge of an electron as –1, what is the charge of an alpha particle?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "+2", marks: 6, contextNote: "[allow ‘+’ for …3] [allow ‘–2’ for …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q1-r", topicId: "physics-and-chemistry-7-7", conceptId: "2023-ol-q1-r",
+    section: "I", questionRef: "2023 OL Q1(r)",
+    questionText: "What type of nuclear reaction produces heat energy in the core of the sun?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "fusion", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-a-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-a-i",
+    section: "II", questionRef: "2023 OL Q10(a)(i)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B.",
+    questionText: "Define the underlined term above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(solution of) known concentration", marks: 3, contextNote: "The paper prints (36) for Question 10(a); the marking scheme's marks for (i) to (iv) add up to 30 (3, 3×3, 6 + 3, 6 + 3)." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-a-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-a-ii",
+    section: "II", questionRef: "2023 OL Q10(a)(ii)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B.",
+    questionText: "Identify pieces of apparatus A, B and C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "A: burette", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "B: pipette", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "C: wash-bottle", marks: 3, contextNote: "[take order of question unless answers clearly labelled]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-ol-q10-a-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q10-a-ii-paper.png",
+          "srcHash": "25af268459ffa60d3188c2629a1de9eb",
+          "alt": "Figure 18: three pieces of apparatus side by side: A, a long upright graduated glass tube with a tap near its narrow lower end; B, a long thin glass tube with a bulb part-way down; C, a plastic bottle with a screw cap and a bent spout.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-a-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-a-iii",
+    section: "II", questionRef: "2023 OL Q10(a)(iii)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B.",
+    questionText: "Give two uses of C during the experiment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "rinse pipette / rinse burette / rinse conical flask / wash down sides of conical flask (during titration)", marks: null, group: {"claimMax":2,"perOption":6,"options":["rinse pipette","rinse burette","rinse conical flask","wash down sides of conical flask (during titration)"],"perOptionSteps":[6,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-a-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-a-iv",
+    section: "II", questionRef: "2023 OL Q10(a)(iv)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B.",
+    questionText: "How was A rinsed before filling it with the HCl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "with (deionised or distilled) water", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "then with HCl or hydrochloric acid (solution) or solution it will contain", marks: 3, contextNote: "[reversed …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-b-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-b-i",
+    section: "II", questionRef: "2023 OL Q10(b)(i)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B.",
+    questionText: "Why was an indicator added to the KOH solution in the conical flask before adding the HCl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "to identify the end point or neutralisation point / to identify when sufficient acid added to neutralise or react with (all) the KOH or base / colour change", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-b-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-b-ii",
+    section: "II", questionRef: "2023 OL Q10(b)(ii)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B. It was found that 13.4 cm³ of a 0.12 M solution of HCl neutralised 25.0 cm³ of the KOH solution. The balanced equation for the titration reaction is: HCl + KOH → KCl + H₂O",
+    questionText: "Calculate the concentration of the KOH solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(13.4 × 0.12)/1 ⁼ (25.0 × M₂)/1", marks: 6, contextNote: "The scheme also accepts the formula written in symbols; its working is shown below.", route: "A" },
+    { id: "r2", kind: "point", verbatim: "(M₂ =) 0.06432 or 0.06 (mole/l KOH)", marks: 3, contextNote: "[correct formula, incorrect substitution …6 max]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "moles of HCl used = (13.4 × 0.12)/1000 / (moles HCl used) = 0.001608", marks: 6, route: "B" },
+    { id: "r4", kind: "point", verbatim: "(0.001608 moles of KOH in 25.0 cm³ ⇒ (0.001608 × 1000)/25.0 =) 0.06432 or 0.06 (mole/l KOH)", marks: 3, contextNote: "[correct formula, incorrect substitution …6 max]", route: "B" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q10-b-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q10-b-ii-scheme.png",
+          "srcHash": "3ed5ef86fc7c8c54723b93b7734e0262",
+          "alt": "The marking scheme's two methods. First: V1M1/n1 = V2M2/n2, (13.4 × 0.12)/1 = (25.0 × M2)/1, …6; (M2 =) 0.06432 or 0.06 (mole/l KOH), …3; [correct formula, incorrect substitution …6 max]. Or: moles of HCl used = (13.4 × 0.12)/1000, (moles HCl used) = 0.001608, …6; (0.001608 moles of KOH in 25.0 cm3, (0.001608 × 1000)/25.0 =) 0.06432 or 0.06 (mole/l KOH), …3; [correct formula, incorrect substitution …6 max].",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-b-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-b-iii",
+    section: "II", questionRef: "2023 OL Q10(b)(iii)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B. It was found that 13.4 cm³ of a 0.12 M solution of HCl neutralised 25.0 cm³ of the KOH solution. The balanced equation for the titration reaction is: HCl + KOH → KCl + H₂O",
+    questionText: "How could the accuracy of this titration experiment be improved?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "white tile under conical flask / repeat (procedure) / until titrations agree (to within 0.1 cm³) / average the results", marks: null, group: {"claimMax":1,"perOption":9,"options":["white tile under conical flask","repeat (procedure)","until titrations agree (to within 0.1 cm³)","average the results"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q10-b-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q10-b-iv",
+    section: "II", questionRef: "2023 OL Q10(b)(iv)",
+    stem: "A titration was carried out to find the concentration of a solution of potassium hydroxide (KOH). Some pieces of apparatus required to carry out the titration are shown in Figure 18. A was filled with a standard solution of hydrochloric acid (HCl). The HCl was added to 25.0 cm³ portions of the KOH in a conical flask. The KOH was measured out using B. It was found that 13.4 cm³ of a 0.12 M solution of HCl neutralised 25.0 cm³ of the KOH solution. The balanced equation for the titration reaction is: HCl + KOH → KCl + H₂O",
+    questionText: "Why should eye protection be worn throughout this experiment?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "acids and bases (and indicator) are corrosive or are harmful (to eyes)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-i", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-i",
+    section: "II", questionRef: "2023 OL Q11(a)(i)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "State one use for methane.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "fuel / for cooking or heating or transport / generating electricity / air conditioning, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-ii",
+    section: "II", questionRef: "2023 OL Q11(a)(ii)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "Suggest an advantage of transporting or storing natural gas in its liquid state.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "takes up less space / pipeline not needed / easier to transport, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-iii",
+    section: "II", questionRef: "2023 OL Q11(a)(iii)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "What are hydrocarbons?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(compounds of) carbon or C and hydrogen or H (only)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-iv",
+    section: "II", questionRef: "2023 OL Q11(a)(iv)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "Name the homologous series which includes methane, ethane, propane and butane.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "alkanes", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-v", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-v",
+    section: "II", questionRef: "2023 OL Q11(a)(v)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "Draw the structure of an ethane molecule showing all of its atoms and all of its bonds.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "all atoms", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "all bonds", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q11-a-v-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q11-a-v-scheme.png",
+          "srcHash": "ee3ffba259acfbf94523d05b0e4f9961",
+          "alt": "The marking scheme draws the structural formula of ethane: two carbon atoms bonded to each other, each also bonded to three hydrogen atoms.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-vi", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-vi",
+    section: "II", questionRef: "2023 OL Q11(a)(vi)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "Explain why ethane is described as a saturated hydrocarbon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "contains no double (or triple) bond or contains no multiple (carbon-carbon) bond / cannot add hydrogen / has only single (carbon-carbon) bonds", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-a-vii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q11-a-vii",
+    section: "II", questionRef: "2023 OL Q11(a)(vii)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons.",
+    questionText: "Name an unsaturated hydrocarbon with two carbon atoms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethene or ethyne", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-b-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q11-b-i",
+    section: "II", questionRef: "2023 OL Q11(b)(i)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons. Methane gas can be converted to hydrogen according to the following balanced equation: CH₄ + H₂O ⇌ 3H₂ + CO ΔH = +206 kJ mol⁻¹",
+    questionText: "Is this an exothermic or an endothermic reaction? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "endothermic", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "ΔH positive / takes in heat", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-b-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q11-b-ii",
+    section: "II", questionRef: "2023 OL Q11(b)(ii)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons. Methane gas can be converted to hydrogen according to the following balanced equation: CH₄ + H₂O ⇌ 3H₂ + CO ΔH = +206 kJ mol⁻¹",
+    questionText: "When 15 moles of methane react completely according to the equation above, calculate the heat change involved",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "206 × 15", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "= 3090 (kJ)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-b-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q11-b-iii",
+    section: "II", questionRef: "2023 OL Q11(b)(iii)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons. Methane gas can be converted to hydrogen according to the following balanced equation: CH₄ + H₂O ⇌ 3H₂ + CO ΔH = +206 kJ mol⁻¹",
+    questionText: "When 15 moles of methane react completely according to the equation above, calculate the number of moles of hydrogen gas produced.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3 × 15", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "= 45 (moles H₂)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q11-b-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q11-b-iv",
+    section: "II", questionRef: "2023 OL Q11(b)(iv)",
+    stem: "Figure 19 shows a tanker used to transport liquefied natural gas (LNG). Natural gas is mostly methane along with small quantities of ethane, propane and butane. These substances are all hydrocarbons. Methane gas can be converted to hydrogen according to the following balanced equation: CH₄ + H₂O ⇌ 3H₂ + CO ΔH = +206 kJ mol⁻¹",
+    questionText: "How many moles of methane react when the heat change is 4,120 kJ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "4120 ÷ 206", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "= 20 (moles methane)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-i",
+    section: "II", questionRef: "2023 OL Q12(a)(i)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes.",
+    questionText: "The MnO₂ catalyst is a black solid. Describe the appearance of hydrogen peroxide (H₂O₂) solutions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "colourless", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-ii",
+    section: "II", questionRef: "2023 OL Q12(a)(ii)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes.",
+    questionText: "Write a balanced equation for the decomposition of H₂O₂ as described above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "H₂O₂ → H₂O + ½O₂ or 2H₂O₂ → 2H₂O + O₂", marks: 3, contextNote: "The scheme gives these marks for \"formulae correct\"." },
+    { id: "r2", kind: "criterion", verbatim: "balanced", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-iii",
+    section: "II", questionRef: "2023 OL Q12(a)(iii)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes.",
+    questionText: "What is the purpose of a catalyst in a chemical reaction?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "to change the rate of reaction or to speed up reaction or to slow down reaction", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "without taking part in or getting used up in the reaction", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-iv",
+    section: "II", questionRef: "2023 OL Q12(a)(iv)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes. Oxygen is a colourless, odourless gas.",
+    questionText: "Describe a test to confirm that the gas produced is oxygen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "relights a glowing splint", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-v", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-v",
+    section: "II", questionRef: "2023 OL Q12(a)(v)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes. Oxygen is a colourless, odourless gas.",
+    questionText: "When collecting the oxygen, how could you tell when a test-tube was full of gas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "all water pushed out", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-a-vi", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-a-vi",
+    section: "II", questionRef: "2023 OL Q12(a)(vi)",
+    stem: "Hydrogen peroxide (H₂O₂) solutions decompose in the presence of an MnO₂ catalyst into water and oxygen gas. Figure 20 shows a set up to prepare oxygen gas using this reaction and to collect samples of the gas formed in test-tubes. Oxygen is a colourless, odourless gas.",
+    questionText: "Give one commercial use of O₂ gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "steel-making / rocket fuel oxidant / oxyacetylene flame / welding or cutting metals / supports fuel combustion / combats pollution in water / beauty (skin) treatment / use in bomb calorimeter (measuring heats of combustion) / respiration or breathing by divers, pilots, sick people, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-b", topicId: "physics-and-chemistry-8-3", conceptId: "2023-ol-q12-b",
+    section: "II", questionRef: "2023 OL Q12(b)",
+    questionText: "Consider the descriptions in the table relating to the electrolysis of molten sodium chloride (NaCl) using inert electrodes. A Loss of electrons during a reaction B Negative electrode C Electrode where oxidation occurs D Species oxidised during the electrolysis E Particles that conduct electricity through the molten electrolyte F Gain of electrons during a reaction G Species reduced during the electrolysis In your answerbook match each term below with its description (A, B, C, D, E, F or G) in the table. cathode anode Na⁺ ions oxidation reduction Cl⁻ What are the two products of the electrolysis of molten sodium chloride? Suggest a suitable material for use as the inert electrodes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 33,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "cathode / anode / Na⁺ / ions / oxidation / reduction / Cl⁻", marks: null, group: {"claimMax":6,"perOption":9,"options":["cathode","anode","Na⁺","ions","oxidation","reduction","Cl⁻"],"perOptionSteps":[9,6,3,2,2,2]} },
+    { id: "r2", kind: "point", verbatim: "sodium (metal) or Na", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "chlorine (gas) or Cl₂", marks: 3 },
+    { id: "r4", kind: "point", verbatim: "carbon or graphite or C or platinum or Pt", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-ol-q12-b-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q12-b-paper.png",
+          "srcHash": "6db8dfc973876127d5241bf86b05ec44",
+          "alt": "The paper's table for Q12(b): seven descriptions lettered A to G. A, loss of electrons during a reaction; B, negative electrode; C, electrode where oxidation occurs; D, species oxidised during the electrolysis; E, particles that conduct electricity through the molten electrolyte; F, gain of electrons during a reaction; G, species reduced during the electrolysis.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q12-b-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q12-b-scheme.png",
+          "srcHash": "c59a7669160c98386b449660fb5a0b60",
+          "alt": "The marking scheme's completed table: the seven descriptions, A to G, each with its matching term in a third column: A, loss of electrons during a reaction, oxidation; B, negative electrode, cathode; C, electrode where oxidation occurs, anode; D, species oxidised during the electrolysis, Cl–; E, particles that conduct electricity through the molten electrolyte, ions; F, gain of electrons during a reaction, reduction; G, species reduced during the electrolysis, Na+.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-i",
+    section: "II", questionRef: "2023 OL Q12(c)(i)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "What is meant by a mole of a substance?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "SI unit", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "of amount (of a substance)", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "amount (of a substance)", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "that contains 6 × 10²³ particles or atoms or molecules", marks: 3, route: "B" },
+    { id: "r5", kind: "point", verbatim: "molecular mass or formula mass", marks: 3, route: "C" },
+    { id: "r6", kind: "point", verbatim: "in grams", marks: 3, route: "C" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-ii",
+    section: "II", questionRef: "2023 OL Q12(c)(ii)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "How many different elements are in the compound calcium hydrogencarbonate?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "4", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-iii",
+    section: "II", questionRef: "2023 OL Q12(c)(iii)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "What is the mass of a mole of Ca(HCO₃)₂?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "40 + 2 × (1 + 12 + (3 × 16))", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "= 162 (g)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-iv",
+    section: "II", questionRef: "2023 OL Q12(c)(iv)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "When 8.1 g of Ca(HCO₃)₂ decompose completely, calculate the number of moles of Ca(HCO₃)₂ which react",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(n =) m/Mr / (n =) 8.1 ÷ 162", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "= 0.05 (moles)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-v", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-v",
+    section: "II", questionRef: "2023 OL Q12(c)(v)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "When 8.1 g of Ca(HCO₃)₂ decompose completely, calculate the mass of CaCO₃ formed",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.05moles CaCO₃ formed", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(0.05 × 100 =) 5 (g)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q12-c-vi", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q12-c-vi",
+    section: "II", questionRef: "2023 OL Q12(c)(vi)",
+    stem: "Figure 21 shows limescale (mostly CaCO₃) on the surface of a chromium-plated tap. Limescale is formed when calcium hydrogencarbonate dissolved in water decomposes according to the following balanced equation: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂",
+    questionText: "When 8.1 g of Ca(HCO₃)₂ decompose completely, calculate the volume of the carbon dioxide formed, measured at s.t.p. [H = 1; C = 12; O = 16; Ca = 40; molar volume at s.t.p. = 22.4 litres]",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.05 moles CO₂ formed", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(0.05 × 22.4 =) 1.12 (litres)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-a-i", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-a-i",
+    section: "I", questionRef: "2023 OL Q2(a)(i)",
+    questionText: "Define mass,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "quantity of matter (in an object) / measure of a body’s inertia / measure of a body’s ability to resist acceleration / m = W/g", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-a-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-a-ii",
+    section: "I", questionRef: "2023 OL Q2(a)(ii)",
+    questionText: "Define force.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "push or pull / interaction between two objects / causes (or tends to cause) acceleration or change of direction or change of shape / m × a", marks: 6, contextNote: "[allow a correct example of a force for …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-a-iii", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-a-iii",
+    section: "I", questionRef: "2023 OL Q2(a)(iii)",
+    questionText: "State the S.I. unit of mass.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "kilogram / kg", marks: 6, contextNote: "[allow ‘grams’ or ‘g’ for …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-b-i", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-b-i",
+    section: "I", questionRef: "2023 OL Q2(b)(i)",
+    stem: "Figure 5 shows a tractor ploughing in a field. The velocity of the tractor increased steadily from zero to 6 m s⁻¹ in 8 s.",
+    questionText: "Calculate the acceleration of the tractor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "a = (v−u)/t / v = u + at / a = (6 −0)/8 / 0.75 m s⁻²", marks: null, contextNote: "[no unit or incorrect unit (–1)]", group: {"claimMax":2,"perOption":4,"options":["a = (v−u)/t / v = u + at / a = (6 −0)/8","0.75 m s⁻²"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-b-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-b-ii",
+    section: "I", questionRef: "2023 OL Q2(b)(ii)",
+    stem: "Figure 5 shows a tractor ploughing in a field. The velocity of the tractor increased steadily from zero to 6 m s⁻¹ in 8 s.",
+    questionText: "Calculate the distance travelled by the tractor in the 8 seconds.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "s = ut + ½at² / s = ½at² / s = ½ × 0.75 × 8² / (⇒ s =) 24 m", marks: null, route: "A", group: {"claimMax":2,"perOption":6,"options":["s = ut + ½at² / s = ½at² / s = ½ × 0.75 × 8²","(⇒ s =) 24 m"],"perOptionSteps":[6,3]} },
+    { id: "r2", kind: "anyN", verbatim: "s = ½(u + v) t / s = ½(0 + 6) × 8 / (⇒ s =) 24 m", marks: null, route: "B", group: {"claimMax":2,"perOption":6,"options":["s = ½(u + v) t / s = ½(0 + 6) × 8","(⇒ s =) 24 m"],"perOptionSteps":[6,3]} },
+    { id: "r3", kind: "anyN", verbatim: "v² = u² + 2as / 6² = 0² + 2(0.75)s / (⇒ s =) 24 m", marks: null, contextNote: "[no unit or incorrect unit (–1)]", route: "C", group: {"claimMax":2,"perOption":6,"options":["v² = u² + 2as / 6² = 0² + 2(0.75)s","(⇒ s =) 24 m"],"perOptionSteps":[6,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-b-iii", topicId: "physics-and-chemistry-0-2", conceptId: "2023-ol-q2-b-iii",
+    section: "I", questionRef: "2023 OL Q2(b)(iii)",
+    stem: "Figure 5 shows a tractor ploughing in a field. The velocity of the tractor increased steadily from zero to 6 m s⁻¹ in 8 s. A force of 5,025 N applied by the tractor engine caused this acceleration.",
+    questionText: "Calculate the mass of the tractor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "F = ma / 5025 = m(0.75) / (⇒ m =) 6700 kg", marks: null, contextNote: "[no unit or incorrect unit (–1)]", group: {"claimMax":2,"perOption":4,"options":["F = ma / 5025 = m(0.75)","(⇒ m =) 6700 kg"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-b-iv", topicId: "physics-and-chemistry-0-9", conceptId: "2023-ol-q2-b-iv",
+    section: "I", questionRef: "2023 OL Q2(b)(iv)",
+    stem: "Figure 5 shows a tractor ploughing in a field. The velocity of the tractor increased steadily from zero to 6 m s⁻¹ in 8 s. A force of 5,025 N applied by the tractor engine caused this acceleration.",
+    questionText: "Calculate the kinetic energy of the tractor when its speed was 6 m s⁻¹.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(EK =) ½mv² / (EK =) ½(6700)6² / (⇒ EK =) 120600 J", marks: null, contextNote: "[no unit or incorrect unit (–1)]", group: {"claimMax":2,"perOption":4,"options":["(EK =) ½mv² / (EK =) ½(6700)6²","(⇒ EK =) 120600 J"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-c-i", topicId: "physics-and-chemistry-0-4", conceptId: "2023-ol-q2-c-i",
+    section: "I", questionRef: "2023 OL Q2(c)(i)",
+    questionText: "Draw a diagram of an arrangement of apparatus, e.g. pendulum, free-fall method, etc, you could use in an experiment to measure the acceleration due to gravity, g.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "pendulum: bob", marks: 3, route: "A" },
+    { id: "r2", kind: "criterion", verbatim: "suspended by string", marks: 3, contextNote: "[no diagram max …3]", route: "A" },
+    { id: "r3", kind: "criterion", verbatim: "freefall apparatus: ball (held by electromagnet)", marks: 3, route: "B" },
+    { id: "r4", kind: "criterion", verbatim: "trapdoor or start-stop timing circuit", marks: 3, contextNote: "[no diagram max …3]", route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "freely falling object: timer", marks: 3, route: "C" },
+    { id: "r6", kind: "criterion", verbatim: "object falling through defined drop", marks: 3, contextNote: "[no diagram max …3]", route: "C" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-c-ii", topicId: "physics-and-chemistry-0-4", conceptId: "2023-ol-q2-c-ii",
+    section: "I", questionRef: "2023 OL Q2(c)(ii)",
+    questionText: "What two measurements are taken in the experiment?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pendulum: time (for bob to complete a number of oscillations)", marks: 4, route: "A" },
+    { id: "r2", kind: "point", verbatim: "length of string", marks: 2, route: "A" },
+    { id: "r3", kind: "point", verbatim: "freefall apparatus: time (for fall from electromagnet to trapdoor)", marks: 4, route: "B" },
+    { id: "r4", kind: "point", verbatim: "length of drop", marks: 2, route: "B" },
+    { id: "r5", kind: "point", verbatim: "freely falling object: time (for object to fall from rest)", marks: 4, route: "C" },
+    { id: "r6", kind: "point", verbatim: "length of drop", marks: 2, route: "C" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-c-iii", topicId: "physics-and-chemistry-0-4", conceptId: "2023-ol-q2-c-iii",
+    section: "I", questionRef: "2023 OL Q2(c)(iii)",
+    questionText: "How is a value for g obtained from these measurements?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "How is a value for g obtained from these measurements?", marks: 3, contextNote: "The scheme accepts either method, each priced \"…3\"; its pendulum formulas are printed as fractions, so its answer is shown in the solution.", ask: true },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q2-c-iii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q2-c-iii-scheme.png",
+          "srcHash": "5c825453de87949330f624ad29766141",
+          "alt": "The marking scheme's answer. Pendulum: find g from formula T = 2π√(l/g) or T² = 4π² l/g or find g from slope of graph of T versus √l or T² versus l, …3. Or, free fall apparatus or freely falling object: find g using formula s = ½gt² or find g from slope of graph of s versus t², …3.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q2-c-iv", topicId: "physics-and-chemistry-0-4", conceptId: "2023-ol-q2-c-iv",
+    section: "I", questionRef: "2023 OL Q2(c)(iv)",
+    questionText: "Give one precaution to ensure an accurate result.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "ensure no draughts (disturb the set-up) / pendulum: average time (for several oscillations) / repeat (for different lengths of string) / use long string / measure length to centre of bob / clamp with split cork, etc. / free fall apparatus: minimum time (for several falls of same length) / repeat (for different lengths of fall) / use long fall / measure drop from bottom of ball to top of trapdoor / paper between ball and electromagnet, etc. [average time for several falls for this method …3] / freely falling object: repeat (to get average time or minimum time for several falls of same length) / repeat (with different defined drop lengths) / use electronic start-stop and not manual start-stop system, etc.", marks: null, group: {"claimMax":1,"perOption":6,"options":["ensure no draughts (disturb the set-up)","pendulum: average time (for several oscillations) / repeat (for different lengths of string) / use long string / measure length to centre of bob / clamp with split cork, etc.","free fall apparatus: minimum time (for several falls of same length) / repeat (for different lengths of fall) / use long fall / measure drop from bottom of ball to top of trapdoor / paper between ball and electromagnet, etc. [average time for several falls for this method …3]","freely falling object: repeat (to get average time or minimum time for several falls of same length) / repeat (with different defined drop lengths) / use electronic start-stop and not manual start-stop system, etc."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-a-i", topicId: "physics-and-chemistry-5-0", conceptId: "2023-ol-q3-a-i",
+    section: "I", questionRef: "2023 OL Q3(a)(i)",
+    stem: "Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light.",
+    questionText: "Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "flat", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "reflecting (surface(s))", marks: 2 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-ol-q3-a-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-a-i-paper.png",
+          "srcHash": "9d3525008758aae9fe6584bdadf0a973",
+          "alt": "The paper's sentence for Q3(a): Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. The words plane mirrors are underlined.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-a-ii", topicId: "physics-and-chemistry-5-0", conceptId: "2023-ol-q3-a-ii",
+    section: "I", questionRef: "2023 OL Q3(a)(ii)",
+    stem: "Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. Light is reflected by the mirror ball.",
+    questionText: "State the laws of reflection of light.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "angle of incidence equal to", marks: 4, contextNote: "[allow ‘ί = R’ for …3]" },
+    { id: "r2", kind: "point", verbatim: "angle of reflection", marks: 2, contextNote: "[‘refraction’ instead of ‘reflection’ (–3) but once only for both laws]" },
+    { id: "r3", kind: "point", verbatim: "the incident ray or beam, the reflected ray or beam, and the normal, all in the same plane", marks: 6, contextNote: "[‘normal’ omitted (–1)] [reference to only two of: incident ray, reflected ray, normal (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-a-iii", topicId: "physics-and-chemistry-5-0", conceptId: "2023-ol-q3-a-iii",
+    section: "I", questionRef: "2023 OL Q3(a)(iii)",
+    stem: "Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. Light is reflected by the mirror ball.",
+    questionText: "Draw a labelled diagram of one of the small plane mirrors from the mirror ball showing a ray of light striking it at an angle of incidence i and being reflected.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "incident ray and reflected ray drawn and either one labelled with name or arrowhead", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "angle between normal and incident ray labelled angle of incidence or i", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "angle of incidence = angle of reflection", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q3-a-iii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-a-iii-scheme.png",
+          "srcHash": "9cc258b1d009ca21b5c1c288e1fd965e",
+          "alt": "The marking scheme's diagram: a horizontal plane mirror, hatched underneath. A solid ray labelled incident comes down from the upper right to the mirror with an arrowhead; a dotted ray labelled reflected leaves the same point towards the upper left with an arrowhead; a vertical normal stands at that point, and the angle between the incident ray and the normal is labelled i.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-a-iv", topicId: "physics-and-chemistry-5-0", conceptId: "2023-ol-q3-a-iv",
+    section: "I", questionRef: "2023 OL Q3(a)(iv)",
+    stem: "Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. Light is reflected by the mirror ball.",
+    questionText: "State the value of the angle of reflection when a ray strikes a plane mirror at an angle of incidence of 65°.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "65°", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-b", topicId: "physics-and-chemistry-5-1", conceptId: "2023-ol-q3-b",
+    section: "I", questionRef: "2023 OL Q3(b)",
+    stem: "A concave mirror is one type of curved mirror.",
+    questionText: "Consider the images of two identical pins, one placed 12 cm in front of a plane mirror, and the other placed 12 cm in front of a concave mirror of focal length 6 cm. State\n(iv) one similarity\n(v) one difference, between the two images.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(images are the) same size or (images are) neither magnified nor diminished or (images are) same size as object / image distances from mirror equal, etc.", marks: null, contextNote: "The scheme prices these parts together with one cell, first correct …9, second …3, and prints no mark beside each part or line: the card is scored on its total, 12." },
+    { id: "r2", kind: "point", verbatim: "one upright or one inverted / one real or one virtual or imaginary / one formed behind mirror or one formed in front of mirror, etc.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-b-i", topicId: "physics-and-chemistry-5-1", conceptId: "2023-ol-q3-b-i",
+    section: "I", questionRef: "2023 OL Q3(b)(i)",
+    stem: "A concave mirror is one type of curved mirror.",
+    questionText: "Name another type of curved mirror.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "convex", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-b-ii", topicId: "physics-and-chemistry-5-1", conceptId: "2023-ol-q3-b-ii",
+    section: "I", questionRef: "2023 OL Q3(b)(ii)",
+    stem: "A concave mirror is one type of curved mirror. Figure 7 shows a pin at a distance of 12 cm from a concave mirror of focal length 6 cm.",
+    questionText: "Copy and complete the diagram to show how the two rays are reflected by the mirror and form an image of the head of the pin.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "any two reflected rays correctly drawn", marks: 12, contextNote: "The scheme prices this line \"…2×6\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q3-b-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-b-ii-scheme.png",
+          "srcHash": "1204a0b5a8a20f3f8aa4b23f9422984f",
+          "alt": "The marking scheme's Figure 7 completed: a concave mirror on the left, the principal axis, the focus f and the pin standing on the axis. Two rays from the head of the pin meet the mirror, one travelling parallel to the axis and one striking the mirror where the axis meets it; their reflected rays, drawn dashed with arrowheads, cross back over the axis (the first through f) and meet at a dot directly below the pin, joined to the axis by a dashed line: the inverted image of the pin.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q3-b-iii", topicId: "physics-and-chemistry-5-1", conceptId: "2023-ol-q3-b-iii",
+    section: "I", questionRef: "2023 OL Q3(b)(iii)",
+    stem: "A concave mirror is one type of curved mirror. Figure 7 shows a pin at a distance of 12 cm from a concave mirror of focal length 6 cm.",
+    questionText: "Explain the term real image.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "formed by intersection of light rays / can be formed on a screen / formed in front of mirror", marks: 6, contextNote: "[allow ‘inverted’ for …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-a-i", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-a-i",
+    section: "I", questionRef: "2023 OL Q4(a)(i)",
+    stem: "The kinetic theory of gases makes a number of assumptions about the behaviour of the particles of a gas.",
+    questionText: "State two of these assumptions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(large number of) particles or molecules / rapid motion / random motion / straight line motion / collisions occur (between particles or molecules) / collisions occur with walls of container / collisions elastic or involve neither loss nor gain of energy / negligible volume occupied by particles or molecules / negligible duration of collisions / no forces (between particles except during collisions), etc.", marks: null, group: {"claimMax":2,"perOption":3,"options":["(large number of) particles or molecules","rapid motion","random motion","straight line motion","collisions occur (between particles or molecules)","collisions occur with walls of container","collisions elastic or involve neither loss nor gain of energy","negligible volume occupied by particles or molecules","negligible duration of collisions","no forces (between particles except during collisions), etc."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-a-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-a-ii",
+    section: "I", questionRef: "2023 OL Q4(a)(ii)",
+    stem: "The kinetic theory of gases makes a number of assumptions about the behaviour of the particles of a gas.",
+    questionText: "Name the scientist who first described molecular agitation based on his observation of the behaviour of pollen grains in water.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Brown", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-a-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-a-iii",
+    section: "I", questionRef: "2023 OL Q4(a)(iii)",
+    stem: "The kinetic theory of gases makes a number of assumptions about the behaviour of the particles of a gas.",
+    questionText: "Which property of a gas, temperature or pressure or volume, is determined by the average kinetic energy of the particles?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "temperature", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-a-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-a-iv",
+    section: "I", questionRef: "2023 OL Q4(a)(iv)",
+    stem: "The kinetic theory of gases makes a number of assumptions about the behaviour of the particles of a gas.",
+    questionText: "The following words are used in the statement of Charles’ law of gases: proportional volume temperature pressure Using these words, copy and complete Charles’ law: “The …………… of a fixed mass of gas is …………… to the absolute …………… at constant …………….”",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "volume", marks: 6, contextNote: "The scheme prints the completed statement, \"‘The volume of a fixed mass of gas is proportional to the absolute temperature at constant pressure.’\", priced \"…4×6\" for its four blanks." },
+    { id: "r2", kind: "point", verbatim: "proportional", marks: 6 },
+    { id: "r3", kind: "point", verbatim: "temperature", marks: 6 },
+    { id: "r4", kind: "point", verbatim: "pressure", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-b-i", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-b-i",
+    section: "I", questionRef: "2023 OL Q4(b)(i)",
+    stem: "The data in the table below were recorded in an experiment to investigate Charles’ law for a fixed mass of a gas. Volume (cm³) 75 150 225 300 375 450 Temperature (K) 50 100 150 200 250 300",
+    questionText: "Draw a graph on graph paper of volume (y-axis) versus temperature (x-axis).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "x-axis labelled temperature or T or K and y-axis labelled volume or V or cm³", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "axes drawn with appropriate scales", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "six points plotted correctly", marks: 3 },
+    { id: "r4", kind: "point", verbatim: "points joined by a straight line", marks: 3, contextNote: "[allow …9 max if graph paper not used]; [if axes reversed (−1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q4-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q4-b-i-scheme.png",
+          "srcHash": "aac82b42cbbca25db0b10aadddb4cd30",
+          "alt": "The marking scheme's graph: volume (cm³) on the y-axis from 0 to 450 against temperature (K) on the x-axis from 0 to 300, with six points at (50, 75), (100, 150), (150, 225), (200, 300), (250, 375) and (300, 450) joined by a straight line.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-b-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-b-ii",
+    section: "I", questionRef: "2023 OL Q4(b)(ii)",
+    stem: "The data in the table below were recorded in an experiment to investigate Charles’ law for a fixed mass of a gas. Volume (cm³) 75 150 225 300 375 450 Temperature (K) 50 100 150 200 250 300",
+    questionText: "Does your graph verify Charles’ law? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yes", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "straight line", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-b-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-b-iii",
+    section: "I", questionRef: "2023 OL Q4(b)(iii)",
+    stem: "The data in the table below were recorded in an experiment to investigate Charles’ law for a fixed mass of a gas. Volume (cm³) 75 150 225 300 375 450 Temperature (K) 50 100 150 200 250 300",
+    questionText: "Use your graph to estimate the volume of the gas sample at 80 K.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "120 (cm³)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q4-b-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2023-ol-q4-b-iv",
+    section: "I", questionRef: "2023 OL Q4(b)(iv)",
+    stem: "The data in the table below were recorded in an experiment to investigate Charles’ law for a fixed mass of a gas. Volume (cm³) 75 150 225 300 375 450 Temperature (K) 50 100 150 200 250 300",
+    questionText: "No experimental data could be obtained for the gas at a temperature of 0 K. Suggest a reason for this.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "absolute zero or 0 K is theoretical / absolute zero or 0 K cannot be reached / gas liquefies above 0 K", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-a-i", topicId: "physics-and-chemistry-6-12", conceptId: "2023-ol-q5-a-i",
+    section: "I", questionRef: "2023 OL Q5(a)(i)",
+    stem: "Heating is one effect of an electrical current in a circuit. Figure 8 shows a problem caused by excessive heating in an electrical circuit.",
+    questionText: "State two other effects of a current in a circuit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "chemical / magnetic", marks: null, group: {"claimMax":2,"perOption":4,"options":["chemical","magnetic"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-a-ii", topicId: "physics-and-chemistry-6-17", conceptId: "2023-ol-q5-a-ii",
+    section: "I", questionRef: "2023 OL Q5(a)(ii)",
+    stem: "Heating is one effect of an electrical current in a circuit. Figure 8 shows a problem caused by excessive heating in an electrical circuit.",
+    questionText: "Distinguish between direct and alternating current.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "direct: flows in one direction only / alternating: reverses (allow ‘changes’) direction (periodically)", marks: null, group: {"claimMax":2,"perOption":9,"options":["direct: flows in one direction only","alternating: reverses (allow ‘changes’) direction (periodically)"],"perOptionSteps":[9,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-a-iii", topicId: "physics-and-chemistry-6-9", conceptId: "2023-ol-q5-a-iii",
+    section: "I", questionRef: "2023 OL Q5(a)(iii)",
+    stem: "Heating is one effect of an electrical current in a circuit. Figure 8 shows a problem caused by excessive heating in an electrical circuit.",
+    questionText: "Identify the type of current, direct or alternating, supplied by a battery,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "direct", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-a-iv", topicId: "physics-and-chemistry-6-17", conceptId: "2023-ol-q5-a-iv",
+    section: "I", questionRef: "2023 OL Q5(a)(iv)",
+    stem: "Heating is one effect of an electrical current in a circuit. Figure 8 shows a problem caused by excessive heating in an electrical circuit.",
+    questionText: "Identify the type of current, direct or alternating, supplied by a mains electricity socket.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "alternating", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-b-i", topicId: "physics-and-chemistry-6-11", conceptId: "2023-ol-q5-b-i",
+    section: "I", questionRef: "2023 OL Q5(b)(i)",
+    questionText: "What term describes the arrangement of the two resistors in the circuit shown in Figure 9?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "series", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-b-ii", topicId: "physics-and-chemistry-6-11", conceptId: "2023-ol-q5-b-ii",
+    section: "I", questionRef: "2023 OL Q5(b)(ii)",
+    questionText: "Calculate the effective resistance of this combination of resistors",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "R = R₁ + R₂ / R = 100 + 200", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ R =) 300 (Ω)", marks: 2, contextNote: "[calculation for parallel here instead of for series …3 max]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-b-iii", topicId: "physics-and-chemistry-6-11", conceptId: "2023-ol-q5-b-iii",
+    section: "I", questionRef: "2023 OL Q5(b)(iii)",
+    questionText: "Calculate the current in the circuit",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "V = IR / I =V/R / I = 12 ÷ 300", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ I =) 0.04 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-b-iv", topicId: "physics-and-chemistry-6-6", conceptId: "2023-ol-q5-b-iv",
+    section: "I", questionRef: "2023 OL Q5(b)(iv)",
+    questionText: "Calculate the voltage (potential difference) across the 100 Ω resistor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "V = IR / V = 0.04 × 100", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ V =) 4 V", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-c-i", topicId: "physics-and-chemistry-6-8", conceptId: "2023-ol-q5-c-i",
+    section: "I", questionRef: "2023 OL Q5(c)(i)",
+    stem: "The car headlamp bulb shown in Figure 10 has a power rating of 55 W.",
+    questionText: "What is the current when the bulb is connected to a 12 V supply?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "P = VI / I = P/V / I = 55 ÷ 12", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ I =) 4.58 – 4.6 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q5-c-ii", topicId: "physics-and-chemistry-6-8", conceptId: "2023-ol-q5-c-ii",
+    section: "I", questionRef: "2023 OL Q5(c)(ii)",
+    stem: "The car headlamp bulb shown in Figure 10 has a power rating of 55 W.",
+    questionText: "What could happen if the current in the filament of the bulb were to exceed this value?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(filament could glow) brighter / bulb or filament could blow or fail / filament could melt / overheating / fire, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-a-i", topicId: "physics-and-chemistry-0-3", conceptId: "2023-ol-q6-a-i",
+    section: "I", questionRef: "2023 OL Q6(a)(i)",
+    questionText: "What is meant by the momentum of an object?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "product of mass", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "and velocity", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "m ×", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "v", marks: 3, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-a-ii", topicId: "physics-and-chemistry-0-3", conceptId: "2023-ol-q6-a-ii",
+    section: "I", questionRef: "2023 OL Q6(a)(ii)",
+    questionText: "Give the S.I. unit for momentum.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "kg m s⁻¹", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-a-iii", topicId: "physics-and-chemistry-0-3", conceptId: "2023-ol-q6-a-iii",
+    section: "I", questionRef: "2023 OL Q6(a)(iii)",
+    stem: "Figure 11a above shows a trolley A held against spring-loaded trolley B on a smooth level bench. Both trolleys were initially at rest. Trolley A had a mass of 1.5 kg and spring-loaded trolley B had a mass of 3.0 kg. When the spring was released, trolley A moved to the left at a speed of 2.8 m s⁻¹ while trolley B and its spring moved to the right at a speed of 1.4 m s⁻¹, as shown in Figure 11b",
+    questionText: "What was the total momentum of the trolleys before the spring was released?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "zero / 0", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-a-iv", topicId: "physics-and-chemistry-0-3", conceptId: "2023-ol-q6-a-iv",
+    section: "I", questionRef: "2023 OL Q6(a)(iv)",
+    stem: "Figure 11a above shows a trolley A held against spring-loaded trolley B on a smooth level bench. Both trolleys were initially at rest. Trolley A had a mass of 1.5 kg and spring-loaded trolley B had a mass of 3.0 kg. When the spring was released, trolley A moved to the left at a speed of 2.8 m s⁻¹ while trolley B and its spring moved to the right at a speed of 1.4 m s⁻¹, as shown in Figure 11b",
+    questionText: "Calculate the momentum of trolley A after the spring was released.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "mv / –2.8 × 1.5", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(mv =) –4.2 (kg m s⁻¹) or 4.2 (kg m s⁻¹) to the left", marks: 2, contextNote: "[negative sign or direction omitted (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-a-v", topicId: "physics-and-chemistry-0-3", conceptId: "2023-ol-q6-a-v",
+    section: "I", questionRef: "2023 OL Q6(a)(v)",
+    stem: "Figure 11a above shows a trolley A held against spring-loaded trolley B on a smooth level bench. Both trolleys were initially at rest. Trolley A had a mass of 1.5 kg and spring-loaded trolley B had a mass of 3.0 kg. When the spring was released, trolley A moved to the left at a speed of 2.8 m s⁻¹ while trolley B and its spring moved to the right at a speed of 1.4 m s⁻¹, as shown in Figure 11b",
+    questionText: "Use the figures given above to determine whether the principle of conservation of momentum applied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "mv / 1.4 × 3.0", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "(mv =) 4.2 (kg m s⁻¹) to the right", marks: 2, contextNote: "[direction omitted (–1)]" },
+    { id: "r3", kind: "point", verbatim: "total momentum is still zero / momentum of B to the right cancels momentum of A to the left / mAuA + mBuB= mAvA + mBvB / –4.2 + 4.2 = 0 (kg m s⁻¹)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-b-i", topicId: "physics-and-chemistry-6-18", conceptId: "2023-ol-q6-b-i",
+    section: "I", questionRef: "2023 OL Q6(b)(i)",
+    stem: "Figure 12 shows the main parts of a transformer.",
+    questionText: "What is the purpose of a transformer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "changes (size of an ac) voltage / transfers electrical energy (allow ‘electricity’) from one circuit to another", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-b-ii", topicId: "physics-and-chemistry-6-18", conceptId: "2023-ol-q6-b-ii",
+    section: "I", questionRef: "2023 OL Q6(b)(ii)",
+    stem: "Figure 12 shows the main parts of a transformer.",
+    questionText: "Give an example of a device in the home which uses a transformer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "power supply or charger for a phone or a laptop or a computer / doorbell / loudspeakers / tv, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-b-iii", topicId: "physics-and-chemistry-6-18", conceptId: "2023-ol-q6-b-iii",
+    section: "I", questionRef: "2023 OL Q6(b)(iii)",
+    stem: "Figure 12 shows the main parts of a transformer.",
+    questionText: "Identify the parts labelled A, B and C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "A: primary coil", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "B: core", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "C: secondary coil", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-ol-q6-b-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q6-b-iii-paper.png",
+          "srcHash": "382110bc7a9b1cd8c1887e1d8538272b",
+          "alt": "Figure 12: a transformer drawn as a square grey frame with a coil of wire wound round its left side, joined to two leads labelled input, and a coil wound round its right side, joined to two leads labelled output. A points to the left coil, B to the top of the frame and C to the right coil.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-b-iv", topicId: "physics-and-chemistry-6-18", conceptId: "2023-ol-q6-b-iv",
+    section: "I", questionRef: "2023 OL Q6(b)(iv)",
+    stem: "Figure 12 shows the main parts of a transformer. A has 9,800 turns and is connected to a 1,000 V supply.",
+    questionText: "How many turns has C when the output voltage is 230 V?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(Vin/Vout = Nin/Nout / 1000/230 = 9800/Nout / (230 ×9800)/1000 ) (⇒ Nout =) 2254", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-b-v", topicId: "physics-and-chemistry-6-18", conceptId: "2023-ol-q6-b-v",
+    section: "I", questionRef: "2023 OL Q6(b)(v)",
+    stem: "Figure 12 shows the main parts of a transformer. A has 9,800 turns and is connected to a 1,000 V supply. Transformers are used in the supply of electrical power from a generating station to individual households and businesses in a distant town.",
+    questionText: "Why are high voltages used to transmit electrical power over long distances?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "smaller current / less heat loss / safety / efficiency", marks: 6, contextNote: "[allow e.g. ‘loss of electricity’ or ‘loss of power’ for …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-c-i", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q6-c-i",
+    section: "I", questionRef: "2023 OL Q6(c)(i)",
+    stem: "During the radioactive decay of a sodium–24 nucleus one beta particle and two gamma rays are emitted.",
+    questionText: "Define radioactivity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(spontaneous) decay of (unstable) nucleus or nuclei / with the emission of radiation / with the emission of alpha, beta, or gamma rays", marks: null, contextNote: "[decay of atom(s) (–1)]", group: {"claimMax":2,"perOption":4,"options":["(spontaneous) decay of (unstable) nucleus or nuclei","with the emission of radiation / with the emission of alpha, beta, or gamma rays"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-c-ii", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q6-c-ii",
+    section: "I", questionRef: "2023 OL Q6(c)(ii)",
+    stem: "During the radioactive decay of a sodium–24 nucleus one beta particle and two gamma rays are emitted.",
+    questionText: "Which type of radiation from the decay of sodium–24 is blocked by 5 mm of aluminium,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "beta", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-c-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q6-c-iii",
+    section: "I", questionRef: "2023 OL Q6(c)(iii)",
+    stem: "During the radioactive decay of a sodium–24 nucleus one beta particle and two gamma rays are emitted.",
+    questionText: "Which type of radiation from the decay of sodium–24 is unaffected by a magnetic field?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "gamma", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-c-iv", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q6-c-iv",
+    section: "I", questionRef: "2023 OL Q6(c)(iv)",
+    stem: "During the radioactive decay of a sodium–24 nucleus one beta particle and two gamma rays are emitted. The half-life of sodium–24 is 15 hours.",
+    questionText: "Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "time taken", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "for half a (radioactive) sample to decay / time taken for activity to decrease by half", marks: 2, contextNote: "[allow t½ = 0.693/λ for …2]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-c-v", topicId: "physics-and-chemistry-7-6", conceptId: "2023-ol-q6-c-v",
+    section: "I", questionRef: "2023 OL Q6(c)(v)",
+    stem: "During the radioactive decay of a sodium–24 nucleus one beta particle and two gamma rays are emitted. The half-life of sodium–24 is 15 hours.",
+    questionText: "What fraction of a given sample of sodium–24 remains after 45 hours?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(45 hours =) 3 half-lives", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "(½ left after one half-life ⇒ ¼ left after two half-lives ⇒) ⅛ (left after three half-lives)", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-d-i", topicId: "physics-and-chemistry-5-9", conceptId: "2023-ol-q6-d-i",
+    section: "I", questionRef: "2023 OL Q6(d)(i)",
+    stem: "Five radiations that are part of the electromagnetic spectrum are listed in order of increasing wavelength as follows: x-rays radiation A visible light radiation B microwaves",
+    questionText: "Draw a diagram to explain the term wavelength.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "wave drawn", marks: 6 },
+    { id: "r2", kind: "criterion", verbatim: "wavelength marked", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q6-d-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q6-d-i-scheme.png",
+          "srcHash": "1614a54e2858b85efa26a3a296174065",
+          "alt": "The marking scheme's diagram: a wave drawn as a smooth curve with two crests, and a double-headed arrow labelled wavelength drawn from the top of one crest to the top of the next.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-d-ii", topicId: "physics-and-chemistry-5-9", conceptId: "2023-ol-q6-d-ii",
+    section: "I", questionRef: "2023 OL Q6(d)(ii)",
+    stem: "Five radiations that are part of the electromagnetic spectrum are listed in order of increasing wavelength as follows: x-rays radiation A visible light radiation B microwaves",
+    questionText: "Give one property common to all radiations of the electromagnetic spectrum.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "speed / oscillating electrical or magnetic fields", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-d-iii", topicId: "physics-and-chemistry-7-2", conceptId: "2023-ol-q6-d-iii",
+    section: "I", questionRef: "2023 OL Q6(d)(iii)",
+    stem: "Five radiations that are part of the electromagnetic spectrum are listed in order of increasing wavelength as follows: x-rays radiation A visible light radiation B microwaves The photoelectric effect was demonstrated using the arrangement shown in Figure 13. The results of the demonstration are given in the table below:",
+    questionText: "Which subatomic particle is emitted during the photoelectric effect?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "electron", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-d-iv", topicId: "physics-and-chemistry-7-2", conceptId: "2023-ol-q6-d-iv",
+    section: "I", questionRef: "2023 OL Q6(d)(iv)",
+    stem: "Five radiations that are part of the electromagnetic spectrum are listed in order of increasing wavelength as follows: x-rays radiation A visible light radiation B microwaves The photoelectric effect was demonstrated using the arrangement shown in Figure 13. The results of the demonstration are given in the table below:",
+    questionText: "What is observed in this demonstration when the photoelectric effect occurs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "leaves (of electroscope) collapse or come together", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q6-d-v", topicId: "physics-and-chemistry-5-9", conceptId: "2023-ol-q6-d-v",
+    section: "I", questionRef: "2023 OL Q6(d)(v)",
+    stem: "Five radiations that are part of the electromagnetic spectrum are listed in order of increasing wavelength as follows: x-rays radiation A visible light radiation B microwaves The photoelectric effect was demonstrated using the arrangement shown in Figure 13. The results of the demonstration are given in the table below:",
+    questionText: "Identify radiation A and radiation B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "A = ultraviolet (radiation) / uv", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "B = infrared (radiation) / ir", marks: 3, contextNote: "[reversed …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-a", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q7-a",
+    section: "II", questionRef: "2023 OL Q7(a)",
+    questionText: "Identify two other elements from the same group in the periodic table as argon (Ar).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "helium or He / neon or Ne / krypton or Kr / xenon or Xe / radon or Rn", marks: null, group: {"claimMax":2,"perOption":4,"options":["helium or He","neon or Ne","krypton or Kr","xenon or Xe","radon or Rn"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-b", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q7-b",
+    section: "II", questionRef: "2023 OL Q7(b)",
+    questionText: "Define electronegativity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(relative) attraction / (measure of) power of attraction or (measure of) force of attraction", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "for electrons in a shared pair or in a covalent bond", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-c", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q7-c",
+    section: "II", questionRef: "2023 OL Q7(c)",
+    questionText: "Figure 14 represents an s-orbital. What is the maximum number of electrons in an s-orbital?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-d", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q7-d",
+    section: "II", questionRef: "2023 OL Q7(d)",
+    questionText: "What type of bonding is present in the crystalline lattice structure of sodium chloride (NaCl)?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ionic", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-e", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q7-e",
+    section: "II", questionRef: "2023 OL Q7(e)",
+    questionText: "What type of bond exists between the molecules in water?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "hydrogen or H (bond) / intermolecular (force) / dipole-dipole (interaction)", marks: 6, contextNote: "[allow van der Waals (force)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-f", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q7-f",
+    section: "II", questionRef: "2023 OL Q7(f)",
+    questionText: "What property of a molecule does the electron pair repulsion theory predict?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "shape", marks: 6, contextNote: "[allow ‘bond angle’ for …6]; [allow ‘number of lone pairs’ or ‘number of bond pairs’ for ...3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-g", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q7-g",
+    section: "II", questionRef: "2023 OL Q7(g)",
+    questionText: "Identify two transition metals in the following list: magnesium manganese neon nickel nitrogen",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "manganese or Mn / nickel or Ni", marks: null, group: {"claimMax":2,"perOption":4,"options":["manganese or Mn","nickel or Ni"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-h", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q7-h",
+    section: "II", questionRef: "2023 OL Q7(h)",
+    questionText: "Calculate the percentage by mass of oxygen in titanium dioxide (TiO₂). [O = 16; Ti = 48]",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(Mr = (48 + (16 × 2) =) 80", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "32/80 × 100 / = 40(%)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-i", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q7-i",
+    section: "II", questionRef: "2023 OL Q7(i)",
+    questionText: "Figure 15 shows graphite sticks used by artists. Graphite is an allotrope of the element carbon. Name another allotrope of carbon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "coal / diamond / soot / lamp-black / fullerenes / buckyballs / graphene, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-j", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q7-j",
+    section: "II", questionRef: "2023 OL Q7(j)",
+    questionText: "Define the heat of combustion of hydrogen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(heat change) when one mole of hydrogen (or of a substance)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "burns completely or burns in excess oxygen", marks: 3, contextNote: "[‘one mole’ omitted (–1)" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-k", topicId: "physics-and-chemistry-8-3", conceptId: "2023-ol-q7-k",
+    section: "II", questionRef: "2023 OL Q7(k)",
+    questionText: "Which gas is produced in the greater volume during the electrolysis of acidified water?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "hydrogen or H₂", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-l", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q7-l",
+    section: "II", questionRef: "2023 OL Q7(l)",
+    questionText: "Copy, complete and balance the following equation for the complete combustion of ethyne in oxygen: C₂H₂ + O₂ → ____ + ____",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C₂H₂ + 2½O₂ → 2CO₂ + H₂O", marks: 3, contextNote: "The scheme gives these marks for \"correct products\"." },
+    { id: "r2", kind: "criterion", verbatim: "balanced", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-m", topicId: "physics-and-chemistry-8-3", conceptId: "2023-ol-q7-m",
+    section: "II", questionRef: "2023 OL Q7(m)",
+    questionText: "Starting with the most active, list the following elements in order of decreasing chemical activity: copper calcium potassium iron",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "potassium, calcium, iron, copper", marks: 6, contextNote: "[potassium first, copper last …3]; [reversed …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-n", topicId: "physics-and-chemistry-8-5", conceptId: "2023-ol-q7-n",
+    section: "II", questionRef: "2023 OL Q7(n)",
+    questionText: "What is the product when sulfur reacts with hydrogen gas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "hydrogen sulfide or dihydrogen sulfide / H₂S", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-o", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q7-o",
+    section: "II", questionRef: "2023 OL Q7(o)",
+    questionText: "Identify the alcohol oxidised to give ethanal.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethanol / C₂H₅OH", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-p", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q7-p",
+    section: "II", questionRef: "2023 OL Q7(p)",
+    questionText: "Identify the aromatic molecule represented in Figure 16.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "benzene", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-q", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q7-q",
+    section: "II", questionRef: "2023 OL Q7(q)",
+    questionText: "Select two compounds which contain the hydroxyl group from the following list: butane ethanol ethene methane phenol",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "ethanol / phenol", marks: null, group: {"claimMax":2,"perOption":4,"options":["ethanol","phenol"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q7-r", topicId: "physics-and-chemistry-8-4", conceptId: "2023-ol-q7-r",
+    section: "II", questionRef: "2023 OL Q7(r)",
+    questionText: "Give an example of a chemical classified as a ketone.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "propanone / acetone / CH₃COCH₃ / butanone / nail varnish remover, etc.", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-a-i", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q8-a-i",
+    section: "II", questionRef: "2023 OL Q8(a)(i)",
+    stem: "The table below refers to the two naturally occurring isotopes of the element boron (B).",
+    questionText: "What is meant by the atomic number of an atom of an element?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "number of protons / number of electrons in neutral atom", marks: 9, contextNote: "The scheme adds \"[if ‘in a neutral atom’ omitted …3]\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-a-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q8-a-ii",
+    section: "II", questionRef: "2023 OL Q8(a)(ii)",
+    stem: "The table below refers to the two naturally occurring isotopes of the element boron (B).",
+    questionText: "What two types of subatomic particle determine the mass number of a boron atom?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "protons / neutrons", marks: null, group: {"claimMax":2,"perOption":6,"options":["protons","neutrons"],"perOptionSteps":[6,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-a-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q8-a-iii",
+    section: "II", questionRef: "2023 OL Q8(a)(iii)",
+    stem: "The table below refers to the two naturally occurring isotopes of the element boron (B).",
+    questionText: "Use the information in the table above to calculate the relative atomic mass of boron.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(20 × 10 =) 200 or (80 × 11 =) 880", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(200 + 880 =) 1080 or (1080 ÷ 100 =) 10.8", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-a-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2023-ol-q8-a-iv",
+    section: "II", questionRef: "2023 OL Q8(a)(iv)",
+    stem: "The table below refers to the two naturally occurring isotopes of the element boron (B).",
+    questionText: "Write the electron configuration (s, p) for an atom of boron.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Is² / [He]", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "2s²2p¹ / 2s² 2pₓ¹", marks: 3, contextNote: "[allow ‘2, 3’ for …5]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-i", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-i",
+    section: "II", questionRef: "2023 OL Q8(b)(i)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "Sketch a diagram to show the arrangement of atoms in a BF₃ molecule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "diagram showing three Fs bonded to one B", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-ol-q8-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q8-b-i-scheme.png",
+          "srcHash": "9432dd08d9b36d570d99f76b9075c8e9",
+          "alt": "The marking scheme's three accepted drawings of BF3, separated by \"or\": a dot-and-cross diagram with B at the centre and three F atoms around it, each joined to B by a dot and a cross; three circles for F overlapping a central circle for B, with a dot and a cross in each overlap; and a structural formula with B at the centre joined by single lines to three F atoms.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-ii",
+    section: "II", questionRef: "2023 OL Q8(b)(ii)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "State the shape, in a BF₃ molecule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "trigonal (planar)", marks: 3, contextNote: "[allow ‘triangular (planar)’ for …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-iii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-iii",
+    section: "II", questionRef: "2023 OL Q8(b)(iii)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "State the bond angle, in a BF₃ molecule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "120 (°)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-iv", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-iv",
+    section: "II", questionRef: "2023 OL Q8(b)(iv)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "What change of state occurs at the boiling point of a substance?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "liquid to", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "gas or vapour", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "gas or vapour to", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "liquid", marks: 3, route: "B" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-v", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-v",
+    section: "II", questionRef: "2023 OL Q8(b)(v)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "State the temperature difference between the two boiling points in the table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "200 (°C)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q8-b-vi", topicId: "physics-and-chemistry-8-1", conceptId: "2023-ol-q8-b-vi",
+    section: "II", questionRef: "2023 OL Q8(b)(vi)",
+    stem: "Boron reacts with fluorine to form the compound boron trifluoride (BF₃). The boiling points of boron trifluoride and water are given in the table:",
+    questionText: "Explain why water has the higher boiling point.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "water is polar or boron trifluoride is non-polar / water has strong intermolecular forces or strong van der Waals forces or H-bonds or dipole-dipole interactions / boron trifluoride has weak intermolecular forces or London or dispersion forces or van der Waals forces / water has a dipole moment or BF₃ has no dipole moment", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-a-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-a-i",
+    section: "II", questionRef: "2023 OL Q9(a)(i)",
+    questionText: "Use the Brønsted-Lowry theory to distinguish between an acid and a base.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "acid: proton / H⁺", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "donor", marks: 6, contextNote: "[allow ‘produces hydrogen or H⁺ or hydronium or H₃O⁺ (in solution)’ for …6]" },
+    { id: "r3", kind: "point", verbatim: "base: proton / H⁺", marks: 6 },
+    { id: "r4", kind: "point", verbatim: "acceptor", marks: 6, contextNote: "[allow ‘produces hydroxide ions or OH⁻ (in solution)’ for …6]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-a-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-a-ii",
+    section: "II", questionRef: "2023 OL Q9(a)(ii)",
+    questionText: "Identify two acids in the following equation: HCl + H₂O ⇌ Cl⁻ + H₃O⁺",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "HCl / H₃O⁺", marks: null, group: {"claimMax":2,"perOption":2,"options":["HCl","H₃O⁺"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-a-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-a-iii",
+    section: "II", questionRef: "2023 OL Q9(a)(iii)",
+    questionText: "What is meant by an acid-base conjugate pair?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(two substances or species that) differ by a proton", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-a-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-a-iv",
+    section: "II", questionRef: "2023 OL Q9(a)(iv)",
+    questionText: "Give one example of an acid-base conjugate pair in the equation above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "HCl and Cl⁻ or H₂O and H₃O⁺", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-a-v", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-a-v",
+    section: "II", questionRef: "2023 OL Q9(a)(v)",
+    questionText: "Acids dissociate in water. What term describes an acid that is not fully dissociated in water?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "weak", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-b-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-b-i",
+    section: "II", questionRef: "2023 OL Q9(b)(i)",
+    questionText: "Define the pH of a solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pH = −log[H⁺]", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-b-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-b-ii",
+    section: "II", questionRef: "2023 OL Q9(b)(ii)",
+    questionText: "Calculate the pH of a 0.014 M nitric acid (HNO₃) solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(pH =) –log[0.014]", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "(pH =) 1.85 or 1.9", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-b-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-b-iii",
+    section: "II", questionRef: "2023 OL Q9(b)(iii)",
+    questionText: "What is the pH value of a neutral solution?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "7", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-b-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-b-iv",
+    section: "II", questionRef: "2023 OL Q9(b)(iv)",
+    stem: "Adding carbon dioxide gas to mineral water changes it from still to sparkling water. See Figure 17.",
+    questionText: "Is carbon dioxide an acidic, a basic or a neutral oxide?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "acidic", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC023GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Ordinary Level — © State Examinations Commission.",
+    id: "pc-2023-ol-q9-b-v", topicId: "physics-and-chemistry-8-2", conceptId: "2023-ol-q9-b-v",
+    section: "II", questionRef: "2023 OL Q9(b)(v)",
+    stem: "Adding carbon dioxide gas to mineral water changes it from still to sparkling water. See Figure 17.",
+    questionText: "Does the addition of carbon dioxide to a water supply increase or decrease its pH? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "decrease", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "acid lowers pH / acids have pH lower than 7", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,

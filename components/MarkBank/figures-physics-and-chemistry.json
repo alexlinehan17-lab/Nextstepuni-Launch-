@@ -1,4 +1,1468 @@
 {
+ "physics-and-chemistry-2023-hl-q1-k-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q1-k-paper.png",
+  "md5": "c19dca746be00b30d6d781a6458c5fc5",
+  "alt": "Figure 2: a longitudinal wave drawn as a row of vertical lines, bunched close together in places and spread apart between them, with an arrow pointing right. A bracket labelled A spans a stretch of the wave from above.",
+  "lettersVisible": [
+   "A"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q1(k)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   320,
+   498,
+   560,
+   592
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q1-r-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q1-r-paper.png",
+  "md5": "a55e12862d50b0e2fe99af8901590e96",
+  "alt": "Figure 3: three circles joined by arrows. A circle marked Bi–211, an arrow marked –α to a circle marked D, then an arrow marked –β to a circle marked with a question mark.",
+  "lettersVisible": [
+   "D"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q1(r)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   352,
+   680,
+   540,
+   737
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q10-b-vii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q10-b-vii-paper.png",
+  "md5": "7d452e5046992d311c475321e08d191a",
+  "alt": "Figure 15: a solar panel, its terminals marked – and +, wired to two electrodes standing in a dish of acidified water, X on the left and Y on the right, each under an upturned gas tube; the tube over Y is labelled H2.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q10(b)(vii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   125,
+   390,
+   530,
+   585
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q11-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-a-i-paper.png",
+  "md5": "edb55eb806263a807a992734fcc86337",
+  "alt": "The paper's sentence for Q11(a)(i), with the word \"hydrocarbon\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q11(a)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   138,
+   307,
+   300,
+   341
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q11-a-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-a-ii-scheme.png",
+  "md5": "ecbb0a2ea55aea15e27ed2af67890587",
+  "alt": "The marking scheme's apparatus: a clamped, sloping test tube with glass wool soaked in ethanol at its closed end and the catalyst Al2O3 in the middle, heated by a Bunsen burner; a delivery tube from its stopper runs into a trough of water, where ethene collects in an upturned test tube.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q11(a)(ii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 30,
+  "sourceRect": [
+   90,
+   464,
+   550,
+   578
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q11-b-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iii-paper.png",
+  "md5": "1f4cc8d25b445d5d10aa8c80537b1b5e",
+  "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q11(b)(iii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   180,
+   88,
+   500,
+   290
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q11-b-iv-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iv-paper.png",
+  "md5": "1f4cc8d25b445d5d10aa8c80537b1b5e",
+  "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q11(b)(iv)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   180,
+   88,
+   500,
+   290
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q11-b-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iv-scheme.png",
+  "md5": "744da25aa75a3b279b4fd29cbe0f6749",
+  "alt": "The marking scheme's structure of ethyl ethanoate, every atom and bond shown: a CH3 group bonded to a carbon that carries a double-bonded oxygen and a single-bonded oxygen, which is bonded in turn to a CH2 group and a CH3 group.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q11(b)(iv)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 31,
+  "sourceRect": [
+   180,
+   284,
+   420,
+   425
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q12-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q12-b-i-scheme.png",
+  "md5": "a62744a25543dad3eaa4f83edbe51a60",
+  "alt": "The marking scheme's two dot and cross diagrams of H2S, joined by \"or\": a large circle for sulfur overlapped by two small circles for hydrogen, a dot and cross pair shared with each, and two pairs of dots on sulfur; and the same written with symbols, H, S and H, a dot and cross between S and each H and two lone pairs on S.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q12(b)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 33,
+  "sourceRect": [
+   100,
+   136,
+   445,
+   270
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q2-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q2-b-i-scheme.png",
+  "md5": "ad1c8c0c9c290ae53548f310a708605d",
+  "alt": "The marking scheme's graph of work (J), 0 to 2500, against force (N), 0 to 80: seven plotted points, the origin among them, on a dotted straight line through the origin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q2(b)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   180,
+   250,
+   425,
+   610
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q3-a-iii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-a-iii-scheme.png",
+  "md5": "93095bfc8a6a18b6f7a9246bbc0e937f",
+  "alt": "The marking scheme's graph of pressure (kPa), 0 to 140, against temperature (K), 0 to 400: seven plotted points and the origin on a dotted straight line through the origin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q3(a)(iii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   85,
+   150,
+   470,
+   605
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q3-b-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-b-iii-paper.png",
+  "md5": "6d527c97ab60f7e347c1c15c66fd21d3",
+  "alt": "The paper's sentence for Q3(b)(iii), with the words \"thermometric property\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q3(b)(iii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   138,
+   428,
+   540,
+   462
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q3-b-v-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-b-v-paper.png",
+  "md5": "779f5083054fa7eb7c21de028f886eb0",
+  "alt": "The paper's definition before Q3(b)(v): T = 273.16 multiplied by the fraction P with subscript T over P with subscript tp, where these are the pressure readings of a constant volume gas thermometer at temperature T and at the triple point temperature of water.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q3(b)(v)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   108,
+   482,
+   545,
+   562
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q4-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q4-b-ii-scheme.png",
+  "md5": "579945fddef4e236b1c5d9a5684a7758",
+  "alt": "The marking scheme's ray diagram: an upright object arrow between a convex lens and its focus; two rays from its tip pass through the lens and spread out, and dashed lines traced back from them meet above and behind the object at a larger upright image, drawn dotted, on the same side of the lens.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q4(b)(ii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   40,
+   556,
+   400,
+   714
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q5-c-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q5-c-i-paper.png",
+  "md5": "0797c4cbae78ca17461766eca0104b3e",
+  "alt": "Figure 7: a dynamo. A rectangular loop sits between the N and S poles of a horseshoe magnet; below it two dark blocks press against a ring on the loop's axle, and the blocks are wired to a meter marked G. Labels A, B and C point to parts of it.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q5(c)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   380,
+   545,
+   545,
+   712
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q6-d-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q6-d-i-paper.png",
+  "md5": "239631c7d0d356aaf447105c5325da3f",
+  "alt": "The paper's reaction (i): uranium-235 (mass number 235, atomic number 92) plus a neutron gives krypton-92 (atomic number 36) plus barium-141 (atomic number 56) plus three neutrons plus energy.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q6(d)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   80,
+   590,
+   360,
+   610
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q6-d-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q6-d-ii-paper.png",
+  "md5": "4326d562becdc69a15a1f2a7a9121d31",
+  "alt": "The paper's reaction (ii): two helium-3 nuclei (mass number 3, atomic number 2) give a helium-4 nucleus (mass number 4, atomic number 2) plus two hydrogen-1 nuclei (mass number 1, atomic number 1) plus energy.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q6(d)(ii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   80,
+   609,
+   330,
+   628
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q7-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-b-paper.png",
+  "md5": "7e8f1d69443f97b12a7d05bf9ece82da",
+  "alt": "Figure 9: six boxes in a row, the first labelled 4s and the other five 3d. The 4s box and the first two 3d boxes each hold a pair of opposed arrows; the last three 3d boxes hold one arrow each.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q7(b)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   345,
+   168,
+   525,
+   226
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q7-o-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-o-paper.png",
+  "md5": "c4e9e1fdd910b8f92dcda40e5e1ebcdc",
+  "alt": "Figure 11: a benzene ring drawn as a hexagon with a circle inside, with a CH3 group bonded to one corner.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q7(o)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   440,
+   575,
+   560,
+   703
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q7-r-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-r-scheme.png",
+  "md5": "5715722e7a79a34dde6712f875703303",
+  "alt": "The marking scheme's two structures of C4H10, every atom and bond shown: a straight chain of four carbon atoms, and a chain of three carbon atoms with a CH3 group on the middle one; below them the scheme's note \"[Hs need not be explicitly shown]\".",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q7(r)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 23,
+  "sourceRect": [
+   55,
+   80,
+   300,
+   312
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q8-b-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q8-b-iv-scheme.png",
+  "md5": "85859315e203e798a25cad3cb6abf180",
+  "alt": "The marking scheme's table of three methods, each step priced …3. Method 1: use a (clean) platinum wire*; dip wire in solid; hold salt in (over) hot (blue) part of (Bunsen) flame / observe colour of flame. Method 2: use a damp splint (stick); dip splint (stick) in solid; hold salt in (over) hot (blue) part of (Bunsen) flame / observe colour of flame. Method 3: prepare a solution of the solid in water and ethanol (propanol); spray solution; onto (into) hot (blue) part of flame (Bunsen) / observe colour of flame. Below: *[allow 'inoculating loop', or 'spatula' for 'platinum wire'].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q8(b)(iv)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 25,
+  "sourceRect": [
+   55,
+   84,
+   480,
+   326
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-hl-q9-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q9-a-i-paper.png",
+  "md5": "4ebdeb7e0ca5ce0c91bfac7f032f09b0",
+  "alt": "The opening of Question 9 on the paper, with the words \"standard solution\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q9(a)(i)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   80,
+   381,
+   545,
+   426
+  ]
+ },
+ "physics-and-chemistry-2023-hl-q9-a-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q9-a-ii-paper.png",
+  "md5": "e96ea06a1e8922f2de50e15ccef870e1",
+  "alt": "Figure 13: a flask with a long narrow neck, a mark on the neck, a round stopper and a wide pear-shaped base printed with 250 cm³.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 HL Q9(a)(ii)",
+  "year": 2023,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   445,
+   470,
+   580,
+   760
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q1-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q1-c-paper.png",
+  "md5": "3f242a01b5a26fe8c3a6766e1ba38ec3",
+  "alt": "Figure 2: a vertical line marked 5 m with point A at its top end and point B at its bottom end, beside a compass showing N up, S down, W to the left and E to the right.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q1(c)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   400,
+   255,
+   562,
+   382
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q1-m-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q1-m-scheme.png",
+  "md5": "2650a13cce4bf90dc6ba2bf2d2c5eee9",
+  "alt": "The marking scheme's diagram: two capacitors, each drawn as a pair of short parallel lines, one in the top wire and one in the bottom wire of a rectangle, the two wires joined at a dot on each side with a lead going out from each dot.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q1(m)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   238,
+   96,
+   402,
+   218
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q10-a-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q10-a-ii-paper.png",
+  "md5": "25af268459ffa60d3188c2629a1de9eb",
+  "alt": "Figure 18: three pieces of apparatus side by side: A, a long upright graduated glass tube with a tap near its narrow lower end; B, a long thin glass tube with a bulb part-way down; C, a plastic bottle with a screw cap and a bent spout.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q10(a)(ii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   400,
+   114,
+   550,
+   390
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q10-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q10-b-ii-scheme.png",
+  "md5": "3ed5ef86fc7c8c54723b93b7734e0262",
+  "alt": "The marking scheme's two methods. First: V1M1/n1 = V2M2/n2, (13.4 × 0.12)/1 = (25.0 × M2)/1, …6; (M2 =) 0.06432 or 0.06 (mole/l KOH), …3; [correct formula, incorrect substitution …6 max]. Or: moles of HCl used = (13.4 × 0.12)/1000, (moles HCl used) = 0.001608, …6; (0.001608 moles of KOH in 25.0 cm3, (0.001608 × 1000)/25.0 =) 0.06432 or 0.06 (mole/l KOH), …3; [correct formula, incorrect substitution …6 max].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q10(b)(ii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 22,
+  "sourceRect": [
+   52,
+   556,
+   552,
+   712
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q11-a-v-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q11-a-v-scheme.png",
+  "md5": "ee3ffba259acfbf94523d05b0e4f9961",
+  "alt": "The marking scheme draws the structural formula of ethane: two carbon atoms bonded to each other, each also bonded to three hydrogen atoms.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q11(a)(v)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 24,
+  "sourceRect": [
+   85,
+   288,
+   180,
+   360
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q12-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q12-b-paper.png",
+  "md5": "6db8dfc973876127d5241bf86b05ec44",
+  "alt": "The paper's table for Q12(b): seven descriptions lettered A to G. A, loss of electrons during a reaction; B, negative electrode; C, electrode where oxidation occurs; D, species oxidised during the electrolysis; E, particles that conduct electricity through the molten electrolyte; F, gain of electrons during a reaction; G, species reduced during the electrolysis.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q12(b)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   130,
+   444,
+   490,
+   640
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q12-b-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q12-b-scheme.png",
+  "md5": "c59a7669160c98386b449660fb5a0b60",
+  "alt": "The marking scheme's completed table: the seven descriptions, A to G, each with its matching term in a third column: A, loss of electrons during a reaction, oxidation; B, negative electrode, cathode; C, electrode where oxidation occurs, anode; D, species oxidised during the electrolysis, Cl–; E, particles that conduct electricity through the molten electrolyte, ions; F, gain of electrons during a reaction, reduction; G, species reduced during the electrolysis, Na+.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q12(b)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 26,
+  "sourceRect": [
+   85,
+   177,
+   505,
+   282
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q2-c-iii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q2-c-iii-scheme.png",
+  "md5": "5c825453de87949330f624ad29766141",
+  "alt": "The marking scheme's answer. Pendulum: find g from formula T = 2π√(l/g) or T² = 4π² l/g or find g from slope of graph of T versus √l or T² versus l, …3. Or, free fall apparatus or freely falling object: find g using formula s = ½gt² or find g from slope of graph of s versus t², …3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q2(c)(iii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   52,
+   446,
+   552,
+   529
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q3-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-a-i-paper.png",
+  "md5": "9d3525008758aae9fe6584bdadf0a973",
+  "alt": "The paper's sentence for Q3(a): Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. The words plane mirrors are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q3(a)(i)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   108,
+   370,
+   395,
+   418
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q3-a-iii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-a-iii-scheme.png",
+  "md5": "9cc258b1d009ca21b5c1c288e1fd965e",
+  "alt": "The marking scheme's diagram: a horizontal plane mirror, hatched underneath. A solid ray labelled incident comes down from the upper right to the mirror with an arrowhead; a dotted ray labelled reflected leaves the same point towards the upper left with an arrowhead; a vertical normal stands at that point, and the angle between the incident ray and the normal is labelled i.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q3(a)(iii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   95,
+   360,
+   290,
+   450
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q3-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q3-b-ii-scheme.png",
+  "md5": "1204a0b5a8a20f3f8aa4b23f9422984f",
+  "alt": "The marking scheme's Figure 7 completed: a concave mirror on the left, the principal axis, the focus f and the pin standing on the axis. Two rays from the head of the pin meet the mirror, one travelling parallel to the axis and one striking the mirror where the axis meets it; their reflected rays, drawn dashed with arrowheads, cross back over the axis (the first through f) and meet at a dot directly below the pin, joined to the axis by a dashed line: the inverted image of the pin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q3(b)(ii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   335,
+   165,
+   500,
+   293
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q4-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q4-b-i-scheme.png",
+  "md5": "aac82b42cbbca25db0b10aadddb4cd30",
+  "alt": "The marking scheme's graph: volume (cm³) on the y-axis from 0 to 450 against temperature (K) on the x-axis from 0 to 300, with six points at (50, 75), (100, 150), (150, 225), (200, 300), (250, 375) and (300, 450) joined by a straight line.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q4(b)(i)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 12,
+  "sourceRect": [
+   105,
+   248,
+   476,
+   468
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q6-b-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q6-b-iii-paper.png",
+  "md5": "382110bc7a9b1cd8c1887e1d8538272b",
+  "alt": "Figure 12: a transformer drawn as a square grey frame with a coil of wire wound round its left side, joined to two leads labelled input, and a coil wound round its right side, joined to two leads labelled output. A points to the left coil, B to the top of the frame and C to the right coil.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q6(b)(iii)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   360,
+   535,
+   558,
+   668
+  ]
+ },
+ "physics-and-chemistry-2023-ol-q6-d-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q6-d-i-scheme.png",
+  "md5": "1614a54e2858b85efa26a3a296174065",
+  "alt": "The marking scheme's diagram: a wave drawn as a smooth curve with two crests, and a double-headed arrow labelled wavelength drawn from the top of one crest to the top of the next.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q6(d)(i)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 16,
+  "sourceRect": [
+   140,
+   138,
+   430,
+   264
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2023-ol-q8-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q8-b-i-scheme.png",
+  "md5": "9432dd08d9b36d570d99f76b9075c8e9",
+  "alt": "The marking scheme's three accepted drawings of BF3, separated by \"or\": a dot-and-cross diagram with B at the centre and three F atoms around it, each joined to B by a dot and a cross; three circles for F overlapping a central circle for B, with a dot and a cross in each overlap; and a structural formula with B at the centre joined by single lines to three F atoms.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 OL Q8(b)(i)",
+  "year": 2023,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 19,
+  "sourceRect": [
+   60,
+   556,
+   558,
+   735
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q1-a-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q1-a-scheme.png",
+  "md5": "2adedd593d7ce1c96230e85df6051878",
+  "alt": "The marking scheme's alternative: F is proportional to G M m over d squared, followed by the words \"correct notation\".",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q1(a)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   60,
+   140,
+   160,
+   187
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q1-q-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q1-q-paper.png",
+  "md5": "0b7bc72e48388c658b4ce4d5b96c5ac3",
+  "alt": "The paper's line for Q1(q): hydrogen-2 (mass number 2, atomic number 1) plus hydrogen-3 (mass number 3, atomic number 1) gives helium-4 (mass number 4, atomic number 2) plus X. Identify X.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q1(q)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   110,
+   695,
+   455,
+   714
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q10-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-b-ii-paper.png",
+  "md5": "2429cdc4047e7db18bd24f56ed925410",
+  "alt": "The paper's list for Q10(a): metals arranged in order of their increasing ability to act as oxidising agents: K, Mg, Zn, Fe, Ni, Pb.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q10(b)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 12,
+  "sourceRect": [
+   110,
+   78,
+   525,
+   107
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q10-c-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-c-i-scheme.png",
+  "md5": "a67143ea771a6d0ea29592ef5ed794b1",
+  "alt": "The marking scheme's equation: O2(g) + 4H+(g) + 4e- gives 2H2O(l).",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q10(c)(i)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 26,
+  "sourceRect": [
+   60,
+   706,
+   200,
+   742
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q10-c-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-c-ii-scheme.png",
+  "md5": "8199fee0bc6aae89f5ea39c971500551",
+  "alt": "The marking scheme's equation: 2H2(g) gives 4H+(g) + 4e-.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q10(c)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 27,
+  "sourceRect": [
+   60,
+   78,
+   200,
+   112
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q12-c-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q12-c-iv-scheme.png",
+  "md5": "f6d128ad8376abf060f06034b3a0fdaf",
+  "alt": "The marking scheme's working, five lines each [2]: 2N2 + 6O2 + 2H2 gives 4HNO3, ΔH = -696.4; 4HNO3 gives 2N2O5 + 2H2O, ΔH = 153.2; 2H2O gives 2H2 + O2, ΔH = 571.6; 2N2 + 5O2 gives 2N2O5, ΔH = 28.4; N2 + 2½O2 gives N2O5, ΔH = 14.2 kJ mol-1.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q12(c)(iv)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 31,
+  "sourceRect": [
+   60,
+   364,
+   525,
+   462
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q3-b-i-a-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-i-a-scheme.png",
+  "md5": "bd83fc9d6c392a3f4fc2e2662cb651ed",
+  "alt": "The marking scheme's working: 1/f = 1/u + 1/v, or 1/40 = 1/30 + 1/v; then 1/v = -1/120; then v = 120 cm.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q3(b)(i)(a)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   88,
+   324,
+   230,
+   384
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q3-b-i-b-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-i-b-scheme.png",
+  "md5": "582ac7f82dc90ca4b2855cd1fd116f42",
+  "alt": "The marking scheme's working: m = v/u, or m = 120/30 = 4; then height of object = 18/4 = 4.5 cm.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q3(b)(i)(b)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   88,
+   433,
+   245,
+   480
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q3-b-iii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-iii-scheme.png",
+  "md5": "e6d36bf915e1c1f50039638a279354fc",
+  "alt": "The marking scheme's working: v = 90 cm; 1/f = 1/u + 1/v, or 1/f = 1/30 + 1/90 = 4/90; f = 22.5 cm.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q3(b)(iii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   30,
+   592,
+   180,
+   650
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q4-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q4-b-i-scheme.png",
+  "md5": "1ed616127b7805d0050ecac436f703d8",
+  "alt": "The marking scheme's working: m = (y2 - y1)/(x2 - x1); m = (9.95 - 5.1) x 10^3 over (4 - 2), about 2.425 x 10^3; PV = nRT, T = PV/nR; T = slope/R = 2.425 x 10^3 over 8.31, about 292 K.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q4(b)(i)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   30,
+   600,
+   530,
+   700
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q5-c-ii-a-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q5-c-ii-a-scheme.png",
+  "md5": "73ca4cf33e48b4ab8782d2ba41bcd020",
+  "alt": "The marking scheme's working: Np/Ns = Vp/Vs; 9200/Ns = 230/6; Ns = 240 turns.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q5(c)(ii)(a)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 14,
+  "sourceRect": [
+   80,
+   194,
+   180,
+   258
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q6-a-iii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-iii-scheme.png",
+  "md5": "f8c252f5ee170971655153088fad4150",
+  "alt": "The marking scheme's alternative: sin i over sin r = constant.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q6(a)(iii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 15,
+  "sourceRect": [
+   315,
+   250,
+   395,
+   292
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q6-a-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-iv-scheme.png",
+  "md5": "68fd63489be89b2012a7c7fdbbb8688e",
+  "alt": "The marking scheme's working: n = sin 66 over sin 40.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q6(a)(iv)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 15,
+  "sourceRect": [
+   60,
+   306,
+   125,
+   331
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q6-a-vi-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-vi-scheme.png",
+  "md5": "e8ccfe56531449a88b644d07c81e88d5",
+  "alt": "The marking scheme's formula: n = 1 over sin C.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q6(a)(vi)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 15,
+  "sourceRect": [
+   60,
+   421,
+   115,
+   447
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q6-c-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-c-iii-paper.png",
+  "md5": "ccd198065e65b0022a4f8e9787c1b98d",
+  "alt": "The apparatus of Q6(c): a U-shaped magnet standing on an electronic balance, its two poles labelled Y (left) and X (right); a wire carrying a current I, its direction shown by arrows, runs between the poles.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q6(c)(iii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   349,
+   38,
+   585,
+   207
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q7-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-b-ii-scheme.png",
+  "md5": "2d1508713bfd2084765e3103f63164d3",
+  "alt": "The marking scheme's three orbital boxes: the first holds two arrows, one up and one down; the second and third each hold one arrow pointing up.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q7(b)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 19,
+  "sourceRect": [
+   100,
+   219,
+   285,
+   242
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q7-c-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-c-i-paper.png",
+  "md5": "b5ce08b0340693b855afc7d6845b23d5",
+  "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q7(c)(i)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   110,
+   217,
+   525,
+   243
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q7-c-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-c-ii-paper.png",
+  "md5": "b5ce08b0340693b855afc7d6845b23d5",
+  "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q7(c)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   110,
+   217,
+   525,
+   243
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q7-j-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-j-i-paper.png",
+  "md5": "2bcba356fec42a3de99f54a93008cb1e",
+  "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q7(j)(i)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   110,
+   441,
+   475,
+   461
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q7-j-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-j-ii-paper.png",
+  "md5": "2bcba356fec42a3de99f54a93008cb1e",
+  "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q7(j)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   110,
+   441,
+   475,
+   461
+  ]
+ },
+ "physics-and-chemistry-2024-hl-q8-a-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q8-a-ii-scheme.png",
+  "md5": "e585648b073645f794c64fad3ecd17f6",
+  "alt": "The marking scheme's equation: Na+(g) gives Na2+(g) plus an electron.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q8(a)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 22,
+  "sourceRect": [
+   60,
+   228,
+   175,
+   250
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q8-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q8-b-ii-scheme.png",
+  "md5": "a559cc2a3f46b7c9131a6e2537139991",
+  "alt": "The marking scheme's line: relative to 1/12th the mass of a C-12 isotope.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q8(b)(ii)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 23,
+  "sourceRect": [
+   60,
+   198,
+   285,
+   223
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-hl-q9-b-xi-a-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q9-b-xi-a-scheme.png",
+  "md5": "d31e9cb1a0ea8650d032d6761ad31051",
+  "alt": "The marking scheme's first route: M1V1/n1 = M2V2/n2; 13.2 x 0.15 over 1 = 25 x M2 over 2; M2 = 0.1584 moles per litre; each line [3].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 HL Q9(b)(xi)(a)",
+  "year": 2024,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 25,
+  "sourceRect": [
+   88,
+   482,
+   530,
+   545
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q1-o-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q1-o-scheme.png",
+  "md5": "4bb819b80abf941557d48902d0763ef8",
+  "alt": "The marking scheme's formula: E equals minus d phi over d t.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q1(o)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   98,
+   670,
+   148,
+   693
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q10-viii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q10-viii-scheme.png",
+  "md5": "7efd36ece210f730a542ebc85448558e",
+  "alt": "The marking scheme's first route: M1V1/n1 = M2V2/n2; 17.8 x 0.12 over 1 = 20 x M2 over 1; M2 = 0.107 moles per litre; each line [3].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q10(viii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 24,
+  "sourceRect": [
+   65,
+   108,
+   560,
+   218
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q11-a-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q11-a-ii-scheme.png",
+  "md5": "abcff46905dde5e9c90ae45424f87219",
+  "alt": "The marking scheme's two structures, either side of \"Or\": a straight chain of four carbon atoms with ten hydrogen atoms; and a chain of three carbon atoms with a CH3 group on the middle one.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q11(a)(ii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 25,
+  "sourceRect": [
+   70,
+   220,
+   180,
+   348
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q12-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-i-paper.png",
+  "md5": "65bef82334ceafaa660218045564c944",
+  "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q12(a)(i)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   418,
+   98,
+   545,
+   368
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q12-a-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-iii-paper.png",
+  "md5": "65bef82334ceafaa660218045564c944",
+  "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q12(a)(iii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   418,
+   98,
+   545,
+   368
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q12-a-v-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-a-v-scheme.png",
+  "md5": "75da77fe3ef5d62cc15a2a28c177ce1f",
+  "alt": "The marking scheme's answer: (It turns moist) blue litmus paper red / (mix with water and add) universal indicator.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q12(a)(v)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 27,
+  "sourceRect": [
+   95,
+   454,
+   560,
+   469
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q12-c-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q12-c-i-scheme.png",
+  "md5": "785c00802336f577bd22407f88c8fe43",
+  "alt": "The marking scheme's completed table: for nitrogen, chlorine and sulfur, the formulas NH3, HCl and H2S; the names ammonia, hydrogen chloride and hydrogen sulfide; the shapes pyramidal, linear and v-shaped.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q12(c)(i)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 29,
+  "sourceRect": [
+   70,
+   104,
+   530,
+   214
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2024-ol-q2-c-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q2-c-ii-paper.png",
+  "md5": "ebe8ebbd8916c05ffd67fe82a948671d",
+  "alt": "The paper's equation: g equals G M over r squared.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q2(c)(ii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   300,
+   436,
+   380,
+   471
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q2-c-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q2-c-iii-paper.png",
+  "md5": "ebe8ebbd8916c05ffd67fe82a948671d",
+  "alt": "The paper's equation: g equals G M over r squared.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q2(c)(iii)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   300,
+   436,
+   380,
+   471
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q3-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q3-b-i-paper.png",
+  "md5": "77083b826cd957c02162c0142584a1e0",
+  "alt": "Figure 6: a semicircular glass block, flat side up, with a dashed normal at the centre of the flat face. A ray inside the glass meets the flat face at the centre and leaves along the face; the angle between the ray in the glass and the normal is marked X.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q3(b)(i)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   385,
+   219,
+   545,
+   333
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q4-c-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q4-c-i-paper.png",
+  "md5": "2d06acf669864281597b9f46fc2ed7f3",
+  "alt": "The paper's list of five terms: temperature, pressure, mass, volume, inversely.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q4(c)(i)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   105,
+   345,
+   455,
+   367
+  ]
+ },
+ "physics-and-chemistry-2024-ol-q5-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q5-b-i-scheme.png",
+  "md5": "a9a5e07f3c6498fbffb7d7031a8d4484",
+  "alt": "The marking scheme's fractions: charge over voltage, or Q over V.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 OL Q5(b)(i)",
+  "year": 2024,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   243,
+   480,
+   300,
+   510
+  ],
+  "solution": true
+ },
  "physics-and-chemistry-2025-hl-q10-b-iii-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q10-b-iii-paper.png",
   "md5": "56a2445966c8bade2b417c3a8790c782",

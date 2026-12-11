@@ -750,7 +750,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aedbadcec7a28193a0fdf13029b6fd5c",
           "alt": "Apparatus for preparing a gas: a dropping funnel of water above a conical flask holding lumps of a solid labelled Y; a delivery tube runs from the flask to an upturned gas jar standing in a trough of water.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1761,7 +1762,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "edf3007c2906dbc450bc57f5e21af048",
           "alt": "A constant volume gas thermometer: a round glass bulb joined by a narrow tube, labelled C, to a U-tube holding a liquid whose open arm rises above it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3684,7 +3686,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "56a2445966c8bade2b417c3a8790c782",
           "alt": "The two cells of Q10(b). Cell A: a zinc electrode in ZnSO4 and a magnesium electrode in a solution labelled X, joined through a galvanometer G. Cell B: a zinc electrode in ZnCl2 and a silver electrode in AgCl, joined through G.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3730,7 +3733,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bd6a427f9f6ede1db352ac3b2f86e896",
           "alt": "The paper's sentence opening Q10(c), with the words \"inert electrodes\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3847,7 +3851,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "386ba9ed021605b95436548574ebb6fc",
           "alt": "The apparatus of Q11(a): a test tube clamped over a Bunsen burner, with glass wool soaked in X at its closed end and a solid labelled Y heated in the middle; a delivery tube leads to an inverted tube of ethene collected over water.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4001,7 +4006,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4023,7 +4029,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
     figure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-ii-scheme",
@@ -4092,7 +4099,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5099,7 +5107,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd06b54379d38fc368c73cef10549cf0",
           "alt": "The circuit for Q5(a): a battery, a meter labelled Y and a variable resistor labelled Z in series with a resistor R, and a meter labelled X connected across R.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5131,7 +5140,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd06b54379d38fc368c73cef10549cf0",
           "alt": "The circuit for Q5(a): a battery, a meter labelled Y and a variable resistor labelled Z in series with a resistor R, and a meter labelled X connected across R.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5510,7 +5520,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4ed3b52c59248c61b217b8194c20937d",
           "alt": "The strip of radiation types in Q6(b), in order of increasing wavelength: gamma, X-rays, ultraviolet, a narrow band labelled A, infrared, a narrow band labelled B, and radio (radar, TV, FM, AM).",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5566,7 +5577,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "01c3457c4797683b52862698fa57fe22",
           "alt": "The paper's sentence before Q6(b)(v), with the word \"photons\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5938,7 +5950,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "658f670de24bf329484a6e1a8649b954",
           "alt": "The paper's line for Q7(a), ending with the ion: Fe with mass number 56, atomic number 26 and charge 3+.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6663,5 +6676,7216 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-a", topicId: "physics-and-chemistry-0-4", conceptId: "2024-hl-q1-a",
+    section: "I", questionRef: "2024 HL Q1(a)",
+    questionText: "State Newton’s law of gravitation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "force between (any) two (point) masses is proportional to the product of their masses and inversely proportional to the square of the distance (between their centres)", marks: 6, contextNote: "The scheme prices the law [4+2]. It also accepts the law as a formula with correct notation, shown below." },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q1-a-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q1-a-scheme.png",
+          "srcHash": "2adedd593d7ce1c96230e85df6051878",
+          "alt": "The marking scheme's alternative: F is proportional to G M m over d squared, followed by the words \"correct notation\".",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-b", topicId: "physics-and-chemistry-0-1", conceptId: "2024-hl-q1-b",
+    section: "I", questionRef: "2024 HL Q1(b)",
+    questionText: "Velocity and mass are both physical quantities. Explain how the addition of velocities is different to the addition of masses.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "velocity is a vector", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "mass is a scalar", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-c", topicId: "physics-and-chemistry-0-0", conceptId: "2024-hl-q1-c",
+    section: "I", questionRef: "2024 HL Q1(c)",
+    questionText: "The diagram on the right shows a golf ball at rest on a horizontal surface 1.5 m from a hole. A golfer hits the ball so that it moves horizontally with an initial velocity of 1.2 m s⁻¹. The ball decelerates at 0.4 m s⁻² as it travels to the hole. Calculate the velocity of the ball when it reaches the edge of the hole.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "v²= u² + 2as / v² =1.2² + 2(-0.4)(1.5)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "v = 0.49 (ms⁻¹)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-d", topicId: "physics-and-chemistry-0-8", conceptId: "2024-hl-q1-d",
+    section: "I", questionRef: "2024 HL Q1(d)",
+    questionText: "Calculate how much work is done when a mass of 60 kg is raised vertically to a height of 8 m.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "W =Fs or W =mgh", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "W = 60x9.8x8 = 4704(J)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-e", topicId: "physics-and-chemistry-5-9", conceptId: "2024-hl-q1-e",
+    section: "I", questionRef: "2024 HL Q1(e)",
+    questionText: "One property of electromagnetic waves is that they are transverse waves. State two other properties.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "travel at the speed of light / can be diffracted / can be polarized / can travel in a vacuum etc", marks: null, group: {"claimMax":2,"perOption":4,"options":["travel at the speed of light","can be diffracted","can be polarized","can travel in a vacuum etc"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-f", topicId: "physics-and-chemistry-7-0", conceptId: "2024-hl-q1-f",
+    section: "I", questionRef: "2024 HL Q1(f)",
+    questionText: "A beam of electrons can undergo interference. What information about electrons can be deduced from this fact?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(electrons) have wave properties", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-g", topicId: "physics-and-chemistry-4-0", conceptId: "2024-hl-q1-g",
+    section: "I", questionRef: "2024 HL Q1(g)",
+    questionText: "In order to probe muscle tissue in the human body ultrasound waves with a wavelength of 0.4 mm and a speed of 1580 m s⁻¹ are used. Calculate the frequency of this ultrasound wave.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "f =c/λ", marks: 4, contextNote: "The scheme also accepts the values substituted into the formula." },
+    { id: "r2", kind: "point", verbatim: "f = 3.95 x10⁶ (Hz)", marks: 2, contextNote: "[incorrect power of 10 …(-1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-h", topicId: "physics-and-chemistry-3-0", conceptId: "2024-hl-q1-h",
+    section: "I", questionRef: "2024 HL Q1(h)",
+    questionText: "The graph on the right shows the displacement s of a wave over time t. What is (i) the amplitude, (ii) the frequency of this wave?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "amplitude = 8 (m)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "frequency = 0.1 (Hz)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-i", topicId: "physics-and-chemistry-1-2", conceptId: "2024-hl-q1-i",
+    section: "I", questionRef: "2024 HL Q1(i)",
+    questionText: "What thermometric property is used when calibrating (i) a constant volume gas thermometer, (ii) a mercury thermometer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pressure", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "length / height / volume (of a column of mercury)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-j", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q1-j",
+    section: "I", questionRef: "2024 HL Q1(j)",
+    questionText: "Explain what is meant by Brownian motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "movement of visible particles/molecules due to collisions with invisible particle or molecules suspended in a liquid or gas / rapid/continuous /random/straight line/zig-zag motion of small particles or molecules", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-k", topicId: "physics-and-chemistry-1-2", conceptId: "2024-hl-q1-k",
+    section: "I", questionRef: "2024 HL Q1(k)",
+    questionText: "What are the two reference temperatures used to set up the Kelvin scale of temperature?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "triple point of water / 273.16 K / 0.01℃", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "absolute zero / 0 K / -273.15 ℃", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-l", topicId: "physics-and-chemistry-1-2", conceptId: "2024-hl-q1-l",
+    section: "I", questionRef: "2024 HL Q1(l)",
+    questionText: "Explain how the graph shown on the right can be used to estimate a value for absolute zero on the Celsius scale.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "extend the line until it intersects the temperature axis / read absolute zero from intersection with temperature axis", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-m", topicId: "physics-and-chemistry-6-11", conceptId: "2024-hl-q1-m",
+    section: "I", questionRef: "2024 HL Q1(m)",
+    questionText: "Three resistors 2 Ω, 3 Ω and 4 Ω are arranged in parallel. Calculate the total resistance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1/R = 1/2 + 1/3 + 1/4 = 13/12", marks: 4, contextNote: "The scheme also accepts the formula for resistors in parallel written in symbols." },
+    { id: "r2", kind: "point", verbatim: "R =12/13 = 0.923(Ω)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-n", topicId: "physics-and-chemistry-6-7", conceptId: "2024-hl-q1-n",
+    section: "I", questionRef: "2024 HL Q1(n)",
+    questionText: "State two properties of a parallel-plate capacitor which determine the amount of charge it can store.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "area (of overlap) of plates / distance between plates / dielectric or material between plates", marks: null, group: {"claimMax":2,"perOption":4,"options":["area (of overlap) of plates","distance between plates","dielectric or material between plates"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-o", topicId: "physics-and-chemistry-6-16", conceptId: "2024-hl-q1-o",
+    section: "I", questionRef: "2024 HL Q1(o)",
+    questionText: "State Faraday’s law of electromagnetic induction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "emf induced", marks: 4, route: "words" },
+    { id: "r2", kind: "point", verbatim: "is proportional to the rate of change of magnetic flux", marks: 2, route: "words" },
+    { id: "r3", kind: "point", verbatim: "E", marks: 4, route: "symbols" },
+    { id: "r4", kind: "point", verbatim: "∝ d∅/dt", marks: 2, route: "symbols" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-p", topicId: "physics-and-chemistry-6-14", conceptId: "2024-hl-q1-p",
+    section: "I", questionRef: "2024 HL Q1(p)",
+    questionText: "Draw the magnetic field around a current-carrying solenoid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "lines going through center of the solenoid and curving from ends", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "direction shown", marks: 2, contextNote: "[lines not through center (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-q", topicId: "physics-and-chemistry-7-7", conceptId: "2024-hl-q1-q",
+    section: "I", questionRef: "2024 HL Q1(q)",
+    questionText: "A deuterium nucleus and a tritium nucleus fuse together to form a helium nucleus and particle X as shown by the equation:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "₀¹n / neutron", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q1-q-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q1-q-paper.png",
+          "srcHash": "0b7bc72e48388c658b4ce4d5b96c5ac3",
+          "alt": "The paper's line for Q1(q): hydrogen-2 (mass number 2, atomic number 1) plus hydrogen-3 (mass number 3, atomic number 1) gives helium-4 (mass number 4, atomic number 2) plus X. Identify X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q1-r", topicId: "physics-and-chemistry-7-7", conceptId: "2024-hl-q1-r",
+    section: "I", questionRef: "2024 HL Q1(r)",
+    questionText: "State the principle of mass-energy conservation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(In nuclear reactions) the mass plus energy of the reactants", marks: 4, route: "words" },
+    { id: "r2", kind: "point", verbatim: "equals the mass plus energy of the products", marks: 2, route: "words" },
+    { id: "r3", kind: "point", verbatim: "E = mc²", marks: 4, route: "equation" },
+    { id: "r4", kind: "point", verbatim: "notation", marks: 2, route: "equation" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-a-i", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-a-i",
+    section: "II", questionRef: "2024 HL Q10(a)(i)",
+    questionText: "What is the electrochemical series?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "a list of elements arranged in order", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "of their tendency to lose electrons/ of their standard electrode potentials / decreasing ease of oxidation.", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-a-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-a-ii",
+    section: "II", questionRef: "2024 HL Q10(a)(ii)",
+    stem: "The following is a list of metals arranged in order of their increasing ability to act as oxidising agents: K Mg Zn Fe Ni Pb",
+    questionText: "What is an oxidising agent in terms of electron transfer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "gains electrons", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-a-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-a-iii",
+    section: "II", questionRef: "2024 HL Q10(a)(iii)",
+    stem: "The following is a list of metals arranged in order of their increasing ability to act as oxidising agents: K Mg Zn Fe Ni Pb",
+    questionText: "Explain why potassium (K) is such a poor oxidising agent.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(potassium) has one electron in its outermost shell / which it tends to lose", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-a-iv", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-a-iv",
+    section: "II", questionRef: "2024 HL Q10(a)(iv)",
+    stem: "The following is a list of metals arranged in order of their increasing ability to act as oxidising agents: K Mg Zn Fe Ni Pb",
+    questionText: "Which of the metals will form the least stable oxide? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Pb", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "it has least tendency to give away electrons / lowest on the list", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-b-i-a", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-b-i-a",
+    section: "II", questionRef: "2024 HL Q10(b)(i)(a)",
+    stem: "Cadmium metal tends to form Cd²⁺ ions. When a zinc metal strip is placed in a solution of CdCl₂ cadmium metal is deposited on the strip. When a strip of cadmium metal is placed in a solution of Ni(NO₃)₂ nickel metal is deposited on the strip.",
+    questionText: "Write an equation to represent the reaction of CdCl₂ with zinc,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "CdCl₂ + Zn", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "→ Cd + ZnCl₂", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-b-i-b", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-b-i-b",
+    section: "II", questionRef: "2024 HL Q10(b)(i)(b)",
+    stem: "Cadmium metal tends to form Cd²⁺ ions. When a zinc metal strip is placed in a solution of CdCl₂ cadmium metal is deposited on the strip. When a strip of cadmium metal is placed in a solution of Ni(NO₃)₂ nickel metal is deposited on the strip.",
+    questionText: "Write an equation to represent the reaction of cadmium with Ni(NO₃)₂.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Cd + Ni(NO₃)₂", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "→ Ni + Cd(NO₃)₂", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-b-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-b-ii",
+    section: "II", questionRef: "2024 HL Q10(b)(ii)",
+    stem: "Cadmium metal tends to form Cd²⁺ ions. When a zinc metal strip is placed in a solution of CdCl₂ cadmium metal is deposited on the strip. When a strip of cadmium metal is placed in a solution of Ni(NO₃)₂ nickel metal is deposited on the strip.",
+    questionText: "What can you conclude about the position of cadmium in the above list of metals? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "cadmium comes after Zn in the list and before nickel / Zn, Cd, Ni", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "zinc displaces cadmium from its salt /cadmium displaces nickel from its salt", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q10-b-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-b-ii-paper.png",
+          "srcHash": "2429cdc4047e7db18bd24f56ed925410",
+          "alt": "The paper's list for Q10(a): metals arranged in order of their increasing ability to act as oxidising agents: K, Mg, Zn, Fe, Ni, Pb.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-c-i", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-c-i",
+    section: "II", questionRef: "2024 HL Q10(c)(i)",
+    stem: "In 2022, Bus Éireann introduced electric buses powered by hydrogen fuel cells. Hydrogen gas (H₂) is introduced at electrode X and oxygen gas (O₂) from the air at electrode Y as shown. The electrodes are inert and separated by an electrolyte membrane which allows H⁺ ions to pass through, but blocks electrons. The electrons pass through an external circuit producing a current. The chemical reactions involved are the reverse of those occurring in the electrolysis of water. At electrode Y the following reaction occurs: O2(g) + H⁺ + e⁻ → H₂O₍ₗ₎",
+    questionText: "Copy and balance this equation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Copy and balance this equation.", marks: 6, contextNote: "The scheme writes the balanced equation, shown below, and prices it [4+2].", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q10-c-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-c-i-scheme.png",
+          "srcHash": "a67143ea771a6d0ea29592ef5ed794b1",
+          "alt": "The marking scheme's equation: O2(g) + 4H+(g) + 4e- gives 2H2O(l).",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-c-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-c-ii",
+    section: "II", questionRef: "2024 HL Q10(c)(ii)",
+    stem: "In 2022, Bus Éireann introduced electric buses powered by hydrogen fuel cells. Hydrogen gas (H₂) is introduced at electrode X and oxygen gas (O₂) from the air at electrode Y as shown. The electrodes are inert and separated by an electrolyte membrane which allows H⁺ ions to pass through, but blocks electrons. The electrons pass through an external circuit producing a current. The chemical reactions involved are the reverse of those occurring in the electrolysis of water. At electrode Y the following reaction occurs: O2(g) + H⁺ + e⁻ → H₂O₍ₗ₎",
+    questionText: "Write an equation for the reaction occurring at electrode X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Write an equation for the reaction occurring at electrode X.", marks: 6, contextNote: "The scheme writes the equation, shown below, and prices it [4+2].", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q10-c-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q10-c-ii-scheme.png",
+          "srcHash": "8199fee0bc6aae89f5ea39c971500551",
+          "alt": "The marking scheme's equation: 2H2(g) gives 4H+(g) + 4e-.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-c-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-c-iii",
+    section: "II", questionRef: "2024 HL Q10(c)(iii)",
+    stem: "In 2022, Bus Éireann introduced electric buses powered by hydrogen fuel cells. Hydrogen gas (H₂) is introduced at electrode X and oxygen gas (O₂) from the air at electrode Y as shown. The electrodes are inert and separated by an electrolyte membrane which allows H⁺ ions to pass through, but blocks electrons. The electrons pass through an external circuit producing a current. The chemical reactions involved are the reverse of those occurring in the electrolysis of water. At electrode Y the following reaction occurs: O2(g) + H⁺ + e⁻ → H₂O₍ₗ₎",
+    questionText: "Which electrode is the anode? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "X", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "oxidation occurs at the anode/ electrons lost at anode", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-c-iv-a", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-c-iv-a",
+    section: "II", questionRef: "2024 HL Q10(c)(iv)(a)",
+    stem: "In 2022, Bus Éireann introduced electric buses powered by hydrogen fuel cells. Hydrogen gas (H₂) is introduced at electrode X and oxygen gas (O₂) from the air at electrode Y as shown. The electrodes are inert and separated by an electrolyte membrane which allows H⁺ ions to pass through, but blocks electrons. The electrons pass through an external circuit producing a current. The chemical reactions involved are the reverse of those occurring in the electrolysis of water. At electrode Y the following reaction occurs: 0.2 moles of water are formed by a fuel cell.",
+    questionText: "Calculate how many Faradays of electricity are transferred,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.4 moles of electrons => 0.4 (Faradays)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q10-c-iv-b", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q10-c-iv-b",
+    section: "II", questionRef: "2024 HL Q10(c)(iv)(b)",
+    stem: "In 2022, Bus Éireann introduced electric buses powered by hydrogen fuel cells. Hydrogen gas (H₂) is introduced at electrode X and oxygen gas (O₂) from the air at electrode Y as shown. The electrodes are inert and separated by an electrolyte membrane which allows H⁺ ions to pass through, but blocks electrons. The electrons pass through an external circuit producing a current. The chemical reactions involved are the reverse of those occurring in the electrolysis of water. At electrode Y the following reaction occurs: 0.2 moles of water are formed by a fuel cell.",
+    questionText: "Calculate how many coulombs of charge pass.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.4 x 96485.3383 = 38594.13532(C) / 38594(C)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-a-i", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-a-i",
+    section: "II", questionRef: "2024 HL Q11(a)(i)",
+    questionText: "Identify the compounds A, B, C & D as being aliphatic or aromatic compounds.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "aromatic: A", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "D", marks: 4, contextNote: "The scheme prints \"aromatic: A & D\"." },
+    { id: "r3", kind: "point", verbatim: "aliphatic: B", marks: 2 },
+    { id: "r4", kind: "point", verbatim: "C", marks: 2, contextNote: "The scheme prints \"aliphatic: B & C\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-a-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-a-ii",
+    section: "II", questionRef: "2024 HL Q11(a)(ii)",
+    questionText: "Write a molecular formula for compound B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C₆H₁₂", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-a-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-a-iii",
+    section: "II", questionRef: "2024 HL Q11(a)(iii)",
+    questionText: "Name the homologous series of each of the compounds which have the functional groups E, F, G & H.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "E= aldehydes", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "F= alcohols", marks: 4 },
+    { id: "r3", kind: "point", verbatim: "G = alkynes", marks: 2 },
+    { id: "r4", kind: "point", verbatim: "H= ketones", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-i", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-i",
+    section: "II", questionRef: "2024 HL Q11(b)(i)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+    questionText: "Identify solid Q.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "calcium dicarbide /CaC₂", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-ii",
+    section: "II", questionRef: "2024 HL Q11(b)(ii)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+    questionText: "Write a balanced equation for the reaction occurring.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "CaC₂ + 2H₂O →", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "C₂H₂ + Ca(OH)₂", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-iii",
+    section: "II", questionRef: "2024 HL Q11(b)(iii)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+    questionText: "Describe the colour change observed when ethyne gas is passed through a test tube of bromine solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yellow/brown", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "to colourless/decolourised", marks: 2, contextNote: "[correct colours reversed ....3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-iv",
+    section: "II", questionRef: "2024 HL Q11(b)(iv)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+    questionText: "What does this colour change indicate about ethyne?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(ethyne is) unsaturated", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-v", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-v",
+    section: "II", questionRef: "2024 HL Q11(b)(v)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q. Ethyne undergoes the three reactions shown in the diagram below.",
+    questionText: "Name the main products X, Y and Z of each reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "X = ethene /C₂H₄", marks: 5 },
+    { id: "r2", kind: "point", verbatim: "Y = ethanal /CH₃CHO", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "Z = tetrachloroethane /C₂H₂Cl₄", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-vi", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-vi",
+    section: "II", questionRef: "2024 HL Q11(b)(vi)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q. Ethyne undergoes the three reactions shown in the diagram below.",
+    questionText: "Classify the reactions resulting in the products X and Y as being either an oxidation, reduction, hydrogenation or a substitution reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "X = hydrogenation", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "Y = oxidation", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q11-b-vii", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q11-b-vii",
+    section: "II", questionRef: "2024 HL Q11(b)(vii)",
+    stem: "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q. Ethyne undergoes the three reactions shown in the diagram below.",
+    questionText: "If compound X undergoes a hydration reaction, what will the product of the reaction be?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethanol / C₂H₅OH", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-i",
+    section: "II", questionRef: "2024 HL Q12(a)(i)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "State two ways in which hydrogen atoms can be energised.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "heating / passing an electric current through", marks: null, group: {"claimMax":2,"perOption":4,"options":["heating","passing an electric current through"],"perOptionSteps":[4,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-ii",
+    section: "II", questionRef: "2024 HL Q12(a)(ii)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "A photon in the visible region of the electromagnetic spectrum is emitted. Identify the transition involved.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "B / n=3 to n=2 / E₃ – E₂", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-iii",
+    section: "II", questionRef: "2024 HL Q12(a)(iii)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "What colour is this line in the emission spectrum of hydrogen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "red", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-iv",
+    section: "II", questionRef: "2024 HL Q12(a)(iv)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "What name is given to this series of lines in the visible region of the spectrum?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Balmer (series)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-v", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-v",
+    section: "II", questionRef: "2024 HL Q12(a)(v)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "Write an equation to show the relationship between the energy lost by the electron during the transition and the frequency of the emitted photon of radiation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ΔE = hf / E(lost) = hf", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-a-vi", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q12-a-vi",
+    section: "II", questionRef: "2024 HL Q12(a)(vi)",
+    stem: "Some of the energy levels in an atom of hydrogen are shown. An energised hydrogen atom can emit photons with certain discrete frequencies. Three possible transitions A, B & C of the electrons in an atom of hydrogen are shown.",
+    questionText: "The energy lost by an electron is 3.028 × 10⁻¹⁹ J during a transition. Calculate the frequency of the light emitted.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3.028 × 10⁻¹⁹ = (6.626× 10⁻³⁴)f", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "4.57 × 10¹⁴Hz", marks: 2, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-i",
+    section: "II", questionRef: "2024 HL Q12(b)(i)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "How many moles of water are produced?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1 mole H₂O = 18(g)", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "0.0175 (moles)", marks: 1, contextNote: "The scheme divides the mass of water by 18." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-ii",
+    section: "II", questionRef: "2024 HL Q12(b)(ii)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "How many grams of Mg(OH)₂ is present in the mixture?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1 mole Mg(OH)₂ = 58(g)", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "0.0175 x 58 = 1.015(g )", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-iii",
+    section: "II", questionRef: "2024 HL Q12(b)(iii)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "What mass of MgO is in the mixture?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "4.8 – 1.015 = 3.785(g)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-iv",
+    section: "II", questionRef: "2024 HL Q12(b)(iv)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "How many moles of CO₂ are required for each of the reactions above?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.094625 (moles of CO₂)", marks: 3, contextNote: "The scheme divides the mass of MgO by its relative molecular mass." },
+    { id: "r2", kind: "point", verbatim: "0.0175 (moles of CO₂)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-v", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-v",
+    section: "II", questionRef: "2024 HL Q12(b)(v)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "What is the total volume of CO₂ at STP that is required?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.112125 x22.4 = 2.5116(L)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-b-vi", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-b-vi",
+    section: "II", questionRef: "2024 HL Q12(b)(vi)",
+    stem: "A mixture of magnesium oxide MgO and magnesium hydroxide Mg(OH)₂ has a mass of 4.8 g. The mixture is reacted with CO₂ to form MgCO₃ according to the following equations: MgO + CO₂ → MgCO₃ Mg(OH)₂ + CO₂ → MgCO₃ + H₂O The mass of water produced is 0.315 g.",
+    questionText: "What mass of MgCO₃ in total is produced?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "RMM MgCO₃ = 84", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "0.112125 x 84 = 9.4185(g)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-c-i",
+    section: "II", questionRef: "2024 HL Q12(c)(i)",
+    questionText: "Define heat of combustion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heat change or involved when one mole of a substance", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "is burned in excess oxygen / is burned completely", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-c-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-c-ii",
+    section: "II", questionRef: "2024 HL Q12(c)(ii)",
+    stem: "The following balanced equation represents the complete combustion of methanol: 2CH₃OH₍ₗ₎ + 3O2(g) → 2CO2(g) + 4H₂O₍ₗ₎",
+    questionText: "How many moles of oxygen are required for the complete combustion of 1 mole of methanol?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1.5 (moles)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-c-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-c-iii",
+    section: "II", questionRef: "2024 HL Q12(c)(iii)",
+    questionText: "Are combustion reactions exothermic or endothermic?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "exothermic", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-c-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q12-c-iv",
+    section: "II", questionRef: "2024 HL Q12(c)(iv)",
+    stem: "The combustion of nitrogen can be represented by 2N2(g) + 5O2(g) → 2N₂O5(g)",
+    questionText: "Calculate the heat of combustion of N₂ from the following data:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2N2(g) + 6O2(g) + 2H2(g) →4HNO₃₍ₗ₎ ΔH = - 696.4 kJmol⁻¹", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "4HNO₃₍ₗ₎→2N₂O5(g) + 2H₂O₍ₗ₎ ΔH = 153.2 kJmol⁻¹", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "ΔH = 571.6 kJ mol⁻¹", marks: 2, contextNote: "The scheme's equation for this line is shown below." },
+    { id: "r4", kind: "point", verbatim: "ΔH = 28.4 kJ mol⁻¹", marks: 2, contextNote: "The scheme's equation for this line is shown below." },
+    { id: "r5", kind: "point", verbatim: "ΔH = 14.2 kJ mol⁻¹", marks: 2, contextNote: "The scheme's equation for this line is shown below." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q12-c-iv-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q12-c-iv-scheme.png",
+          "srcHash": "f6d128ad8376abf060f06034b3a0fdaf",
+          "alt": "The marking scheme's working, five lines each [2]: 2N2 + 6O2 + 2H2 gives 4HNO3, ΔH = -696.4; 4HNO3 gives 2N2O5 + 2H2O, ΔH = 153.2; 2H2O gives 2H2 + O2, ΔH = 571.6; 2N2 + 5O2 gives 2N2O5, ΔH = 28.4; N2 + 2½O2 gives N2O5, ΔH = 14.2 kJ mol-1.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-d-i", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q12-d-i",
+    section: "II", questionRef: "2024 HL Q12(d)(i)",
+    stem: "In crystalline solids, particles are arranged in a regular repeating pattern.",
+    questionText: "What is this regular repeating pattern called?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "unit cell", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-d-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q12-d-ii",
+    section: "II", questionRef: "2024 HL Q12(d)(ii)",
+    stem: "In crystalline solids, particles are arranged in a regular repeating pattern. The structure of iodine, a molecular crystal is shown in the diagram on the right.",
+    questionText: "What are the attractive forces holding the iodine molecules together in the crystal?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Van Der Waals forces / London forces /dispersion forces", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-d-iii", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q12-d-iii",
+    section: "II", questionRef: "2024 HL Q12(d)(iii)",
+    stem: "In crystalline solids, particles are arranged in a regular repeating pattern. The structure of iodine, a molecular crystal is shown in the diagram on the right. Ice is another example of a molecular crystal, shown in the diagram below.",
+    questionText: "What type of intermolecular attraction holds the water molecules together in an ice crystal?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Hydrogen bonding / H bonding", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-d-iv", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q12-d-iv",
+    section: "II", questionRef: "2024 HL Q12(d)(iv)",
+    stem: "In crystalline solids, particles are arranged in a regular repeating pattern. The structure of iodine, a molecular crystal is shown in the diagram on the right. Ice is another example of a molecular crystal, shown in the diagram below.",
+    questionText: "Name two other types of crystal and give an example of each type.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "ionic / covalent / metallic", marks: null, group: {"claimMax":2,"perOption":3,"options":["ionic","covalent","metallic"]} },
+    { id: "r2", kind: "anyN", verbatim: "ionic: NaCl etc / covalent: diamond etc / metallic: copper etc", marks: null, group: {"claimMax":2,"perOption":1,"options":["ionic: NaCl etc","covalent: diamond etc","metallic: copper etc"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q12-d-v", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q12-d-v",
+    section: "II", questionRef: "2024 HL Q12(d)(v)",
+    stem: "In crystalline solids, particles are arranged in a regular repeating pattern. The structure of iodine, a molecular crystal is shown in the diagram on the right. Ice is another example of a molecular crystal, shown in the diagram below.",
+    questionText: "For any one of the crystal types you have stated in part (iv), describe how the particles are held in position.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "ionic: the particles are ions held by ionic bonds/electrostatic forces / covalent: atoms held by covalent bonds / metallic: metal atoms held by a sea of delocalised electrons", marks: null, group: {"claimMax":1,"perOption":4,"options":["ionic: the particles are ions held by ionic bonds/electrostatic forces","covalent: atoms held by covalent bonds","metallic: metal atoms held by a sea of delocalised electrons"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-i-a", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-i-a",
+    section: "I", questionRef: "2024 HL Q2(a)(i)(a)",
+    questionText: "What is meant by mass,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "amount of matter in an object / a measure of the resistance to movement", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-i-b", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-i-b",
+    section: "I", questionRef: "2024 HL Q2(a)(i)(b)",
+    questionText: "What is meant by acceleration?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "rate of change of velocity", marks: 3, contextNote: "The scheme also accepts the definition written as a formula in symbols." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-ii",
+    section: "I", questionRef: "2024 HL Q2(a)(ii)",
+    questionText: "State Newton’s second law of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the rate of change of momentum is proportional to", marks: 4, route: "words" },
+    { id: "r2", kind: "point", verbatim: "the force acting and (takes place) in the direction of the force", marks: 2, contextNote: "The scheme notes \"[Allow F=ma …4]\".", route: "words" },
+    { id: "r3", kind: "point", verbatim: "(mv-mu)/t ∝", marks: 4, route: "symbols" },
+    { id: "r4", kind: "point", verbatim: "F and in same direction", marks: 2, contextNote: "The scheme notes \"[Allow F=ma …4]\".", route: "symbols" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-iii", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-iii",
+    section: "I", questionRef: "2024 HL Q2(a)(iii)",
+    questionText: "Use Newton’s second law of motion to derive an equation which shows the relationship between force, mass and acceleration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "F ∝ (mv-mu)/t / F∝ m((v-u)/t)", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "F∝ m / F = kma / F = ma when k = 1 (in SI system)", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-iv-a", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-iv-a",
+    section: "I", questionRef: "2024 HL Q2(a)(iv)(a)",
+    stem: "The diagram on the right shows a jet engine. Air of mass 195 kg enters at X, is heated and then exits at Y. The speed of the air mass increases by 460 m s⁻¹ in 0.75 s as it passes through the engine.",
+    questionText: "Calculate the acceleration of the air mass,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "a = 460/0.75= 613.3ms⁻²", marks: 3, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-a-iv-b", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-a-iv-b",
+    section: "I", questionRef: "2024 HL Q2(a)(iv)(b)",
+    stem: "The diagram on the right shows a jet engine. Air of mass 195 kg enters at X, is heated and then exits at Y. The speed of the air mass increases by 460 m s⁻¹ in 0.75 s as it passes through the engine.",
+    questionText: "Calculate the force the air mass exerts on the engine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "F= (195)(613.3)≈119600 N(to the left)", marks: 3, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-b-i", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-b-i",
+    section: "I", questionRef: "2024 HL Q2(b)(i)",
+    stem: "An experiment to demonstrate the relationship between the acceleration a of a trolley when a force F is applied to it was carried out. The following data were collected. Each force F was applied to the trolley, which was initially at rest and the final velocity was measured. F (N) 0.50 0.75 1.00 1.25 1.50 2.00 a (ms⁻²) 3.0 4.6 6.0 7.4 8.9 11.9",
+    questionText: "Draw a graph, on graph paper, of acceleration against force.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "axes labelled", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "axes drawn with appropriate scales", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "points correctly plotted", marks: 3 },
+    { id: "r4", kind: "criterion", verbatim: "straight best fit line", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-b-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-b-ii",
+    section: "I", questionRef: "2024 HL Q2(b)(ii)",
+    stem: "An experiment to demonstrate the relationship between the acceleration a of a trolley when a force F is applied to it was carried out. The following data were collected. Each force F was applied to the trolley, which was initially at rest and the final velocity was measured. F (N) 0.50 0.75 1.00 1.25 1.50 2.00 a (ms⁻²) 3.0 4.6 6.0 7.4 8.9 11.9",
+    questionText: "Use your graph to calculate the mass that had been accelerated.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "slope = (y₂−y₁)/(x₂−x₁)= (6−3)/(1−0.5)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "mass = 0.17 kg", marks: 3, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-b-iii", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-b-iii",
+    section: "I", questionRef: "2024 HL Q2(b)(iii)",
+    stem: "An experiment to demonstrate the relationship between the acceleration a of a trolley when a force F is applied to it was carried out. The following data were collected. Each force F was applied to the trolley, which was initially at rest and the final velocity was measured. F (N) 0.50 0.75 1.00 1.25 1.50 2.00 a (ms⁻²) 3.0 4.6 6.0 7.4 8.9 11.9",
+    questionText: "The acceleration of the trolley was 3 m s⁻² for a time of 1.9 s. Calculate the final velocity of the trolley.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "v = u + at", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "v = 0 + (3)(1.9) = 5.7 m s⁻¹", marks: 2, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-b-iv", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-b-iv",
+    section: "I", questionRef: "2024 HL Q2(b)(iv)",
+    stem: "An experiment to demonstrate the relationship between the acceleration a of a trolley when a force F is applied to it was carried out. The following data were collected. Each force F was applied to the trolley, which was initially at rest and the final velocity was measured. F (N) 0.50 0.75 1.00 1.25 1.50 2.00 a (ms⁻²) 3.0 4.6 6.0 7.4 8.9 11.9",
+    questionText: "Draw a labelled diagram of the apparatus you could use to carry out this experiment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "trolley on track, sloped track or a smooth frictionless track or air track", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "attached by string over pulley to weights", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "ticker tape timer / light gates / datalogging sensor &computer", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q2-b-v", topicId: "physics-and-chemistry-0-2", conceptId: "2024-hl-q2-b-v",
+    section: "I", questionRef: "2024 HL Q2(b)(v)",
+    stem: "An experiment to demonstrate the relationship between the acceleration a of a trolley when a force F is applied to it was carried out. The following data were collected. Each force F was applied to the trolley, which was initially at rest and the final velocity was measured. F (N) 0.50 0.75 1.00 1.25 1.50 2.00 a (ms⁻²) 3.0 4.6 6.0 7.4 8.9 11.9",
+    questionText: "State one precaution that should be taken to ensure an accurate result.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "total mass is constant for each trial / polish track / slope track to negate friction", marks: null, group: {"claimMax":1,"perOption":3,"options":["total mass is constant for each trial","polish track","slope track to negate friction"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-a-i", topicId: "physics-and-chemistry-5-0", conceptId: "2024-hl-q3-a-i",
+    section: "I", questionRef: "2024 HL Q3(a)(i)",
+    questionText: "State the laws of reflection of light.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the incident ray, the normal ray and the reflected rays all lie in the same plane", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "the angle of incidence equals the angle of reflection", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-a-ii", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-a-ii",
+    section: "I", questionRef: "2024 HL Q3(a)(ii)",
+    questionText: "Describe, with the aid of a labelled diagram, an experiment to measure the focal length of a concave mirror.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "concave mirror, pin, search pin", marks: 5, route: "pin" },
+    { id: "r2", kind: "point", verbatim: "locate image using search pin", marks: 2, route: "pin" },
+    { id: "r3", kind: "point", verbatim: "measure object distance and image distance", marks: 2, route: "pin" },
+    { id: "r4", kind: "point", verbatim: "concave mirror, ray box, screen, arrangement", marks: 5, route: "screen" },
+    { id: "r5", kind: "point", verbatim: "bring image into (sharp) focus on the screen", marks: 2, route: "screen" },
+    { id: "r6", kind: "point", verbatim: "measure object distance and image distance", marks: 2, route: "screen" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-a-iii", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-a-iii",
+    section: "I", questionRef: "2024 HL Q3(a)(iii)",
+    questionText: "How can the radius of curvature of the mirror be determined from the result of the experiment?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "radius of curvature = focal length × 2", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-b-i-a", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-b-i-a",
+    section: "I", questionRef: "2024 HL Q3(b)(i)(a)",
+    stem: "An object is placed 30 cm in front of a concave mirror with a focal length of 40 cm.",
+    questionText: "Calculate the image distance from the mirror,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1/f = 1/u + 1/v", marks: 4, contextNote: "The scheme also accepts the values substituted into the formula." },
+    { id: "r2", kind: "criterion", verbatim: "Calculate the image distance from the mirror,", marks: 3, contextNote: "The scheme's next line of working, shown below, is priced 3 of its [4+3+2].", ask: true },
+    { id: "r3", kind: "point", verbatim: "v = 120cm", marks: 2, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q3-b-i-a-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-i-a-scheme.png",
+          "srcHash": "bd83fc9d6c392a3f4fc2e2662cb651ed",
+          "alt": "The marking scheme's working: 1/f = 1/u + 1/v, or 1/40 = 1/30 + 1/v; then 1/v = -1/120; then v = 120 cm.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-b-i-b", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-b-i-b",
+    section: "I", questionRef: "2024 HL Q3(b)(i)(b)",
+    stem: "An object is placed 30 cm in front of a concave mirror with a focal length of 40 cm.",
+    questionText: "Calculate the object height, if the image produced is 18 cm high.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "m =v/u", marks: 4, contextNote: "The scheme also accepts the values substituted into the formula." },
+    { id: "r2", kind: "criterion", verbatim: "Calculate the object height, if the image produced is 18 cm high.", marks: 2, contextNote: "The scheme's line for the object height, shown below, is priced 2 of its [4+2]. [no unit or incorrect unit (-1)]", ask: true },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q3-b-i-b-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-i-b-scheme.png",
+          "srcHash": "582ac7f82dc90ca4b2855cd1fd116f42",
+          "alt": "The marking scheme's working: m = v/u, or m = 120/30 = 4; then height of object = 18/4 = 4.5 cm.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-b-ii", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-b-ii",
+    section: "I", questionRef: "2024 HL Q3(b)(ii)",
+    stem: "An object is placed 30 cm in front of a concave mirror with a focal length of 40 cm.",
+    questionText: "State three properties of the image produced.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "image is behind the mirror / virtual / erect / magnified", marks: null, group: {"claimMax":3,"perOption":6,"options":["image is behind the mirror","virtual","erect","magnified"],"perOptionSteps":[6,2,1]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-b-iii", topicId: "physics-and-chemistry-5-1", conceptId: "2024-hl-q3-b-iii",
+    section: "I", questionRef: "2024 HL Q3(b)(iii)",
+    stem: "An object is placed 30 cm in front of a concave mirror with a focal length of 40 cm. A different concave mirror produces a real image with a magnification of 3 when the object is placed 30 cm in front of it.",
+    questionText: "Calculate the focal length of this mirror.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "v = 90 (cm)", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "Calculate the focal length of this mirror.", marks: 3, contextNote: "The scheme's formula and substitution, shown below, are priced 3 of its [4+3+2].", ask: true },
+    { id: "r3", kind: "point", verbatim: "f = 22.5 cm", marks: 2, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q3-b-iii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q3-b-iii-scheme.png",
+          "srcHash": "e6d36bf915e1c1f50039638a279354fc",
+          "alt": "The marking scheme's working: v = 90 cm; 1/f = 1/u + 1/v, or 1/f = 1/30 + 1/90 = 4/90; f = 22.5 cm.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-c-i", topicId: "physics-and-chemistry-5-4", conceptId: "2024-hl-q3-c-i",
+    section: "I", questionRef: "2024 HL Q3(c)(i)",
+    stem: "The diagram below shows the formation of images by the lens arrangement in a compound microscope.",
+    questionText: "Explain why this microscope is not in normal adjustment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the final image is not at infinity", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-c-ii", topicId: "physics-and-chemistry-5-4", conceptId: "2024-hl-q3-c-ii",
+    section: "I", questionRef: "2024 HL Q3(c)(ii)",
+    stem: "The diagram below shows the formation of images by the lens arrangement in a compound microscope.",
+    questionText: "Name the lenses L₁ and L₂.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "L₁ = objective lens", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "L₂ = eyepiece lens", marks: 2, contextNote: "[Allow converging once only ….3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-c-iii", topicId: "physics-and-chemistry-5-4", conceptId: "2024-hl-q3-c-iii",
+    section: "I", questionRef: "2024 HL Q3(c)(iii)",
+    stem: "The diagram below shows the formation of images by the lens arrangement in a compound microscope.",
+    questionText: "How do the focal lengths of the two lenses compare?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(the focal length of) the eyepiece lens is longer than (that of) the objective lens", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q3-c-iv", topicId: "physics-and-chemistry-5-4", conceptId: "2024-hl-q3-c-iv",
+    section: "I", questionRef: "2024 HL Q3(c)(iv)",
+    stem: "The diagram below shows the formation of images by the lens arrangement in a compound microscope.",
+    questionText: "If the focal lengths of both lenses are reduced, how is the magnification of the final image affected?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(the final image) is larger", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-i-a", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-i-a",
+    section: "I", questionRef: "2024 HL Q4(a)(i)(a)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "State two assumptions of the kinetic theory that are obeyed by all gases,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "a gas is composed of a large number of tiny particles / the particles are in constant (rapid or random straight line) motion / the particles collide with each other / particles collide with the walls of the container", marks: null, group: {"claimMax":2,"perOption":4,"options":["a gas is composed of a large number of tiny particles","the particles are in constant (rapid or random straight line) motion","the particles collide with each other","particles collide with the walls of the container"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-i-b", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-i-b",
+    section: "I", questionRef: "2024 HL Q4(a)(i)(b)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "State two assumptions of the kinetic theory that are obeyed by only some gases.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "all collisions are perfectly elastic / no attractive or repulsive forces (between particles) / the distance between the particles is large compared to the size of the particles / time spent in collision is small compared to the time between collisions", marks: null, group: {"claimMax":2,"perOption":4,"options":["all collisions are perfectly elastic","no attractive or repulsive forces (between particles)","the distance between the particles is large compared to the size of the particles","time spent in collision is small compared to the time between collisions"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-ii-a", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-ii-a",
+    section: "I", questionRef: "2024 HL Q4(a)(ii)(a)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "What term is used to describe the gas that does obey all of the assumptions of this theory,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ideal gas", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-ii-b", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-ii-b",
+    section: "I", questionRef: "2024 HL Q4(a)(ii)(b)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "What term is used to describe the gas that does not obey all of the assumptions of this theory?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "real gas", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-iii",
+    section: "I", questionRef: "2024 HL Q4(a)(iii)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "How does the kinetic theory explain the pressure exerted by gases?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pressure is due to collisions of the particles with the walls of the container / each time a particle collides with a wall it exerts a force or pressure on the wall", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-iv",
+    section: "I", questionRef: "2024 HL Q4(a)(iv)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "How does the pressure of a gas change when the speed of the particles of the gas increases? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pressure increases", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "as the particles strike the walls more frequently", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-a-v", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-a-v",
+    section: "I", questionRef: "2024 HL Q4(a)(v)",
+    stem: "The kinetic theory attempts to explain the temperature, the pressure and other characteristics of a gas in terms of the motion of the particles of the gas.",
+    questionText: "How does the temperature of a gas change when the speed of the particles of the gas increases? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "temperature increases", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "as the average kinetic energy of the particles increases .", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-b-i", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-b-i",
+    section: "I", questionRef: "2024 HL Q4(b)(i)",
+    stem: "The graph below shows pV against the number of moles of a gas n at constant temperature T, where p is the pressure and V is the volume of the gas in a container.",
+    questionText: "Use the slope of the graph to find this constant temperature T.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "m = (y₂−y₁)/(x₂−x₁)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "2.425 x 10³", marks: 4, contextNote: "The scheme's working for the slope is shown below." },
+    { id: "r3", kind: "point", verbatim: "PV = nRt / T =PV/nR", marks: 2 },
+    { id: "r4", kind: "point", verbatim: "292 K", marks: 2, contextNote: "The scheme divides the slope by R, shown below. [no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q4-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q4-b-i-scheme.png",
+          "srcHash": "1ed616127b7805d0050ecac436f703d8",
+          "alt": "The marking scheme's working: m = (y2 - y1)/(x2 - x1); m = (9.95 - 5.1) x 10^3 over (4 - 2), about 2.425 x 10^3; PV = nRT, T = PV/nR; T = slope/R = 2.425 x 10^3 over 8.31, about 292 K.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-b-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-b-ii",
+    section: "I", questionRef: "2024 HL Q4(b)(ii)",
+    stem: "The graph below shows pV against the number of moles of a gas n at constant temperature T, where p is the pressure and V is the volume of the gas in a container.",
+    questionText: "How many moles of the gas would be present if the pressure was 7 x 10³ Pa and the volume 0.2 m³ at constant temperature T?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "PV= (7x10³)(0.2)= 1400", marks: 4, route: "graph" },
+    { id: "r2", kind: "point", verbatim: "use graph to get n = 0.6( moles)", marks: 2, route: "graph" },
+    { id: "r3", kind: "point", verbatim: "PV = nRT / (7x10³)(0.2) = n(8.31)(292)", marks: 4, route: "formula" },
+    { id: "r4", kind: "point", verbatim: "n = 0.6 (moles)", marks: 2, route: "formula" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-b-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-b-iii",
+    section: "I", questionRef: "2024 HL Q4(b)(iii)",
+    stem: "The graph below shows pV against the number of moles of a gas n at constant temperature T, where p is the pressure and V is the volume of the gas in a container.",
+    questionText: "What is the unit of measurement of pV?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Pam³ / Nm / J", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q4-b-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2024-hl-q4-b-iv",
+    section: "I", questionRef: "2024 HL Q4(b)(iv)",
+    stem: "The graph below shows pV against the number of moles of a gas n at constant temperature T, where p is the pressure and V is the volume of the gas in a container.",
+    questionText: "How will the temperature of the gas change if pV is kept constant and the number of moles of gas in the container is increased? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "temperature decreases", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "(PV constant and ) R is a constant / If n increases then T will decrease in order to keep PV constant", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-a-i-a", topicId: "physics-and-chemistry-6-11", conceptId: "2024-hl-q5-a-i-a",
+    section: "I", questionRef: "2024 HL Q5(a)(i)(a)",
+    questionText: "Define electrical resistance,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ratio of voltage to current", marks: 6, contextNote: "The scheme also accepts the definition written as a formula in symbols." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-a-i-b", topicId: "physics-and-chemistry-6-11", conceptId: "2024-hl-q5-a-i-b",
+    section: "I", questionRef: "2024 HL Q5(a)(i)(b)",
+    questionText: "Define the unit of electrical resistance i.e. the ohm.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the resistance of a conductor is 1 ohm if a current of 1 ampere flows through it when the potential difference (between its ends) is 1 volt", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-a-ii", topicId: "physics-and-chemistry-6-11", conceptId: "2024-hl-q5-a-ii",
+    section: "I", questionRef: "2024 HL Q5(a)(ii)",
+    questionText: "Suggest two properties of a wire coil which would determine the size of its resistance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "diameter or thickness or area / length / type of material or resistivity", marks: null, group: {"claimMax":2,"perOption":4,"options":["diameter or thickness or area","length","type of material or resistivity"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-i", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-i",
+    section: "I", questionRef: "2024 HL Q5(b)(i)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Draw a graph, on graph paper, that shows the relationship between I ² and Δθ.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "current values squared", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "axes labelled", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "scales correctly drawn", marks: 3 },
+    { id: "r4", kind: "criterion", verbatim: "points correctly plotted", marks: 3 },
+    { id: "r5", kind: "criterion", verbatim: "straight line through the origin", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-ii", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-ii",
+    section: "I", questionRef: "2024 HL Q5(b)(ii)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Hence, or otherwise, describe the relationship between the change in temperature and the current.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Δθ ∝ I²", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-iii", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-iii",
+    section: "I", questionRef: "2024 HL Q5(b)(iii)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Why was a fixed mass of water used for each value of the current?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "rise in temperature would have been affected by the mass of water present / can only have two variables / fair test", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-iv", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-iv",
+    section: "I", questionRef: "2024 HL Q5(b)(iv)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Suggest a material which might be used for insulation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "cotton wool /polystyrene etc", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-v", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-v",
+    section: "I", questionRef: "2024 HL Q5(b)(v)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Apart from insulation, state one other way of reducing heat loss.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "use a lid / maintain a room temperature close to the starting temperature", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-vi", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-vi",
+    section: "I", questionRef: "2024 HL Q5(b)(vi)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "What is the function of X?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "alters and keeps the current constant", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-b-vii", topicId: "physics-and-chemistry-6-12", conceptId: "2024-hl-q5-b-vii",
+    section: "I", questionRef: "2024 HL Q5(b)(vii)",
+    stem: "The diagram shows an apparatus used to investigate the heating effect of a current. A current I was allowed to flow through the coil for a fixed length of time and the rise in temperature of the water Δθ was recorded. This was repeated for different values of the current I. The following data were recorded: I (A) 1.0 2.0 2.5 3.0 3.5 4.0 Δθ (°C) 1.2 4.8 7.5 10.8 14.7 19.2",
+    questionText: "Use your graph to determine the size of the current flowing when the rise in temperature is 6 °C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Line shown from 6 °C on temperature axis", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "I²= 5 => I = √5 = 2.2 A", marks: 3, contextNote: "[No unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-c-i", topicId: "physics-and-chemistry-6-18", conceptId: "2024-hl-q5-c-i",
+    section: "I", questionRef: "2024 HL Q5(c)(i)",
+    stem: "The diagram shows a transformer with 9200 turns in its primary coil. The primary coil is connected to a 230 V mains supply. A 6.0 V lamp connected to the secondary coil operates at full brightness.",
+    questionText: "State one characteristic of the core of the transformer which helps to improve its efficiency.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "laminated / made of soft iron", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-c-ii-a", topicId: "physics-and-chemistry-6-18", conceptId: "2024-hl-q5-c-ii-a",
+    section: "I", questionRef: "2024 HL Q5(c)(ii)(a)",
+    stem: "The diagram shows a transformer with 9200 turns in its primary coil. The primary coil is connected to a 230 V mains supply. A 6.0 V lamp connected to the secondary coil operates at full brightness. Assume the transformer operates with 100% efficiency.",
+    questionText: "Calculate the number of turns in the secondary coil,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Nₚ/Nₛ = Vₚ/Vₛ", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "Calculate the number of turns in the secondary coil,", marks: 2, contextNote: "The scheme substitutes the values, shown below, and prices this line [2].", ask: true },
+    { id: "r3", kind: "point", verbatim: "Nₛ = 240 turns", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q5-c-ii-a-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q5-c-ii-a-scheme.png",
+          "srcHash": "73ca4cf33e48b4ab8782d2ba41bcd020",
+          "alt": "The marking scheme's working: Np/Ns = Vp/Vs; 9200/Ns = 230/6; Ns = 240 turns.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q5-c-ii-b", topicId: "physics-and-chemistry-6-18", conceptId: "2024-hl-q5-c-ii-b",
+    section: "I", questionRef: "2024 HL Q5(c)(ii)(b)",
+    stem: "The diagram shows a transformer with 9200 turns in its primary coil. The primary coil is connected to a 230 V mains supply. A 6.0 V lamp connected to the secondary coil operates at full brightness. Assume the transformer operates with 100% efficiency.",
+    questionText: "Calculate the current in the primary circuit, if the current in the lamp is 0.23 A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "VₚIₚ = VₛIₛ", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "230 ×I = 6 × 0.23 => Iₚ = 0.006 A", marks: 2, contextNote: "[No unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-i", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-i",
+    section: "I", questionRef: "2024 HL Q6(a)(i)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "State why the emerging ray CD does not change direction as it leaves the block.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "CD is perpendicular to the surface of the block / CD hits the surface normally / it coincides with a radius (of the semi-circular block) / angle of incidence is zero", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-ii-a", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-ii-a",
+    section: "I", questionRef: "2024 HL Q6(a)(ii)(a)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "As the ray enters the block, find the angle of incidence,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "90° – 24° = 66°", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-ii-b", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-ii-b",
+    section: "I", questionRef: "2024 HL Q6(a)(ii)(b)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "As the ray enters the block, find the angle of refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "90° – 50° = 40°", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-iii", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-iii",
+    section: "I", questionRef: "2024 HL Q6(a)(iii)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "Name and state the law which indicates the relationship between the two angles.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Snell’s law", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "sine of the angle of incidence is proportional to", marks: 4 },
+    { id: "r3", kind: "point", verbatim: "sine of the angle of refraction", marks: 4, contextNote: "The scheme also accepts the law written as the ratio of the two sines equal to a constant, shown below." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q6-a-iii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-iii-scheme.png",
+          "srcHash": "f8c252f5ee170971655153088fad4150",
+          "alt": "The marking scheme's alternative: sin i over sin r = constant.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-iv", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-iv",
+    section: "I", questionRef: "2024 HL Q6(a)(iv)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "Calculate the refractive index of the block.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Calculate the refractive index of the block.", marks: 4, contextNote: "The scheme writes the formula with the two angles, shown below, and prices it [4].", ask: true },
+    { id: "r2", kind: "point", verbatim: "n = 1.42", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q6-a-iv-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-iv-scheme.png",
+          "srcHash": "68fd63489be89b2012a7c7fdbbb8688e",
+          "alt": "The marking scheme's working: n = sin 66 over sin 40.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-v", topicId: "physics-and-chemistry-5-2", conceptId: "2024-hl-q6-a-v",
+    section: "I", questionRef: "2024 HL Q6(a)(v)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "The angle between AB and the block is increased. How is the size of the angle of refraction affected? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the angle of refraction decreases", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "the angle of incidence decreased", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-a-vi", topicId: "physics-and-chemistry-5-3", conceptId: "2024-hl-q6-a-vi",
+    section: "I", questionRef: "2024 HL Q6(a)(vi)",
+    stem: "A transparent semicircular block has a ray of light AB directed at the centre of the flat edge of the block. The diagram below shows the path of the ray through the block and the emerging ray CD.",
+    questionText: "Determine the critical angle of the block.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Determine the critical angle of the block.", marks: 4, contextNote: "The scheme writes the formula for the critical angle, shown below, and prices it [4].", ask: true },
+    { id: "r2", kind: "point", verbatim: "=1.42 => C = 44.8°", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q6-a-vi-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-a-vi-scheme.png",
+          "srcHash": "e8ccfe56531449a88b644d07c81e88d5",
+          "alt": "The marking scheme's formula: n = 1 over sin C.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-i", topicId: "physics-and-chemistry-6-5", conceptId: "2024-hl-q6-b-i",
+    section: "I", questionRef: "2024 HL Q6(b)(i)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge.",
+    questionText: "What type of charge is on sphere A?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "positive charge", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-ii", topicId: "physics-and-chemistry-6-5", conceptId: "2024-hl-q6-b-ii",
+    section: "I", questionRef: "2024 HL Q6(b)(ii)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge.",
+    questionText: "Which sphere has the greater charge? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "sphere B", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "because more lines of force", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-iii", topicId: "physics-and-chemistry-6-1", conceptId: "2024-hl-q6-b-iii",
+    section: "I", questionRef: "2024 HL Q6(b)(iii)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge. A plastic rod is rubbed with a cloth and becomes negatively charged. The rod is then held close to a neutral metallic ball suspended from a nylon thread.",
+    questionText: "The metallic ball is attracted to the rod. Explain why this happens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(rod’s negative charge) attracts", marks: 3, route: "attracts" },
+    { id: "r2", kind: "point", verbatim: "positive charges to the side of the ball (closest to it)", marks: 2, contextNote: "[correctly labelled diagram showing positive charges on side of ball closest to the rod. (5)]", route: "attracts" },
+    { id: "r3", kind: "point", verbatim: "( rod’s negative charge) repels", marks: 3, route: "repels" },
+    { id: "r4", kind: "point", verbatim: "negative charges to the side of the ball", marks: 2, contextNote: "The scheme ends this line \"(farthest from it)\".", route: "repels" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-iv", topicId: "physics-and-chemistry-6-1", conceptId: "2024-hl-q6-b-iv",
+    section: "I", questionRef: "2024 HL Q6(b)(iv)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge. A plastic rod is rubbed with a cloth and becomes negatively charged. The rod is then held close to a neutral metallic ball suspended from a nylon thread.",
+    questionText: "The rod is then positively charged. Explain why the neutral ball is still attracted towards the rod.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the positively charged rod repels positive charges on the ball", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "leaving negative charges near the rod", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-v", topicId: "physics-and-chemistry-6-1", conceptId: "2024-hl-q6-b-v",
+    section: "I", questionRef: "2024 HL Q6(b)(v)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge. A plastic rod is rubbed with a cloth and becomes negatively charged. The rod is then held close to a neutral metallic ball suspended from a nylon thread.",
+    questionText: "The ball is earthed when the positively charged rod is held close. What charge is left on the ball when the earth is removed? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "positive (charges remain on the ball)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "the negative charges on the ball run to earth", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-vi", topicId: "physics-and-chemistry-6-2", conceptId: "2024-hl-q6-b-vi",
+    section: "I", questionRef: "2024 HL Q6(b)(vi)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge. A plastic rod is rubbed with a cloth and becomes negatively charged. The rod is then held close to a neutral metallic ball suspended from a nylon thread.",
+    questionText: "Draw a diagram to show the distribution of the charge on the ball when the rod is removed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Diagram showing charge distributed evenly across the surface of the ball", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-b-vii", topicId: "physics-and-chemistry-6-5", conceptId: "2024-hl-q6-b-vii",
+    section: "I", questionRef: "2024 HL Q6(b)(vii)",
+    stem: "The diagram shows the electric field around two identical spheres A and B which are given different quantities of charge. A plastic rod is rubbed with a cloth and becomes negatively charged. The rod is then held close to a neutral metallic ball suspended from a nylon thread.",
+    questionText: "State the SI unit of electric charge.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "coulomb / C", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-c-i", topicId: "physics-and-chemistry-6-15", conceptId: "2024-hl-q6-c-i",
+    section: "I", questionRef: "2024 HL Q6(c)(i)",
+    stem: "The diagram on the right shows a magnet with poles X and Y supported by a frame placed on an electronic mass balance which shows a reading of 7.980 g. When the current I flows in the wire the balance reads 8.620 g.",
+    questionText: "Explain the change in the reading on the balance when the current I flows in the wire.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(the wire experiences a) downward force(changing the weight recorded on the balance)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-c-ii", topicId: "physics-and-chemistry-6-15", conceptId: "2024-hl-q6-c-ii",
+    section: "I", questionRef: "2024 HL Q6(c)(ii)",
+    stem: "The diagram on the right shows a magnet with poles X and Y supported by a frame placed on an electronic mass balance which shows a reading of 7.980 g. When the current I flows in the wire the balance reads 8.620 g.",
+    questionText: "Explain, with the aid of a labelled diagram, the direction of the force acting on a current-carrying conductor that is in a magnetic field.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "three arrows perpendicular to each other", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "arrows labelled force, current and magnetic field", marks: 3, contextNote: "[reference to the left hand rule when no other marks awarded…(3)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-c-iii", topicId: "physics-and-chemistry-6-15", conceptId: "2024-hl-q6-c-iii",
+    section: "I", questionRef: "2024 HL Q6(c)(iii)",
+    stem: "The diagram on the right shows a magnet with poles X and Y supported by a frame placed on an electronic mass balance which shows a reading of 7.980 g. When the current I flows in the wire the balance reads 8.620 g.",
+    questionText: "Is X a north pole or a south pole? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "north pole", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "direction of current & force acting downwards / means magnetic field from X to Y", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q6-c-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q6-c-iii-paper.png",
+          "srcHash": "ccd198065e65b0022a4f8e9787c1b98d",
+          "alt": "The apparatus of Q6(c): a U-shaped magnet standing on an electronic balance, its two poles labelled Y (left) and X (right); a wire carrying a current I, its direction shown by arrows, runs between the poles.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-c-iv", topicId: "physics-and-chemistry-6-15", conceptId: "2024-hl-q6-c-iv",
+    section: "I", questionRef: "2024 HL Q6(c)(iv)",
+    stem: "The diagram on the right shows a magnet with poles X and Y supported by a frame placed on an electronic mass balance which shows a reading of 7.980 g. When the current I flows in the wire the balance reads 8.620 g. A moving-coil galvanometer operates on the principle demonstrated above.",
+    questionText: "What does a moving-coil galvanometer measure?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "small currents", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-c-v", topicId: "physics-and-chemistry-6-15", conceptId: "2024-hl-q6-c-v",
+    section: "I", questionRef: "2024 HL Q6(c)(v)",
+    stem: "The diagram on the right shows a magnet with poles X and Y supported by a frame placed on an electronic mass balance which shows a reading of 7.980 g. When the current I flows in the wire the balance reads 8.620 g. A moving-coil galvanometer operates on the principle demonstrated above.",
+    questionText: "Show, with the aid of a diagram, how a galvanometer can be adapted to operate as a moving-coil voltmeter.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "diagram with galvanometer", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "in series with large resistor/multiplier", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-d-i", topicId: "physics-and-chemistry-7-6", conceptId: "2024-hl-q6-d-i",
+    section: "I", questionRef: "2024 HL Q6(d)(i)",
+    stem: "The graph on the right shows the decay curve for a particular radioactive substance.",
+    questionText: "What term is used to describe the time taken for the activity (count rate) of a radioactive isotope to reduce by 50%?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "half-life", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-d-ii", topicId: "physics-and-chemistry-7-6", conceptId: "2024-hl-q6-d-ii",
+    section: "I", questionRef: "2024 HL Q6(d)(ii)",
+    stem: "The graph on the right shows the decay curve for a particular radioactive substance. What term is used to describe the time taken for the activity (count rate) of a radioactive isotope to reduce by 50%?",
+    questionText: "Use the graph to determine this time.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2200 ÷ 2 =1100", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "2 s", marks: 3, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-d-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2024-hl-q6-d-iii",
+    section: "I", questionRef: "2024 HL Q6(d)(iii)",
+    stem: "The graph on the right shows the decay curve for a particular radioactive substance.",
+    questionText: "Predict the value of the count rate 1.5 s from the start of the measurements.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "≈1300 (counts per second)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-d-iv", topicId: "physics-and-chemistry-7-6", conceptId: "2024-hl-q6-d-iv",
+    section: "I", questionRef: "2024 HL Q6(d)(iv)",
+    stem: "The graph on the right shows the decay curve for a particular radioactive substance.",
+    questionText: "How long will it take the count rate to decrease by 75%?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2 × half-life // 2200 ÷ 4= 550", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "4 s", marks: 3, contextNote: "[no unit or incorrect unit (-1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q6-d-v", topicId: "physics-and-chemistry-7-6", conceptId: "2024-hl-q6-d-v",
+    section: "I", questionRef: "2024 HL Q6(d)(v)",
+    stem: "The graph on the right shows the decay curve for a particular radioactive substance. A student measures the level of radiation emitted by a radioactive source. He places a detector close to the source and puts different absorbers between the source and the detector. The source is found to emit only two types of radiation. The results are in the table below. Absorber none 0.1 mm paper 3 mm aluminium 100 mm lead Counts per minute 125 73 10",
+    questionText: "Which two types of radiation are being emitted by the source? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "alpha", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "gamma", marks: 4 },
+    { id: "r3", kind: "point", verbatim: "alpha: radiation stopped by 0.1 mm paper", marks: 2 },
+    { id: "r4", kind: "point", verbatim: "gamma: radiation stopped by 100 mm lead", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-a", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-a",
+    section: "II", questionRef: "2024 HL Q7(a)",
+    questionText: "How many molecules are in 6g of N₂ gas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.214 (moles)", marks: 4, contextNote: "The scheme also accepts the moles written as the mass over the molar mass." },
+    { id: "r2", kind: "point", verbatim: "0.214 x 6x10²³ = 1.29× 10²³ (molecules)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-b-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-b-i",
+    section: "II", questionRef: "2024 HL Q7(b)(i)",
+    stem: "The diagram on the right incorrectly represents the outer 4 electrons in the 2p sublevel of a neutral atom.",
+    questionText: "Why is the representation incorrect?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "in order to occupy the same orbital two electrons must have opposite spins", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-b-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-b-ii",
+    section: "II", questionRef: "2024 HL Q7(b)(ii)",
+    stem: "The diagram on the right incorrectly represents the outer 4 electrons in the 2p sublevel of a neutral atom.",
+    questionText: "Copy and write the correct representation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Copy and write the correct representation.", marks: 2, contextNote: "The scheme draws the correct representation, shown below, and prices it 2 of the [4+2].", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q7-b-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-b-ii-scheme.png",
+          "srcHash": "2d1508713bfd2084765e3103f63164d3",
+          "alt": "The marking scheme's three orbital boxes: the first holds two arrows, one up and one down; the second and third each hold one arrow pointing up.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-c-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-c-i",
+    section: "II", questionRef: "2024 HL Q7(c)(i)",
+    stem: "The set of quantum numbers {3, 1, 0, ₂ } describes one of the electrons in an atom.",
+    questionText: "Which quantum number describes the shape of the orbital containing the electron,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1", marks: 4 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q7-c-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-c-i-paper.png",
+          "srcHash": "b5ce08b0340693b855afc7d6845b23d5",
+          "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-c-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-c-ii",
+    section: "II", questionRef: "2024 HL Q7(c)(ii)",
+    stem: "The set of quantum numbers {3, 1, 0, ₂ } describes one of the electrons in an atom.",
+    questionText: "Which quantum number describes the energy of the electron in that orbital?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3", marks: 2 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q7-c-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-c-ii-paper.png",
+          "srcHash": "b5ce08b0340693b855afc7d6845b23d5",
+          "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-d", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-d",
+    section: "II", questionRef: "2024 HL Q7(d)",
+    questionText: "The ions F⁻ and Mg²⁺ both have the same number of electrons. Which has the larger radius? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "F⁻", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "Mg²⁺ has a greater nuclear charge (which pulls the electrons in closer to the nucleus)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-e", topicId: "physics-and-chemistry-8-1", conceptId: "2024-hl-q7-e",
+    section: "II", questionRef: "2024 HL Q7(e)",
+    questionText: "Explain why the size of the bond angle in water is less than the size of the bond angle in ammonia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "H₂O has two lone pairs / NH₃ has one lone pair", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "the repulsion between two lone pairs is greater than the repulsion between a lone pair and a bonding pair / lp:lp repulsion>lp:bp repulsion", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-f", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-f",
+    section: "II", questionRef: "2024 HL Q7(f)",
+    questionText: "Define electronegativity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "measure of attraction / force or power of attraction / relative attraction(an atom in a molecule has)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "for a shared pair of electrons / for electrons in a covalent bond", marks: 2, contextNote: "[‘measure of’ or ‘power of’ or ‘relative’ omitted (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-g", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-g",
+    section: "II", questionRef: "2024 HL Q7(g)",
+    questionText: "What is a cation?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "positively charged ion / atom which has lost electron(s)", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-h", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-h",
+    section: "II", questionRef: "2024 HL Q7(h)",
+    questionText: "Balance the following equation: FeSO₄ → Fe₂O₃ + SO₂ + SO₃",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2FeSO₄→ Fe₂O₃ + SO₂ +SO₃", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-i",
+    section: "II", questionRef: "2024 HL Q7(i)",
+    questionText: "State Hess’s law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heat change for a reaction", marks: 4, route: "independent-of-path" },
+    { id: "r2", kind: "point", verbatim: "Independent of path followed", marks: 2, contextNote: "[evolved instead of change..(-1)]", route: "independent-of-path" },
+    { id: "r3", kind: "point", verbatim: "algebraic sum of heat changes equal to", marks: 4, route: "sum-of-heat-changes" },
+    { id: "r4", kind: "point", verbatim: "heat change for reaction taking place in one step", marks: 2, contextNote: "[evolved instead of change..(-1)]", route: "sum-of-heat-changes" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-j-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-j-i",
+    section: "II", questionRef: "2024 HL Q7(j)(i)",
+    stem: "An atom has 2 more protons and 3 more neutrons than an atom of",
+    questionText: "identify the atom,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Ni", marks: 2 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q7-j-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-j-i-paper.png",
+          "srcHash": "2bcba356fec42a3de99f54a93008cb1e",
+          "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-j-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q7-j-ii",
+    section: "II", questionRef: "2024 HL Q7(j)(ii)",
+    stem: "An atom has 2 more protons and 3 more neutrons than an atom of",
+    questionText: "state its atomic and mass numbers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "28", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "61", marks: 2 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2024-hl-q7-j-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q7-j-ii-paper.png",
+          "srcHash": "2bcba356fec42a3de99f54a93008cb1e",
+          "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-k", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-k",
+    section: "II", questionRef: "2024 HL Q7(k)",
+    questionText: "How many grams of aluminium (Al) are there in 50 g of Al₂O₃?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "102g of Al₂O₃ contains 54g of Al", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "50g contains 26.47g of Al", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-l-i", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-l-i",
+    section: "II", questionRef: "2024 HL Q7(l)(i)",
+    stem: "Consider the compounds in the following list: CaO Al₂O₃ SO₂ HCl NH₃ CH₄",
+    questionText: "Identify from the list an acidic oxide,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "SO₂", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-l-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-l-ii",
+    section: "II", questionRef: "2024 HL Q7(l)(ii)",
+    stem: "Consider the compounds in the following list: CaO Al₂O₃ SO₂ HCl NH₃ CH₄",
+    questionText: "Identify from the list a hydride with low solubility in water,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "CH₄", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-l-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2024-hl-q7-l-iii",
+    section: "II", questionRef: "2024 HL Q7(l)(iii)",
+    stem: "Consider the compounds in the following list: CaO Al₂O₃ SO₂ HCl NH₃ CH₄",
+    questionText: "Identify from the list a basic hydride.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "NH₃", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-m", topicId: "physics-and-chemistry-8-3", conceptId: "2024-hl-q7-m",
+    section: "II", questionRef: "2024 HL Q7(m)",
+    questionText: "Rusting of iron is a familiar corrosion process. What two substances must be present to react with iron during the rusting process?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "water / oxygen", marks: null, group: {"claimMax":2,"perOption":4,"options":["water","oxygen"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-n", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q7-n",
+    section: "II", questionRef: "2024 HL Q7(n)",
+    questionText: "Write (i) the formula of the acid which has the conjugate base H₂PO₄⁻, (ii) the formula of the base which has the conjugate acid H₂O.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "H₃PO₄", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "OH⁻", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-o", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q7-o",
+    section: "II", questionRef: "2024 HL Q7(o)",
+    questionText: "Benzene is a stable molecule due to the presence of delocalised electrons. What is meant by delocalised electrons?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "electrons shared between many atoms / electrons not associated with a single covalent bond / electrons moving between atoms", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-p", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q7-p",
+    section: "II", questionRef: "2024 HL Q7(p)",
+    questionText: "Distinguish between saturated and unsaturated hydrocarbons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "saturated contain (only) single bonds (between the carbon atoms) / Unsaturated contain a double or triple bond (between the carbon atoms)", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-q", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q7-q",
+    section: "II", questionRef: "2024 HL Q7(q)",
+    questionText: "Esters are formed when alcohols react with carboxylic acids. What (i) alcohol, (ii) carboxylic acid reacts to form the ester HCOOCH₃?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "CH₃OH /methanol", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "HCOOH /methanoic acid", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q7-r", topicId: "physics-and-chemistry-8-4", conceptId: "2024-hl-q7-r",
+    section: "II", questionRef: "2024 HL Q7(r)",
+    questionText: "Draw the structural formula of 3-methyl-but-1-ene.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "double bond in correct location", marks: 4 },
+    { id: "r2", kind: "criterion", verbatim: "CH₃ group attached to correct C and number of H’s correct and in correct location", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-i",
+    section: "II", questionRef: "2024 HL Q8(a)(i)",
+    questionText: "Define the first ionisation energy of an element.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "minimum energy required", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "to remove the most loosely bound or outermost electron", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "from one mole of atoms (in its neutral gaseous state)", marks: 3, contextNote: "[minimum omitted ..(–1), one mole omitted.. (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-ii",
+    section: "II", questionRef: "2024 HL Q8(a)(ii)",
+    stem: "The following equation describes the process occurring when the first ionisation energy of sodium is measured: Na(g) → Na⁺(g) + e⁻",
+    questionText: "Write an equation to describe the process occurring when the second ionisation energy of sodium is measured.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Write an equation to describe the process occurring when the second ionisation energy of sodium is measured.", marks: 9, contextNote: "The scheme writes the equation, shown below, and prices it \"[3 + 3 + 3]\". [state symbols omitted ..(-1)]", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q8-a-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q8-a-ii-scheme.png",
+          "srcHash": "e585648b073645f794c64fad3ecd17f6",
+          "alt": "The marking scheme's equation: Na+(g) gives Na2+(g) plus an electron.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-iii",
+    section: "II", questionRef: "2024 HL Q8(a)(iii)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right.",
+    questionText: "Explain why there is such a large increase in energy from the fifth to the sixth ionisation energies.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the sixth electron is being removed from a full shell/energy level which is stable", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-iv",
+    section: "II", questionRef: "2024 HL Q8(a)(iv)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right. Explain why there is such a large increase in energy from the fifth to the sixth ionisation energies.",
+    questionText: "Use the graph to estimate this increase in energy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "15000 kJ mol⁻¹", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-v", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-v",
+    section: "II", questionRef: "2024 HL Q8(a)(v)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right.",
+    questionText: "Identify element X if it occurs in period 3 of the periodic table. Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "P/ phosphorous", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "P (is in period 3 and) has 5 electrons in its n=3 main energy level or outer energy level", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-vi", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-vi",
+    section: "II", questionRef: "2024 HL Q8(a)(vi)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right.",
+    questionText: "How many ionisation energies in total will this element X have?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "15 ionisation energies", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-vii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-vii",
+    section: "II", questionRef: "2024 HL Q8(a)(vii)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right.",
+    questionText: "Write the s,p electronic configuration of element X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1s² 2s² 2p⁶", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "3s² 3p³ / 3s² 3pₓ1 3py1 3pz1", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-a-viii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-a-viii",
+    section: "II", questionRef: "2024 HL Q8(a)(viii)",
+    stem: "The first 10 successive ionisation energies of element X are shown on the right.",
+    questionText: "What is the lowest ionisation energy that will remove an electron from a full sublevel? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "~5000 kJ mol⁻¹", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "fourth ionisation energy", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-b-i", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-b-i",
+    section: "II", questionRef: "2024 HL Q8(b)(i)",
+    questionText: "What are isotopes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "atoms of the same elements with the same number of protons / same atomic number", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "but different numbers of neutrons /different mass numbers", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-b-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-b-ii",
+    section: "II", questionRef: "2024 HL Q8(b)(ii)",
+    questionText: "Define relative atomic mass.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "average mass of an atom of an element", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "taking their abundance into account", marks: 2 },
+    { id: "r3", kind: "criterion", verbatim: "Define relative atomic mass.", marks: 2, contextNote: "The scheme's third point, shown below, is priced [2]. [average omitted ..(-1)]", ask: true },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q8-b-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q8-b-ii-scheme.png",
+          "srcHash": "a559cc2a3f46b7c9131a6e2537139991",
+          "alt": "The marking scheme's line: relative to 1/12th the mass of a C-12 isotope.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-b-iii-a", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-b-iii-a",
+    section: "II", questionRef: "2024 HL Q8(b)(iii)(a)",
+    stem: "A sample of chromium contains four isotopes and has a relative atomic mass of 52.09. The mass numbers and % abundance of three of the isotopes are given in the following table. mass number 52 53 54 % abundance 82.8 10.9 2.7",
+    questionText: "Determine the % abundance of the fourth isotope,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "100 – (82.8 + 10.9 + 2.7) = 3.6%", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q8-b-iii-b", topicId: "physics-and-chemistry-8-0", conceptId: "2024-hl-q8-b-iii-b",
+    section: "II", questionRef: "2024 HL Q8(b)(iii)(b)",
+    stem: "A sample of chromium contains four isotopes and has a relative atomic mass of 52.09. The mass numbers and % abundance of three of the isotopes are given in the following table. mass number 52 53 54 % abundance 82.8 10.9 2.7",
+    questionText: "Determine the mass number of the fourth isotope.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "52(0.828) + 53(0.109) + 54(0.027) + x(0.036) = 52.09", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "x = 50", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-a-i", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-a-i",
+    section: "II", questionRef: "2024 HL Q9(a)(i)",
+    questionText: "What is a molar solution?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "a solution containing 1 mole of a solute", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "in 1 litre of solution", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-a-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-a-ii",
+    section: "II", questionRef: "2024 HL Q9(a)(ii)",
+    questionText: "How could you change the molarity of a given solution?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "by changing the ratio of moles of solute to volume of solvent / add more solute", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-a-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-a-iii",
+    section: "II", questionRef: "2024 HL Q9(a)(iii)",
+    stem: "A solution of H₂SO₄ contains 1.96 g of H₂SO₄ in one litre of solution.",
+    questionText: "Calculate the molarity of the solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.02(moles per litre)", marks: 3, contextNote: "The scheme divides the mass by the relative molecular mass." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-a-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-a-iv",
+    section: "II", questionRef: "2024 HL Q9(a)(iv)",
+    stem: "A solution of H₂SO₄ contains 1.96 g of H₂SO₄ in one litre of solution.",
+    questionText: "Calculate the pH of a solution of H₂SO₄ containing 1.96 g in one litre of solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2 x 0.02 / 0.04", marks: 4, route: "concentration" },
+    { id: "r2", kind: "point", verbatim: "pH = -log (0.04) = 1.4", marks: 2, route: "concentration" },
+    { id: "r3", kind: "point", verbatim: "pH = -log[H⁺]", marks: 4, route: "formula" },
+    { id: "r4", kind: "point", verbatim: "pH = -log (0.04) = 1.4", marks: 2, route: "formula" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-i", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-i",
+    section: "II", questionRef: "2024 HL Q9(b)(i)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O",
+    questionText: "Name a piece of apparatus that was used to carry out the dilution accurately.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "volumetric flask/pipette /burette", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-ii",
+    section: "II", questionRef: "2024 HL Q9(b)(ii)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O",
+    questionText: "State an advantage of diluting the cleaning product before titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "smaller volume ( of H₂SO₄) required / less concentrated solution (of H₂SO₄ ) required", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-iii",
+    section: "II", questionRef: "2024 HL Q9(b)(iii)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O The H₂SO₄ was placed in the burette using a funnel.",
+    questionText: "Why was a funnel used?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "to ensure all the solution enters the burette/prevents spillage", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-iv",
+    section: "II", questionRef: "2024 HL Q9(b)(iv)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O The H₂SO₄ was placed in the burette using a funnel.",
+    questionText: "Why should the funnel be removed before taking readings?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "some solution may be trapped which may interfere with the zero reading", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-ix", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-ix",
+    section: "II", questionRef: "2024 HL Q9(b)(ix)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O Three titration curves A, B and C are shown below.",
+    questionText: "What colour change occurs at the endpoint?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yellow to", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "pink/red", marks: 2, contextNote: "[correct colours reversed...3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-v", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-v",
+    section: "II", questionRef: "2024 HL Q9(b)(v)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O The H₂SO₄ was placed in the burette using a funnel.",
+    questionText: "State an advantage of using a conical flask rather than a beaker during the titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "narrow mouth prevents loss of solution due to splashing / swirl without splashing", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-vi", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-vi",
+    section: "II", questionRef: "2024 HL Q9(b)(vi)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O During the titration the inside of the flask was washed down with deionised water.",
+    questionText: "Explain why this does not result in an inaccurate result.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "does not alter the number of moles of NH₄OH or H₂SO₄ in the flask", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-vii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-vii",
+    section: "II", questionRef: "2024 HL Q9(b)(vii)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O Three titration curves A, B and C are shown below.",
+    questionText: "Which curve could represent the above titration? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "weak base and strong acid used", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-viii", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-viii",
+    section: "II", questionRef: "2024 HL Q9(b)(viii)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O Three titration curves A, B and C are shown below.",
+    questionText: "Name a suitable indicator for the titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "methyl orange", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-x", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-x",
+    section: "II", questionRef: "2024 HL Q9(b)(x)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O Three titration curves A, B and C are shown below.",
+    questionText: "Use your choice of curve to explain why this indicator is the most suitable for this titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "methyl orange changes colour in the range 3-5 which coincides with the endpoint of the titration / endpoint is below pH 6 / colour change coincides with sharp rise in the graph / methyl orange is suitable for a strong acid weak base titration", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-xi-a", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-xi-a",
+    section: "II", questionRef: "2024 HL Q9(b)(xi)(a)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O On average, 13.2 cm³ of 0.15 M H₂SO₄ were required to neutralise the 25 cm³ portions of the diluted NH₄OH solution.",
+    questionText: "Calculate the concentration of the diluted NH₄OH solution in moles per litre,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Moles H₂SO₄in 13.2cm³ of 0.15M H₂SO₄ = (13.2x0.15 /1000) = 1.98x10⁻³", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "Moles NH₄OH in 25 cm³ = 2x1.98x10⁻³ =3.96x10⁻³", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "Moles NH₄OH in 1l = 0.1584", marks: 3, contextNote: "The scheme also accepts the titration formula, its values substituted and the answer, shown below, each line priced [3]." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2024-hl-q9-b-xi-a-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-hl-q9-b-xi-a-scheme.png",
+          "srcHash": "d31e9cb1a0ea8650d032d6761ad31051",
+          "alt": "The marking scheme's first route: M1V1/n1 = M2V2/n2; 13.2 x 0.15 over 1 = 25 x M2 over 2; M2 = 0.1584 moles per litre; each line [3].",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-xi-b", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-xi-b",
+    section: "II", questionRef: "2024 HL Q9(b)(xi)(b)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O On average, 13.2 cm³ of 0.15 M H₂SO₄ were required to neutralise the 25 cm³ portions of the diluted NH₄OH solution.",
+    questionText: "Calculate the molarity of the original solution,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.1584x 25 = 3.96 moles per litre", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2024 Higher Level — © State Examinations Commission.",
+    id: "pc-2024-hl-q9-b-xi-c", topicId: "physics-and-chemistry-8-2", conceptId: "2024-hl-q9-b-xi-c",
+    section: "II", questionRef: "2024 HL Q9(b)(xi)(c)",
+    stem: "To determine the ammonia concentration in a household cleaning product a chemist diluted 20 cm³ of the product to 500 cm³ using deionised water. 25 cm³ portions of the diluted solution were titrated against 0.15 M H₂SO₄. In solution ammonia (NH₃) exists as ammonium hydroxide (NH₄OH), a weak base. The following reaction occurs during this titration: 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O On average, 13.2 cm³ of 0.15 M H₂SO₄ were required to neutralise the 25 cm³ portions of the diluted NH₄OH solution.",
+    questionText: "Calculate the mass of ammonia (NH₃) per 100 cm³ of the cleaning product solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3.96 x 17 = 67.32g per litre=6.73 (g per 100cm³ )", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-a", topicId: "physics-and-chemistry-0-2", conceptId: "2023-hl-q1-a",
+    section: "I", questionRef: "2023 HL Q1(a)",
+    questionText: "State Newton’s third law of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "for every action or force", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "there is an equal and opposite reaction or force", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-b", topicId: "physics-and-chemistry-0-0", conceptId: "2023-hl-q1-b",
+    section: "I", questionRef: "2023 HL Q1(b)",
+    questionText: "Dublin Port Tunnel is 4.5 km in length and has an 80 km per hour speed limit. Cameras at the entry and exit points are used to determine the average speed of a vehicle driving through the tunnel. See Figure 1. What is the minimum time, in minutes, to drive through the tunnel without exceeding 80 km per hour on average?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "time = total distance ÷ (average) speed / t = s/v / (t =) 4.5/80 / (t =) 4.5/1.3333", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "0.05625 hour ⇒ 3.375 minutes", marks: 3, contextNote: "[if 80 km per hour given instead of km per minute, allow calculation based on 1.3, 1.33, 1.333, to give 3.462, 3.383, 3.376, respectively]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-c", topicId: "physics-and-chemistry-0-3", conceptId: "2023-hl-q1-c",
+    section: "I", questionRef: "2023 HL Q1(c)",
+    questionText: "State the principle of conservation of momentum.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "when no external force acts or in a closed system, (total) momentum before (a collision) equals", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "momentum after", marks: 3, contextNote: "[‘external force’ or ‘closed system’ omitted (–1)]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "when no external force acts or in a closed system, (total) momentum remains or is", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "constant", marks: 3, contextNote: "[‘external force’ or ‘closed system’ omitted (–1)]", route: "B" },
+    { id: "r5", kind: "point", verbatim: "when no external force acts or in a closed system, m₁u₁ + m₂u₂ =", marks: 3, route: "C" },
+    { id: "r6", kind: "point", verbatim: "m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 3, contextNote: "[‘external force’ or ‘closed system’ omitted (–1)]", route: "C" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-d", topicId: "physics-and-chemistry-0-2", conceptId: "2023-hl-q1-d",
+    section: "I", questionRef: "2023 HL Q1(d)",
+    questionText: "When struck once with a hammer, a nail of mass 0.018 kg was given a horizontal initial velocity of 8.0 m s⁻¹ and as a result its point penetrated horizontally 0.02 m into a block of wood before coming to rest. Calculate the average force exerted by the wood on the nail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "v² = u² + 2as or 0² = 64 + 2 × a × 0.02", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(⇒ a =) (−)1600 m s⁻²", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "(F = ma = 0.018 × 1600 =) 28.8 (N or kg m s⁻¹)", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-e", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q1-e",
+    section: "I", questionRef: "2023 HL Q1(e)",
+    questionText: "How does Brownian motion provide evidence for the kinetic theory?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "shows particles in rapid or random or zig-zag motion / shows particle collisions / shows particulate nature of matter", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-f", topicId: "physics-and-chemistry-2-0", conceptId: "2023-hl-q1-f",
+    section: "I", questionRef: "2023 HL Q1(f)",
+    questionText: "Explain how sample X of a liquid and sample Y of the same liquid could have the same temperature but contain different quantities of heat.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "different mass or different volume", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-g", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q1-g",
+    section: "I", questionRef: "2023 HL Q1(g)",
+    questionText: "A small gas cylinder of volume 7 × 10⁻⁵ m³ contained 0.75 moles of carbon dioxide at a temperature of 293 K. What was the pressure, in Pa, of the gas inside the cylinder?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "PV = nRT / P × 7 × 10⁻⁵ = 0.75 × 8.31 × 293", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(P =) 2.60 (or 2.61) × 10⁷ (Pa)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-h", topicId: "physics-and-chemistry-5-1", conceptId: "2023-hl-q1-h",
+    section: "I", questionRef: "2023 HL Q1(h)",
+    questionText: "What type of mirror forms an image at infinity of an object placed at its focus?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "concave or converging", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-i", topicId: "physics-and-chemistry-5-9", conceptId: "2023-hl-q1-i",
+    section: "I", questionRef: "2023 HL Q1(i)",
+    questionText: "Arrange the following forms of electromagnetic radiation in order of increasing wavelength: gamma waves infrared radiation x‐rays violet light",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "gamma, x-rays, violet light, infra-red", marks: 6, contextNote: "[allow …3 for reverse order] [allow …3 if 1st and 4th correct]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-j", topicId: "physics-and-chemistry-5-5", conceptId: "2023-hl-q1-j",
+    section: "I", questionRef: "2023 HL Q1(j)",
+    questionText: "What is meant by the diffraction of a wave?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "spreading out of a wave or bending of a wave", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "after passing or as it passes an obstacle or through a gap or into geometrical shadow of obstacle", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-k", topicId: "physics-and-chemistry-3-0", conceptId: "2023-hl-q1-k",
+    section: "I", questionRef: "2023 HL Q1(k)",
+    questionText: "Figure 2 represents a longitudinal wave moving to the right. A = 12 cm. What is the wavelength of the wave?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "4 (cm)", marks: 6 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q1-k-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q1-k-paper.png",
+          "srcHash": "c19dca746be00b30d6d781a6458c5fc5",
+          "alt": "Figure 2: a longitudinal wave drawn as a row of vertical lines, bunched close together in places and spread apart between them, with an arrow pointing right. A bracket labelled A spans a stretch of the wave from above.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-l", topicId: "physics-and-chemistry-6-7", conceptId: "2023-hl-q1-l",
+    section: "I", questionRef: "2023 HL Q1(l)",
+    questionText: "Write an equation to define capacitance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(C =) Q/V / (capacitance is) ratio of charge to potential difference", marks: 6, contextNote: "The scheme allows 3 marks for C = εA/d." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-m", topicId: "physics-and-chemistry-6-14", conceptId: "2023-hl-q1-m",
+    section: "I", questionRef: "2023 HL Q1(m)",
+    questionText: "What is a magnetic field?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "space or region around a magnet or electromagnet or moving electric charge or current-carrying conductor", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "where its force acts / where its effects can be detected / where compass needle or iron filings respond", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-n", topicId: "physics-and-chemistry-6-11", conceptId: "2023-hl-q1-n",
+    section: "I", questionRef: "2023 HL Q1(n)",
+    questionText: "What is the total resistance of four 9 Ω resistors connected in parallel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1/R = 1/R₁ + 1/R₂ + 1/R₃ + 1/R₄ / 1/R = 1/9 + 1/9 + 1/9 + 1/9 / 1/R = 4/9", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "⇒ R = 2.25 (Ω)", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-o", topicId: "physics-and-chemistry-6-18", conceptId: "2023-hl-q1-o",
+    section: "I", questionRef: "2023 HL Q1(o)",
+    questionText: "Identify the type of device that changes a 230 V a.c. supply to a 5 V a.c. supply.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "transformer", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-p", topicId: "physics-and-chemistry-6-17", conceptId: "2023-hl-q1-p",
+    section: "I", questionRef: "2023 HL Q1(p)",
+    questionText: "Why are high voltages used to transmit electrical energy over long distances?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "economical / less power lost / less heat (lost) / smaller current in wires / wires used can be thinner, etc.", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-q", topicId: "physics-and-chemistry-7-6", conceptId: "2023-hl-q1-q",
+    section: "I", questionRef: "2023 HL Q1(q)",
+    questionText: "What change takes place in an unstable nucleus when it emits a beta particle?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "a neutron changes into a proton / atomic number increases by 1 / and an electron (that is emitted)", marks: null, contextNote: "[allow ‘a proton changes into a neutron and a positron (that is emitted)’ …4 + …2]", group: {"claimMax":2,"perOption":4,"options":["a neutron changes into a proton / atomic number increases by 1","and an electron (that is emitted)"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q1-r", topicId: "physics-and-chemistry-7-6", conceptId: "2023-hl-q1-r",
+    section: "I", questionRef: "2023 HL Q1(r)",
+    stem: "Figure 3 represents the last two stages of a radioactive decay chain.",
+    questionText: "Identify the last isotope of the chain which is formed when a bismuth–211 nucleus emits an alpha particle, and then its daughter nucleus (D) emits a beta particle.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "lead / Pb", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "207", marks: 3, contextNote: "[allow mercury / Hg / 207, consistent with positron emission …3 + …3]; [allow D = Thallium / Tl−207 for …3]" },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q1-r-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q1-r-paper.png",
+          "srcHash": "a55e12862d50b0e2fe99af8901590e96",
+          "alt": "Figure 3: three circles joined by arrows. A circle marked Bi–211, an arrow marked –α to a circle marked D, then an arrow marked –β to a circle marked with a question mark.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-a-i", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-a-i",
+    section: "II", questionRef: "2023 HL Q10(a)(i)",
+    questionText: "Define oxidation, in terms of electron transfer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "loss of electrons", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-a-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-a-ii",
+    section: "II", questionRef: "2023 HL Q10(a)(ii)",
+    questionText: "Define reduction, in terms of electron transfer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "gain of electrons", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-a-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-a-iii",
+    section: "II", questionRef: "2023 HL Q10(a)(iii)",
+    questionText: "Is each of the following reactions a redox reaction? 2Na ₍ₛ₎ + Cl₂ ₍g₎ → 2NaCl ₍ₛ₎ HCl ₍aq₎ + NaOH ₍aq₎ → NaCl ₍aq₎ + H₂O ₍ₗ₎ Justify your answers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yes", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "no", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "sodium loses an electron or electrons and chlorine gains it or them / an electron is transferred from a sodium to a chlorine", marks: 3 },
+    { id: "r4", kind: "point", verbatim: "substances dissociated into ions before and after / no transfer of electrons / no loss and gain of electrons", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-a-iv", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-a-iv",
+    section: "II", questionRef: "2023 HL Q10(a)(iv)",
+    stem: "Photochromic glass, containing Ag⁺ and Cu⁺ ions, darkens when exposed to the ultraviolet radiation in sunlight. See Figure 14. The following reversible redox reaction occurs in the photochromic glass. The glass darkens as clusters of silver atoms are formed. Ag⁺ + Cu⁺ ⇌ Ag + Cu²⁺",
+    questionText: "In bright sunlight which species is oxidised?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Cu⁺ / copper(I)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-a-v", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-a-v",
+    section: "II", questionRef: "2023 HL Q10(a)(v)",
+    stem: "Photochromic glass, containing Ag⁺ and Cu⁺ ions, darkens when exposed to the ultraviolet radiation in sunlight. See Figure 14. The following reversible redox reaction occurs in the photochromic glass. The glass darkens as clusters of silver atoms are formed. Ag⁺ + Cu⁺ ⇌ Ag + Cu²⁺",
+    questionText: "When a person wearing photochromic glasses moves indoors on a sunny day, which species acts as the reducing agent causing the dark colour to fade?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Ag / silver", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-i", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-i",
+    section: "II", questionRef: "2023 HL Q10(b)(i)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel.",
+    questionText: "What is meant by electrolysis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "using electricity", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "to bring about a chemical reaction / to split a compound into its elements", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-ii",
+    section: "II", questionRef: "2023 HL Q10(b)(ii)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel.",
+    questionText: "Why were a few drops of acid added to the water before switching on the circuit?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pure water does not conduct electricity / to make the water more conducting", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-iii",
+    section: "II", questionRef: "2023 HL Q10(b)(iii)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel.",
+    questionText: "State Faraday’s first law of electrolysis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "mass of a substance liberated (at an electrode) is proportional to", marks: 2, route: "A" },
+    { id: "r2", kind: "point", verbatim: "the charge that passes", marks: 1, contextNote: "[allow ‘quantity’ or ‘amount’ or ‘number of moles’ instead of mass]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "mass or m ∝", marks: 2, route: "B" },
+    { id: "r4", kind: "point", verbatim: "Q", marks: 1, contextNote: "[allow ‘quantity’ or ‘amount’ or ‘number of moles’ instead of mass]", route: "B" },
+    { id: "r5", kind: "point", verbatim: "m =", marks: 2, route: "C" },
+    { id: "r6", kind: "point", verbatim: "ZIt", marks: 1, contextNote: "[allow ‘quantity’ or ‘amount’ or ‘number of moles’ instead of mass]", route: "C" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-iv", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-iv",
+    section: "II", questionRef: "2023 HL Q10(b)(iv)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel. The balanced equation for the cathode reaction is: 2H₂O ₍ₗ₎ + 2e⁻ → H₂ ₍g₎ + 2OH⁻ ₍aq₎",
+    questionText: "What charge passed in the circuit when a current of 0.75 A flowed in 10 minutes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Q = It / Q = 0.75 × 10 × 60", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(⇒ Q =) 450 C", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-v", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-v",
+    section: "II", questionRef: "2023 HL Q10(b)(v)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel. The balanced equation for the cathode reaction is: 2H₂O ₍ₗ₎ + 2e⁻ → H₂ ₍g₎ + 2OH⁻ ₍aq₎",
+    questionText: "What volume of hydrogen, measured at s.t.p., was collected in the 10 minutes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(450 ÷ 96485.3383 =) 4.66 × 10⁻³ (moles electrons)", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "(22,400 × (4.66 × 10⁻³ ÷ 2) = 22,400 × 2.33 × 10⁻³) = 52.2 (cm³)", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "(450 ÷ 1.6 × 10⁻¹⁹ =) 2.8125 × 10²¹ electrons", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "(22,400 × ((2.8125 × 10²¹ ÷ 6.022 × 10²³) ÷ 2) = 52.2 (cm³)", marks: 3, route: "B" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-vi", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-vi",
+    section: "II", questionRef: "2023 HL Q10(b)(vi)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel. The balanced equation for the cathode reaction is: 2H₂O ₍ₗ₎ + 2e⁻ → H₂ ₍g₎ + 2OH⁻ ₍aq₎",
+    questionText: "What volume of oxygen, measured at s.t.p., was collected at the same time?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "52.2 ÷ 2 = 26.1 (cm³)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q10-b-vii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q10-b-vii",
+    section: "II", questionRef: "2023 HL Q10(b)(vii)",
+    stem: "Hydrogen produced by the electrolysis of water is described as ‘green hydrogen’ if renewable electricity is used, e.g. electricity generated from solar energy. Figure 15 shows an apparatus used to electrolyse acidified water using inert electrodes and where the power supply is a solar panel. The balanced equation for the cathode reaction is: 2H₂O ₍ₗ₎ + 2e⁻ → H₂ ₍g₎ + 2OH⁻ ₍aq₎",
+    questionText: "At which electrode, X or Y, did oxidation occur?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "X", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q10-b-vii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q10-b-vii-paper.png",
+          "srcHash": "7d452e5046992d311c475321e08d191a",
+          "alt": "Figure 15: a solar panel, its terminals marked – and +, wired to two electrodes standing in a dish of acidified water, X on the left and Y on the right, each under an upturned gas tube; the tube over Y is labelled H2.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-a-i", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-a-i",
+    section: "II", questionRef: "2023 HL Q11(a)(i)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Ethene is a hydrocarbon. Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "compound of hydrogen and carbon only", marks: 6, contextNote: "[‘only’ omitted …3]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q11-a-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-a-i-paper.png",
+          "srcHash": "edb55eb806263a807a992734fcc86337",
+          "alt": "The paper's sentence for Q11(a)(i), with the word \"hydrocarbon\" underlined.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-a-ii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-a-ii",
+    section: "II", questionRef: "2023 HL Q11(a)(ii)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Describe with the aid of a labelled diagram how ethene is prepared from ethanol by reaction 1 and collected over water in the laboratory.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "horizontal (or slanting), stoppered test tube with delivery tube shown", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "collection over water shown", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "heat applied under alumina", marks: 3 },
+    { id: "r4", kind: "criterion", verbatim: "reactants labelled", marks: 3, contextNote: "[no diagram (−1)] [(−1) for each label or essential feature incorrect or omitted]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q11-a-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-a-ii-scheme.png",
+          "srcHash": "ecbb0a2ea55aea15e27ed2af67890587",
+          "alt": "The marking scheme's apparatus: a clamped, sloping test tube with glass wool soaked in ethanol at its closed end and the catalyst Al2O3 in the middle, heated by a Bunsen burner; a delivery tube from its stopper runs into a trough of water, where ethene collects in an upturned test tube.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-a-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-a-iii",
+    section: "II", questionRef: "2023 HL Q11(a)(iii)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Write a balanced equation for reaction 1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C₂H₅OH →", marks: 2, route: "A" },
+    { id: "r2", kind: "point", verbatim: "C₂H₄ + H₂O", marks: 1, contextNote: "[not balanced (–1)]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "C₂H₅OH + Al₂O₃ →", marks: 2, route: "B" },
+    { id: "r4", kind: "point", verbatim: "C₂H₄ + Al(OH)₃", marks: 1, contextNote: "[not balanced (–1)]", route: "B" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-a-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-a-iv",
+    section: "II", questionRef: "2023 HL Q11(a)(iv)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "How could a test‐tube of ethene be tested for unsaturation?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "mix with bromine solution", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "red or yellow or orange or red-brown or brown to", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "mix with (weak) acidified potassium manganate solution", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "pink or purple to", marks: 3, route: "B" },
+    { id: "r5", kind: "point", verbatim: "colourless or decolourises", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-i", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-b-i",
+    section: "II", questionRef: "2023 HL Q11(b)(i)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Identify the substance that undergoes an addition reaction in the scheme and the inorganic substance added to it in this reaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethene / C₂H₄", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "water / H₂O", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q11-b-ii",
+    section: "II", questionRef: "2023 HL Q11(b)(ii)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Identify two oxidation reactions in the scheme and name a suitable oxidising reagent for these reactions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "3 / ethanol to ethanal / 4 / ethanal to ethanoic acid / acidified potassium permanganate / acidified sodium or potassium chromate or sodium or potassium dichromate", marks: null, contextNote: "[no ‘acidified’ (−1)]", group: {"claimMax":3,"perOption":6,"options":["3 / ethanol to ethanal","4 / ethanal to ethanoic acid","acidified potassium permanganate / acidified sodium or potassium chromate or sodium or potassium dichromate"],"perOptionSteps":[6,3,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-b-iii",
+    section: "II", questionRef: "2023 HL Q11(b)(iii)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Give the name of ester X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethyl ethanoate", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q11-b-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iii-paper.png",
+          "srcHash": "1f4cc8d25b445d5d10aa8c80537b1b5e",
+          "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "diagram",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-b-iv",
+    section: "II", questionRef: "2023 HL Q11(b)(iv)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Draw a diagram to show all of the atoms and all of the bonds in a molecule of X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Draw a diagram to show all of the atoms and all of the bonds in a molecule of X.", marks: 6, contextNote: "The scheme draws the structure, shown below, and prices it …6.", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q11-b-iv-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iv-paper.png",
+          "srcHash": "1f4cc8d25b445d5d10aa8c80537b1b5e",
+          "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q11-b-iv-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q11-b-iv-scheme.png",
+          "srcHash": "744da25aa75a3b279b4fd29cbe0f6749",
+          "alt": "The marking scheme's structure of ethyl ethanoate, every atom and bond shown: a CH3 group bonded to a carbon that carries a double-bonded oxygen and a single-bonded oxygen, which is bonded in turn to a CH2 group and a CH3 group.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": [
+                "X"
+          ]
+    },
+    labelKey: [{"letter":"X","meaning":"the box at the end of arrow 5","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-v", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-b-v",
+    section: "II", questionRef: "2023 HL Q11(b)(v)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Explain why, in the scheme, the compound with the lowest boiling point is ethene,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ethene is (the only) gas / lightest or smallest molecules / smallest (relative) molecular mass / non-polar / weak intermolecular forces / van der Waals forces / London or dispersion forces", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q11-b-vi", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q11-b-vi",
+    section: "II", questionRef: "2023 HL Q11(b)(vi)",
+    stem: "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    questionText: "Explain why, in the scheme, the compound with the highest boiling point is ethanoic acid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "strongest intermolecular forces / H-bonding / forms dimers / greatest (relative) molecular mass", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-a-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-a-i",
+    section: "II", questionRef: "2023 HL Q12(a)(i)",
+    stem: "Antimony (Sb) is an element used in the electronics industry. Antimony is isolated from its ore, stibnite (Sb₂S₃), in the following reactions. Assume both reactions go to completion. 2Sb₂S₃ ₍ₛ₎ + 9O₂ ₍g₎ → 2Sb₂O₃ ₍ₛ₎ + 6SO₂ ₍g₎ Sb₂O₃ ₍ₛ₎ + 3CO ₍g₎ → 2Sb ₍ₛ₎ + 3CO₂ ₍g₎ In the first reaction 12.0 moles of sulfur dioxide were produced from a certain mass of stibnite. Then all the Sb₂O₃ formed reacted with CO to give antimony.",
+    questionText: "How many sulfur (S) atoms were removed from the stibnite to form 12.0 moles of SO₂?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "12 × 6 × 10²³", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "= 7.2 × 10²⁴ (atoms sulfur)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-a-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-a-ii",
+    section: "II", questionRef: "2023 HL Q12(a)(ii)",
+    stem: "Antimony (Sb) is an element used in the electronics industry. Antimony is isolated from its ore, stibnite (Sb₂S₃), in the following reactions. Assume both reactions go to completion. 2Sb₂S₃ ₍ₛ₎ + 9O₂ ₍g₎ → 2Sb₂O₃ ₍ₛ₎ + 6SO₂ ₍g₎ Sb₂O₃ ₍ₛ₎ + 3CO ₍g₎ → 2Sb ₍ₛ₎ + 3CO₂ ₍g₎ In the first reaction 12.0 moles of sulfur dioxide were produced from a certain mass of stibnite. Then all the Sb₂O₃ formed reacted with CO to give antimony.",
+    questionText: "What mass of antimony was extracted from its ore in these reactions?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(Sb₂O₃ : antimony = 1 : 2 ⇒) 8 moles (antimony)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "Ar = 122", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "(8 × 122) = 976 g (Sb)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-a-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-a-iii",
+    section: "II", questionRef: "2023 HL Q12(a)(iii)",
+    stem: "Antimony (Sb) is an element used in the electronics industry. Antimony is isolated from its ore, stibnite (Sb₂S₃), in the following reactions. Assume both reactions go to completion. 2Sb₂S₃ ₍ₛ₎ + 9O₂ ₍g₎ → 2Sb₂O₃ ₍ₛ₎ + 6SO₂ ₍g₎ Sb₂O₃ ₍ₛ₎ + 3CO ₍g₎ → 2Sb ₍ₛ₎ + 3CO₂ ₍g₎ In the first reaction 12.0 moles of sulfur dioxide were produced from a certain mass of stibnite. Then all the Sb₂O₃ formed reacted with CO to give antimony.",
+    questionText: "How many litres of CO, measured at s.t.p., were used up in the second reaction?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(antimony : CO = 2 : 3 ⇒) 12 moles (carbon monoxide)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(12 × 22.4 =) 268.8 (litres CO)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-a-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-a-iv",
+    section: "II", questionRef: "2023 HL Q12(a)(iv)",
+    stem: "Antimony (Sb) is an element used in the electronics industry. Antimony is isolated from its ore, stibnite (Sb₂S₃), in the following reactions. Assume both reactions go to completion. 2Sb₂S₃ ₍ₛ₎ + 9O₂ ₍g₎ → 2Sb₂O₃ ₍ₛ₎ + 6SO₂ ₍g₎ Sb₂O₃ ₍ₛ₎ + 3CO ₍g₎ → 2Sb ₍ₛ₎ + 3CO₂ ₍g₎ In the first reaction 12.0 moles of sulfur dioxide were produced from a certain mass of stibnite. Then all the Sb₂O₃ formed reacted with CO to give antimony.",
+    questionText: "What is the valency of antimony in Sb₂O₃?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-i", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q12-b-i",
+    section: "II", questionRef: "2023 HL Q12(b)(i)",
+    questionText: "Draw a (dot and cross) diagram to show the arrangement of the valence electrons in a molecule of hydrogen sulfide (H₂S).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "2 lone pairs or 4 non-bonding electrons in S valence shell / 2 bond pairs", marks: null, contextNote: "[shape not required in diagram]", route: "A", group: {"claimMax":2,"perOption":4,"options":["2 lone pairs or 4 non-bonding electrons in S valence shell","2 bond pairs"],"perOptionSteps":[4,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q12-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q12-b-i-scheme.png",
+          "srcHash": "a62744a25543dad3eaa4f83edbe51a60",
+          "alt": "The marking scheme's two dot and cross diagrams of H2S, joined by \"or\": a large circle for sulfur overlapped by two small circles for hydrogen, a dot and cross pair shared with each, and two pairs of dots on sulfur; and the same written with symbols, H, S and H, a dot and cross between S and each H and two lone pairs on S.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q12-b-ii",
+    section: "II", questionRef: "2023 HL Q12(b)(ii)",
+    questionText: "State the shape of a H₂S molecule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "v / bent / angular", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-iii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q12-b-iii",
+    section: "II", questionRef: "2023 HL Q12(b)(iii)",
+    questionText: "Does a molecule of H₂S have an overall dipole moment?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yes", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q12-b-iv",
+    section: "II", questionRef: "2023 HL Q12(b)(iv)",
+    stem: "XH₂ is a compound of hydrogen and another element X. Its molecules do not have an overall dipole moment. X is in the second period of the periodic table.",
+    questionText: "Identify X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "beryllium / Be", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-v", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q12-b-v",
+    section: "II", questionRef: "2023 HL Q12(b)(v)",
+    stem: "XH₂ is a compound of hydrogen and another element X. Its molecules do not have an overall dipole moment. X is in the second period of the periodic table.",
+    questionText: "State the shape of, a molecule of gaseous XH₂.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "linear", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-b-vi", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q12-b-vi",
+    section: "II", questionRef: "2023 HL Q12(b)(vi)",
+    stem: "XH₂ is a compound of hydrogen and another element X. Its molecules do not have an overall dipole moment. X is in the second period of the periodic table.",
+    questionText: "State the bond angle in, a molecule of gaseous XH₂.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "180°", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-c-i",
+    section: "II", questionRef: "2023 HL Q12(c)(i)",
+    questionText: "State Hess’s law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heat change for a reaction", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "independent of path followed / depends only on initial and final states", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "algebraic sum of heat changes of the stages equal to", marks: 3, route: "B" },
+    { id: "r4", kind: "point", verbatim: "heat change for reaction taking place in one step", marks: 3, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-c-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-c-ii",
+    section: "II", questionRef: "2023 HL Q12(c)(ii)",
+    stem: "Consider the following heats of reaction. 4B ₍ₛ₎ + 3O₂ ₍g₎ → 2B₂O₃ ₍ₛ₎ ΔH = –2,547.0 kJ 2H₂O ₍ₗ₎ → 2H₂ ₍g₎ + O₂ ₍g₎ ΔH = 571.6 kJ B₂O₃ ₍ₛ₎ + 3H₂O ₍ₗ₎ → B₂H₆ ₍g₎ + 3O₂ ₍g₎ ΔH = 2167.3 kJ",
+    questionText: "Use Hess’s law and the information given above to calculate the heat change for the following reaction. 2B ₍ₛ₎ + 3H₂ ₍g₎ → B₂H₆ ₍g₎",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2B ₍ₛ₎ + 1½O2 (g₎ → B₂O3 (ₛ₎ ΔH = –1273.5 kJ", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "3H2 (g₎ + 1½O2 (g₎ → 3H₂O ₍ₗ₎ ΔH = –857.4 kJ", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "B₂O3 (ₛ₎ + 3H₂O ₍ₗ₎ → B₂H6 (g₎ + 3O2 (g₎ ΔH = 2167.3 kJ", marks: 3 },
+    { id: "r4", kind: "point", verbatim: "2B ₍ₛ₎ + 3H2 (g₎ → B₂H6 (g₎ ΔH = 36.4 kJ", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-c-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-c-iii",
+    section: "II", questionRef: "2023 HL Q12(c)(iii)",
+    stem: "Consider the following heats of reaction. 4B ₍ₛ₎ + 3O₂ ₍g₎ → 2B₂O₃ ₍ₛ₎ ΔH = –2,547.0 kJ 2H₂O ₍ₗ₎ → 2H₂ ₍g₎ + O₂ ₍g₎ ΔH = 571.6 kJ B₂O₃ ₍ₛ₎ + 3H₂O ₍ₗ₎ → B₂H₆ ₍g₎ + 3O₂ ₍g₎ ΔH = 2167.3 kJ",
+    questionText: "Use the heats of reaction given above to calculate the heat of combustion of boron (B),",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(–2547.0 ÷ 4=) –636.75 (kJ mol⁻¹)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-c-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q12-c-iv",
+    section: "II", questionRef: "2023 HL Q12(c)(iv)",
+    stem: "Consider the following heats of reaction. 4B ₍ₛ₎ + 3O₂ ₍g₎ → 2B₂O₃ ₍ₛ₎ ΔH = –2,547.0 kJ 2H₂O ₍ₗ₎ → 2H₂ ₍g₎ + O₂ ₍g₎ ΔH = 571.6 kJ B₂O₃ ₍ₛ₎ + 3H₂O ₍ₗ₎ → B₂H₆ ₍g₎ + 3O₂ ₍g₎ ΔH = 2167.3 kJ",
+    questionText: "Use the heats of reaction given above to calculate the heat of formation of water.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(–571.6 ÷ 2=) –285.8 (kJ mol⁻¹)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-d", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q12-d",
+    section: "II", questionRef: "2023 HL Q12(d)",
+    stem: "Define, according to Brønsted‐Lowry theory,",
+    questionText: "(i) an acid,\n(ii) a base.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "proton donor or H⁺ donor", marks: null, contextNote: "The scheme prices these parts together with one cell, first correct …6, second …3, and prints no mark beside each part or line: the card is scored on its total, 9." },
+    { id: "r2", kind: "point", verbatim: "proton acceptor or H⁺ acceptor", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-d-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q12-d-iii",
+    section: "II", questionRef: "2023 HL Q12(d)(iii)",
+    questionText: "Distinguish between a strong acid and a weak acid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the greater the tendency of an acid to donate protons (the more the acid tends to dissociate into ions) the stronger it is / the smaller the tendency of an acid to donate protons (the less the acid tends to dissociate into ions) the weaker it is", marks: 6, route: "A" },
+    { id: "r2", kind: "point", verbatim: "strong acid: is a good proton (H⁺) donor / has a weak conjugate base / fully dissociated / has large (complete) degree of dissociation into ions / Kₐ value large", marks: 3, route: "B" },
+    { id: "r3", kind: "point", verbatim: "weak acid: is a poor proton (H⁺) donor / has a strong conjugate base / dissociated into ions to small extent / slightly or partially dissociated / Kₐ value small", marks: 3, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-d-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q12-d-iv",
+    section: "II", questionRef: "2023 HL Q12(d)(iv)",
+    questionText: "Define pOH.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pOH = − log[OH⁻]", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-d-v", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q12-d-v",
+    section: "II", questionRef: "2023 HL Q12(d)(v)",
+    questionText: "What is the relationship between pH and pOH?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pH + pOH = 14", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q12-d-vi", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q12-d-vi",
+    section: "II", questionRef: "2023 HL Q12(d)(vi)",
+    stem: "The pH of a HCl solution is 2.0 according to a pH meter as shown in Figure 17.",
+    questionText: "Calculate the concentration of the HCl solution in moles per litre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "([HCl] =) inverse log –pH / ([HCl] =) inverse log –2.0 / ([HCl] =) 10–2.0 / 2 = −log₁₀[H⁺]", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "(⇒ [HCl] =) 0.01 (M)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                11
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-i", topicId: "physics-and-chemistry-0-2", conceptId: "2023-hl-q2-a-i",
+    section: "I", questionRef: "2023 HL Q2(a)(i)",
+    questionText: "Define force,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "causes (or tends to cause) acceleration (motion) or change of direction or change of shape or changes an existing motion in magnitude or direction", marks: 6, contextNote: "[allow ….6 for push or pull or interaction between two objects or causes reaction or (F =) ma]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-ii", topicId: "physics-and-chemistry-0-8", conceptId: "2023-hl-q2-a-ii",
+    section: "I", questionRef: "2023 HL Q2(a)(ii)",
+    questionText: "Define work.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "when point of application of force", marks: 3, route: "A1" },
+    { id: "r2", kind: "point", verbatim: "moves in direction of force", marks: 3, route: "A1" },
+    { id: "r3", kind: "point", verbatim: "application of a force", marks: 3, route: "A2" },
+    { id: "r4", kind: "point", verbatim: "over a distance", marks: 3, route: "A2" },
+    { id: "r5", kind: "point", verbatim: "energy transferred when a force acts over a distance", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", route: "A3" },
+    { id: "r6", kind: "point", verbatim: "force × displacement / force × distance / Fs / Fd / change in kinetic energy or (gravitational) potential energy", marks: 6, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-iii", topicId: "physics-and-chemistry-0-9", conceptId: "2023-hl-q2-a-iii",
+    section: "I", questionRef: "2023 HL Q2(a)(iii)",
+    questionText: "What is the relationship between work and kinetic energy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "work converted into kinetic energy (when force causes movement) / Fs = ½mv² / Fs = ½mv² – ½mu²", marks: 3, contextNote: "[allow ‘energy is the ability to do work’ for …1]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-iv", topicId: "physics-and-chemistry-0-10", conceptId: "2023-hl-q2-a-iv",
+    section: "I", questionRef: "2023 HL Q2(a)(iv)",
+    questionText: "What quantity is defined as the rate of doing work?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "power", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-v", topicId: "physics-and-chemistry-0-9", conceptId: "2023-hl-q2-a-v",
+    section: "I", questionRef: "2023 HL Q2(a)(v)",
+    stem: "Figure 4 shows how an architect incorporated an access ramp into a building design. A child of mass 21.0 kg used the ramp to enter the building, the floor of which is 2.5 m vertically above the ground.",
+    questionText: "State the law of conservation of energy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "energy is neither created nor destroyed but can be converted from one form into another", marks: 6, contextNote: "[allow Eₖ + Eₚ = constant …6] [Allow ΔEₖ + ΔEₚ = 0 …6]; [‘but can be converted from one form into another’ omitted (–3)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-vi", topicId: "physics-and-chemistry-0-9", conceptId: "2023-hl-q2-a-vi",
+    section: "I", questionRef: "2023 HL Q2(a)(vi)",
+    stem: "Figure 4 shows how an architect incorporated an access ramp into a building design. A child of mass 21.0 kg used the ramp to enter the building, the floor of which is 2.5 m vertically above the ground.",
+    questionText: "What was the potential energy gained by the child who entered the building?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(E =) mgh / (E =) 21 × 9.8 × 2.5", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(E =) 514.5 J", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-a-vii", topicId: "physics-and-chemistry-0-9", conceptId: "2023-hl-q2-a-vii",
+    section: "I", questionRef: "2023 HL Q2(a)(vii)",
+    stem: "Figure 4 shows how an architect incorporated an access ramp into a building design. A child of mass 21.0 kg used the ramp to enter the building, the floor of which is 2.5 m vertically above the ground.",
+    questionText: "For people entering and leaving the building, what is an advantage of a long, gently inclined ramp over a steeply sloped one?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "less force needed (to do same work) / less force or easier to push a buggy or wheelchair / less acceleration leaving / easier to control or resist weight of buggy or wheelchair on descending ramp / it is safer, etc.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-b-i", topicId: "physics-and-chemistry-0-8", conceptId: "2023-hl-q2-b-i",
+    section: "I", questionRef: "2023 HL Q2(b)(i)",
+    stem: "The table below gives the work done when different forces were applied to a 32.0 kg mass to produce the same displacement, s, in each case.",
+    questionText: "Plot a graph, on graph paper, to show the variation of work with force (x‐axis).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "axes labelled work or joules or J, and force or newtons or N", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "axes drawn with appropriate scales", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "six points correctly plotted", marks: 3 },
+    { id: "r4", kind: "criterion", verbatim: "points connected by straight line through origin", marks: 3, contextNote: "[if not on graph paper (–3)] [axes reversed (−3)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q2-b-i-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q2-b-i-scheme.png",
+          "srcHash": "ad1c8c0c9c290ae53548f310a708605d",
+          "alt": "The marking scheme's graph of work (J), 0 to 2500, against force (N), 0 to 80: seven plotted points, the origin among them, on a dotted straight line through the origin.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-b-ii", topicId: "physics-and-chemistry-0-8", conceptId: "2023-hl-q2-b-ii",
+    section: "I", questionRef: "2023 HL Q2(b)(ii)",
+    stem: "The table below gives the work done when different forces were applied to a 32.0 kg mass to produce the same displacement, s, in each case.",
+    questionText: "What quantity can be determined from the slope of the graph?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "displacement / distance / s", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-b-iii", topicId: "physics-and-chemistry-0-8", conceptId: "2023-hl-q2-b-iii",
+    section: "I", questionRef: "2023 HL Q2(b)(iii)",
+    stem: "The table below gives the work done when different forces were applied to a 32.0 kg mass to produce the same displacement, s, in each case.",
+    questionText: "Find the value of this quantity from your graph.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(y₂−y₁)/(x₂−x₁) = (1500−1000)/(50−34) / rise/run = (1500−1000)/(50−34)", marks: 3, contextNote: "The scheme works the slope from the candidate's own chosen points; these are its example.", route: "force-on-x-axis" },
+    { id: "r2", kind: "point", verbatim: "(slope = distance =) 31.25 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", route: "force-on-x-axis" },
+    { id: "r3", kind: "point", verbatim: "(y₂−y₁)/(x₂−x₁) = (50 −34)/(1500−1000) / rise/run = (50 −34)/(1500−1000)", marks: 3, contextNote: "The scheme prints this route \"if work given on x-axis, marks may be earned\", worked from example points.", route: "work-on-x-axis" },
+    { id: "r4", kind: "point", verbatim: "(slope = 1/0.032 ⇒ distance =) 31.25 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)] [allow N J⁻¹ for unit only if work on x-axis]", route: "work-on-x-axis" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-b-iv", topicId: "physics-and-chemistry-0-8", conceptId: "2023-hl-q2-b-iv",
+    section: "I", questionRef: "2023 HL Q2(b)(iv)",
+    stem: "The table below gives the work done when different forces were applied to a 32.0 kg mass to produce the same displacement, s, in each case.",
+    questionText: "From your graph, or otherwise, find the work done if a force of 65 N had been applied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "from graph: 65 N gives 1925 [1900 – 1950] (J) / using W = Fs: = 65 × 31.25 = 2031.25 (J)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q2-b-v", topicId: "physics-and-chemistry-0-0", conceptId: "2023-hl-q2-b-v",
+    section: "I", questionRef: "2023 HL Q2(b)(v)",
+    stem: "The table below gives the work done when different forces were applied to a 32.0 kg mass to produce the same displacement, s, in each case.",
+    questionText: "What was the final speed of the 32.0 kg mass, initially at rest, after the 65 N force was applied over displacement s, assuming any other forces can be ignored?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "work done = EK or ½ mv²", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "1925 = ½ mv² or ½ × 32.0 × v²", marks: 2, route: "A" },
+    { id: "r3", kind: "point", verbatim: "(v =) 10.9 – 11.0 m s⁻¹", marks: 1, contextNote: "[no unit or incorrect unit (–1)]", route: "A" },
+    { id: "r4", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² (v² = u² + 2as ⇒) v² = (2 × 2.03(125) × 31.25 =) 126.953(125) (v =) 11.2 – 11.3 m s⁻¹", marks: 6, contextNote: "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1.", route: "B" },
+    { id: "r5", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² s = ut + ½at² ⇒ t = 5.55 (s) (v = u + at = 2.03(125) × 5.55 =) 11.2 – 11.3 m s⁻¹", marks: 6, contextNote: "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1.", route: "C" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-a-i", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q3-a-i",
+    section: "I", questionRef: "2023 HL Q3(a)(i)",
+    questionText: "State Charles’ law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "volume is (directly) proportional to absolute temperature / volume is (directly) proportional to temperature on Kelvin scale / V ∝ T / V/T = constant or V₁/T₁ = V₂/T₂ / volume increases by a factor of 1/273 for every one degree (Celsius, or one K) rise in temperature", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "for a fixed mass of gas", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "at constant pressure", marks: 3, contextNote: "[if ‘varies’ given rather than ‘proportional’, it must be ‘varies directly’ but ‘directly’ not required with ‘proportional’]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-a-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q3-a-ii",
+    section: "I", questionRef: "2023 HL Q3(a)(ii)",
+    stem: "A basketball filled with air, like that shown in Figure 5, had a volume of 7,100 cm³ at 293 K.",
+    questionText: "By how much, to the nearest cm³, did the ball shrink, when left outside on a cold night at 273 K?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "V₁/T₁ = V₂/T₂ / 7100/293 = V₂/273", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(V₂ =) 6615.4 (cm³) or 6615 (cm³)", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "(7100 – 6615.4 = 484.6) ⇒ 485 (cm³)", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-a-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q3-a-iii",
+    section: "I", questionRef: "2023 HL Q3(a)(iii)",
+    stem: "A basketball filled with air, like that shown in Figure 5, had a volume of 7,100 cm³ at 293 K. The data in the table below shows the pressures (P) of a fixed mass of gas recorded at a number of different temperature (T) values. The volume is constant.",
+    questionText: "Plot a graph to show the variation of P with T.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "axes labelled P or pressure or kPa and T or temperature or K", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "axes drawn with appropriate scales", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "six points correctly plotted", marks: 3 },
+    { id: "r4", kind: "criterion", verbatim: "points joined by straight line", marks: 3, contextNote: "[if not on graph paper (–3)] [allow axes reversed]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q3-a-iii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-a-iii-scheme.png",
+          "srcHash": "93095bfc8a6a18b6f7a9246bbc0e937f",
+          "alt": "The marking scheme's graph of pressure (kPa), 0 to 140, against temperature (K), 0 to 400: seven plotted points and the origin on a dotted straight line through the origin.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-a-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2023-hl-q3-a-iv",
+    section: "I", questionRef: "2023 HL Q3(a)(iv)",
+    stem: "A basketball filled with air, like that shown in Figure 5, had a volume of 7,100 cm³ at 293 K. The data in the table below shows the pressures (P) of a fixed mass of gas recorded at a number of different temperature (T) values. The volume is constant.",
+    questionText: "What relationship between pressure and temperature is established by your graph? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pressure proportional to (Kelvin) temperature", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "straight line", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-i", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-i",
+    section: "I", questionRef: "2023 HL Q3(b)(i)",
+    questionText: "What is meant by the triple point temperature of water?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "the temperature at which steam or water vapour, (liquid) water, and ice co-exist / three states of water present at same time", marks: 6, contextNote: "[allow 0.01 °C or 273.16 K for …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-ii", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-ii",
+    section: "I", questionRef: "2023 HL Q3(b)(ii)",
+    questionText: "The triple point of water is one of two fixed points used to define temperature on the Kelvin scale. What is the other fixed point?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "absolute zero / 0 K / –273.15 °C", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-iii", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-iii",
+    section: "I", questionRef: "2023 HL Q3(b)(iii)",
+    questionText: "The constant volume gas thermometer uses pressure as its thermometric property. Explain the underlined term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "changes (measurably) as temperature changes", marks: 3 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q3-b-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-b-iii-paper.png",
+          "srcHash": "6d527c97ab60f7e347c1c15c66fd21d3",
+          "alt": "The paper's sentence for Q3(b)(iii), with the words \"thermometric property\" underlined.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-iv", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-iv",
+    section: "I", questionRef: "2023 HL Q3(b)(iv)",
+    questionText: "Why is a constant volume gas thermometer used as a standard thermometer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "based on PV standard thermometric property / independent of gas used / used to calibrate other thermometers / accurate / wide range / sensitive / thermometers based on different thermometric properties give different readings for same temperature / different thermometers give different readings for same temperature", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-v", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-v",
+    section: "I", questionRef: "2023 HL Q3(b)(v)",
+    stem: "Temperature T on the Kelvin scale is defined by the expression T = 273.16( PT/Pₜₚ) where PT and Ptp are pressure readings from a constant volume gas thermometer at temperature T and at the triple point temperature of water, respectively.",
+    questionText: "Calculate the pressure at the triple point temperature in a constant volume gas thermometer that gave a pressure reading of 9.40 × 10⁴ Pa at 313.15 K.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "T = 273.16PT/Pₜₚ", marks: 2, contextNote: "The scheme also accepts the expression rearranged for Pₜₚ, and the values substituted into it." },
+    { id: "r2", kind: "point", verbatim: "(Pₜₚ =) 8.20 × 10⁴ Pa", marks: 1, contextNote: "[no unit or incorrect unit (−1)]" },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q3-b-v-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q3-b-v-paper.png",
+          "srcHash": "779f5083054fa7eb7c21de028f886eb0",
+          "alt": "The paper's definition before Q3(b)(v): T = 273.16 multiplied by the fraction P with subscript T over P with subscript tp, where these are the pressure readings of a constant volume gas thermometer at temperature T and at the triple point temperature of water.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q3-b-vi", topicId: "physics-and-chemistry-1-2", conceptId: "2023-hl-q3-b-vi",
+    section: "I", questionRef: "2023 HL Q3(b)(vi)",
+    stem: "Temperature T on the Kelvin scale is defined by the expression T = 273.16( PT/Pₜₚ) where PT and Ptp are pressure readings from a constant volume gas thermometer at temperature T and at the triple point temperature of water, respectively.",
+    questionText: "Write an expression for the relationship between temperature on the Kelvin scale T and temperature on the Celsius scale θ.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "T = θ + 273(.15) or θ = T – 273(.15)", marks: 6, contextNote: "[if ‘273.16’ given in either expression (−1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-i", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-i",
+    section: "I", questionRef: "2023 HL Q4(a)(i)",
+    questionText: "What is refraction of light?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "bending (of light)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "as it passes from one medium into another", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-ii", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-ii",
+    section: "I", questionRef: "2023 HL Q4(a)(ii)",
+    questionText: "State Snell’s law of refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "sini/sinr = constant or n or k or μ", marks: 6, route: "A" },
+    { id: "r2", kind: "point", verbatim: "sine of angle of incidence proportional to", marks: 3, route: "B1" },
+    { id: "r3", kind: "point", verbatim: "sine of angle of refraction", marks: 3, contextNote: "[reflection instead of refraction (–3)] [sines omitted (–3)]", route: "B1" },
+    { id: "r4", kind: "point", verbatim: "sini ∝", marks: 3, route: "B2" },
+    { id: "r5", kind: "point", verbatim: "sinr", marks: 3, contextNote: "[reflection instead of refraction (–3)] [sines omitted (–3)]", route: "B2" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-iii", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-iii",
+    section: "I", questionRef: "2023 HL Q4(a)(iii)",
+    questionText: "Describe, with the aid of a labelled diagram, an experiment to measure the refractive index of a rectangular block of glass.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "incident ray and refracted ray using pins or ray box or laser", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "measure angle of incidence and angle of refraction", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "average of values of sini ÷ sinr / refractive index is slope of graph of sini versus sinr", marks: 3, contextNote: "[no diagram or diagram with no labels (–3)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-iv", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-iv",
+    section: "I", questionRef: "2023 HL Q4(a)(iv)",
+    questionText: "State whether a change occurs in its speed, when a light wave undergoes refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yes", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-v", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-v",
+    section: "I", questionRef: "2023 HL Q4(a)(v)",
+    questionText: "State whether a change occurs in its frequency, when a light wave undergoes refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "no", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-a-vi", topicId: "physics-and-chemistry-5-2", conceptId: "2023-hl-q4-a-vi",
+    section: "I", questionRef: "2023 HL Q4(a)(vi)",
+    questionText: "State whether a change occurs in its wavelength, when a light wave undergoes refraction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "yes", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-b-i", topicId: "physics-and-chemistry-5-4", conceptId: "2023-hl-q4-b-i",
+    section: "I", questionRef: "2023 HL Q4(b)(i)",
+    stem: "Images are formed by lenses as a result of the refraction of incident rays.",
+    questionText: "Distinguish between a real and a virtual image.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "real: caused by actual intersection of light rays / can be formed on a screen / object on one side of lens and image on other side", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "virtual: caused by apparent intersection of light rays / cannot be formed on a screen / object and image on same side of lens", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-b-ii", topicId: "physics-and-chemistry-5-4", conceptId: "2023-hl-q4-b-ii",
+    section: "I", questionRef: "2023 HL Q4(b)(ii)",
+    stem: "Images are formed by lenses as a result of the refraction of incident rays.",
+    questionText: "Draw a diagram to show the formation of a virtual, upright, magnified image by a convex (converging) lens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "2 rays refracted", marks: 2 },
+    { id: "r2", kind: "criterion", verbatim: "virtual paths to give upright, magnified image", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q4-b-ii-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q4-b-ii-scheme.png",
+          "srcHash": "579945fddef4e236b1c5d9a5684a7758",
+          "alt": "The marking scheme's ray diagram: an upright object arrow between a convex lens and its focus; two rays from its tip pass through the lens and spread out, and dashed lines traced back from them meet above and behind the object at a larger upright image, drawn dotted, on the same side of the lens.",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-b-iii", topicId: "physics-and-chemistry-5-4", conceptId: "2023-hl-q4-b-iii",
+    section: "I", questionRef: "2023 HL Q4(b)(iii)",
+    stem: "Images are formed by lenses as a result of the refraction of incident rays.",
+    questionText: "An object is placed 4 cm from a convex (converging) lens. A virtual image is formed 5 cm from the lens. Calculate the focal length of the lens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1/f = 1/u + 1/v / 1/f = 1/4 + 1/(–5) / 1/f = 1/4 − 1/5", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ 1/f = 1/20 and f =) 20 cm", marks: 2, contextNote: "[no unit or incorrect unit (−1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-c-i", topicId: "physics-and-chemistry-5-3", conceptId: "2023-hl-q4-c-i",
+    section: "I", questionRef: "2023 HL Q4(c)(i)",
+    stem: "Irish scientist John Tyndall demonstrated around 1870 how light could be ‘piped’ along a stream of water. A modern version of this demonstration using a laser beam as the light source is shown in Figure 6.",
+    questionText: "Identify the phenomenon that confines the laser light to the stream of water.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "total internal", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "reflection", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-c-ii", topicId: "physics-and-chemistry-5-3", conceptId: "2023-hl-q4-c-ii",
+    section: "I", questionRef: "2023 HL Q4(c)(ii)",
+    stem: "Irish scientist John Tyndall demonstrated around 1870 how light could be ‘piped’ along a stream of water. A modern version of this demonstration using a laser beam as the light source is shown in Figure 6.",
+    questionText: "What is meant by the critical angle of a material?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "angle of incidence (in the denser medium)", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "when the angle of refraction is 90° / beyond which rays are totally reflected (at boundary)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q4-c-iii", topicId: "physics-and-chemistry-5-3", conceptId: "2023-hl-q4-c-iii",
+    section: "I", questionRef: "2023 HL Q4(c)(iii)",
+    stem: "Irish scientist John Tyndall demonstrated around 1870 how light could be ‘piped’ along a stream of water. A modern version of this demonstration using a laser beam as the light source is shown in Figure 6.",
+    questionText: "Calculate the critical angle for water if the refractive index for water is 1.33.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "n = 1/sinc or 1.33 = 1/sinc or sinc= 1/1.33 or sinc = 0.7519", marks: 1 },
+    { id: "r2", kind: "point", verbatim: "(⇒ n =) 48.8° or 49°", marks: 1, contextNote: "[no unit or incorrect unit (−1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-a-i", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-a-i",
+    section: "I", questionRef: "2023 HL Q5(a)(i)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Identify the charge carriers when the conductor is a copper wire.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "electrons", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-a-ii", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-a-ii",
+    section: "I", questionRef: "2023 HL Q5(a)(ii)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Distinguish between a direct current and an alternating current.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "direct: flows in one direction only", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "alternating: reverses direction (of flow) periodically", marks: 3, contextNote: "[correct diagrams allow …3 + …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-a-iii", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-a-iii",
+    section: "I", questionRef: "2023 HL Q5(a)(iii)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Describe how you would demonstrate the magnetic effect of a direct current.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "current-carrying wire or current-carrying coil", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "iron filings / compass / paper clip", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "pattern or circle / deflection", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-a-iv", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-a-iv",
+    section: "I", questionRef: "2023 HL Q5(a)(iv)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Identify another possible effect of a current flowing in a conductor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heating / chemical", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-b-i", topicId: "physics-and-chemistry-6-11", conceptId: "2023-hl-q5-b-i",
+    section: "I", questionRef: "2023 HL Q5(b)(i)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "State Ohm’s law.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "current (in a conductor) proportional to", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "potential difference or voltage at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "I ∝ V at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "B" },
+    { id: "r4", kind: "point", verbatim: "voltage or potential difference proportional to I at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "C" },
+    { id: "r5", kind: "point", verbatim: "V ∝ current (in a conductor) at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "D" },
+    { id: "r6", kind: "point", verbatim: "V = IR at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "E" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-b-ii", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-b-ii",
+    section: "I", questionRef: "2023 HL Q5(b)(ii)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Calculate the current flowing in a 4.0 Ω resistor connected to a 9.0 V supply,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "V = IR / 9 = I × 4", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ I =) 9 ÷ 4 =) 2.25 – 2.3 A or amps", marks: 2, contextNote: "[no unit or incorrect unit (–1) but penalise once only for (ii) and (iii) and (iv)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-b-iii", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-b-iii",
+    section: "I", questionRef: "2023 HL Q5(b)(iii)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Calculate the current flowing in the element of a 2.5 kW kettle connected to a 230 V supply,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "P = VI / 2500 = 230 × I", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "(⇒ I = 2500 ÷ 230 =) 10.869 – 10.9 A", marks: 2, contextNote: "[no unit or incorrect unit (–1) but penalise once only for (ii) and (iii) and (iv)]; [allow …5 for 0.01 A if kW not changed to W]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-b-iv", topicId: "physics-and-chemistry-6-8", conceptId: "2023-hl-q5-b-iv",
+    section: "I", questionRef: "2023 HL Q5(b)(iv)",
+    stem: "An electric current is the flow of charge through a conductor.",
+    questionText: "Calculate the current flowing in the 29.4 Ω element of a 1.8 kW toaster when it is switched on.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "P = RI² / 1800 = 29.4 × I²", marks: 4, route: "A" },
+    { id: "r2", kind: "point", verbatim: "(⇒ I² = 1800 ÷ 29.4 ⇒ I =) 7.82 A", marks: 2, contextNote: "[no unit or incorrect unit (–1) but penalise once only for (ii) and (iii) and (iv)]; [allow …2 for 0.24 A or 0.25 A if kW not changed to W]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "P = VI / 1800 = 230 × I (230 V assumed here)", marks: 4, route: "B" },
+    { id: "r4", kind: "point", verbatim: "(⇒ I = 1800 ÷ 230 =) 7.8 A", marks: 2, contextNote: "[no unit or incorrect unit (–1) but penalise once only for (ii) and (iii) and (iv)]; [allow …2 for 0.0078 A or 0.008 A if kW not changed to W]", route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-c-i", topicId: "physics-and-chemistry-6-16", conceptId: "2023-hl-q5-c-i",
+    section: "I", questionRef: "2023 HL Q5(c)(i)",
+    stem: "An electric current is the flow of charge through a conductor. A dynamo, like that shown in Figure 7, produces a direct current by electromagnetic induction.",
+    questionText: "Identify the parts labelled A, B and C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "A: coil / armature", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "B: carbon / brush", marks: 2 },
+    { id: "r3", kind: "point", verbatim: "C: split ring / commutator", marks: 2 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q5-c-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q5-c-i-paper.png",
+          "srcHash": "0797c4cbae78ca17461766eca0104b3e",
+          "alt": "Figure 7: a dynamo. A rectangular loop sits between the N and S poles of a horseshoe magnet; below it two dark blocks press against a ring on the loop's axle, and the blocks are wired to a meter marked G. Labels A, B and C point to parts of it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-c-ii", topicId: "physics-and-chemistry-6-16", conceptId: "2023-hl-q5-c-ii",
+    section: "I", questionRef: "2023 HL Q5(c)(ii)",
+    stem: "An electric current is the flow of charge through a conductor. A dynamo, like that shown in Figure 7, produces a direct current by electromagnetic induction.",
+    questionText: "What is the main energy conversion taking place as the current is generated?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "mechanical energy or kinetic energy", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "to electrical energy", marks: 3, contextNote: "[reversed …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q5-c-iii", topicId: "physics-and-chemistry-6-16", conceptId: "2023-hl-q5-c-iii",
+    section: "I", questionRef: "2023 HL Q5(c)(iii)",
+    stem: "An electric current is the flow of charge through a conductor. A dynamo, like that shown in Figure 7, produces a direct current by electromagnetic induction.",
+    questionText: "State one way of increasing the size of the current generated.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "increase strength of magnet / rotate faster / increase number of turns of coil / make coil larger / reduce resistance of circuit / reduce load", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-a-i", topicId: "physics-and-chemistry-0-4", conceptId: "2023-hl-q6-a-i",
+    section: "I", questionRef: "2023 HL Q6(a)(i)",
+    questionText: "Distinguish between the mass and the weight of an object.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "mass is the amount of matter in an object / mass is the measure of resistance to movement / mass is the measure of inertia / mass measured in kilograms or kg / mass does not change with position / mass is a scalar quantity / weight is the force of gravity on an object / weight is mass × acceleration due to gravity / weight is mass × local acceleration of free fall / W = mg / weight measured in newtons or N / weight may change with position / weight is a vector quantity", marks: null, group: {"claimMax":2,"perOption":6,"options":["mass is the amount of matter in an object / mass is the measure of resistance to movement / mass is the measure of inertia / mass measured in kilograms or kg / mass does not change with position / mass is a scalar quantity","weight is the force of gravity on an object / weight is mass × acceleration due to gravity / weight is mass × local acceleration of free fall / W = mg / weight measured in newtons or N / weight may change with position / weight is a vector quantity"],"perOptionSteps":[6,3]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-a-ii", topicId: "physics-and-chemistry-0-4", conceptId: "2023-hl-q6-a-ii",
+    section: "I", questionRef: "2023 HL Q6(a)(ii)",
+    questionText: "State Newton’s law of universal gravitation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "force between (any) two (point) masses is proportional to the product of the masses", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "and inversely proportional to the square of the distance between them or their centres", marks: 3, contextNote: "[‘sum’ instead of ‘product’ (−3)] [‘square of distance’ omitted (−3)]", route: "A" },
+    { id: "r3", kind: "point", verbatim: "F= GMm/d² / F∝ Mm/d²", marks: 6, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-a-iii", topicId: "physics-and-chemistry-0-4", conceptId: "2023-hl-q6-a-iii",
+    section: "I", questionRef: "2023 HL Q6(a)(iii)",
+    questionText: "Derive an expression for the relationship between g, the acceleration due to gravity and G, the gravitational constant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "F= GMm/d² and F = mg / GMm/d² = mg", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "g= GM/d² or G = gd²/M", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-a-iv", topicId: "physics-and-chemistry-0-4", conceptId: "2023-hl-q6-a-iv",
+    section: "I", questionRef: "2023 HL Q6(a)(iv)",
+    questionText: "Pluto is a dwarf planet in our solar system. A small mass, released from rest close to the surface of Pluto, radius 1.19 × 10⁶ m, would experience an acceleration of 0.620 m s⁻² towards the centre of Pluto. Calculate the mass of Pluto.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "GM/d² = g / (6.6742 × 10⁻¹¹ M)/((1.19 × 10⁶)²) = 0.620", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "(M =) 1.3(15) × 10²² kg", marks: 3, contextNote: "[no unit or incorrect unit (−1)]; [take 1.3(15) × 10²² kg with incorrect power of 10 as slip error, ∴ (−1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-a-v", topicId: "physics-and-chemistry-0-4", conceptId: "2023-hl-q6-a-v",
+    section: "I", questionRef: "2023 HL Q6(a)(v)",
+    questionText: "Pluto’s largest moon is Charon. When an object is 1.45 × 10⁷ m from the centre of Pluto and 5.10 × 10⁶ m from the centre of Charon, as shown in Figure 8, the gravitational forces due to Pluto and Charon cancel. Calculate the mass of Charon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "GM/d² = Gm/x² / M/d² = m/x² / (1.315 ×10²²)/((1.45 ×10⁷)²) = m/((5.1 ×10⁶)²)", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "(m =) 1.6(26) × 10²¹ kg", marks: 1, contextNote: "[no unit or incorrect unit (−1)]; [take 1.6(26) × 10²¹ kg with incorrect power of 10 as slip error, ∴ (–1)]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-i", topicId: "physics-and-chemistry-7-2", conceptId: "2023-hl-q6-b-i",
+    section: "I", questionRef: "2023 HL Q6(b)(i)",
+    questionText: "What is a photon?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "packet or unit of light or of electromagnetic energy / massless particle of energy / elementary or fundamental particle of electromagnetic radiation", marks: 6, contextNote: "[no mention of ‘light’ or ‘electromagnetic’ (−1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-ii", topicId: "physics-and-chemistry-3-0", conceptId: "2023-hl-q6-b-ii",
+    section: "I", questionRef: "2023 HL Q6(b)(ii)",
+    questionText: "What is meant by the frequency, of a wave?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "number of waves or oscillations or periods passing a point per second or f = 1/T", marks: 3, contextNote: "[incorrect time unit (−1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-iii", topicId: "physics-and-chemistry-3-0", conceptId: "2023-hl-q6-b-iii",
+    section: "I", questionRef: "2023 HL Q6(b)(iii)",
+    questionText: "What is meant by the wavelength, of a wave?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "distance between two (successive) corresponding points (on a wave) / distance between two (successive) crests / distance from trough to (next) trough / distance travelled (by a wave) in one period of the cycle / λ = c/f …", marks: 3, contextNote: "[allow labelled diagram]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-iv", topicId: "physics-and-chemistry-7-2", conceptId: "2023-hl-q6-b-iv",
+    section: "I", questionRef: "2023 HL Q6(b)(iv)",
+    questionText: "Calculate the wavelength of the wave associated with photons of energy 7.5 × 10⁻¹⁹ J.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "E = hf / 7.5 × 10⁻¹⁹ = 6.626 × 10⁻³⁴ × f", marks: 3, route: "A" },
+    { id: "r2", kind: "point", verbatim: "(f =) 7.5 × 10⁻¹⁹ ÷ 6.626 × 10⁻³⁴ = 1.13 × 10¹⁵ Hz", marks: 3, route: "A" },
+    { id: "r3", kind: "point", verbatim: "c= fλ / λ = c/f / λ= (3×10⁸)/(1.13 ×10¹⁵)", marks: 3, route: "A" },
+    { id: "r4", kind: "point", verbatim: "(λ =) 2.65 × 10⁻⁷ m / 265 nm", marks: 3, contextNote: "[no unit or incorrect unit (−1)]", route: "A" },
+    { id: "r5", kind: "point", verbatim: "E = hc/λ / 7.5 × 10⁻¹⁹ = 6.626 ×10⁻³⁴((3 ×10⁸)/λ)", marks: 6, route: "B" },
+    { id: "r6", kind: "point", verbatim: "(λ=) 2.65 × 10⁻⁷ m / 265 nm", marks: 6, contextNote: "[no unit or incorrect unit (−1)]", route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-v", topicId: "physics-and-chemistry-7-2", conceptId: "2023-hl-q6-b-v",
+    section: "I", questionRef: "2023 HL Q6(b)(v)",
+    stem: "Some photons cause electrons to be released from the surface of a metal.",
+    questionText: "Identify this phenomenon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "photoelectric effect", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-b-vi", topicId: "physics-and-chemistry-7-2", conceptId: "2023-hl-q6-b-vi",
+    section: "I", questionRef: "2023 HL Q6(b)(vi)",
+    stem: "Some photons cause electrons to be released from the surface of a metal.",
+    questionText: "Explain why only some photons cause this phenomenon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "minimum energy or minimum frequency required", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-i", topicId: "physics-and-chemistry-6-0", conceptId: "2023-hl-q6-c-i",
+    section: "I", questionRef: "2023 HL Q6(c)(i)",
+    questionText: "In terms of subatomic particles, how does a positive charge arise on an object?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "loss or emission of electron(s) / more protons than electrons", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-ii", topicId: "physics-and-chemistry-6-2", conceptId: "2023-hl-q6-c-ii",
+    section: "I", questionRef: "2023 HL Q6(c)(ii)",
+    questionText: "Draw separate diagrams to show the distribution of positive charge on a metal sphere mounted on an insulated stand,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "charges evenly distributed around the sphere", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-iii", topicId: "physics-and-chemistry-6-5", conceptId: "2023-hl-q6-c-iii",
+    section: "I", questionRef: "2023 HL Q6(c)(iii)",
+    questionText: "Draw separate diagrams to show the electrical field around this sphere.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "radial field lines", marks: 3 },
+    { id: "r2", kind: "criterion", verbatim: "direction away from charge / from sphere", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-iv", topicId: "physics-and-chemistry-6-3", conceptId: "2023-hl-q6-c-iv",
+    section: "I", questionRef: "2023 HL Q6(c)(iv)",
+    questionText: "Give one use for a gold‐leaf electroscope.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "to detect charge / to estimate size of charge / to compare charge / to identify charge as positive or negative / to determine whether a material is an insulator or a conductor / to measure potential / to detect radioactivity / to show the photoelectric effect, etc.", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-v", topicId: "physics-and-chemistry-6-4", conceptId: "2023-hl-q6-c-v",
+    section: "I", questionRef: "2023 HL Q6(c)(v)",
+    questionText: "State Coulomb’s law of force between two charges.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "force between two (point) charges is proportional to the product of the charges / F ∝ Q₁Q₂", marks: 3, route: "in-words" },
+    { id: "r2", kind: "point", verbatim: "and inversely proportional to the square of the distance separating them / F ∝ 1 ÷ d²", marks: 3, route: "in-words" },
+    { id: "r3", kind: "point", verbatim: "F∝ q₁q₂/d² or F= 1/4πε q₁q₂/d²", marks: 6, contextNote: "The scheme deducts 1 mark for the formula written as F = q₁q₂/d².", route: "formula" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-c-vi", topicId: "physics-and-chemistry-6-4", conceptId: "2023-hl-q6-c-vi",
+    section: "I", questionRef: "2023 HL Q6(c)(vi)",
+    questionText: "F is the force between two insulated metal spheres, with charges +Q and –Q respectively, and their centres separated by a distance d. In terms of F, what was the force between the spheres when the distance between their centres was increased to 3d?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "F/9 / F ÷ 9", marks: 6, contextNote: "[allow …3 for 9F]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-d-i", topicId: "physics-and-chemistry-7-7", conceptId: "2023-hl-q6-d-i",
+    section: "I", questionRef: "2023 HL Q6(d)(i)",
+    questionText: "Categorise each of the following nuclear reactions as either a fission or a fusion reaction:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "fission", marks: 6 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q6-d-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q6-d-i-paper.png",
+          "srcHash": "239631c7d0d356aaf447105c5325da3f",
+          "alt": "The paper's reaction (i): uranium-235 (mass number 235, atomic number 92) plus a neutron gives krypton-92 (atomic number 36) plus barium-141 (atomic number 56) plus three neutrons plus energy.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-d-ii", topicId: "physics-and-chemistry-7-7", conceptId: "2023-hl-q6-d-ii",
+    section: "I", questionRef: "2023 HL Q6(d)(ii)",
+    questionText: "Categorise each of the following nuclear reactions as either a fission or a fusion reaction:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "fusion", marks: 6 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q6-d-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q6-d-ii-paper.png",
+          "srcHash": "4326d562becdc69a15a1f2a7a9121d31",
+          "alt": "The paper's reaction (ii): two helium-3 nuclei (mass number 3, atomic number 2) give a helium-4 nucleus (mass number 4, atomic number 2) plus two hydrogen-1 nuclei (mass number 1, atomic number 1) plus energy.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-d-iii", topicId: "physics-and-chemistry-7-7", conceptId: "2023-hl-q6-d-iii",
+    section: "I", questionRef: "2023 HL Q6(d)(iii)",
+    stem: "Categorise each of the following nuclear reactions as either a fission or a fusion reaction:",
+    questionText: "Explain why a nuclear chain reaction could arise in uranium–235 as a result of reaction (i).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "neutron(s) produced (by fission of uranium)", marks: 2 },
+    { id: "r2", kind: "point", verbatim: "cause(s) (more) fission (of other uranium atoms)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-d-iv", topicId: "physics-and-chemistry-7-7", conceptId: "2023-hl-q6-d-iv",
+    section: "I", questionRef: "2023 HL Q6(d)(iv)",
+    stem: "Categorise each of the following nuclear reactions as either a fission or a fusion reaction:",
+    questionText: "Give one application of fission reactions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "electricity generation or power generation or nuclear reactor / bomb or weapon / to make radioactive isotopes / to investigate structure of crystals, etc.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q6-d-v", topicId: "physics-and-chemistry-7-7", conceptId: "2023-hl-q6-d-v",
+    section: "I", questionRef: "2023 HL Q6(d)(v)",
+    stem: "Categorise each of the following nuclear reactions as either a fission or a fusion reaction:",
+    questionText: "Use data from page 83 of the Formulae and Tables booklet to calculate the mass loss in unified atomic mass units (u) for each He–4 nucleus produced in (ii) above. Then use data from page 47 of Formulae and Tables to calculate the energy in joules (J) released for each of these He–4 nuclei produced.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(2 × 3.016029 =) 6.032058", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(4.002603 + (2 × 1.007825)) = 6.018253", marks: 3 },
+    { id: "r3", kind: "point", verbatim: "(6.032058 – 6.018253) = 0.013805", marks: 3, contextNote: "[rounding to less than 6 decimal places (–1) but once only]" },
+    { id: "r4", kind: "point", verbatim: "(0.013805 × 1.6605402 × 10⁻²⁷) = 2.2923757 × 10⁻²⁹ (kg)", marks: 1 },
+    { id: "r5", kind: "point", verbatim: "E = mc² / E = 2.2923757 × 10⁻²⁹ × (2.99792458 × 10⁸ )²", marks: 1 },
+    { id: "r6", kind: "point", verbatim: "(E =) 2.060284532 × 10⁻¹² (J)", marks: 1, contextNote: "[rounding c or u from page 47 or elsewhere to less than 6 decimal places (–1) but once only]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-a", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q7-a",
+    section: "II", questionRef: "2023 HL Q7(a)",
+    questionText: "How many (i) neutrons,\n(ii) electrons, are there in a Be ²⁺ ion?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "5 (neutrons)", marks: null, contextNote: "The scheme prices these parts together with one cell, first correct …4, second…2, and prints no mark beside each part or line: the card is scored on its total, 6." },
+    { id: "r2", kind: "point", verbatim: "2 (electrons)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-b", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q7-b",
+    section: "II", questionRef: "2023 HL Q7(b)",
+    stem: "Figure 9 represents the 9 outer electrons in the 4s and 3d sub‐levels of a neutral atom of a certain transition element in its ground state.",
+    questionText: "What is the element?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "cobalt / Co", marks: 6 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q7-b-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-b-paper.png",
+          "srcHash": "7e8f1d69443f97b12a7d05bf9ece82da",
+          "alt": "Figure 9: six boxes in a row, the first labelled 4s and the other five 3d. The 4s box and the first two 3d boxes each hold a pair of opposed arrows; the last three 3d boxes hold one arrow each.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-c", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q7-c",
+    section: "II", questionRef: "2023 HL Q7(c)",
+    questionText: "Calculate a value for the relative atomic mass of a sample of neon composed of 91% neon–20 and 9% neon–22.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(91 × 20) + (9 × 22) / 1820 + 198 / 2018", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "2018 ÷ 100 = 20.18 or 20.2", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-d", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q7-d",
+    section: "II", questionRef: "2023 HL Q7(d)",
+    questionText: "Diamond and graphite are allotropes of carbon. What are allotropes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "different (physical) forms", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "of the same element", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-e", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-e",
+    section: "II", questionRef: "2023 HL Q7(e)",
+    questionText: "Write the chemical formulae for iron(II) sulfide and magnesium hydroxide.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "FeS / Mg(OH)₂", marks: null, group: {"claimMax":2,"perOption":4,"options":["FeS","Mg(OH)₂"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-f", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q7-f",
+    section: "II", questionRef: "2023 HL Q7(f)",
+    questionText: "Identify the energy change associated with the following balanced equation: X ₍g₎ → X⁺ ₍g₎ + e⁻",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "first", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "ionisation (energy)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-g", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-g",
+    section: "II", questionRef: "2023 HL Q7(g)",
+    questionText: "Find the chemical formula of the oxide of copper (CuₓO) that contains 11.2% by mass of oxygen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(11.2 ÷ 16 =) 0.7 (moles O) and (88.8 ÷ 63.5 =) 1.4 (moles Cu)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(1.4 : 0.7 = 2 : 1 ⇒) Cu₂O or x = 2", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-h", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q7-h",
+    section: "II", questionRef: "2023 HL Q7(h)",
+    questionText: "Identify (i) the conjugate acid,\n(ii) the conjugate base, of HSO₃⁻.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "H₂SO₃", marks: 3, contextNote: "[any charge shown (–1)]" },
+    { id: "r2", kind: "point", verbatim: "SO₃²⁻", marks: 3, contextNote: "[no charge or incorrect charge (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-i", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-i",
+    section: "II", questionRef: "2023 HL Q7(i)",
+    questionText: "Copy, complete and balance the equation: HCl + CaCO₃ →",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "2HCl + CaCO₃ → CaCl₂ + H₂O + CO₂", marks: 3, contextNote: "The scheme gives these marks for \"formulae of products\"." },
+    { id: "r2", kind: "criterion", verbatim: "balancing", marks: 3, contextNote: "[allow ‘H₂CO₃’ instead of ‘H₂O + CO₂’]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-j", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-j",
+    section: "II", questionRef: "2023 HL Q7(j)",
+    questionText: "A nicotine skin patch like the one shown in Figure 10 contains 14 mg of nicotine (C₁₀H₁₄N₂). How many moles of nicotine are there in the patch?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Mr nicotine = 162 / (0.014/162 =) 8.64 × 10⁻⁵", marks: null, contextNote: "[incorrect power of 10 (−1)]", group: {"claimMax":2,"perOption":4,"options":["Mr nicotine = 162","(0.014/162 =) 8.64 × 10⁻⁵"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-k", topicId: "physics-and-chemistry-8-3", conceptId: "2023-hl-q7-k",
+    section: "II", questionRef: "2023 HL Q7(k)",
+    questionText: "Starting with the metal most likely to donate electrons, arrange the elements Ag, Cu, Fe, Na and Zn in order of their decreasing tendency to donate electrons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Na, Zn, Fe, Cu, Ag", marks: 6, contextNote: "[reversed …3]; [Na first, Ag last …3]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-l", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q7-l",
+    section: "II", questionRef: "2023 HL Q7(l)",
+    stem: "Ice (solid H₂O) and dry ice (solid CO₂) are molecular crystals. How are the molecules held together in a crystal",
+    questionText: "(i) ice,\n(ii) dry ice?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "hydrogen bonding / H-bonds", marks: null, contextNote: "The scheme prices these parts together with one cell, first correct …4, second …2, and prints no mark beside each part or line: the card is scored on its total, 6." },
+    { id: "r2", kind: "point", verbatim: "Van der Waals forces / London forces / dispersion forces / temporary dipole-dipole forces", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-m", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-m",
+    section: "II", questionRef: "2023 HL Q7(m)",
+    questionText: "What is an amphoteric oxide? Give an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "has both acidic and basic properties / reacts or acts as an acid or as a base", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "water or H₂O / zinc oxide or ZnO / aluminium oxide or Al₂O₃, etc.", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-n", topicId: "physics-and-chemistry-8-5", conceptId: "2023-hl-q7-n",
+    section: "II", questionRef: "2023 HL Q7(n)",
+    questionText: "Define heat of solution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "heat change (or heat involved) when one mole (of a substance)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "is dissolved in excess solvent or in excess water / is fully dissolved", marks: 3, contextNote: "[‘one mole’ omitted (–1)] [‘evolved’ rather than ‘involved’ (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-o", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q7-o",
+    section: "II", questionRef: "2023 HL Q7(o)",
+    questionText: "Figure 11 shows the structure of a toluene molecule. What is the molecular formula of toluene?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "C₇H₈", marks: 6, contextNote: "[C₆H₅CH₃ (−1)]" },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q7-o-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-o-paper.png",
+          "srcHash": "c4e9e1fdd910b8f92dcda40e5e1ebcdc",
+          "alt": "Figure 11: a benzene ring drawn as a hexagon with a circle inside, with a CH3 group bonded to one corner.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-p", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q7-p",
+    section: "II", questionRef: "2023 HL Q7(p)",
+    questionText: "Name the homologous series of hydrocarbons that has the general formula CₙH₂ₙ + 2, where n ≥ 1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "alkanes", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-q", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q7-q",
+    section: "II", questionRef: "2023 HL Q7(q)",
+    questionText: "What colour change would you expect to observe if a little of Fehling’s reagent were heated gently in the presence of a few drops of an aldehyde?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "blue to", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "(brick) red precipitate", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q7-r", topicId: "physics-and-chemistry-8-4", conceptId: "2023-hl-q7-r",
+    section: "II", questionRef: "2023 HL Q7(r)",
+    questionText: "Draw the two possible structures of a molecule with formula C₄H₁₀.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Draw the two possible structures of a molecule with formula C₄H₁₀.", marks: 6, contextNote: "The scheme draws the two structures, shown below, and prices them \"first correct …4, second …2\"; the hydrogen atoms need not be shown.", ask: true },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q7-r-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-r-scheme.png",
+          "srcHash": "5715722e7a79a34dde6712f875703303",
+          "alt": "The marking scheme's two structures of C4H10, every atom and bond shown: a straight chain of four carbon atoms, and a chain of three carbon atoms with a CH3 group on the middle one; below them the scheme's note \"[Hs need not be explicitly shown]\".",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-a-i", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q8-a-i",
+    section: "II", questionRef: "2023 HL Q8(a)(i)",
+    questionText: "Distinguish between an element and a compound,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "element: cannot be broken down chemically into simpler substances / composed only of atoms with same atomic number / substance listed on periodic table / compound: composed of two or more elements chemically combined or bonded together", marks: null, group: {"claimMax":2,"perOption":2,"options":["element: cannot be broken down chemically into simpler substances / composed only of atoms with same atomic number / substance listed on periodic table","compound: composed of two or more elements chemically combined or bonded together"],"perOptionSteps":[2,1]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-a-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q8-a-ii",
+    section: "II", questionRef: "2023 HL Q8(a)(ii)",
+    questionText: "Distinguish between an atom and a molecule,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "atom: smallest particle of an element / molecule: smallest particle of an element or of a compound that can exist independently / two or more atoms joined chemically or bonded together", marks: null, group: {"claimMax":2,"perOption":2,"options":["atom: smallest particle of an element","molecule: smallest particle of an element or of a compound that can exist independently / two or more atoms joined chemically or bonded together"],"perOptionSteps":[2,1]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-a-iii", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q8-a-iii",
+    section: "II", questionRef: "2023 HL Q8(a)(iii)",
+    questionText: "Distinguish between ionic and covalent bonding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "ionic: involves transfer of electrons / involves attraction between oppositely charged ions / arises where difference in electronegativity values (between the bonding atoms) > 1.7", marks: 6 },
+    { id: "r2", kind: "point", verbatim: "covalent: involves sharing of electrons / involves mutual attraction for shared electrons / arises where difference in electronegativity values (between the bonding atoms) ≤ 1.7", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-b-i", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-b-i",
+    section: "II", questionRef: "2023 HL Q8(b)(i)",
+    questionText: "Define an atomic orbital.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "region or space (around the nucleus of an atom)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "where the probability of finding an electron is high / where an electron is likely to be found", marks: 3, contextNote: "[‘area’ in instead of ‘region’ or ‘space’ (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-b-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-b-ii",
+    section: "II", questionRef: "2023 HL Q8(b)(ii)",
+    questionText: "Write the s, p, electron configuration for a lithium atom,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1s² 2s¹ / [He] 2s¹", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-b-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-b-iii",
+    section: "II", questionRef: "2023 HL Q8(b)(iii)",
+    questionText: "Write the s, p, electron configuration for a chlorine atom.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "1s² 2s² 2p⁶ 3s² 3p⁵ / [Ne] 3s² 3p⁵", marks: 3, contextNote: "[allow 2pₓ² 2py² 2pz² for 2p⁶, and 3pₓ² 3py² 3pz¹ for 3p⁵]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-b-iv", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-b-iv",
+    section: "II", questionRef: "2023 HL Q8(b)(iv)",
+    stem: "Lithium chloride (LiCl) is an ionic solid used to colour firework displays, like that shown in Figure 12.",
+    questionText: "Describe how you would carry out a flame test on a sample of LiCl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "Describe how you would carry out a flame test on a sample of LiCl.", marks: 9, contextNote: "The scheme prints three methods in a table, shown below; each of the three steps of the method used is priced …3.", ask: true },
+    ],
+    figure: {
+          "candId": "physics-and-chemistry-2023-hl-q8-b-iv-scheme",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q8-b-iv-scheme.png",
+          "srcHash": "85859315e203e798a25cad3cb6abf180",
+          "alt": "The marking scheme's table of three methods, each step priced …3. Method 1: use a (clean) platinum wire*; dip wire in solid; hold salt in (over) hot (blue) part of (Bunsen) flame / observe colour of flame. Method 2: use a damp splint (stick); dip splint (stick) in solid; hold salt in (over) hot (blue) part of (Bunsen) flame / observe colour of flame. Method 3: prepare a solution of the solid in water and ethanol (propanol); spray solution; onto (into) hot (blue) part of flame (Bunsen) / observe colour of flame. Below: *[allow 'inoculating loop', or 'spatula' for 'platinum wire'].",
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-b-v", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-b-v",
+    section: "II", questionRef: "2023 HL Q8(b)(v)",
+    stem: "Lithium chloride (LiCl) is an ionic solid used to colour firework displays, like that shown in Figure 12.",
+    questionText: "What colour does LiCl give to a flame?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "red / crimson", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-c-i", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-c-i",
+    section: "II", questionRef: "2023 HL Q8(c)(i)",
+    questionText: "Define the electronegativity of an element.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "measure of attraction / force or power of attraction / relative attraction (an atom in a molecule has)", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "for a shared pair of electrons / for electrons in a covalent bond", marks: 3, contextNote: "[‘measure of’ or ‘power of’ or ‘relative’ omitted (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-c-ii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-c-ii",
+    section: "II", questionRef: "2023 HL Q8(c)(ii)",
+    questionText: "On a single sheet of graph paper, referring to page 81 of the Formulae and Tables booklet, plot the electronegativity values (y‐axis) versus atomic numbers for both the second period elements Li to F and the first four Group 17 elements F to I.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "criterion", verbatim: "y-axis labelled electronegativity and x-axis labelled atomic number", marks: 6 },
+    { id: "r2", kind: "criterion", verbatim: "points plotted appropriately", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-c-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2023-hl-q8-c-iii",
+    section: "II", questionRef: "2023 HL Q8(c)(iii)",
+    questionText: "Explain the decrease in electronegativity values shown down Group 17.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "additional shell added / increasing atomic radius / more screening or shielding (of nucleus)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q8-c-iv", topicId: "physics-and-chemistry-8-1", conceptId: "2023-hl-q8-c-iv",
+    section: "II", questionRef: "2023 HL Q8(c)(iv)",
+    questionText: "Use electronegativity values to predict the type of bonding you would expect to occur in the compound NF₃.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "3.98 – 3.04 / 0.94", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "polar / polar covalent", marks: 3, contextNote: "[‘covalent’ on its own (–1)]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-a-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-a-i",
+    section: "II", questionRef: "2023 HL Q9(a)(i)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Explain the underlined term above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(a solution of) known concentration", marks: 6 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q9-a-i-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q9-a-i-paper.png",
+          "srcHash": "4ebdeb7e0ca5ce0c91bfac7f032f09b0",
+          "alt": "The opening of Question 9 on the paper, with the words \"standard solution\" underlined.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-a-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-a-ii",
+    section: "II", questionRef: "2023 HL Q9(a)(ii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Name the piece of apparatus shown in Figure 13.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "volumetric flask", marks: 3 },
+    ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2023-hl-q9-a-ii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q9-a-ii-paper.png",
+          "srcHash": "e96ea06a1e8922f2de50e15ccef870e1",
+          "alt": "Figure 13: a flask with a long narrow neck, a mark on the neck, a round stopper and a wide pear-shaped base printed with 250 cm³.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-a-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-a-iii",
+    section: "II", questionRef: "2023 HL Q9(a)(iii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Describe how the dilution could have been carried out.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "(25 cm³) pipette used (to add vinegar to volumetric flask) / pipette (first) rinsed with deionised or distilled water and (then) vinegar or soln to be measured out / pipette filler used to fill (pipette) to mark (with vinegar) / (volumetric) flask rinsed with deionised or distilled water / deionised or distilled water added (to flask) until near mark / pipette or dropper use to add last few drops of water / until bottom of meniscus is on mark / (flask) stoppered and inverted several times", marks: null, group: {"claimMax":3,"perOption":3,"options":["(25 cm³) pipette used (to add vinegar to volumetric flask)","pipette (first) rinsed with deionised or distilled water and (then) vinegar or soln to be measured out","pipette filler used to fill (pipette) to mark (with vinegar)","(volumetric) flask rinsed with deionised or distilled water","deionised or distilled water added (to flask) until near mark","pipette or dropper use to add last few drops of water","until bottom of meniscus is on mark","(flask) stoppered and inverted several times"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-b-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-b-i",
+    section: "II", questionRef: "2023 HL Q9(b)(i)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Describe the correct procedure for rinsing a burette for use in this titration, and",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "rinse with deionised or distilled water", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "rinse with acid or (diluted) vinegar/ rinse with solution it is to deliver or hold", marks: 3, contextNote: "[‘rinse with water’ (–1)] [order of rinsing solutions reversed, allow …3 max]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-b-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-b-ii",
+    section: "II", questionRef: "2023 HL Q9(b)(ii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Describe the correct procedure then filling it with the diluted vinegar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "use funnel / fill above (zero) mark / open tap to fill part below tap / (remove funnel and) adjust (approximately) to zero / use dropper to bring to mark / bottom of meniscus on (zero) mark / no bubbles / clamped vertically", marks: null, group: {"claimMax":3,"perOption":3,"options":["use funnel","fill above (zero) mark","open tap to fill part below tap","(remove funnel and) adjust (approximately) to zero","use dropper to bring to mark","bottom of meniscus on (zero) mark","no bubbles","clamped vertically"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-i", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-i",
+    section: "II", questionRef: "2023 HL Q9(c)(i)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Name a suitable indicator for use in this titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "phenolphthalein", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-ii",
+    section: "II", questionRef: "2023 HL Q9(c)(ii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "What colour change would be observed at the end point of this titration?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "pink", marks: 3 },
+    { id: "r2", kind: "point", verbatim: "to colourless", marks: 3, contextNote: "[if colours are reversed, allow …3 max]" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-iii",
+    section: "II", questionRef: "2023 HL Q9(c)(iii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Explain why it is advisable to use no more than 1 to 2 drops of indicator in a titration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "indicators are weak acids or weak bases / would interfere with or affect result or accuracy or pH of reaction mixture", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-iv",
+    section: "II", questionRef: "2023 HL Q9(c)(iv)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    questionText: "Calculate the molarity of the potassium hydroxide solution that contained 3.36 g of KOH per litre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "anyN", verbatim: "Mr = 56 / 3.36/56 = 0.06 (moles per litre) / 0.06 (M)", marks: null, group: {"claimMax":2,"perOption":4,"options":["Mr = 56","3.36/56 = 0.06 (moles per litre) / 0.06 (M)"],"perOptionSteps":[4,2]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-v", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-v",
+    section: "II", questionRef: "2023 HL Q9(c)(v)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O On average, 18.65 cm³ of the diluted vinegar were required to neutralise 25.0 cm³ of this KOH solution.",
+    questionText: "Calculate the concentration of CH₃COOH in the diluted vinegar in moles per litre,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "(V₁ × M₁)/n₁ = (V₂ × M₂)/n₂ / (volume 1 × molarity 1 × proticity 2) = (volume 2 × molarity 2 × proticity 1) / (18.65 × M₁)/1 = (25.0 × 0.06)/1 / 18.65 × M₁ × 1 = 25.0 × 0.06 × 1", marks: 4, route: "A" },
+    { id: "r2", kind: "point", verbatim: "(M₂) = 0.080 (M)", marks: 2, route: "A" },
+    { id: "r3", kind: "point", verbatim: "(moles of KOH used in 25.0 cm³ =) (25 × 0.06)/1000 = 0.0015 (mole) / 0.015 ÷ 10 = 0.0015 mole", marks: 4, route: "B" },
+    { id: "r4", kind: "point", verbatim: "((0.0015 × 1000)/18.65 ) = 0.080 (mole l⁻¹) CH3COOH", marks: 2, route: "B" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-vi", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-vi",
+    section: "II", questionRef: "2023 HL Q9(c)(vi)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O On average, 18.65 cm³ of the diluted vinegar were required to neutralise 25.0 cm³ of this KOH solution.",
+    questionText: "Calculate the concentration of CH₃COOH in the original vinegar in moles per litre,",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "0.080 × 10 = 0.80 (M)", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC023ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2023 Higher Level — © State Examinations Commission.",
+    id: "pc-2023-hl-q9-c-vii", topicId: "physics-and-chemistry-8-2", conceptId: "2023-hl-q9-c-vii",
+    section: "II", questionRef: "2023 HL Q9(c)(vii)",
+    stem: "Vinegar is a solution of ethanoic acid (CH₃COOH) in water. To determine the concentration of ethanoic acid in a sample of vinegar, 25.0 cm³ of the vinegar were diluted to exactly 250 cm³ and then the diluted vinegar was titrated with a standard solution of potassium hydroxide. The equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O On average, 18.65 cm³ of the diluted vinegar were required to neutralise 25.0 cm³ of this KOH solution.",
+    questionText: "Calculate the concentration of CH₃COOH in the original vinegar in grams per litre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r1", kind: "point", verbatim: "Mr = 60", marks: 4 },
+    { id: "r2", kind: "point", verbatim: "60 × 0.80 = 48 (g per litre)", marks: 2 },
+    ],
   } as SecCard,
 ];

@@ -2250,5 +2250,3468 @@
       ]
     ],
     "why": "Part (b)'s four pictures with the prompt under each. The rules also took the heading \"EACHTRA A THARLA\" of the space to write in."
+  },
+  "pc-2023-ol-q5-b-i": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.654,
+        0.7205,
+        0.6945
+      ],
+      [
+        4,
+        0.7205,
+        0.654,
+        0.945,
+        0.793
+      ]
+    ],
+    "why": "Figure 9 is printed beside all of part (b), and the circuit runs down past parts (ii) to (iv): the rules' cut held part (ii)'s line (pictures/verify.py \"neighbour\"). The cut is two pieces read off the paper: this part's lines, and Figure 9 whole with its caption."
+  },
+  "pc-2024-hl-q2-a-iv-a": {
+    "regions": [
+      [
+        3,
+        0.175,
+        0.19,
+        0.92,
+        0.349,
+        [
+          [
+            0.175,
+            0.342,
+            0.56,
+            0.349
+          ]
+        ]
+      ]
+    ],
+    "why": "The jet engine is drawn beside the lead-in and part (iv), and its compressor label sits level with part (iv)(b): the rules' cut held part (b)'s line and part (b) of the next question's table (pictures/verify.py \"neighbour\"). The cut is the lead-in with its numbers, the drawing whole and (iv) \"Calculate\" (a) only; the top of part (b)'s line beside the drawing is left blank."
+  },
+  "pc-2024-hl-q6-c-iv": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.065,
+        0.59,
+        0.1575
+      ],
+      [
+        8,
+        0.59,
+        0.048,
+        0.975,
+        0.2495
+      ],
+      [
+        8,
+        0.1311,
+        0.307,
+        0.975,
+        0.349
+      ]
+    ],
+    "why": "The card's words are part (c)'s opening, which names the diagram on the right, and the line \"A moving-coil galvanometer operates on the principle demonstrated above\": the rules' cut sliced the diagram and held part (d)'s graph and lines (pictures/verify.py \"neighbour\"). The cut is read off the paper in pieces: the opening, the diagram whole (parts (i) and (ii) are printed beside it and left out), the galvanometer line and this part."
+  },
+  "pc-2024-hl-q6-c-v": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.065,
+        0.59,
+        0.1575
+      ],
+      [
+        8,
+        0.59,
+        0.048,
+        0.975,
+        0.2495
+      ],
+      [
+        8,
+        0.1311,
+        0.307,
+        0.975,
+        0.3281
+      ],
+      [
+        8,
+        0.1311,
+        0.349,
+        0.975,
+        0.39
+      ]
+    ],
+    "why": "The card's words are part (c)'s opening, which names the diagram on the right, and the line \"A moving-coil galvanometer operates on the principle demonstrated above\": the rules' cut sliced the diagram and held part (d)'s graph and lines (pictures/verify.py \"neighbour\"). The cut is read off the paper in pieces: the opening, the diagram whole (parts (i) and (ii) are printed beside it and left out), the galvanometer line and this part, without part (iv)."
+  },
+  "pc-2024-hl-q6-d-i": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.396,
+        0.91,
+        0.62,
+        [
+          [
+            0.1311,
+            0.527,
+            0.555,
+            0.62
+          ]
+        ]
+      ]
+    ],
+    "why": "The decay curve is printed beside parts (i) to (iii), under the lead-in that names it: the rules' cut held parts (ii) and (iii) (pictures/verify.py \"neighbour\"). The cut is the lead-in, the graph and this part, with the lines of parts (ii) and (iii) beside the graph left blank."
+  },
+  "pc-2024-hl-q6-d-ii": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.396,
+        0.91,
+        0.62,
+        [
+          [
+            0.1311,
+            0.4527,
+            0.555,
+            0.527
+          ],
+          [
+            0.1311,
+            0.5643,
+            0.555,
+            0.62
+          ]
+        ]
+      ]
+    ],
+    "why": "The decay curve is printed beside parts (i) to (iii), under the lead-in that names it: the rules' cut held part (i)'s line (pictures/verify.py \"neighbour\"). The cut is the lead-in, the graph and this part in its printed place, with the lines of parts (i) and (iii) beside the graph left blank."
+  },
+  "pc-2024-hl-q8-a-iii": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.2446,
+        0.53,
+        0.3178
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q8-a-iv": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.3178,
+        0.53,
+        0.356
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q8-a-v": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.356,
+        0.53,
+        0.4119
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q8-a-vi": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.4119,
+        0.53,
+        0.4665
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q8-a-vii": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.4665,
+        0.915,
+        0.4887
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q8-a-viii": {
+    "regions": [
+      [
+        10,
+        0.175,
+        0.188,
+        0.53,
+        0.2446
+      ],
+      [
+        10,
+        0.53,
+        0.205,
+        0.895,
+        0.4305
+      ],
+      [
+        10,
+        0.175,
+        0.4887,
+        0.915,
+        0.53
+      ]
+    ],
+    "why": "The ionisation-energy graph is printed beside parts (iii) to (vi), under the lead-in that names it: the rules' cut held another part's line (pictures/verify.py \"neighbour\"). The cut is three pieces read off the paper: the lead-in, the graph whole, and this part's own lines, nothing of the other parts."
+  },
+  "pc-2024-hl-q4-b-i": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.338,
+        0.91,
+        0.7812
+      ]
+    ],
+    "why": "The pV against n graph is printed under part (b)'s lead-in and above its four parts: the rules' cut left the graph out (the lead-in, the graph's axis numbers and this part only). The cut is the lead-in, the graph whole and this part's line, read off the paper."
+  },
+  "pc-2024-hl-q4-b-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.338,
+        0.91,
+        0.754
+      ],
+      [
+        5,
+        0.13,
+        0.7812,
+        0.91,
+        0.82
+      ]
+    ],
+    "why": "The pV against n graph is printed under part (b)'s lead-in and above its four parts: the rules found part (a)'s line of the same number in place of this part's and drew nothing (build.py \"left\"). The cut is the lead-in, the graph whole and this part's own line, nothing of the other parts, read off the paper."
+  },
+  "pc-2024-hl-q4-b-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.338,
+        0.91,
+        0.754
+      ],
+      [
+        5,
+        0.13,
+        0.82,
+        0.91,
+        0.841
+      ]
+    ],
+    "why": "The pV against n graph is printed under part (b)'s lead-in and above its four parts: the rules found part (a)'s line of the same number in place of this part's and drew nothing (build.py \"left\"). The cut is the lead-in, the graph whole and this part's own line, nothing of the other parts, read off the paper."
+  },
+  "pc-2024-hl-q4-b-iv": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.338,
+        0.91,
+        0.754
+      ],
+      [
+        5,
+        0.13,
+        0.841,
+        0.91,
+        0.88
+      ]
+    ],
+    "why": "The pV against n graph is printed under part (b)'s lead-in and above its four parts: the rules found part (a)'s line of the same number in place of this part's and drew nothing (build.py \"left\"). The cut is the lead-in, the graph whole and this part's own line, nothing of the other parts, read off the paper."
+  },
+  "pc-2023-hl-q1-b": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.1835,
+        0.7665,
+        0.2776
+      ],
+      [
+        2,
+        0.7665,
+        0.1552,
+        0.94,
+        0.3021
+      ]
+    ],
+    "why": "Figure 1 is printed beside items (a) to (c): the rules' cut clipped the picture's top and its caption. The cut is this item's lines, then Figure 1 whole with its caption, read off the paper."
+  },
+  "pc-2023-hl-q10-a-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.1879,
+        0.92,
+        0.3388
+      ]
+    ],
+    "why": "Part (a) opens with parts (i) and (ii) on its first line and part (iii) under it: the rules' cut held that line. The cut is the photochromic glass lead-in with Figure 14 and the equation, and this part, read off the paper."
+  },
+  "pc-2023-hl-q10-a-v": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.1879,
+        0.92,
+        0.3179
+      ],
+      [
+        9,
+        0.13,
+        0.3388,
+        0.92,
+        0.38
+      ]
+    ],
+    "why": "Part (a) opens with parts (i) and (ii) on its first line, and part (iv) sits between the lead-in and this part: the rules' cut held part (i) and (ii)'s line and sliced part (iv)'s. The cut is the photochromic glass lead-in with Figure 14 and the equation, then this part, read off the paper."
+  },
+  "pc-2023-hl-q10-b-iii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.3883,
+        0.92,
+        0.6978
+      ],
+      [
+        9,
+        0.13,
+        0.7461,
+        0.92,
+        0.7672
+      ]
+    ],
+    "why": "The cathode equation printed under this part is the lead-in of parts (iv) to (vii): the rules' cut drew it on this card. The cut is part (b)'s lead-in with Figure 15, then this part only, read off the paper."
+  },
+  "pc-2023-hl-q10-b-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.3883,
+        0.92,
+        0.6978
+      ],
+      [
+        9,
+        0.13,
+        0.7672,
+        0.92,
+        0.8306
+      ]
+    ],
+    "why": "Parts (iv) to (vii) share the cathode equation printed above part (iv): the rules' cut left it out. The cut is part (b)'s lead-in with Figure 15, then the cathode equation and this part, read off the paper."
+  },
+  "pc-2023-hl-q10-b-v": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.3883,
+        0.92,
+        0.6978
+      ],
+      [
+        9,
+        0.13,
+        0.7672,
+        0.92,
+        0.8099
+      ],
+      [
+        9,
+        0.13,
+        0.8306,
+        0.92,
+        0.8515
+      ]
+    ],
+    "why": "Parts (iv) to (vii) share the cathode equation printed above part (iv), which this part needs: the rules' cut left it out. The cut is part (b)'s lead-in with Figure 15, the cathode equation and this part, read off the paper."
+  },
+  "pc-2023-hl-q10-b-vi": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.3883,
+        0.92,
+        0.6978
+      ],
+      [
+        9,
+        0.13,
+        0.7672,
+        0.92,
+        0.8099
+      ],
+      [
+        9,
+        0.13,
+        0.8515,
+        0.92,
+        0.8725
+      ]
+    ],
+    "why": "Parts (iv) to (vii) share the cathode equation printed above part (iv), which this part needs: the rules' cut left it out. The cut is part (b)'s lead-in with Figure 15, the cathode equation and this part, read off the paper."
+  },
+  "pc-2023-hl-q11-b-v": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.0666,
+        0.9212,
+        0.3429
+      ],
+      [
+        10,
+        0.13,
+        0.6171,
+        0.92,
+        0.6589
+      ]
+    ],
+    "why": "Parts (v) and (vi) finish the sentence \"Explain why, in the scheme,\" printed above part (v): the rules' cut left it out. The cut is the question's opening with Figure 16, then that line and this part, read off the paper."
+  },
+  "pc-2023-hl-q11-b-vi": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.0666,
+        0.9212,
+        0.3429
+      ],
+      [
+        10,
+        0.13,
+        0.6171,
+        0.92,
+        0.6379
+      ],
+      [
+        10,
+        0.13,
+        0.6589,
+        0.92,
+        0.6827
+      ]
+    ],
+    "why": "Parts (v) and (vi) finish the sentence \"Explain why, in the scheme,\" printed above part (v): the rules' cut left it out. The cut is the question's opening with Figure 16, that line, and this part without part (v), read off the paper."
+  },
+  "pc-2023-hl-q12-d-vi": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.8169,
+        0.66,
+        0.8961
+      ],
+      [
+        11,
+        0.665,
+        0.6707,
+        0.93,
+        0.9172,
+        [
+          [
+            0.665,
+            0.733,
+            0.69,
+            0.753
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 17 is printed beside parts (iii) to (vi) of part (d): the rules' cut held part (d)'s opening line with parts (i) and (ii) and sliced lines beside the figure. The cut is this part's lead-in and its own lines, then Figure 17 whole, read off the paper."
+  },
+  "pc-2023-hl-q3-a-iii": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.099,
+        0.565,
+        0.1427
+      ],
+      [
+        4,
+        0.5675,
+        0.0736,
+        0.91,
+        0.2698
+      ],
+      [
+        4,
+        0.13,
+        0.2731,
+        0.92,
+        0.3909
+      ]
+    ],
+    "why": "Figure 5 is printed beside the lead-in and part (ii): the rules' cut held the top of part (ii)'s line. The cut is the lead-in, Figure 5, then the table with its lead-in and this part, read off the paper."
+  },
+  "pc-2023-hl-q3-a-iv": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.099,
+        0.565,
+        0.1427
+      ],
+      [
+        4,
+        0.5675,
+        0.0736,
+        0.91,
+        0.2698
+      ],
+      [
+        4,
+        0.13,
+        0.2731,
+        0.92,
+        0.3627
+      ],
+      [
+        4,
+        0.13,
+        0.3909,
+        0.92,
+        0.4319
+      ]
+    ],
+    "why": "Figure 5 is printed beside the lead-in and part (ii): the rules' cut held the top of part (ii)'s line. The cut is the lead-in, Figure 5, the table with its lead-in, then this part, read off the paper."
+  },
+  "pc-2023-hl-q4-c-i": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.3092,
+        0.64,
+        0.3842
+      ],
+      [
+        5,
+        0.585,
+        0.3093,
+        0.935,
+        0.5083,
+        [
+          [
+            0.585,
+            0.31,
+            0.645,
+            0.383
+          ],
+          [
+            0.585,
+            0.479,
+            0.615,
+            0.499
+          ]
+        ]
+      ],
+      [
+        5,
+        0.13,
+        0.3842,
+        0.585,
+        0.4225
+      ]
+    ],
+    "why": "Figure 6 is printed beside part (c)'s lead-in and its three parts: the rules' cut drew part of the figure beside the lead-in and the figure again under it. The cut is the lead-in, Figure 6 whole (the ends of the lead-in's lines beside it left blank), then this part, read off the paper."
+  },
+  "pc-2023-hl-q4-c-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.3092,
+        0.64,
+        0.3842
+      ],
+      [
+        5,
+        0.585,
+        0.3093,
+        0.935,
+        0.5083,
+        [
+          [
+            0.585,
+            0.31,
+            0.645,
+            0.383
+          ],
+          [
+            0.585,
+            0.479,
+            0.615,
+            0.499
+          ]
+        ]
+      ],
+      [
+        5,
+        0.13,
+        0.4225,
+        0.585,
+        0.4597
+      ]
+    ],
+    "why": "Figure 6 is printed beside part (c)'s lead-in and its three parts: the rules' cut drew part of the figure beside the lead-in and the figure again under it. The cut is the lead-in, Figure 6 whole (the ends of the lead-in's lines beside it left blank), then this part, read off the paper."
+  },
+  "pc-2023-hl-q4-c-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.3092,
+        0.64,
+        0.3842
+      ],
+      [
+        5,
+        0.585,
+        0.3093,
+        0.935,
+        0.5083,
+        [
+          [
+            0.585,
+            0.31,
+            0.645,
+            0.383
+          ],
+          [
+            0.585,
+            0.479,
+            0.615,
+            0.499
+          ]
+        ]
+      ],
+      [
+        5,
+        0.13,
+        0.4597,
+        0.62,
+        0.502
+      ]
+    ],
+    "why": "Figure 6 is printed beside part (c)'s lead-in and its three parts: the rules' cut drew part of the figure beside the lead-in, the figure again, and a sliced line. The cut is the lead-in, Figure 6 whole (the ends of the lead-in's lines beside it left blank), then this part, read off the paper."
+  },
+  "pc-2023-hl-q5-c-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.7888,
+        0.6,
+        0.8289
+      ],
+      [
+        5,
+        0.626,
+        0.6522,
+        0.91,
+        0.8406
+      ],
+      [
+        5,
+        0.13,
+        0.8498,
+        0.92,
+        0.8708
+      ]
+    ],
+    "why": "Figure 7 is printed beside part (b) and part (c)'s lead-in: the rules' cut drew pieces of the figure beside the lead-in. The cut is part (c)'s lead-in, Figure 7 whole, then this part, read off the paper."
+  },
+  "pc-2023-hl-q5-c-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.7888,
+        0.6,
+        0.8289
+      ],
+      [
+        5,
+        0.626,
+        0.6522,
+        0.91,
+        0.8406
+      ],
+      [
+        5,
+        0.13,
+        0.8708,
+        0.92,
+        0.8944
+      ]
+    ],
+    "why": "Figure 7 is printed beside part (b) and part (c)'s lead-in: the rules' cut drew pieces of the figure beside the lead-in and sliced part (i)'s line. The cut is part (c)'s lead-in, Figure 7 whole, then this part, read off the paper."
+  },
+  "pc-2023-hl-q7-f": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.3514,
+        0.93,
+        0.3934
+      ]
+    ],
+    "why": "Figure 10 is printed under this item, beside items (h) to (j), and belongs to item (j): the rules' cut drew it here. The cut is this item's lines and its equation only, read off the paper."
+  },
+  "pc-2023-hl-q7-i": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.4816,
+        0.7,
+        0.5272
+      ]
+    ],
+    "why": "Figure 10 is printed beside this item and belongs to item (j): the rules' cut drew it here with a sliced line. The cut is this item's lines and its equation only, read off the paper."
+  },
+  "pc-2023-hl-q8-b-iv": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.2164,
+        0.6,
+        0.2548
+      ],
+      [
+        8,
+        0.625,
+        0.0662,
+        0.925,
+        0.2492
+      ],
+      [
+        8,
+        0.13,
+        0.2548,
+        0.92,
+        0.274
+      ]
+    ],
+    "why": "Figure 12 is printed beside parts (i) to (iii) and the lead-in: the rules' cut left the lead-in out and drew the end of this part's line under the figure. The cut is the lead-in, Figure 12 whole, then this part, read off the paper."
+  },
+  "pc-2023-hl-q8-b-v": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.2164,
+        0.6,
+        0.2548
+      ],
+      [
+        8,
+        0.625,
+        0.0662,
+        0.925,
+        0.2492
+      ],
+      [
+        8,
+        0.13,
+        0.274,
+        0.92,
+        0.295
+      ]
+    ],
+    "why": "Figure 12 is printed beside parts (i) to (iii) and the lead-in: the rules' cut left the lead-in out and drew the end of part (iv)'s line under the figure. The cut is the lead-in, Figure 12 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q1-a": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.1614,
+        0.7,
+        0.2227
+      ],
+      [
+        2,
+        0.72,
+        0.1589,
+        0.94,
+        0.2994
+      ]
+    ],
+    "why": "Figure 1 is printed beside items (a) to (c): the rules' cut held a sliced line of item (b). The cut is this item's lines, then Figure 1 whole, read off the paper."
+  },
+  "pc-2023-ol-q1-i": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.4911,
+        0.68,
+        0.5351
+      ],
+      [
+        2,
+        0.69,
+        0.4735,
+        0.945,
+        0.5868
+      ]
+    ],
+    "why": "The pictures of items (a), (c), (i) and (n) are printed down the right of the page: the rules' cut drew item (a)'s tennis ball here. The cut is this item's lines, then Figure 3 whole, read off the paper."
+  },
+  "pc-2023-ol-q1-j": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.5367,
+        0.68,
+        0.5807
+      ]
+    ],
+    "why": "The pictures of other items are printed beside this one: the rules' cut drew Figures 1, 3 and 4. This item asks only about its own underlined word, so the cut is its own lines, read off the paper."
+  },
+  "pc-2023-ol-q1-n": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.6664,
+        0.75,
+        0.7277
+      ],
+      [
+        2,
+        0.755,
+        0.5868,
+        0.94,
+        0.7682
+      ]
+    ],
+    "why": "The pictures of items (a), (c), (i) and (n) are printed down the right of the page: the rules' cut drew item (a)'s tennis ball and part of Figure 3 here. The cut is this item's lines, then Figure 4 whole, read off the paper."
+  },
+  "pc-2023-ol-q10-a-i": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.13,
+        0.1398,
+        0.645,
+        0.1607
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-a-ii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.648,
+        0.1395,
+        0.92,
+        0.4607,
+        [
+          [
+            0.648,
+            0.203,
+            0.676,
+            0.224
+          ],
+          [
+            0.648,
+            0.432,
+            0.676,
+            0.45
+          ]
+        ]
+      ],
+      [
+        9,
+        0.13,
+        0.1607,
+        0.645,
+        0.1817
+      ]
+    ],
+    "why": "This part asks about the apparatus in Figure 18 and had no picture. The cut is the question's lead-in and Figure 18 whole (printed down the right beside all the parts), then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-a-iii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.648,
+        0.1395,
+        0.92,
+        0.4607,
+        [
+          [
+            0.648,
+            0.203,
+            0.676,
+            0.224
+          ],
+          [
+            0.648,
+            0.432,
+            0.676,
+            0.45
+          ]
+        ]
+      ],
+      [
+        9,
+        0.13,
+        0.1817,
+        0.645,
+        0.2026
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in and Figure 18 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-a-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.648,
+        0.1395,
+        0.92,
+        0.4607,
+        [
+          [
+            0.648,
+            0.203,
+            0.676,
+            0.224
+          ],
+          [
+            0.648,
+            0.432,
+            0.676,
+            0.45
+          ]
+        ]
+      ],
+      [
+        9,
+        0.13,
+        0.2026,
+        0.676,
+        0.2254
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in and Figure 18 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-b-i": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.13,
+        0.2254,
+        0.645,
+        0.265
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-b-ii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.13,
+        0.265,
+        0.645,
+        0.3512
+      ],
+      [
+        9,
+        0.13,
+        0.3512,
+        0.645,
+        0.3746
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in and the titration result with its equation, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-b-iii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.13,
+        0.265,
+        0.645,
+        0.3512
+      ],
+      [
+        9,
+        0.13,
+        0.3746,
+        0.645,
+        0.4129
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in and the titration result with its equation, then this part, read off the paper."
+  },
+  "pc-2023-ol-q10-b-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.0642,
+        0.91,
+        0.1395
+      ],
+      [
+        9,
+        0.13,
+        0.265,
+        0.645,
+        0.3512
+      ],
+      [
+        9,
+        0.13,
+        0.4129,
+        0.676,
+        0.4541
+      ]
+    ],
+    "why": "Figure 18 is printed down the right beside all the parts: the rules' cut held the other parts with their markers cut off at its left edge and drew the lead-in under them. The cut is the question's lead-in and the titration result with its equation, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-ii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.5455,
+        0.58,
+        0.5838
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-iii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.5838,
+        0.58,
+        0.6047
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.6047,
+        0.58,
+        0.6593
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-v": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.6593,
+        0.62,
+        0.6989
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-vi": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.6989,
+        0.92,
+        0.7197
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-a-vii": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.7197,
+        0.92,
+        0.7424
+      ]
+    ],
+    "why": "Figure 19 is printed beside the end of the lead-in and parts (i) to (iv): the rules' cut held a sliced line of part (i). The cut is the lead-in, Figure 19 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q11-b-i": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.7424,
+        0.94,
+        0.8131
+      ]
+    ],
+    "why": "The line \"When 15 moles of methane react…\" printed under this part is the lead-in of parts (ii) and (iii): the rules' cut drew it here, and a sliced line of part (a)(i). The cut is the question's lead-in, Figure 19 whole, then part (b)'s lead-in and this part, read off the paper."
+  },
+  "pc-2023-ol-q11-b-iv": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4661,
+        0.92,
+        0.5245,
+        [
+          [
+            0.58,
+            0.51,
+            0.92,
+            0.5245
+          ]
+        ]
+      ],
+      [
+        9,
+        0.58,
+        0.5117,
+        0.94,
+        0.6673
+      ],
+      [
+        9,
+        0.13,
+        0.7424,
+        0.94,
+        0.7914
+      ],
+      [
+        9,
+        0.13,
+        0.8757,
+        0.94,
+        0.8996
+      ]
+    ],
+    "why": "The rules' cut held a sliced line of part (a)(i). The cut is the question's lead-in, Figure 19 whole, part (b)'s lead-in with its equation, then this part, read off the paper."
+  },
+  "pc-2023-ol-q12-a-iii": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.0666,
+        0.9213,
+        0.2964
+      ],
+      [
+        10,
+        0.13,
+        0.3532,
+        0.92,
+        0.3743
+      ]
+    ],
+    "why": "The line \"Oxygen is a colourless, odourless gas.\" printed under this part is part (iv)'s lead-in: the rules' cut drew it here. The cut is the lead-in with Figure 20, then this part, read off the paper."
+  },
+  "pc-2023-ol-q12-a-iv": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.0666,
+        0.9213,
+        0.2964
+      ],
+      [
+        10,
+        0.13,
+        0.3743,
+        0.92,
+        0.4161
+      ]
+    ],
+    "why": "This part's lead-in, \"Oxygen is a colourless, odourless gas.\", is printed directly above it: the rules' cut left it out. The cut is part (a)'s lead-in with Figure 20, then that line and this part, read off the paper."
+  },
+  "pc-2023-ol-q3-b-iii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.6647,
+        0.625,
+        0.6885
+      ],
+      [
+        3,
+        0.627,
+        0.6758,
+        0.92,
+        0.8195
+      ],
+      [
+        3,
+        0.13,
+        0.8036,
+        0.625,
+        0.8247
+      ]
+    ],
+    "why": "The lines \"Consider the images of two identical pins…\" printed under this part are the lead-in of parts (iv) and (v): the rules' cut drew them here. The cut is part (b)'s lead-in, Figure 7, then this part, read off the paper."
+  },
+  "pc-2023-ol-q5-a-i": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.5134,
+        0.7,
+        0.5929
+      ],
+      [
+        4,
+        0.7195,
+        0.5151,
+        0.93,
+        0.6417
+      ]
+    ],
+    "why": "Figure 8 is printed beside part (a): the rules' cut held a sliced line of part (ii). The cut is the lead-in and this part, then Figure 8 whole, read off the paper."
+  },
+  "pc-2023-ol-q5-a-ii": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.5134,
+        0.7,
+        0.5708
+      ],
+      [
+        4,
+        0.7195,
+        0.5151,
+        0.93,
+        0.6417
+      ],
+      [
+        4,
+        0.13,
+        0.5929,
+        0.7,
+        0.614
+      ]
+    ],
+    "why": "Figure 8 is printed beside part (a): the rules' cut held a sliced line of part (i) and the lead-in of parts (iii) and (iv) with a piece of the caption. The cut is the lead-in, Figure 8 whole, then this part, read off the paper."
+  },
+  "pc-2023-ol-q5-c-i": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.7971,
+        0.78,
+        0.8199
+      ],
+      [
+        4,
+        0.72,
+        0.7969,
+        0.945,
+        0.9124,
+        [
+          [
+            0.72,
+            0.799,
+            0.777,
+            0.818
+          ]
+        ]
+      ],
+      [
+        4,
+        0.13,
+        0.8199,
+        0.7,
+        0.8582
+      ]
+    ],
+    "why": "Figure 10 is printed beside part (c): the rules' cut drew a piece of the bulb beside the lead-in and a sliced line. The cut is the lead-in, Figure 10 whole (the end of the lead-in's line beside it left blank), then this part, read off the paper."
+  },
+  "pc-2023-ol-q5-c-ii": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.7971,
+        0.78,
+        0.8199
+      ],
+      [
+        4,
+        0.72,
+        0.7969,
+        0.945,
+        0.9124,
+        [
+          [
+            0.72,
+            0.799,
+            0.777,
+            0.818
+          ]
+        ]
+      ],
+      [
+        4,
+        0.13,
+        0.8582,
+        0.7195,
+        0.8993
+      ]
+    ],
+    "why": "Figure 10 is printed beside part (c): the rules' cut drew a piece of the bulb beside the lead-in and a sliced line. The cut is the lead-in, Figure 10 whole (the end of the lead-in's line beside it left blank), then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-a-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.148,
+        0.92,
+        0.5608
+      ]
+    ],
+    "why": "This part uses Figures 11a and 11b and the lead-in printed between them: the rules' cut drew part (b)'s Figure 12 in their place. The cut is Figure 11a, the lead-in and Figure 11b and this part, read off the paper."
+  },
+  "pc-2023-ol-q6-a-iv": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.148,
+        0.92,
+        0.5372
+      ],
+      [
+        5,
+        0.13,
+        0.5608,
+        0.92,
+        0.5818
+      ]
+    ],
+    "why": "This part uses Figures 11a and 11b and the lead-in printed between them: the rules' cut drew part (b)'s Figure 12 in their place. The cut is Figure 11a, the lead-in and Figure 11b, then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-a-v": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.148,
+        0.92,
+        0.5372
+      ],
+      [
+        5,
+        0.13,
+        0.5818,
+        0.92,
+        0.6228
+      ]
+    ],
+    "why": "This part uses Figures 11a and 11b and the lead-in printed between them: the rules' cut drew part (b)'s Figure 12 in their place. The cut is Figure 11a, the lead-in and Figure 11b, then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-b-iv": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.6629,
+        0.6069,
+        0.7018
+      ],
+      [
+        5,
+        0.6103,
+        0.641,
+        0.93,
+        0.795
+      ],
+      [
+        5,
+        0.13,
+        0.7962,
+        0.93,
+        0.8397
+      ]
+    ],
+    "why": "The lines \"Transformers are used in the supply…\" printed under this part are part (v)'s lead-in: the rules' cut drew them here. The cut is part (b)'s lead-in, Figure 12, then this part's lead-in and this part, read off the paper."
+  },
+  "pc-2023-ol-q6-b-v": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.6629,
+        0.6069,
+        0.7018
+      ],
+      [
+        5,
+        0.6103,
+        0.641,
+        0.93,
+        0.795
+      ],
+      [
+        5,
+        0.13,
+        0.8397,
+        0.93,
+        0.9016
+      ]
+    ],
+    "why": "This part's lead-in, \"Transformers are used in the supply…\", is printed directly above it: the rules' cut drew part (iv)'s lead-in in its place. The cut is part (b)'s lead-in, Figure 12, then this part's lead-in and this part, read off the paper."
+  },
+  "pc-2023-ol-q6-d-ii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.3011,
+        0.93,
+        0.3685
+      ],
+      [
+        6,
+        0.13,
+        0.3913,
+        0.93,
+        0.4298
+      ]
+    ],
+    "why": "The photoelectric demonstration, its table and Figure 13 printed under this part are the lead-in of parts (iii) to (v): the rules' cut drew them here. The cut is part (d)'s lead-in with its list, then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-d-iii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.3011,
+        0.93,
+        0.3685
+      ],
+      [
+        6,
+        0.13,
+        0.4298,
+        0.935,
+        0.779
+      ],
+      [
+        6,
+        0.13,
+        0.7978,
+        0.93,
+        0.8215
+      ]
+    ],
+    "why": "Parts (iii) to (v) share the photoelectric demonstration printed above them: its lead-in, its table and Figure 13 beside it. The rules' cut drew Figure 13 above part (d)'s lead-in and left the demonstration's lead-in and table out. The cut is part (d)'s lead-in with its list, the demonstration with its table and Figure 13, then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-d-iv": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.3011,
+        0.93,
+        0.3685
+      ],
+      [
+        6,
+        0.13,
+        0.4298,
+        0.935,
+        0.779
+      ],
+      [
+        6,
+        0.13,
+        0.8215,
+        0.93,
+        0.8424
+      ]
+    ],
+    "why": "Parts (iii) to (v) share the photoelectric demonstration printed above them: its lead-in, its table and Figure 13 beside it. The rules' cut drew Figure 13 above part (d)'s lead-in and left the demonstration's lead-in and table out. The cut is part (d)'s lead-in with its list, the demonstration with its table and Figure 13, then this part, read off the paper."
+  },
+  "pc-2023-ol-q6-d-v": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.3011,
+        0.93,
+        0.3685
+      ],
+      [
+        6,
+        0.13,
+        0.4298,
+        0.935,
+        0.779
+      ],
+      [
+        6,
+        0.13,
+        0.8424,
+        0.93,
+        0.8662
+      ]
+    ],
+    "why": "Parts (iii) to (v) share the photoelectric demonstration printed above them: its lead-in, its table and Figure 13 beside it. The rules' cut drew Figure 13 above part (d)'s lead-in and left the demonstration's lead-in and table out. The cut is part (d)'s lead-in with its list, the demonstration with its table and Figure 13, then this part, read off the paper."
+  },
+  "pc-2023-ol-q7-l": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.5957,
+        0.7,
+        0.6579
+      ]
+    ],
+    "why": "Figure 15 is printed beside this item and belongs to item (i): the rules' cut drew it here. The cut is this item's lines and its equation only, read off the paper."
+  },
+  "pc-2023-ol-q7-p": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.7818,
+        0.7,
+        0.8084
+      ],
+      [
+        7,
+        0.78,
+        0.7037,
+        0.93,
+        0.8106
+      ]
+    ],
+    "why": "Figure 16 is printed beside items (o) to (q): the rules' cut clipped its caption and held a sliced line. The cut is this item's line, then Figure 16 whole, read off the paper."
+  },
+  "pc-2023-ol-q8-b-i": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.2816,
+        0.93,
+        0.43
+      ]
+    ],
+    "why": "The line under this part holds parts (ii) and (iii): the rules' cut drew it here. The cut is part (b)'s lead-in with its table and this part, read off the paper."
+  },
+  "pc-2023-ol-q8-b-ii": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.2816,
+        0.93,
+        0.4067
+      ],
+      [
+        8,
+        0.13,
+        0.43,
+        0.93,
+        0.451,
+        [
+          [
+            0.3516,
+            0.43,
+            0.515,
+            0.451
+          ]
+        ]
+      ]
+    ],
+    "why": "Parts (ii) and (iii) share one printed line, \"State (ii) the shape, (iii) the bond angle, in a BF3 molecule.\": the rules' cut drew part (a)'s table and Question 9's picture in place of it. The cut is part (b)'s lead-in with its table, then that line with part (iii)'s words left blank, read off the paper."
+  },
+  "pc-2023-ol-q8-b-iii": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.2816,
+        0.93,
+        0.4067
+      ],
+      [
+        8,
+        0.13,
+        0.43,
+        0.93,
+        0.451,
+        [
+          [
+            0.2353,
+            0.43,
+            0.3516,
+            0.451
+          ]
+        ]
+      ]
+    ],
+    "why": "Parts (ii) and (iii) share one printed line, \"State (ii) the shape, (iii) the bond angle, in a BF3 molecule.\": the rules' cut drew part (a)'s table and Question 9's picture in place of it. The cut is part (b)'s lead-in with its table, then that line with part (ii)'s words left blank, read off the paper."
+  },
+  "pc-2023-ol-q9-a-iv": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.596,
+        0.93,
+        0.6181
+      ],
+      [
+        8,
+        0.13,
+        0.6396,
+        0.7,
+        0.678
+      ]
+    ],
+    "why": "\"The equation above\" is printed in part (ii), and Figure 17 beside this part belongs to part (b): the rules' cut drew the figure and left the equation out. The cut is the equation, then this part, read off the paper."
+  },
+  "pc-2024-hl-q1-h": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.4801,
+        0.6,
+        0.5452
+      ],
+      [
+        2,
+        0.6,
+        0.4658,
+        0.91,
+        0.6006
+      ]
+    ],
+    "why": "The graph is printed beside items (g) to (i): the rules' cut clipped its time axis label. The cut is this item's lines, then the graph whole, read off the paper."
+  },
+  "pc-2024-hl-q2-a-iv-b": {
+    "regions": [
+      [
+        3,
+        0.175,
+        0.1908,
+        0.56,
+        0.283
+      ],
+      [
+        3,
+        0.56,
+        0.2139,
+        0.92,
+        0.355
+      ],
+      [
+        3,
+        0.175,
+        0.283,
+        0.56,
+        0.3039
+      ],
+      [
+        3,
+        0.175,
+        0.342,
+        0.56,
+        0.3835
+      ]
+    ],
+    "why": "The jet engine is drawn beside the lead-in and part (iv): the rules' cut lost the lead-in's first line, held part (a) and drew part 2(b)'s table. The cut is the lead-in, the drawing whole, then \"(iv) Calculate\" and this part, read off the paper."
+  },
+  "pc-2024-hl-q5-c-i": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.6465,
+        0.92,
+        0.7784
+      ]
+    ],
+    "why": "The line \"Assume the transformer operates with 100% efficiency.\" printed under this part is part (ii)'s lead-in: the rules' cut drew it here. The cut is part (c)'s lead-in with the drawing, and this part, read off the paper."
+  },
+  "pc-2024-hl-q6-a-i": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.0956,
+        0.92,
+        0.154
+      ],
+      [
+        7,
+        0.585,
+        0.1805,
+        0.91,
+        0.3729
+      ],
+      [
+        7,
+        0.13,
+        0.154,
+        0.58,
+        0.1924
+      ]
+    ],
+    "why": "The block is drawn beside parts (i) to (v): the rules' cut held a sliced line of part (ii). The cut is part (a)'s lead-in, the drawing whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q6-b-i": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.4889,
+        0.715,
+        0.5274
+      ],
+      [
+        7,
+        0.7225,
+        0.4929,
+        0.93,
+        0.6569
+      ],
+      [
+        7,
+        0.13,
+        0.5274,
+        0.715,
+        0.5483
+      ]
+    ],
+    "why": "The electric field of spheres A and B is drawn down the right beside part (b)'s lead-in, parts (i) and (ii) and the lead-in of part (iii): the rules' cut drew sphere A only, with a sliced line. The cut is part (b)'s lead-in, both spheres, then this part, read off the paper."
+  },
+  "pc-2024-hl-q6-b-ii": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.4889,
+        0.715,
+        0.5274
+      ],
+      [
+        7,
+        0.7225,
+        0.4929,
+        0.93,
+        0.6569
+      ],
+      [
+        7,
+        0.13,
+        0.5483,
+        0.7205,
+        0.5886
+      ]
+    ],
+    "why": "The electric field of spheres A and B is drawn down the right beside part (b)'s lead-in, parts (i) and (ii) and the lead-in of part (iii): the rules' cut drew sphere A only, with a sliced line. The cut is part (b)'s lead-in, both spheres, then this part, read off the paper."
+  },
+  "pc-2024-hl-q6-c-i": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.065,
+        0.59,
+        0.1575
+      ],
+      [
+        8,
+        0.59,
+        0.048,
+        0.975,
+        0.2495
+      ],
+      [
+        8,
+        0.1311,
+        0.1572,
+        0.59,
+        0.2117
+      ]
+    ],
+    "why": "The card's words are part (c)'s opening, which names the diagram on the right: the rules' cut clipped the diagram. The cut is read off the paper in pieces: the opening, the diagram whole (the parts printed beside it left out), then this part."
+  },
+  "pc-2024-hl-q6-c-ii": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.065,
+        0.59,
+        0.1575
+      ],
+      [
+        8,
+        0.59,
+        0.048,
+        0.975,
+        0.2495
+      ],
+      [
+        8,
+        0.1311,
+        0.2117,
+        0.59,
+        0.2861
+      ]
+    ],
+    "why": "The card's words are part (c)'s opening, which names the diagram on the right: the rules' cut clipped the diagram and drew it twice. The cut is read off the paper in pieces: the opening, the diagram whole (the parts printed beside it left out), then this part."
+  },
+  "pc-2024-hl-q6-d-iii": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.3951,
+        0.555,
+        0.4526
+      ],
+      [
+        8,
+        0.555,
+        0.3974,
+        0.91,
+        0.6194
+      ],
+      [
+        8,
+        0.1311,
+        0.5641,
+        0.555,
+        0.6198
+      ]
+    ],
+    "why": "The decay curve is printed beside parts (i) to (iii), under the lead-in that names it: the rules' cut sliced the lead-in, left the graph out and drew the next lead-in with its drawing. The cut is the lead-in, the graph whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q6-d-iv": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.3951,
+        0.555,
+        0.4526
+      ],
+      [
+        8,
+        0.555,
+        0.3974,
+        0.91,
+        0.6194
+      ],
+      [
+        8,
+        0.1311,
+        0.6198,
+        0.92,
+        0.6421
+      ]
+    ],
+    "why": "The decay curve is printed beside parts (i) to (iii), under the lead-in that names it: the rules' cut sliced the lead-in, left the graph out and drew the next lead-in with its drawing. The cut is the lead-in, the graph whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q6-d-v": {
+    "regions": [
+      [
+        8,
+        0.1311,
+        0.6421,
+        0.93,
+        0.8645
+      ]
+    ],
+    "why": "This part's lead-in (the student's absorber experiment, with its drawing and table) is printed directly above it: the rules' cut left it out and held a sliced line of part (d)'s opening. The cut is that lead-in, the drawing, the table and this part, read off the paper."
+  },
+  "pc-2024-hl-q8-b-iii-a": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.5815,
+        0.96,
+        0.7605
+      ]
+    ],
+    "why": "The rules' cut drew part (a)'s ionisation-energy graph and left the chromium lead-in out. The cut is the lead-in, the table, \"(iii) Determine\" and this part, read off the paper."
+  },
+  "pc-2024-hl-q8-b-iii-b": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.5815,
+        0.96,
+        0.7395
+      ],
+      [
+        10,
+        0.13,
+        0.7605,
+        0.96,
+        0.7841
+      ]
+    ],
+    "why": "The rules' cut drew part (a)'s ionisation-energy graph and left the chromium lead-in out. The cut is the lead-in, the table, \"(iii) Determine\", then this part, read off the paper."
+  },
+  "pc-2024-hl-q9-b-vi": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.1745,
+        0.92,
+        0.2871
+      ],
+      [
+        11,
+        0.13,
+        0.4058,
+        0.92,
+        0.4454
+      ]
+    ],
+    "why": "This part's lead-in (\"During the titration the inside of the flask was washed down…\") is printed directly above it, and the line and curves under it belong to parts (vii) to (x): the rules' cut left the first out and drew the second. The cut is part (b)'s lead-in with the equation, then this part's lead-in and this part, read off the paper."
+  },
+  "pc-2024-hl-q9-b-vii": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.1745,
+        0.92,
+        0.2871
+      ],
+      [
+        11,
+        0.13,
+        0.4454,
+        0.92,
+        0.5836
+      ],
+      [
+        11,
+        0.13,
+        0.5836,
+        0.92,
+        0.6034
+      ]
+    ],
+    "why": "The three titration curves and the line that introduces them are printed above parts (vii) to (x): the rules' cut left that line out and clipped the curves' axis labels. The cut is part (b)'s lead-in with the equation, the curves with their line, then this part, read off the paper."
+  },
+  "pc-2024-hl-q9-b-viii": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.1745,
+        0.92,
+        0.2871
+      ],
+      [
+        11,
+        0.13,
+        0.4454,
+        0.92,
+        0.5836
+      ],
+      [
+        11,
+        0.13,
+        0.6034,
+        0.92,
+        0.6233
+      ]
+    ],
+    "why": "The three titration curves and the line that introduces them are printed above parts (vii) to (x): the rules' cut left that line out and clipped the curves' axis labels. The cut is part (b)'s lead-in with the equation, the curves with their line, then this part, read off the paper."
+  },
+  "pc-2024-hl-q9-b-ix": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.1745,
+        0.92,
+        0.2871
+      ],
+      [
+        11,
+        0.13,
+        0.6233,
+        0.92,
+        0.6431
+      ]
+    ],
+    "why": "The rules' cut clipped the titration curves' labels and held a sliced line. This part does not use the curves: the cut is part (b)'s lead-in with the equation, then this part, read off the paper."
+  },
+  "pc-2024-hl-q9-b-x": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.1745,
+        0.92,
+        0.2871
+      ],
+      [
+        11,
+        0.13,
+        0.4454,
+        0.92,
+        0.5836
+      ],
+      [
+        11,
+        0.13,
+        0.6431,
+        0.92,
+        0.682
+      ]
+    ],
+    "why": "The three titration curves and the line that introduces them are printed above parts (vii) to (x): the rules' cut left that line out and clipped the curves' axis labels. The cut is part (b)'s lead-in with the equation, the curves with their line, then this part, read off the paper."
+  },
+  "pc-2024-hl-q11-b-v": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.6114,
+        0.95,
+        0.6349
+      ],
+      [
+        13,
+        0.535,
+        0.6681,
+        0.95,
+        0.8035
+      ],
+      [
+        13,
+        0.13,
+        0.6349,
+        0.53,
+        0.6721
+      ]
+    ],
+    "why": "The reaction diagram is printed beside parts (v) to (vii), under the line that introduces it: the rules' cut drew a piece of part (b)'s apparatus and a sliced line. The cut is that line, the reaction diagram whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q11-b-vi": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.6114,
+        0.95,
+        0.6349
+      ],
+      [
+        13,
+        0.535,
+        0.6681,
+        0.95,
+        0.8035
+      ],
+      [
+        13,
+        0.13,
+        0.6721,
+        0.53,
+        0.7628
+      ]
+    ],
+    "why": "The reaction diagram is printed beside parts (v) to (vii), under the line that introduces it: the rules' cut drew a piece of part (b)'s apparatus and a sliced line. The cut is that line, the reaction diagram whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q11-b-vii": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.6114,
+        0.95,
+        0.6349
+      ],
+      [
+        13,
+        0.535,
+        0.6681,
+        0.95,
+        0.8035
+      ],
+      [
+        13,
+        0.13,
+        0.7628,
+        0.53,
+        0.8397
+      ]
+    ],
+    "why": "The reaction diagram is printed beside parts (v) to (vii), under the line that introduces it: the rules' cut drew a piece of part (b)'s apparatus and a sliced line. The cut is that line, the reaction diagram whole, then this part, read off the paper."
+  },
+  "pc-2024-hl-q12-d-ii": {
+    "regions": [
+      [
+        15,
+        0.13,
+        0.3692,
+        0.92,
+        0.3928
+      ],
+      [
+        15,
+        0.13,
+        0.4139,
+        0.735,
+        0.4521
+      ],
+      [
+        15,
+        0.735,
+        0.4011,
+        0.91,
+        0.4841
+      ],
+      [
+        15,
+        0.13,
+        0.4521,
+        0.735,
+        0.4932
+      ]
+    ],
+    "why": "The iodine structure is printed beside its lead-in and this part: the rules' cut left the lead-in out. The cut is part (d)'s opening, the lead-in, the iodine structure, then this part, read off the paper."
+  },
+  "pc-2024-hl-q12-d-iii": {
+    "regions": [
+      [
+        15,
+        0.13,
+        0.3692,
+        0.92,
+        0.3928
+      ],
+      [
+        15,
+        0.13,
+        0.4986,
+        0.92,
+        0.5221
+      ],
+      [
+        15,
+        0.73,
+        0.5313,
+        0.91,
+        0.6428
+      ],
+      [
+        15,
+        0.13,
+        0.5221,
+        0.725,
+        0.5604
+      ]
+    ],
+    "why": "The ice structure is printed beside parts (iii) to (v): the rules' cut held a sliced line of part (iv). The cut is part (d)'s opening, the ice lead-in, the ice structure, then this part, read off the paper."
+  },
+  "pc-2024-ol-q1-m": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.5507,
+        0.76,
+        0.6097
+      ],
+      [
+        2,
+        0.78,
+        0.5139,
+        0.94,
+        0.6459
+      ]
+    ],
+    "why": "Figure 2 is printed beside items (l) to (n): the rules' cut held a sliced line. The cut is this item's lines, then Figure 2 whole, read off the paper."
+  },
+  "pc-2024-ol-q2-b-i": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1235,
+        0.685,
+        0.1821
+      ],
+      [
+        3,
+        0.687,
+        0.1272,
+        0.91,
+        0.27
+      ],
+      [
+        3,
+        0.13,
+        0.1821,
+        0.685,
+        0.203
+      ],
+      [
+        3,
+        0.13,
+        0.3787,
+        0.92,
+        0.4048
+      ]
+    ],
+    "why": "Figure 4 is printed beside part (b)'s lead-in and parts (i) and (ii): the rules' cut held the top of the next part's line. The cut is the lead-in, Figure 4 whole, then this part and the value of g printed for the question, read off the paper."
+  },
+  "pc-2024-ol-q2-b-ii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1235,
+        0.685,
+        0.1821
+      ],
+      [
+        3,
+        0.687,
+        0.1272,
+        0.91,
+        0.27
+      ],
+      [
+        3,
+        0.13,
+        0.203,
+        0.685,
+        0.2576
+      ]
+    ],
+    "why": "Figure 4 is printed beside part (b)'s lead-in and parts (i) and (ii): the rules' cut held the top of the next part's line. The cut is the lead-in, Figure 4 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q2-b-iii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1235,
+        0.685,
+        0.1821
+      ],
+      [
+        3,
+        0.687,
+        0.1272,
+        0.91,
+        0.27
+      ],
+      [
+        3,
+        0.13,
+        0.2576,
+        0.686,
+        0.2972
+      ],
+      [
+        3,
+        0.13,
+        0.3787,
+        0.92,
+        0.4048
+      ]
+    ],
+    "why": "Figure 4 is printed beside part (b)'s lead-in and parts (i) and (ii): the rules' cut held the top of the next part's line. The cut is the lead-in, Figure 4 whole, then this part and the value of g printed for the question, read off the paper."
+  },
+  "pc-2024-ol-q2-b-iv": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1235,
+        0.685,
+        0.1821
+      ],
+      [
+        3,
+        0.687,
+        0.1272,
+        0.91,
+        0.27
+      ],
+      [
+        3,
+        0.13,
+        0.2972,
+        0.92,
+        0.3357
+      ]
+    ],
+    "why": "The line \"The bowling ball is then rolled down the bowling alley.\" printed under this part is part (v)'s lead-in: the rules' cut drew it here. The cut is part (b)'s lead-in, Figure 4 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q2-b-v": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1235,
+        0.685,
+        0.1821
+      ],
+      [
+        3,
+        0.687,
+        0.1272,
+        0.91,
+        0.27
+      ],
+      [
+        3,
+        0.13,
+        0.3357,
+        0.92,
+        0.3787
+      ]
+    ],
+    "why": "This part's lead-in (\"The bowling ball is then rolled down the bowling alley.\") is printed directly above it: the rules' cut left it out and held the top of part (i)'s line. The cut is part (b)'s lead-in, Figure 4 whole, then this part's lead-in and this part, read off the paper."
+  },
+  "pc-2024-ol-q3-a-iv": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.064,
+        0.7,
+        0.0876
+      ],
+      [
+        4,
+        0.6498,
+        0.1203,
+        0.9088,
+        0.2585
+      ],
+      [
+        4,
+        0.13,
+        0.1852,
+        0.645,
+        0.2264
+      ]
+    ],
+    "why": "Figures 5 and 6 are printed down the right beside parts (a) and (b): the rules' cut drew part (b)'s Figure 6 here. The cut is part (a)'s lead-in, Figure 5, then this part, read off the paper."
+  },
+  "pc-2024-ol-q3-b-ii": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.2458,
+        0.65,
+        0.2868
+      ],
+      [
+        4,
+        0.655,
+        0.2599,
+        0.91,
+        0.3966
+      ],
+      [
+        4,
+        0.13,
+        0.3242,
+        0.65,
+        0.3636
+      ]
+    ],
+    "why": "Figure 6 is printed under Figure 5's caption beside part (b): the rules' cut drew Figure 5's caption above Figure 6. The cut is part (b)'s lead-in, Figure 6 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q3-b-iii": {
+    "regions": [
+      [
+        4,
+        0.13,
+        0.2458,
+        0.65,
+        0.2868
+      ],
+      [
+        4,
+        0.655,
+        0.2599,
+        0.91,
+        0.3966
+      ],
+      [
+        4,
+        0.13,
+        0.3636,
+        0.65,
+        0.4048
+      ]
+    ],
+    "why": "Figure 6 is printed under Figure 5's caption beside part (b): the rules' cut drew Figure 5's caption above Figure 6. The cut is part (b)'s lead-in, Figure 6 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q4-a-i": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.064,
+        0.785,
+        0.126
+      ],
+      [
+        5,
+        0.79,
+        0.0645,
+        0.905,
+        0.1828
+      ]
+    ],
+    "why": "Figure 8 is printed beside part (a): the rules' cut held a sliced line of the next part. The cut is the lead-in and this part, then Figure 8, read off the paper."
+  },
+  "pc-2024-ol-q4-a-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.064,
+        0.785,
+        0.105
+      ],
+      [
+        5,
+        0.79,
+        0.0645,
+        0.905,
+        0.1828
+      ],
+      [
+        5,
+        0.13,
+        0.126,
+        0.785,
+        0.1469
+      ]
+    ],
+    "why": "Figure 8 is printed beside part (a): the rules' cut held a sliced line of the next part. The cut is the lead-in, Figure 8, then this part, read off the paper."
+  },
+  "pc-2024-ol-q4-a-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.064,
+        0.785,
+        0.105
+      ],
+      [
+        5,
+        0.79,
+        0.0645,
+        0.905,
+        0.1828
+      ],
+      [
+        5,
+        0.13,
+        0.1469,
+        0.785,
+        0.188
+      ]
+    ],
+    "why": "Figure 8 is printed beside part (a): the rules' cut held a sliced line of the next part. The cut is the lead-in, Figure 8, then this part, read off the paper."
+  },
+  "pc-2024-ol-q4-c-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.3848,
+        0.92,
+        0.4349
+      ],
+      [
+        5,
+        0.13,
+        0.5137,
+        0.705,
+        0.54
+      ],
+      [
+        5,
+        0.71,
+        0.5122,
+        0.91,
+        0.6414
+      ],
+      [
+        5,
+        0.13,
+        0.54,
+        0.705,
+        0.5977
+      ]
+    ],
+    "why": "Figure 9 is printed beside parts (ii) and (iii): the rules' cut clipped its caption and held a sliced line. The cut is part (c)'s lead-in, the line that introduces Figure 9, the figure whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q4-c-iii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.3848,
+        0.92,
+        0.4349
+      ],
+      [
+        5,
+        0.13,
+        0.5137,
+        0.705,
+        0.54
+      ],
+      [
+        5,
+        0.71,
+        0.5122,
+        0.91,
+        0.6414
+      ],
+      [
+        5,
+        0.13,
+        0.5977,
+        0.705,
+        0.6388
+      ]
+    ],
+    "why": "Figure 9 is printed beside parts (ii) and (iii): the rules' cut clipped its caption and drew a piece of it beside this part. The cut is part (c)'s lead-in, the line that introduces Figure 9, the figure whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q5-b-iv": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.4466,
+        0.67,
+        0.485
+      ],
+      [
+        6,
+        0.67,
+        0.3105,
+        0.9,
+        0.5041
+      ]
+    ],
+    "why": "The line \"Figure 11 shows two arrangements of capacitors.\" printed under this part is the lead-in of parts (v) and (vi): the rules' cut drew it here. The cut is this part, then Figure 10 whole, read off the paper."
+  },
+  "pc-2024-ol-q6-a-ii": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.1027,
+        0.92,
+        0.1815
+      ],
+      [
+        7,
+        0.13,
+        0.203,
+        0.75,
+        0.224
+      ],
+      [
+        7,
+        0.75,
+        0.1868,
+        0.91,
+        0.2524
+      ]
+    ],
+    "why": "Figure 12 is printed beside parts (i) to (iii): the rules' cut held a sliced line of part (i). The cut is part (a)'s lead-in and this part, then Figure 12 whole, read off the paper."
+  },
+  "pc-2024-ol-q7-i": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.4721,
+        0.69,
+        0.5507
+      ],
+      [
+        9,
+        0.695,
+        0.4712,
+        0.91,
+        0.5861
+      ]
+    ],
+    "why": "Figure 17 is printed beside items (i) and (j): the rules' cut held a sliced line. The cut is this item's lines, then Figure 17 whole, read off the paper."
+  },
+  "pc-2024-ol-q7-q": {
+    "regions": [
+      [
+        9,
+        0.13,
+        0.8046,
+        0.715,
+        0.8486
+      ],
+      [
+        9,
+        0.7325,
+        0.7399,
+        0.91,
+        0.852
+      ]
+    ],
+    "why": "Figure 18 is printed beside items (o) to (q): the rules' cut drew item (i)'s Figure 17 in its place and kept only Figure 18's caption. The cut is this item's lines, then Figure 18 whole, read off the paper."
+  },
+  "pc-2024-ol-q8-b-i": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.0642,
+        0.92,
+        0.0895
+      ],
+      [
+        10,
+        0.13,
+        0.2703,
+        0.92,
+        0.294
+      ],
+      [
+        10,
+        0.13,
+        0.294,
+        0.749,
+        0.3149
+      ],
+      [
+        10,
+        0.75,
+        0.2965,
+        0.91,
+        0.3937
+      ]
+    ],
+    "why": "Figure 19 is printed beside parts (i) to (v): the rules' cut held a sliver of part (b)'s line and a sliced line. The cut is the question's instruction, part (b)'s lead-in, this part, then Figure 19 whole, read off the paper."
+  },
+  "pc-2024-ol-q8-b-ii": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.0642,
+        0.92,
+        0.0895
+      ],
+      [
+        10,
+        0.13,
+        0.2703,
+        0.92,
+        0.294
+      ],
+      [
+        10,
+        0.13,
+        0.3149,
+        0.749,
+        0.336
+      ],
+      [
+        10,
+        0.75,
+        0.2965,
+        0.91,
+        0.3937
+      ]
+    ],
+    "why": "Figure 19 is printed beside parts (i) to (v): the rules' cut held a sliver of part (b)'s line. The cut is the question's instruction, part (b)'s lead-in, this part, then Figure 19 whole, read off the paper."
+  },
+  "pc-2024-ol-q8-b-iii": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.0642,
+        0.92,
+        0.0895
+      ],
+      [
+        10,
+        0.13,
+        0.2703,
+        0.92,
+        0.294
+      ],
+      [
+        10,
+        0.13,
+        0.336,
+        0.749,
+        0.3569
+      ],
+      [
+        10,
+        0.75,
+        0.2965,
+        0.91,
+        0.3937
+      ]
+    ],
+    "why": "Figure 19 is printed beside parts (i) to (v): the rules' cut held a sliver of part (b)'s line. The cut is the question's instruction, part (b)'s lead-in, this part, then Figure 19 whole, read off the paper."
+  },
+  "pc-2024-ol-q8-b-iv": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.0642,
+        0.92,
+        0.0895
+      ],
+      [
+        10,
+        0.13,
+        0.2703,
+        0.92,
+        0.294
+      ],
+      [
+        10,
+        0.13,
+        0.3569,
+        0.749,
+        0.3779
+      ],
+      [
+        10,
+        0.75,
+        0.2965,
+        0.91,
+        0.3937
+      ]
+    ],
+    "why": "Figure 19 is printed beside parts (i) to (v): the rules' cut held a sliver of part (b)'s line. The cut is the question's instruction, part (b)'s lead-in, this part, then Figure 19 whole, read off the paper."
+  },
+  "pc-2024-ol-q8-b-v": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.0642,
+        0.92,
+        0.0895
+      ],
+      [
+        10,
+        0.13,
+        0.2703,
+        0.92,
+        0.294
+      ],
+      [
+        10,
+        0.13,
+        0.3779,
+        0.749,
+        0.4017
+      ],
+      [
+        10,
+        0.75,
+        0.2965,
+        0.91,
+        0.3937
+      ]
+    ],
+    "why": "Figure 19 is printed beside parts (i) to (v): the rules' cut held a sliver of part (b)'s line. The cut is the question's instruction, part (b)'s lead-in, this part, then Figure 19 whole, read off the paper."
+  },
+  "pc-2024-ol-q10-iv": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.217,
+        0.775,
+        0.2761
+      ],
+      [
+        11,
+        0.78,
+        0.201,
+        0.91,
+        0.5163
+      ]
+    ],
+    "why": "This part's lead-in (\"Before the start of the titration the piece of glassware in Figure 20 was filled…\") is printed directly above it: the rules' cut drew part (ii)'s lead-in in its place. The cut is the question's lead-in, this part's lead-in and this part, then Figure 20 whole, read off the paper."
+  },
+  "pc-2024-ol-q10-v": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.217,
+        0.775,
+        0.2552
+      ],
+      [
+        11,
+        0.13,
+        0.2761,
+        0.775,
+        0.3173
+      ],
+      [
+        11,
+        0.78,
+        0.201,
+        0.91,
+        0.5163
+      ]
+    ],
+    "why": "The lines \"The titration was completed when…\" printed under this part are the lead-in of parts (vi) and (viii): the rules' cut drew them here and left this part's own lead-in out. The cut is the question's lead-in, the lead-in about the glassware, this part, then Figure 20 whole, read off the paper."
+  },
+  "pc-2024-ol-q10-vi": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.3213,
+        0.775,
+        0.3846
+      ]
+    ],
+    "why": "Figure 20 is printed down the right beside the parts and is named only by parts (iv) and (v): the rules' cut drew it here. The cut is the question's lead-in and the titration result, then this part, read off the paper."
+  },
+  "pc-2024-ol-q10-vii": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.3846,
+        0.775,
+        0.4265
+      ]
+    ],
+    "why": "Figure 20 is printed down the right beside the parts and is named only by parts (iv) and (v): the rules' cut drew it here. The cut is the question's lead-in, then this part, read off the paper."
+  },
+  "pc-2024-ol-q10-viii": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.3213,
+        0.775,
+        0.3636
+      ],
+      [
+        11,
+        0.13,
+        0.4265,
+        0.775,
+        0.4474
+      ]
+    ],
+    "why": "Figure 20 is printed down the right beside the parts and is named only by parts (iv) and (v): the rules' cut drew it here. The cut is the question's lead-in and the titration result, then this part, read off the paper."
+  },
+  "pc-2024-ol-q10-ix": {
+    "regions": [
+      [
+        11,
+        0.13,
+        0.0642,
+        0.92,
+        0.105
+      ],
+      [
+        11,
+        0.13,
+        0.4474,
+        0.775,
+        0.4712
+      ]
+    ],
+    "why": "Figure 20 is printed down the right beside the parts and is named only by parts (iv) and (v): the rules' cut drew it here with its caption below this part. The cut is the question's lead-in, then this part, read off the paper."
+  },
+  "pc-2024-ol-q11-a-ii": {
+    "regions": [
+      [
+        12,
+        0.13,
+        0.064,
+        0.762,
+        0.126
+      ],
+      [
+        12,
+        0.764,
+        0.091,
+        0.91,
+        0.1714
+      ],
+      [
+        12,
+        0.13,
+        0.1469,
+        0.75,
+        0.1679
+      ]
+    ],
+    "why": "Figure 21 is printed beside the lead-in and parts (i) and (ii): the rules' cut drew a piece of its caption beside this part. The cut is the lead-in, Figure 21 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q11-b-i": {
+    "regions": [
+      [
+        12,
+        0.13,
+        0.2632,
+        0.76,
+        0.2868
+      ],
+      [
+        12,
+        0.797,
+        0.2669,
+        0.91,
+        0.3473
+      ],
+      [
+        12,
+        0.13,
+        0.2868,
+        0.795,
+        0.3078
+      ]
+    ],
+    "why": "Figure 22 is printed beside parts (i) and (ii): the rules' cut clipped its caption and held a sliced line. The cut is part (b)'s lead-in, Figure 22 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q11-b-ii": {
+    "regions": [
+      [
+        12,
+        0.13,
+        0.2632,
+        0.76,
+        0.2868
+      ],
+      [
+        12,
+        0.797,
+        0.2669,
+        0.91,
+        0.3473
+      ],
+      [
+        12,
+        0.13,
+        0.3078,
+        0.795,
+        0.349
+      ]
+    ],
+    "why": "Figure 22 is printed beside parts (i) and (ii): the rules' cut clipped its caption and held a sliced line. The cut is part (b)'s lead-in, Figure 22 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q12-a-ii": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.1098,
+        0.7,
+        0.1892
+      ],
+      [
+        13,
+        0.7,
+        0.117,
+        0.91,
+        0.4362
+      ],
+      [
+        13,
+        0.13,
+        0.2184,
+        0.7,
+        0.2801
+      ]
+    ],
+    "why": "Figure 23 is printed down the right beside part (a): the rules' cut drew a piece of it beside the lead-in and a sliced line. The cut is the lead-in, Figure 23 whole, then the stage II lead-in and this part, read off the paper."
+  },
+  "pc-2024-ol-q12-a-iv": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.1098,
+        0.7,
+        0.1892
+      ],
+      [
+        13,
+        0.7,
+        0.117,
+        0.91,
+        0.4362
+      ],
+      [
+        13,
+        0.13,
+        0.3267,
+        0.7,
+        0.3886
+      ]
+    ],
+    "why": "Figure 23 is printed down the right beside part (a): the rules' cut drew a piece of it beside the lead-in and a sliced line, and left the stage III lead-in out. The cut is the lead-in, Figure 23 whole, then the stage III lead-in and this part, read off the paper."
+  },
+  "pc-2024-ol-q12-a-v": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.1098,
+        0.7,
+        0.1892
+      ],
+      [
+        13,
+        0.7,
+        0.117,
+        0.91,
+        0.4362
+      ],
+      [
+        13,
+        0.13,
+        0.3886,
+        0.7,
+        0.4269
+      ]
+    ],
+    "why": "Figure 23 is printed down the right beside part (a): the rules' cut drew a piece of it beside the lead-in and a sliced line. The cut is the lead-in, Figure 23 whole, then this part, read off the paper."
+  },
+  "pc-2024-ol-q12-a-vi": {
+    "regions": [
+      [
+        13,
+        0.13,
+        0.1098,
+        0.7,
+        0.1892
+      ],
+      [
+        13,
+        0.7,
+        0.117,
+        0.91,
+        0.4362
+      ],
+      [
+        13,
+        0.13,
+        0.4269,
+        0.75,
+        0.4507
+      ]
+    ],
+    "why": "Figure 23 is printed down the right beside part (a): the rules' cut drew a piece of it beside the lead-in and a sliced line. The cut is the lead-in, Figure 23 whole, then this part, read off the paper."
   }
 }
