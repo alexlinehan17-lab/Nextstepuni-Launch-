@@ -75,7 +75,9 @@ for (const base of ['https://nextstepuni.com/', 'https://www.nextstepuni.com/', 
     const ask = record(expected.id);
     assert.ok(ask && ask.topics.length > 0);
     assert.deepEqual([ask.cardId, ask.subjectId, ask.year, ask.level], [expected.id, 'classical-studies', 2011, 'higher']);
-    assert.equal(ask.fileid, 'LC008ALP000EV');
+    const question = pin.atlasQuestions[expected.id];
+    assert.ok(question);
+    assert.deepEqual(Object.fromEntries(Object.keys(question).map(key => [key, ask[key]])), question);
     assert.ok(Array.from(asks(ask.atlasSubjectId, ask.year, ask.level, ask.fileid, ask.n), item => item.cardId).includes(expected.id));
     const atlasHref = atlasLink(expected.id)?.href;
     assert.ok(atlasHref);

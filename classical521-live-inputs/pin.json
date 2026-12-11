@@ -957,5 +957,204 @@
     "independentSha256": "56a7c7c914709e853477e92e91159f7dfb97db6203cccbf5f52860dabc8dc11e",
     "currentHeadEffectiveBindingSha256": "077b27257b964a5b3d520939a9701cb1e0724bf5fb1649d7ee1349a44e971d00",
     "cases": 224
-  }
+  },
+  "atlasQuestions": {
+    "clas-2011-hl-t2i": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2iia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2iib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2iiia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2iiib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2iva": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t2ivb": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "2"
+    },
+    "clas-2011-hl-t3ia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t3ib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t3iiia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t3iiib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t3iiic": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t3iv": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "3"
+    },
+    "clas-2011-hl-t4ib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "4"
+    },
+    "clas-2011-hl-t4iiib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "4"
+    },
+    "clas-2011-hl-t5ib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "5"
+    },
+    "clas-2011-hl-t5iii": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "5"
+    },
+    "clas-2011-hl-t6ia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "6"
+    },
+    "clas-2011-hl-t6ib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "6"
+    },
+    "clas-2011-hl-t6iia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "6"
+    },
+    "clas-2011-hl-t9ia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9ib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9ic": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9iiia": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9iiib": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9iiic": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9iva": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    },
+    "clas-2011-hl-t9ivb": {
+      "atlasSubjectId": "classical-studies",
+      "year": 2011,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "9"
+    }
+  },
+  "atlasModelSha256": "64c1a3ed1196114149bad4f5776de67ec83d13853d8020a46ac18e33d6b7728b"
 }
