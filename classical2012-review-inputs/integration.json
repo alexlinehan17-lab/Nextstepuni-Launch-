@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-11T12:35:11.116518+00:00",
+  "at": "2026-12-11T12:42:40.493500+00:00",
   "canonicalHead": "889ae6eb0d957abe799a4602e141233b46c67e33",
   "main": "889ae6eb0d957abe799a4602e141233b46c67e33",
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
-  "sourceHead": "a995e39fcb2e57c1a28e9c4ba30ebb3ac2d56b13",
-  "cardsSha256": "cee5385846bc82dd7707e4163b43ced1c279ecc803ebbebc7672311d2d23c1f9",
+  "sourceHead": "81b83da501bca5aad66786aeee881bde54a5462f",
+  "cardsSha256": "edec6722d901b976f227a9dd00c75b6238f227ed124c13f8325d3024ac734047",
   "proposalBindings": {
     "higher-existing-shapes13-cards-proposal.json": "5998b4a5db1f842f023319260dba9fc1a55235dcbbe3511b5f66e676d78d3df5",
-    "ordinary-literature-whole18-cards-proposal.json": "a4b34affeed44e136bc4c7ae8d7109ad2381ca2fccc66cce1a7786438313ae5d"
+    "ordinary-literature-whole18-cards-proposal.json": "ddcc3adb87a9a1e8ff8bec3d1d7f58f5156510889687390e3b536080f9dde2f8"
   },
   "canonicalBindings": {
     "components/MarkBank/SessionScreen.tsx": "5d7cdbffb35f17716060ef69d49dc3b5869f4bb094ac57004e1df66049dbe2a2",
@@ -95,11 +95,11 @@
   "heldFiling": [
     "clas-2012-hl-t7ib"
   ],
-  "scope": "Current main product without overlays. Review only the explicit scale-corrected cards, retaining both original full 31-card component gates and all existing UI assertions. All source canvases must share original relative scale at fit and phone200percent. Source/actual independent acceptance is separate; no authored import or release acceptance. Never merge this branch.",
+  "scope": "Only3 same-line source compositions change from scale17. Review all24 actual modes and retain both full31-card component gates;112 unchanged scale17 cases require their existing runs and independent acceptance. No shared code edit/authored import/release acceptance. Never merge.",
   "capturePlan": {
-    "cards": 9,
-    "batches": 3,
-    "cases": 72,
+    "cards": 2,
+    "batches": 1,
+    "cases": 16,
     "widths": [
       390,
       1280
@@ -115,14 +115,12 @@
     "maxNativeArtifactBytes": 67108864,
     "macAggregateDownloadBudgetBytes": 536870912,
     "selectedBatches": [
-      0,
-      1,
-      2
+      0
     ]
   },
   "proposalSourceFiles": {
     "higher-existing-shapes13-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/higher-existing-shapes13-cards-proposal-scale17-v1.json",
-    "ordinary-literature-whole18-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-literature-whole18-cards-proposal-scale17-v1.json"
+    "ordinary-literature-whole18-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-literature-whole18-cards-proposal-scale17-v2.json"
   },
   "contextFindingSha256": "edc0a512155061383329701275dd6f93a062829d750708cbe59a5828a153e3a6",
   "contextSuccessorSha256": "bbb7382b3875249983f7a6186fb07766109db3eabc8c590fc7c42bd0c4f41864",
@@ -132,15 +130,10 @@
   "productTree": "a9291abb5141d10c39e2f71c5dd34ac158ac2d49",
   "equivalentLocalProductRef": "889ae6eb0d957abe799a4602e141233b46c67e33",
   "scaleChangedCardIds": [
-    "clas-2012-hl-t10ivb",
     "clas-2012-ol-t5iib",
-    "clas-2012-ol-t6ib",
-    "clas-2012-ol-t6ic",
-    "clas-2012-ol-t6iic",
-    "clas-2012-ol-t6iiib",
-    "clas-2012-ol-t6ivb",
-    "clas-2012-ol-t7iib",
-    "clas-2012-ol-t7iic"
+    "clas-2012-ol-t6ic"
   ],
-  "sourceScaleSuccessorSha256": "073298e61e2a741e03a7d3f68863b680bd952c862e76c3434200c64510056802"
+  "sourceScaleSuccessorSha256": "073298e61e2a741e03a7d3f68863b680bd952c862e76c3434200c64510056802",
+  "sameLineSuccessorSha256": "c1a33e5674219c6408d8ce24b123de67799527c35a52eecbd2bbf622f369e47d",
+  "previousScaleQaHead": "0a5fdb4fbd7525e6ec5749cdc4b7c408ebb3bdc4"
 }

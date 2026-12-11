@@ -25,7 +25,9 @@ const selectedCards = changedCards.slice(batchIndex * 4, (batchIndex + 1) * 4);
 assert.equal(selectedCards.length, Math.min(4, changedCards.length - batchIndex * 4));
 for (const card of selectedCards) {
   const regions = card.sourceMaterial.regions;
-  assert.ok(regions.length > 1);
+  assert.equal(regions.length, 2);
+  assert.equal(regions[0].h.length, 3);
+  assert.ok(regions[0].r[1] < regions[1].r[1], 'Original same-line fragments precede the own question');
   assert.equal(new Set(regions.map(region => region.p)).size, 1);
   assert.ok(regions.every(region => Math.abs(region.r[0] - regions[0].r[0]) < 1e-12
     && Math.abs(region.r[2] - regions[0].r[2]) < 1e-12));

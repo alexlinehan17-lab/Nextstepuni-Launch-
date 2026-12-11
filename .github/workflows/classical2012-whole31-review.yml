@@ -1,9 +1,9 @@
-name: Classical2012 scale17 whole31 current-screen checks
+name: Classical2012 sameline3 whole31 current-screen checks
 permissions:
   contents: read
 on:
   push:
-    branches: [codex/classical-2012-scale17-qa-20261211]
+    branches: [codex/classical-2012-sameline3-qa-20261211]
 jobs:
   scoring-regressions:
     runs-on: ubuntu-latest
@@ -29,7 +29,7 @@ jobs:
       fail-fast: true
       max-parallel: 2
       matrix:
-        batch: [0, 1]
+        batch: [0]
         width: [390, 1280]
         theme: [light, dark]
     steps:
