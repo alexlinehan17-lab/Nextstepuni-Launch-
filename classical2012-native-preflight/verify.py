@@ -6,7 +6,7 @@ sha=lambda b:hashlib.sha256(b).hexdigest()
 reports=[]
 for p in pin['packs']:
  endpoint=f"repos/{pin['repository']}/actions/artifacts/{p['artifactId']}"
- meta=json.loads(subprocess.check_output(['gh','api',endpoint]));assert meta['workflow_run']['id']==pin['run'] and not meta['expired'];assert meta['size_in_bytes']==p['archiveBytes'];assert meta['digest']=='sha256:'+p['archiveSha256']
+ meta=json.loads(subprocess.check_output(['gh','api',endpoint]));assert meta['workflow_run']['id']==p['run'] and meta['workflow_run']['head_sha']==pin['qaHead'] and not meta['expired'];assert meta['size_in_bytes']==p['archiveBytes'];assert meta['digest']=='sha256:'+p['archiveSha256']
  raw=subprocess.check_output(['gh','api',endpoint+'/zip']);assert len(raw)==p['archiveBytes'] and sha(raw)==p['archiveSha256']
  z=zipfile.ZipFile(io.BytesIO(raw));assert sum(i.file_size for i in z.infolist())<64*1024**2
  for i in z.infolist():
@@ -22,4 +22,4 @@ for p in pin['packs']:
  for d in m['exactDuplicates']:assert d['sha256']==unique[d['identicalTo']]
  assert len(unique)==m['distinctImages'];assert len(unique)+len(m['exactDuplicates'])==m['rawImages']
  reports.append({**p,'resultsSha256':m['resultsSha256'],'canonicalHead':m['canonicalHead'],'batch':m['batch'],'nativeSheets':len(m['sheets']),'distinctImages':len(unique),'rawImages':m['rawImages'],'allNativeCellPixelsExact':True,'exactAliasesValid':True,'errors':[]})
-v={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'PASS_OFFICIAL_ARCHIVES_ALL_NATIVE_PIXELS_AND_ALIASES','harnessHead':os.environ['GITHUB_SHA'],'sourceRun':pin['run'],'pinSha256':sha(Path(__file__).with_name('pin.json').read_bytes()),'packs':reports,'actualVisualAcceptance':False};(out/'preflight.json').write_text(json.dumps(v,indent=2)+'\n');print(json.dumps({'status':v['status'],'packs':len(reports),'nativeSheets':sum(x['nativeSheets'] for x in reports)}))
+v={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'PASS_OFFICIAL_ARCHIVES_ALL_NATIVE_PIXELS_AND_ALIASES','harnessHead':os.environ['GITHUB_SHA'],'sourceRuns':sorted(set(x['run'] for x in pin['packs'])),'pinSha256':sha(Path(__file__).with_name('pin.json').read_bytes()),'packs':reports,'actualVisualAcceptance':False};(out/'preflight.json').write_text(json.dumps(v,indent=2)+'\n');print(json.dumps({'status':v['status'],'packs':len(reports),'nativeSheets':sum(x['nativeSheets'] for x in reports)}))

@@ -1,27 +1,62 @@
 {
   "repository": "alexlinehan17-lab/Nextstepuni-Launch-",
-  "run": 48670641451,
+  "qaHead": "61a56fcfc1284e6867dce475f52e3d1ebe1aeb21",
   "packs": [
     {
-      "mode": "1280-light",
-      "artifactId": 16468526334,
-      "archiveBytes": 4680424,
-      "archiveSha256": "e8a190e9f1f60b699d9c1db4adbea6f6a295ed72d9440f77cc37f253855ec4b9",
-      "manifestSha256": "1fc784d9ce6e08032375b4a525967bd561182dce7d3b08870bdb0b6f7d681ef3"
+      "run": 48785078045,
+      "artifactId": 16524341192,
+      "archiveBytes": 1232406,
+      "archiveSha256": "8ae0d980756f62a73b9dac3bfd17b15e96ce80cf08e1f2fc83611330b828622f",
+      "manifestSha256": "172bed4c927c529041dde48bef1eb21ccdbeedbcf70d5abb7056182965a87e7c"
     },
     {
-      "mode": "1280-dark",
-      "artifactId": 16468360302,
-      "archiveBytes": 4664212,
-      "archiveSha256": "9ae96201192c8cbd8de622d646e236b3da984b79399af03ced5463485e264669",
-      "manifestSha256": "f2aaaca84258b53e5af3d933b87866735a47f1b0d73f33f1df89ec3c7c2bd2bc"
+      "run": 48785078045,
+      "artifactId": 16522567824,
+      "archiveBytes": 1216835,
+      "archiveSha256": "f82ae9a35019fe07cd543a8287b1d112f01c8b9a6a78911d259cf0781ea6aa0d",
+      "manifestSha256": "d006e1971ae7eb5efc8cf51717429f13079fcab77eed38581dfd9c50dd00dc08"
     },
     {
-      "mode": "390-dark",
-      "artifactId": 16466624206,
-      "archiveBytes": 3734093,
-      "archiveSha256": "24a9a6f399fd130d6f87f4ded653fcba7dde686289ff77e89f62357118e6b981",
-      "manifestSha256": "a494550cdf245e7359cdab46057751e878fe9d6b375677390b7c15fabaedd7e8"
+      "run": 48785078043,
+      "artifactId": 16524291104,
+      "archiveBytes": 769748,
+      "archiveSha256": "e37bdca7a00e7ff4e6f827e7950c0f0b3a71d3d6df1c92e2ed45813546d89efd",
+      "manifestSha256": "8013a0c636e62c6bd57d7e16c9a4e9f5e2f5f45cd06ae6406c89716752378448"
+    },
+    {
+      "run": 48785078043,
+      "artifactId": 16522852403,
+      "archiveBytes": 798258,
+      "archiveSha256": "88aeb833a8c143fd3e3d214f8bcb80c458b74b4479cfed5393c3959aeb5af0b4",
+      "manifestSha256": "7749890c54c9496c446cfe2a055b962c54eb9f73c531cf8ac6bd2efe5fad2a25"
+    },
+    {
+      "run": 48785078045,
+      "artifactId": 16523237567,
+      "archiveBytes": 1078852,
+      "archiveSha256": "c798a1fa47e14fc5fc782e5ec1b960ab95954ee67efd560813d37aa6cd5a89b5",
+      "manifestSha256": "124b848acc158e0481787a2057873d03ae6011db09798e2163718c917aeb6cb9"
+    },
+    {
+      "run": 48785078045,
+      "artifactId": 16523022346,
+      "archiveBytes": 1072872,
+      "archiveSha256": "adf5317690289af2392f3882962333a6a58dabec47fa6aa3baad9b23d85f136d",
+      "manifestSha256": "d789586cf8b0275cf628330d58fa3b5c9cf9e64155555ff7131472e2e1ce9a9c"
+    },
+    {
+      "run": 48785078043,
+      "artifactId": 16523862344,
+      "archiveBytes": 667635,
+      "archiveSha256": "3ab1b443d8e09c7ef8ba19da51ef4490cff47216119fb020e200bfb93ec91081",
+      "manifestSha256": "19a097840a5986e8fba181059a38468a6f3996ed2a8dacd78299136679dac88b"
+    },
+    {
+      "run": 48785078043,
+      "artifactId": 16522712852,
+      "archiveBytes": 675572,
+      "archiveSha256": "45395735c54296b8f7b8a043e4b299bc9ffc8c2669df9f537cc8ce015b6ca683",
+      "manifestSha256": "90ef9f1eec738a68a5b5bb9c82c7fb222621ad225a7ab92f7828598fcc0477b2"
     }
   ]
 }

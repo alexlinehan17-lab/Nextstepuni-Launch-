@@ -1,7 +1,7 @@
 name: Classical2012 native screenshot preflight
 on:
   push:
-    branches: [codex/classical2012-native-preflight-20261211]
+    branches: [codex/classical2012-sameline-native-preflight-20261211]
 permissions:
   contents: read
   actions: read
@@ -14,7 +14,7 @@ jobs:
         with:
           sparse-checkout: classical2012-native-preflight
       - run: python3 -m pip install Pillow==11.3.0
-      - name: Verify the three immutable official native packs
+      - name: Verify the eight immutable official native packs
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 classical2012-native-preflight/verify.py
