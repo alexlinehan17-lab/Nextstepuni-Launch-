@@ -1266,7 +1266,14 @@ const decks = [
    * paper." (R4). The Hebrew passages show as pictures of the printed paper.
    * 2026-12-10: the two part (b) asks worded "Write a short note on…" (2018 HL
    * Section D Q1(b), 2019 HL Section C Q1(b)) take the scheme's brief-note grid,
-   * 13 + 12, in place of 25 whole (Alex: "split"). Same ids, same count. */
+   * 13 + 12, in place of 25 whole (Alex: "split"). Same ids, same count.
+   * 2026-12-11: the nine other part (b) asks on a sitting with a scheme that are
+   * neither parsing nor a title (heb-2010-hl-c-q1-b, -c-q2-b, -d-q1-b;
+   * heb-2014-hl-a-q1-b; heb-2015-ol-a-q2-b, -c-q1-b; heb-2018-hl-a-q1-b,
+   * -a-q2-b, -d-q2-b; worded "Comment on…", "Explain briefly why…", "Why does
+   * the author emphasise…", "Write an explanatory note…" and the like) take the
+   * same brief-note grid, 13 + 12, lifted from their own sitting's scheme, in
+   * place of 25 whole (Alex, 11 Dec 2026: "Split"). Same ids, same count. */
   ['hebrew-studies:higher', HEBREW_STUDIES_HIGHER, 144, 'd8336940135ebeb654ad2b58a8df80755c988089cfe3f519bb75862087f5ce23'],
   ['hebrew-studies:ordinary', HEBREW_STUDIES_ORDINARY, 144, '5b1b1922efcd96396842f0f77ce4803051fbeae0c1b3e6f33a36e6a35216f913'],
   /* Ancient Greek is Latin's sibling and the deepest corpus in the bank: 27
