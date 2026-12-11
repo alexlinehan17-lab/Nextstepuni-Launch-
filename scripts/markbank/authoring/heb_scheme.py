@@ -26,9 +26,11 @@ What each sitting prints, read on the scheme pages (8 Dec 2026):
              "Give a suitable title…": 15 for grammar, 10 for appropriateness.
              "Write a short note on…": the brief-note grid, 13 and 12 (Alex's
              ruling, 10 Dec 2026).
-             Any other (b) ("Comment on the significance of the term…"): the
-             scheme prints no split for it, so it is one row of the part's 25. Only the scheme's own format words
-             select a split; nothing is inferred from a question's meaning.
+             Any other (b) ("Comment on the importance of the term…", "Explain
+             briefly why…", "Write an explanatory note…"): the scheme prints no
+             split of its own for it, so it takes the brief-note grid, 13 and 12
+             (Alex's ruling, 11 Dec 2026: "Split"). Parsing and title questions
+             keep their own grids.
   part (c)   HL: four points at 10 and 10 for quotation or reference.
              2015 OL: "either 3 points (13+13+14) or four solid points
              (10+10+10+10)" and 10 for quotation or reference, so the points
@@ -157,7 +159,12 @@ def grid(S, letter, ask_text):
     if letter == 'b':
         fmt = b_format(ask_text)
         take(r'Part \(b\) 25 marks')
-        if fmt in ('note', 'short-note'):
+        # Every (b) that is not parsing or a title takes the brief-note grid: the
+        # scheme's own "Write a brief note on…", the "Write a short note on…"
+        # asks (Alex, 10 Dec 2026: "split") and the nine others the scheme prints
+        # no split for (Alex, 11 Dec 2026: "Split"): 2010 HL C1(b), C2(b), D1(b);
+        # 2014 HL A1(b); 2015 OL A2(b), C1(b); 2018 HL A1(b), A2(b), D2(b).
+        if fmt in ('note', 'short-note', None):
             if (y, lv) == (2015, 'ol'):
                 take(r'1\. Write a brief note on…\. Two substantial points which are developed are expected here \(13, 12 Marks\)\.')
             elif y == 2010:
@@ -165,8 +172,8 @@ def grid(S, letter, ask_text):
             else:
                 take(r'1\. Write a brief note on…\. What is expected here are two substantial points which are developed \(13, 12 marks\)\.')
             take(r'Marks are awarded for two relevant and well developed points\.')
-            return {'lines': lines, 'pages': sorted(pages), 'kind': 'b-note' if fmt == 'note' else 'b-short-note',
-                    'criteria': _points([13, 12])}
+            kind = {'note': 'b-note', 'short-note': 'b-short-note', None: 'b-other'}[fmt]
+            return {'lines': lines, 'pages': sorted(pages), 'kind': kind, 'criteria': _points([13, 12])}
         if fmt == 'parse':
             if y in (2018, 2019):
                 take(r'2\. Parse and translate….*?attached to a noun or verb\.')
@@ -188,8 +195,7 @@ def grid(S, letter, ask_text):
                 take(r'Square script is expected\.')
             return {'lines': lines, 'pages': sorted(pages), 'kind': 'b-title',
                     'criteria': [('grammar', 'Correct grammar', 15), ('appropriateness', 'Appropriateness to the passage', 10)]}
-        return {'lines': lines, 'pages': sorted(pages), 'kind': 'b-other',
-                'criteria': [('part-b', 'Part (b)', 25)]}
+        raise ValueError(f'{y} {lv}: unknown part (b) format {fmt!r}')
 
     # part (c)
     if (y, lv) == (2015, 'ol'):
