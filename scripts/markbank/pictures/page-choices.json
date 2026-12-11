@@ -2143,6 +2143,114 @@
     ],
     "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
   },
+  "irish-2012-fl-w-4a": {
+    "regions": [
+      [
+        14,
+        0.0556,
+        0.0797,
+        0.9192,
+        0.2439
+      ]
+    ],
+    "why": "Part (a)'s four pictures with the prompt box under each. The rules cut pictures 2 and 3 alone."
+  },
+  "irish-2012-fl-w-5a": {
+    "regions": [
+      [
+        16,
+        0.1278,
+        0.1652,
+        0.8512,
+        0.5159
+      ]
+    ],
+    "why": "Part (a)'s one picture with its printed title, above the lines to write on. The rules read no part labels on this page."
+  },
+  "irish-2012-fl-w-5b": {
+    "regions": [
+      [
+        17,
+        0.0573,
+        0.1771,
+        0.9032,
+        0.3389
+      ]
+    ],
+    "why": "Part (b)'s four pictures with the two-line prompt under each; the heading \"EACHTRA A THARLA\" and the lines to write on below are left out. The rules read no part labels on this page."
+  },
+  "irish-2021-fl-w-4b": {
+    "regions": [
+      [
+        15,
+        0.0942,
+        0.0765,
+        0.9083,
+        0.2077
+      ]
+    ],
+    "why": "Part (b)'s four pictures, under its \"Féach ar na pictiúir thíos.\" line. Each picture is printed as eight strips, which the rules do not join, and they read no label for the part."
+  },
+  "irish-2016-fl-w-4a": {
+    "regions": [
+      [
+        14,
+        0.0548,
+        0.0958,
+        0.9419,
+        0.2878
+      ]
+    ],
+    "why": "Part (a)'s four pictures and the prompt box under each. The rules joined the pictures but kept only the second prompt box."
+  },
+  "irish-2022-fl-w-4b": {
+    "regions": [
+      [
+        15,
+        0.0909,
+        0.1029,
+        0.9192,
+        0.2487
+      ]
+    ],
+    "why": "Part (b)'s four pictures. The rules also took the framed LITIR box below, which is the space to write the letter in."
+  },
+  "irish-2023-fl-w-4b": {
+    "regions": [
+      [
+        15,
+        0.09,
+        0.0857,
+        0.9192,
+        0.2314
+      ]
+    ],
+    "why": "Part (b)'s four pictures. The rules also took the framed LITIR box below, which is the space to write the letter in."
+  },
+  "irish-2022-fl-w-5b": {
+    "regions": [
+      [
+        17,
+        0.0875,
+        0.1765,
+        0.9158,
+        0.3591
+      ]
+    ],
+    "why": "Part (b)'s four pictures with the prompt under each. The rules also took the heading \"EACHTRA A THARLA\" and the top of the box to write in."
+  },
+  "irish-2019-fl-w-5b": {
+    "regions": [
+      [
+        17,
+        0.0934,
+        0.1813,
+        0.9066,
+        0.3674
+      ]
+    ],
+    "why": "Part (b)'s four pictures with the prompt under each. The rules also took the heading \"EACHTRA A THARLA\" of the space to write in."
+  },
   "pc-2023-ol-q5-b-i": {
     "regions": [
       [

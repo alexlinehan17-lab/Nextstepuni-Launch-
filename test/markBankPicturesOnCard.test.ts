@@ -25,7 +25,7 @@ import { beforeAll, describe, expect, test } from 'vitest';
 import { builtDecks, loadAuthoredCards } from '../components/MarkBank/deck';
 import { ADDED_SOURCE, PICTURE_CUT_FILES, withPictureCuts, type PictureCuts } from '../components/MarkBank/pictureCuts';
 import type { CardSourceMaterial, SecCard } from '../types/markBank';
-import { pictureFault } from '../scripts/markbank/pictures/pointsAt.mjs';
+import { isPictureDocument, pictureFault, shownAsFigure, showsBeforeAnswer } from '../scripts/markbank/pictures/pointsAt.mjs';
 import { receiptFor } from '../scripts/markbank/pictures/receipt.mjs';
 
 const ROOT = join(__dirname, '..');
@@ -54,12 +54,28 @@ const found = {
   printedWords: 0,                               // cards whose printed extract stands in place of their typed words
   printedWordsWrong: [] as string[],             // ... where that would hide a recording's parts or the choices
   badEntries: [] as string[],                    // an entry that names no real source of its card
+  twice: [] as string[],                         // a picture drawn on the card that its own figure already shows
   seen: new Map<string, Set<string>>(),          // subject -> ids of its cards that have an entry
   measuredFrom: new Map<string, Map<string, SecCard>>(),
   shown: new Map<string, SecCard>(),             // the named cards, as the app shows them
+  ownFiguresLeft: [] as string[],                // figures and tables cut by their author, left behind the button (rule 4)
+};
+
+// build.py rule 4 (own_regions.own_figure_cuts): the figures and tables a question works from, cut by the source's
+// author to the question's own regions, go on the card as cut, whether or not the card's words say "the table"
+// (finding 3ac98797: an Accounting part (b) that asks for advice "using relevant ratios").
+const ownFigureRegions = (card: SecCard) => {
+  const source = card.sourceMaterial;
+  if (!source || source.kind !== 'source-table' || isScheme(source) || source.displayInline || source.sourceFileid) return null;
+  const regions = source.regions ?? [];
+  if (!regions.length || regions.some(region => !Array.isArray(region) && region.rotate)) return null;
+  const shows = showsBeforeAnswer(card);
+  if (shows.printedQuestion || shows.picture || shows.onCard.length) return null;
+  return regions.map((region, i) => Array.isArray(region) ? [source.pages[i], ...region] : [region.p, ...region.r]);
 };
 // The card the report started from, and the three blemishes Alex asked to have fixed (5 December 2026: "(2) Yes").
-const NAMED = ['geography-2010-hl-p1-q1', 'econ-2016-hl-sa-q1-b-ii', 'eng-2025-ol-q7-a-i', 'de-2022-ol-at-b'];
+// And the two Codex Serving found on 10 December 2026 (finding 8687b9ad): a picture shown twice, and pictures not shown.
+const NAMED = ['geography-2010-hl-p1-q1', 'econ-2016-hl-sa-q1-b-ii', 'eng-2025-ol-q7-a-i', 'de-2022-ol-at-b', 'clas-2026-hl-q1a', 'irish-2026-fl-w-4b'];
 
 beforeAll(async () => {
   for (const { subjectId, level } of builtDecks()) {
@@ -88,12 +104,21 @@ beforeAll(async () => {
         }
         for (const source of sourcesOf(after)) {
           if (source?.onCardCut && isScheme(source)) found.scheme.push(before.id);
+          if (source?.onCardCut && isPictureDocument(source) && shownAsFigure(after, source)) found.twice.push(before.id);
         }
         if (sourcesOf(after).some(source => source?.printedWords)) {
           found.printedWords += 1;
           if (before.audioMaterial || ('questionChoices' in before && before.questionChoices)) found.printedWordsWrong.push(before.id);
           if (!sourcesOf(after).some(source => source?.printedWords && source.onCardCut && source.regions?.length)) found.printedWordsWrong.push(`${before.id}: no cut`);
         }
+      }
+      const own = ownFigureRegions(before);
+      if (own) {
+        const drawn = after.sourceMaterial;
+        const pieces = (drawn?.regions ?? []).map(region => Array.isArray(region) ? null : [region.p, ...region.r]);
+        const same = pieces.length === own.length && pieces.every((piece, i) => piece !== null
+          && piece.every((value, j) => Math.abs(value - own[i][j]) <= 1e-4));
+        if (!(drawn?.displayInline && drawn.onCardCut && same)) found.ownFiguresLeft.push(before.id);
       }
       const fault = pictureFault(after);
       if (fault) found.faults.set(after.id, `${fault.fault}: ${fault.why}`);
@@ -113,6 +138,12 @@ describe('Mark Bank: what a question points at is on the card', () => {
     for (const reason of Object.values(residue)) expect(reason.length).toBeGreaterThan(20);
   });
 
+  test('the figures and tables a question works from are on the card as their author cut them', () => {
+    // A card here was authored after its subject's cuts were measured:
+    // python3 scripts/markbank/pictures/build.py --subject <subject>, then verify.py (test/markBankPicturesOwnFigures.test.ts).
+    expect(found.ownFiguresLeft).toEqual([]);
+  });
+
   test('the card the report started from shows its photographs on the card', () => {
     const card = found.shown.get('geography-2010-hl-p1-q1');
     expect(card?.sourceMaterial?.displayInline).toBe(true);
@@ -128,6 +159,28 @@ describe('Mark Bank: what a question points at is on the card', () => {
     expect(card?.questionText).toContain('photographs above');
     // Its printed extract holds every word it types, so the extract stands in place of the words.
     expect(card?.sourceMaterial?.printedWords).toBe(true);
+  });
+
+  test('a picture the card already shows as its own figure is not drawn on the card again', () => {
+    // Classical Studies 2026 HL Q1(a) showed Image A, the Temple of Vesta, twice: its figure, then the same picture from
+    // the Paper X booklet (Codex Serving, 10 December 2026). The booklet page keeps its button.
+    expect(found.twice).toEqual([]);
+    const temple = found.shown.get('clas-2026-hl-q1a');
+    expect((temple as { questionFigure?: { alt?: string } } | undefined)?.questionFigure?.alt).toMatch(/^Image A\b/);
+    expect(temple?.sourceMaterial?.label).toBe('Image A');
+    expect(temple?.sourceMaterial?.displayInline).toBeFalsy();
+  });
+
+  test('a question set to pictures in Irish shows them on the card', () => {
+    // Gaeilge Bonnleibhéal 2026, Scríobh, Ceist 4(b): "Féach ar na pictiúir thíos." The four pictures were behind Read
+    // source (Codex Serving, 10 December 2026): the wording check read English only.
+    const letter = found.shown.get('irish-2026-fl-w-4b');
+    expect(letter?.sourceMaterial?.displayInline).toBe(true);
+    expect(letter?.sourceMaterial?.pages).toEqual([15]);
+    expect(letter?.sourceMaterial?.regions?.length).toBe(1);
+    expect(letter && pictureFault(letter)).toBeNull();
+    // An image in a poem ("íomhá") is imagery, not a printed picture.
+    expect(pictureFault({ ...letter!, questionText: 'Cén íomhá (thíos) a chruthaíonn an file?', sourceMaterial: { ...letter!.sourceMaterial!, displayInline: false } })).toBeNull();
   });
 
   test('a cut leaves blank the print inside its box that belongs to another part', () => {

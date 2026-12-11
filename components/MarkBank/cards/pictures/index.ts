@@ -18,6 +18,7 @@ export const PICTURE_CUT_FILES: Record<string, () => Promise<{ default: unknown 
   'german': () => import('./german.json'),
   'history': () => import('./history.json'),
   'home-economics': () => import('./home-economics.json'),
+  'irish': () => import('./irish.json'),
   'italian': () => import('./italian.json'),
   'japanese': () => import('./japanese.json'),
   'latin': () => import('./latin.json'),
