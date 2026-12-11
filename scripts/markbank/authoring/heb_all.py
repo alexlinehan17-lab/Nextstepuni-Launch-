@@ -71,8 +71,9 @@ PRACTICE = {
     'b-parse-whole': ['The scheme prints one marking grid for every parsing question, not the answers. '
                       'It gives translating and parsing equal marks and no mark per word, so the 25 marks are placed as one.'],
     'b-title': ['The scheme prints one marking grid for every title question, not a title for this passage.'],
-    'b-other': ['The scheme gives part (b) 25 marks and prints a split only for three kinds of question '
-                '(a brief note, parsing, a title). This question is none of them, so the 25 marks are placed as one.'],
+    'b-other': ['The scheme prints its two-point grid for questions worded "Write a brief note on…" '
+                'and no split of its own for a question worded like this one, so it is marked the same way. '
+                'Give each of your two points a mark on its row.'],
     'c-points': ['The scheme prints one marking grid for every essay on this paper, not an answer. '
                  'Give each of your points, and your quotations or references, a mark on its row.'],
     'c-routes': ['The scheme prints one marking grid for every essay on this paper, not an answer. '

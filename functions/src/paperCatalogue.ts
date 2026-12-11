@@ -14,6 +14,18 @@ export const catalogue = [
     "standsOn": "water"
   },
   ...animals,
+  {
+    "id": "statue",
+    "name": "The reading statue",
+    "category": "Little places",
+    "price": 120,
+    "description": "A stone scholar, a patch of daisies, and one scarf somebody knitted for it.",
+    "isNew": true,
+    "artScale": 0.76,
+    "artOffsetY": -14,
+    "containBase": true,
+    "standsOn": "meadow"
+  },
   ...expansion,
   {
     "id": "treehouse",
@@ -304,11 +316,12 @@ export const categories=['New arrivals','All tiles','Animals','Terrain','Buildin
 export function tileGround(kind:TileKind){const t=tileById[kind];return 'groundTone' in t?t.groundTone:'#bfd2b7';}
 
 /**
- * An animal tile is saved as the plain tile it stands on, with the animal as that tile's `appearance`
+ * A decorative tile is saved as the plain tile it stands on, with its id as that tile's `appearance`
  * (paperIslandModel.ts). An app installed before the animal was drawn then still shows the plain tile:
- * the capybara's pond, the cow's meadow.
+ * the capybara's pond, the cow's or reading statue's meadow. The legacy AnimalKind name includes
+ * every `standsOn` appearance, independently of its shop category.
  */
 export type AnimalKind=Extract<TileSpec,{standsOn:string}>['id'];
 export const isAnimalKind=(value:unknown):value is AnimalKind=>typeof value==='string'&&Object.prototype.hasOwnProperty.call(tileById,value)&&'standsOn' in tileById[value as TileKind];
-/** The tile a kind is saved as: an animal's plain tile, or the kind itself. */
+/** The tile a kind is saved as: an appearance's plain tile, or the kind itself. */
 export function tileBase(kind:TileKind):TileKind{const t=tileById[kind];return 'standsOn' in t?t.standsOn:kind;}
