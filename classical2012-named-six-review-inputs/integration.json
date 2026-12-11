@@ -1,0 +1,124 @@
+{
+  "at": "2026-12-11T13:36:01.554806+00:00",
+  "main": "9b33bb22b749b7b44d067883697b4d45f72fc46a",
+  "canonicalHead": "9b33bb22b749b7b44d067883697b4d45f72fc46a",
+  "sourceHead": "6303aacb5d36a18ef5a59063831365975fc13ef7",
+  "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
+  "cardsSha256": "89b6098a8ac3c640195049900b6f1d16046296017d5373338d088852ab08009f",
+  "canonicalBindings": {
+    "components/MarkBank/SessionScreen.tsx": "5d7cdbffb35f17716060ef69d49dc3b5869f4bb094ac57004e1df66049dbe2a2",
+    "components/MarkBank/deck.ts": "c8889bc8de8b7659b23a7555d23df9ef37edb10dcf6c082f84cf44bb492561d3",
+    "components/MarkBank/pictureCuts.ts": "b450165b53eb5427be0cd42486cc79bec8967b5875b19a0cd678ef929ed93b47",
+    "components/MarkBank/cards/pictures/classical-studies.json": "d68d40bbe58b05ed4f5f0c4299460a42d55050391ab9f35af72e0f99ecb67dd2",
+    "components/MarkBank/SourceMaterialReader.tsx": "88bae540cfdb3f311cbde528f72a3be271252a610e8aa7cd49b5bfb566ab745c",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/practice-card.css": "88d934ad6b58986e2bea71813e71610c038e35843463826ed5f92031e8fbdb1c",
+    "components/MarkBank/cards/classical-studies/higher.ts": "22adbe9313cae2f68a372addc3c482bcd88220dc44ee5bc0ee5220e99b08611a",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+    "components/MarkBank/cards/sizes.json": "e1e0bfcfea324f8c3acd8f6c844bb1c42992dd7c7f3fcf68be63f483febc44c1",
+    "components/study/quiz/study-quiz.css": "04896a42edba273d0693f83651fa5e7635757e9f6876ab4db09a695278023988",
+    "types/markBank.ts": "077ec378abb986b9880aebeccb0601bd89e998d6a66153be42ff8c11ca2d3c4f",
+    "utils/markBankPublishedAllocations.mjs": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+    "index.css": "d440a6a81c72a48d17aa9d3a08fd305cb81d078152824318825c34237d3f7334",
+    "components/approved-ui-runtime.js": "6a1cd29d300048099b05a5a4059453d8c058a67a5e54afa9d3b1ecbdefcb8de2",
+    "components/approved-ui-runtime.css": "b8fc2b1f15a552a468a0d8b2ba307e450b43946ff3b320284319de41c5d2c4c2",
+    "components/approved-ui-theme.css": "805207519d7a988c523daa1730002ba7f1b8fc6ae1630bd81ed4dd25f54fbc1e",
+    "public/fonts/abc-diatype-regular.woff2": "752627ba3ce9aa2f7aa79c87e754eda1276693367696d1686ee96d1a3eb38276",
+    "scripts/markbank/authored/classical-studies.json": "0c57582a235253204a7b66a64349fdcc3d75ee4f15f9593393be69ef6535ead6",
+    "scripts/atlas-model/filings/classical-studies.json": "fa802e9d26a5316d5c2156da3452f586360c6663aacb01f56c919470ddb56693",
+    "data/atlasModel/classical-studies.json": "64c1a3ed1196114149bad4f5776de67ec83d13853d8020a46ac18e33d6b7728b",
+    "components/ui/parts.css": "5bc77da09184e6cfcf1b97960babe27a1849c57d9f8cb8333a827c64629c52e1",
+    "public/fonts/abc-diatype-bold.woff2": "25d0166b87c4ea38e2b41d2afd0784cf9c49cfe69cf7b110e41ec90e9ee593c8",
+    "public/fonts/departure-mono.woff2": "5b4fed1daa90708aa9c6ee1190abca9dc22164a1c1def0020386e46b61038cfb",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/CropView.tsx": "8ef8d4113711117c4ee32426dbc12ea39ef482ad578203b54ad9d63317c18728",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8"
+  },
+  "proposalBindings": {
+    "named-six-cards-proposal.json": "9126cd62f055c2d446a8589335f4a59e942331801c470cb6844ffe7b534e6ff2"
+  },
+  "allowedHarnessPaths": [
+    ".github/workflows/classical2012-named-six-review.yml",
+    "classical2012-named-six-review-inputs/assert-approved-source-reader.mjs",
+    "classical2012-named-six-review-inputs/assert-pane-geometry.mjs",
+    "classical2012-named-six-review-inputs/cards.json",
+    "classical2012-named-six-review-inputs/entry.tsx",
+    "classical2012-named-six-review-inputs/integration.json",
+    "classical2012-named-six-review-inputs/named-six-cards-proposal.json",
+    "classical2012-named-six-review-inputs/named-six-components.test.tsx",
+    "classical2012-named-six-review-inputs/prepare-native-review.py",
+    "classical2012-named-six-review-inputs/verify.mjs",
+    "classical2012-named-six-review.html"
+  ],
+  "hostedDocuments": [
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008ALP000EV.pdf",
+      "bytes": 159336,
+      "sha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008ALP004EV.pdf",
+      "bytes": 4446915,
+      "sha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008GLP000EV.pdf",
+      "bytes": 146409,
+      "sha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/scheme/LC008ALP000EV.pdf",
+      "bytes": 865338,
+      "sha256": "ea3bda94869c05ddddbfb18a2b9ad6148d3ab0502fd0122835b5ae3ce430320e"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/scheme/LC008GLP000EV.pdf",
+      "bytes": 527023,
+      "sha256": "51dc1493d071405fce23c8465bd659bef2153ee94128828626d9e3278564667d"
+    },
+    {
+      "path": "papers/lc/classical-studies/2012/paper/LC008GLP004EV.pdf",
+      "bytes": 5736264,
+      "sha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702"
+    }
+  ],
+  "reviewedCardIds": [
+    "clas-2012-hl-t8ia",
+    "clas-2012-hl-t8iiia",
+    "clas-2012-hl-t10ia",
+    "clas-2012-ol-t8ic",
+    "clas-2012-ol-t8iiia",
+    "clas-2012-ol-t10iiia"
+  ],
+  "heldFiling": [],
+  "independentSourceAcceptanceSha256": "2d21b31ab157aca9b7817c9e5a81b67eda30307f69312858b9a74245487e7d9d",
+  "main578OnlyFiveCounsellorFilesChanged": [
+    "components/gc/GCOverview.tsx",
+    "components/gc/GCStudentDetail.tsx",
+    "components/gc/SubjectHealthPanel.tsx",
+    "components/gc/gc-8a.css",
+    "test/area8aCounsellor.test.tsx"
+  ],
+  "scope": "Six independently source-approved named proposals, sixteen awards, in unmodified current main components. All six original public PDFs checked on runner. No authored import, shared control edit, source-mask exemption, live preservation or release claim. Never merge this QA branch.",
+  "capturePlan": {
+    "cards": 6,
+    "batches": 2,
+    "cases": 48,
+    "widths": [
+      390,
+      1280
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "flows": [
+      "normal",
+      "study"
+    ],
+    "maxNativeArtifactBytes": 67108864,
+    "macAggregateDownloadBudgetBytes": 536870912
+  }
+}

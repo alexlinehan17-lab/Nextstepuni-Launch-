@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "clas-2012-hl-t8ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2012-higher-greek-art-t8ia",
+    "questionRef": "2012 HL Topic 8(i) Q(a)",
+    "questionText": "(a) Identify the type of vase shown in Photograph A on Paper X and say what it was used for.",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks: 5, 5.\nA krater; it was used as a monument on a tomb; there was a hole in the bottom for\npouring drink offerings to the dead.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\n\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+        "parts": [
+          {
+            "id": "vase-type",
+            "verbatim": "type of vase",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "vase-use",
+            "verbatim": "what it was used for",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05040153468735503,
+            0.43296393532651056,
+            0.9579987210938709,
+            0.4509625650075156
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.14142670633271823,
+              0.21840855106888363,
+              0.8025940383614416,
+              0.8555344418052256
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission. Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.050396790649689195,
+              0.14499999855004442,
+              0.9580026744585923,
+              0.19698318979498064
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008ALP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 higher Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-hl-t8iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2012-higher-greek-art-t8iiia",
+    "questionRef": "2012 HL Topic 8(iii) Q(a)",
+    "questionText": "(a) Which god is shown here and what reveals his identity?",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks: 5, 5.\nPoseidon – recognisable from either his trident (incomplete) and the dolphin beside\nhim.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\n\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+        "parts": [
+          {
+            "id": "god",
+            "verbatim": "Which god",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "identifying-evidence",
+            "verbatim": "what reveals his identity",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.05040153468735503,
+            0.6692594768315766,
+            0.9579987210938709,
+            0.6872581790008907
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.05040153468735503,
+            0.699330671949228,
+            0.9579987210938709,
+            0.7173293741185421
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.24061692659743292,
+              0.4941805225653207,
+              0.5815329072227023,
+              0.9188836104513065
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission. Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.050396790649689195,
+              0.29839587426739184,
+              0.9580026744585923,
+              0.3503123494311752
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph C on Paper X shows a statue of a god from Melos.",
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008ALP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 higher Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-hl-t10ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2012,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2012-higher-roman-art-t10ia",
+    "questionRef": "2012 HL Topic 10(i) Q(a)",
+    "questionText": "(a) Identify the features at aa, c, f, g, k.",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks: 3, 3, 3, 3, 3.\naa= the decumanus; c = the forum; f = market; g = theatre; k = Severan forum.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "contextNote": "In marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\n\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+        "parts": [
+          {
+            "id": "aa",
+            "verbatim": "aa",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "c",
+            "verbatim": "c",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "f",
+            "verbatim": "f",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "g",
+            "verbatim": "g",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "k",
+            "verbatim": "k",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05040153468735503,
+            0.48227501368579273,
+            0.9579987210938709,
+            0.5002736433667978
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.05040153468735503,
+            0.5123461363151351,
+            0.9579987210938709,
+            0.5291037878910889
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.11256342746842624,
+              0.43942992874109266,
+              0.8450657315913194,
+              0.7719714964370546
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission. Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          19,
+          3
+        ],
+        "regions": [
+          {
+            "p": 19,
+            "r": [
+              0.050396790649689195,
+              0.5591692798491118,
+              0.9580026744585923,
+              0.5957595614058363
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.1500710731976726,
+              0.9580026744585923,
+              0.8357937629580717
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008ALP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 higher Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-ol-t8ic",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 8(i)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2012-ordinary-greek-art-t8ic",
+    "questionRef": "2012 OL Topic 8(i) Q(c)",
+    "questionText": "(c) Identify the features marked a, b and c on Photograph A.",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "3 x 5 = 15 marks\na (pediment), b (triglyph) c (architrave)",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "contextNote": "Where a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+        "parts": [
+          {
+            "id": "a",
+            "verbatim": "a",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "b",
+            "verbatim": "b",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "c",
+            "verbatim": "c",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.040321227749884024,
+            0.43748640844204645,
+            0.9579987210938709,
+            0.45388612724539784
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.05040153468735503,
+            0.5225383912582579,
+            0.959913798937745,
+            0.5387555482551774
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.08736266012474872,
+              0.19358669833729217,
+              0.9189879824661067,
+              0.5427553444180523
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.050396790649689195,
+              0.7440898723067619,
+              0.9580026744585923,
+              0.7791418959880164
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.09226956363441806,
+              0.9580026744585923,
+              0.6708020849781267
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph A on Paper X shows the Temple of Hera at Paestum.",
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008GLP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 ordinary Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-ol-t8iiia",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 8(iii)",
+    "topicId": "classical-studies-legacy-8",
+    "conceptId": "2012-ordinary-greek-art-t8iiia",
+    "questionRef": "2012 OL Topic 8(iii) Q(a)",
+    "questionText": "(a) Which two gods are shown in this sculpture?",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks (5, 5 Hermes and Dionysos).",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "Where a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+        "parts": [
+          {
+            "id": "hermes",
+            "verbatim": "Hermes",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "dionysos",
+            "verbatim": "Dionysos",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.040321227749884024,
+            0.6640577157716003,
+            0.9579987210938709,
+            0.680274945256829
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.05040153468735503,
+            0.6923475106934753,
+            0.9600338758361803,
+            0.708564740178704
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.16464501331202644,
+              0.4916864608076009,
+              0.6955411786854995,
+              0.9429928741092637
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.050396790649689195,
+              0.07580771044329057,
+              0.9580026744585923,
+              0.09546503011630239
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.09226956363441806,
+              0.9580026744585923,
+              0.6708020849781267
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Look at Photograph C on Paper X.",
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008GLP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 ordinary Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-ol-t10iiia",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 10(iii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2012-ordinary-roman-art-t10iiia",
+    "questionRef": "2012 OL Topic 10(iii) Q(a)",
+    "questionText": "(a) Name the two main figures in this painting.",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks (5, 5)\nAchilles and Diomedes (or Odysseus)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "Where a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+        "parts": [
+          {
+            "id": "achilles",
+            "verbatim": "Achilles",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "second-figure",
+            "verbatim": "Diomedes (or Odysseus)",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.040321227749884024,
+            0.6748151258165083,
+            0.9579987210938709,
+            0.6910323553017369
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.05040153468735503,
+            0.7048862484458507,
+            0.9614502910352289,
+            0.7211034779310793
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PAPER X",
+        "title": "The required original photograph",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.09240281359348422,
+              0.4085510688836104,
+              0.7829038388102482,
+              0.9418052256532067
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          12,
+          3
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.050396790649689195,
+              0.458803137065896,
+              0.9580026744585923,
+              0.4938552332449295
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.09226956363441806,
+              0.9580026744585923,
+              0.6708020849781267
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Photograph G on Paper X shows a wall-painting from Pompeii.",
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008GLP000EV",
+    "specVersion": "independently-reviewed-source-proposal",
+    "schemeCitation": "SEC 2012 ordinary Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "source proposal review; component checks pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  }
+]
