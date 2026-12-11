@@ -66,7 +66,10 @@ describe('2024 Higher Irish reading: independently reviewed paper/scheme boundar
       expect(part.ladder).toEqual([2,3]);
       [0,1,2].forEach((claimed,index)=>expect(irishMarks(card,Object.fromEntries(part.rows.slice(0,claimed)
         .map(row=>[irishRowScoreId(criterion.id,part.id,row.id),1])))).toBe([0,2,3][index]));
-      expect(cardsForTopic('irish-3-3',CARDS)).toContain(cardFor(`${passage}-q6`));
+      // Only the (a) part is Grammar. The whole Ceist 6 stays under Reading, so Grammar lists each part once
+      // (plan R9; control desk, 11 Dec 2026, finding 8687b9ad).
+      expect(cardsForTopic('irish-3-3',CARDS)).toContain(cardFor(`${passage}-q6-a`));
+      expect(cardsForTopic('irish-3-3',CARDS)).not.toContain(cardFor(`${passage}-q6`));
       expect(cardsForTopic('irish-3-3',CARDS)).not.toContain(cardFor(`${passage}-q6-b`));
     }
     expect(cardFor('a-q6-a').questionText).toContain('Aimsir Fháistineach');
