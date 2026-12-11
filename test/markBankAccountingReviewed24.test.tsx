@@ -5,7 +5,7 @@ import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen
 import { accountingRowScoreId } from '../components/MarkBank/AccountingAssessment';
 import { accountingCardsForLevel } from '../components/MarkBank/cards/accounting/factory';
 import confirmed from '../scripts/markbank/audit-20261130/accounting-confirmed.json';
-import fixture from '../scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/expected-runtime-cards.json';
+import fixture from '../scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-scale-20261211/expected-runtime-cards.json';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));

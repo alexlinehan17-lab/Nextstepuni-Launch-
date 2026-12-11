@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-11T01:02:36.966667+00:00",
+  "status": "APPLIED_AND_PRESERVED_NOT_UI_OR_RELEASE_ACCEPTANCE",
+  "previousHead": "9e2f0ede253d8a1c0fec51367ce14729adb35b03",
+  "changedCardIds": [
+    "acc-2012-hl-q5(b)",
+    "acc-2017-hl-q5(b)",
+    "acc-2020-hl-q5(b)",
+    "acc-2022-hl-deferred-q5(b)",
+    "acc-2022-hl-q5(b)",
+    "acc-2024-hl-q5(b)",
+    "acc-2024-hl-q8(b)(ii)",
+    "acc-2026-hl-q5(b)",
+    "acc-2026-hl-q8(d)"
+  ],
+  "onlyWholeRuntimeChange": "sourceMaterial.regions bounds and existing h blank masks",
+  "authoredAndLoadedObjectsVerified": 24,
+  "otherWholeCardRecordsAndOrderPreserved": 82849,
+  "cards": 82858,
+  "decks": 99,
+  "subjects": 57,
+  "all36PreviewBytesExact": true,
+  "allExistingScoresGuidanceTextAndRoutesExact": true,
+  "sharedRendererUnchanged": true,
+  "generatedOutputsRebuilt": true,
+  "noNewPictureVerificationFindings": true,
+  "integratedSourceSha256": "20ffb248b09654657e5b33cb567b657044296df8588216ceb880e7102ae9d813",
+  "runtimeBindingSha256": "1b0ba34c5c6e746dfb815f2b0fcfce44489e6cd18f5ed5c1f40fe02ba33df653",
+  "proposalSha256": "cd89f4c6faa23da3c2dff47644f8b5eb4474c03baae6f37ee51a043f15d7ffdf",
+  "sourcePixelAcceptanceSha256": "b6a81f3ad16cbc89ef42a813a7c35a35d0bcf6e6f21d3ac6603606038411f294",
+  "visualAccepted": false,
+  "releaseAccepted": false,
+  "targetedTests": {
+    "at": "2026-12-11T01:03:40.547961+00:00",
+    "status": "OPEN_SHARED_MASK_GUARD_AND_SPARSE_ASSET_LIMIT",
+    "testsPassed": 177,
+    "testsFailed": 36,
+    "filesPassed": 5,
+    "filesFailed": 1,
+    "logSha256": "47cff7e2110474ef553840f1d6dcbdb0702dab892366353df0862752519b97d9",
+    "passedFiles": [
+      "markBankAccountingReviewed24.test.tsx",
+      "markBankSourceMaterialReader.test.tsx",
+      "accountingRows.test.tsx",
+      "markBankAccountingAnswerReview.test.ts",
+      "markBankAccounting.test.tsx"
+    ],
+    "sharedGuard": "test/markBankPicturesOnCard.test.ts:243 requires each blank mask area below25percent; legitimate full-height added margins exceed that for14 masks on all9 corrected cards. Assertion unchanged.",
+    "sparseAssetFailures": 35,
+    "releaseAccepted": false
+  }
+}

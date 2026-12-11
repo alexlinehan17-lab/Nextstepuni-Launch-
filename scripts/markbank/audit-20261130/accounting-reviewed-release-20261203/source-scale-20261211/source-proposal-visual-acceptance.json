@@ -1,0 +1,341 @@
+{
+  "at": "2026-12-11T00:52:15.416525+00:00",
+  "status": "PASS_NINE_ORIGINAL_SOURCE_DIAGNOSTICS_ACTUALLY_VIEWED_NOT_APP_UI_ACCEPTANCE",
+  "proposalSha256": "cd89f4c6faa23da3c2dff47644f8b5eb4474c03baae6f37ee51a043f15d7ffdf",
+  "reports": [
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "pdfSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "checks": [
+        {
+          "page": 6,
+          "width": 774,
+          "height": 759,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 6,
+          "width": 774,
+          "height": 26,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 6,
+          "width": 774,
+          "height": 48,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2012-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "84140f1d008ff4ca7a9f110bab6e3e2e8c41aa746df72edd4a4b6f7949c71558",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "checks": [
+        {
+          "page": 8,
+          "width": 794,
+          "height": 926,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 9,
+          "width": 794,
+          "height": 26,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 9,
+          "width": 794,
+          "height": 114,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2017-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "75d3ccc018aaf9abb31f622ee7c6dfbd650715878fa45634142c33a14561e1d4",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "checks": [
+        {
+          "page": 8,
+          "width": 744,
+          "height": 972,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 9,
+          "width": 744,
+          "height": 26,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 9,
+          "width": 744,
+          "height": 28,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 9,
+          "width": 744,
+          "height": 98,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2020-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "743bc1dd9c30e1a080ded9dd3678814a40377f4602da62bfc7160958caf9f433",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "checks": [
+        {
+          "page": 10,
+          "width": 783,
+          "height": 994,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 11,
+          "width": 783,
+          "height": 27,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 11,
+          "width": 783,
+          "height": 73,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2022-hl-deferred-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "f52d040d67163e02372f4b903f933d5ef8c3d90c88c31b0a7c7e1416e6471630",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2022-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "checks": [
+        {
+          "page": 10,
+          "width": 771,
+          "height": 983,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 11,
+          "width": 771,
+          "height": 28,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 11,
+          "width": 771,
+          "height": 128,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2022-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "1d6b524285a3678d9216c75097b93d8f179f107a2cd1f71f54ac36767af2ca9d",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2024-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "pdfSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "checks": [
+        {
+          "page": 12,
+          "width": 768,
+          "height": 1036,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 13,
+          "width": 768,
+          "height": 24,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 13,
+          "width": 768,
+          "height": 105,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2024-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "d282344183654fdce0afe9a6e785a9b5b82156a34358bf62ab671be9406cf58c",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2024-hl-q8(b)(ii)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2024/LC032ALP000EV.pdf",
+      "pdfSha256": "b330b8ee2a25018b803072b1d8e33d8c19afde3feac5e13328d7f1290de2c625",
+      "checks": [
+        {
+          "page": 18,
+          "width": 715,
+          "height": 254,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 18,
+          "width": 715,
+          "height": 25,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 18,
+          "width": 715,
+          "height": 25,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2024-hl-q8(b)(ii)-source-scale-proposal.png",
+      "diagnosticSha256": "5603a0ac7b2c74367b3147934b89a3465dde2ebcf4e15b298ce6861bd0d26e47",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "checks": [
+        {
+          "page": 12,
+          "width": 757,
+          "height": 1012,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 13,
+          "width": 757,
+          "height": 23,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 13,
+          "width": 757,
+          "height": 24,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 13,
+          "width": 757,
+          "height": 68,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2026-hl-q5(b)-source-scale-proposal.png",
+      "diagnosticSha256": "0f4a4f542a9fb261bf9561921737dacbe5c042e0369dfa552bd366762fbba1b5",
+      "actuallyViewed": true
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "pdf": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "checks": [
+        {
+          "page": 18,
+          "width": 732,
+          "height": 754,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 19,
+          "width": 732,
+          "height": 22,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 19,
+          "width": 732,
+          "height": 24,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        },
+        {
+          "page": 19,
+          "width": 732,
+          "height": 27,
+          "oldVisiblePixelsExact": true,
+          "allAddedPixelsWhite": true,
+          "roundedRuntimeComplementExact": true
+        }
+      ],
+      "diagnostic": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/acc-2026-hl-q8(d)-source-scale-proposal.png",
+      "diagnosticSha256": "ac56d483dc4e847bfbe15847586796f605eba40312c07a0596066ac4a2d823e3",
+      "actuallyViewed": true
+    }
+  ],
+  "cardWordsMarksGuidanceAndIdentityUnchanged": true,
+  "productFilesChanged": false,
+  "uiAccepted": false,
+  "allNineDiagnosticsActuallyViewed": true
+}
