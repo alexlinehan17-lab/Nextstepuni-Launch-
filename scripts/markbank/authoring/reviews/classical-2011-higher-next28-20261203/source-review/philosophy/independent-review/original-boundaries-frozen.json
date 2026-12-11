@@ -1,0 +1,630 @@
+{
+  "at": "2026-12-03T19:47:00.533395+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "158a4f52a4fb6365b204dad925fb902b07c14ce41146f79fb31e758d9c038061",
+  "actualFullPagesViewed": [
+    "questionPDF6",
+    "schemePDF16",
+    "schemePDF17",
+    "generalPDF3"
+  ],
+  "independence": "OriginalPDFs only. Author nine-task count/marks summary visible in STATUS beforehand, no blindness claim. No author packet or current per-question map opened.",
+  "scope": "Nine separately assessed tasks, four optional50markquestions,200practice coverage not wholepaper300.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t9ia",
+      "maxMarks": 25,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        9,
+        8,
+        8
+      ],
+      "sourceQualifications": "Full myth earth-mother and gold/silver/iron-bronze groups, qualities and reference Republic414–415; no named-detail prices.",
+      "sourceRegions": [
+        {
+          "key": "t9ia-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            58.0,
+            565.0,
+            72.5
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.0688836104513064,
+            0.9492289032785197,
+            0.08610451306413301
+          ],
+          "text": "(i) \n(a) Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe. \n(25) \n",
+          "image": "t9ia-question.png",
+          "sha256": "55d9571fe6daa3c79ff3b272c1a97296c0f2d8238e6525f0efb97fc4c951c4ec",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9ia-scheme",
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            188.0,
+            580.0,
+            295.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.23737373737373738,
+            0.9477124183006536,
+            0.37247474747474746
+          ],
+          "text": "(i) \n(a)   \n25 marks \n9, 8, 8 \n \n(See Plato’s Republic paragraphs 414-415). The magnificent myth begins with the \nfashioning and rearing of people in the depths of the earth (their mother). He goes on to \nexplain that the addition of gold would make up the Rulers, silver to another \n(Auxiliaries) and iron and bronze to a third (Farmers and Workers). It is essential to put \nchildren into the correct group for their qualities as each must do the thing that they are \nmost fitted to do.                    \n",
+          "image": "t9ia-scheme.png",
+          "sha256": "6f6b7e719220b2bb586cae74fe94aa696027f28ecb16c228a5e8c7d20a66ca41",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "maxMarks": 10,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5
+      ],
+      "sourceQualifications": "Full common-good, brotherhood, harmony and loyalty guidance. Neutral myth/ideal-state context if necessary.",
+      "sourceRegions": [
+        {
+          "key": "t9ib-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            72.5,
+            565.0,
+            85.2
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.08610451306413301,
+            0.9492289032785197,
+            0.10118764845605702
+          ],
+          "text": "(b) According to Socrates, why is the “magnificent myth” needed? \n \n(10) \n",
+          "image": "t9ib-question.png",
+          "sha256": "e5aa33a1ea85ee7e18790600e87be3a34ca8d359d33b972fd7c5299fd52eb3a9",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9ib-scheme",
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            305.0,
+            580.0,
+            385.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.3851010101010101,
+            0.9477124183006536,
+            0.4861111111111111
+          ],
+          "text": " \n(b)  \n10 marks \n5, 5  \n \nIt is essential for the common good that each person be doing what they are best at and \nwhat is good for all. Common brotherhood means that each works for the good of the \nwhole state. Belief in the Myth will ensure harmony between classes in Ideal State, and \nmake them loyal to the State. \n",
+          "image": "t9ib-scheme.png",
+          "sha256": "a22183aa8ff9c054993879070d9686ec7c9e254b25c03d211f50032b583efec6",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "maxMarks": 15,
+      "assessmentKind": "wholeCriterion",
+      "publishedValues": [],
+      "sourceQualifications": "Whole15 Impression. Agree OR disagree supported from text and personal engagement; no invented subprices. Neutral magnificent-myth referent required.",
+      "sourceRegions": [
+        {
+          "key": "t9ic-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            85.2,
+            565.0,
+            98.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.10118764845605702,
+            0.9492289032785197,
+            0.1163895486935867
+          ],
+          "text": " \n(c) Do you think that Socrates is justified in deceiving the citizens by the use of this myth? \n(15) \n",
+          "image": "t9ic-question.png",
+          "sha256": "9b77db06ff4e8376d50da58238f1285895b4f0c5dd06d3c01be8fba12f9777db",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9ic-scheme",
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            408.0,
+            580.0,
+            476.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5151515151515151,
+            0.9477124183006536,
+            0.601010101010101
+          ],
+          "text": " \n(c)  \n15 marks  \nImpression \n \nThis question calls for the personal engagement of the candidate for high marks.  \nCandidates may agree or disagree as long as they back up their opinion with reference to \nthe text.      \n",
+          "image": "t9ic-scheme.png",
+          "sha256": "5bd75f6a4d22f2fc64aa38138aafef73476698bc629e3b5b7e4429c57a4bf988",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ii",
+      "maxMarks": 50,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        17,
+        17,
+        16
+      ],
+      "sourceQualifications": "Literal Three developed points. Plato character, Plutarch Life of Dion, each characteristic supported from events; no fixed named traits.",
+      "sourceRegions": [
+        {
+          "key": "t9ii-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            115.0,
+            565.0,
+            130.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.13657957244655583,
+            0.9492289032785197,
+            0.1543942992874109
+          ],
+          "text": "(ii) \nWhat opinion of Plato’s character did you form from your reading of Plutarch’s Life of Dion?                    (50) \n",
+          "image": "t9ii-question.png",
+          "sha256": "bddd831d2abda2ae47356ace7e75481a7c9d1c7a812b15b4528bfd7e4fb21910",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9ii-scheme",
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            511.0,
+            580.0,
+            579.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6452020202020202,
+            0.9477124183006536,
+            0.7310606060606061
+          ],
+          "text": "(ii) \n50 marks \n Three developed points. 17,17,16. \n \nThis question calls for an opinion of character.  Candidates will be expected to engage \nwith that aspect of the question.  Answers should assess Plato’s character based on \nPlutarch’s Life of Dion, giving support to each characteristic based on events in the text.                        \n",
+          "image": "t9ii-scheme.png",
+          "sha256": "c7a6b663ba5429e644b3dabca281179a72dd1d4c03df9070be28bc84350811d4",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "sourceQualifications": "Exact shared Republic child-education banning stem. Complete crimes/evil/deceit/harm/death/laughter/bad rewards/Underworld pool; specific references required.",
+      "sourceRegions": [
+        {
+          "key": "t9iiia-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            167.0,
+            565.0,
+            180.6
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.19833729216152018,
+            0.9492289032785197,
+            0.21448931116389547
+          ],
+          "text": "  \n(a) Which stories did Plato wish to ban? \n \n(15) \n",
+          "image": "t9iiia-question.png",
+          "sha256": "f9430b3c9f04d54a9ad4b67111c35d338852890d20265bc84c5d12363fde0ba7",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9iiia-scheme",
+          "role": "scheme",
+          "pdfPage": 16,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            589.0,
+            580.0,
+            695.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.7436868686868687,
+            0.9477124183006536,
+            0.8775252525252525
+          ],
+          "text": "(iii) \n(a)  \n15 marks \n5,5,5 \n \nAll stories should be banned that show the gods committing crimes or evil acts. They \nshould not be depicted cheating or lying or doing harm. Nor should any hero be seen \nfearing death or behaving in an unseemly way (no immoderate laughter!). There should \nbe no stories which reward bad deeds. Stories which give children a fear of death \nthrough gloomy or frightening pictures of the Underworld should not be allowed either.    \nExaminers will expect specific references.        \n",
+          "image": "t9iiia-scheme.png",
+          "sha256": "b91f2c81df82a298efd208e96eb7b6cc0a85cc3496e26e49fd581f345b1c61ee",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Exact shared banning stem; full formative influence and good-of-state argument.",
+      "sourceRegions": [
+        {
+          "key": "t9iiib-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            180.6,
+            565.0,
+            193.3
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.21448931116389547,
+            0.9492289032785197,
+            0.2295724465558195
+          ],
+          "text": "  \n(b) How does Plato justify banning these stories? \n \n(20) \n",
+          "image": "t9iiib-question.png",
+          "sha256": "d6affad05497dfec54810af53e43222af5935180a0da37cb77c12025b1110057",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9iiib-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            72.0,
+            580.0,
+            153.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.09090909090909091,
+            0.9477124183006536,
+            0.19318181818181818
+          ],
+          "text": " \n(b)  \n20 marks \n7, 7, 6  \n \nExaminers will expect clear expositions of Plato’s reasons for banning certain types of \nstories as expanded in The Republic. Stories should be in the service of shaping \nchildren’s minds with only one purpose – the good of the state. Children are very \nimpressionable so it is essential that stories have the right formative influence on them.           \n",
+          "image": "t9iiib-scheme.png",
+          "sha256": "60bce59cdac568a7033d98d2d99d79c260713310f2aa773f35c6d7eec31f2036",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "Own agreement plus reasons, agree OR disagree, at leastTWO reasons, full shared context. No stance credit invented.",
+      "sourceRegions": [
+        {
+          "key": "t9iiic-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            193.3,
+            565.0,
+            207.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.2295724465558195,
+            0.9492289032785197,
+            0.24584323040380046
+          ],
+          "text": "  \n(c) Do you agree with Plato?  Give reasons for your answer. \n \n(15) \n",
+          "image": "t9iiic-question.png",
+          "sha256": "2a429c97b6829d4b2fa672ffd2feb24e1d802c52a7ae85e074cd4e015a8dd050",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9iiic-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            163.0,
+            580.0,
+            218.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.2058080808080808,
+            0.9477124183006536,
+            0.27525252525252525
+          ],
+          "text": " \n(c)  \n15 marks \n8, 7 \n \nA personal response based on knowledge of the text is required here. Candidates may \nagree or disagree giving at least two reasons for their argument.                           \n",
+          "image": "t9iiic-scheme.png",
+          "sha256": "3058725d56a39359a7961cf0c98aa1d204dbeb94431dd55837582b05ae0090ec",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "maxMarks": 35,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        12,
+        12,
+        11
+      ],
+      "sourceQualifications": "Whole argument feasibility IdealState, painting analogy and complete quote about closest approximation. Original source grammar retained.",
+      "sourceRegions": [
+        {
+          "key": "t9iva-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            223.0,
+            565.0,
+            237.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.2648456057007126,
+            0.9492289032785197,
+            0.2814726840855107
+          ],
+          "text": "(iv) \n(a) In Plato’s Republic, how does Socrates argue that his Ideal State is possible?  \n(35) \n",
+          "image": "t9iva-question.png",
+          "sha256": "921332c9ba99009f06be68f8ae57eedf7b83b0a2adecc99ea57ee7c75d34de55",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9iva-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            227.0,
+            580.0,
+            334.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.2866161616161616,
+            0.9477124183006536,
+            0.4217171717171717
+          ],
+          "text": "(iv) \n(a)  \n35 marks \n12, 12, 11  \n \nA clear exposition of Socrates’ arguments is required showing the feasibility of the Ideal \nState. Socrates argument is based on a painting. He says that a painting of a beautiful \nman should not be rejected because the painter cannot show that such a man could really \nexist. He points out that practice does not usually square with theory, so that one should \ntry to “find the conditions under which a state can most closely approximate to it” (i.e. \nthe ideal state).            \n",
+          "image": "t9iva-scheme.png",
+          "sha256": "b51c769724c96b861788e83a1f9b25dfba0a01050224c6fcd9201c23b6513e1f",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "maxMarks": 15,
+      "assessmentKind": "wholeCriterion",
+      "publishedValues": [],
+      "sourceQualifications": "Whole15 with at leastONE good reason supported by text, agree OR disagree. Neutral context of Socrates IdealState feasibility, no sibling assessed command or invented reasons split.",
+      "sourceRegions": [
+        {
+          "key": "t9ivb-question",
+          "role": "question",
+          "pdfPage": 6,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            237.0,
+            565.0,
+            251.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.2814726840855107,
+            0.9492289032785197,
+            0.2980997624703088
+          ],
+          "text": "  \n(b) Do you agree with Socrates?  Explain your answer. \n \n(15) \n",
+          "image": "t9ivb-question.png",
+          "sha256": "9d8f5c9bd870a18ef3c9cb1b10fe24b4c12b60542a9036ed4b83df8045f47d9f",
+          "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t9ivb-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            344.0,
+            580.0,
+            398.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.43434343434343436,
+            0.9477124183006536,
+            0.5025252525252525
+          ],
+          "text": "              (b)  15 marks  \n \nCandidates may agree or disagree but should give at least one good reason for their view \nsupported by reference to the text.                               \n \n",
+          "image": "t9ivb-scheme.png",
+          "sha256": "97213c5706d4b0dd85d38730ee0e755b7eb2e20460fe824509b34fbb30942131",
+          "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    }
+  ],
+  "sharedPrintedContexts": [
+    {
+      "key": "shared-child-education-stem",
+      "role": "question",
+      "pdfPage": 6,
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "rectPoints": [
+        32.0,
+        146.0,
+        565.0,
+        161.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.17339667458432304,
+        0.9492289032785197,
+        0.19121140142517815
+      ],
+      "text": "(iii) \nIn his Republic, Plato proposed the banning of certain stories in the education of children. \n",
+      "image": "shared-child-education-stem.png",
+      "sha256": "be022cd66ef7277dffd48505dd07c6e113eab7e5a05e04b32e298cef04c86755",
+      "originalSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+    }
+  ],
+  "globalDirection": {
+    "key": "general-other-valid-points",
+    "role": "scheme",
+    "pdfPage": 3,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "rectPoints": [
+      102.0,
+      71.0,
+      580.0,
+      105.0
+    ],
+    "normalizedXYXY": [
+      0.16666666666666666,
+      0.08964646464646464,
+      0.9477124183006536,
+      0.13257575757575757
+    ],
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "image": "general-other-valid-points.png",
+    "sha256": "60bc502b50584b081d29f3cc815e4c3a8fb2cd6859baca5f10ebcf7205317933",
+    "originalSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+  },
+  "requiredNeutralReferences": {
+    "t9ic": "Magnificent myth which Socrates wishes citizens of his ideal state to believe.",
+    "t9ivb": "Socrates argument in Plato Republic that his Ideal State is possible."
+  },
+  "figures": "None required. The painting in source guidance is an analogy, not a missing figure. No PaperX or recording dependency.",
+  "remaining": "Own crop actual inspection, independent taxonomy/25category freeze, author reconciliation, runtime/control/currentapprovedUI/publiclive."
+}

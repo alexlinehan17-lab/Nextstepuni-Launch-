@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "clas-2011-hl-t4ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4ia",
+    "questionRef": "2011 HL Topic 4(i) Q(a)",
+    "questionText": "(a) Give an account of the career of Sejanus in the reign of the Emperor Tiberius.",
+    "totalMarks": 35,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "35 marks Three developed points 12,12,11.\n\nMost of the answer should focus on the rise of Sejanus, including: his command of the Praetorian Guard; the seduction of Livilla and the murder of her husband, Drusus; Tiberius’ departure for Capri and Sejanus’ part in saving his life; his persecution of Agrippina and her children; his poisoning of Tiberius against them; the intervention of Antonia and Tiberius’ dramatic denunciation.",
+        "marks": 35,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "11",
+            "marks": 11,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.43111639,
+            0.94082865,
+            0.45486936
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.34974747,
+              0.83986928,
+              0.47348485
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4ib",
+    "questionRef": "2011 HL Topic 4(i) Q(b)",
+    "questionText": "(b) Explain how, in your opinion, Sejanus came to have such influence over the Emperor.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nThis question calls for an opinion and, for full marks, the candidate must engage with that aspect of the question. Sejanus made himself indispensable to Tiberius as the Prefect of the Praetorian Guard. He also helped Tiberius in his feud with Agrippina and her children. Candidates may also refer to the character of Tiberius which allowed him to be influenced. Tiberius’ morose and gloomy disposition, his loneliness and the atmosphere of mistrust after the death of Germanicus. The fact that Sejanus may have saved his life all led him to see Sejanus as the real “partner of my labours”.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The Emperor is Tiberius.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09072276,
+            0.4608076,
+            0.94082865,
+            0.48574822
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.49747475,
+              0.83986928,
+              0.66919192
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4ii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4ii",
+    "questionRef": "2011 HL Topic 4(ii)",
+    "questionText": "Tiberius and Claudius were emperors of Rome. From your reading of the prescribed texts, which of these two emperors do you consider to have been the better ruler of the Roman Empire? In your answer, refer to both emperors.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 10, 10, 10, 10, 10. At least three reasons for candidates’ choice of the better emperor and at least one point on the other emperor\n\nCandidates must choose one of the named Emperors and then justify their choice by an account of his reign. Aspects such as military successes, legislation, building with the Senate, provinces, financial good management may be treated. Candidates are asked to refer to both emperors in their answer so mention should be made of the relative merits of each emperor.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-5",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.52137767,
+            0.94082865,
+            0.57482185
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.69191919,
+              0.83986928,
+              0.83333333
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4iiia",
+    "questionRef": "2011 HL Topic 4(iii) Q(a)",
+    "questionText": "(a) Outline the role played by Livia in the lives of Augustus and Tiberius.",
+    "totalMarks": 40,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "40 marks Four points, at least one on each emperor. 10,10,10,10.\n\nSuetonius is the main source (p.88). Augustus’ divorce of Scribonia and his marriage to the pregnant Livia; her two sons, Drusus and Tiberius; the traditional domestic life in\n\ntheir home; Augustus’ death and her inheritance of one third of the estate and the title “Augusta”. Livia’s efforts to get Tiberius home from Rhodes (p.121); her work to have him adopted as son by Augustus; speculation about her involvement in the execution of Agrippa Postumus on Augustus’ death; poor relations with Tiberius (pp.138-139). Tacitus describes her involvement as scheming and controlling. (See pp.33-39). He suggests that she intervened in the affair of Piso and Plancina and that her dislike of Agrippina helped Sejanus in his campaign against her.",
+        "marks": 40,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.61163895,
+            0.94082865,
+            0.63539192
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.85606061,
+              0.83986928,
+              0.93055556
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.21338384
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4iiib",
+    "questionRef": "2011 HL Topic 4(iii) Q(b)",
+    "questionText": "(b) Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia? Briefly explain your answer.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "10 marks\n\nThis question calls for an opinion and explanation.\n\nTacitus praises Livia’s noble origins, her graciousness, her strict private life style, her beauty and for being a compliant wife. However, she was an overbearing mother. He describes her as a feminine bully and even suggests she might have been behind her husband’s death. He describes her influence as malign and sees her as a scheming, overly-controlling woman.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "N.B Candidates may make valid points other than those listed in these notes",
+        "marks": null
+      }
+    ],
+    "answerPresentation": "reference",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.10248312,
+            0.64133017,
+            0.94082865,
+            0.68052257
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.16666667,
+              0.23611111,
+              0.83986928,
+              0.39267677
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4iv",
+    "questionRef": "2011 HL Topic 4(iv)",
+    "questionText": "From your reading of the prescribed texts write an analysis of the character of Augustus.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks. Four developed points 13,13,12,12.\n\nThis question calls for an analysis of character. This will mean a certain amount of personal engagement and assessment of Augustus.\n\nSuetonius is the main source though mention can be made of Tacitus’ account of what was said at his funeral as relevant too. There is no doubt that in his early career, Augustus/ Octavian was capable of terrible cruelty and ruthlessness. As triumvir, he shared in the execution of many enemies; after the siege of Perusia he condemned many of the survivors to death as he did after Philippi. His treatment of his daughter Julia was also shameful. He was not a man of great physical courage though he did take part in many campaigns. He did have extraordinary political skill and an outstanding ability to pursue his goals in the face of great odds. He was a master of propaganda and was able to bring over to his side men of great talent such as Agrippa, Maecenas, Virgil and Horace.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.71615202,
+            0.94082865,
+            0.74109264
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.16666667,
+              0.43181818,
+              0.83986928,
+              0.68560606
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

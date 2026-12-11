@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T18:25:37.251148+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 9,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe",
+  "sourceRegionsSha256": "bbcc0b8878467b400a486a9895814c2303df4c27a7f302d9a895a501bba5e904",
+  "authorBoundaryFreezeSha256": "fe6b5a22d91c5a59ab5dc6344d1d8321f893bdb4009fca3d2d73ee51331329f9",
+  "authorFilingFreezeSha256": "94bf66b4533852dad6464ddde9f23b66c4e7577a7763fd93436d05954cdfaa05",
+  "allocationContractsSha256": "5e3f0ff173f2701429511fd7b37c816f0aad9a74a5eb4d9d05ac6a320c02c599",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Shared2011 allocations/descriptor support and two whole15reference flows need source acceptance and own runtime/approved UI checks; original text remains exact."
+}

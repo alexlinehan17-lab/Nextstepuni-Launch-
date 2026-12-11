@@ -2925,6 +2925,13 @@ const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 const classicalReviewedAdditionIds = new Set([
   'clas-2011-hl-t1ia', 'clas-2011-hl-t1ib', 'clas-2011-hl-t1iii', 'clas-2011-hl-t1iv',
   'clas-2011-hl-t1iia', 'clas-2011-hl-t1iib',
+  'clas-2011-hl-t2i', 'clas-2011-hl-t2iia', 'clas-2011-hl-t2iib', 'clas-2011-hl-t2iiia',
+  'clas-2011-hl-t2iiib', 'clas-2011-hl-t2iva', 'clas-2011-hl-t2ivb', 'clas-2011-hl-t3ia',
+  'clas-2011-hl-t3ib', 'clas-2011-hl-t3iiia', 'clas-2011-hl-t3iiib', 'clas-2011-hl-t3iiic',
+  'clas-2011-hl-t3iv', 'clas-2011-hl-t4ib', 'clas-2011-hl-t4iiib', 'clas-2011-hl-t5ib',
+  'clas-2011-hl-t5iii', 'clas-2011-hl-t6ia', 'clas-2011-hl-t6ib', 'clas-2011-hl-t6iia',
+  'clas-2011-hl-t9ia', 'clas-2011-hl-t9ib', 'clas-2011-hl-t9ic', 'clas-2011-hl-t9iiia',
+  'clas-2011-hl-t9iiib', 'clas-2011-hl-t9iiic', 'clas-2011-hl-t9iva', 'clas-2011-hl-t9ivb',
   'clas-2023-ol-q1b', 'clas-2023-ol-q1d', 'clas-2023-ol-q4b', 'clas-2023-ol-q4d',
   'clas-2023-ol-q5b', 'clas-2023-ol-q7c', 'clas-2023-ol-q8b', 'clas-2023-ol-q8c',
   'clas-2023-ol-q9b', 'clas-2023-ol-q10b', 'clas-2023-ol-q15',
@@ -3092,7 +3099,7 @@ describe('Mark Bank card preservation', () => {
   it('pins all reviewed additions beside all686 previous Classical identities', () => {
     expect([...CLAS_HIGHER, ...CLAS_ORDINARY].filter(card => classicalReviewedAdditionIds.has(card.id)).map(card => card.id).sort())
       .toEqual([...classicalReviewedAdditionIds].sort());
-    expect(CLAS_HIGHER).toHaveLength(339);
+    expect(CLAS_HIGHER).toHaveLength(367);
     expect(CLAS_ORDINARY).toHaveLength(398);
   });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {

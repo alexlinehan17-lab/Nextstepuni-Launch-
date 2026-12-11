@@ -1,0 +1,449 @@
+{
+  "at": "2026-12-03T17:18:06.256194+00:00",
+  "status": "INDEPENDENT_ORIGINAL_BOUNDARIES_FROZEN_BEFORE_AUTHOR_OR_ATLAS",
+  "originalManifestSha256": "ae10a06d8b1a5f004a175e4a0a853d045c72b7cae200f279ebf6cc7f9dd21e2f",
+  "actualFullPagesViewed": [
+    "question PDF2",
+    "scheme PDF5",
+    "scheme PDF6",
+    "general-valid-points PDF3"
+  ],
+  "independence": "No author freeze, proposal or per-question Atlas read. Only original PDFs and global audit category titles consulted. Own crops rendered for subsequent actual inspection; no crop inspection claimed yet.",
+  "scope": "2011 Higher,Topic2 Alexander the Great,seven separately assessed tasks within four 50-mark optional questions.200 here is practice coverage, not whole-paper total.",
+  "globalDirection": "Candidates may make valid points other than those listed in these notes (originalscheme PDF3). Retain across all seven tasks.",
+  "originalWording": "Question quote/attribution, prescribed text instructions, evaluative verbs and complete source qualifications retained. Printed errors and historically doubtful scheme anecdotes are not silently rewritten.",
+  "reader": "Original question PDF2 and own scheme PDF5/6 route; schemePDF3 general direction recorded separately. No figures, tables, gapfill or external recording dependency. Source crops use normalized endpoint coordinates, not width/height.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "printedTask": "i",
+      "title": "Women in Alexander’s life",
+      "maxMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "",
+      "sourceQualifications": "Preserve prescribed-text instruction. Olympias is explicitly required; other women are possibilities, not a closed checklist. High marks require aspects of Alexander shown, not narrative alone. Four allocations are whole-response assessment, not prices assigned to individual women.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            455.0,
+            565.0,
+            490.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5403800475059383,
+            0.9492289032785197,
+            0.5819477434679335
+          ],
+          "text": " \n(i) \nWhat do we learn about Alexander through his dealings with the women in his life? Refer to the prescribed \ntexts in your answer.                                                                                                                          \n   (50) \n ",
+          "image": "t2i-question-own-original.png",
+          "sha256": "93dbe835804f388610ba301ed2fe328a5629b1700887a535c072dbf0dce86b40"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 5,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            107.0,
+            534.0,
+            285.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.1351010101010101,
+            0.8725490196078431,
+            0.35984848484848486
+          ],
+          "text": " \n(i) \n50 marks \n13, 13, 12, 12.  \n \nThe answer should include Olympias as the main woman in his life: his relationship with \nher when young and how he sided with her in the row with Philip; his comment to \nAntipater that 10,000 of his letters would not be worth one of her tears; his complaint to \nher later in a letter about how she was charging too much for the nine months in her \nwomb. Other possible inclusions Two or three of the following, would be Ada of Caria \n(his “adoptive” mother); the women of Darius’ family whom he treated with great \ncourtesy and respect; Barsine, his mistress; Thais (Plutarch’s story of the burning of \nPersepolis); Darius’ daughter; Roxane -  mother of his child. His encounter with the \nPythia could be included also. Timocleia at Thebes; Alexander’s treatment of her and \nher children. For high marks, examiners will expect candidates to highlight the aspects \nof Alexander shown, and not just give a narrative of his dealings with the women.        \n ",
+          "image": "t2i-scheme-own-original.png",
+          "sha256": "fcb8248b407802f9ea87ecfecbb9dfb535a8f82c3dfa4039dba0cd122b954ab8"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "printedTask": "iia",
+      "title": "Evaluation of Arrian’s judgement of Darius",
+      "maxMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "",
+      "sourceQualifications": "Full Arrian quotation and Campaigns of Alexander attribution are necessary. Both agreement and disagreement are permitted, supported by prescribed texts; full marks require evaluation/opinion. Examples include Issus, Gaugamela and correspondence, with allowance for Alexander’s superiority.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            512.0,
+            565.0,
+            572.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6080760095011877,
+            0.9492289032785197,
+            0.6793349168646081
+          ],
+          "text": " \n(ii)     “In military matters Darius was the feeblest and most incompetent of men.” (Arrian, Campaigns of Alexander) \n \n(a) Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the       \nprescribed texts.                                                                                                                                          (30) \n ",
+          "image": "t2iia-question-own-original.png",
+          "sha256": "d1a55a3bffdabbd36f655730cfaac4d58406e0d91d202637cd2ed01912a474f6"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 5,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            301.0,
+            534.0,
+            505.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.380050505050505,
+            0.8725490196078431,
+            0.6376262626262627
+          ],
+          "text": " \n \n(ii)   (a)  \n30 marks \n10, 10, 10 \n \nThis question calls for an evaluation or opinion. For full marks, candidates will be \nexpected to engage with that aspect of the question.   \n \nThe candidate could argue either way in the question, but it would be much easier to \nagree with Arrian. Evidence should be gleaned mainly from the Battles of Issus, his \ncorrespondence to Alexander, Gaugamela.  He allowed Alexander to build up \nmomentum in the first year.  Darius’ reliance on the advice of flatterers (eg in moving \nfrom a good location before Issus against Amyntas’ advice); his over reliance on greater \nnumbers of troops and his inflexible deployment of men (especially at Gaugamela); his \ncorrespondence to Alexander showed weakness; his anxiety on the night before battle of \nGaugamela and the failure of his scythe-chariot tactic; his hasty departure from both \nbattles; allowance could be made for the vast superiority of the military commander he \nwas up against so that point would be a valid one too.    \n ",
+          "image": "t2iia-scheme-own-original.png",
+          "sha256": "605fb973365249d30b0bddc44f6a3d42cc9abfa6d34c53f5a379279b7b561888"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "printedTask": "iib",
+      "title": "Death of Darius",
+      "maxMarks": 20,
+      "allocations": [
+        10,
+        10
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "",
+      "sourceQualifications": "Keep Bessus’s capture and both-or-either death accounts, including qualified Plutarch encounter and unlikely empire-surrender account. Do not require both authors or convert two allocations into mandatory accounts. Own question is self-contained; no assessed 30-mark judgement copied.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            577.0,
+            565.0,
+            598.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6852731591448931,
+            0.9492289032785197,
+            0.7102137767220903
+          ],
+          "text": " \n(b) Describe how Darius met his death.                                                                                                           (20) \n ",
+          "image": "t2iib-question-own-original.png",
+          "sha256": "455e0ca29fb08bb947bce71c908a45fd6360f0b3559ed6120692bf3738f49246"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 5,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            508.0,
+            534.0,
+            608.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6414141414141414,
+            0.8725490196078431,
+            0.7676767676767676
+          ],
+          "text": " \n       (b)  \n20 marks \n10 , 10  \n \nExaminers will expect a description of Darius’ capture by Bessus as well as a coherent \naccount both or either  accounts of  his death, Plutarch’s being more colourful and \nsuggesting the possible encounter between Alexander and Darius just before he dies. \nAlso the unlikely account of Darius being glad to surrender his empire to one so worthy \nmay be mentioned. \n \n ",
+          "image": "t2iib-scheme-own-original.png",
+          "sha256": "4c629e36d83859cf153020239e46ef2869b06b35b4c19471db60b1b5605cceed"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "printedTask": "iiia",
+      "title": "Importance of the Rock of Aornos",
+      "maxMarks": 10,
+      "allocations": null,
+      "allocationContract": "one developed point,10 marks, manual whole-response assessment; no invented bands",
+      "requiredContext": "",
+      "sourceQualifications": "Printed One developed point, 10 marks. Retain all possible reasons (impregnability/Heracles, resistance, glory); these are alternatives/context, not separate priced checklist items. No invented 5+5, fixed factual prices or SEC achievement bands.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            620.0,
+            565.0,
+            642.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7363420427553444,
+            0.9492289032785197,
+            0.7624703087885986
+          ],
+          "text": " \n \n(iii) \n(a)  Why was the capture of the Rock of Aornos so important to Alexander?                                                  (10)  \n ",
+          "image": "t2iiia-question-own-original.png",
+          "sha256": "69fb2ce0704f6af9cff3cf9188b205e21ca57c3469a6b4a30e206ec72e573b19"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 5,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            611.0,
+            534.0,
+            686.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.7714646464646465,
+            0.8725490196078431,
+            0.8661616161616161
+          ],
+          "text": " \n \n(iii) (a) \n10 marks \nOne developed point \n \nThe Rock was regarded as impregnable and Heracles had failed to capture it therefore it \nwould demonstrate to others the utter futility of resistance to Alexander. It was the \ncentre of Indian resistance and with its capture Alexander would win great glory.  \n ",
+          "image": "t2iiia-scheme-own-original.png",
+          "sha256": "e367c58bb576e6a29ca680e6ed1227bbe5210e4c0f4d5ba2cf3a89417f921078"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "printedTask": "iiib",
+      "title": "Alexander’s command at Aornos",
+      "maxMarks": 40,
+      "allocations": [
+        14,
+        13,
+        13
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "Context: The fortress is the Rock of Aornos.",
+      "sourceQualifications": "Own (b) says this formidable fortress and needs Rock of Aornos identity from (a). Preserve the full own task and add a clearly labelled source-derived context sentence; do not copy (a)’s 10-mark Why command as assessed work. Full guidance requires challenges plus qualities, not narrative alone, across all three paragraphs.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            645.0,
+            565.0,
+            680.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7660332541567696,
+            0.9492289032785197,
+            0.8076009501187649
+          ],
+          "text": " \n          (b)   Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable \nfortress.                                                                                                                                                       (40)   \n          ",
+          "image": "t2iiib-question-own-original.png",
+          "sha256": "b2fa2d8084aaea2eee1fa95249354e9b018397ca90bd0886eb6e5623c5193241"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 6,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            69.0,
+            534.0,
+            350.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08712121212121213,
+            0.8725490196078431,
+            0.44191919191919193
+          ],
+          "text": "       (b) \n40 marks \n 14,13,13. \n \nThe candidate would need to describe in some detail what the specific challenges were at \nAornos and explain what qualities of the genius of Alexander enabled him to overcome \nthe challenges.  \n \nMention could be made of Craterus staying at Embolima while Ptolemy went ahead and \nguided by locals, took up a good (unobserved) position. Alexander managed to join him, \ndespite attempts by natives to stop the two armies joining up. Alexander got each man to \ncut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 \nfeet high and it took 3 days to cross. The natives were shocked into seeking terms but \nhoped to scatter. Alexander attacked them before they could disappear.  \n \nIn order to emphasise Alexander’s genius as required by the question, rather than just \ntelling the story, points that should be made are Alexander’s his planning in advance of \nthe endeavour, his resourcefulness in building the earthwork, capacity for lateral \nthinking, (flexible in strategy) his absolute refusal to let geography hinder an attack; \n(determined) his ability to get his army to do the seemingly impossible; (he is a good \nmotivator) his awareness of the importance of psychological advantage over the enemy; \n(he is a good strategist) his ability to wrong-foot his enemy and use the element of \nsurprise.     \n ",
+          "image": "t2iiib-scheme-own-original.png",
+          "sha256": "8efbe5506fee49a842416279d12f2010c5b3abb7065ad7e22fe6989fa01e8221"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "printedTask": "iva",
+      "title": "Crossing the Hydaspes",
+      "maxMarks": 20,
+      "allocations": [
+        7,
+        7,
+        6
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "",
+      "sourceQualifications": "Own task asks unopposed crossing. Preserve complete guidance including camp, ploys, boats, three detachments, weather and island mistake. No individual-example prices inferred from 7/7/6.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            696.0,
+            565.0,
+            718.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.8266033254156769,
+            0.9492289032785197,
+            0.8527315914489311
+          ],
+          "text": " \n(iv) \n(a) Describe how Alexander succeeded in crossing the Hydaspes River unopposed. \n \n (20) \n ",
+          "image": "t2iva-question-own-original.png",
+          "sha256": "9196fb8bf7780d6e8cbd8cae0c030a33ed33cd669194636f5a9ae793a8d44c6f"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 6,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            353.0,
+            534.0,
+            454.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.4457070707070707,
+            0.8725490196078431,
+            0.5732323232323232
+          ],
+          "text": " \n(iv) \n(a)  \n20 marks \n7, 7, 6  \n \nDescription of the location of the camp; the ploys used to keep Porus guessing and \nawake at night; the bringing of boats from the Indus; the splitting of the army into three \n(Craterus back at the camp with much of the cavalry; Meleager at the halfway point; \nAlexander and the picked troops crossing the river; weather conditions; the mistake \nabout the islands.                \n ",
+          "image": "t2iva-scheme-own-original.png",
+          "sha256": "0d6f399f6e6db85df5c9d54ee7d6a48eca863b70d63d26ece962b8681c6eee37"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "printedTask": "ivb",
+      "title": "Victory over Porus at the Hydaspes",
+      "maxMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationContract": "published flexible whole-response allocations",
+      "requiredContext": "",
+      "sourceQualifications": "Preserve analysis requirement for high marks and full factors: unexpected crossing, cavalry withheld until elephants handled, Coenus deployment, possible Porus deficiencies. Crossing (a) is relevant reference but its separate 20-mark task is not assessed here.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 2,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            721.0,
+            565.0,
+            743.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.8562945368171021,
+            0.9492289032785197,
+            0.8824228028503563
+          ],
+          "text": " \n \n(b) Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes.  \n \n (30) \n ",
+          "image": "t2ivb-question-own-original.png",
+          "sha256": "56d19ede37509a43095c0ae28c7d2fe2e023119770509393189d984e89b82457"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 6,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            457.0,
+            534.0,
+            596.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.577020202020202,
+            0.8725490196078431,
+            0.7525252525252525
+          ],
+          "text": " \n \n(b) \n30 marks \n10, 10, 10 \n \nThis question requires an analysis for high marks. \n \nInstead of a straight narrative, the candidate should analyse the key factors which \nallowed Alexander’s army to win: his swift and unexpected river crossing; his holding \nback of much of the cavalry till after the elephants were dealt with; his clever \ndeployment of the contingent under Coenus (brilliant strategy) in order to win the battle \nat a decisive point.    Porus’ deficiencies may also have contributed to Alexander’s \nvictory.        \n \n ",
+          "image": "t2ivb-scheme-own-original.png",
+          "sha256": "a997274c7753ce1212c0d9ab6254b9dda829618aef82fa8be8aca87af7c4b452"
+        }
+      ]
+    }
+  ],
+  "remaining": "Actual own-crop review; canonical/discovery filing choices only after this freeze, then author reconciliation and runtime/approved visual acceptance."
+}

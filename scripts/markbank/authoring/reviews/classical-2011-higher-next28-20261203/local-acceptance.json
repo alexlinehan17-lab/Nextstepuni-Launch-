@@ -1,0 +1,149 @@
+{
+  "at": "2026-12-03T20:45:18.363884+00:00",
+  "status": "PASS_SOURCE_CANONICAL_PRESERVATION_AND_LOCAL_CHECKS_OWN_VISUAL_AND_INDEPENDENT_PENDING",
+  "base": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "adds": 28,
+  "classicalCards": 765,
+  "higher": 367,
+  "ordinary": 398,
+  "previousClassicalWholeObjectsAndOrderPreserved": 737,
+  "previousGlobalWholeObjectsPreserved": 81679,
+  "decks": 95,
+  "subjects": 55,
+  "expectedGlobalCards": 81707,
+  "source": {
+    "exactFrozenProposals": 28,
+    "sourceArtifacts": 471,
+    "controlEligibility": "add2ae73a73a69e6d0b3c407f4af13fec2e6e13242d6a012072572b197ef8396",
+    "wholeReferenceCards": 3,
+    "publishedAllocationCards": 24,
+    "wholeCriterionCards": 1
+  },
+  "validation": {
+    "canonicalCompilerZeroDrops": true,
+    "atlasAndShowcaseRegenerated": true,
+    "baselineExplicitlyMeasured": true,
+    "atlasPresence": true,
+    "parity": true,
+    "previous56Suites": {
+      "passedTests": 1221,
+      "pass": true
+    },
+    "ownLatestSuite": {
+      "passedTests": 140,
+      "pass": true,
+      "savedResponseAndReadOnlyRevisit": true
+    },
+    "totalPassingTestsAcrossRequiredRuns": 1361,
+    "applicationTypes": "PASS_8GiB",
+    "testTypes": "PASS_12GiB",
+    "lint": "PASS"
+  },
+  "coverage": {
+    "cards": 765,
+    "covered": 799,
+    "excluded": 9,
+    "open": 1791,
+    "coveragePct": 31.1
+  },
+  "retainedFailures": [
+    "25 ownDOM assertions initially omitted visible grid-cell gap; corrected without changing source/rendering.",
+    "Four TestingLibrary role queries supplied unsupported exact option; removed, default exact-name matching preserved.",
+    "Initial browser harness assumed multi-allocation pending wording for an untouched single criterion; successor review pending."
+  ],
+  "logs": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/corrected-types-lint.py",
+      "sha256": "143362df993d6fc746f2acdde4c12d374c5ccd8c3fc960cfbeb384e98974923d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/runtime-fixtures-union.json",
+      "sha256": "549e8f268c4e85bb123b84ecc1d75ad3f36fe6ccaeff4e9a4928428314a312ed"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/sparse-alias-restoration.json",
+      "sha256": "32f546be2ef8e5e12fc03ce6d42091bec4785d66d5ba8a7ef6e005f6a09292d4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-atlas-presence.log",
+      "sha256": "9e776fa00470cf87d52c5e5d8e82b8ba34d23b701fa7aef3201355dcba685bb9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-atlas.log",
+      "sha256": "9e88ad38d67e94abdca1f4b3aa74acefda254194a3c0d19f03c61e209b370ccd"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-baseline.log",
+      "sha256": "2115477ce2e0efdcee22f54bf43ec50e24763482e025acba168a78bf6fcb4fc4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-check-exits.jsonl",
+      "sha256": "08b96186219687ccc304021e7fb9d1a12040dafb239bc5c587db1cf248358282"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-deck.log",
+      "sha256": "1c4b9659783fac08c1b298f5352d442d3cd256b1de4bd08e5a22e41e855d6bf0"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-full-object-proof.log",
+      "sha256": "56b97d4c657083d48595e386e8b8786499f9fad57fb1f1843f9aea962f528878"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-measurement.json",
+      "sha256": "fa2957fb4f0725ccb153d4ae41f2b42d2e4fa06081928ffe34303c5e31cfa070"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-parity-regenerate.log",
+      "sha256": "841a51dab931c69c152a97e246178e43a36defc7e4e988c7ea7ba1b8056e041a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/union-tests.log",
+      "sha256": "4d7dafa9c1c7c3a3f3928a301fee3920d670755a8e6019156dc40537a4fd9504"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/initial/verify-final.py",
+      "sha256": "9d4a79b519ad055a010a374386f8b684efdac62a8890d7c9c1712840d2358c63"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/own-tests-corrected.log",
+      "sha256": "e44862c0552240715f919268be922980b39955df88fae61a962b98eea0439822"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/own-tests-final.log",
+      "sha256": "0418713111d259b4601ef9188c9b5700483ac0fe5716948cf9c09febefe08dcd"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/remaining-checks.py",
+      "sha256": "c652f8a19eb463e3db06c98deef9c228f0020c368f87879b530448473492542f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/remaining-exits.jsonl",
+      "sha256": "bd6fd16324c558243123cbf1b512eab1369b284bc0863f7324ec474cd099829f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/test-types-initial-invalid-query-option.log",
+      "sha256": "702f4297cab3b9a5ce48dced216b71e26f81c5797a03f9889b922aa1bd08450a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/local-checks/test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    }
+  ],
+  "limitations": [
+    "No fullsubject or2011 completion claim.",
+    "Own224-case approvedbrowser review and actualvisual inspection remain pending.",
+    "Independent canonical/UI review,latestmainPRchecks,andowner+peerpublicliveacceptance remain pending."
+  ]
+}
