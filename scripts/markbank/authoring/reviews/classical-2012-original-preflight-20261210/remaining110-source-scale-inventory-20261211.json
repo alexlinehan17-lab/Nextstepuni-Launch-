@@ -1,0 +1,2369 @@
+{
+  "at": "2026-12-11T13:11:14.034550+00:00",
+  "status": "REMAINING110_READ_ONLY_SOURCE_GEOMETRY_INVENTORY_NOT_VISUAL_ACCEPTANCE",
+  "sourceHead": "81b83da501bca5aad66786aeee881bde54a5462f",
+  "sourceBindings": {
+    "higher-history-source-regions-prepared.json": "419e19f20912d9ebc0ad9bac3e2ed6fcb0bd43b149de3a3ea534bfa529786569",
+    "higher-literature-source-regions-corrected.json": "a468deb97a841dafb845991d7e99a6e1f806604c3b3dbf3bf54e09b8d0dd6c3a",
+    "higher-art-philosophy-source-regions-context-v4.json": "c14ef018284acb1f84e8fd1d1103d07bf633663c314988ad66767004f348ad7a",
+    "ordinary-history-source-regions-corrected.json": "975bf77891c57d8d61d0b6c1355392286a96c492dab9f41ec896d0e906d20345",
+    "ordinary-literature-source-regions-prepared.json": "4894c6812dab25020a80608422d85c4fb6fb4f73f78c810d552c491d50174968",
+    "ordinary-art-philosophy-source-regions-guardians-v2.json": "cd749d1e80589536a7e180fe93f982b29dea4711d4e2f6783d8c1e9ee94b0320"
+  },
+  "totalSourceTasks": 172,
+  "existingProposalTasks": 62,
+  "remainingSourceTasks": 110,
+  "screeningThreshold": 1.1,
+  "description": "Ratios compare original paper fragment widths before isolated reader normalisation. Values above1.10 are candidates for common-span source composition before proposal assembly. This is geometry screening only; existing source acceptance and actual app review are separate. No source or shared product file edited.",
+  "remaining": [
+    {
+      "id": "clas-2012-hl-t1ia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.13132629938193568,
+          "x1": 0.9579987210938709,
+          "y1": 0.164360463194496
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.1764328836545242,
+          "x1": 0.9579987210938709,
+          "y1": 0.19443151333552924
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t1ib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.13132629938193568,
+          "x1": 0.9579987210938709,
+          "y1": 0.164360463194496
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.20643224285787187,
+          "x1": 0.9579987210938709,
+          "y1": 0.22443087253887692
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t1ii",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.24334502956363196,
+          "x1": 0.9579987210938709,
+          "y1": 0.26134365924463704
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t1iii",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.28431882880928966,
+          "x1": 0.9579987210938709,
+          "y1": 0.3173529835608113
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t1iva",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.34438923815367056,
+          "x1": 0.9579987210938709,
+          "y1": 0.3774233929051922
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.38931328780294316,
+          "x1": 0.9579987210938709,
+          "y1": 0.4224583134232111
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t1ivb",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.34438923815367056,
+          "x1": 0.9579987210938709,
+          "y1": 0.3774233929051922
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.43434824456511656,
+          "x1": 0.9579987210938709,
+          "y1": 0.45252943605255347
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2ia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.5426330203964704,
+          "x1": 0.9579987210938709,
+          "y1": 0.5606316500774755
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.5725215812193809,
+          "x1": 0.9579987210938709,
+          "y1": 0.5907027727068178
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2ib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.5426330203964704,
+          "x1": 0.9579987210938709,
+          "y1": 0.5606316500774755
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.6025927038487233,
+          "x1": 0.9579987210938709,
+          "y1": 0.6207739315803147
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2iia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.6437383728752227,
+          "x1": 0.9579987210938709,
+          "y1": 0.6630780362743097
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2iib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.6751026144503415,
+          "x1": 0.9579987210938709,
+          "y1": 0.6931013166196556
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2iic",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.7049912840057155,
+          "x1": 0.9579987210938709,
+          "y1": 0.7382080368078237
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2iiia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.765244291400683,
+          "x1": 0.9579987210938709,
+          "y1": 0.783242993569997
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t2iiib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.3017353213938682,
+          "y0": 0.7658381156287114,
+          "x1": 0.781563386861721,
+          "y1": 0.7826491693419685
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.7953154140300253,
+          "x1": 0.9579987210938709,
+          "y1": 0.8133141161993394
+        }
+      ],
+      "relativeMaxScale": 1.891505002988039,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t2iiic",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.3017353213938682,
+          "y0": 0.7658381156287114,
+          "x1": 0.781563386861721,
+          "y1": 0.7826491693419685
+        },
+        {
+          "p": 2,
+          "x0": 0.2959023886586703,
+          "y0": 0.7959092382580537,
+          "x1": 0.42024287321561216,
+          "y1": 0.8127202919713109
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.8252040110970903,
+          "x1": 0.9579987210938709,
+          "y1": 0.8433852388286817
+        }
+      ],
+      "relativeMaxScale": 7.299289444146252,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t2iv",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.870421493421541,
+          "x1": 0.9579987210938709,
+          "y1": 0.9034557206613717
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3ia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.11888574704421671,
+          "x1": 0.9579987210938709,
+          "y1": 0.1521024817242475
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.16410320218555152,
+          "x1": 0.9579987210938709,
+          "y1": 0.18210183186655657
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3ib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.11888574704421671,
+          "x1": 0.9579987210938709,
+          "y1": 0.1521024817242475
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.19417425232658478,
+          "x1": 0.9579987210938709,
+          "y1": 0.21217288200758982
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3iia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.23920913660044907,
+          "x1": 0.9579987210938709,
+          "y1": 0.27224329135197073
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3iib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.28431571181199894,
+          "x1": 0.9579987210938709,
+          "y1": 0.302314341493004
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3iic",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.31431507101534667,
+          "x1": 0.9579987210938709,
+          "y1": 0.3323137006963517
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3iii",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.35942164622689654,
+          "x1": 0.9579987210938709,
+          "y1": 0.37742027590790156
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t3iv",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.40445656674491537,
+          "x1": 0.9579987210938709,
+          "y1": 0.4825974416846051
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4ia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.5494735246599428,
+          "x1": 0.9579987210938709,
+          "y1": 0.5825077156556191
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4ib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.5945802086039563,
+          "x1": 0.9579987210938709,
+          "y1": 0.6125788382849614
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4ic",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.6245795678073041,
+          "x1": 0.9579987210938709,
+          "y1": 0.6576137950471348
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4iia",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.6847218130659887,
+          "x1": 0.9579987210938709,
+          "y1": 0.7027205152353029
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.7145387191953682,
+          "x1": 0.9579987210938709,
+          "y1": 0.7327199469269596
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4iib",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.6847218130659887,
+          "x1": 0.9579987210938709,
+          "y1": 0.7027205152353029
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.7446097693364014,
+          "x1": 0.9579987210938709,
+          "y1": 0.7627909970679929
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4iii",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.7898272516608521,
+          "x1": 0.9579987210938709,
+          "y1": 0.822861551388992
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t4iv",
+      "sourceRegionsFile": "higher-history-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.8499694969195368,
+          "x1": 0.9579987210938709,
+          "y1": 0.8829321057099911
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t5ib",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.23957635106506467,
+          "y0": 0.10557672677300604,
+          "x1": 0.2889114572844122,
+          "y1": 0.12048748859034016
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.13392127211473334,
+          "x1": 0.9579987210938709,
+          "y1": 0.1521024817242475
+        }
+      ],
+      "relativeMaxScale": 18.39657914936418,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t5ii",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.17913872725606814,
+          "x1": 0.9579987210938709,
+          "y1": 0.19713735693707318
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t5iii",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.22424530246761804,
+          "x1": 0.9579987210938709,
+          "y1": 0.28727881642248737
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t5iv",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.31431507101534667,
+          "x1": 0.9579987210938709,
+          "y1": 0.34734922576686833
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t6ib",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.6134070625314548,
+          "y0": 0.4323699806195257,
+          "x1": 0.7494798342590158,
+          "y1": 0.4472807243147825
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.4608971602559939,
+          "x1": 0.9579987210938709,
+          "y1": 0.47889578993699894
+        }
+      ],
+      "relativeMaxScale": 6.669939730658738,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t6ic",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.6134070625314548,
+          "y0": 0.4323699806195257,
+          "x1": 0.7494798342590158,
+          "y1": 0.4472807243147825
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.4909682828853362,
+          "x1": 0.9579987210938709,
+          "y1": 0.5239307466991724
+        }
+      ],
+      "relativeMaxScale": 6.669939730658738,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t6ii",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.550856239155749,
+          "x1": 0.9579987210938709,
+          "y1": 0.584072991957857
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t6iii",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.6109267572325935,
+          "x1": 0.9579987210938709,
+          "y1": 0.6441435825230107
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t6iv",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.6709973115535927,
+          "x1": 0.9579987210938709,
+          "y1": 0.7042140643557007
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t7ia",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.05714553325589649,
+          "x1": 0.9579987210938709,
+          "y1": 0.07514418105897881
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t7ic",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.24864800180146113,
+          "y0": 0.05868947624877059,
+          "x1": 0.37186316278653875,
+          "y1": 0.0736002380661047
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.11614724745942974,
+          "x1": 0.9579987210938709,
+          "y1": 0.13414589526251205
+        }
+      ],
+      "relativeMaxScale": 7.365953825409791,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t7iia",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.15028091394419907,
+          "x1": 0.9579987210938709,
+          "y1": 0.18331514118402983
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t7iib",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.15681534839117464,
+          "y0": 0.16864185469167534,
+          "x1": 0.28633388001990134,
+          "y1": 0.18177112570284662
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.19538756164405804,
+          "x1": 0.9579987210938709,
+          "y1": 0.22842171639557973
+        }
+      ],
+      "relativeMaxScale": 7.00746970331784,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t7iiia",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.24042244591792236,
+          "x1": 0.9579987210938709,
+          "y1": 0.27345660066944405
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t7iiib",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.31468065697547315,
+          "y0": 0.24196638891079647,
+          "x1": 0.5549104478591448,
+          "y1": 0.25687713260605327
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.28552902112947226,
+          "x1": 0.9579987210938709,
+          "y1": 0.3035276508104773
+        }
+      ],
+      "relativeMaxScale": 3.7780376158509363,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t7iv",
+      "sourceRegionsFile": "higher-literature-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.31552838033281994,
+          "x1": 0.9579987210938709,
+          "y1": 0.3485625350843416
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8ia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.43296393532651056,
+          "x1": 0.9579987210938709,
+          "y1": 0.4509625650075156
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8ib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.22011422891763444,
+          "y0": 0.43450787831938464,
+          "x1": 0.6177519389701729,
+          "y1": 0.44941862201464144
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.45897448034580984,
+          "x1": 0.9579987210938709,
+          "y1": 0.47697311002681486
+        }
+      ],
+      "relativeMaxScale": 2.282472621338148,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t8ic",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.22011422891763444,
+          "y0": 0.43450787831938464,
+          "x1": 0.6177519389701729,
+          "y1": 0.44941862201464144
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.48897387579331203,
+          "x1": 0.9579987210938709,
+          "y1": 0.506972505474317
+        }
+      ],
+      "relativeMaxScale": 2.282472621338148,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t8iia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5285944632849614,
+          "x1": 0.9579987210938709,
+          "y1": 0.5465930929659665
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5584830241078719,
+          "x1": 0.9579987210938709,
+          "y1": 0.5766642155953088
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8iib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5285944632849614,
+          "x1": 0.9579987210938709,
+          "y1": 0.5465930929659665
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5844214070154765,
+          "x1": 0.9579987210938709,
+          "y1": 0.6176382323058937
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8iic",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5285944632849614,
+          "x1": 0.9579987210938709,
+          "y1": 0.5465930929659665
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6296393967580909,
+          "x1": 0.9579987210938709,
+          "y1": 0.647638098927405
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8iiia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6692594768315766,
+          "x1": 0.9579987210938709,
+          "y1": 0.6872581790008907
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.699330671949228,
+          "x1": 0.9579987210938709,
+          "y1": 0.7173293741185421
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8iiic",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6692594768315766,
+          "x1": 0.9579987210938709,
+          "y1": 0.6872581790008907
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.7512072202995101,
+          "x1": 0.9579987210938709,
+          "y1": 0.7692059224688242
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8ivc",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.8058628254435125,
+          "x1": 0.9579987210938709,
+          "y1": 0.8238615276128266
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.8959331738977138,
+          "x1": 0.9579987210938709,
+          "y1": 0.9139318760670279
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t8ivd",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.8058628254435125,
+          "x1": 0.9579987210938709,
+          "y1": 0.8238615276128266
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.9260042965270561,
+          "x1": 0.9579987210938709,
+          "y1": 0.9583687897815841
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t9ia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.08443767157982761,
+          "x1": 0.9579987210938709,
+          "y1": 0.10243631938290992
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t9ib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.3890423780188932,
+          "y0": 0.08598161457270172,
+          "x1": 0.6563300008490492,
+          "y1": 0.10089237639003582
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.11450872172086086,
+          "x1": 0.9579987210938709,
+          "y1": 0.13250736952394318
+        }
+      ],
+      "relativeMaxScale": 3.395582544363586,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t9ic",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.3890423780188932,
+          "y0": 0.08598161457270172,
+          "x1": 0.6563300008490492,
+          "y1": 0.10089237639003582
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.14450808092420855,
+          "x1": 0.9579987210938709,
+          "y1": 0.17754224473676886
+        }
+      ],
+      "relativeMaxScale": 3.395582544363586,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-hl-t9ii",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.20465019026731368,
+          "x1": 0.9579987210938709,
+          "y1": 0.23768434501883537
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t9iii",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.26472059961169464,
+          "x1": 0.9579987210938709,
+          "y1": 0.2977547543632163
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t9iva",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.32757303777046837,
+          "x1": 0.9579987210938709,
+          "y1": 0.34557166745147344
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t9ivb",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.35757239697381604,
+          "x1": 0.9579987210938709,
+          "y1": 0.39060655172533776
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10ia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.48227501368579273,
+          "x1": 0.9579987210938709,
+          "y1": 0.5002736433667978
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.5123461363151351,
+          "x1": 0.9579987210938709,
+          "y1": 0.5291037878910889
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10ib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.48227501368579273,
+          "x1": 0.9579987210938709,
+          "y1": 0.5002736433667978
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.5286226757348576,
+          "x1": 0.9579987210938709,
+          "y1": 0.5591031833385911
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10iib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.6023052152148901,
+          "x1": 0.9579987210938709,
+          "y1": 0.6204864429464816
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.6505452570609411,
+          "x1": 0.9579987210938709,
+          "y1": 0.6642803128711402
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10iic",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.6023052152148901,
+          "x1": 0.9579987210938709,
+          "y1": 0.6204864429464816
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.6655807821314578,
+          "x1": 0.9579987210938709,
+          "y1": 0.6793159104299659
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10iiia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7226287769308566,
+          "x1": 0.9579987210938709,
+          "y1": 0.7406274791001707
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7526998995601989,
+          "x1": 0.9579987210938709,
+          "y1": 0.7694575148919983
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10iiib",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7226287769308566,
+          "x1": 0.9579987210938709,
+          "y1": 0.7406274791001707
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7707579841523158,
+          "x1": 0.9579987210938709,
+          "y1": 0.8006980334211699
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-hl-t10ivc",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.2200663160817729,
+          "y0": 0.8443855195034145,
+          "x1": 0.6313381119358693,
+          "y1": 0.8592963356869805
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.8758634227471792,
+          "x1": 0.9579987210938709,
+          "y1": 0.9058752354420279
+        }
+      ],
+      "relativeMaxScale": 2.2068062910117394,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t1ia",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.11721616006520469,
+          "x1": 0.9600540766465916,
+          "y1": 0.1334333351842015
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t1ib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.14721551926855236,
+          "x1": 0.9601222671995032,
+          "y1": 0.16343268532651054
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t1iib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.19232210354114088,
+          "x1": 0.9579987210938709,
+          "y1": 0.22357478560857705
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.2674280379560384,
+          "x1": 0.9615536535575371,
+          "y1": 0.283645194952958
+        }
+      ],
+      "relativeMaxScale": 1.0071616740373672,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t1iiia",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.31246292222990274,
+          "x1": 0.9579987210938709,
+          "y1": 0.3286800792268223
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.34235141056450413,
+          "x1": 0.9594377981157668,
+          "y1": 0.3587511293678555
+        }
+      ],
+      "relativeMaxScale": 1.0095059243104174,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t1iiib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.31246292222990274,
+          "x1": 0.9579987210938709,
+          "y1": 0.3286800792268223
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.3724224607055374,
+          "x1": 0.9592329188304777,
+          "y1": 0.3888221795088888
+        }
+      ],
+      "relativeMaxScale": 1.0097334988152997,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t1iv",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321211727667644,
+          "y0": 0.4462897511389363,
+          "x1": 0.959369812647225,
+          "y1": 0.4925780307651982
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t2ic",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.2445345989636677,
+          "y0": 0.5910635615187982,
+          "x1": 0.6136773227137912,
+          "y1": 0.605974305214055
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.6213721775951975,
+          "x1": 0.9592035917656164,
+          "y1": 0.6375894070804261
+        }
+      ],
+      "relativeMaxScale": 2.4619259668610964,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t2iib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.32676935514501315,
+          "y0": 0.6661696046661594,
+          "x1": 0.48590627398205344,
+          "y1": 0.6810804208497254
+        },
+        {
+          "p": 2,
+          "x0": 0.6140051398244724,
+          "y0": 0.6661696046661594,
+          "x1": 0.7616071908322365,
+          "y1": 0.6810804208497254
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.6964782569867132,
+          "x1": 0.9600281334738298,
+          "y1": 0.7126954864719418
+        }
+      ],
+      "relativeMaxScale": 6.162696199517083,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t2iii",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.7715843363782289,
+          "x1": 0.9599764522126758,
+          "y1": 0.8028371634222833
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t2iva",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.8314736699265143,
+          "x1": 0.9579987210938709,
+          "y1": 0.8478734249740202
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.8615447200675475,
+          "x1": 0.9599818869484718,
+          "y1": 0.8779444751150535
+        }
+      ],
+      "relativeMaxScale": 1.008902062432133,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t2ivb",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 2,
+          "x0": 0.040321227749884024,
+          "y0": 0.8314736699265143,
+          "x1": 0.9579987210938709,
+          "y1": 0.8478734249740202
+        },
+        {
+          "p": 2,
+          "x0": 0.05040153468735503,
+          "y0": 0.8916159151851989,
+          "x1": 0.9600189046771952,
+          "y1": 0.9229794318772269
+        }
+      ],
+      "relativeMaxScale": 1.0088610042200894,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t3ib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.040321227749884024,
+          "y0": 0.06412912944150367,
+          "x1": 0.9579987210938709,
+          "y1": 0.08034630456050049
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.1241995387858846,
+          "x1": 0.9600632029010414,
+          "y1": 0.14041671390488142
+        }
+      ],
+      "relativeMaxScale": 1.0088118752393307,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t3iia",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.04032118929656471,
+          "y0": 0.19930548226182082,
+          "x1": 0.9599120557206029,
+          "y1": 0.23055816432925696
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t3iib",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.31225332964728364,
+          "y0": 0.1990679525706094,
+          "x1": 0.5259969869004409,
+          "y1": 0.21397869626586621
+        },
+        {
+          "p": 3,
+          "x0": 0.05040153468735503,
+          "y0": 0.2444120574733707,
+          "x1": 0.9599210794328679,
+          "y1": 0.26062921447029025
+        }
+      ],
+      "relativeMaxScale": 4.25518846469573,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t3iii",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.040319381990557096,
+          "y0": 0.289446941747235,
+          "x1": 0.9596002249365366,
+          "y1": 0.39445517351961473
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t4ia",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.040321227749884024,
+          "y0": 0.5464802286687203,
+          "x1": 0.9613117565435244,
+          "y1": 0.5626973856656399
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t4ii",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.040321227749884024,
+          "y0": 0.6214037100096497,
+          "x1": 0.9587202079063306,
+          "y1": 0.7129096169369804
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t4iiia",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.040321227749884024,
+          "y0": 0.7415448186516479,
+          "x1": 0.9579987210938709,
+          "y1": 0.7579445736991538
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t4iv",
+      "sourceRegionsFile": "ordinary-history-source-regions-corrected.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 3,
+          "x0": 0.04032124056765713,
+          "y0": 0.8168333511171318,
+          "x1": 0.9579987210938709,
+          "y1": 0.8330505806023605
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t5ib",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.04032123415877058,
+          "y0": 0.10627437600613773,
+          "x1": 0.9579987210938709,
+          "y1": 0.13770963800208302
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.18156288128850578,
+          "x1": 0.9579987210938709,
+          "y1": 0.1977800382854253
+        }
+      ],
+      "relativeMaxScale": 1.011106579746568,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t5iiia",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.040319381990557096,
+          "y0": 0.30177539091495326,
+          "x1": 0.9579987210938709,
+          "y1": 0.3330280729823894
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t5iiib",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.1578578178776967,
+          "y0": 0.3015378612237418,
+          "x1": 0.41561775923997374,
+          "y1": 0.3164486049189987
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.3468102751888176,
+          "x1": 0.9579987210938709,
+          "y1": 0.3630274321857371
+        }
+      ],
+      "relativeMaxScale": 3.521094789243857,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t6ivc",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 4,
+          "x0": 0.04032312478030337,
+          "y0": 0.8125539313019596,
+          "x1": 0.9579987210938709,
+          "y1": 0.8287711607871883
+        },
+        {
+          "p": 4,
+          "x0": 0.05040153468735503,
+          "y0": 0.9026238448263064,
+          "x1": 0.9579987210938709,
+          "y1": 0.918841074311535
+        }
+      ],
+      "relativeMaxScale": 1.01110449664014,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t7ib",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.10410505462429019,
+          "x1": 0.9600022928432528,
+          "y1": 0.13450232027828551
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t7iii",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.04032302223811854,
+          "y0": 0.25973412882970237,
+          "x1": 0.9579987210938709,
+          "y1": 0.29006099021349835
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t7iv",
+      "sourceRegionsFile": "ordinary-literature-source-regions-prepared.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040323019033675266,
+          "y0": 0.31631371867345237,
+          "x1": 0.9600283385581995,
+          "y1": 0.3325308756703719
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8ib",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.43748640844204645,
+          "x1": 0.9579987210938709,
+          "y1": 0.45388612724539784
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.49424859633638285,
+          "x1": 0.9600614596838993,
+          "y1": 0.5104657533333024
+        }
+      ],
+      "relativeMaxScale": 1.0088138084652603,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8ic",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.43748640844204645,
+          "x1": 0.9579987210938709,
+          "y1": 0.45388612724539784
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5225383912582579,
+          "x1": 0.959913798937745,
+          "y1": 0.5387555482551774
+        }
+      ],
+      "relativeMaxScale": 1.0089775909732528,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8iib",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.5508281861801329,
+          "x1": 0.9579987210938709,
+          "y1": 0.5670453431770524
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6074077760238829,
+          "x1": 0.9599101074190911,
+          "y1": 0.6236249692649569
+        }
+      ],
+      "relativeMaxScale": 1.008981686217333,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8iic",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.5508281861801329,
+          "x1": 0.9579987210938709,
+          "y1": 0.5670453431770524
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6357679208497253,
+          "x1": 0.9600300817753415,
+          "y1": 0.651985150334954
+        }
+      ],
+      "relativeMaxScale": 1.0088486077990488,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8iiia",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.6640577157716003,
+          "x1": 0.9579987210938709,
+          "y1": 0.680274945256829
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6923475106934753,
+          "x1": 0.9600338758361803,
+          "y1": 0.708564740178704
+        }
+      ],
+      "relativeMaxScale": 1.0088443999088699,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8iiid",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.6640577157716003,
+          "x1": 0.9579987210938709,
+          "y1": 0.680274945256829
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.7772168954591003,
+          "x1": 0.9601925085961114,
+          "y1": 0.793434124944329
+        }
+      ],
+      "relativeMaxScale": 1.0086684960187584,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t8ivb",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.8055066903809753,
+          "x1": 0.9579987210938709,
+          "y1": 0.821723919866204
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.8620862802247253,
+          "x1": 0.9600205453521524,
+          "y1": 0.878303509709954
+        }
+      ],
+      "relativeMaxScale": 1.0088591845428778,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t9ib",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.040321227749884024,
+          "y0": 0.06394656763507181,
+          "x1": 0.9579987210938709,
+          "y1": 0.08034630456050049
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.12401697697945276,
+          "x1": 0.9600667918775105,
+          "y1": 0.14041671390488142
+        }
+      ],
+      "relativeMaxScale": 1.0088078950916297,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t9ivb",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.3432756731791892,
+          "y0": 0.35612416754425846,
+          "x1": 0.5005900072230715,
+          "y1": 0.37103491123951526
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.38643278362065764,
+          "x1": 0.9600189046771952,
+          "y1": 0.4026499406175772
+        }
+      ],
+      "relativeMaxScale": 5.782164578442711,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t10iic",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.20105139322015683,
+          "y0": 0.5694721575304335,
+          "x1": 0.5911054806336778,
+          "y1": 0.5843829012256903
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.6297801690543349,
+          "x1": 0.9613136023028513,
+          "y1": 0.6459973985395635
+        }
+      ],
+      "relativeMaxScale": 2.335348088917168,
+      "requiresGeometryReviewBeforeAssembly": true
+    },
+    {
+      "id": "clas-2012-ol-t10iiia",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.040321227749884024,
+          "y0": 0.6748151258165083,
+          "x1": 0.9579987210938709,
+          "y1": 0.6910323553017369
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7048862484458507,
+          "x1": 0.9614502910352289,
+          "y1": 0.7211034779310793
+        }
+      ],
+      "relativeMaxScale": 1.0072759409964902,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t10iiib",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.040321227749884024,
+          "y0": 0.6748151258165083,
+          "x1": 0.9579987210938709,
+          "y1": 0.6910323553017369
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.734957371075193,
+          "x1": 0.9616329186664102,
+          "y1": 0.7511746005604216
+        }
+      ],
+      "relativeMaxScale": 1.0070740642588314,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t10iiic",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.040321227749884024,
+          "y0": 0.6748151258165083,
+          "x1": 0.9579987210938709,
+          "y1": 0.6910323553017369
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7649568027668497,
+          "x1": 0.9615224807333489,
+          "y1": 0.7811740322520784
+        }
+      ],
+      "relativeMaxScale": 1.007196132770788,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t10iva",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.04032127902097644,
+          "y0": 0.8100634504667087,
+          "x1": 0.9579987210938709,
+          "y1": 0.8262806799519373
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.8400628096700564,
+          "x1": 0.9613912267367672,
+          "y1": 0.856280039155285
+        }
+      ],
+      "relativeMaxScale": 1.0073411917630342,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    {
+      "id": "clas-2012-ol-t10ivb",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.04032127902097644,
+          "y0": 0.8100634504667087,
+          "x1": 0.9579987210938709,
+          "y1": 0.8262806799519373
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.8701340047877079,
+          "x1": 0.961444856299433,
+          "y1": 0.8863512342729365
+        }
+      ],
+      "relativeMaxScale": 1.0072818935208014,
+      "requiresGeometryReviewBeforeAssembly": false
+    }
+  ],
+  "candidateCount": 19,
+  "namedSix": {
+    "clas-2012-hl-t8ia": {
+      "id": "clas-2012-hl-t8ia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.43296393532651056,
+          "x1": 0.9579987210938709,
+          "y1": 0.4509625650075156
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    "clas-2012-hl-t8iiia": {
+      "id": "clas-2012-hl-t8iiia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6692594768315766,
+          "x1": 0.9579987210938709,
+          "y1": 0.6872581790008907
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.699330671949228,
+          "x1": 0.9579987210938709,
+          "y1": 0.7173293741185421
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    "clas-2012-hl-t10ia": {
+      "id": "clas-2012-hl-t10ia",
+      "sourceRegionsFile": "higher-art-philosophy-source-regions-context-v4.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.48227501368579273,
+          "x1": 0.9579987210938709,
+          "y1": 0.5002736433667978
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.5123461363151351,
+          "x1": 0.9579987210938709,
+          "y1": 0.5291037878910889
+        }
+      ],
+      "relativeMaxScale": 1.0,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    "clas-2012-ol-t8ic": {
+      "id": "clas-2012-ol-t8ic",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.43748640844204645,
+          "x1": 0.9579987210938709,
+          "y1": 0.45388612724539784
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.5225383912582579,
+          "x1": 0.959913798937745,
+          "y1": 0.5387555482551774
+        }
+      ],
+      "relativeMaxScale": 1.0089775909732528,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    "clas-2012-ol-t8iiia": {
+      "id": "clas-2012-ol-t8iiia",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 5,
+          "x0": 0.040321227749884024,
+          "y0": 0.6640577157716003,
+          "x1": 0.9579987210938709,
+          "y1": 0.680274945256829
+        },
+        {
+          "p": 5,
+          "x0": 0.05040153468735503,
+          "y0": 0.6923475106934753,
+          "x1": 0.9600338758361803,
+          "y1": 0.708564740178704
+        }
+      ],
+      "relativeMaxScale": 1.0088443999088699,
+      "requiresGeometryReviewBeforeAssembly": false
+    },
+    "clas-2012-ol-t10iiia": {
+      "id": "clas-2012-ol-t10iiia",
+      "sourceRegionsFile": "ordinary-art-philosophy-source-regions-guardians-v2.json",
+      "alreadyIn62ProposalBatch": false,
+      "paperRegions": [
+        {
+          "p": 6,
+          "x0": 0.040321227749884024,
+          "y0": 0.6748151258165083,
+          "x1": 0.9579987210938709,
+          "y1": 0.6910323553017369
+        },
+        {
+          "p": 6,
+          "x0": 0.05040153468735503,
+          "y0": 0.7048862484458507,
+          "x1": 0.9614502910352289,
+          "y1": 0.7211034779310793
+        }
+      ],
+      "relativeMaxScale": 1.0072759409964902,
+      "requiresGeometryReviewBeforeAssembly": false
+    }
+  }
+}
