@@ -19013,7 +19013,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d",
     section: "I", questionRef: "2021 HL Q6(d) — What type of nuclear reaction is involved",
-    stem: "Consider the nuclear reaction: ²³⁵ + n U ¹ → Ba + w Kr + x n ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "What type of nuclear reaction is involved?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -19036,7 +19036,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d-2", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d-2",
     section: "I", questionRef: "2021 HL Q6(d) — What are the values of w and x",
-    stem: "Consider the nuclear reaction: ²³⁵ + n U ¹ → Ba + w Kr + x n ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "What are the values of w and x in the equation above?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -19060,7 +19060,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d-3", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d-3",
     section: "I", questionRef: "2021 HL Q6(d) — How could this reaction result in a chain",
-    stem: "Consider the nuclear reaction: ²³⁵ + n U ¹ → Ba + w Kr + x n ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "How could this reaction result in a chain reaction occurring in a sample of uranium–235?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -19083,7 +19083,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d-4", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d-4",
     section: "I", questionRef: "2021 HL Q6(d) — Consider the nuclear reaction",
-    stem: "Consider the nuclear reaction: He → Y b + 2H ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "What type of nuclear reaction is involved?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -19106,7 +19106,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d-5", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d-5",
     section: "I", questionRef: "2021 HL Q6(d) — Identify the element Y and the values of",
-    stem: "Consider the nuclear reaction: He → Y b + 2H ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "Identify the element Y and the values of a and b.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -19131,7 +19131,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2021 Higher Level — © State Examinations Commission.",
     id: "pc-2021-hl-q6-d-6", topicId: "physics-and-chemistry-7-7", conceptId: "2021-hl-q6-d-6",
     section: "I", questionRef: "2021 HL Q6(d) — Why is this type of nuclear reaction only",
-    stem: "Consider the nuclear reaction: He → Y b + 2H ¹ + energy.",
+    stem: "Consider the nuclear reaction:",
     questionText: "Why is this type of nuclear reaction only possible under extreme conditions?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [

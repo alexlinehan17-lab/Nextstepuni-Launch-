@@ -186,7 +186,10 @@ LEDGER = {
     'Q6(c)(v)': {'picture': False},
     # (d): the reader's split, one card per ask ("3", "2×3", "6" under (15); "3", "3×3", "2×3" under (18)). Each card
     # shows its reaction as the paper prints it: the nuclide notation is lost in the text layer.
-    'Q6(d)': {'groups': [dict(picture=False, qfigure=_R1)] * 3 + [dict(picture=False, qfigure=_R2)] * 3},
+    # The text layer garbles the nuclide equations ("²³⁵ + n U ¹ → Ba …"): the stem keeps the paper's words up to
+    # the colon and the crop shows each equation as printed.
+    'Q6(d)': {'groups': [dict(picture=False, qfigure=_R1, stem=['Consider the nuclear reaction:'])] * 3
+                        + [dict(picture=False, qfigure=_R2, stem=['Consider the nuclear reaction:'])] * 3},
 
     # ---------------------------------------------------------------- Q7
     # The ion is set in nuclide notation the text layer cannot hold (the lift reads "a Ti²⁺ ion"): its line is shown.
