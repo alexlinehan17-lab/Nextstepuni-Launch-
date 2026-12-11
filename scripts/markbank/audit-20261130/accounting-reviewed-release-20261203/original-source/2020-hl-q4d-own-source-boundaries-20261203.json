@@ -1,0 +1,159 @@
+{
+  "at": "2026-12-03T17:42:52.408706+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2020-hl-q4(d)",
+  "finding": "Retain the complete McAteer mixed-farm data, receipts/payments and all seven adjustments, then own (d) drawings command/4 marks. Scheme page 13 keeps the complete drawings table and 4-mark box, ending exactly at its shared bottom border before the separate (e) 6-mark box. Keep all ten associated unpriced workings on page 14. Milk and lamb share ONE mark; both depreciation lines share ONE mark; loan interest, light and heat, health insurance and repairs each receive 0.5. No redistribution or omission.",
+  "crops": [
+    {
+      "id": "acc-2020-hl-q4(d)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 7,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        52,
+        55,
+        549,
+        613
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.08736266,
+          0.06532067,
+          0.92234808,
+          0.7280285
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-07-common-context.png",
+      "imageSha256": "ae013aab864aece5205b46c9aaeb91fb8145d82a91f58f4fd1080a96d22ff686",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q4(d)",
+      "kind": "own-d",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 7,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        52,
+        702,
+        548,
+        720
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.08736266,
+          0.83372922,
+          0.92066803,
+          0.85510689
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-07-own-d.png",
+      "imageSha256": "8fe509f08154aeb6c19c8f2716c1257de42bf7122eff0167895a10e64538386b",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q4(d)",
+      "kind": "own-d",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "rect": [
+        68,
+        66,
+        529,
+        286.2
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.11417825,
+          0.07838108,
+          0.88823964,
+          0.33988885
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-scheme-13-own-d.png",
+      "imageSha256": "d7dc0672197f113de795bd1cabc179a560fad159caf62ae188ef2d97536b5af3",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q4(d)",
+      "kind": "associated-unpriced-workings",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "rect": [
+        68,
+        82,
+        502,
+        691
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.11417825,
+          0.09738255,
+          0.84290416,
+          0.82062612
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-scheme-14-associated-unpriced-workings.png",
+      "imageSha256": "250eaff50b34cb69b7c9926527f065033c4424ae85b35e149568455f42806d75",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    1,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1
+  ],
+  "generalGuidance": "No separate markingGuidePages in the reviewed manifest; no guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2020-hl-paper-07",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+        "page": 7,
+        "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+        "cards": [
+          "acc-2020-hl-q4(d)"
+        ]
+      },
+      "imageSha256": "016070ccd06f007c0364afb1dd5f8709f9e7ae7fa9ac31e3976b999f1072e267",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+        "cards": [
+          "acc-2020-hl-q4(d)"
+        ]
+      },
+      "imageSha256": "87c174dfde67e8a2404d0a0e3b8be535ef00200aba87cef6712229f249ac9129",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-scheme-14",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+        "cards": [
+          "acc-2020-hl-q4(d)"
+        ]
+      },
+      "imageSha256": "09a3bd1b8fa9ecb7d3577ced2d18b1c9c2929921f73f6f2a1a3b842683fac37b",
+      "actuallyViewed": true
+    }
+  ]
+}

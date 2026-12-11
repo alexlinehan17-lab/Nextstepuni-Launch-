@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-03T18:36:11.101046+00:00",
+  "results": [
+    {
+      "name": "accounting-atlas-contract",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankAccounting.test.tsx",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 3.92,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks-successor/accounting-atlas-contract.log",
+      "sha256": "ea8fb26f5b74450ff1b9b33f6f46eda9aeda2502399e0eb469d699ca76c74ab9"
+    },
+    {
+      "name": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 66.51,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks-successor/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/cards/accounting/factory.ts",
+        "test/markBankAccounting.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.58,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks-successor/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

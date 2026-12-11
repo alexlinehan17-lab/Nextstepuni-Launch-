@@ -690,19 +690,19 @@
         {
           "p": 14,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08736266,
+            0.06413302,
+            0.91898798,
+            0.84085511
           ]
         },
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08736266,
+            0.73634204,
+            0.81818491,
+            0.84204276
           ]
         }
       ],
@@ -712,7 +712,32 @@
       ],
       "focus": "Prepare all five required notes to the published accounts.",
       "boundaryReason": "The scheme boxes 52 for part (a): the account’s line credits total 36 and the five required notes carry 4+3+2+5+2 = 16. The notes are required headings, not choices; keep them together.",
-      "allocationEvidence": "16 marks: accounting policy 4, operating profit 3, interest payable 2, tangible fixed assets 5 and dividends 2. The scheme's accounting policy note mentions a year-end revaluation of buildings that the paper does not describe."
+      "allocationEvidence": "16 marks: accounting policy 4, operating profit 3, interest payable 2, tangible fixed assets 5 and dividends 2. The scheme's accounting policy note mentions a year-end revaluation of buildings that the paper does not describe.",
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.92402814,
+            0.70783848
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13440409,
+            0.06532067,
+            0.91898798,
+            0.62707838
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2022-hl-deferred-q4a-notes-own-source-boundaries-20261203.json",
+        "sha256": "7720efb550a7e18950069610f40538b4f1136f3ed3946fb6ac7a139e3d5f5827",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "4(b)",
@@ -981,19 +1006,19 @@
         {
           "p": 17,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11088338,
+            0.04988124,
+            0.92570819,
+            0.90380048
           ]
         },
         {
           "p": 18,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11088338,
+            0.06532067,
+            0.91898798,
+            0.40617577
           ]
         }
       ],
@@ -1003,7 +1028,69 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated shareholder assessment; its report headings are required evidence, not independently selectable prompts.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. A slip in the scheme: its gearing comments compare 2019 with 2020 and date the debentures 2026, where the paper gives 2020 and 2021 figures and debentures due in 2023."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. A slip in the scheme: its gearing comments compare 2019 with 2020 and date the debentures 2026, where the paper gives 2020 and 2021 figures and debentures due in 2023. Its share-performance paragraph dates the €1.60 share price to 2019; the paper gives that price at 31/12/2021. The source also gives this Investment Policy note without a separate printed allocation: The market value of investments at €60,000 is lower than the cost of €80,000 and this 25% fall in value indicates poor management of resources. Shareholders will not be pleased with this.",
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.11163895,
+            0.96434936,
+            0.89904988
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.12826603,
+            0.96434936,
+            0.14964371
+          ],
+          "h": [
+            [
+              0.08736266,
+              0.12826603,
+              0.406401,
+              0.14964371
+            ],
+            [
+              0.85760095,
+              0.12826603,
+              0.96434936,
+              0.14964371
+            ]
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.2672209,
+            0.96434936,
+            0.32422803
+          ],
+          "h": [
+            [
+              0.08736266,
+              0.2672209,
+              0.13440409,
+              0.32422803
+            ],
+            [
+              0.91898798,
+              0.2672209,
+              0.96434936,
+              0.32422803
+            ]
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2022-hl-deferred-q5b-own-source-boundaries-20261203.json",
+        "sha256": "349bcbe5cbd48658761d766f28ca8bf732af19ee58951fc607bdee622e49489d",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

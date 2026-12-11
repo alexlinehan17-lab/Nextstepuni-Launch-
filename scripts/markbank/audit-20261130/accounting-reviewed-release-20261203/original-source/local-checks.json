@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-03T18:34:56.594766+00:00",
+  "results": [
+    {
+      "name": "required-and-accounting-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "test/accountingRows.test.tsx",
+        "test/accountingSourceOnly.test.tsx",
+        "test/markBankAccounting.test.tsx",
+        "test/markBankAccountingAnswerReview.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 1,
+      "seconds": 56.51,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks/required-and-accounting-tests.log",
+      "sha256": "92d29f361f007a7fd0890b3019c7436b866ef313765460453704810a0b0d33aa"
+    },
+    {
+      "name": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "seconds": 39.42,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks/app-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 66.39,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/cards/accounting/factory.ts",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 1.39,
+      "log": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/local-checks/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

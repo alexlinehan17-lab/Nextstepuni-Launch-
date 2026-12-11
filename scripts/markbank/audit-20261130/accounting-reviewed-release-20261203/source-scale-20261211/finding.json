@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-11T00:50:17.482817+00:00",
+  "status": "OPEN_SOURCE_FRAGMENT_SCALE_FINDING",
+  "canonicalHead": "9e2f0ede253d8a1c0fec51367ce14729adb35b03",
+  "qaHead": "cb7bb39614e50e771070229a6adacf288a67e85e",
+  "qaRun": 48661858747,
+  "finding": "Narrow given clauses are independently fitted to available width, so their text becomes larger than the adjacent common context and own instruction. Confirmed on seven cards; the same short-region pattern identifies two 2026 cards requiring review. Source text, data and scoring remain intact.",
+  "affectedCardIds": [
+    "acc-2012-hl-q5(b)",
+    "acc-2017-hl-q5(b)",
+    "acc-2020-hl-q5(b)",
+    "acc-2022-hl-deferred-q5(b)",
+    "acc-2022-hl-q5(b)",
+    "acc-2024-hl-q5(b)",
+    "acc-2024-hl-q8(b)(ii)",
+    "acc-2026-hl-q5(b)",
+    "acc-2026-hl-q8(d)"
+  ],
+  "confirmedVisualCardIds": [
+    "acc-2012-hl-q5(b)",
+    "acc-2017-hl-q5(b)",
+    "acc-2020-hl-q5(b)",
+    "acc-2022-hl-deferred-q5(b)",
+    "acc-2022-hl-q5(b)",
+    "acc-2024-hl-q5(b)",
+    "acc-2024-hl-q8(b)(ii)"
+  ],
+  "coordinateInventoryCandidates": [
+    "acc-2026-hl-q5(b)",
+    "acc-2026-hl-q8(d)"
+  ],
+  "all24CardsInventoried": true,
+  "scope": "Nine cards, 36 phone/laptop light/dark cases; canonical9e2 unchanged. No source-word or mark change proposed.",
+  "evidence": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch0/sheets/390-light-card-003.png",
+      "sha256": "9e5573b72313d433ebb05f893a2b8a2a66984a0682b62db06aaf22d1f5437848",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch1/sheets/390-light-card-005.png",
+      "sha256": "fca3ddd58ef8db7f3528b872a3b5e424f400b242acab39b846dae429682c4eaf",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch2/sheets/390-light-card-007.png",
+      "sha256": "bdc66c7829f44e5f5e72a806bf49d930d9935e877e9b5e9302e9dda5ab12d497",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch3/sheets/390-light-card-003.png",
+      "sha256": "d093755cb537ad763b511486d7e85752d20d0aa54d7458ad39d100923b730904",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch3/sheets/390-light-card-006.png",
+      "sha256": "0fec60ad157e5536b6b7218b937ec142b2acf87f6a5aac6d4ec77c8bd246e1a9",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch4/sheets/390-light-card-004.png",
+      "sha256": "631a31e13531a1d48b784d9e89462b8fc0e495cc6a815ae68864b51bdbe86e18",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch4/sheets/390-light-card-006.png",
+      "sha256": "245ee5124a6eb812b03b96182e114dc5226fe24e2c7c93bb8e21624d266f46c6",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch4/sheets/390-light-reader-003.png",
+      "sha256": "e013fda36a3460e2bb39249e8167c3b4a1709787974bd9dcf7e304c4dcb4c675",
+      "actuallyViewed": true
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/current-qa-native-48661858747/batch4/sheets/390-light-reader-005.png",
+      "sha256": "37c84f9d058340d823d3745793cf1925862a4b2469d8db2d88e0510f1974ccc1",
+      "actuallyViewed": true
+    }
+  ],
+  "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting-picture-refresh-20261210/source-scale-20261211/nine-card-source-scale-proposal.json",
+  "proposalSha256": "cd89f4c6faa23da3c2dff47644f8b5eb4474c03baae6f37ee51a043f15d7ffdf",
+  "priorAcceptedCasesReopened": 20,
+  "reasonForReopening": "Five earlier cards exhibit the same visually confirmed relative-scale issue; prior no-finding acceptance is superseded for those case keys. Content/scoring checks remain valid.",
+  "acceptanceRequired": [
+    "Preserve every old unmasked source pixel and exclude sibling commands",
+    "Rebuild generated files from authored regions",
+    "Fresh card and reader Normal-flow phone/laptop light/dark checks for all changed cards",
+    "Audit owner source and visual acceptance"
+  ],
+  "releaseAccepted": false
+}

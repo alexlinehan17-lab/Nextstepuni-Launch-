@@ -422,19 +422,19 @@
         {
           "p": 10,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.02850356,
+            0.92066803,
+            0.83847981
           ]
         },
         {
           "p": 9,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14280435,
+            0.41448931,
+            0.85682609,
+            0.58788599
           ]
         }
       ],
@@ -444,7 +444,23 @@
       ],
       "focus": "Prepare all four required notes to the published accounts.",
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "Notes carry 4+2+2+7=15. The financial-assets note prints 280,000 as the total of 250,000 and 70,000; the source is retained exactly, with correct arithmetic 320,000."
+      "allocationEvidence": "Notes carry 4+2+2+7=15. The financial-assets note prints 280,000 as the total of 250,000 and 70,000; the source is retained exactly, with correct arithmetic 320,000.",
+      "paperRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.08064246,
+            0.02969121,
+            0.92066803,
+            0.83135392
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2014-hl-own-source-boundaries-20261203.json",
+        "sha256": "9a355e9ea4f052cd7dea212dfb42b02d66b78962102d1bc82eec6f803ea38a25",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "3(b)(i)",
@@ -855,19 +871,10 @@
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 12,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.02375297,
+            0.92402814,
+            0.77672209
           ]
         }
       ],
@@ -877,7 +884,32 @@
       ],
       "focus": null,
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064246,
+            0.09501188,
+            0.92738824,
+            0.6935867
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.12600384,
+            0.82541568,
+            0.9492289,
+            0.87767221
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2014-hl-own-source-boundaries-20261203.json",
+        "sha256": "9a355e9ea4f052cd7dea212dfb42b02d66b78962102d1bc82eec6f803ea38a25",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",
@@ -897,10 +929,10 @@
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.06720205,
+            0.79334917,
+            0.92402814,
+            0.93705463
           ]
         }
       ],
@@ -910,7 +942,32 @@
       ],
       "focus": null,
       "boundaryReason": "One comparison requiring both concepts and relevant ratios, with 5 marks for each side.",
-      "allocationEvidence": "The SEC scheme allocates 10 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 10 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064246,
+            0.09501188,
+            0.92738824,
+            0.6935867
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.12600384,
+            0.88598575,
+            0.94754885,
+            0.9192399
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2014-hl-own-source-boundaries-20261203.json",
+        "sha256": "9a355e9ea4f052cd7dea212dfb42b02d66b78962102d1bc82eec6f803ea38a25",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "6(a)",

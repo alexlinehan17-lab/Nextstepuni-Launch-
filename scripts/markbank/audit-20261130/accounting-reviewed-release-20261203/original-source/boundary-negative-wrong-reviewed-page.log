@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/markbank-accounting-boundary-negatives-20261203.py", line 35, in <module>
+    module.build()
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 319, in build
+    assert sorted({region['p'] for region in paper_regions}) == pages, \
+AssertionError: /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/reviewed/2010-higher.json 1(a): paper regions must cover exactly the reviewed pages

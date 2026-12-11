@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T21:16:45.568647+00:00",
+  "status": "OWN_ADDITIONAL_ORIGINAL_ARITHMETIC_CONFIRMED_CANONICAL_AND_APPROVED_QA_PENDING",
+  "previousFindingReceiptSha256": "597fd2e0e1192c02354234490d968294e5413b49f48ca1a6bd0e68da745f8f92",
+  "independentFindingSha256": "8f54b14f492588443e131a64762c1aa2aef2721d8068ecf64d5e3eca2fece93a",
+  "notes": {
+    "acc-2022-hl-q7(b)": "The SEC scheme allocates 35 marks to this task. Source discrepancy: W1 prints a 6/12 multiplier for €47,000 at 12.5%, which would give €2,937.50. Its stated €5,875 follows the paper’s full-year depreciation rule. The original workings, €7,375 total depreciation and published marks are retained.",
+    "acc-2023-hl-deferred-q9(a)": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024. Source discrepancies: January net cash is printed as (€150,560), but €47,040 less €203,600 is (€156,560), consistent with the closing balance. February total payments is printed as €110,570; the listed payments sum to €110,870, consistent with net cash of (€4,310). Original figures and all 58 marks are retained; the February payments total has no separate mark."
+  },
+  "actualOriginalPagesViewed": [
+    "2022-hl-scheme-29",
+    "2022-hl-paper-15",
+    "2023-hl-deferred-scheme-19"
+  ],
+  "arithmetic": {
+    "2022FullYear": 5875.0,
+    "2022PrintedHalfYear": 2937.5,
+    "2023JanuaryNet": -156560,
+    "2023FebruaryPayments": 110870
+  },
+  "limits": "Original text, rows and published marks preserved. Source note only; fresh QA and independent acceptance pending."
+}

@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-03T20:51:08.454057+00:00",
+  "status": "PASS_EXACT24_PRODUCTION_COMPONENT_TRANSITIONS_AND_SERIALIZED_CLAIMS",
+  "ownTests": 49,
+  "existingUniqueTests": 346,
+  "combinedUniqueTests": 395,
+  "testFileSha256": "9b267ded42db03f4be5eae3b43fdd9209eb4eb2f9e5b2719cbc429b3c817def8",
+  "testLogSha256": "281a49f02c0f32fbc9384fcd21faa098a852bd9397fe8362cac903a9a0fe2e48",
+  "semanticsSha256": "6a0a2ceb1418152c6003b8a397d4165b7edc88ade62900b444e83e94d4c86e35",
+  "checks": [
+    {
+      "name": "own-component-test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "./node_modules/typescript/lib/tsc.js",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "own-component-lint",
+      "command": [
+        "node",
+        "./node_modules/eslint/bin/eslint.js",
+        "test/markBankAccountingReviewed24.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "limits": "No product changes since existing346 tests. No savedStudy UI, authenticated persistence, independent source or complete visual acceptance claim."
+}

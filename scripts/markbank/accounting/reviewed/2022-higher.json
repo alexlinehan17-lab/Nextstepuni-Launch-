@@ -925,28 +925,28 @@
         {
           "p": 20,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.26840855,
+            0.89714732,
+            0.89192399
           ]
         },
         {
           "p": 21,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.14133017,
+            0.89714732,
+            0.8871734
           ]
         },
         {
           "p": 22,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.14133017,
+            0.89714732,
+            0.25653207
           ]
         }
       ],
@@ -956,7 +956,69 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated lending assessment; its report headings are required evidence, not independently selectable prompts.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.11638955,
+            0.95090895,
+            0.89429929
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.40617577,
+            0.95090895,
+            0.42874109
+          ],
+          "h": [
+            [
+              0.08736266,
+              0.40617577,
+              0.18480563,
+              0.42874109
+            ],
+            [
+              0.69890128,
+              0.40617577,
+              0.95090895,
+              0.42874109
+            ]
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.27909739,
+            0.95090895,
+            0.38123515
+          ],
+          "h": [
+            [
+              0.08736266,
+              0.27909739,
+              0.13440409,
+              0.38123515
+            ],
+            [
+              0.92066803,
+              0.27909739,
+              0.95090895,
+              0.38123515
+            ]
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2022-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "c6308798624deadd82852395d16a6c6ecc42df6a62cb6082a790eb262c7f1e81",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",
@@ -1247,19 +1309,19 @@
         {
           "p": 30,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.10688836,
+            0.85514604,
+            0.65795724
           ]
         },
         {
           "p": 29,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.12351544,
+            0.84842583,
+            0.8087886
           ]
         }
       ],
@@ -1269,7 +1331,41 @@
       ],
       "focus": null,
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "The SEC scheme allocates 35 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 35 marks to this task. Source discrepancy: W1 prints a 6/12 multiplier for €47,000 at 12.5%, which would give €2,937.50. Its stated €5,875 follows the paper’s full-year depreciation rule. The original workings, €7,375 total depreciation and published marks are retained.",
+      "paperRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.08736266,
+            0.04869359,
+            0.91394783,
+            0.67814727
+          ]
+        },
+        {
+          "p": 15,
+          "r": [
+            0.08736266,
+            0.04869359,
+            0.91562788,
+            0.5368171
+          ]
+        },
+        {
+          "p": 15,
+          "r": [
+            0.09744297,
+            0.60095012,
+            0.90890768,
+            0.62351544
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "accounting-reviewed-release-20261203/source-successor/additional-source-note-findings.json",
+        "sha256": "355db05e80402cc4d2f05c99c1fb81f4f5e4d473d4676da5025a7d9bc02a488f",
+        "scope": "Successor source-discrepancy explanations only; original question, crops, complete guidance and published allocations preserved."
+      }
     },
     {
       "key": "7(c)",

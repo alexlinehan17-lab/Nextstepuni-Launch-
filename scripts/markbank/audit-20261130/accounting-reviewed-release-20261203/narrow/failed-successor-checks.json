@@ -1,0 +1,39 @@
+[
+  {
+    "name": "deck-after-fixtures",
+    "command": [
+      "node",
+      "--max-old-space-size=6144",
+      "./node_modules/vitest/vitest.mjs",
+      "run",
+      "--maxWorkers=1",
+      "test/markBankDeck.test.ts"
+    ],
+    "exitCode": 0,
+    "logSha256": "035208d815ace67f7e44c8275a7b7cfe19792887499c1362cdf4edb616f9473c"
+  },
+  {
+    "name": "app-types",
+    "command": [
+      "node",
+      "--max-old-space-size=8192",
+      "./node_modules/typescript/lib/tsc.js",
+      "--noEmit"
+    ],
+    "exitCode": 0,
+    "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "test-types",
+    "command": [
+      "node",
+      "--max-old-space-size=12288",
+      "./node_modules/typescript/lib/tsc.js",
+      "--noEmit",
+      "-p",
+      "tsconfig.test.json"
+    ],
+    "exitCode": 2,
+    "logSha256": "fd21cff100b226f828a95d8d701bf10b1b0341c61f163525d07919a06077f2d7"
+  }
+]

@@ -1,0 +1,236 @@
+{
+  "at": "2026-12-03T17:42:52.409829+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2020-hl-q5(b)",
+  "finding": "Retain the complete Robinson plc accounts/comparisons and own (b) command/40 marks. Also retain the exact declarative given-fact clauses from (a): the rate of stock turnover is 8 based on average stock; the price earnings ratio is 6. The latter is necessary for current share price/dividend yield in own report. Crop only these given words, without earlier commands, labels or 50-mark total. Own report spans all guidance on scheme pages 16 and 17, including unpriced Investment Policy. Exclude separately priced (a) answers on page 15. Preserve the original be/not satisfied choice and every source typo without silently amending the PDF.",
+  "crops": [
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 8,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        52,
+        105,
+        545,
+        753
+      ],
+      "region": {
+        "p": 8,
+        "r": [
+          0.08736266,
+          0.12470309,
+          0.91562788,
+          0.89429929
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-08-common-context.png",
+      "imageSha256": "2d7c43f84939328c3a9e1c12eb1d5741adac1263c95c28b6932e801819356077",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "given-stock-turnover",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        213.5,
+        91,
+        483,
+        109
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.35869092,
+          0.10807601,
+          0.81146471,
+          0.12945368
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-09-given-stock-turnover.png",
+      "imageSha256": "2233995f672be6f36a81263aae826de108b8437d702f64c047571f9544e0f799",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "given-price-earnings",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        207.5,
+        153,
+        349,
+        171
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.34861061,
+          0.18171021,
+          0.58633785,
+          0.20308789
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-09-given-price-earnings.png",
+      "imageSha256": "8289f2ef8e18f063e6ae34c3d1b7a6f37c02a340b4c3a3985c6aa37ab27923cb",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+      "rect": [
+        52,
+        214,
+        548,
+        279
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.08736266,
+          0.25415677,
+          0.92066803,
+          0.33135392
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-paper-09-own-b.png",
+      "imageSha256": "4d5b7b8b2aecb815d3daa59266227243ba1399b266d4fbcea249c42aee121b5f",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "page": 16,
+      "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "rect": [
+        68,
+        56,
+        534,
+        642
+      ],
+      "region": {
+        "p": 16,
+        "r": [
+          0.11417825,
+          0.06650516,
+          0.8966351,
+          0.76243411
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-scheme-16-own-b-start.png",
+      "imageSha256": "b8bbcd8840e53a8d9c2361c9a0aabf33fb5563ded93cf3800ff8c28049bb3d1a",
+      "actualView": true
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+      "page": 17,
+      "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+      "rect": [
+        68,
+        67,
+        534,
+        699
+      ],
+      "region": {
+        "p": 17,
+        "r": [
+          0.11417825,
+          0.07956867,
+          0.8966351,
+          0.83012686
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2020-hl-scheme-17-own-b-end.png",
+      "imageSha256": "45bdcc9e595e31de1030043951d4d8ba779f3d88e3d8e78732f634a712372811",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    2,
+    7,
+    7,
+    7,
+    7,
+    5,
+    5
+  ],
+  "generalGuidance": "No separate markingGuidePages in the reviewed manifest; no guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2020-hl-paper-08",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+        "page": 8,
+        "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+        "cards": [
+          "acc-2020-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "766d0a8c876cbc4d159f76d3287c33a7f867d0cff2c8cbfb48c0611ed85eb6b2",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-paper-09",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2020/LC032ALP000EV.pdf",
+        "page": 9,
+        "pdfSha256": "315482772010f13b4d51139e15a093f90a188ecc2e65c11df1756131e0799ee1",
+        "cards": [
+          "acc-2020-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "44e73efe9d1de4b84bbc6a7b08063b86bf2e778c534705c7426602c053144a1c",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-scheme-16",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+        "page": 16,
+        "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+        "cards": [
+          "acc-2020-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "658e140f8489de350e4aa89f8bbaadfbeca671221132fe445ababeb0cafc2a79",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-scheme-17",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+        "page": 17,
+        "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+        "cards": [
+          "acc-2020-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "3dcfab905d381eae7040d8c878c80114a4471e4f26fc7aeb3822b7a1d52515cd",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2020-hl-scheme-15",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2020/LC032ALP000EV.pdf",
+        "page": 15,
+        "pdfSha256": "abc1e2369a5f6c6bd0db9a7c439a4ee3bcc31105c8503b3f9c3add673b6b8f6b",
+        "cards": [
+          "acc-2020-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "6d51ae9204c59aada988aa1e00dee32a2f1b9036f2b0c7a6800d1ff48f86be86",
+      "actuallyViewed": true
+    }
+  ]
+}

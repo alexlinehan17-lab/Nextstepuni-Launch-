@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T21:11:09.714449+00:00",
+  "status": "OWN_ORIGINAL_FINDINGS_CONFIRMED_CANONICAL_AND_APPROVED_QA_PENDING",
+  "previousHead": "367e664dde1980c2b042d848ddd75310c95f21d5",
+  "finding2017Sha256": "fc3c143ca0c9b22848df2baa0233b13133d79b71dc79eb2d738d416062ebfe9f",
+  "changes": [
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "change": "Add the original supplied stock-turnover premise as a separate source region; exclude sibling command, sibling50marks and calculated40000. Preserve own verbatim question and full40mark guidance.",
+      "region": {
+        "p": 9,
+        "r": [
+          0.33769028,
+          0.09026128,
+          0.7980243,
+          0.11045131
+        ]
+      },
+      "originalPdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "originalPage": 9,
+      "rect": [
+        201,
+        76,
+        475,
+        93
+      ],
+      "extractedText": "the rate of stock turnover is 10 based on average stock.",
+      "actuallyViewedOriginalPage": true,
+      "actuallyViewedNewCrop": true,
+      "cropSha256": "6bafbdb8a5a16fb84e70ad3413650080b1670dfe07eb0f65b78a57c658a4708f"
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "change": "Disclose the published shortfall arithmetic discrepancy without changing any source wording, mark allocation, row or region.",
+      "allocationNote": "The SEC scheme allocates 40 marks to this task. Source discrepancy: the scheme prints an annual shortfall of €5,620, but its stated interest of €12,800 less dividends of €7,280 is €5,520. The published wording and eight-mark Dividend Policy allocation are retained.",
+      "originalPdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "actuallyViewedOriginalPages": [
+        12,
+        13
+      ],
+      "pageImageSha256": [
+        "f65ae46466497c9732ba27f16b3f16e760ba512888c170108c1a62ff8d705d1d",
+        "14d7ac8672f988b72262c6e9500a4e1203dcfc6c320304ac4df3dd10aff2b9ed"
+      ]
+    }
+  ],
+  "limits": "Source repair only. Independent reconciliation and affected exact-head approved QA remain required."
+}

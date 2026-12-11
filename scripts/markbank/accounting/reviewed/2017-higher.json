@@ -745,19 +745,19 @@
         {
           "p": 11,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08400256,
+            0.72684086,
+            0.91562788,
+            0.92755344
           ]
         },
         {
           "p": 12,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.13272404,
+            0.06532067,
+            0.92234808,
+            0.66152019
           ]
         }
       ],
@@ -767,7 +767,63 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated lending report, including all supporting factors.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064246,
+            0.11045131,
+            0.96938952,
+            0.84441805
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.08064246,
+            0.09026128,
+            0.96938952,
+            0.11045131
+          ],
+          "h": [
+            [
+              0.08064246,
+              0.09026128,
+              0.33769028,
+              0.11045131
+            ],
+            [
+              0.7980243,
+              0.09026128,
+              0.96938952,
+              0.11045131
+            ]
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.08064246,
+            0.24228029,
+            0.96938952,
+            0.33254157
+          ],
+          "h": [
+            [
+              0.92066803,
+              0.24228029,
+              0.96938952,
+              0.33254157
+            ]
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "accounting-reviewed-release-20261203/source-successor/two-source-findings.json",
+        "sha256": "597fd2e0e1192c02354234490d968294e5413b49f48ca1a6bd0e68da745f8f92",
+        "scope": "Successor to preserved own boundary receipt: independent missing input and original arithmetic discrepancy reconciled; published question, guidance and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

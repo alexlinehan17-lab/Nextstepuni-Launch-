@@ -1,0 +1,222 @@
+{
+  "at": "2026-12-03T17:48:17.882467+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2022-hl-q7(b)",
+  "finding": "Complete Abbey Hockey Club opening data and receipts/payments, all eight adjustments including depreciation conventions, grants, life memberships and levies, then exact own(b)35 instruction retained. Entire own income/expenditure solution30 and all eleven associated unpriced workings29 retained. Separate(a),(c),(d) commands and allocations excluded. No change to printed arithmetic or published14 rows.",
+  "crops": [
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "rect": [
+        52,
+        41,
+        544,
+        571
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.08736266,
+          0.04869359,
+          0.91394783,
+          0.67814727
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-paper-14-common-context.png",
+      "imageSha256": "bd5b3e7c4e48d14eefa4bfaa94c82df72e8739ff35999835b1500d3e5bb1886c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "kind": "additional-adjustments",
+      "source": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "page": 15,
+      "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "rect": [
+        52,
+        41,
+        545,
+        452
+      ],
+      "region": {
+        "p": 15,
+        "r": [
+          0.08736266,
+          0.04869359,
+          0.91562788,
+          0.5368171
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-paper-15-additional-adjustments.png",
+      "imageSha256": "f71c32b8208f7e5593e0ddf128ecf39d0c8e0e1d5ba8599d956f412ff50b9fa5",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+      "page": 15,
+      "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+      "rect": [
+        58,
+        506,
+        541,
+        525
+      ],
+      "region": {
+        "p": 15,
+        "r": [
+          0.09744297,
+          0.60095012,
+          0.90890768,
+          0.62351544
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-paper-15-own-b.png",
+      "imageSha256": "4a614f886bb421a32f3c0fb14a6bd793264f0b2c107d9a31d0687a35204500f7",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "page": 30,
+      "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "rect": [
+        87,
+        90,
+        509,
+        554
+      ],
+      "region": {
+        "p": 30,
+        "r": [
+          0.14616445,
+          0.10688836,
+          0.85514604,
+          0.65795724
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-scheme-30-own-b.png",
+      "imageSha256": "08e8dd6a59b5569570e972b85f6405b8fc9d5dab45e58f3a7fbc5741533e02aa",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "kind": "associated-unpriced-workings",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+      "page": 29,
+      "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+      "rect": [
+        87,
+        104,
+        505,
+        681
+      ],
+      "region": {
+        "p": 29,
+        "r": [
+          0.14616445,
+          0.12351544,
+          0.84842583,
+          0.8087886
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-scheme-29-associated-unpriced-workings.png",
+      "imageSha256": "24d337185f349ab5c293d7cced7eabfc6714ab9c1e41ca288274e19bee3ade3a",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    3,
+    6,
+    6,
+    2,
+    1,
+    3,
+    1,
+    3,
+    2,
+    1,
+    3,
+    1,
+    1,
+    2
+  ],
+  "markingGuidePagesRetained": [
+    40
+  ],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2022-hl-scheme-40",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+        "page": 40,
+        "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+        "cards": [
+          "acc-2022-hl-q5(b)",
+          "acc-2022-hl-q7(b)"
+        ]
+      },
+      "imageSha256": "b27a2dce84f4bad21efab0c29f5829a0bbf28e6e140b31086b84091ae0ba8d6b",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-paper-14",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+        "cards": [
+          "acc-2022-hl-q7(b)"
+        ]
+      },
+      "imageSha256": "778c5cfdf4dcbb967f27beaa987ac74dc82bcd63769ab5316d124e5de4db3158",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-paper-15",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2022/LC032ALP000EV.pdf",
+        "page": 15,
+        "pdfSha256": "903cc5726d7cc2f0e2d9f9a0c8f7aca024ba9a8b7df116f814f982ca8670a183",
+        "cards": [
+          "acc-2022-hl-q7(b)"
+        ]
+      },
+      "imageSha256": "dce42d0905aeefa854109760c87634629c340d55352f8df3f582b009e32f90c7",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-scheme-30",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+        "page": 30,
+        "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+        "cards": [
+          "acc-2022-hl-q7(b)"
+        ]
+      },
+      "imageSha256": "6cd3bc8228a6ad1fa05781f60c18a4633ca010cbef7d65b4a231d63449e2aeed",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-scheme-29",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+        "page": 29,
+        "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+        "cards": [
+          "acc-2022-hl-q7(b)"
+        ]
+      },
+      "imageSha256": "ac22888085d7df7639fd6fff21e81cccc710e889d60b296ab4ffa5e3fd76fc91",
+      "actuallyViewed": true
+    }
+  ]
+}

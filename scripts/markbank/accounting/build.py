@@ -311,6 +311,13 @@ def build(finalize=False):
                 validate_region(region, len(sd))
             pages = task['paperPages']
             assert pages == sorted(set(pages)) and all(1 <= p <= len(pd) for p in pages)
+            paper_regions = task.get('paperRegions')
+            if paper_regions is not None:
+                assert paper_regions, f'{path} {task["key"]}: empty paper regions'
+                for region in paper_regions:
+                    validate_region(region, len(pd))
+                assert sorted({region['p'] for region in paper_regions}) == pages, \
+                    f'{path} {task["key"]}: paper regions must cover exactly the reviewed pages'
             assert task['boundaryReason'] and task['allocationEvidence']
             ident = (f'acc-{year}-{"hl" if level == "higher" else "ol"}-{"deferred-" if is_deferred(review) else ""}'
                      f'q{task["key"]}')
@@ -320,6 +327,7 @@ def build(finalize=False):
                         title=task['title'], questionText=prompt, totalMarks=task['marks'],
                         topicId=task['topicId'], examTopicIds=task['examTopicIds'],
                         paperPages=pages, schemeRegions=solution_regions,
+                        **({'paperRegions': paper_regions} if paper_regions is not None else {}),
                         taskFocus=task.get('focus'), allocationNote=task['allocationEvidence'],
                         reviewedAt=review['reviewedAt'],
                         **({'sitting': 'deferred'} if is_deferred(review) else {}),
@@ -331,13 +339,13 @@ def build(finalize=False):
                                      n=task['key'], topicIds=task['examTopicIds']))
             if task['key'] not in legacy:
                 sidecar['q'].append(dict(n=task['key'], label=f'Question {task["key"]} · {task["title"]}',
-                    pP=pages[0], pY=[0, 1], paperRegion=[dict(p=p, r=[0, 0, 1, 1]) for p in pages],
+                    pP=pages[0], pY=[0, 1], paperRegion=paper_regions if paper_regions is not None else [dict(p=p, r=[0, 0, 1, 1]) for p in pages],
                     region=solution_regions, mode='crop', conf=1,
                     practiceTask=dict(prompt=prompt, focus=task.get('focus'), marks=task['marks'])))
             else:
                 # An unsplit task (e.g. a complete tabular statement) retains n.
                 q = next(q for q in sidecar['q'] if q['n'] == task['key'])
-                q['paperRegion'] = [dict(p=p, r=[0, 0, 1, 1]) for p in pages]
+                q['paperRegion'] = paper_regions if paper_regions is not None else [dict(p=p, r=[0, 0, 1, 1]) for p in pages]
                 q['schemeRegion'] = solution_regions
                 q['practiceTask'] = dict(prompt=prompt, focus=task.get('focus'), marks=task['marks'])
         sidecar['maxCropPages'] = max(

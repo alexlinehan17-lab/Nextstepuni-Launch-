@@ -1,0 +1,230 @@
+{
+  "at": "2026-12-03T18:28:50.298644+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2026-hl-q8(d)",
+  "finding": "Complete Jackson departmental costs, allocation bases, Job226 details and20-percent profit margin retained. Necessary service-cost transfer instruction to production1/2 on labour hours retained in full, without sibling labels or totals; predicate-free first candidate superseded after actual inspection. Exact own(d) selling-price question and entire own18-mark statement retained. Four one-mark materials/labour components remain distinct; unpriced subtotals are not separately awarded. Separate(c)/(e) prices excluded.",
+  "crops": [
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 18,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        69,
+        101,
+        557,
+        603
+      ],
+      "region": {
+        "p": 18,
+        "r": [
+          0.11592353,
+          0.11995249,
+          0.93578849,
+          0.71615202
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-18-common-context.png",
+      "imageSha256": "4e5c581978ad37a60ba4e8114caf2900f66043ae27ac32c596aa61a7ee610cc3",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "kind": "additional-service-transfer-basis-first-line",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        130,
+        137,
+        534,
+        152
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.21840665,
+          0.16270784,
+          0.89714732,
+          0.18052257
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-19-additional-service-transfer-basis-first-line-complete.png",
+      "imageSha256": "1bb31ab2e80f9edbe84857116878b18a242193813801fbbf91c67b1edc1ab623",
+      "actualView": true,
+      "supersededCandidate": {
+        "id": "acc-2026-hl-q8(d)",
+        "kind": "additional-service-transfer-basis-first-line",
+        "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+        "rect": [
+          174,
+          137,
+          534,
+          152
+        ],
+        "region": {
+          "p": 19,
+          "r": [
+            0.2923289,
+            0.16270784,
+            0.89714732,
+            0.18052257
+          ]
+        },
+        "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-19-additional-service-transfer-basis-first-line.png",
+        "imageSha256": "8cdc43b9aa3964404a763e2cb53a3b1884f2cea045c67b0f1d69af7572a1205e",
+        "actualView": true
+      },
+      "successorReason": "Actual original crop inspection showed a predicate-free fragment. Retain the source Transfer verb because this is the necessary allocation-method prerequisite for calculating the job selling price. Do not include sibling labels, pricing or unrelated commands."
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "kind": "additional-service-transfer-basis-second-line",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        129,
+        152,
+        259,
+        168
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.2167266,
+          0.18052257,
+          0.43513325,
+          0.19952494
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-19-additional-service-transfer-basis-second-line.png",
+      "imageSha256": "9b0e8b00bd36dce49925d4fc0ea900f326321c86cc8b099dc72ca84cadf5aa33",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "kind": "own-d",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        69,
+        239,
+        310,
+        257
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.11592353,
+          0.28384798,
+          0.52081586,
+          0.30522565
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-19-own-d.png",
+      "imageSha256": "fe20af38a2bbe9ac7b28221f20e5d93b5bea26528a189e429f4e4e62860450d3",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "kind": "own-d",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "page": 30,
+      "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "rect": [
+        48,
+        195,
+        520,
+        380
+      ],
+      "region": {
+        "p": 30,
+        "r": [
+          0.08064246,
+          0.23159145,
+          0.8736266,
+          0.45130641
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-scheme-30-own-d.png",
+      "imageSha256": "c5d9053f08b2a0bc74aa6914e29d4763ccdfc5360df81440c5d4ea489379a12d",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2,
+    3
+  ],
+  "markingGuidePagesRetained": [
+    35
+  ],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2026-hl-scheme-35",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+        "page": 35,
+        "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+        "cards": [
+          "acc-2026-hl-q5(b)",
+          "acc-2026-hl-q8(d)"
+        ]
+      },
+      "imageSha256": "fcd007fdf08f206c4574a65ee249b02f91c3bc4e341b147ec9f9c8d48ec13fa3",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-paper-18",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+        "page": 18,
+        "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+        "cards": [
+          "acc-2026-hl-q8(d)"
+        ]
+      },
+      "imageSha256": "0919a4a7c27283c115c8b204d92b24aa744028ee3e6c0e4b225f6a1887c371f9",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-paper-19",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+        "cards": [
+          "acc-2026-hl-q8(d)"
+        ]
+      },
+      "imageSha256": "44b54c93a5f665cc7244a1ee4a67c0e669a1c3c20836fedfa224e98c4af2dd81",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-scheme-30",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+        "page": 30,
+        "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+        "cards": [
+          "acc-2026-hl-q8(d)"
+        ]
+      },
+      "imageSha256": "e73e09fb9c5bf96ea682107750abdd03c4d9687a2e16d7b8f4515ab231b11f1c",
+      "actuallyViewed": true
+    }
+  ]
+}

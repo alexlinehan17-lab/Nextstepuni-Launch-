@@ -1,0 +1,120 @@
+{
+  "at": "2026-12-03T21:04:57.659354+00:00",
+  "status": "CONFIRMED_REQUIRED_INPUT_MISSING_HOLD_ACCOUNTING_SOURCE_ACCEPTANCE",
+  "head": "83ff8682d1f248837e9334765f1f10e9a93d19fd",
+  "cardId": "acc-2017-hl-q5(b)",
+  "independentBoundarySha256": "fbd044a62277802b799b10b8d3540af3edca243f7b5cdc72539a5946efe823a4",
+  "originalPage": {
+    "key": "2017-hl-paper-09",
+    "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+    "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+    "page": 9,
+    "pageCount": 16,
+    "pageSize": [
+      0.0,
+      0.0,
+      595.219970703125,
+      842.0
+    ],
+    "cards": [
+      "acc-2017-hl-q5(b)"
+    ],
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2017-hl-paper-09.png",
+    "imageSha256": "42a83fdef32dd1bc99ad07599a143acec2e6f0e655beec876f339a0288f91109",
+    "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2017-hl-paper-09.txt",
+    "textSha256": "5d16576836f5000ede0a853204563a8e679260394db71237b3e82bce67cdd79e",
+    "blocks": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2017-hl-paper-09-blocks.json",
+    "blocksSha256": "849ef042a0429fca67aa1f7c87d2195615f6f3ad98191576d4752f7df02ef177"
+  },
+  "actualAuthoredPaperRegions": [
+    {
+      "p": 8,
+      "r": [
+        0.08064246,
+        0.11045131,
+        0.96938952,
+        0.84441805
+      ]
+    },
+    {
+      "p": 9,
+      "r": [
+        0.08064246,
+        0.24228029,
+        0.92066803,
+        0.33254157
+      ]
+    }
+  ],
+  "authoredQuestionText": "Advise the bank manager if a loan of \u20ac300,000, on which a rate of 6% would be charged, should be granted to JB plc.\nThe loan is to finance the modernisation of their manufacturing plant.\nUse relevant ratios, percentages and other information to support your answer.",
+  "finding": "The exact draft displays the full accounts on paper page8 and own (b) on page9, but omits the supplied stock-turnover rate 10 based on average stock in (a)(i). The accounts give opening stock73,000, cost of sales565,000 and current assets130,000 without closing stock. The six-mark liquidity guidance uses acid test1.11, requiring closing stock40,000 derived from that missing input.",
+  "requiredRepair": "Include the original supplied turnover premise as supporting question context, without adding the sibling calculation command/50 marks or revealing the calculated closing stock40,000 before the answer. Preserve the existing40-mark allocation and complete contexts/guidance. Canonically rebuild and rerun affected exact-head QA.",
+  "ownOriginalRegions": [
+    {
+      "pageKey": "2017-hl-paper-08",
+      "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "page": 8,
+      "rectXYXYPoints": [
+        45,
+        93,
+        580,
+        710
+      ],
+      "role": "necessary-accounts-context"
+    },
+    {
+      "pageKey": "2017-hl-paper-09",
+      "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "page": 9,
+      "rectXYXYPoints": [
+        75,
+        76,
+        550,
+        93
+      ],
+      "role": "necessary-stock-turnover-input"
+    },
+    {
+      "pageKey": "2017-hl-paper-09",
+      "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "page": 9,
+      "rectXYXYPoints": [
+        45,
+        204,
+        550,
+        279
+      ],
+      "role": "own-task"
+    },
+    {
+      "pageKey": "2017-hl-scheme-11",
+      "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "page": 11,
+      "rectXYXYPoints": [
+        48,
+        608,
+        552,
+        782
+      ],
+      "role": "solution-start"
+    },
+    {
+      "pageKey": "2017-hl-scheme-12",
+      "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "page": 12,
+      "rectXYXYPoints": [
+        75,
+        53,
+        555,
+        559
+      ],
+      "role": "solution-continuation"
+    }
+  ],
+  "scope": "Confirmed against actually viewed full original, own independent crop and exact-head authored paper crops. Remaining23 source reconciliations and whole approved UI/release checks still open."
+}

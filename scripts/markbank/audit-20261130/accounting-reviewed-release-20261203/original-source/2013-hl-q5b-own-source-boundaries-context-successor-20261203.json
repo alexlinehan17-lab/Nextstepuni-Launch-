@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-03T17:30:45.604631+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2013-hl-q5(b)",
+  "finding": "Retain all Dantzig financial accounts, 2011 comparison ratios and exact 40-mark advice question. Keep complete original (b) guidance across scheme PDF pages 12 and 13, including both Sector OR Investment Policy and Long-term liability alternatives. Exclude the (c) command/solution while retaining its given expansion facts/table and the currently appended whole 50-mark (a) scheme page 11. The required ratios are already printed in the complete (b) guidance; the extra (a) scoring is not part of this task.",
+  "crops": [
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "rect": [
+        52,
+        62,
+        548,
+        538
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.08736266,
+          0.0736342,
+          0.92066803,
+          0.63895487
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2013-hl-paper-06-common-context.png",
+      "imageSha256": "77ee27cbc4550005ed99b4e871dd1782c6f96f430a83cc18134d7d36ebdf60e4",
+      "actualView": true
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "kind": "additional-given-context",
+      "source": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "rect": [
+        98,
+        681,
+        528,
+        763
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.16464501,
+          0.8087886,
+          0.88706701,
+          0.90617577
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2013-hl-paper-06-additional-given-context.png",
+      "imageSha256": "205dab89855fd8bd8cb2bfbb2ac2fca75e609f21fea6901618d53ed078d3a4ea",
+      "actualView": true
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+      "rect": [
+        71,
+        631,
+        553,
+        682
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.11928363,
+          0.74940618,
+          0.92906829,
+          0.80997625
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2013-hl-paper-06-own-b.png",
+      "imageSha256": "2c1f4f474a89837c7550f932beec7e43cb15ebf83f45ad956691bdf4eb23f3ab",
+      "actualView": true
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "page": 12,
+      "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "rect": [
+        74,
+        87,
+        554,
+        664
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.12431208,
+          0.10333891,
+          0.93066073,
+          0.7887016
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2013-hl-scheme-12-own-b-start.png",
+      "imageSha256": "a18c610b315d6a5ad36e7d9252c2818dd5bd7d0a8242c5c43f8d6d2194c4337e",
+      "actualView": true
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+      "rect": [
+        101,
+        87,
+        547,
+        415
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.1696692,
+          0.10333891,
+          0.91890148,
+          0.4929385
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2013-hl-scheme-13-own-b-end.png",
+      "imageSha256": "99c39f1cf7f572bd85e3c9004d6929d934367b1d40404808c98bb0c9ddd965f3",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    3,
+    8,
+    8,
+    6,
+    6,
+    6,
+    3
+  ],
+  "selection": "Sector OR Investment Policy and Long-term liability share one 3-mark allocation; retain both alternatives, without adding another 3 marks.",
+  "generalGuidance": "No separate markingGuidePages in the reviewed manifest. Original PDF page 2 is the general SEC publication note, not a per-calculation allocation page. Preserve existing source note access.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2013-hl-paper-06",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2013/LC032ALP000EV.pdf",
+        "page": 6,
+        "pdfSha256": "892888553db7c080a6eb913b66918d3dfc656c2426bea01b352816073e544fcd",
+        "cards": [
+          "acc-2013-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "8c0ae9b1955fdd7d797c9c08f0a2f1f4d7b9e064502d61afccadde213c5d5829",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2013-hl-scheme-12",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+        "cards": [
+          "acc-2013-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "12dcc739cb5792061fb3b0d34c38fefe153146d7bb1887edeb8eb2d8e5338ceb",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2013-hl-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+        "cards": [
+          "acc-2013-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "ec11db1cebc2ac29c7f313c5acbf2292c2720a090564851e82ce9f726535217f",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2013-hl-scheme-11",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+        "page": 11,
+        "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+        "cards": [
+          "acc-2013-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "72c30bc5a8e4d098c34d25456c7409086fe82577bbe0d11db143c80148fb2f1d",
+      "actuallyViewed": true
+    }
+  ],
+  "supersedes": {
+    "file": "2013-hl-q5b-own-source-boundaries-20261203.json",
+    "sha256": "5e40f56dafd79af46a6583ee0dc329f072c2815db747bdc885f5cfe85dd4ef2b"
+  },
+  "additionalContextDecision": "Conservatively retain the provided potential expansion facts and complete AB Foods/XY Traders comparison table from (c), without its command or 10-mark total: potential expansion may inform advice about buying Dantzig shares. All provided financial facts now remain available for (b)."
+}

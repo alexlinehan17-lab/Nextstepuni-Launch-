@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-03T17:02:26.621633+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2015-ol-q6(a)",
+  "finding": "Current full paper7/scheme10 expose independently assessed(b)/(c). Ownpaper crop retains completeRodgersLtd financialdata and(a)exact30markask. Ownscheme crop retains title,entire(a)solution and30marktotal; endsbefore(b)at241.37pt.",
+  "publishedTotal": 30,
+  "rows": [
+    {
+      "value": 83000,
+      "marks": 3
+    },
+    {
+      "value": 7000,
+      "marks": 6
+    },
+    {
+      "value": -5000,
+      "marks": 6
+    },
+    {
+      "value": -4000,
+      "marks": 6
+    },
+    {
+      "value": -1000,
+      "marks": 6
+    },
+    {
+      "value": 80000,
+      "marks": 3
+    }
+  ],
+  "sources": [
+    {
+      "kind": "exampapers",
+      "source": "paper-trail-corpus/exampapers/2015/LC032GLP000EV.pdf",
+      "page": 7,
+      "pdfSha256": "216336c192ab6583d9f4dbc8cab9e7bb180725bc53a42a2ff152844569f7b5b3",
+      "rect": [
+        52,
+        46,
+        548,
+        643
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.08736266,
+          0.05463183,
+          0.92066803,
+          0.76365796
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/originals/2015-ol-exampapers-own-6a-candidate.png",
+      "imageSha256": "110313d8efc599b1d70204c58088a88cd257ff257b5c4252653894300b648c32",
+      "actualView": true
+    },
+    {
+      "kind": "markingschemes",
+      "source": "paper-trail-corpus/markingschemes/2015/LC032GLP000EV.pdf",
+      "page": 10,
+      "pdfSha256": "63beddacd17fd2871db95119e1337d2b23ee2e5f65c0f49dffaca252e298e815",
+      "rect": [
+        68,
+        52,
+        524,
+        234
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.11423273,
+          0.06176579,
+          0.88026394,
+          0.27794605
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/originals/2015-ol-markingschemes-own-6a-candidate.png",
+      "imageSha256": "032e72c598b15a3fe4cb0474831e0d659b7eb54a2ef10918ed23b6196d940f41",
+      "actualView": true
+    }
+  ],
+  "unchanged": "Question wording, six priced rows, all financial values, identity/filing and total remain unchanged. Otherparts ownpaper/scheme mismatched60/65and10/5 are outside(a)repair; no recalculation or alteration.",
+  "next": "Persist reviewedregions throughcanonicalAccounting authoring/build andbothMarkBank/Atlas bindings; checkfullobjectpreservation andcurrentapprovedfourmodeUI. Other23pricedtasks remainpendingown-boundaries."
+}
