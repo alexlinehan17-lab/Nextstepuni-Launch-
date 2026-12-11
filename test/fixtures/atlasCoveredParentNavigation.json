@@ -108,12 +108,10 @@
       "topicId": "irish-higher-grammar",
       "allCount": 56,
       "selectedCards": [
-        "irish-2026-hl-p2-reading-a-q6",
         "irish-2026-hl-p2-reading-a-q6-a",
-        "irish-2026-hl-p2-reading-b-q6",
         "irish-2026-hl-p2-reading-b-q6-a"
       ],
-      "firstQuestionText": "6. (a) Aimsigh sampla den bhriathar saor san Aimsir Chaite in Alt 2 agus sampla de bhreischéim na haidiachta in Alt 5. (b) ‘Chaith an tSiúr Stan a saol ar fad ag cabhrú le grúpaí éagsúla.’ Tabhair dhá phointe eolais, i d’fhocail féin, as an sliocht a léiríonn fírinne an ráitis sin, dar leat. (Is leor 60 focal.) (15 mharc)",
+      "firstQuestionText": "6(a) Aimsigh sampla den bhriathar saor san Aimsir Chaite in Alt 2 agus sampla de bhreischéim na haidiachta in Alt 5.",
       "otherTopics": [
         "irish-higher-reading-comprehension"
       ]

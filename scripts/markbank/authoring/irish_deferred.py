@@ -862,8 +862,10 @@ def reading(sitting, base):
                                           if higher else
                                           'Complete printed question: (a) 5 + (b) 5, each scored separately at its SEC allocation. '
                                           f'Scheme: “{lang_read.group(0)}” — one deduction from each passage total (50), never inside a single part.'))
+            # The whole Ceist 6 stays under Reading only: its 6(a) card is the one filed under Grammar, so the Atlas
+            # lists each part once under each topic (plan R9; control desk, 11 Dec 2026).
             if higher and q == 6:
-                card['additionalTopicIds'] = ['irish-3-3']
+                card.pop('additionalTopicIds', None)
             stamped.append(card['id'])
     return cards, stamped
 
