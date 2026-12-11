@@ -74,6 +74,21 @@ class _Draft(PCC.Draft):
 SENTENCES = re.compile(r'(?<=[.?!])\s+(?=[A-Z‘“"])')
 
 
+def _sentences(t):
+    """A part's sentences, an ask printed straight after an equation, a table or a colon with no full stop between
+    counted as a sentence of its own: "C₃H₆ + H₂ → C₃H₈ ΔH = –124.7 kJ mol⁻¹ Is this addition reaction exothermic or
+    endothermic?" (2021 Ordinary Q11(d)), "Time (s) 1 2 3 4 12 Draw a graph ..." (Q5(b)). For the cards of a split."""
+    out = []
+    for x in SENTENCES.split(t):
+        prev = 0
+        for m in re.finditer(r'(?<=[\d⁰-⁹₀-₉¹²³₍₎⁽⁾)\]:])\s+(?=[A-Z])', x):
+            if ASKS.match(x[m.end():]):
+                out.append(x[prev:m.start()].strip())
+                prev = m.end()
+        out.append(x[prev:].strip())
+    return [o for o in out if o]
+
+
 ASK_WORD = PCC.ASK_WORD
 
 
@@ -175,9 +190,12 @@ def ledger_rows(u, spec):
         elif kind == 'rpwords':
             # Words the scheme fills into its reprint of a "copy and complete" statement: a menu, the
             # first correct word earning STEPS[0] (named as (reprint line, word number from 1)).
+            # (D9) ... or several words as one option, (reprint line, first word, last word): "lone pairs", "bond pairs"
+            # (2021 Ordinary Q12(b)).
             words = []
-            for li, wi in item[1]:
-                w = u.reprint[li][1].split()[wi - 1].strip('“”".,;:')
+            for ref in item[1]:
+                li, wi, wj = ref if len(ref) == 3 else (ref[0], ref[1], ref[1])
+                w = ' '.join(u.reprint[li][1].split()[wi - 1:wj]).strip('“”".,;:')
                 words.append(w)
             rows.append({'kind': 'anyN', 'options': words, 'claim': item[2], 'steps': item[3], 'lines': words})
         elif kind == 'ask':
@@ -208,6 +226,25 @@ class Sitting:
         # at on the page (2017 Higher's CambriaMath gives "Kr" and "Rb" as "KK" and "RR": {1870: '𝑟', 1854: '𝑏'}).
         self.draft = _Draft(year, level, deferred, ledger=self.ledger, glyphs=getattr(self.mod, 'GLYPHS', None))
         d = self.draft
+        by_label = {u.key: u.label for u in d.units}
+        for parent, j in list(d.joint.items()):
+            # (D7) Romans one cell prices together under a letter that asks things of its own, its own lines priced
+            # apart: the joint is filed at its first roman, "2021 OL Q6(b)(i)–(ii)" (the letter's underlined terms and
+            # fraction are the letter's card; "What is the composition of (i) an alpha-particle, (ii) a beta-particle?"
+            # priced "first correct ..6, second correct….3" is the romans'). Filed at the letter, the joint took the
+            # letter's place and its own asks were lost. Not where the letter's words are the joint's (2023 Higher
+            # Q7(a), in its own joint) or a ledger settles the romans one by one.
+            if parent in j['units'] or parent[2] is not None or len(j['units']) < 2 \
+                    or any(k[2] is None or k[3] is not None for k in j['units']):
+                continue
+            own = d.rows.get(parent) or any(x in self.ledger.get(by_label.get(parent), {}) for x in ('rows', 'split'))
+            first = j['units'][0]
+            if not own or first in d.joint or self.year in PCC.PP.LIVE_YEARS:
+                continue
+            d.joint[first] = dict(j, span=j['units'][-1][2])
+            del d.joint[parent]
+            for k in j['units']:
+                d.in_joint[k] = first
         for parent, j in list(d.joint.items()):
             labels = [x.label for x in d.units if x.key in j['units'] or x.key == parent]
             if any(l in self.ledger and set(self.ledger[l]) - JOINT_KEYS for l in labels):
@@ -239,6 +276,7 @@ class Sitting:
         self.leaves, self.leaf_texts = census_leaves(year, level, deferred)
         self._merge_into_leaves()
         self._merge_inline_romans()
+        self._merge_answered_last()
         self._cards()
 
     def _merge_inline_romans(self):
@@ -261,6 +299,41 @@ class Sitting:
             for u in kids:
                 d.in_joint[u.key] = L.key
 
+    def _merge_answered_last(self):
+        """(D14) The scheme answers all of a letter's romans under its LAST, priced by one tariff that counts them:
+        "What is (i) the mass, (ii) the weight, of Ingenuity on the surface of Mars?  2×3" with "1.80 (kg) …3" and
+        "1.80 × 3.72 = 6.696 or 6.7 kg (N) …3" under (ii) (2022 Higher p6, Q1(b)); "(i) H₂O (ii) NH₃?  5, 1" over
+        "first correct …5, second correct …1" (Q7(d)). (i) prints nothing of its own, so a card for (ii) answered (i)
+        too. The romans are one card at the letter, each asked in its own words under its marker, the rows as the
+        scheme prices them. Only where every earlier roman has no answer line and no tariff, and the last roman's
+        tariff counts as many items as there are romans. Older layout, outside the live sittings."""
+        d = self.draft
+        if d.scheme.era != 'A' or self.year in PCC.PP.LIVE_YEARS or self.year > 2022:
+            return
+        for L in d.units:
+            q, a, r, s = L.key
+            # (The letter's ledger may give its words, stem, figures or topic: 'question' holding every roman's words.)
+            if a is None or r is not None or set(self.ledger.get(L.label, {})) - {
+                    'question', 'stem', 'lead', 'picture', 'qfigure', 'solution', 'topic', 'note'} \
+                    or d.joint.get(L.key) or L.key in d.rows:
+                continue
+            kids = [u for u in d.units if u.key[:2] == (q, a) and u.key[2] is not None]
+            if len(kids) < 2 or any(u.key[3] is not None or u.label in self.ledger for u in kids):
+                continue
+            last = kids[-1]
+            if any(u.answers or u.tariffs or u.key in d.rows or u.key in d.problems for u in kids[:-1]) \
+                    or last.key not in d.rows or len(last.tariffs) != 1 or last.further:
+                continue
+            items = sum(int(m.group(1)) if m.group(2) else 1 for m in
+                        re.finditer(r'(\d{1,2})(\s*[×x]\s*\d{1,2})?', re.split(r'\s+or\s+', last.tariffs[0])[0]))
+            if items != len(kids):
+                continue
+            d.rows[L.key] = d.rows.pop(last.key)
+            d.problems.pop(L.key, None)
+            for u in kids:
+                d.in_joint[u.key] = L.key
+                self.merged_words.setdefault(L.key, []).append(u)
+
     def _merge_into_leaves(self):
         """One card per printed ask as the census counts it. Where the scheme
         prices romans the paper prints INLINE in its letter ("How many (i)
@@ -273,7 +346,9 @@ class Sitting:
             q, a, r, s = u.key
             if r is None or (q, a, r) in leaf3 or (q, a, r) in anc or u.label in self.ledger:
                 continue
-            if (q, a, None) in leaf3 and u.key in d.rows:
+            if (q, a, None) in leaf3 and u.key in d.rows and not (u.key in d.in_joint and u.further
+                                                                     and self.year not in PCC.PP.LIVE_YEARS):
+                # (A part in a joint keeps the rows of its own further asks for their cards, _further.)
                 parent = next((x for x in d.units if x.key == (q, a, None, None)), None)
                 if parent is None:
                     continue
@@ -323,19 +398,24 @@ class Sitting:
             if u.key in d.problems:
                 self.problems.append(f'{u.label}: {d.problems[u.key]}')
                 continue
+            spec = self.ledger.get(u.label, {})
+            further_only = False
             if u.key in d.in_joint and d.in_joint[u.key] != u.key:
                 # (A letter whose own lines share the cell with its parts is in its own joint, and is its card:
                 # "Define (i) an acid, (ii) a base." priced by one closing line, 2023 HL Q7(a).)
-                continue
+                # (... and a part in a joint whose own further ask is priced apart is carded for that ask: _further.)
+                if not (rows and u.further and d.in_joint[u.key] is not None and d.scheme.era == 'A'
+                        and self.year not in PCC.PP.LIVE_YEARS):
+                    continue
+                further_only = True
             if rows is None:
-                if u.key in d.joint:
+                if u.key in d.joint or spec.get('split'):
                     rows = []
                 elif any(not a.note for a in u.answers):
                     self.problems.append(f'{u.label}: answer lines but no rows')
                     continue
                 else:
                     continue
-            spec = self.ledger.get(u.label, {})
             q, a, r, s = u.key
             # The ask's own words, and every lead-in above it: the letter's, the roman's.
             ask = lifted.get(u.key)
@@ -346,7 +426,11 @@ class Sitting:
                     continue
                 ask = got[0]
                 self.at[u.key] = got[2]
-            if u.reprint and not ask:
+            if u.reprint and not ask and not (d.joint.get(u.key) and spec.get('words')) and not spec.get('split') \
+                    and not further_only:
+                # (D8: a jointly priced letter whose ledger gives its words whole is asked in them, below, whatever its
+                # reprint lifts: 2021 OL Q7(c), its reprint "How many (i) protons, (ii) neutrons are there in B 5" set
+                # without the nuclide's mass number.)
                 self.problems.append(f'{u.label}: its reprint is not found in the paper')
                 continue
             stems = []
@@ -391,7 +475,7 @@ class Sitting:
                         self.problems.append(f'{u.label}: the ledger\'s stem is not the paper\'s words')
                         break
                     stems.append(got[0])
-            if not ask and not d.joint.get(u.key):
+            if not ask and not d.joint.get(u.key) and not spec.get('split') and not further_only:
                 # A part printed inline in its lead-in ("(i) protons and (ii) electrons"): the lead-in is the ask.
                 if stems:
                     ask = stems.pop()
@@ -467,6 +551,15 @@ class Sitting:
                 asks = []
                 for k in joint['units']:
                     words = lifted.get(k)
+                    cut = next((f[0] for f in by_key[k].further if f[2]), None) if k in by_key else None
+                    if cut is not None and words and self.year not in PCC.PP.LIVE_YEARS and d.rows.get(k):
+                        # (A part whose further ask is carded apart, _further: the joint asks its words up to that
+                        # ask, an untariffed ask the joint's closing prices included: "What is the difference in the
+                        # length of liquid between the two fixed points?", 2022 Ordinary Q4(c).)
+                        hit = self.draft.paper.lift(' '.join(t for _, t in by_key[k].reprint[:cut]),
+                                                    after=max(0, self.at.get(k, 0) - 5))
+                        if hit and hit[1] >= 0.85:
+                            words = hit[0]
                     part = self.ledger.get(by_key[k].label, {}) if k in by_key else {}
                     if part.get('words') and k != u.key:
                         words = self._words(by_key[k], part['words'])
@@ -520,10 +613,14 @@ class Sitting:
             answer_words = ' '.join(x.get('verbatim', '') for x in card_rows)
             topic = spec.get('topic') or PT.topic_for(q, ask, ' '.join(stems), answer_words, self.year, self.level)
             cid = PCC.card_id(self.year, self.level, u.key, self.deferred)
+            ref = PCC.ref_of(self.year, self.level, u.key, self.deferred)
+            if joint and joint.get('span'):
+                # A joint filed at its first roman names the romans it holds (D7): "-i-ii", "(i)–(ii)".
+                cid, ref = f'{cid}-{joint["span"]}', f'{ref}–({joint["span"]})'
             card = {
                 'id': cid, 'subjectId': SUBJECT, 'topicId': topic, 'conceptId': cid[len('pc-'):],
                 'section': 'I' if q <= 6 else 'II',
-                'questionRef': PCC.ref_of(self.year, self.level, u.key, self.deferred),
+                'questionRef': ref,
                 **({'stem': ' '.join(stems)} if stems else {}),
                 'questionText': ask,
                 'tariffModel': {'kind': 'questionTotal' if joint else 'fixed'}, 'totalMarks': total, 'rows': card_rows,
@@ -549,8 +646,45 @@ class Sitting:
                     'presentationNote': 'Open the exact examination page to use its published chart, table, '
                                         'photograph or diagram.'}
             card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
-            # An older part printing several subtotals: a card per subtotal where the scheme agrees (_split).
-            pieces = self._split(u, rows, card, stems) if not joint and not spec else None
+            # An older part printing several subtotals: a card per ask where the scheme agrees (_split); a part the
+            # ledger splits ('split', _ledger_split); a joint part's own further asks (_further).
+            if spec.get('split') == 'asks':
+                # The ledger asks the reader to cut the part at its asks (_split, force): the words lifted from the
+                # scheme's reprint of each ask, the rows from each ask's own lines, each paying its own tariff. Keys
+                # for one card go in 'groups'; only 'picture' and 'topic' may stand for all of them.
+                if set(spec) - {'split', 'groups', 'picture', 'topic'}:
+                    self.problems.append(f'{u.label}: a split by ask takes its cards\' keys in \'groups\'')
+                    continue
+                pieces = self._split(u, rows, card, stems, force=True)
+                if pieces and 'picture' in spec:
+                    for c in pieces:
+                        if not spec['picture']:
+                            c.pop('sourceMaterial', None)
+                        elif 'sourceMaterial' not in c and card.get('sourceMaterial'):
+                            c['sourceMaterial'] = card['sourceMaterial']
+                if not pieces:
+                    self.problems.append(f'{u.label}: the ledger splits it by ask, but {self.unsplit.pop(u.label, "no")}')
+                    continue
+                if spec.get('groups') or spec.get('topic'):
+                    self._groups(u, pieces, spec.get('groups') or [{}] * len(pieces), spec.get('topic'))
+                self.cards += pieces
+                continue
+            if spec.get('split'):
+                self.cards += self._ledger_split(u, card, stems, spec['split'], spec.get('topic'))
+                continue
+            if further_only:
+                if (q, a, r) not in {tuple(x[-3:]) for x in self.leaves} and (q, a, None) in \
+                        {tuple(x[-3:]) for x in self.leaves}:
+                    # (The paper's census holds the letter whole, its romans inline: the further ask is the letter's,
+                    # "2022 OL Q4(c) — Calculate the length of the liquid ...", id -2.)
+                    card['id'] = PCC.card_id(self.year, self.level, (q, a, None, None), self.deferred)
+                    card['conceptId'] = card['id'][len('pc-'):]
+                    card['questionRef'] = PCC.ref_of(self.year, self.level, (q, a, None, None), self.deferred)
+                self.cards += self._further(u, rows, card, stems)
+                continue
+            pieces = self._split(u, rows, card, stems) if not joint and not set(spec) - {'groups', 'topic'} else None
+            if spec.get('groups') or (pieces and spec.get('topic')):
+                self._groups(u, pieces, spec.get('groups') or [{}] * len(pieces), spec.get('topic'))
             self.cards += pieces or [card]
         # Each ask's topic, read with the rest of its printed letter as context.
         letters = {}
@@ -598,7 +732,7 @@ class Sitting:
             run = []
         return out
 
-    def _split(self, u, rows, card, stems):
+    def _split(self, u, rows, card, stems, force=False):
         """The older papers print several separately priced asks inside one part, each group closed by its own
         subtotal ("(a) ... Give an example of a thermometric property. (6) What are the two reference temperatures
         used to establish the Celsius scale? Describe how each of these reference temperatures can be achieved in
@@ -623,8 +757,14 @@ class Sitting:
         leaf = next((x for x in self.leaves if tuple(x[-3:]) == u.key[:3]), None)
         text = self.leaf_texts.get(leaf) if leaf else None
         subs = [int(x) for x in SUBTOTAL.findall(' '.join(text) if isinstance(text, list) else text or '')]
-        if len(subs) < 2:
+        if len(subs) < 2 and not force:
             return None
+        # (force: a ledger's 'split': 'asks' for a part whose asks each print a tariff but the paper prints one mark,
+        # or none of its own, after them: 2022 Ordinary Q8(b)(iii) "Would you expect HBr to be soluble in water?
+        # Explain your answer." "3", "3". Its marks are its tariffs' sum, or the letter's printed later.)
+        tariff_sum = sum(PCC.tariff_total([t]) or 0 for t in u.tariffs)
+        if force and (len(subs) < 2 and (not subs or subs == [tariff_sum])):
+            subs = [tariff_sum] if subs else []
 
         def refuse(why):
             self.unsplit[u.label] = why
@@ -645,9 +785,15 @@ class Sitting:
             if len(groups) <= len(subs) and acc == subs[len(groups) - 1]:
                 groups.append([])
                 acc = 0
-        if groups[-1] or len(groups) - 1 != len(subs):
-            return refuse(f'tariffs {" + ".join(u.tariffs)} against the paper\'s subtotals '
-                          f'{" + ".join(map(str, subs))}')
+        if force and not subs:
+            groups.append([])
+        if groups[-1] or len(groups) - 1 != max(len(subs), 1 if force and not subs else 0):
+            if not force:
+                return refuse(f'tariffs {" + ".join(u.tariffs)} against the paper\'s subtotals '
+                              f'{" + ".join(map(str, subs))}')
+            # (force: a mark the leaf prints that its tariffs do not reach is the letter's, printed after its last
+            # ask, "(30)" after 2022 Ordinary Q2(b)(iv): checked below, where the paper prints it.)
+            groups, subs = [list(range(len(want))), []], []
         groups.pop()
         # Each answer line under the ask it follows (pc_scheme marks the last line before a further ask, `brk`).
         seg_of, k, lines = {}, 0, [0]
@@ -710,45 +856,296 @@ class Sitting:
                 if k + 1 == len(hits) and found and found[-1][0] == k:
                     break
                 t += 1
-        if found != [(g[-1], s) for g, s in zip(groups, subs)]:
+        if force and not subs and all(k == len(hits) - 1 for k, _ in found):
+            pass        # (no mark among the asks; one after the last is the letter's, printed later)
+        elif found != [(g[-1], s) for g, s in zip(groups, subs)]:
             return refuse(f'the paper prints {" + ".join(f"({s}) after ask {k + 1}" for k, s in found)}; the '
                           f'tariffs group the asks {" + ".join(str([k + 1 for k in g]) for g in groups)}')
-        # The part's opening statements, before its first ask: every group's stem.
-        sentences = re.compile(r'(?<=[.?!])\s+(?=[A-Z‘“"])')
-        sents = sentences.split(hits[0][0])
+        # The part's opening statements, before its first ask: every card's stem.
+        sents = _sentences(hits[0][0])
         n = 0
         while n < len(sents) - 1 and not sents[n].endswith('?') and not ASKS.match(sents[n]):
             n += 1
         lead = ' '.join(sents[:n])
-        asks = [' '.join([' '.join(sents[n:])] * (g[0] == 0) + [hits[k][0] for k in g if k]) for g in groups]
-        # The ref names each group by its first words as printed: its first sentence, eight words at most.
-        words = [re.sub(r'[\s,.;:?]+$', '', ' '.join(sentences.split(x)[0].split()[:8])) for x in asks]
-        if len(set(words)) != len(words):
-            return refuse('two groups open with the same words')
-        stem = ' '.join(stems + ([lead] if lead else []))
+        blocks = [' '.join(sents[n:])] + [h[0] for h in hits[1:]]
+        pages = [P.page_of(h[2]) for h in hits]
+        made = self._per_ask(u, card, stems, lead, blocks, [per[k] for k in range(len(starts))], want, pages, groups)
+        if made is None or len(made) < 2:
+            return None
+        if subs:
+            self.split[leaf] = subs
+        return made
+
+    def _per_ask(self, u, card, stems, lead, blocks, per, want, pages, groups=None):
+        """The cards of a part split by its printed marks. Ruling of 10 Dec 2026 (coordinator, D19, "B"): one card per
+        ask the paper prints and the scheme prices with its own tariff (R7, "split where the scheme gives separate
+        marks for things a student answers separately"; CARD-STANDARD 5: two asks marked 3 each are two cards), never
+        straddling a printed subtotal, each card's total its ask's own tariff and its words that ask's alone; the
+        statements printed before an ask (the part's opening, or a later ask's own: "Consider the nuclear reaction:
+        ..." above the second reaction's three asks, 2021 Higher Q6(d)) are its stem and the stem of the asks after it
+        until another ask prints its own. Where an ask of a group has no words of its own beyond statements, or two
+        cards would be named by the same first words, that group is one card on its subtotal ("A", the decision of
+        the morning), and where that fails too the part stays one card. `blocks`: each ask's printed words; `per`:
+        its rows; `want`: its tariff; `groups`: the asks of each subtotal (one group of all asks if None)."""
+        groups = groups or [list(range(len(blocks)))]
+        P = self.draft.paper
+
+        ctx, plan = lead, []
+        for g in groups:
+            # (Across the part's groups: "Figure 9 shows a galvanometer connected across the ends of a coil of wire."
+            # is needed by the last ask of 2012 Ordinary Q5(b), past a "(6)". The cost: "F is the electrostatic force
+            # ..." also heads the capacitor asks after the Coulomb asks of 2017 Higher Q6(d).)
+            asks = []
+            for k in g:
+                sents = _sentences(blocks[k])
+                m = 0
+                while m < len(sents) and not sents[m].endswith('?') and not ASKS.match(sents[m]):
+                    m += 1
+                if m and k:
+                    ctx = ' '.join(sents[:m])
+                own = ' '.join(sents[m:]) if k else blocks[k]
+                if k and re.match(r'^(?:Explain|Justify|Give a reason for)\s+(?:your|this)\s+answer', own) and asks:
+                    # (An ask that only justifies the one before it, "Explain your answer.", is asked of it: the earlier
+                    # ask leads it in, as printed.)
+                    asks.append((k, own, ' '.join(x for x in (ctx, asks[-1][1]) if x)))
+                    continue
+                asks.append((k, own, ctx))
+            if all(a for _, a, _ in asks):
+                plan.append(('B', g, asks))
+            else:
+                plan.append(('A', g, [(g[0], ' '.join([blocks[0]] * (g[0] == 0) + [blocks[k] for k in g if k]), lead)]))
+
+        def first_words(x):
+            return re.sub(r'[\s,.;:?]+$', '', ' '.join(SENTENCES.split(x)[0].split()[:8]))
+        names = []
+        for kind, g, asks in plan:
+            for k, a, c in asks:
+                w = first_words(a)
+                if w in names and kind == 'B' and c:
+                    # (Two asks printed in the same words, "What type of nuclear reaction is involved?" of each reaction,
+                    # 2021 Higher Q6(d): the later is named by the statement it is asked of.)
+                    # (... up to its colon: "Consider the nuclear reaction", the nuclides after it are lost in the
+                    # text layer.)
+                    w = first_words(SENTENCES.split(c)[-1].split(':')[0])
+                names.append(w)
+        if len(set(names)) != len(names):
+            if all(kind == 'A' for kind, _, _ in plan):
+                self.unsplit[u.label] = 'two groups open with the same words'
+                return None
+            # The whole part by its subtotals ("A").
+            plan = [('A', g, [(g[0], ' '.join([blocks[0]] * (g[0] == 0) + [blocks[k] for k in g if k]), lead)])
+                    for g in groups]
+            names = [first_words(a) for _, _, ((_, a, _),) in plan]
+            if len(set(names)) != len(names):
+                self.unsplit[u.label] = 'two groups open with the same words'
+                return None
         q, a = u.key[:2]
-        pieces = []
-        for j, g in enumerate(groups):
-            card_rows, total = self._rows(u, [r for k in g for r in per[k]])
-            if card_rows is None or total != subs[j]:
-                return refuse(f'group {j + 1} pays {total} against ({subs[j]})')
-            cid = card['id'] + (f'-{j + 1}' if j else '')
-            c = {}
-            for key, v in card.items():
+        pieces, j = [], 0
+        for kind, g, asks in plan:
+            for n_ask, (k, words, c) in enumerate(asks):
+                ks = [k] if kind == 'B' else g
+                card_rows, total = self._rows(u, [r for x in ks for r in per[x]])
+                if card_rows is None or total != sum(want[x] for x in ks):
+                    self.unsplit[u.label] = f'card {j + 1} pays {total} against its tariffs {sum(want[x] for x in ks)}'
+                    return None
+                stem = ' '.join(stems + ([c] if c else []))
+                pieces.append(self._piece(card, j, names[j], words, stem, card_rows, total,
+                                          sorted({pages[x] for x in ks})))
+                pieces[-1]['_ctx'] = (q, a, words, stem, ' '.join(x.get('verbatim', '') for x in card_rows), False)
+                j += 1
+        return pieces
+
+    def _piece(self, card, j, words, question, stem, card_rows, total, pages):
+        """Card j of a split part (ids plain, -2, -3 ...; refs "<the part> — <its first words>"), built on the part's
+        card: its own words, stem, rows and total; the part's page and its own where the part shows one."""
+        cid = card['id'] + (f'-{j + 1}' if j else '')
+        c = {}
+        for key, v in card.items():
+            if key == 'questionText' and stem:
+                c['stem'] = stem
+            if key not in ('stem', 'sourceMaterial', '_ctx', 'figureKey', 'questionFigureKey', 'labelKey',
+                           'questionFigureIncludesPrompt', 'notes'):
+                c[key] = v
+        ref = card['questionRef']
+        c.update({'id': cid, 'conceptId': cid[len('pc-'):], 'questionRef': f'{ref} — {words}',
+                  'questionText': question, 'totalMarks': total, 'rows': card_rows})
+        if 'sourceMaterial' in card:
+            # A later card may need the part's figure without naming it ("When the switch was then moved to position C
+            # ...", 2013 Higher Q6(c)): each card keeps the part's page, and its own.
+            c['sourceMaterial'] = {**card['sourceMaterial'], 'pages': sorted(set(card['sourceMaterial']['pages']) |
+                                                                            set(pages))}
+        return c
+
+    def _groups(self, u, pieces, groups, topic=None):
+        """A ledger's 'groups': keys for each card of the part's automatic split, in order ([{'topic': ...}, {},
+        {'qfigure': {...}}]): 'topic', 'note', 'picture', 'qfigure', 'solution', 'stem' (each piece lifted)."""
+        if not pieces or len(pieces) != len(groups):
+            self.problems.append(f'{u.label}: the ledger names {len(groups)} groups; the split made '
+                                 f'{len(pieces or [])} cards')
+            return
+        for c, g in zip(pieces, groups):
+            self._dress(u, c, {**({'topic': topic} if topic else {}), **g})
+
+    def _dress(self, u, c, g):
+        """One split card's own ledger keys (see _groups)."""
+        if g.get('stem') is not None:
+            stem = []
+            for words in g['stem']:
+                got = self.draft.paper.lift(words)
+                if not got or got[1] < 0.95:
+                    self.problems.append(f'{u.label}: the ledger\'s stem is not the paper\'s words')
+                    return
+                stem.append(got[0])
+            c.pop('stem', None)
+            ordered = {}
+            for key, v in c.items():
                 if key == 'questionText' and stem:
-                    c['stem'] = stem
-                if key not in ('stem', 'sourceMaterial', '_ctx'):
-                    c[key] = v
-            c.update({'id': cid, 'conceptId': cid[len('pc-'):], 'questionRef': f'{card["questionRef"]} — {words[j]}',
-                      'questionText': asks[j], 'totalMarks': total, 'rows': card_rows})
-            if 'sourceMaterial' in card:
-                # A later group may need the part's figure without naming it ("When the switch was then moved to
-                # position C ...", 2013 Higher Q6(c)): each card keeps the part's page, and its own.
-                pages = sorted(set(card['sourceMaterial']['pages']) | {P.page_of(hits[k][2]) for k in g})
-                c['sourceMaterial'] = {**card['sourceMaterial'], 'pages': pages}
-            c['_ctx'] = (q, a, asks[j], stem, ' '.join(x.get('verbatim', '') for x in card_rows), False)
+                    ordered['stem'] = ' '.join(stem)
+                ordered[key] = v
+            c.clear()
+            c.update(ordered)
+        if g.get('note'):
+            c['notes'] = g['note']
+        if g.get('picture') is False:
+            c.pop('sourceMaterial', None)
+        elif g.get('picture') and 'sourceMaterial' not in c and g.get('_page'):
+            c['sourceMaterial'] = self._material([g['_page']])
+        for which in ('solution', 'qfigure'):
+            if g.get(which):
+                self._figure(c, g, which)
+        if g.get('topic'):
+            c['topicId'] = g['topic']
+            c['_ctx'] = c['_ctx'][:5] + (True,)
+
+    def _material(self, pages):
+        return {'kind': 'source-illustration', 'label': 'OFFICIAL QUESTION PAGE', 'title': 'Official question page',
+                'pages': pages,
+                'attribution': f'SEC Physics and Chemistry {self.year} {PCC.LEVEL_WORD[self.level].title()} Level '
+                               'examination paper — © State Examinations Commission.',
+                'presentationNote': 'Open the exact examination page to use its published chart, table, '
+                                    'photograph or diagram.'}
+
+    def _ledger_split(self, u, card, stems, groups, topic=None):
+        """(D19) A ledger's 'split': one card per separately priced ask the reader could not cut on its own (2022
+        Ordinary Q9(b)(ii): "a base." then "What is meant by a weak acid?", "Identify two acids ...", "What
+        information does the pH value ...?" and "Calculate the pH ...", each with its own tariff). Each group gives
+        'question' (the paper's words for that ask alone, lifted at 95%+) and 'rows' (from the unit's own lines, as
+        any ledger row), and may give 'stem', 'note', 'picture', 'qfigure', 'solution', 'topic'. Checked: each card's
+        total is the next run of the scheme's printed tariffs for the unit (in order, every tariff used once) or,
+        where that tariff does not read ('by_mark': True), the mark the paper prints straight after the card's words; no card's words
+        straddle a mark the paper prints ("(21)"), and no two cards open with the same words. Ids plain,
+        -2, -3 ...; refs "<the part> — <its first words>" (as _split). Ruling (B) of 10 Dec 2026: one ask, one card."""
+        d, P = self.draft, self.draft.paper
+        tariffs = ([u.lead_tariff] if u.lead_tariff else []) + u.tariffs
+        want = [PCC.tariff_total([t]) for t in tariffs]
+        if not tariffs or None in want:
+            self.problems.append(f'{u.label}: the ledger splits a part whose printed tariffs do not read '
+                                 f'({" + ".join(tariffs)})')
+            return []
+
+        def mark(t):
+            return P.toks[t].isdigit() and re.search(rf'(?:^|\s)\(\s*{P.toks[t]}\s*\)', P.segs[P.owner[t]].text)
+        pieces, ti, names = [], 0, []
+        by_mark = False
+        q, a = u.key[:2]
+        for j, g in enumerate(groups):
+            got = P.lift(g.get('question', ''))
+            if not got or got[1] < 0.95:
+                self.problems.append(f'{u.label}: split card {j + 1}\'s question is not the paper\'s words')
+                return []
+            if any(mark(t) for t in range(got[2] + 1, got[3])):
+                self.problems.append(f'{u.label}: split card {j + 1}\'s words hold a mark the paper prints inside them')
+                return []
+            card_rows, total = self._rows(u, ledger_rows(u, g))
+            if card_rows is None:
+                return []
+            acc, first = 0, ti
+            while ti < len(want) and acc < total and not g.get('by_mark'):
+                acc += want[ti]
+                ti += 1
+            if acc != total or not total:
+                # ... or the mark the paper prints straight after its words, where the scheme's tariff for it does not
+                # read ("Explain the underlined terms. (12)" over a tariff glued into the reprint, "2×3 and 5, 1 or 6",
+                # 2022 Ordinary Q8(a)): the paper's own figure for the ask.
+                ti = first
+                t = got[3] + 1
+                while t < len(P.toks) and t <= got[3] + 8 and not mark(t) and P._is_short(P.owner[t]):
+                    t += 1
+                if not (t < len(P.toks) and mark(t) and int(P.toks[t]) == total):
+                    self.problems.append(f'{u.label}: split card {j + 1} pays {total}, not the next of the scheme\'s '
+                                         f'tariffs ({" + ".join(tariffs[first:]) or "none left"}) nor the paper\'s mark '
+                                         f'after its words')
+                    return []
+                by_mark = True
+            for x in card_rows:
+                if x.get('verbatim') == '__ASK__':
+                    x['verbatim'] = got[0]
+            names.append(re.sub(r'[\s,.;:?]+$', '', ' '.join(SENTENCES.split(got[0])[0].split()[:8])))
+            stem = ' '.join(stems)
+            c = self._piece(card, j, names[-1], got[0], stem, card_rows, total, [P.page_of(got[2])])
+            c['_ctx'] = (q, a, got[0], stem, ' '.join(x.get('verbatim', '') for x in card_rows), False)
+            self._dress(u, c, {**({'topic': topic} if topic else {}), **g, '_page': P.page_of(got[2])})
             pieces.append(c)
-        self.split[leaf] = subs
+        if ti != len(want) and not by_mark:
+            self.problems.append(f'{u.label}: the split cards pay {sum(want[:ti])} of the scheme\'s tariffs '
+                                 f'{" + ".join(tariffs)}')
+            return []
+        if len(set(names)) != len(names):
+            self.problems.append(f'{u.label}: two split cards open with the same words')
+            return []
+        return pieces
+
+    def _further(self, u, rows, card, stems):
+        """A part one closing prices with its sibling (a joint card) whose further asks the scheme prices apart:
+        "(ii) a beta-particle?" in the joint "6, 3", then "How can a stream of moving alpha-particles be deflected?
+        6" (2021 Ordinary p16). Each further ask is a card of its own (ids -2, -3 ..., the joint holding the part's
+        first ask), its words lifted from the paper, its rows read from the lines under it, paying its tariff."""
+        d, P = self.draft, self.draft.paper
+        # The further asks with tariffs of their own are carded; one with none is priced by the joint's closing, its
+        # lines the joint's ("What is the difference ...?" under "first correct …9, second correct …9, third correct
+        # …6", 2022 Ordinary Q4(c)), and goes with the ask before it.
+        priced = [i for i, f in enumerate(u.further) if f[2]]
+        if not priced or priced != list(range(priced[0], len(u.further))):
+            self.problems.append(f'{u.label}: a further ask of a jointly priced part without a tariff of its own')
+            return []
+        starts = [u.further[i][0] for i in priced]
+        ends = starts[1:] + [len(u.reprint)]
+        tariffs = [u.further[i][2] for i in priced]
+        seg_of, k = {}, 0
+        for x in u.answers:
+            seg_of[id(x)] = k
+            if x.brk:
+                k += 1
+        src = {id(r): s for r, s in d.src}
+        per = [[] for _ in starts]
+        for r in rows:
+            ks = {seg_of.get(id(x)) for x in src.get(id(r), [])}
+            if len(ks) != 1 or None in ks or ks.pop() - 1 < priced[0]:
+                self.problems.append(f'{u.label}: a further ask\'s row read across two asks, or the joint\'s')
+                return []
+            per[next(iter({seg_of.get(id(x)) for x in src.get(id(r), [])})) - 1 - priced[0]].append(r)
+        pieces, after = [], self.at.get(u.key, 0)
+        q, a = u.key[:2]
+        for i, (s0, s1) in enumerate(zip(starts, ends)):
+            hit = P.lift(' '.join(t for _, t in u.reprint[s0:s1]), after=after)
+            if not hit or hit[1] < 0.85:
+                self.problems.append(f'{u.label}: a further ask\'s words are not found in the paper')
+                return []
+            after = hit[3]
+            card_rows, total = self._rows(u, per[i])
+            if card_rows is None or total != PCC.tariff_total([tariffs[i]]):
+                self.problems.append(f'{u.label}: a further ask pays {total} against its tariff {tariffs[i]}')
+                return []
+            words = re.sub(r'[\s,.;:?]+$', '', ' '.join(SENTENCES.split(hit[0])[0].split()[:8]))
+            # The statements the part prints before this ask are its data ("A student noted that the length of the
+            # liquid ... was 2.0 cm in an ice-water mixture and 10.2 cm in the steam above boiling water.", 2022 OL Q4(c)).
+            before = P.lift(' '.join(t for _, t in u.reprint[:s0]), after=max(0, self.at.get(u.key, 0) - 5))
+            data = [x for x in SENTENCES.split(before[0])[1:] if not x.endswith('?') and not ASKS.match(x)] \
+                if before and before[1] >= 0.85 else []
+            stem = ' '.join(stems + data)
+            c = self._piece(card, i + 1, words, hit[0], stem, card_rows, total, [P.page_of(hit[2])])
+            c['_ctx'] = (q, a, hit[0], stem, ' '.join(x.get('verbatim', '') for x in card_rows), False)
+            pieces.append(c)
         return pieces
 
     def _words(self, u, words):
@@ -792,6 +1189,11 @@ class Sitting:
             card['figureKey'] = key
         else:
             card['questionFigureKey'] = key
+            # The app reads a question figure as the printed ask and hides the card's typed words unless told it is
+            # not (SessionScreen: questionFigure.includesPrompt !== false). These crops are the paper's figures, so
+            # the words stay; 'prompt': True marks a crop that does print the whole ask. (10 Dec 2026: 2026 HL
+            # Q4(b)(iv) and 14 other live cards showed a figure and no question.)
+            card['questionFigureIncludesPrompt'] = bool(f.get('prompt'))
             if f.get('labels'):
                 card['labelKey'] = [{'letter': a, 'meaning': b, 'askedInThisQuestion': c} for a, b, c in f['labels']]
 
@@ -860,6 +1262,30 @@ class Sitting:
             else:
                 total += worth
             out.append(row)
+        # A card shows at most six required rows (MAX_ROWS, test/markBankDeck "structural caps"). Where the scheme's
+        # alternative routes take a card past six (2023 HL Q5(b)(i): Ohm's law in five forms, two halves each), the
+        # LAST routes' rows are joined, one row per route: the scheme's own lines side by side, the marks their printed
+        # sum, the split said in a note. The first route keeps its split. Nothing is dropped or divided.
+        if len(out) > 6 and routes and all(r['kind'] != 'anyN' for r in out):
+            order = list(dict.fromkeys(r['route'] for r in out if r.get('route')))
+            for name in reversed(order[1:]):
+                if len(out) <= 6:
+                    break
+                grp = [r for r in out if r.get('route') == name]
+                if len(grp) < 2 or any(r['marks'] is None or r.get('ask') or r.get('unprinted') for r in grp):
+                    continue
+                text = ' '.join(r['verbatim'] for r in grp)
+                notes = [r['contextNote'] for r in grp if r.get('contextNote')]
+                joined = {'id': grp[0]['id'], 'kind': grp[0]['kind'], 'verbatim': text,
+                          'marks': sum(r['marks'] for r in grp), 'route': name,
+                          'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
+                                                           f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+                at = out.index(grp[0])
+                out = [r for r in out if r not in grp]
+                out.insert(at, joined)
+                self.md_extra.append(text)
+            for i, r in enumerate(out, 1):
+                r['id'] = f'r{i}'
         if routes:
             vals = set(routes.values())
             if len(vals) != 1:
@@ -872,9 +1298,13 @@ class Sitting:
         leaves, texts = self.leaves, self.leaf_texts
         keys = set()
         for c in self.cards:
-            m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)((?:\([^)]+\))*)', c['questionRef'])
+            m = re.match(r'^\d{4} (?:HL|OL) Q(\d+)((?:\([^)]+\))*)(?:–\(([ivx]+)\))?', c['questionRef'])
             toks = re.findall(r'\(([^)]+)\)', m.group(2))
             keys.add((int(m.group(1)),) + tuple(toks))
+            if m.group(3) and toks and toks[-1] in PCC.PS.ROMANS:
+                # A joint card of romans filed at the first of them (D7): "2021 OL Q6(b)(i)–(ii)" covers both.
+                for r in PCC.PS.ROMANS[PCC.PS.ROMANS.index(toks[-1]) + 1:PCC.PS.ROMANS.index(m.group(3)) + 1]:
+                    keys.add((int(m.group(1)),) + tuple(toks[:-1]) + (r,))
         missing = []
         for leaf in leaves:
             q, letter, roman = leaf[-3], leaf[-2], leaf[-1]
@@ -883,7 +1313,34 @@ class Sitting:
                 missing.append('Q' + str(q) + ''.join(f'({x})' for x in want))
         # Printed letter totals: "(27)" at the end of a letter's last part.
         totals = {}
-        for leaf in leaves:
+        if self.draft.scheme.era == 'A' and self.year not in PCC.PP.LIVE_YEARS and self.year <= 2022:
+            # (D13, D4) The older papers print a mark after each group of asks, wherever the group ends: inside a
+            # leaf ("Explain the underlined terms. (12) State the number of (i) protons ... (18)", 2022 Ordinary
+            # Q8(a)), in the letter's own words above its romans ("State Ohm's law. (6)", 2021 Higher Q6(b); "(9)"
+            # after the principle of conservation of momentum, 2021 Ordinary Q6(a)), or followed by a figure's labels
+            # ("(18) A O2 B Figure 23", 2022 Ordinary Q12(a)). Every mark standing apart in the letter's own text and
+            # its leaves' texts is added (paper.TRAILING_MARK_SUBJECTS gives a part the words
+            # and marks printed after its first sentence). The 2023 sitting, carded under the check below, keeps it.
+            # (... or after a list of the paper's terms, "... lone pairs NH3 bond pairs v-shaped (21)", 2021 Ordinary
+            # Q12(b): a mark is a bracketed number standing apart, never "53(5)".)
+            mark = re.compile(r'(?:(?<=\s)|^)\((\d{1,3})\)(?=\s|$)')
+            leafset = set(leaves)
+            for key, t in texts.items():
+                q, a = key[-3], key[-2]
+                if key not in leafset and (key[-1] is not None or not any(x[-3:-1] == (q, a) for x in leaves)):
+                    continue
+                t = ' '.join(t) if isinstance(t, list) else (t or '')
+                if key not in leafset:
+                    # (A letter's own words stop where its inline romans start: "Define (i) potential energy, (ii) work.
+                    # (6)" is (i)'s and (ii)'s text too, 2016 Higher Q6(a).)
+                    t = re.split(r'\(\s*i\s*\)', t)[0]
+                got = [int(x.group(1)) for x in mark.finditer(t)]
+                if got:
+                    totals[(q, a)] = totals.get((q, a), 0) + sum(got)
+            leaves_for_end = []
+        else:
+            leaves_for_end = leaves
+        for leaf in leaves_for_end:
             t = ' '.join(texts.get(leaf, []) if isinstance(texts.get(leaf), list) else [texts.get(leaf) or ''])
             live = self.year in PCC.PP.LIVE_YEARS
             # The total at the leaf's end, a figure's labels after it or not ("How was A rinsed before filling it

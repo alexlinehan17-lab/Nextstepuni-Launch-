@@ -47,11 +47,15 @@ QHEAD = re.compile(r'^(?:QUESTION|Question)\s+(\d{1,2})\b\.?\s*|^(\d{1,2})\s*\.\
 # ... a closing alone on its row: "Any one method", "Any one other use", "Any two" (2024 Ordinary). A criterion
 # ("Any six points plotted correctly  [6]", 2024 Ordinary Q5(a)(ii)) names more than the thing counted.
 ANY_LINE = re.compile(r'^(?:\.{0,2}etc\.?\s+)?any\s+(?:\d|one|two|three|four|five|six)\b(?:\s+[a-z]+){0,2}$', re.I)
+# The older schemes' dot leaders before a mark: "…", "...", and (D6) an ellipsis with a stop or two after it or the
+# ellipsis set twice: "second correct….3" (2022 Higher p17, Q5(a)), "composition of the two particles … second correct….3"
+# (2021 Ordinary p16, Q6(b)), "third correct ……3" (2022 Ordinary p25). Read as words, the mark was lost.
+DOTS = r'(?:…+\.{0,4}|\.{2,5})'
 # Era A cells: "…3", "...3", "…(–1)", and the ordered closing line.
-DOT_CELL = re.compile(r'(?:…|\.{2,4})\s*\(?\s*([–-]?\d{1,2})\s*\)?\s*$')
+DOT_CELL = re.compile(DOTS + r'\s*\(?\s*([–-]?\d{1,2})\s*\)?\s*$')
 # ... and in the older era also a count of items at a price, "any two reflected rays correctly drawn …2×6"
 # (2023 Ordinary p10).
-DOT_CELL_A = re.compile(r'(?:…|\.{2,4})\s*\(?\s*([–-]?\d{1,2}(?:\s*[×x]\s*\d{1,2})?)\s*\)?\s*$')
+DOT_CELL_A = re.compile(DOTS + r'\s*\(?\s*([–-]?\d{1,2}(?:\s*[×x]\s*\d{1,2})?)\s*\)?\s*$')
 ORDERED = re.compile(r'(first|1st)\s+correct\s*(?:…|\.{2,4})\s*(\d{1,2})', re.I)
 ORDERED_ALL = re.compile(r'(first|second|third|fourth|fifth|sixth|next|1st|2nd|3rd|4th|other|each other|remaining)'
                          r'\s+(?:two\s+|three\s+)?correct\s*(?:…|\.{2,4})\s*(\d{1,2})', re.I)
@@ -61,12 +65,17 @@ ORDERED_ALL = re.compile(r'(first|second|third|fourth|fifth|sixth|next|1st|2nd|3
 # ... and "any two …4, 2", the steps listed in order (2023 Ordinary p17, Q7(a), at the answer line's right).
 ANY_CLOSE_A = re.compile(r'\bany\s+(one|two|three|four|five|six|\d)(?:\s+correct)?\s*(?:…\.?|\.{2,4})\s*'
                          r'(?:\d\s*[×x]\s*)?(\d{1,2}(?:\s*,\s*\d{1,2})*)$', re.I)
-ORDERED_A = re.compile(r'\b(first|1st)(?:\s+part)?\s+correct\b[^…\d]{0,25}?(?:…|\.{2,4})\s*(\d{1,2})', re.I)
+# (D5) ... and across the parts it names: "first part of (iii), (iv) and (v) correct …6, second part …2, last part …1"
+# (2021 Ordinary p8, under Q2(b)(v)): read as an answer line, the three parts' joint card was scored on its "…1".
+ORDERED_A = re.compile(r'\b(first|1st)(?:\s+part)?(?:\s+of\s+[^…\d.]{0,40}?)?\s+correct\b[^…\d]{0,25}?' + DOTS
+                       + r'\s*(\d{1,2})', re.I)
 # (A later step may price several items, count × price: "subsequent …3×2" three more at 2 (2023 Ordinary p26, "any
-# six: first correct …9, second …6, third …3, subsequent …3×2"), "other three ...3×3" (2016 Higher p23).)
+# six: first correct …9, second …6, third …3, subsequent …3×2"), "other three ...3×3" (2016 Higher p23); and a last
+# step printed with no dots, "third correct ……3, fourth correct 3" (2022 Ordinary p25, D17).)
 ORDERED_ALL_A = re.compile(r'\b(first|second|third|fourth|fifth|sixth|next|1st|2nd|3rd|4th|other|each other|remaining|'
-                           r'subsequent)'
-                           r'(?:\s+(?:two|three))?(?:\s+part)?(?:\s+correct\b)?[^…\d]{0,25}?(?:…|\.{2,4})\s*'
+                           r'subsequent|last)'
+                           r'(?:\s+(?:two|three))?(?:\s+part)?(?:\s+of\s+[^…\d.]{0,40}?)?(?:\s+correct\b)?'
+                           r'(?:[^…\d]{0,25}?' + DOTS + r'|(?<=correct)\s+(?=\d))\s*'
                            r'(\d{1,2}(?:\s*[×x]\s*\d{1,2})?)',
                            re.I)
 
@@ -164,6 +173,11 @@ def symbol_text(text, font):
         # in no other paper or scheme. Wingdings prints no letters.)
         return text.replace('\uf0e0', '\u2192').replace('\u00c6', '\u2192')
     return text
+
+
+def _toks(text):
+    """Word and number tokens, lower case (the census check of D1/D15)."""
+    return re.findall(r'[0-9]+|[a-z][a-z0-9]*', text.lower())
 
 
 def _word_bullet(spans):
@@ -606,7 +620,11 @@ class Scheme:
         # column, and only in the older era; a row holding several numbers is a
         # TABLE row ("r (degrees) 20 26 33 38 42 44"), never a cell.
         if self.era_hint == 'A' and (TARIFF.match(t) or TARIFF_A.match(t)) and s.x0 >= 0.5 * self.width:
-            if row is not None and sum(1 for o in row.segs if re.fullmatch(r'[\d.,\s×x]+', o.text.strip())) > 1:
+            # (A nuclide's raised or lowered number in the row, set small, is not a table's number: "How many (i)
+            # protons, (ii) neutrons are there in ¹¹₅B?  4, 2", 2021 Ordinary p19, kept its tariff as words.)
+            big = max(o.size for o in row.segs) if row is not None else 0
+            if row is not None and sum(1 for o in row.segs if re.fullmatch(r'[\d.,\s×x]+', o.text.strip())
+                                       and o.size >= 0.85 * big) > 1:
                 return False
             if s.x0 >= 0.8 * self.width:
                 return True
@@ -705,6 +723,14 @@ class Scheme:
                 # atomic number of "B" in "How many (i) protons, (ii) neutrons, are in an atom of ¹¹₅B?" (2011 Ordinary
                 # p14). Read as an answer line it ran into (i)'s cell, a false joint card.
                 continue
+            if self.era == 'A' and not any(self._is_cell_seg(s, r) for s in segs) \
+                    and any(self._nuclide_numbers_of(r, nb) for nb in (prv, nxt)):
+                # (D2) ... and the raised and lowered numbers of a nuclide set in the reprint's line, a row of their own
+                # just above or below it: "²³⁵ ¹ ¹⁴⁴ ⁸⁹ ¹" over and "₉₂ ₀ ₅₆ w ₀" under "Consider the nuclear reaction:
+                # U + n → Ba + Kr + x n + energy." (2021 Higher scheme p19, Q6(d)). Read as answer lines they took
+                # the reprint line with them when re-read (_stack_fractions) and the second reaction's words became
+                # an answer, so the letter's six asks were read as eight. The paper gives the ask's words.
+                continue
             if self.era == 'A':
                 segs = [s for s in segs if not self._hidden(s)]
                 if not segs:
@@ -799,6 +825,34 @@ class Scheme:
                 if is_roman and letter is not None or (is_roman and letter is None and tok != 'i'):
                     if roman is not None and tok == 'a':
                         pass
+                    if self.era == 'A' and tok == roman and roman in ROMANS[1:-1] and (q, letter, tok, None) in units \
+                            and units[(q, letter, tok, None)].answers:
+                        # (D1) The open roman printed AGAIN over a new ask in the reprint's type, its answers already
+                        # read: the scheme misnumbered one of the two, where the paper's census counts a roman the
+                        # scheme has not opened and holds the words of each ask under its own number. "(vi) State a
+                        # safety precaution taken during this preparation.  6" after (vi)'s drawing (2021 Higher
+                        # scheme p30): the paper prints (vii), so the repeated marker is the next roman. "(vii) Copy,
+                        # complete and balance the chemical equation ..." then "(vii) Use the data to calculate ..."
+                        # (2012 Ordinary p17): the paper prints the equation as (vi), so the FIRST was misnumbered and
+                        # the open unit takes the roman before it. Read as a restart, the two asks were one unit. (A
+                        # roman repeated before its answers, in regular type, labels the answer and is read as
+                        # before; a second run of romans whose words the census does not hold so, "(i) velocity,
+                        # (ii) acceleration," then "(i) the acceleration of the walrus", 2013 Ordinary p6, too.)
+                        words_seg = segs[0] if head[mm.end():].strip() else (segs[1] if len(segs) > 1 else None)
+                        new_words = head[mm.end():].strip() or (segs[1].text if len(segs) > 1 else '')
+                        prv_r, nxt_r = ROMANS[ROMANS.index(tok) - 1], ROMANS[ROMANS.index(tok) + 1]
+                        open_u = units[(q, letter, tok, None)]
+                        if words_seg is not None and words_seg.bold:
+                            if (q, letter, prv_r) in self._leaves() and (q, letter, prv_r, None) not in units \
+                                    and self._census_holds((q, letter, prv_r), ' '.join(t for _, t in open_u.reprint)) \
+                                    and self._census_holds((q, letter, tok), new_words):
+                                del units[(q, letter, tok, None)]
+                                open_u.key = (q, letter, prv_r, None)
+                                units[open_u.key] = open_u
+                                order[order.index((q, letter, tok, None))] = open_u.key
+                            elif (q, letter, nxt_r) in self._leaves() and (q, letter, nxt_r, None) not in units \
+                                    and self._census_holds((q, letter, nxt_r), new_words):
+                                tok = nxt_r
                     if self.era == 'A' and roman in ROMANS and tok in ROMANS \
                             and ROMANS.index(tok) <= ROMANS.index(roman) and (q, letter, tok, None) in units:
                         restart = tok
@@ -933,6 +987,25 @@ class Scheme:
                     u.tariffs.append(ctext)
                 continue
             if self.era == 'A' and reprint and u.answers and ctext and cells[0].bold and not btext.startswith('['):
+                opened = self._unnumbered_roman(q, letter, roman, units, u, btext)
+                if opened:
+                    # (D3) The scheme reprints a roman WITHOUT its number: "How much potential energy was required to
+                    # raise a space shuttle ...?  2×3" after the letter's own asks (2021 Higher scheme p17, Q6(a)), the
+                    # paper's (i), then its (ii) and (iii) likewise. Read as further asks of the letter, the three
+                    # romans and the letter's two asks were one 33-mark card. Where the census's next roman of the
+                    # letter is not yet read and its words (from the paper) are these lines', they open that roman;
+                    # the statements above them stay the tail the next part's lead-in is carried from.
+                    nr, keep = opened
+                    words = u.answers[len(u.answers) - keep:] if keep else []
+                    if keep:
+                        del u.answers[len(u.answers) - keep:]
+                    roman, sub, roman_x = nr, None, None
+                    u = unit()
+                    u.pages.add(r.page)
+                    u.reprint += [(a.page, a.text) for a in words] + [(r.page, btext)]
+                    u.tariff = ctext
+                    u.tariffs.append(ctext)
+                    continue
                 # A further ask printed inside the same part after its answers, with its own tariff ("What is
                 # the SI unit of potential difference?  3" under (a)'s answers, 2016 Higher scheme p11; the
                 # paper prints both asks in (a) with one total).
@@ -959,10 +1032,12 @@ class Scheme:
             wordy = len(re.findall(r'[A-Za-z]{3,}', btext)) >= 1
             note = wordy and '=' not in btext and (btext.startswith('[') or (
                 btext.startswith('(') and btext.endswith(')') and not re.match(r'^\(\s*[\w.]{1,6}\s*\)', btext)))
-            if note and self.era == 'B' and btext.startswith('(') and _closes_at(btext) != len(btext) - 1:
+            if note and btext.startswith('(') and _closes_at(btext) != len(btext) - 1:
                 # ... only where ONE bracket holds the whole line: "(It provides) oxygen (to breathe)" (2024 Ordinary
                 # Q12(b)(iv)) and "(in a closed system ) momentum before equals momentum after / (in a closed
-                # system)" (Q6(a)(i)) are answers with their optional words bracketed.
+                # system)" (Q6(a)(i)) are answers with their optional words bracketed. (D11) So in the older layout:
+                # "(behaves as a) wave / (has) wave (properties)" (2022 Higher Q6(b)(ii)), "(both have an) OH or
+                # hydroxyl (group)" (2022 Ordinary Q7(q)) were read as notes and their menus lost an option.
                 note = False
             ordered = None
             if self.era == 'A':
@@ -987,6 +1062,17 @@ class Scheme:
                 if first:
                     ordered = [x for m in ORDERED_ALL_A.finditer(full[first.start():]) for x in _steps(m.group(2))]
                     note = False
+                    above = next((a for a in reversed(u.answers) if not a.note), None)
+                    if above is not None and above.cell and not re.search(DOTS, above.cell) and ',' in above.cell \
+                            and [int(x) for x in re.findall(r'\d+', above.cell)] == ordered:
+                        # (D12) The ask's tariff printed in the answers' type at the right of the answer above the
+                        # closing (a note between them or not), "BO₃³⁻   6, 3, 2, 1" over "first correct …6, second correct …3, third correct…2,
+                        # fourth correct…1" (2022 Higher p27, Q9(a)): the closing's own steps, not that line's price
+                        # (read as its cell it was unreadable and refused the letter).
+                        if not u.tariffs:
+                            u.tariff = above.cell
+                            u.tariffs.append(above.cell)
+                        above.cell = None
                     # (The closing may open its own bracket, "[first correct…5,second correct…1]", its "[" left on the
                     # words before it: "increasing number of protons [", 2013 Higher Q7(d); and what stands before it
                     # may be a bracketed remark, a note: "[reversed …3]", Q7(a).)
@@ -1007,7 +1093,12 @@ class Scheme:
                     prev.ordered += [x for m in ORDERED_ALL_A.finditer(full) for x in _steps(m.group(2))]
                     prev.text += ' ' + full
                     continue
-                if not ordered and prev is not None and prev.note and prev.text.count('[') > prev.text.count(']'):
+                # (D16: only a note that stops mid-bracket, not one that ends on its closing bracket: "[reflection
+                # instead of refraction …(–1) [sines omitted (–3)]", its first bracket never closed, swallowed "and"
+                # and "the incident ray or beam, the refracted ray or beam and the normal in the same plane …6", the
+                # second law of refraction, 2022 Ordinary p11.)
+                if not ordered and prev is not None and prev.note and prev.text.count('[') > prev.text.count(']') \
+                        and not (self.year <= 2022 and prev.text.rstrip().endswith(']')):
                     # A note wrapped onto a second line ("[if 80 km per hour given instead of km per minute, allow
                     # calculation based on 1.3, 1.33, 1.333," / "to give 3.462, 3.383, 3.376, respectively]",
                     # 2023 Higher p5): one note.
@@ -1030,7 +1121,7 @@ class Scheme:
                     if len(re.findall(r'[A-Za-z]{3,}', inner)) >= 2:
                         note = True
                     elif (btext.endswith(']') or (']' in btext and not ctext)) \
-                            and (re.search(r'(?:…|\.{2,})\s*\(?\s*\d', inner)
+                            and (re.search(DOTS + r'\s*\(?\s*\d', inner)
                                  or re.search(r'\(\s*[–−-]\s*\d\s*\)', inner)):
                         # (... or one followed on its line by the next remark's opening bracket: "[reversed …3] [",
                         # 2013 Higher Q7(a).)
@@ -1056,6 +1147,8 @@ class Scheme:
             u.answers.append(Answer(btext, ctext, r.page, box, note=note, ordered=ordered, math=mathy, stray=stray))
         out = [units[k] for k in order]
         if self.era == 'A':
+            self._renumber_romans(out)
+            self._letter_a(out)
             for u in out:
                 # (S13) The scheme answers in a ruled table, its cells read as lines ("Method 1 Method 2 Method 3",
                 # "dip wire in solid spray solution …3", the flame tests of 2023 Higher p25 and 2018 Higher): two or
@@ -1097,9 +1190,104 @@ class Scheme:
         """The paper census's leaves as (q, letter, roman), read once (older era only)."""
         if not hasattr(self, '_leaf3'):
             import paper_census as CEN
-            parts, _, _ = CEN.census_merged(SUBJECT, self.year, self.level)
+            parts, texts, _ = CEN.census_merged(SUBJECT, self.year, self.level)
             self._leaf3 = {tuple(k[-3:]) for k in CEN.leaves_of(parts)}
+            self._leaf_text = {tuple(k[-3:]): ' '.join(t) if isinstance(t, list) else (t or '')
+                               for k, t in texts.items()}
         return self._leaf3
+
+    @staticmethod
+    def _nuclide_numbers_of(r, nb):
+        """Whether row r is only the raised or lowered numbers (and single maths letters) of a nuclide set in the
+        reprint line nb just below or above it: same page, baselines under 7 points apart, r within nb's width, nb
+        set in the reprint's bold type with words, and r holding no word of two letters (D2)."""
+        if nb is None or nb.page != r.page or not 0 < abs(nb.base - r.base) < 7:
+            return False
+        if not re.fullmatch(r'[\s\d⁰-⁹₀-₉⁺⁻₊₋?.,+\U0001D400-\U0001D7FF]+', r.text) or re.search(r'[A-Za-z]{2}', r.text):
+            return False
+        if not re.search(r'[\d⁰-⁹₀-₉\U0001D7CE-\U0001D7FF]', r.text):
+            return False
+        words = [s for s in nb.segs if s.bold and len(re.findall(r'[A-Za-z]{2,}', s.text)) >= 2]
+        return bool(words) and min(s.x0 for s in words) <= r.x0 and r.segs[-1].x1 <= max(s.x1 for s in nb.segs) + 2
+
+    def _unnumbered_roman(self, q, letter, roman, units, u, btext):
+        """(D3) (the roman, how many of u's trailing reprint-type lines are its words) where the lines ending in btext
+        are the census's next unread roman of the letter printed without its number, else None: the roman's words
+        (its census text, from the paper, its mark left out) are found in these lines at 85%, and one of them opens
+        on the roman's first three words."""
+        if letter is None or roman not in [None] + ROMANS[:-1]:
+            return None
+        nr = ROMANS[0] if roman is None else ROMANS[ROMANS.index(roman) + 1]
+        if (q, letter, nr) not in self._leaves() or (q, letter, nr, None) in units:
+            return None
+        leaf = _toks(re.sub(r'\(\s*\d{1,3}\s*\)', ' ', self._leaf_text.get((q, letter, nr), '')))
+        tail = []
+        for a in reversed(u.answers):
+            if not a.reprint_like:
+                break
+            tail.insert(0, a)
+        lines = [a.text for a in tail] + [btext]
+        mine = set(_toks(' '.join(lines)))
+        if len(leaf) < 4 or sum(1 for t in leaf if t in mine) < 0.85 * len(leaf):
+            return None
+        for i, t in enumerate(lines):
+            if _toks(t)[:3] == leaf[:3]:
+                return nr, len(tail) - i
+        return None
+
+    def _letter_a(self, out):
+        """(D17) The scheme prints a question's first part without its "(a)": 2022 Ordinary Q9 runs from "Hydrogen
+        produced by the electrolysis of acidified water ..." through "What gas is collected at (i) A," and "(ii) B?"
+        straight into "(b)" (scheme p25). Its romans read as romans of a letterless Q9, which the paper's census does
+        not hold. Where the census holds those romans under (a) and none under the question, no unit of the question
+        is lettered (a), and the last roman's words are the census's, the question's unlettered units are (a)'s."""
+        if self.year > 2022:
+            return
+        leaves = self._leaves()
+        for q in sorted({u.key[0] for u in out}):
+            mine = [u for u in out if u.key[0] == q]
+            bare = [u for u in mine if u.key[1] is None]
+            romans = [u for u in bare if u.key[2] is not None]
+            if not romans or any(u.key[1] == 'a' for u in mine) \
+                    or any(k[0] == q and k[1] is None and k[2] is not None for k in leaves) \
+                    or not all((q, 'a', u.key[2]) in leaves for u in romans) \
+                    or not self._census_holds((q, 'a', romans[-1].key[2]), ' '.join(t for _, t in romans[-1].reprint)):
+                continue
+            for u in bare:
+                u.key = (q, 'a') + u.key[2:]
+
+    def _census_holds(self, leaf, words):
+        """Whether the paper's census leaf (q, letter, roman) holds these printed words: 85% of their word tokens
+        (three at least) are in the leaf's own text (read from the paper)."""
+        self._leaves()
+        mine = _toks(words)
+        text = set(_toks(self._leaf_text.get(leaf, '')))
+        return len(mine) >= 3 and sum(1 for t in mine if t in text) >= 0.85 * len(mine)
+
+    def _renumber_romans(self, out):
+        """(D15) The scheme numbers a letter's romans with a gap the paper does not print: 2022 Higher Q6(d) "(vi)
+        Define the half-life of a radioactive isotope." and "(vii) 6.25% of the radioactive isotope ..." after (iv)
+        (scheme p21), which the paper prints as (v) and (vi). Where a letter's romans skip one, the paper's census
+        counts as many romans as the scheme prints, numbered without a gap, and every renumbered roman's printed
+        words are found in the census leaf it moves to (its own words, from the paper), the scheme's romans take the
+        paper's numbers, in order. Anything else is left as read."""
+        leaves = self._leaves()
+        groups = {}
+        for u in out:
+            q, a, r, s = u.key
+            if r in ROMANS and s is None:
+                groups.setdefault((q, a), []).append(u)
+        for (q, a), us in groups.items():
+            have = [u.key[2] for u in us]
+            want = sorted((k[2] for k in leaves if k[:2] == (q, a) and k[2] in ROMANS), key=ROMANS.index)
+            idx = [ROMANS.index(r) for r in have]
+            if have == want or len(have) != len(want) or want != ROMANS[:len(want)] or idx != sorted(set(idx)) \
+                    or any(u.key[3] is not None for u in out if u.key[:2] == (q, a) and u.key[2] is not None):
+                continue
+            moved = [(u, w) for u, w in zip(us, want) if u.key[2] != w]
+            if all(self._census_holds((q, a, w), ' '.join(t for _, t in u.reprint)) for u, w in moved):
+                for u, w in moved:
+                    u.key = (q, a, w, None)
 
     def _in_figure(self, page, box):
         """Whether `box` sits inside a drawn figure on the scheme page: a cluster of eight or more vector

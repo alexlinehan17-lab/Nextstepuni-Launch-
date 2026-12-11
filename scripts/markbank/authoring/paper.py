@@ -248,6 +248,15 @@ MISPRINTS = {
     ('biology', 2011, 'ol'): [
         ('(c) (30, 30)', lambda t: t[len('(c) '):]),
     ],
+    # 2022 HL Physics and Chemistry page 4 (rendered and looked at, 10 Dec 2026) prints Question 4's second part
+    # "Under a microscope it was observed that tiny pollen grains ..." with the head "5." where "(b)" belongs (the
+    # scheme, p13, numbers it 4(b)), and the text layer sets the head of Question 4 as "4. a ( )", its marker's
+    # brackets after the letter. Read as printed, (a)'s romans filed under Q3(c), the pollen grains opened a
+    # letterless Q5 that took Q4(c) too, and the real Q5's (b) and (c) were read into Q5(a).
+    ('physics-and-chemistry', 2022, 'hl'): [
+        ('4. a ( )', lambda t: '4. (a)' + t[len('4. a ( )'):]),
+        ('5. Under a microscope it was observed', lambda t: '(b)' + t[2:]),
+    ],
 }
 # A question head the text layer welds onto the END of the block before it,
 # with no closed sentence between them for INLINE_QHEAD to split at: 2020 OL
@@ -352,6 +361,14 @@ BACKWARD_LETTER_IS_TEXT = {'biology'}
 # is unfinished ("Calculate how many") or opens in lower case; a letter of
 # theirs never does either.
 SUB_LETTER_SUBJECTS = {'physics-and-chemistry'}
+# The older Physics and Chemistry papers (2010-2022) set each sentence of a part as a block of its own and print the
+# part's mark "(21)" only after its last ask: once the part's first sentence closes, the blocks after it were filed
+# as the letter's stem, and the part's text stopped there (2022 Ordinary Q6(c) "Consider the descriptions in the
+# table about electromagnetic induction." without its matching ask, its demonstration ask or its "(21)" and "(12)";
+# 2021 Higher Q6(a)(iii) without "How much energy was converted ...? (21)"). Blocks after a sealed part that end, before
+# any new marker, in a block holding a mark are that part's words (they stay in the stem too; no part is added or
+# lost, only a part's text grows). Through the year named; the 2023 paper on is carded as read.
+TRAILING_MARK_SUBJECTS = {'physics-and-chemistry': 2022}
 # Subjects whose answer tables set several bare part markers in one block:
 # 2020 OL Biology Q5 labels the boxes under its cell drawings "(a)", "(b) (c)",
 # "(d)", "(e)", "(f) (g)", and a block reading "(b) (c)" was taken as one
@@ -1292,6 +1309,9 @@ class Paper:
                 false_heads.add(a)
 
         or_next = False          # a TRAILING OR, taking effect after its block
+        # (TRAILING_MARK_SITTINGS) the blocks printed after a sealed part, held until a mark closes them.
+        held = None
+        trailing_mark = subject in TRAILING_MARK_SUBJECTS and year <= TRAILING_MARK_SUBJECTS[subject]
         for index, text in enumerate(blocks):
             if or_next:
                 or_pending = or_part = True
@@ -1669,6 +1689,21 @@ class Paper:
                 self.parts[open_key].append(text)      # continuation
                 continue
 
+            if trailing_mark:
+                # See TRAILING_MARK_SUBJECTS: the blocks after a sealed part are held (and filed as stems, as
+                # before); a block holding the group's mark "(21)" before any new marker gives them all to the part.
+                if open_key:
+                    held = (open_key, q, letter, [])
+                if held is not None and held[1:3] == (q, letter):
+                    held[3].append(text)
+                    # (A mark stands apart: "Section 53(5)" in the closing copyright notice is not one.) The part may
+                    # print a second group after its first mark ("... (18)" then "Figure 14 shows ... State the net
+                    # charge on sphere Y after it was earthed. (15)", 2022 Ordinary Q6(d)): it is held on.
+                    if re.search(r'(?:^|(?<=[\s.?!:]))\(\s*\d{1,3}\s*\)', text):
+                        self.parts[held[0]].extend(held[3])
+                        held = (held[0], q, letter, [])
+                else:
+                    held = None
             if letter is None:
                 self.stems.setdefault((q, None), []).append(text)
             else:

@@ -45,10 +45,10 @@ def addends(cell):
     """[4, 2] for "[4+2]"; [3, 3, 3] for "[3 × 3]"; [2, 2, 2] for "[2×2 + 2]"; None if unreadable."""
     m = re.search(r'[\[(]\s*(\d{1,2}(?:\s*[+×x]\s*\d{1,2})*)\s*[\])]\s*$', cell.strip())
     if not m:
-        m = re.fullmatch(r'\s*(?:…|\.{2,4})\s*\(?\s*(\d{1,2})\s*\)?\s*', cell)
+        m = re.fullmatch(r'\s*' + PS.DOTS + r'\s*\(?\s*(\d{1,2})\s*\)?\s*', cell)
         if not m:
             # The older era's "…2×6": two items at 6.
-            m = re.fullmatch(r'\s*(?:…|\.{2,4})\s*(\d{1,2})\s*[×x]\s*(\d{1,2})\s*', cell)
+            m = re.fullmatch(r'\s*' + PS.DOTS + r'\s*(\d{1,2})\s*[×x]\s*(\d{1,2})\s*', cell)
             return [int(m.group(2))] * int(m.group(1)) if m else None
         return [int(m.group(1))] if m else None
     out = []
@@ -113,6 +113,15 @@ def menu_of(cell, texts):
 
 def strip_any(text):
     return ANY_INLINE.sub('', text).strip()
+
+
+def _without(items, drop):
+    """items with one of each of drop taken out, in order (a part's own tariffs, its further asks' taken away)."""
+    out, drop = list(items), list(drop)
+    for d in drop:
+        if d in out:
+            out.remove(d)
+    return out
 
 
 def card_id(year, level, key, deferred=False):
@@ -697,11 +706,18 @@ class Draft:
         # (... and a joint card's rows that are a drawn structure's letters, "H", "H H", "C C" (2011 Higher Q11(c),
         # the structures of methane and ethene): three or more rows of capitals alone.)
         letters = re.compile(r'^(?:[A-Z][a-z]?\s+)*[A-Z][a-z]?$')
+        # (... and a row holding a mark closing the reader could not read, its dot leader before the price: "first 3
+        # correct... 3×8, second three correct 3×1" over the matching table's answers (2014 Ordinary Q6(b), p13): read
+        # since D6 as words priced by the next line's cell, it made a 6-mark card of a 33-mark part.)
+        closing = re.compile(r'\bcorrect\b\s*' + PS.DOTS + r'\s*\d', re.I)
         for u in self.units:
             for r in self.rows.get(u.key, []):
                 texts = r['options'] if r['kind'] == 'anyN' else [r.get('text', '')]
                 if any(debris.match(t) for t in texts):
                     self._refuse([u], f'a row is the stray pieces of a formula ("{texts[0][:30]}")')
+                    break
+                if any(closing.search(t) for t in texts):
+                    self._refuse([u], f'a row holds a mark closing the reader cannot read ("{texts[0][:40]}")')
                     break
         for parent, j in list(self.joint.items()):
             if any(debris.match(r['text']) for r in j['rows']) \
@@ -748,6 +764,11 @@ class Draft:
         its ledger rather than carded."""
         for i, u in enumerate(self.units):
             tariffs = ([u.lead_tariff] if u.lead_tariff else []) + u.tariffs
+            if u.key in self.in_joint and u.further and u.tariffs and self.year not in PP.LIVE_YEARS:
+                # (A part one closing prices with its sibling, its own further ask priced apart: "(ii) a beta-particle?
+                # 6, 3" in the joint, then "How can a stream of moving alpha-particles be deflected?  6" (2021 Ordinary
+                # p16). Its own rows are the further asks' with tariffs of their own.)
+                tariffs = [f[2] for f in u.further if f[2]]
             want = tariff_total(tariffs)
             if want is None or u.key not in self.rows:
                 continue
@@ -770,7 +791,12 @@ class Draft:
         by_key = {u.key: u for u in self.units}
         for parent, j in list(self.joint.items()):
             parts = [by_key[k] for k in j['units'] if k in by_key]
-            want = tariff_total([t for p in parts for t in p.tariffs]) if all(p.tariffs for p in parts) else None
+            # (A part's further asks priced apart, their rows its own, are not the joint's: their tariffs are left out.
+            # Never the joint's own letter's: 2019 Higher Q6(d)'s stray nuclide line ran into (i)'s first cell.)
+            own = {p.key: (_without(p.tariffs, [f[2] for f in p.further if f[2]])
+                           if p.further and p.key != parent and self.rows.get(p.key) and self.year not in
+                           PP.LIVE_YEARS else p.tariffs) for p in parts}
+            want = tariff_total([t for p in parts for t in own[p.key]]) if all(own[p.key] for p in parts) else None
             if want is not None and want != j['total']:
                 del self.joint[parent]
                 for p in parts:
