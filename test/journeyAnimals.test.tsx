@@ -21,7 +21,7 @@ import { catalogue, isAnimalKind, tileBase, tileById } from '../functions/src/pa
 import { applyPaperCommand, createPaperIsland, paperSavedKind, paperTileKind, type PaperProgress } from '../functions/src/paperIslandModel';
 
 const everyAnimal = catalogue.filter(tile => tile.category === 'Animals');
-const animalIds = catalogue.map(tile => tile.id).filter(isAnimalKind);
+const animalIds = everyAnimal.map(tile => tile.id);
 
 describe('The animal tiles in the island shop', () => {
   const scrollTo = HTMLElement.prototype.scrollTo;
@@ -34,7 +34,7 @@ describe('The animal tiles in the island shop', () => {
   it('are the capybara and the 25 animals Alex chose, each with its own name and description', () => {
     expect(animals).toHaveLength(25);
     expect(everyAnimal.map(tile => tile.id)).toEqual(['capybara', ...animals.map(tile => tile.id)]);
-    expect(animalIds).toEqual(everyAnimal.map(tile => tile.id));
+    expect(animalIds.every(isAnimalKind)).toBe(true);
     expect(animals.slice(0, 6).map(tile => tile.id)).toEqual(['cow', 'hen', 'blackcat', 'duck', 'sheep', 'chihuahua']);
     expect(new Set(catalogue.map(tile => tile.id)).size).toBe(catalogue.length);
     expect(new Set(everyAnimal.map(tile => tile.name)).size).toBe(everyAnimal.length);
@@ -85,8 +85,9 @@ describe('The animal tiles in the island shop', () => {
     }
     expect(tileBase('otter')).toBe('water');
     expect(tileBase('cow')).toBe('meadow');
-    // Every other tile is saved as itself, with no appearance.
-    for (const tile of catalogue.filter(item => item.category !== 'Animals')) {
+    // Tiles without a standsOn appearance are saved as themselves. Shop category
+    // is independent: the reading statue uses an appearance in Little places.
+    for (const tile of catalogue.filter(item => !('standsOn' in item))) {
       expect(isAnimalKind(tile.id)).toBe(false);
       expect(paperSavedKind(tile.id)).toEqual({ kind: tile.id });
     }
