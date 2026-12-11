@@ -19,7 +19,7 @@ results_bytes = (a.captures / 'results.json').read_bytes()
 results = json.loads(results_bytes)
 assert len(results['results']) == results['batch']['expectedCases'] and not results['errors'] and not results['writes']
 batch = results['batch']
-assert len(set(batch['cardIds'])) in [3, 4]
+assert batch['cardIds'] == ['clas-2012-hl-t9ivc'] and batch['expectedCases'] == 2
 assert {(r['card'], r['flow']) for r in results['results']} == {
     (card, flow) for card in batch['cardIds'] for flow in ['normal', 'study']}
 width = batch['width']

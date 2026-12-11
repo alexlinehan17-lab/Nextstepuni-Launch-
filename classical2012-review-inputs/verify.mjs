@@ -18,8 +18,13 @@ const batchIndex = Number(process.env.REVIEW_BATCH);
 assert.ok(Number.isInteger(batchIndex) && batchIndex >= 0 && batchIndex < 8, 'Choose one of eight proposal batches');
 const reviewWidth = Number(process.env.REVIEW_WIDTH), reviewTheme = process.env.REVIEW_THEME;
 assert.ok([390, 1280].includes(reviewWidth) && ['light', 'dark'].includes(reviewTheme));
-const selectedCards = cards.slice(batchIndex * 4, (batchIndex + 1) * 4);
-assert.equal(selectedCards.length, batchIndex === 7 ? 3 : 4);
+assert.equal(batchIndex, 1);
+const selectedCards = cards.filter(card => card.id === 'clas-2012-hl-t9ivc');
+assert.equal(selectedCards.length, 1);
+const paperRegions = selectedCards[0].sourceMaterial.regions;
+assert.equal(paperRegions.length, 3);
+assert.ok(paperRegions.every(region => Math.abs((region.r[2] - region.r[0]) - (paperRegions[2].r[2] - paperRegions[2].r[0])) < 1e-12));
+assert.ok(paperRegions.slice(0, 2).every(region => region.h.length === 2));
 const batch = { index: batchIndex, count: 8, cardIds: selectedCards.map(card => card.id), width: reviewWidth, theme: reviewTheme, expectedCases: selectedCards.length * 2 };
 execFileSync('git', ['merge-base', '--is-ancestor', integration.footerMerge, integration.main]);
 execFileSync('git', ['merge-base', '--is-ancestor', integration.main, integration.canonicalHead]);
@@ -120,6 +125,14 @@ const readSource = async (frame, card, material, name) => {
     };
     const inspectPage = async (zoomLabel) => {
       await waitForRenderedPage();
+      if (material.label === 'PRINTED QUESTION') {
+        const sizes = await slide.locator('canvas').evaluateAll(nodes => nodes.map(node => ({
+          pixels: node.width, css: node.getBoundingClientRect().width,
+        })));
+        assert.equal(sizes.length, 3);
+        assert.ok(sizes.every(size => Math.abs(size.pixels - sizes[2].pixels) <= 1
+          && Math.abs(size.css - sizes[2].css) <= 1), `Preserve common printed scale: ${JSON.stringify(sizes)}`);
+      }
       const pan = slide.locator('.mb-source-reader-page-pan');
       const geometry = await pan.evaluate(el => ({ h: el.clientHeight, sh: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth }));
       assert.ok(geometry.h > 100 && geometry.w > 100);

@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-10T23:56:05.073942+00:00",
+  "at": "2026-12-11T00:17:55.045925+00:00",
   "canonicalHead": "1809e8c9e4875bae03e33c6baacab3bb43168ed1",
   "main": "1809e8c9e4875bae03e33c6baacab3bb43168ed1",
   "footerMerge": "8797df1ec5a756900dc3c99cc8d57a3b93d790d4",
-  "sourceHead": "d2c1cf6f00e9e6ddf98c1cd041d91d798ccac31a",
-  "cardsSha256": "ff9c51e95271c1c04e394f1da841501bc0eb01289fc9fc3b0aa11a2dcb816d5d",
+  "sourceHead": "820fcf3802951b89df69790d43aaece297a221ec",
+  "cardsSha256": "14e2ee67682f5c16cd8264586c663e25a93ca1e94ff1c4ee9a0a5f35333c2993",
   "proposalBindings": {
-    "higher-existing-shapes13-cards-proposal.json": "25de5a097fd1a13ceb3eb4c7850241ad63dec9980de46f765728d9bf83e38c90",
+    "higher-existing-shapes13-cards-proposal.json": "1a6b2ae1b88048fd5c1f43be805830eed9396038ac5ab2f2727adb0e7da43c0a",
     "ordinary-literature-whole18-cards-proposal.json": "0a448f4d610669eddf246cdd47960b0c9d555bd79e4f3b63d52f21c9fd6f9195"
   },
   "canonicalBindings": {
@@ -84,11 +84,11 @@
   "heldFiling": [
     "clas-2012-hl-t7ib"
   ],
-  "scope": "One source-only context correction with three unchanged batch peers in exact main574. The other30 proposal objects are unchanged. Independent source acceptance is pending. Rerun the complete95 component checks and batch1 Normal/Study in four modes, including actual original PDF fragments. No authored import, no shared product edits, no release acceptance. Never merge this branch.",
+  "scope": "Only the changed T9ivc reader coordinates and existing blank masks differ from prior1932. All95 component regressions remain required. Inspect all8 Normal/Study phone/laptop light/dark cases with a new equal rendered-width assertion for all3 source regions at fit and phone200percent. Other30 proposals and every product file remain exact. Prior32 automation passed; actual visual acceptance of the prior T9ivc reader remains held. No authored import, shared edit, release acceptance or harness merge.",
   "capturePlan": {
-    "cards": 4,
+    "cards": 1,
     "batches": 1,
-    "cases": 32,
+    "cases": 8,
     "widths": [
       390,
       1280
@@ -108,9 +108,12 @@
     ]
   },
   "proposalSourceFiles": {
-    "higher-existing-shapes13-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/higher-existing-shapes13-cards-proposal-context-v2.json",
+    "higher-existing-shapes13-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/higher-existing-shapes13-cards-proposal-context-v3.json",
     "ordinary-literature-whole18-cards-proposal.json": "scripts/markbank/authoring/reviews/classical-2012-original-preflight-20261210/ordinary-literature-whole18-cards-proposal.json"
   },
   "contextFindingSha256": "edc0a512155061383329701275dd6f93a062829d750708cbe59a5828a153e3a6",
-  "contextSuccessorSha256": "bbb7382b3875249983f7a6186fb07766109db3eabc8c590fc7c42bd0c4f41864"
+  "contextSuccessorSha256": "bbb7382b3875249983f7a6186fb07766109db3eabc8c590fc7c42bd0c4f41864",
+  "contextSourceIndependentSha256": "ee7a770534be1b15f9264b55f5bb1df7fbef57dd562f0ba9e35e33740f6a3323",
+  "readerScaleSuccessorSha256": "729022e3ad0251f3d27a924a259e25154fba7258e1c61b91f6476ea205e7d70a",
+  "readerScalePriorUiRun": 48677124626
 }
