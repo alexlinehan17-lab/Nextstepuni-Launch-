@@ -9,6 +9,10 @@ Reader pass 3 (10 Dec 2026): the census reads Q4 and Q5 as printed (paper.MISPRI
 Q7(o) at the letter (both romans answered under (ii)), reads the bracketed answers of Q6(b)(ii) and Q12(a)(iii),
 "second correct….3" (Q5(a)), Q9(a)'s tariff and closing, and numbers Q6(d)'s (v) and (vi) as the paper does. Parts
 holding several asks each priced with its own tariff are one card per ask (ruling of 10 Dec 2026).
+
+Final review (11 Dec 2026): Q12(b) one card per ask; an ask that only points back ("Justify your selection.", "Explain
+your reasoning.") stays on the card of the ask it explains (ruling of 11 Dec 2026): Q8(b)(v), Q12(d)(ii). Q5(d) stays
+one card for the same reason.
 """
 # The paper's own words, lifted for stems the reader carries wrongly.
 CIRCUITS = ('Consider the circuits shown in Figure 6 and Figure 7 each of which contains twelve identical 14.4 Ω '
@@ -31,7 +35,18 @@ FIG13 = {'page': 9, 'rect': (430, 100, 530, 448),
                 'with a tap near its narrow lower end; the letter X is printed beside the upper part of the tube.',
          'labels': [('X', 'the long graduated tube with a tap near its lower end', True)]}
 
+_INGENUITY = ('In April 2021 the tiny Mars helicopter Ingenuity, shown in Figure 1, became the first aircraft to make a '
+              'powered controlled flight on a planet other than Earth. The mass of Ingenuity on Earth is 1.80 kg. The '
+              'acceleration due to gravity on the surface of Mars is 3.72 m s–2.')
+
 LEDGER = {
+    # Q1(b): "What is (i) the mass, (ii) the weight, of Ingenuity on the surface of Mars?  2×3", both answers printed
+    # under (ii), the mass's line first ("1.80 (kg) …3") then the weight's ("1.80 × 3.72 = ... (N) …3"): the "2×3"
+    # lays one item on each roman, a card per roman (ruling of 11 Dec (2); reader pass 3 had made one card).
+    'Q1(b)(ii)': {'split': [
+        {'stem': [_INGENUITY], 'question': 'What is (i) the mass,', 'rows': [('pt', 0, 3)], 'roman': 'i'},
+        {'stem': [_INGENUITY, 'What is'], 'question': 'the weight, of Ingenuity on the surface of Mars?',
+         'rows': [('pt', 1, 3)], 'roman': 'ii'}]},
     # ---------------------------------------------------------------- Q1
     # "2×3, 6": two routes either side of "or", 3 + 3 or 6.
     'Q1(d)': {'rows': [('pt', 0, 3, {'route': 'A'}), ('pt', 1, 3, {'route': 'A'}),
@@ -112,7 +127,14 @@ LEDGER = {
 
     # ---------------------------------------------------------------- Q4
     'Q4(a)(ii)': {'topic': 'physics-and-chemistry-1-3'},
-    'Q4(c)(i)': {'topic': 'physics-and-chemistry-1-3'},
+    # The scheme strikes through the units that cancel ("mol", "K⁻¹", "mol⁻¹", "K"); the text loses the strike, so the
+    # line reads as a repeat: the working is shown as printed.
+    'Q4(c)(i)': {'topic': 'physics-and-chemistry-1-3',
+                 'solution': {'page': 13, 'rect': (52, 499, 545, 557),
+                              'alt': 'The marking scheme\'s answer to Q4(c)(i): pV = nRT ⇒ mol × J K⁻¹ mol⁻¹ × K ⇒ the '
+                                     'same units with mol, K⁻¹, mol⁻¹ and K struck through, leaving J /; pV ⇒ Pa × m³ = N '
+                                     'm⁻² × m³ ⇒ N m = J /; pV = F/A × V = N/m² × m³ = N m = J …3; [Allow pV is '
+                                     'equivalent to work or energy …3].'}},
     'Q4(c)(ii)': {'topic': 'physics-and-chemistry-1-3'},
     # "6×3": the axes line is priced "…2×3".
     'Q4(c)(iii)': {'rows': [('crit', 0, 6, {'note': 1}), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3),
@@ -212,9 +234,11 @@ LEDGER = {
     # ("periodic table" reads as a table: only (c) needs Figure 12.)
     'Q8(a)(i)': {'picture': False}, 'Q8(a)(ii)': {'picture': False},
     'Q8(b)(i)': {'picture': False}, 'Q8(b)(iii)': {'picture': False},
-    # (iv) the configuration and why zinc is no transition element, (v) the element and its justification:
-    # a card per ask.
-    'Q8(b)(iv)': {'split': 'asks', 'picture': False}, 'Q8(b)(v)': {'split': 'asks', 'picture': False},
+    # (iv) the configuration and why zinc is no transition element: a card per ask.
+    'Q8(b)(iv)': {'split': 'asks', 'picture': False},
+    # (v) the element ("3") and "Justify your selection." ("2×3"), which only points back at it with no mark printed
+    # between them: one card, 9. The scheme's "or" over its note, "[Allow least electronegativity …6]", is that note.
+    'Q8(b)(v)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3, {'note': 0})], 'picture': False},
     'Q8(d)(i)': {'picture': False}, 'Q8(d)(ii)': {'picture': False}, 'Q8(d)(iii)': {'picture': False},
     # "3×2 or 6": any three elements (the list is cut at its "/", "Ca /scandium" printed without a space), or the
     # groups named.
@@ -263,8 +287,17 @@ LEDGER = {
                                        'divided by 0.5 (…3)]; [t = mass × F over Ar × I …3 if no other marks '
                                        'awarded].'}},
 
-    # The sacrificial metal ("6") and two reasons ("2, 1"), a card each.
-    'Q10(b)(iii)': {'split': 'asks'},
+    # The sacrificial metal ("6") and two reasons ("2, 1"), a card each; "its suitability" is the metal's, so the
+    # first ask leads in the second.
+    'Q10(b)(iii)': {'split': 'asks', 'groups': [
+        {}, {'stem': ['Identify a metal frequently used as a sacrificial anode to protect iron.']}]},
+    # The underlines are lost in the text; the paper's lead-in is shown with them.
+    'Q10(c)(i)': {'qfigure': {'page': 10, 'rect': (108, 213, 402, 304),
+                              'alt': 'The paper\'s lead-in for Q10(c): A coin battery like that shown in Figure 14 '
+                                     'contains 0.11 g of lithium usually obtained by the electrolysis of LiCl. Figure 15 '
+                                     'shows the electrolysis of molten LiCl using inert electrodes. Some KCl was mixed '
+                                     'with the LiCl to lower the melting point of the electrolyte but only the LiCl was '
+                                     'electrolysed. The words "electrodes" and "electrolyte" are underlined.'}},
     # ---------------------------------------------------------------- Q11
     # The underline is lost in the text; the paper's sentence is shown with it.
     'Q11(b)(i)': {'qfigure': {'page': 10, 'rect': (105, 466, 450, 486),
@@ -272,16 +305,34 @@ LEDGER = {
                                      'addition reactions. The words "unsaturated hydrocarbons" are underlined.'}},
 
     # ---------------------------------------------------------------- Q12
-    # Line 5 is the rule the scheme draws above the summed equation; the working is shown as printed.
-    'Q12(b)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3), ('pt', 3, 3), ('pt', 4, 3), ('pt', 6, 3),
-                        ('pt', 7, 2), ('pt', 8, 2, {'note': 0})],
-               'solution': {'page': 34, 'rect': (130, 244, 545, 322),
-                            'alt': 'The marking scheme\'s Hess\'s law working: 4NH3(g) → 2N2(g) + 6H2(g), ΔH = 183.6 kJ '
-                                   '…3; 6H2(g) + 3O2(g) → 6H2O(g), ΔH = –1450.8 kJ …3; 2N2(g) + 2O2(g) → 4NO(g), ΔH = '
-                                   '361.2 kJ …3; added below a rule to give 4NH3(g) + 5O2(g) → 4NO(g) + 6H2O(g), '
-                                   'ΔH = –906 kJ …3.'}},
-    # the volume ("4"), strong or weak ("1") and the reasoning ("1"): a card each.
-    'Q12(d)(ii)': {'split': 'asks'},
+    # Three asks, each priced with its own tariff: the definition ("2×3"), the Hess's law calculation ("4×3") and the
+    # catalyst's role ("2×2"), a card each (the paper prints no mark between them). The reader's own cut glues line 5,
+    # the rule the scheme draws above the summed equation, onto the last step: the rows are named here. The statement
+    # and its equation lead in the calculation, whose data follow its ask; the working is shown as printed.
+    'Q12(b)': {'split': [
+        {'question': 'Define heat of reaction.', 'rows': [('pt', 0, 3), ('pt', 1, 3)]},
+        {'stem': ['In the fertiliser industry ammonia gas is converted to nitrogen(II) oxide gas in the presence of a '
+                  'catalyst according to the following balanced equation.', '4NH3 (g) + 5O2 (g) → 4NO (g) + 6H2O (g)'],
+         'question': 'Use Hess’s law and the information given below to calculate the heat change for the reaction '
+                     'above. ½N2 (g) + 1½H2 (g) → NH3 (g) ΔH = –45.9 kJ H2 (g) + ½O2 (g) → H2O (g) ΔH = –241.8 kJ ½N2 '
+                     '(g) + ½O2 (g) → NO (g) ΔH = 90.3 kJ',
+         'rows': [('pt', 2, 3), ('pt', 3, 3), ('pt', 4, 3), ('pt', 6, 3)],
+         'solution': {'page': 34, 'rect': (130, 244, 545, 322),
+                      'alt': 'The marking scheme\'s Hess\'s law working: 4NH3(g) → 2N2(g) + 6H2(g), ΔH = 183.6 kJ …3; '
+                             '6H2(g) + 3O2(g) → 6H2O(g), ΔH = –1450.8 kJ …3; 2N2(g) + 2O2(g) → 4NO(g), ΔH = 361.2 kJ …3; '
+                             'added below a rule to give 4NH3(g) + 5O2(g) → 4NO(g) + 6H2O(g), ΔH = –906 kJ …3.'}},
+        {'question': 'What is the role of a catalyst in a reaction?', 'rows': [('pt', 7, 2), ('pt', 8, 2, {'note': 0})]}],
+        'picture': False},
+    # The volume ("4") and the unnumbered ask printed after (ii), "Is acid A strong or weak? Explain your reasoning."
+    # ("1", "1"), a card each: the reasoning only points back at the answer before it (no mark printed between them),
+    # so it stays on that card. (ii) is read from Figure 17 under the lead-in "Use Figure 17 to find".
+    'Q12(d)(ii)': {'split': [
+        {'stem': ['Figure 17 shows the changes in pH as 30 cm3 of 0.5 M NaOH solution were added to 20 cm3 of a 0.5 M '
+                  'solution of monobasic acid A.', 'Use Figure 17 to find'],
+         'question': 'the volume of NaOH added when the pH was 9.0.', 'rows': [('pt', 0, 4)]},
+        {'stem': ['Figure 17 shows the changes in pH as 30 cm3 of 0.5 M NaOH solution were added to 20 cm3 of a 0.5 M '
+                  'solution of monobasic acid A.'],
+         'question': 'Is acid A strong or weak? Explain your reasoning.', 'rows': [('pt', 1, 1), ('pt', 2, 1)]}]},
     # pH ("9") and the pH of 0.5 M HCl ("2, 1"): a card each.
     'Q12(d)': {'split': 'asks'},
     # electronegativity ("2×3") and ionic against covalent bonding ("2×2"): a card each.

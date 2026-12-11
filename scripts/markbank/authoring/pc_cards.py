@@ -347,7 +347,18 @@ class Draft:
                 self._refuse([u], 'the scheme answers in a drawn table, its cells read as lines: settle it in the '
                                   'ledger (\'ask\' with a \'solution\' crop of the table)')
                 continue
-            for a in u.answers:
+            # (E13, older era outside 2023) Unpriced lines after a unit's last closing, nothing priced after them in the
+            # unit, are the scheme's remark on its marking, never answers: "Take order of question if candidate does
+            # not indicate which properties are associated with which type of mirror" under "first line correct …5,
+            # second line correct …1" (2019 Ordinary p10, Q3). Read as lines, they ran into (i)'s cell.
+            last = max((i for i, a in enumerate(u.answers) if a.cell or a.ordered), default=None)
+            remark = set(range(last + 1, len(u.answers))) if self.scheme.era == 'A' and self.year <= 2022 \
+                and last is not None and (u.answers[last].ordered or re.match(r'^\s*(?:first|1st)\b.*\bcorrect',
+                                                                             u.answers[last].text, re.I)) \
+                and all(not a.note and a.text for a in u.answers[last + 1:]) else set()
+            for i, a in enumerate(u.answers):
+                if i in remark:
+                    a.note = True
                 if getattr(a, 'or_sep', False):
                     # Between two routes (_mark_routes): nothing priced runs across it.
                     self._resolve(pending, None)
@@ -590,7 +601,11 @@ class Draft:
             # etc.", 2023 OL Q3(b)(iv).)
             margin = self.year not in PP.LIVE_YEARS and last is not None and last.bbox and a.bbox \
                 and last.page == a.page and last.bbox[2] >= 0.8 * self.scheme.width
-            if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and \
+            # (... never across a further ask's start, nor after a line closed by "etc", outside 2023: "ultraviolet" (ii)'s
+            # answer, then "infrared: using a (sensitive) thermometer, ..., etc" and "ultraviolet: by fluorescence, ..."
+            # the detection's, 2018 Ordinary Q6(c), scheme p13.)
+            after_brk = self.year <= 2022 and last is not None and (last.brk or re.search(r'\betc\.?$', prev['text'] if prev else ''))
+            if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and not after_brk and \
                     not re.search(r'(?:/|//|;)\s*$', prev['text']) and ('/' not in t or margin):
                 prev['text'] += ' ' + t        # a wrapped line
                 last = a
@@ -598,6 +613,29 @@ class Draft:
             last = a
             jrows.append({'kind': 'point', 'text': t, 'marks': None, 'unit': u.key,
                           'notes': a.__dict__.get('notes')})
+        here = [k for k in self.joint if k[:2] == parent[:2]]
+        if here and self.scheme.era == 'A' and self.year <= 2022 and self.year not in PP.LIVE_YEARS \
+                and not {u.key for u in units} & {k for h in here for k in self.joint[h]['units']} \
+                and all(k[2] in PS.ROMANS and k[3] is None
+                        for k in [k for h in here for k in self.joint[h]['units']] + [u.key for u in units]):
+            # (E14, older era outside 2023) A second closing pricing other romans of the same letter is a joint of its
+            # own: 2022 Ordinary Q12(a) prices (i)-(ii) "first correct…9, second correct...3, third correct …3" and
+            # (iii)-(v) "first correct …9, second correct…6, third correct…3", the paper printing "(15)" between them.
+            # One card for both straddled the paper's mark. Each joint is filed at its first roman, naming its span
+            # ("(i)–(ii)", "(iii)–(v)", D7).
+            if parent in self.joint:
+                old = self.joint.pop(parent)
+                self.joint[old['units'][0]] = dict(old, span=old['units'][-1][2])
+                for k in old['units']:
+                    self.in_joint[k] = old['units'][0]
+            first = units[0].key
+            self.joint[first] = {'units': [u.key for u in units], 'cell': cell, 'total': total, 'rows': jrows,
+                                 'span': units[-1].key[2]}
+            for u in units:
+                self.rows.pop(u.key, None)
+                self.problems.pop(u.key, None)
+                self.in_joint[u.key] = first
+            return
         if parent in self.joint:
             # A second cell pricing several parts of the same letter: one card for the letter still.
             j = self.joint[parent]
@@ -752,6 +790,16 @@ class Draft:
                     continue
                 segs = range(self.paper.owner[hit[3]], self.paper.owner[more[2]] + 1)
                 printed = [self.paper.segs[i].text for i in segs if total.search(self.paper.segs[i].text)]
+                q, a, r, _ = u.key
+                if printed and self.scheme.era == 'A' and self.year <= 2022 and a is not None \
+                        and not any(v.key[:2] == (q, a) and v.key[2] in PS.ROMANS and v.key[3] is None
+                                    and PS.ROMANS.index(v.key[2]) > PS.ROMANS.index(r) for v in self.units) \
+                        and self.scheme._census_holds((q, a, r), ' '.join(nxt)):
+                    # (E12, older era outside 2023) ... except after the letter's LAST roman, where the paper's census
+                    # files the asks printed after its total in that roman's own words: "Copy, complete and balance
+                    # the following equation: HCl + Mg → ..." after "(ii) 2KI + Cl₂ → 2KCl + I₂ (18)" (2019 Ordinary
+                    # Q9(b), paper p8). An unnumbered ask after the last roman is carded with it (ruling of 10 Dec).
+                    continue
                 if printed:
                     self._refuse([u], f'a further ask printed after this part\'s total '
                                       f'{total.search(printed[0]).group(0).strip()} in the paper has no address')
