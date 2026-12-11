@@ -1,0 +1,961 @@
+{
+  "main": "889ae6eb0d957abe799a4602e141233b46c67e33",
+  "tree": "a9291abb5141d10c39e2f71c5dd34ac158ac2d49",
+  "sourceCaptureSha256": "2f748c505b75f20456f78bdea708315f79e1f39c3f1b09d701621c0efbd56079",
+  "decks": [
+    {
+      "subjectId": "accounting",
+      "level": "higher",
+      "loadedCount": 798,
+      "orderedRecordsSha256": "ba5b89a7dc5f49a39fa2d579d61fdee5df1316c7052654c474cbcb279db7f635"
+    },
+    {
+      "subjectId": "accounting",
+      "level": "ordinary",
+      "loadedCount": 644,
+      "orderedRecordsSha256": "b626722879f0c00a90ee38b9913a05c5f6c045fb9aa8293927f5cbed7ce56cfb"
+    },
+    {
+      "subjectId": "biology",
+      "level": "higher",
+      "loadedCount": 3396,
+      "orderedRecordsSha256": "15a6ad2b19a27407d919e0622a5eab05709037449b62dea7c8544ec8beb67f75"
+    },
+    {
+      "subjectId": "biology",
+      "level": "ordinary",
+      "loadedCount": 3205,
+      "orderedRecordsSha256": "55a515ebb46dede110a880f70d4826eb7e571190fe188f567950687035706ca7"
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "higher",
+      "loadedCount": 2083,
+      "orderedRecordsSha256": "457d3a8cc55549af84635a2927d221078b949a625df0c476c74cb6b59d141297"
+    },
+    {
+      "subjectId": "chemistry",
+      "level": "ordinary",
+      "loadedCount": 1572,
+      "orderedRecordsSha256": "0dedf1226f09333b2e432b258840b13d35cf570e03f7d838fcd73eb1eb79ac25"
+    },
+    {
+      "subjectId": "physics",
+      "level": "higher",
+      "loadedCount": 2189,
+      "orderedRecordsSha256": "17e345bf2ec22ffc6ada48f5158557497a38a1fb216542661803223610948005"
+    },
+    {
+      "subjectId": "physics",
+      "level": "ordinary",
+      "loadedCount": 1870,
+      "orderedRecordsSha256": "a6127074adeeff1d788d0e8ddd08328c522e85110a7d01b2368290f1465da38d"
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "higher",
+      "loadedCount": 1292,
+      "orderedRecordsSha256": "9ce6ccb9f10309e388556b9c2ddfb4b533ed03a034aae0c264abfd11cc401885"
+    },
+    {
+      "subjectId": "agricultural-science",
+      "level": "ordinary",
+      "loadedCount": 1257,
+      "orderedRecordsSha256": "c25ac40ebaf5356386dc387b4b78cc058de2bded98ce0cf29b4f23073f37de40"
+    },
+    {
+      "subjectId": "business",
+      "level": "higher",
+      "loadedCount": 984,
+      "orderedRecordsSha256": "7bb63efe503c091e88b5466e974707ee1e81a06bcf1dc1b2218296e0ae3c2d42"
+    },
+    {
+      "subjectId": "business",
+      "level": "ordinary",
+      "loadedCount": 1179,
+      "orderedRecordsSha256": "389763cabe9eaaa04a86653b9169566ff6a97aa7317d22286dd0cb0ed81a3cae"
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "higher",
+      "loadedCount": 1026,
+      "orderedRecordsSha256": "7da0f180f507e9a803264fe3e5d5284c19a18170df651f65ddc9d66ab07f3bd8"
+    },
+    {
+      "subjectId": "home-economics",
+      "level": "ordinary",
+      "loadedCount": 927,
+      "orderedRecordsSha256": "7828b2b52f2d987e02c7da9fb32e32259b72a43b7ebe6c85d80dd22d2be7e02e"
+    },
+    {
+      "subjectId": "economics",
+      "level": "higher",
+      "loadedCount": 1214,
+      "orderedRecordsSha256": "704d264090f879949abc3c1bba331f214c8f0346ee8328340bd66a6856aab7d3"
+    },
+    {
+      "subjectId": "economics",
+      "level": "ordinary",
+      "loadedCount": 1083,
+      "orderedRecordsSha256": "6b7251ad863bb24bcce2579c84d17c45d324d59a27e22bc768cd956d0b15ad6d"
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "higher",
+      "loadedCount": 784,
+      "orderedRecordsSha256": "85788e5a8e941ff9b618a56792575208ab628dca39d879e80fcd95a51b76ce41"
+    },
+    {
+      "subjectId": "construction-studies",
+      "level": "ordinary",
+      "loadedCount": 526,
+      "orderedRecordsSha256": "5d2ca854d2842a1a600623620c6ae05f724228d2338e758c1eda5ef46fdb95b5"
+    },
+    {
+      "subjectId": "maths",
+      "level": "higher",
+      "loadedCount": 1917,
+      "orderedRecordsSha256": "f624e7a59709ebef6fddc2ad9eb6e8b69469dde9ca684a3772c075c9f3bbbcd7"
+    },
+    {
+      "subjectId": "maths",
+      "level": "ordinary",
+      "loadedCount": 2134,
+      "orderedRecordsSha256": "f0b8c1af7af8a2eb679b569479420c32d7452f03c663800facd5e82fdc1a1e1e"
+    },
+    {
+      "subjectId": "maths",
+      "level": "foundation",
+      "loadedCount": 1137,
+      "orderedRecordsSha256": "e8ee60ecd20b90e75e099bb30bd93c23dbab6333659d2894c63bbecba5c3de60"
+    },
+    {
+      "subjectId": "english",
+      "level": "higher",
+      "loadedCount": 917,
+      "orderedRecordsSha256": "cb5d561716dfee6b09031ed42a91cd7f93c2cc11a8a17baeaa9b964cd87699b1"
+    },
+    {
+      "subjectId": "english",
+      "level": "ordinary",
+      "loadedCount": 2188,
+      "orderedRecordsSha256": "193caefb19041f8e485152bc2ce6bd1e9c6e727473cc247facde5345cfe33e8a"
+    },
+    {
+      "subjectId": "irish",
+      "level": "higher",
+      "loadedCount": 1750,
+      "orderedRecordsSha256": "b372a31d8bb8e41613483c55ae3d781a5cf4686f1b854de2b71c758688277a4d"
+    },
+    {
+      "subjectId": "irish",
+      "level": "ordinary",
+      "loadedCount": 1481,
+      "orderedRecordsSha256": "8a73afbd41727192d5c7b10324585fd636da480064fc7299bc756926fe445377"
+    },
+    {
+      "subjectId": "irish",
+      "level": "foundation",
+      "loadedCount": 1006,
+      "orderedRecordsSha256": "8eb9a38693d355732576e70c1020c390200753b17946f33a9256576ecbcb0697"
+    },
+    {
+      "subjectId": "art",
+      "level": "higher",
+      "loadedCount": 990,
+      "orderedRecordsSha256": "5269b10db7318491f276c753a457210248f4c8eb5632bf16c94cb2e15bfec5a8"
+    },
+    {
+      "subjectId": "art",
+      "level": "ordinary",
+      "loadedCount": 880,
+      "orderedRecordsSha256": "b238729f3f50b35b810e308208ba47a2fd4703b49e0e8f836b548dc65df1135f"
+    },
+    {
+      "subjectId": "geography",
+      "level": "higher",
+      "loadedCount": 2495,
+      "orderedRecordsSha256": "78a202077ef1859b626dfa50d7325d0072ad9e162c704553cea2bf7478bc1367"
+    },
+    {
+      "subjectId": "geography",
+      "level": "ordinary",
+      "loadedCount": 2146,
+      "orderedRecordsSha256": "25d84ca3c086938ce8a736f15a38364e3b53212e99be875ea0d80b7d675085dc"
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "higher",
+      "loadedCount": 263,
+      "orderedRecordsSha256": "1f93af6f2298f900f9f5669aebbfa781e08c4ecf02e77410bf00b19e5a6c5339"
+    },
+    {
+      "subjectId": "politics-and-society",
+      "level": "ordinary",
+      "loadedCount": 360,
+      "orderedRecordsSha256": "8979ff1845da5ef049c50c4b6feab56bf4f9ce576ecc1607e40fad5f51e96969"
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "higher",
+      "loadedCount": 350,
+      "orderedRecordsSha256": "7397c5d2ad67f773cc39bf4f00a529731088e2e62b09960baeb839cf8447beec"
+    },
+    {
+      "subjectId": "computer-science",
+      "level": "ordinary",
+      "loadedCount": 232,
+      "orderedRecordsSha256": "b2376ad2c1964dc31293e7bb9509fdf9425a479b790f3712ef9aa3f82153e0f7"
+    },
+    {
+      "subjectId": "engineering",
+      "level": "higher",
+      "loadedCount": 1452,
+      "orderedRecordsSha256": "41e5692af8a8864fb0433ec9adaa02d1977e79f59c5820b40a84f639d55756b4"
+    },
+    {
+      "subjectId": "engineering",
+      "level": "ordinary",
+      "loadedCount": 817,
+      "orderedRecordsSha256": "e7b73f622d624fd8b075e4073d05a1a97ae4d7e45a695afcb1d03d43693552e5"
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "higher",
+      "loadedCount": 377,
+      "orderedRecordsSha256": "2f78d6d7a57cbbebea2f19665886cabc216297afe96c712a91da4954ab0ed61c"
+    },
+    {
+      "subjectId": "religious-education",
+      "level": "ordinary",
+      "loadedCount": 409,
+      "orderedRecordsSha256": "000f1a2900e1ebe43614f5c3b58b248245641fa5fb9ef009d6575ee16b33b7f4"
+    },
+    {
+      "subjectId": "lcvp",
+      "level": "common",
+      "loadedCount": 905,
+      "orderedRecordsSha256": "d5c97b084382dd7fc448112fb7acd82623e6a10d3ce1051b1be5b0bfa6656952"
+    },
+    {
+      "subjectId": "technology",
+      "level": "higher",
+      "loadedCount": 1239,
+      "orderedRecordsSha256": "1f8ce28916168edfac81f39b66bba58664157f42b101e0b914ebcc09a4e0df91"
+    },
+    {
+      "subjectId": "technology",
+      "level": "ordinary",
+      "loadedCount": 1101,
+      "orderedRecordsSha256": "d62506ca65e26344be0eccf764b35d09cde61ae957759400dff33a7493eb369b"
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "higher",
+      "loadedCount": 496,
+      "orderedRecordsSha256": "75ff977064ed7836a88acc28ddf6b79a95e2083292db82d5f7a5847838140a95"
+    },
+    {
+      "subjectId": "physical-education",
+      "level": "ordinary",
+      "loadedCount": 390,
+      "orderedRecordsSha256": "4f74069eda6f27b066b01c9f28a612fe0e14a469cf3ffeab10e24ab510759d86"
+    },
+    {
+      "subjectId": "history",
+      "level": "higher",
+      "loadedCount": 1855,
+      "orderedRecordsSha256": "418299347838bb42a3dfed5869d2dda371179c2c0a12a0dc36cb6b61aad604a6"
+    },
+    {
+      "subjectId": "history",
+      "level": "ordinary",
+      "loadedCount": 3088,
+      "orderedRecordsSha256": "713a3e9460ab09562b356373cae2534323f9809d829554bac8a9338e62e7325d"
+    },
+    {
+      "subjectId": "french",
+      "level": "higher",
+      "loadedCount": 942,
+      "orderedRecordsSha256": "2a56a24bd16b1fa509bb4d5fa1683d7fa4548dcf4deab6a1d79e82a571538c41"
+    },
+    {
+      "subjectId": "french",
+      "level": "ordinary",
+      "loadedCount": 1344,
+      "orderedRecordsSha256": "edbc9286ec7577787b951e8dbd44c48c1bb3763fcc3f22218e769dd1ed66ae66"
+    },
+    {
+      "subjectId": "german",
+      "level": "higher",
+      "loadedCount": 839,
+      "orderedRecordsSha256": "84ab4954c43d6dcf58e64fb37e0c15fd12e83427a9b70f35d0a1fb37b68aa59b"
+    },
+    {
+      "subjectId": "german",
+      "level": "ordinary",
+      "loadedCount": 937,
+      "orderedRecordsSha256": "8e567789c0b0dccae7b5cbf44a6037bd0130913f1f0c6d93a437743ca8bbf5b8"
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "higher",
+      "loadedCount": 811,
+      "orderedRecordsSha256": "8475abc07a7a70e7cdf3d35ab10784db5609d53fd4cf02681625881bd241f786"
+    },
+    {
+      "subjectId": "applied-maths",
+      "level": "ordinary",
+      "loadedCount": 770,
+      "orderedRecordsSha256": "e2ea624a9e23e05dd928935ea8599fcdc40d2291a47f9661a4e4058e32699db3"
+    },
+    {
+      "subjectId": "spanish",
+      "level": "higher",
+      "loadedCount": 1342,
+      "orderedRecordsSha256": "05748a03cb18ac111637374616eca193d85587e3be9504a283ad6d7ce408833f"
+    },
+    {
+      "subjectId": "spanish",
+      "level": "ordinary",
+      "loadedCount": 926,
+      "orderedRecordsSha256": "0d848a247982e32e15682275bcb74ce16180f47b19bfdd8d0a3798e2f2ebba90"
+    },
+    {
+      "subjectId": "italian",
+      "level": "higher",
+      "loadedCount": 1145,
+      "orderedRecordsSha256": "ee6dd19cd30b1094846cbe1182378beda2c54e6fc0ece7e77aebed440e74d50d"
+    },
+    {
+      "subjectId": "italian",
+      "level": "ordinary",
+      "loadedCount": 1036,
+      "orderedRecordsSha256": "5f3ba29ec204f9a0f2c1001be7c8e2d2e49b0f8f284e8303c1a0cdd11cdada8f"
+    },
+    {
+      "subjectId": "russian",
+      "level": "higher",
+      "loadedCount": 714,
+      "orderedRecordsSha256": "0a08168a18009bfb570381ddfd2d83e931c602569f7281ac79b10db292b45bce"
+    },
+    {
+      "subjectId": "russian",
+      "level": "ordinary",
+      "loadedCount": 781,
+      "orderedRecordsSha256": "f6d9a6d4b72639ec17a242664512d8354e7fc4c23369fe1cdfb6c3e006f2143a"
+    },
+    {
+      "subjectId": "japanese",
+      "level": "higher",
+      "loadedCount": 1053,
+      "orderedRecordsSha256": "df762c82eb78e7eca37312dd6dfdefb0fcc36a81d07ade635b4ee19d83958d23"
+    },
+    {
+      "subjectId": "japanese",
+      "level": "ordinary",
+      "loadedCount": 888,
+      "orderedRecordsSha256": "aa9f0d8396567006cb335dacd94ac69115b2176f27adfc6a31bfd2f5caeee1a8"
+    },
+    {
+      "subjectId": "polish",
+      "level": "higher",
+      "loadedCount": 468,
+      "orderedRecordsSha256": "42ab4c8e30574c162387d39391f322f9896301d04e329fb2958dd59e74202af3"
+    },
+    {
+      "subjectId": "polish",
+      "level": "ordinary",
+      "loadedCount": 337,
+      "orderedRecordsSha256": "7f9b1c20105e8dda1a06b301b51a4de6d76ae96c9a545101388cb2048f80b155"
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "higher",
+      "loadedCount": 450,
+      "orderedRecordsSha256": "6bee32222e28efc2e6c0fa5fe6c33d55a85a2ad591409169ca1a8d62c6a6daf8"
+    },
+    {
+      "subjectId": "portuguese",
+      "level": "ordinary",
+      "loadedCount": 294,
+      "orderedRecordsSha256": "b73a5fb711eca532c43a02df68c3504e74996ea65ddcbb4c36fdd59d6654eacc"
+    },
+    {
+      "subjectId": "romanian",
+      "level": "higher",
+      "loadedCount": 187,
+      "orderedRecordsSha256": "829faa4f27ce3bd8b4dd27472644ce5b710b96103d63aba11cfdd04a0403a19b"
+    },
+    {
+      "subjectId": "dutch",
+      "level": "higher",
+      "loadedCount": 219,
+      "orderedRecordsSha256": "054145528ecc7680d7abca6fbb91c853c006acbd6b39f9956507935ed2197b0b"
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "higher",
+      "loadedCount": 440,
+      "orderedRecordsSha256": "9985a0f1c1d74ca36bb43e3af312dc762403ef8f84a5e704723f45a5667fc30e"
+    },
+    {
+      "subjectId": "lithuanian",
+      "level": "ordinary",
+      "loadedCount": 335,
+      "orderedRecordsSha256": "fac777bf60c6ac7ffd2e43a351177eb6a05f244c2a161c1c54e066b267639f66"
+    },
+    {
+      "subjectId": "latvian",
+      "level": "higher",
+      "loadedCount": 167,
+      "orderedRecordsSha256": "86f387c70f609995aca6a5cc4f48d3c9e582061e0d6a57729062bd9b54bc04b6"
+    },
+    {
+      "subjectId": "czech",
+      "level": "higher",
+      "loadedCount": 155,
+      "orderedRecordsSha256": "812d382f4b863b8fdc1dcb544b6953c1674caab84e4ac44797e782064c150918"
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "loadedCount": 367,
+      "orderedRecordsSha256": "5d983fae2b55562389735fde100b8e01da141bc27ace16908866aed4253feb6e"
+    },
+    {
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "loadedCount": 398,
+      "orderedRecordsSha256": "10699466afb44107654f0ec52c0c7575cc204d064bdd869a83fcf6448a30865b"
+    },
+    {
+      "subjectId": "latin",
+      "level": "higher",
+      "loadedCount": 149,
+      "orderedRecordsSha256": "b22f2380c1d2ffccddb16cfd19a11bbfeb8bc6f74bcc0d1b461ac5226ced5676"
+    },
+    {
+      "subjectId": "latin",
+      "level": "ordinary",
+      "loadedCount": 82,
+      "orderedRecordsSha256": "aa14c1d068367c40e8ace0ff3ffc46c0b2cc3ce84fe8599408cfba13104c4486"
+    },
+    {
+      "subjectId": "arabic",
+      "level": "higher",
+      "loadedCount": 335,
+      "orderedRecordsSha256": "df927a4ab337b2f5930eda49e041afb51aa41621e2c12e4d4def3330780c7575"
+    },
+    {
+      "subjectId": "arabic",
+      "level": "ordinary",
+      "loadedCount": 288,
+      "orderedRecordsSha256": "8706915d4c639b40703a686d8f17f2ed117b86128ef9e5c0f479b2a4bcde392b"
+    },
+    {
+      "subjectId": "hebrew-studies",
+      "level": "higher",
+      "loadedCount": 144,
+      "orderedRecordsSha256": "ec0fff0b5dab76e93a8a784feec5152e7409d313f5c750712f419cac9dcee6bd"
+    },
+    {
+      "subjectId": "hebrew-studies",
+      "level": "ordinary",
+      "loadedCount": 144,
+      "orderedRecordsSha256": "18df1b6a949247b109376a1403f71862ad9090c0daff33d162ab9ee5de353259"
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "higher",
+      "loadedCount": 370,
+      "orderedRecordsSha256": "8503403b258d8b7965f833913d63e5e2b37076edfc6d2cbfd93272e19b2a98d9"
+    },
+    {
+      "subjectId": "ancient-greek",
+      "level": "ordinary",
+      "loadedCount": 35,
+      "orderedRecordsSha256": "7dd481a4a12658c6e4bac7cf77de7e1710989d3328db864cf0704eaa86f87030"
+    },
+    {
+      "subjectId": "modern-greek",
+      "level": "higher",
+      "loadedCount": 142,
+      "orderedRecordsSha256": "9c00946ccf5e98467022ebda9c5c1356fdb633774a431f21dbbc8d4e9ef7f70e"
+    },
+    {
+      "subjectId": "hungarian",
+      "level": "higher",
+      "loadedCount": 219,
+      "orderedRecordsSha256": "85e44ba7f244ac001e879cd8e38be6fdb3ddfc54cba5453ab32e56c08a3f35bc"
+    },
+    {
+      "subjectId": "bulgarian",
+      "level": "higher",
+      "loadedCount": 219,
+      "orderedRecordsSha256": "90c7d0b6655356e0f518e84f501762fa7ff178fbce64b22a5175396a5c945ead"
+    },
+    {
+      "subjectId": "slovakian",
+      "level": "higher",
+      "loadedCount": 206,
+      "orderedRecordsSha256": "6098cb545e08654382636713e6bf7cafe4f00307a8b6cba35a89664fa8a7d9d6"
+    },
+    {
+      "subjectId": "swedish",
+      "level": "higher",
+      "loadedCount": 191,
+      "orderedRecordsSha256": "d03c4904798ba9354e226a333a6f105409ef256b459a43667058a204c8445996"
+    },
+    {
+      "subjectId": "maltese",
+      "level": "higher",
+      "loadedCount": 77,
+      "orderedRecordsSha256": "57a5bc024a098506589b0103099e24e4324f5efe6a6561e4460f80b2660d6f58"
+    },
+    {
+      "subjectId": "estonian",
+      "level": "higher",
+      "loadedCount": 172,
+      "orderedRecordsSha256": "5dc6ae14fb6ec25e4ae478e7a16a5649e08ef4e118640825541b12ded3f68816"
+    },
+    {
+      "subjectId": "finnish",
+      "level": "higher",
+      "loadedCount": 168,
+      "orderedRecordsSha256": "3bc1bfcc6b5c041bf5d1282cbdb3debf7c4d7a0e43f94e17b4a3b7816de1dce3"
+    },
+    {
+      "subjectId": "croatian",
+      "level": "higher",
+      "loadedCount": 151,
+      "orderedRecordsSha256": "d5b30b9fb12343864cea9887e9fced35329885e4650675b137a5dd2fdb4d1abb"
+    },
+    {
+      "subjectId": "danish",
+      "level": "higher",
+      "loadedCount": 126,
+      "orderedRecordsSha256": "f77a3d5ebdb4e42799fcfd93a7f2e2e990a63b6bd09fd05bac4b5c7a7dc08a7b"
+    },
+    {
+      "subjectId": "slovenian",
+      "level": "higher",
+      "loadedCount": 60,
+      "orderedRecordsSha256": "0d92a4f14eb9c17f61655d38385f024935716b0eaa2f68ac050e038fee8fe348"
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "higher",
+      "loadedCount": 114,
+      "orderedRecordsSha256": "44556f785b17e6fbb8a1d0218606fd1be545ba7dcc8f30d8aa11c8b290858527"
+    },
+    {
+      "subjectId": "mandarin-chinese",
+      "level": "ordinary",
+      "loadedCount": 87,
+      "orderedRecordsSha256": "96a2242ed5cab3183f334c1cce80162d789f082ded7a2a32478a30b697c05c89"
+    },
+    {
+      "subjectId": "ukrainian",
+      "level": "higher",
+      "loadedCount": 26,
+      "orderedRecordsSha256": "59d148f51934bf688b33c8b366f6199f726a234139e3142de6ad37cfa5792c47"
+    },
+    {
+      "subjectId": "dcg",
+      "level": "higher",
+      "loadedCount": 767,
+      "orderedRecordsSha256": "7d3e7c02a85fc7761497e15dd37f097829a9c0c46791f1b86338c4bdde1bd804"
+    },
+    {
+      "subjectId": "dcg",
+      "level": "ordinary",
+      "loadedCount": 517,
+      "orderedRecordsSha256": "efea7d877f76275681755cd5be527954279251180e61557cf5c68bf2626a62a2"
+    },
+    {
+      "subjectId": "music",
+      "level": "higher",
+      "loadedCount": 904,
+      "orderedRecordsSha256": "46fac7583242ebf90a1c45a3290600ecd1fee06d592cd4ce30c23698f141225b"
+    },
+    {
+      "subjectId": "music",
+      "level": "ordinary",
+      "loadedCount": 804,
+      "orderedRecordsSha256": "fc27991b0f17a909184f2e180c2868520fe908b5918df93a96fad215d593fb4e"
+    },
+    {
+      "subjectId": "physics-and-chemistry",
+      "level": "higher",
+      "loadedCount": 345,
+      "orderedRecordsSha256": "809c07fb9d70ece329525c88d91a35ed943ad5552f60c96ed8ed6fb400cc2b2a"
+    },
+    {
+      "subjectId": "physics-and-chemistry",
+      "level": "ordinary",
+      "loadedCount": 295,
+      "orderedRecordsSha256": "c57f08dec1ff5c56031b69d8ad8a2c1f8bfe938c60caff56306f213df608112a"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "conceptId": "2011-higher-alexander-t2i",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "589718ce1920bd49684f64b79ecbb0d045769dbd4d190ed65bab6437177676c1"
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "conceptId": "2011-higher-alexander-t2iia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "b0f563977e67e916c824505928dd49c2cf74719440ab6e1414e5cfddce96ff80"
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "conceptId": "2011-higher-alexander-t2iib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "2fad39da2206e31d65501c796e927f1f9b6767b18481f6f8c16cbb556e6f54b8"
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "conceptId": "2011-higher-alexander-t2iiia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "475cac11c6715225ae28c92355f492d0fd3054934d17e1379f31cfae6d662d69"
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "conceptId": "2011-higher-alexander-t2iiib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "f9d859d6b902d2eba78172133f7a87d5dad3f3065b95705e452c456ee0bc68e3"
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "conceptId": "2011-higher-alexander-t2iva",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "8997b9fa9dd3893fcebdaf2cac12f77549fc082dbccbf2da3625881b08f76aa4"
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "conceptId": "2011-higher-alexander-t2ivb",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-2",
+      "audio": false,
+      "hash": "0107916cb493adba6f02263ca31d9927114ab867f6f40f2073f310bd601ebe83"
+    },
+    {
+      "id": "clas-2011-hl-t3ia",
+      "conceptId": "2011-higher-republic-t3ia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "3d5cfa0f6d852202be25667648d616060890535db861dd8dedb67de50c60c9e8"
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "conceptId": "2011-higher-republic-t3ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "07b32a30b2de89408c1dcdb6863c98b92d63db937782648d06c85cd064d96f2d"
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "conceptId": "2011-higher-republic-t3iiia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "bca927c8cd735632acfed709e728a6826bfd1b86adffe533e1363f05584a5c1c"
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "conceptId": "2011-higher-republic-t3iiib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "ed11d1fe77d9800ecdb2983116a959f2aad6b7a08cc156ea7226a29115946389"
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "conceptId": "2011-higher-republic-t3iiic",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "04f4db6cfb6cb7f89999183dd774042b261879580a1d36a92e1705734649fc89"
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "conceptId": "2011-higher-republic-t3iv",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-3",
+      "audio": false,
+      "hash": "2a3621a32e5ef77da91933d7da77b4c4e3f5c1ce36eee629cceca3d08a3d3f13"
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "conceptId": "2011-higher-historians-t4ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-4",
+      "audio": false,
+      "hash": "861ef9885563f38bc759c181dc0adf551efd75e2cbfd2de5462a5f197da5e94b"
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "conceptId": "2011-higher-historians-t4iiib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-4",
+      "audio": false,
+      "hash": "7c37a45ea75fa06fc19ffccc026307e944c58d9ff1f31a0e7020031629965cba"
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "conceptId": "2011-higher-drama-t5ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-5",
+      "audio": false,
+      "hash": "a4b142eaf3d4f305cf47739f1334232a322b995e86d59c99306b6a29c6f6a288"
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "conceptId": "2011-higher-drama-t5iii",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-5",
+      "audio": false,
+      "hash": "d28de22dbceba65a99d48d9ec0231a4a3e2c50eef7cbd03644dae170076e4995"
+    },
+    {
+      "id": "clas-2011-hl-t6ia",
+      "conceptId": "2011-higher-epic-t6ia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-6",
+      "audio": false,
+      "hash": "771a2607329ea3ac25de6eae5f0b173eafda7d19f71a837a8240925044a8a064"
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "conceptId": "2011-higher-epic-t6ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-6",
+      "audio": false,
+      "hash": "60073369bfb2e2d041d2410ae0bc114516d8a3e0c3867e6deb3bc31f1206be52"
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "conceptId": "2011-higher-epic-t6iia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-6",
+      "audio": false,
+      "hash": "ea786f4fb4f46ea28353f47d8e7bb9734eb736d36e6c5748cd6ad0bd6e793f43"
+    },
+    {
+      "id": "clas-2011-hl-t9ia",
+      "conceptId": "2011-higher-philosophy-t9ia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "81571011c5469c27f22415a00025f9a8f58de1551a785e482d12a338010a93bc"
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "conceptId": "2011-higher-philosophy-t9ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "c85750bc407984ec42451d7bb74928c711da73c647ef1e15e2443d10c937de94"
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "conceptId": "2011-higher-philosophy-t9ic",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "a9c5e2b5bddf05720810980b9e4a6062883cae0c33a242c9fe4cb5ae8d9865f9"
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "conceptId": "2011-higher-philosophy-t9iiia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "2c09d31cfb7579c414cf066687f7d65f0e0113ff41dcd7fef78a12cb2a862a7e"
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "conceptId": "2011-higher-philosophy-t9iiib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "659b764614766bc0815c7ee557104e6b52e1f25e1d5df927d91f51a7b57f4521"
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "conceptId": "2011-higher-philosophy-t9iiic",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "79e896ed92e90c1c822de18413d2f10bcd7f3d7c5d04150d0fcf8fc03daf4904"
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "conceptId": "2011-higher-philosophy-t9iva",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "e1f42e386ef121d8e66be86d48a9c6d3a0271b7435ab7c41604a4eae463c892b"
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "conceptId": "2011-higher-philosophy-t9ivb",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-9",
+      "audio": false,
+      "hash": "4e2363eff328cd452c8dbf437b38be4d6d44677521e2cc08595c08643bd09e73"
+    }
+  ],
+  "documents": [
+    {
+      "path": "papers/lc/classical-studies/2011/paper/LC008ALP000EV.pdf",
+      "bytes": 160130,
+      "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "cardIds": [
+        "clas-2011-hl-t2i",
+        "clas-2011-hl-t2iia",
+        "clas-2011-hl-t2iib",
+        "clas-2011-hl-t2iiia",
+        "clas-2011-hl-t2iiib",
+        "clas-2011-hl-t2iva",
+        "clas-2011-hl-t2ivb",
+        "clas-2011-hl-t3ia",
+        "clas-2011-hl-t3ib",
+        "clas-2011-hl-t3iiia",
+        "clas-2011-hl-t3iiib",
+        "clas-2011-hl-t3iiic",
+        "clas-2011-hl-t3iv",
+        "clas-2011-hl-t4ib",
+        "clas-2011-hl-t4iiib",
+        "clas-2011-hl-t5ib",
+        "clas-2011-hl-t5iii",
+        "clas-2011-hl-t6ia",
+        "clas-2011-hl-t6ib",
+        "clas-2011-hl-t6iia",
+        "clas-2011-hl-t9ia",
+        "clas-2011-hl-t9ib",
+        "clas-2011-hl-t9ic",
+        "clas-2011-hl-t9iiia",
+        "clas-2011-hl-t9iiib",
+        "clas-2011-hl-t9iiic",
+        "clas-2011-hl-t9iva",
+        "clas-2011-hl-t9ivb"
+      ]
+    },
+    {
+      "path": "papers/lc/classical-studies/2011/scheme/LC008ALP000EV.pdf",
+      "bytes": 312779,
+      "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "cardIds": [
+        "clas-2011-hl-t2i",
+        "clas-2011-hl-t2iia",
+        "clas-2011-hl-t2iib",
+        "clas-2011-hl-t2iiia",
+        "clas-2011-hl-t2iiib",
+        "clas-2011-hl-t2iva",
+        "clas-2011-hl-t2ivb",
+        "clas-2011-hl-t3ia",
+        "clas-2011-hl-t3ib",
+        "clas-2011-hl-t3iiia",
+        "clas-2011-hl-t3iiib",
+        "clas-2011-hl-t3iiic",
+        "clas-2011-hl-t3iv",
+        "clas-2011-hl-t4ib",
+        "clas-2011-hl-t4iiib",
+        "clas-2011-hl-t5ib",
+        "clas-2011-hl-t5iii",
+        "clas-2011-hl-t6ia",
+        "clas-2011-hl-t6ib",
+        "clas-2011-hl-t6iia",
+        "clas-2011-hl-t9ia",
+        "clas-2011-hl-t9ib",
+        "clas-2011-hl-t9ic",
+        "clas-2011-hl-t9iiia",
+        "clas-2011-hl-t9iiib",
+        "clas-2011-hl-t9iiic",
+        "clas-2011-hl-t9iva",
+        "clas-2011-hl-t9ivb"
+      ]
+    }
+  ],
+  "actualUiAcceptance": {
+    "ownerSha256": "858b9b47a9078b6bcfa00d95d96a2d43ea7a04c988c04acbf02875374456e796",
+    "independentSha256": "56a7c7c914709e853477e92e91159f7dfb97db6203cccbf5f52860dabc8dc11e",
+    "currentHeadEffectiveBindingSha256": "077b27257b964a5b3d520939a9701cb1e0724bf5fb1649d7ee1349a44e971d00",
+    "cases": 224
+  }
+}
