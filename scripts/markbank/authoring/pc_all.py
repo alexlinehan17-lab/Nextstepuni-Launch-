@@ -1496,6 +1496,16 @@ HEADING_VOCAB = {
 }
 
 
+# Asks whose heading was decided by READING the part (CARD-STANDARD 9: the crosswalk and the words gave a
+# heading the part does not ask about), each with what it asks. 11 Dec 2026, from the StudyClix parity check.
+FILING_READ = {
+    'pc-2023-hl-q7-k': ('c-electrochemistry-and-the-activity-series',
+                        'orders metals by how readily they give up electrons: the activity series'),
+    'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),
+    'pc-2024-hl-q7-i': ('c-thermochemistry', "states Hess's law"),
+}
+
+
 def write_filing():
     """scripts/atlas-model/filings/physics-and-chemistry.json from the shipped deck: one heading per ask.
 
@@ -1534,6 +1544,9 @@ def write_filing():
     asks = {}
     for c in sorted((c for c in cards if c['id'] in shipped), key=lambda c: c['id']):
         node = c['topicId']
+        if c['id'] in FILING_READ:
+            asks[c['id']] = [[H + FILING_READ[c['id']][0]], 'r1']
+            continue
         q = re.match(r'^\d{4} (?:HL|OL) Q(\d+)', c['questionRef']).group(1)
         atlas = listed.get((c['year'], c['level'], q), set())
         cands = holds.get(node, [])
