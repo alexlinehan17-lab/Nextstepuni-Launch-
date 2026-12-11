@@ -1,0 +1,280 @@
+[
+  {
+    "id": "clas-2012-ol-t4ii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2012-ordinary-roman-historians-t4ii",
+    "questionRef": "2012 OL Topic 4(ii)",
+    "questionText": "According to Suetonius in his Life of Augustus, Augustus used to wake up shouting: “Varus, give me back\nmy legions!”\n\n(a)   Give an account of the disasters suffered by the Roman legions under Varus in Germany.                (40)\n\n(b)   What effect did this disaster have on Augustus’ plan to conquer Germany?                               (10)",
+    "totalMarks": 50,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.040321227749884024,
+            0.6214037100096497,
+            0.9587202079063306,
+            0.7129096169369804
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.050396790649689195,
+              0.49223487163470747,
+              0.9580026744585923,
+              0.6043948806128324
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.09226956363441806,
+              0.9580026744585923,
+              0.6708020849781267
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "answerPresentation": "reference",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "(a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.\n\n(b) 10 marks. One point\nAugustus was devastated by the loss of three legions in Germany. His plan up to that disaster had\nbeen to bring large parts of Germany into the Roman Empire: specifically to make the river Elbe\nthe Eastern boundary rather than the Rhine. After this set-back, Augustus abandoned this plan\ncompletely.",
+        "marks": null,
+        "contextNote": "Printed paper: 40 marks for (a); 10 marks for (b).\n\nPublished marking scheme:\n(ii)     (a) 50 marks for (a) and (b) combined. A clear account of the disasters suffered.\n(b) 10 marks. One point"
+      },
+      {
+        "id": "general-guidance",
+        "kind": "point",
+        "verbatim": "Where a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+        "marks": null
+      }
+    ],
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008GLP000EV",
+    "specVersion": "source-bound-proposal",
+    "schemeCitation": "SEC 2012 ordinary Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "owner source proposal; independent acceptance pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  },
+  {
+    "id": "clas-2012-ol-t6ivc",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 6(iv)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "2012-ordinary-aeneid-t6ivc",
+    "questionRef": "2012 OL Topic 6(iv) Q(c)",
+    "questionText": "(c) What information about his future and that of his descendants does Anchises give to his son, Aeneas?",
+    "totalMarks": 25,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.04032312478030337,
+            0.8125539313019596,
+            0.9579987210938709,
+            0.8287711607871883
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.04032312478030337,
+            0.9026238448263064,
+            0.9579987210938709,
+            0.918841074311535
+          ],
+          "h": [
+            [
+              0,
+              0,
+              0.01098254104995061,
+              1
+            ]
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.050396790649689195,
+              0.7697294368387024,
+              0.9580026744585923,
+              0.8356380377287141
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.050396790649689195,
+              0.09226956363441806,
+              0.9580026744585923,
+              0.6708020849781267
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2012 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "In Book 6 of Virgil’s Aeneid, Aeneas descends into the Underworld.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks. (13, 12) - his own future and that of his descendants.\nExaminers will look for a mention of some of the great Romans who will be Aeneas’ descendant\nespecially Augustus whose great achievements are covered. There is also Anchises’ statement\nabout, Rome’s missions in the world (Aeneid 6. 847 – 853).",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "contextNote": "Where a specified number of points are required, and where candidates have not developed the\nrequired number of points but have presented additional less well developed points, they will be\nrewarded on a cumulative scale.\n\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s work with an\nopen mind in the understanding that a candidate may present material, argument or views which are\nnot set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question.",
+        "parts": [
+          {
+            "id": "own-future",
+            "verbatim": "his own future",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "descendants",
+            "verbatim": "that of his descendants",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "source": "sec",
+    "kind": "question",
+    "paperFileid": "LC008GLP000EV",
+    "specVersion": "source-bound-proposal",
+    "schemeCitation": "SEC 2012 ordinary Classical Studies",
+    "qa": {
+      "gates": [],
+      "humanReviewedBy": "owner source proposal; independent acceptance pending",
+      "humanReviewedAt": "2026-12-11"
+    }
+  }
+]
