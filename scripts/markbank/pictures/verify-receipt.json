@@ -1,11 +1,11 @@
 {
  "attached": {
   "missing": {},
-  "sources": 52036
+  "sources": 52498
  },
  "cuts": {
-  "checked": 4833,
-  "reference_not_read": 75
+  "checked": 5043,
+  "reference_not_read": 139
  },
  "files": {
   "accounting": "5b10cdbb9cccdecf",
@@ -16,7 +16,7 @@
   "biology": "fdd063efac04f08a",
   "business": "b4802a14f32ec589",
   "chemistry": "04742ddc9021ea2a",
-  "classical-studies": "99e53a0053940f8f",
+  "classical-studies": "d68d40bbe58b05ed",
   "computer-science": "e59398ce5c3e40c4",
   "economics": "ede3bd34963b283c",
   "engineering": "3702792cfb251093",
@@ -26,6 +26,7 @@
   "german": "d6562064e6547d52",
   "history": "47ef11124ac090ab",
   "home-economics": "e89e28941b8624c0",
+  "irish": "a2a68d6bc218dc0c",
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "latin": "6e4193c71d104f9b",
@@ -36,13 +37,13 @@
   "music": "f3f8472baaaa37c6",
   "physical-education": "8fc2505287f572a8",
   "physics": "828a4a9ef35c3c9e",
+  "physics-and-chemistry": "0a2ff46da3b40cff",
   "polish": "81b447f49f49dc74",
   "politics-and-society": "1908e5f86e14bed6",
   "portuguese": "02fb826ae0af3f1c",
   "russian": "dc68717c382b9246",
   "spanish": "4e23607137f322ac",
-  "technology": "bc6f13097b212de9",
-  "physics-and-chemistry": "0a2ff46da3b40cff"
+  "technology": "bc6f13097b212de9"
  },
  "furniture": {},
  "lead_ins": {},
