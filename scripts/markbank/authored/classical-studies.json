@@ -53937,5 +53937,4358 @@
         "documentKind": "scheme"
       }
     ]
+  },
+  {
+    "id": "clas-2011-hl-t2i",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(i)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2i",
+    "questionRef": "2011 HL Topic 2(i)",
+    "questionText": "What do we learn about Alexander through his dealings with the women in his life? Refer to the prescribed texts in your answer.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 13, 13, 12, 12.\n\nThe answer should include Olympias as the main woman in his life: his relationship with her when young and how he sided with her in the row with Philip; his comment to Antipater that 10,000 of his letters would not be worth one of her tears; his complaint to her later in a letter about how she was charging too much for the nine months in her womb. Other possible inclusions Two or three of the following, would be Ada of Caria (his “adoptive” mother); the women of Darius’ family whom he treated with great courtesy and respect; Barsine, his mistress; Thais (Plutarch’s story of the burning of Persepolis); Darius’ daughter; Roxane - mother of his child. His encounter with the Pythia could be included also. Timocleia at Thebes; Alexander’s treatment of her and her children. For high marks, examiners will expect candidates to highlight the aspects of Alexander shown, and not just give a narrative of his dealings with the women.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.54394299,
+            0.95426906,
+            0.58194774
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.16666667,
+              0.13888889,
+              0.83986928,
+              0.35858586
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2iia",
+    "questionRef": "2011 HL Topic 2(ii) Q(a)",
+    "questionText": "(a) Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the prescribed texts.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nThis question calls for an evaluation or opinion. For full marks, candidates will be expected to engage with that aspect of the question.\n\nThe candidate could argue either way in the question, but it would be much easier to agree with Arrian. Evidence should be gleaned mainly from the Battles of Issus, his correspondence to Alexander, Gaugamela. He allowed Alexander to build up momentum in the first year. Darius’ reliance on the advice of flatterers (eg in moving from a good location before Issus against Amyntas’ advice); his over reliance on greater numbers of troops and his inflexible deployment of men (especially at Gaugamela); his correspondence to Alexander showed weakness; his anxiety on the night before battle of Gaugamela and the failure of his scythe-chariot tactic; his hasty departure from both battles; allowance could be made for the vast superiority of the military commander he was up against so that point would be a valid one too.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "“In military matters Darius was the feeblest and most incompetent of men.” (Arrian, Campaigns of Alexander)",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.61045131,
+            0.95426906,
+            0.63301663
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.10248312,
+            0.64014252,
+            0.95426906,
+            0.67814727
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.16666667,
+              0.38257576,
+              0.83986928,
+              0.63510101
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2iib",
+    "questionRef": "2011 HL Topic 2(ii) Q(b)",
+    "questionText": "(b) Describe how Darius met his death.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 10 , 10\n\nExaminers will expect a description of Darius’ capture by Bessus as well as a coherent account both or either accounts of his death, Plutarch’s being more colourful and suggesting the possible encounter between Alexander and Darius just before he dies. Also the unlikely account of Darius being glad to surrender his empire to one so worthy may be mentioned.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.10248312,
+            0.68527316,
+            0.95426906,
+            0.70902613
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.16666667,
+              0.64393939,
+              0.83986928,
+              0.76641414
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2iiia",
+    "questionRef": "2011 HL Topic 2(iii) Q(a)",
+    "questionText": "(a) Why was the capture of the Rock of Aornos so important to Alexander?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "developed-point",
+        "kind": "criterion",
+        "verbatim": "One developed point",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "10 marks One developed point\n\nThe Rock was regarded as impregnable and Heracles had failed to capture it therefore it would demonstrate to others the utter futility of resistance to Alexander. It was the centre of Indian resistance and with its capture Alexander would win great glory.\n\nN.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.73752969,
+            0.95426906,
+            0.76009501
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          5,
+          3
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.16666667,
+              0.7739899,
+              0.83986928,
+              0.86489899
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2iiib",
+    "questionRef": "2011 HL Topic 2(iii) Q(b)",
+    "questionText": "(b) Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable fortress.",
+    "totalMarks": 40,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "40 marks 14,13,13.\n\nThe candidate would need to describe in some detail what the specific challenges were at Aornos and explain what qualities of the genius of Alexander enabled him to overcome the challenges.\n\nMention could be made of Craterus staying at Embolima while Ptolemy went ahead and guided by locals, took up a good (unobserved) position. Alexander managed to join him, despite attempts by natives to stop the two armies joining up. Alexander got each man to cut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 feet high and it took 3 days to cross. The natives were shocked into seeking terms but hoped to scatter. Alexander attacked them before they could disappear.\n\nIn order to emphasise Alexander’s genius as required by the question, rather than just telling the story, points that should be made are Alexander’s his planning in advance of the endeavour, his resourcefulness in building the earthwork, capacity for lateral thinking, (flexible in strategy) his absolute refusal to let geography hinder an attack; (determined) his ability to get his army to do the seemingly impossible; (he is a good motivator) his awareness of the importance of psychological advantage over the enemy; (he is a good strategist) his ability to wrong-foot his enemy and use the element of surprise.",
+        "marks": 40,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "14",
+            "marks": 14,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The fortress is the Rock of Aornos.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.7672209,
+            0.95426906,
+            0.8064133
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.44065657
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2iva",
+    "questionRef": "2011 HL Topic 2(iv) Q(a)",
+    "questionText": "(a) Describe how Alexander succeeded in crossing the Hydaspes River unopposed.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6\n\nDescription of the location of the camp; the ploys used to keep Porus guessing and awake at night; the bringing of boats from the Indus; the splitting of the army into three (Craterus back at the camp with much of the cavalry; Meleager at the halfway point; Alexander and the picked troops crossing the river; weather conditions; the mistake about the islands.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.82779097,
+            0.95426906,
+            0.85035629
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.16666667,
+              0.44823232,
+              0.83986928,
+              0.57070707
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t2ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "2011-higher-alexander-t2ivb",
+    "questionRef": "2011 HL Topic 2(iv) Q(b)",
+    "questionText": "(b) Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nThis question requires an analysis for high marks.\n\nInstead of a straight narrative, the candidate should analyse the key factors which allowed Alexander’s army to win: his swift and unexpected river crossing; his holding back of much of the cavalry till after the elephants were dealt with; his clever deployment of the contingent under Coenus (brilliant strategy) in order to win the battle at a decisive point. Porus’ deficiencies may also have contributed to Alexander’s victory.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.10248312,
+            0.85748219,
+            0.95426906,
+            0.88123515
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.16666667,
+              0.57828283,
+              0.83986928,
+              0.75126263
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(i)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3ia",
+    "questionRef": "2011 HL Topic 3(i) Q(a)",
+    "questionText": "(a) What impression of the character of Catiline do you get from your reading of the prescribed texts?",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nCandidates should make three significant points on the character of Catiline, his ambitions and circumstances. Sallust describes him as talented but depraved; reckless and cunning, generous, but dishonest. Some reference to his courage and his\n\ndetermination to fight to the bitter end will be expected. A good knowledge of both Plutarch and Sallust needed for full marks.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.07125891,
+            0.94082865,
+            0.09501188
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6,
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.16666667,
+              0.82323232,
+              0.83986928,
+              0.91414141
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13131313
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(i)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3ib",
+    "questionRef": "2011 HL Topic 3(i) Q(b)",
+    "questionText": "(b) Give a brief account of how Cicero put an end to the Catilinarian conspiracy.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7,7,6.\n\nCicero received letters from Crassus , clear evidence of the conspiracy which he then brought to a meeting of the senate. Senate gives power to the consuls to deal with the matter as they saw fit. At a later meeting of the senate Cicero ordered Catiline to leave the city. Agents informed Cicero of Lentulus’ meetings with the ambassadors of the Allobroges; Lentulus and other conspirators arrested. Cicero’s execution of the conspirators should be described.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.10248312,
+            0.10213777,
+            0.94082865,
+            0.12470309
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.13888889,
+              0.83986928,
+              0.27777778
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3iiia",
+    "questionRef": "2011 HL Topic 3(iii) Q(a)",
+    "questionText": "(a) During the period of the Late Republic, explain how pirates came to pose a serious threat to Rome.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8,7\n\nA straightforward explanation is required. Plutarch describes the rise of piracy in the Mediterranean in his Life of Pompey pp.181- 183. They seized officials and held them to ransom (eg Julius Caesar); they ransacked cities and had over 1,000 ships; they cut off Rome from much of its trade and supplies. Shipping practically couldn’t function.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.20665083,
+            0.94082865,
+            0.2304038
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.49747475,
+              0.83986928,
+              0.61994949
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3iiib",
+    "questionRef": "2011 HL Topic 3(iii) Q(b)",
+    "questionText": "(b) How did Pompey succeed in eliminating this threat?",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks 9, 8, 8\n\nPlutarch pp. 185-187 describes Pompey’s strategy which was to divide up the Mediterranean into thirteen sectors and, working from West to East, he sent commanders with ships to deal with the pirates in each area. West of Italy was cleared in under 40 days. The worst problem was in Cilicia but by a combination of leniency and force, Pompey finally sorted out the problem and reduced the numbers considerably. He did this in three months.",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The threat is piracy against Rome during the Late Republic.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.10248312,
+            0.23634204,
+            0.94082865,
+            0.26009501
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.62752525,
+              0.83986928,
+              0.76767677
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3iiic",
+    "questionRef": "2011 HL Topic 3(iii) Q(c)",
+    "questionText": "(c) What qualities did Pompey show in this episode?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks 5, 5.\n\nTwo qualities required: energy; determination; strategic skill; organisational ability; humanity in treatment of prisoners.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: This episode is Pompey’s elimination of the pirate threat to Rome.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.10248312,
+            0.26603325,
+            0.94082865,
+            0.29097387
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.7739899,
+              0.83986928,
+              0.84848485
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t3iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 3(iv)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "2011-higher-republic-t3iv",
+    "questionRef": "2011 HL Topic 3(iv)",
+    "questionText": "From your reading of Plutarch, discuss the factors which led to the fall of the Roman Republic.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 13, 13, 12, 12.\n\nThis question requires a discussion of the factors and not just a presentation of facts for high marks.\n\nAny three/four factors which show an insight and understanding of the forces at play. Plutarch’s Lives and Sallust’s The Greatness and Decline of Rome are the relevant texts. Note in particular pp. 118-119 of the latter from the Anthology of Latin Literature.\n\nRome’s rapid expansion meant that vast wealth flowed into the city but not equally into all sections of society. A bitter struggle developed among the ruling class over access to the levers of power, wealth and prestige. Control of an army was vital for an ambitious man (Pompey and Caesar had this, Cicero did not), and ruling a province led to getting an army. There was constant unrest on the streets of Rome where a large urban proletariat could be inflamed to violence or bribed to change allegiance. Rome’s political system had functioned while Rome was a relatively small state but was inadequate for an empire.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.05880179,
+            0.3111639,
+            0.94082865,
+            0.33610451
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.16666667,
+              0.85606061,
+              0.83986928,
+              0.93055556
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.29419192
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(i)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4ib",
+    "questionRef": "2011 HL Topic 4(i) Q(b)",
+    "questionText": "(b) Explain how, in your opinion, Sejanus came to have such influence over the Emperor.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nThis question calls for an opinion and, for full marks, the candidate must engage with that aspect of the question. Sejanus made himself indispensable to Tiberius as the Prefect of the Praetorian Guard. He also helped Tiberius in his feud with Agrippina and her children. Candidates may also refer to the character of Tiberius which allowed him to be influenced. Tiberius’ morose and gloomy disposition, his loneliness and the atmosphere of mistrust after the death of Germanicus. The fact that Sejanus may have saved his life all led him to see Sejanus as the real “partner of my labours”.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The Emperor is Tiberius.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09072276,
+            0.4608076,
+            0.94082865,
+            0.48574822
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.16666667,
+              0.49747475,
+              0.83986928,
+              0.66919192
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t4iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "2011-higher-historians-t4iiib",
+    "questionRef": "2011 HL Topic 4(iii) Q(b)",
+    "questionText": "(b) Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia? Briefly explain your answer.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "10 marks\n\nThis question calls for an opinion and explanation.\n\nTacitus praises Livia’s noble origins, her graciousness, her strict private life style, her beauty and for being a compliant wife. However, she was an overbearing mother. He describes her as a feminine bully and even suggests she might have been behind her husband’s death. He describes her influence as malign and sees her as a scheming, overly-controlling woman.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "N.B Candidates may make valid points other than those listed in these notes",
+        "marks": null
+      }
+    ],
+    "answerPresentation": "reference",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.10248312,
+            0.64133017,
+            0.94082865,
+            0.68052257
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.16666667,
+              0.23611111,
+              0.83986928,
+              0.39267677
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(i)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5ib",
+    "questionRef": "2011 HL Topic 5(i) Q(b)",
+    "questionText": "(b) Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with reference to the play.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nThis question calls for the agreement or disagreement of the candidate – or a mixture of both. Candidates may find it easier to agree with this suggestion. Qualities which should be mentioned (and backed up with references/quotations) are his intelligence; his persistence; his self-confidence; his desire to help his people. If a candidate argued very well that, in fact, the sole cause of Oedipus’ downfall was a malevolent fate, regardless of his character, that would be accepted as a valid view.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.10095012,
+            0.95426906,
+            0.12589074
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.10248312,
+            0.16152019,
+            1,
+            0.20071259
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.22979798
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t5iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 5(iii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "2011-higher-drama-t5iii",
+    "questionRef": "2011 HL Topic 5(iii)",
+    "questionText": "From your reading of the encounters between Jason and Medea in Euripides’ play, Medea, analyse the aspects of Jason’s character that contribute to his downfall.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 13,13,12,12.\n\nThis question calls for analysis. Candidates will be required to engage with that aspect of the question and not just present a narrative of the story. Application of their knowledge of the story to analyse will be expected for high marks.\n\nAspects of his character, at least four of which should be included, are: his arrogance; his disloyalty; his self-regard; his disregard of the oath he has taken; his social climbing; his ignorance of his first wife’s character and capabilities; his gullibility; his lack of care for his children. Characteristics must be supported with specific examples from the encounters between Jason and Medea.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.28147268,
+            0.95426906,
+            0.32066508
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10,
+          3
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.16666667,
+              0.49747475,
+              0.83986928,
+              0.68686869
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t6ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 6(i)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "2011-higher-epic-t6ia",
+    "questionRef": "2011 HL Topic 6(i) Q(a)",
+    "questionText": "(a) Give a brief account of Odysseus’ stay among the Phaeacians in Homer’s Odyssey.",
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "30 marks 10, 10, 10\n\nAn account of Odysseus’ stay with the Phaeacians should include three of the following: his meeting with Nausicaa and then with Arete and Alcinous; the games, including the dispute; the song of the bard Demodocus; Odysseus’ departure and refusal of the offer of marriage to Nausicaa.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.47387173,
+            0.94082865,
+            0.4976247
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.16666667,
+              0.23611111,
+              0.83986928,
+              0.34343434
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t6ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 6(i)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "2011-higher-epic-t6ib",
+    "questionRef": "2011 HL Topic 6(i) Q(b)",
+    "questionText": "(b) Odysseus rejects the offer to stay in Phaeacia. In your opinion, what aspects of the Phaeacian way of life do not suit Odysseus?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 10, 10\n\nThis question calls for the opinion of the candidate. For full marks, the candidate must engage with that.\n\nThe Phaeacians live in a kind of fairy-tale world, away from the challenges and hardships of reality. They almost inhabit a dream-world which is luxurious and trouble- free. Odysseus is very rooted in the real world and does not belong here. A parallel might be drawn with his refusal to stay with Calypso, even when she offers him immortality.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: Homer’s Odyssey.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.10248312,
+            0.50356295,
+            0.94082865,
+            0.54275534
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.16666667,
+              0.34974747,
+              0.83986928,
+              0.52272727
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t6iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 6(ii)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "2011-higher-epic-t6iia",
+    "questionRef": "2011 HL Topic 6(ii) Q(a)",
+    "questionText": "(a) Outline the role of Anchises in Books 2 to 6 of Virgil’s Aeneid.",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks 9, 8, 8\n\nThe main source here is Books 2,3 and 6. Although he was an obstacle to the beginning of Aeneas’ mission, Anchises is vital to the story of the leaving of Troy in Book 2, his constant advice and support to his son and his key role in Aeneas’ visit to the Underworld and Anchises’ role in explaining the significance of what he sees there. He is also vital in the revealing of Aeneas’ destiny.",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.05880179,
+            0.56413302,
+            0.94082865,
+            0.58788599
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          11,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.16666667,
+              0.54545455,
+              0.83986928,
+              0.66919192
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(i)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9ia",
+    "questionRef": "2011 HL Topic 9(i) Q(a)",
+    "questionText": "(a) Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe.",
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "25 marks 9, 8, 8\n\n(See Plato’s Republic paragraphs 414-415). The magnificent myth begins with the fashioning and rearing of people in the depths of the earth (their mother). He goes on to explain that the addition of gold would make up the Rulers, silver to another (Auxiliaries) and iron and bronze to a third (Farmers and Workers). It is essential to put children into the correct group for their qualities as each must do the thing that they are most fitted to do.",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.06888361,
+            0.94082865,
+            0.08610451
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.16666667,
+              0.23611111,
+              0.83986928,
+              0.375
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(i)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9ib",
+    "questionRef": "2011 HL Topic 9(i) Q(b)",
+    "questionText": "(b) According to Socrates, why is the “magnificent myth” needed?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks 5, 5\n\nIt is essential for the common good that each person be doing what they are best at and what is good for all. Common brotherhood means that each works for the good of the whole state. Belief in the Myth will ensure harmony between classes in Ideal State, and make them loyal to the State.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The magnificent myth concerns the citizens of Socrates’ ideal state.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.08622328,
+            0.94082865,
+            0.10118765
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.16666667,
+              0.38257576,
+              0.83986928,
+              0.48863636
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9ic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(i)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9ic",
+    "questionRef": "2011 HL Topic 9(i) Q(c)",
+    "questionText": "(c) Do you think that Socrates is justified in deceiving the citizens by the use of this myth?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "15 marks Impression\n\nThis question calls for the personal engagement of the candidate for high marks. Candidates may agree or disagree as long as they back up their opinion with reference to the text.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "N.B Candidates may make valid points other than those listed in these notes",
+        "marks": null
+      }
+    ],
+    "stem": "Context: The magnificent myth concerns the citizens of Socrates’ ideal state.",
+    "answerPresentation": "reference",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.10130641,
+            0.94082865,
+            0.11876485
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.16666667,
+              0.51388889,
+              0.83986928,
+              0.60353535
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(iii)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9iiia",
+    "questionRef": "2011 HL Topic 9(iii) Q(a)",
+    "questionText": "(a) Which stories did Plato wish to ban?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 5,5,5\n\nAll stories should be banned that show the gods committing crimes or evil acts. They should not be depicted cheating or lying or doing harm. Nor should any hero be seen fearing death or behaving in an unseemly way (no immoderate laughter!). There should be no stories which reward bad deeds. Stories which give children a fear of death through gloomy or frightening pictures of the Underworld should not be allowed either. Examiners will expect specific references.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.17220903,
+            0.94082865,
+            0.19239905
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.19714964,
+            0.94082865,
+            0.21437055
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.16666667,
+              0.74242424,
+              0.83986928,
+              0.88005051
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(iii)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9iiib",
+    "questionRef": "2011 HL Topic 9(iii) Q(b)",
+    "questionText": "(b) How does Plato justify banning these stories?",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6\n\nExaminers will expect clear expositions of Plato’s reasons for banning certain types of stories as expanded in The Republic. Stories should be in the service of shaping children’s minds with only one purpose – the good of the state. Children are very impressionable so it is essential that stories have the right formative influence on them.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.17220903,
+            0.94082865,
+            0.19239905
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.21448931,
+            0.94082865,
+            0.22945368
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.19570707
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(iii)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9iiic",
+    "questionRef": "2011 HL Topic 9(iii) Q(c)",
+    "questionText": "(c) Do you agree with Plato? Give reasons for your answer.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nA personal response based on knowledge of the text is required here. Candidates may agree or disagree giving at least two reasons for their argument.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.17220903,
+            0.94082865,
+            0.19239905
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.22957245,
+            0.94082865,
+            0.24703088
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.20328283,
+              0.83986928,
+              0.27651515
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(iv)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9iva",
+    "questionRef": "2011 HL Topic 9(iv) Q(a)",
+    "questionText": "(a) In Plato’s Republic, how does Socrates argue that his Ideal State is possible?",
+    "totalMarks": 35,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "35 marks 12, 12, 11\n\nA clear exposition of Socrates’ arguments is required showing the feasibility of the Ideal State. Socrates argument is based on a painting. He says that a painting of a beautiful man should not be rejected because the painter cannot show that such a man could really exist. He points out that practice does not usually square with theory, so that one should try to “find the conditions under which a state can most closely approximate to it” (i.e. the ideal state).",
+        "marks": 35,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "11",
+            "marks": 11,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.26365796,
+            0.94082865,
+            0.28135392
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.28535354,
+              0.83986928,
+              0.42424242
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t9ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 9(iv)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2011-higher-philosophy-t9ivb",
+    "questionRef": "2011 HL Topic 9(iv) Q(b)",
+    "questionText": "(b) Do you agree with Socrates? Explain your answer.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "15 marks\n\nCandidates may agree or disagree but should give at least one good reason for their view supported by reference to the text.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "N.B Candidates may make valid points other than those listed in these notes",
+        "marks": null
+      }
+    ],
+    "stem": "Context: In Plato’s Republic, Socrates argues that his Ideal State is possible.",
+    "answerPresentation": "reference",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.28147268,
+            0.94082865,
+            0.29928741
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.43181818,
+              0.83986928,
+              0.50505051
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
   }
 ]

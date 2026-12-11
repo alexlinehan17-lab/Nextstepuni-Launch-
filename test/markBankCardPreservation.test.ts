@@ -1266,7 +1266,14 @@ const decks = [
    * paper." (R4). The Hebrew passages show as pictures of the printed paper.
    * 2026-12-10: the two part (b) asks worded "Write a short note on…" (2018 HL
    * Section D Q1(b), 2019 HL Section C Q1(b)) take the scheme's brief-note grid,
-   * 13 + 12, in place of 25 whole (Alex: "split"). Same ids, same count. */
+   * 13 + 12, in place of 25 whole (Alex: "split"). Same ids, same count.
+   * 2026-12-11: the nine other part (b) asks on a sitting with a scheme that are
+   * neither parsing nor a title (heb-2010-hl-c-q1-b, -c-q2-b, -d-q1-b;
+   * heb-2014-hl-a-q1-b; heb-2015-ol-a-q2-b, -c-q1-b; heb-2018-hl-a-q1-b,
+   * -a-q2-b, -d-q2-b; worded "Comment on…", "Explain briefly why…", "Why does
+   * the author emphasise…", "Write an explanatory note…" and the like) take the
+   * same brief-note grid, 13 + 12, lifted from their own sitting's scheme, in
+   * place of 25 whole (Alex, 11 Dec 2026: "Split"). Same ids, same count. */
   ['hebrew-studies:higher', HEBREW_STUDIES_HIGHER, 144, 'd8336940135ebeb654ad2b58a8df80755c988089cfe3f519bb75862087f5ce23'],
   ['hebrew-studies:ordinary', HEBREW_STUDIES_ORDINARY, 144, '5b1b1922efcd96396842f0f77ce4803051fbeae0c1b3e6f33a36e6a35216f913'],
   /* Ancient Greek is Latin's sibling and the deepest corpus in the bank: 27
@@ -2925,6 +2932,13 @@ const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 const classicalReviewedAdditionIds = new Set([
   'clas-2011-hl-t1ia', 'clas-2011-hl-t1ib', 'clas-2011-hl-t1iii', 'clas-2011-hl-t1iv',
   'clas-2011-hl-t1iia', 'clas-2011-hl-t1iib',
+  'clas-2011-hl-t2i', 'clas-2011-hl-t2iia', 'clas-2011-hl-t2iib', 'clas-2011-hl-t2iiia',
+  'clas-2011-hl-t2iiib', 'clas-2011-hl-t2iva', 'clas-2011-hl-t2ivb', 'clas-2011-hl-t3ia',
+  'clas-2011-hl-t3ib', 'clas-2011-hl-t3iiia', 'clas-2011-hl-t3iiib', 'clas-2011-hl-t3iiic',
+  'clas-2011-hl-t3iv', 'clas-2011-hl-t4ib', 'clas-2011-hl-t4iiib', 'clas-2011-hl-t5ib',
+  'clas-2011-hl-t5iii', 'clas-2011-hl-t6ia', 'clas-2011-hl-t6ib', 'clas-2011-hl-t6iia',
+  'clas-2011-hl-t9ia', 'clas-2011-hl-t9ib', 'clas-2011-hl-t9ic', 'clas-2011-hl-t9iiia',
+  'clas-2011-hl-t9iiib', 'clas-2011-hl-t9iiic', 'clas-2011-hl-t9iva', 'clas-2011-hl-t9ivb',
   'clas-2023-ol-q1b', 'clas-2023-ol-q1d', 'clas-2023-ol-q4b', 'clas-2023-ol-q4d',
   'clas-2023-ol-q5b', 'clas-2023-ol-q7c', 'clas-2023-ol-q8b', 'clas-2023-ol-q8c',
   'clas-2023-ol-q9b', 'clas-2023-ol-q10b', 'clas-2023-ol-q15',
@@ -3092,7 +3106,7 @@ describe('Mark Bank card preservation', () => {
   it('pins all reviewed additions beside all686 previous Classical identities', () => {
     expect([...CLAS_HIGHER, ...CLAS_ORDINARY].filter(card => classicalReviewedAdditionIds.has(card.id)).map(card => card.id).sort())
       .toEqual([...classicalReviewedAdditionIds].sort());
-    expect(CLAS_HIGHER).toHaveLength(339);
+    expect(CLAS_HIGHER).toHaveLength(367);
     expect(CLAS_ORDINARY).toHaveLength(398);
   });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {

@@ -1,0 +1,412 @@
+{
+  "at": "2026-12-03T18:01:07.818581+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "d17fc6708497fb50a32a176b07faee775ae20031927e721dc792f4c3c40bf43b",
+  "actualFullPagesViewed": [
+    "questionPDF3",
+    "schemePDF8",
+    "schemePDF9",
+    "generalPDF3"
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts/control warnings and proposed filings were visible in STATUS summaries; no blindness claim. Original paper3 andscheme8 were incidentally actually viewed during Topic3 review; scheme9 first read here. Eight standalone discovery labels already known.",
+  "scope": "Six separately assessed tasks, four optional50mark questions;200 practice coverage is not wholepaper300.",
+  "globalDirection": "Candidates may make valid points other than those listed in these notes (schemePDF3).",
+  "sourceReader": "QuestionPDF3, own schemePDF8/9 andgeneralPDF3; Livia(a) continuation bothpages. No recording/figure/table dependency.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t4ia",
+      "printedTask": "ia",
+      "title": "Career of Sejanus",
+      "maxMarks": 35,
+      "allocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationContract": "published flexible whole-response maxima with exact printed descriptor",
+      "requiredContext": "",
+      "sourceQualifications": "Printed Three developed points before12,12,11 must stay literal. Most answer should focus on rise, retain full career guidance from Praetorian Guard through Antonia and denunciation. No individual-event prices or parser-driven rewrite.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            362.0,
+            565.0,
+            383.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.42992874109263657,
+            0.9492289032785197,
+            0.45486935866983375
+          ],
+          "text": " \n(i) \n(a) Give an account of the career of Sejanus in the reign of the Emperor Tiberius. \n                (35) \n                    \n ",
+          "image": "t4ia-question-page3-own-original.png",
+          "sha256": "93499a9f6da7c95a4a53c83eda7bf61662eeb8a859a188b3ade4f0ef0398d1dd"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 8,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            276.0,
+            534.0,
+            376.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.3484848484848485,
+            0.8725490196078431,
+            0.47474747474747475
+          ],
+          "text": " \n(i) \n(a) \n35 marks \n Three developed points 12,12,11. \n \nMost of the answer should focus on the rise of Sejanus, including: his command of the \nPraetorian Guard; the seduction of Livilla and the murder of her husband, Drusus; \nTiberius’ departure for Capri and Sejanus’ part in saving his life; his persecution of \nAgrippina and her children; his poisoning of Tiberius against them; the intervention of \nAntonia and Tiberius’ dramatic denunciation.    \n \n ",
+          "image": "t4ia-scheme-page8-own-original.png",
+          "sha256": "455796bb3118ef69d553e307ee6d2e9e2727125984ac8386edb6f9f100f0b417"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "printedTask": "ib",
+      "title": "Sejanus influence over Tiberius",
+      "maxMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "allocationContract": "published flexible whole-response maxima with exact printed descriptor",
+      "requiredContext": "Context: The Emperor is Tiberius.",
+      "sourceQualifications": "The Emperor requires Tiberius from(a), through neutral labelled context, not the35mark career command. Opinion essential for full marks; preserve all evidence and possible Tiberius-character account and partner of my labours quote.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            387.0,
+            565.0,
+            409.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.45961995249406173,
+            0.9492289032785197,
+            0.4857482185273159
+          ],
+          "text": "                    \n \n  (b) Explain how, in your opinion, Sejanus came to have such influence over the Emperor. \n(15) \n ",
+          "image": "t4ib-question-page3-own-original.png",
+          "sha256": "f9805e4a368fde56f47df259366fc7039711a0328c30d1afd1d3bfd5cc92b6fb"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 8,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            392.0,
+            534.0,
+            531.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.494949494949495,
+            0.8725490196078431,
+            0.6704545454545454
+          ],
+          "text": " \n \n(b)  \n15 marks \n8, 7 \n \nThis question calls for an opinion and, for full marks, the candidate must engage with \nthat aspect of the question. \nSejanus made himself indispensable to Tiberius as the Prefect of the Praetorian Guard.  \nHe also helped Tiberius in his feud with Agrippina and her children. Candidates may \nalso refer to the character of Tiberius which allowed him to be influenced. \nTiberius’ morose and gloomy disposition, his loneliness and the atmosphere of mistrust \nafter the death of Germanicus. The fact that Sejanus may have saved his life all led him \nto see Sejanus as the real “partner of my labours”.  \n ",
+          "image": "t4ib-scheme-page8-own-original.png",
+          "sha256": "a2b1c7a1dcc2286c0ece41ce3cdb9a626f81f949d428b84cdbc50629dc1ccbee"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t4ii",
+      "printedTask": "ii",
+      "title": "Compare Tiberius and Claudius",
+      "maxMarks": 50,
+      "allocations": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationContract": "published flexible whole-response maxima with exact printed descriptor",
+      "requiredContext": "",
+      "sourceQualifications": "FIVE10 allocations. Candidate chooses better emperor and justifies; paper requires BOTH. Scheme requires at least THREE reasons for chosen emperor and at least ONE point on other, not an invented fixed3+2 distribution. Preserve descriptor on header plus complete paragraph; examples flexible.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            437.0,
+            565.0,
+            485.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5190023752969121,
+            0.9492289032785197,
+            0.5760095011876485
+          ],
+          "text": " \n(ii) \nTiberius and Claudius were emperors of Rome. From your reading of the prescribed texts, which of these \n \ntwo emperors do you consider to have been the better ruler of the Roman Empire?  In your answer, refer  \n \nto both emperors. \n \n(50) \n ",
+          "image": "t4ii-question-page3-own-original.png",
+          "sha256": "bda734d4a67c39a6f6861d3bc900238c07cc4bd1f20c62db53c2ac78f7d79101"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 8,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            547.0,
+            534.0,
+            660.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6906565656565656,
+            0.8725490196078431,
+            0.8333333333333334
+          ],
+          "text": " \n(ii)  \n50 marks \n10, 10, 10, 10, 10.  At least three reasons for candidates’ choice \nof the better emperor and at least one point on the other emperor   \n \nCandidates must choose one of the named Emperors and then justify their choice by an \naccount of his reign. Aspects such as military successes, legislation, building with the \nSenate, provinces, financial good management may be treated.  Candidates are asked to \nrefer to both emperors in their answer so mention should be made of the relative merits \nof each emperor.                                                       \n ",
+          "image": "t4ii-scheme-page8-own-original.png",
+          "sha256": "467069c6d00a9e61a96f613ea62d488a58287cdeb5e1e062bdc993ae9aefe477"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t4iiia",
+      "printedTask": "iiia",
+      "title": "Livia in lives of Augustus and Tiberius",
+      "maxMarks": 40,
+      "allocations": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationContract": "published flexible whole-response maxima with exact printed descriptor",
+      "requiredContext": "",
+      "sourceQualifications": "Printed Four points, at least one on each emperor. before four10 maxima. Preserve full PDF8-to9 continuation, Suetonius and Tacitus references, speculation as speculation. Do not invent fixed20/20 or attribute a price to named event.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            513.0,
+            565.0,
+            536.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6092636579572447,
+            0.9492289032785197,
+            0.6365795724465558
+          ],
+          "text": " \n(iii) \n(a)   Outline the role played by Livia in the lives of Augustus and Tiberius. \n(40) \n ",
+          "image": "t4iiia-question-page3-own-original.png",
+          "sha256": "1638e3453ac891cb312014d286a23fb9dc7253ae19d81d1a386f78a44a47a026"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 8,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            676.0,
+            534.0,
+            738.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.8535353535353535,
+            0.8725490196078431,
+            0.9318181818181818
+          ],
+          "text": " \n(iii) \n(a)  \n40 marks \n Four points, at least one on each emperor. 10,10,10,10. \n \nSuetonius is the main source (p.88). Augustus’ divorce of Scribonia and his marriage to \nthe pregnant Livia; her two sons, Drusus and Tiberius; the traditional domestic life in ",
+          "image": "t4iiia-scheme-page8-own-original.png",
+          "sha256": "e391c0a3bc6e8a4722c08bbd56aee74259a265e3c143504c4a2e40ff326ba13b"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 9,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            69.0,
+            534.0,
+            170.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08712121212121213,
+            0.8725490196078431,
+            0.21464646464646464
+          ],
+          "text": "their home; Augustus’ death and her inheritance of one third of the estate and the title \n“Augusta”. Livia’s efforts to get Tiberius home from Rhodes (p.121); her work to have \nhim adopted as son by Augustus; speculation about her involvement in the execution of \nAgrippa Postumus on Augustus’ death; poor relations with Tiberius (pp.138-139).  \nTacitus describes her involvement as scheming and controlling. (See pp.33-39). He \nsuggests that she intervened in the affair of Piso and Plancina and that her dislike of \nAgrippina helped Sejanus in his campaign against her.   \n ",
+          "image": "t4iiia-scheme-page9-own-original.png",
+          "sha256": "18e1c1c8b56de3d7619ff8d1748ae36af77b4a70de70facfcb4a5c1746b21d07"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "printedTask": "iiib",
+      "title": "Tacitus view of Livia",
+      "maxMarks": 10,
+      "allocations": null,
+      "allocationContract": "whole10 unpriced reference guidance; no invented component prices",
+      "requiredContext": "",
+      "sourceQualifications": "Whole10 task calls for opinion AND explanation based on The Annals. Full praise and criticism retained. No published allocation, points count, partial bands or5+5. Reference guidance with whole10 total is source-supported; do not infer price from paragraph structure.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            538.0,
+            565.0,
+            574.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6389548693586699,
+            0.9492289032785197,
+            0.6817102137767221
+          ],
+          "text": " \n \n(b)  Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia?   \n \n \nBriefly explain your answer. \n \n(10) \n ",
+          "image": "t4iiib-question-page3-own-original.png",
+          "sha256": "9bb945b91c89e29873d2d92fa127d409f430950946e070d1286feff7afe75218"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 9,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            185.0,
+            534.0,
+            312.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.2335858585858586,
+            0.8725490196078431,
+            0.3939393939393939
+          ],
+          "text": " \n \n \n(b) \n10 marks \n \nThis question calls for an opinion and explanation.   \n \nTacitus praises Livia’s noble origins, her graciousness, her strict private life style, her \nbeauty and for being a compliant wife.  However, she was an overbearing mother. He \ndescribes her as a feminine bully and even suggests she might have been behind her \nhusband’s death. He describes her influence as malign and sees her as a scheming, \noverly-controlling woman.   \n ",
+          "image": "t4iiib-scheme-page9-own-original.png",
+          "sha256": "3b123d0e029a8dbbfc25e1e59aef01628f18ef6a5a2d53c6735374d4ba45e741"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t4iv",
+      "printedTask": "iv",
+      "title": "Character of Augustus",
+      "maxMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationContract": "published flexible whole-response maxima with exact printed descriptor",
+      "requiredContext": "",
+      "sourceQualifications": "Literal50 marks. Four developed points13,13,12,12. Analysis/personal engagement required, not narrative alone. Preserve complete Suetonius/Tacitus guidance including funeral reference, cruelty, limited physical courage, political skill, propaganda and talented allies. Funeral mention does not make funerary practice.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 3,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            602.0,
+            565.0,
+            625.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7149643705463183,
+            0.9492289032785197,
+            0.7422802850356295
+          ],
+          "text": " \n \n(iv) \nFrom your reading of the prescribed texts write an analysis of the character of Augustus. \n(50) \n \n ",
+          "image": "t4iv-question-page3-own-original.png",
+          "sha256": "e2ade30c92467bc16fb4bf3f73c0beb89bbfc2119d086caa2ebfe8a3ad2acefb"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 9,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            340.0,
+            534.0,
+            544.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.4292929292929293,
+            0.8725490196078431,
+            0.6868686868686869
+          ],
+          "text": " \n(iv)  \n50 marks.  \nFour developed points 13,13,12,12. \n \nThis question calls for an analysis of character.  This will mean a certain amount of \npersonal engagement and assessment of Augustus.  \n \nSuetonius is the main source though mention can be made of Tacitus’ account of what \nwas said at his funeral as relevant too. There is no doubt that in his early career, \nAugustus/ Octavian was capable of terrible cruelty and ruthlessness. As triumvir, he \nshared in the execution of many enemies; after the siege of Perusia he condemned many \nof the survivors to death as he did after Philippi. His treatment of his daughter Julia was \nalso shameful. He was not a man of great physical courage though he did take part in \nmany campaigns. He did have extraordinary political skill and an outstanding ability to \npursue his goals in the face of great odds. He was a master of propaganda and was able \nto bring over to his side men of great talent such as Agrippa, Maecenas, Virgil and \nHorace.  \n ",
+          "image": "t4iv-scheme-page9-own-original.png",
+          "sha256": "0f2a13c0b2171d68923d419b036d845aacef7746f25c4b800ca1d058e1d1249e"
+        }
+      ]
+    }
+  ],
+  "remaining": "Own13crop actual inspection, filing/25categoryfreeze, authorcomparison, shared five-allocation/descriptor control review, ownruntime/approvedUI/latestmainCI/live."
+}

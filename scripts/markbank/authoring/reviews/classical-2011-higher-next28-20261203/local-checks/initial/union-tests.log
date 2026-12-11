@@ -1,0 +1,438 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203
+
+ ❯ test/classical2011HigherNextBatch.test.tsx (140 tests | 25 failed) 12206ms
+     × 'clas-2011-hl-t2iia' keeps its complete own task, guidance and source readers 9ms
+     × 'clas-2011-hl-t2iib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t2iiia' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t2iiib' keeps its complete own task, guidance and source readers 6ms
+     × 'clas-2011-hl-t2iva' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t2ivb' keeps its complete own task, guidance and source readers 6ms
+     × 'clas-2011-hl-t3ia' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t3ib' keeps its complete own task, guidance and source readers 6ms
+     × 'clas-2011-hl-t3iiia' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t3iiib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t3iiic' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t4ib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t4iiib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t5ib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t6ia' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t6ib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t6iia' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t9ia' keeps its complete own task, guidance and source readers 4ms
+     × 'clas-2011-hl-t9ib' keeps its complete own task, guidance and source readers 5ms
+     × 'clas-2011-hl-t9ic' keeps its complete own task, guidance and source readers 4ms
+     × 'clas-2011-hl-t9iiia' keeps its complete own task, guidance and source readers 4ms
+     × 'clas-2011-hl-t9iiib' keeps its complete own task, guidance and source readers 4ms
+     × 'clas-2011-hl-t9iiic' keeps its complete own task, guidance and source readers 4ms
+     × 'clas-2011-hl-t9iva' keeps its complete own task, guidance and source readers 6ms
+     × 'clas-2011-hl-t9ivb' keeps its complete own task, guidance and source readers 4ms
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 25 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2iia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Do you agree with this judgement o…' to be '(a) Do you agree with this judgement …' // Object.is equality
+
+Expected: "(a) Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the prescribed texts."
+Received: "(a)Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the prescribed texts."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2iib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Describe how Darius met his death.' to be '(b) Describe how Darius met his death.' // Object.is equality
+
+Expected: "(b) Describe how Darius met his death."
+Received: "(b)Describe how Darius met his death."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2iiia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Why was the capture of the Rock of…' to be '(a) Why was the capture of the Rock o…' // Object.is equality
+
+Expected: "(a) Why was the capture of the Rock of Aornos so important to Alexander?"
+Received: "(a)Why was the capture of the Rock of Aornos so important to Alexander?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2iiib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Describe how Alexander’s genius as…' to be '(b) Describe how Alexander’s genius a…' // Object.is equality
+
+Expected: "(b) Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable fortress."
+Received: "(b)Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable fortress."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2iva' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Describe how Alexander succeeded i…' to be '(a) Describe how Alexander succeeded …' // Object.is equality
+
+Expected: "(a) Describe how Alexander succeeded in crossing the Hydaspes River unopposed."
+Received: "(a)Describe how Alexander succeeded in crossing the Hydaspes River unopposed."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t2ivb' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Analyse the reasons for Alexander’…' to be '(b) Analyse the reasons for Alexander…' // Object.is equality
+
+Expected: "(b) Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes."
+Received: "(b)Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t3ia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)What impression of the character o…' to be '(a) What impression of the character …' // Object.is equality
+
+Expected: "(a) What impression of the character of Catiline do you get from your reading of the prescribed texts?"
+Received: "(a)What impression of the character of Catiline do you get from your reading of the prescribed texts?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t3ib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Give a brief account of how Cicero…' to be '(b) Give a brief account of how Cicer…' // Object.is equality
+
+Expected: "(b) Give a brief account of how Cicero put an end to the Catilinarian conspiracy."
+Received: "(b)Give a brief account of how Cicero put an end to the Catilinarian conspiracy."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t3iiia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)During the period of the Late Repu…' to be '(a) During the period of the Late Rep…' // Object.is equality
+
+Expected: "(a) During the period of the Late Republic, explain how pirates came to pose a serious threat to Rome."
+Received: "(a)During the period of the Late Republic, explain how pirates came to pose a serious threat to Rome."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t3iiib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)How did Pompey succeed in eliminat…' to be '(b) How did Pompey succeed in elimina…' // Object.is equality
+
+Expected: "(b) How did Pompey succeed in eliminating this threat?"
+Received: "(b)How did Pompey succeed in eliminating this threat?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t3iiic' keeps its complete own task, guidance and source readers
+AssertionError: expected '(c)What qualities did Pompey show in …' to be '(c) What qualities did Pompey show in…' // Object.is equality
+
+Expected: "(c) What qualities did Pompey show in this episode?"
+Received: "(c)What qualities did Pompey show in this episode?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t4ib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Explain how, in your opinion, Seja…' to be '(b) Explain how, in your opinion, Sej…' // Object.is equality
+
+Expected: "(b) Explain how, in your opinion, Sejanus came to have such influence over the Emperor."
+Received: "(b)Explain how, in your opinion, Sejanus came to have such influence over the Emperor."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t4iiib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Based on your reading of The Annal…' to be '(b) Based on your reading of The Anna…' // Object.is equality
+
+Expected: "(b) Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia? Briefly explain your answer."
+Received: "(b)Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia? Briefly explain your answer."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t5ib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Do you agree that Oedipus’ great q…' to be '(b) Do you agree that Oedipus’ great …' // Object.is equality
+
+Expected: "(b) Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with reference to the play."
+Received: "(b)Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with reference to the play."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t6ia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Give a brief account of Odysseus’ …' to be '(a) Give a brief account of Odysseus’…' // Object.is equality
+
+Expected: "(a) Give a brief account of Odysseus’ stay among the Phaeacians in Homer’s Odyssey."
+Received: "(a)Give a brief account of Odysseus’ stay among the Phaeacians in Homer’s Odyssey."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t6ib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Odysseus rejects the offer to stay…' to be '(b) Odysseus rejects the offer to sta…' // Object.is equality
+
+Expected: "(b) Odysseus rejects the offer to stay in Phaeacia. In your opinion, what aspects of the Phaeacian way of life do not suit Odysseus?"
+Received: "(b)Odysseus rejects the offer to stay in Phaeacia. In your opinion, what aspects of the Phaeacian way of life do not suit Odysseus?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t6iia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Outline the role of Anchises in Bo…' to be '(a) Outline the role of Anchises in B…' // Object.is equality
+
+Expected: "(a) Outline the role of Anchises in Books 2 to 6 of Virgil’s Aeneid."
+Received: "(a)Outline the role of Anchises in Books 2 to 6 of Virgil’s Aeneid."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9ia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Outline the “magnificent myth” tha…' to be '(a) Outline the “magnificent myth” th…' // Object.is equality
+
+Expected: "(a) Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe."
+Received: "(a)Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9ib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)According to Socrates, why is the …' to be '(b) According to Socrates, why is the…' // Object.is equality
+
+Expected: "(b) According to Socrates, why is the “magnificent myth” needed?"
+Received: "(b)According to Socrates, why is the “magnificent myth” needed?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9ic' keeps its complete own task, guidance and source readers
+AssertionError: expected '(c)Do you think that Socrates is just…' to be '(c) Do you think that Socrates is jus…' // Object.is equality
+
+Expected: "(c) Do you think that Socrates is justified in deceiving the citizens by the use of this myth?"
+Received: "(c)Do you think that Socrates is justified in deceiving the citizens by the use of this myth?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9iiia' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)Which stories did Plato wish to ba…' to be '(a) Which stories did Plato wish to b…' // Object.is equality
+
+Expected: "(a) Which stories did Plato wish to ban?"
+Received: "(a)Which stories did Plato wish to ban?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9iiib' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)How does Plato justify banning the…' to be '(b) How does Plato justify banning th…' // Object.is equality
+
+Expected: "(b) How does Plato justify banning these stories?"
+Received: "(b)How does Plato justify banning these stories?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9iiic' keeps its complete own task, guidance and source readers
+AssertionError: expected '(c)Do you agree with Plato? Give reas…' to be '(c) Do you agree with Plato? Give rea…' // Object.is equality
+
+Expected: "(c) Do you agree with Plato? Give reasons for your answer."
+Received: "(c)Do you agree with Plato? Give reasons for your answer."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9iva' keeps its complete own task, guidance and source readers
+AssertionError: expected '(a)In Plato’s Republic, how does Socr…' to be '(a) In Plato’s Republic, how does Soc…' // Object.is equality
+
+Expected: "(a) In Plato’s Republic, how does Socrates argue that his Ideal State is possible?"
+Received: "(a)In Plato’s Republic, how does Socrates argue that his Ideal State is possible?"
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/25]⎯
+
+ FAIL  test/classical2011HigherNextBatch.test.tsx > 2011 Higher next28 exact original source and discovery routes > 'clas-2011-hl-t9ivb' keeps its complete own task, guidance and source readers
+AssertionError: expected '(b)Do you agree with Socrates? Explai…' to be '(b) Do you agree with Socrates? Expla…' // Object.is equality
+
+Expected: "(b) Do you agree with Socrates? Explain your answer."
+Received: "(b)Do you agree with Socrates? Explain your answer."
+
+ ❯ test/classical2011HigherNextBatch.test.tsx:32:83
+     30|     }
+     31|     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies"…
+     32|     expect(norm(screen.getByTestId('mark-bank-question-text').textCont…
+       |                                                                                   ^
+     33|     if ('stem' in source && source.stem) expect(norm(document.body.tex…
+     34|     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINA…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/25]⎯
+
+
+ Test Files  1 failed | 56 passed (57)
+      Tests  25 failed | 1336 passed (1361)
+   Start at  20:20:48
+   Duration  144.57s (transform 21.02s, setup 1.01s, import 44.64s, tests 84.31s, environment 11.72s)
+

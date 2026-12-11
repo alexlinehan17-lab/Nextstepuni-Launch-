@@ -1,0 +1,514 @@
+[
+  {
+    "key": "t2i-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      458.0,
+      568.0,
+      490.0
+    ],
+    "region": [
+      0.05880179,
+      0.54394299,
+      0.95426906,
+      0.58194774
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2i-question.png",
+    "imageSha256": "f5f404207854e0dda7a2bdd38b6aebdbe8406b4b81ae6d9324b60260aa0759f4",
+    "text": " \n(i) \nWhat do we learn about Alexander through his dealings with the women in his life? Refer to the prescribed \ntexts in your answer.                                                                                                                          \n   (50) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "arrian-quotation",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      514.0,
+      568.0,
+      533.0
+    ],
+    "region": [
+      0.05880179,
+      0.61045131,
+      0.95426906,
+      0.63301663
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/arrian-quotation.png",
+    "imageSha256": "ef08e3c878184b81dd645beb311772b19bcd58132e2c7f92356b606369314b6d",
+    "text": " \n(ii)     “In military matters Darius was the feeblest and most incompetent of men.” (Arrian, Campaigns of Alexander) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iia-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      539.0,
+      568.0,
+      571.0
+    ],
+    "region": [
+      0.10248312,
+      0.64014252,
+      0.95426906,
+      0.67814727
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iia-question.png",
+    "imageSha256": "f35761f19aaa8f2b05e1903b15318f51478305c9c5d1a985388caa4168b64212",
+    "text": "(a) Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the       \nprescribed texts.                                                                                                                                          (30) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iib-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      577.0,
+      568.0,
+      597.0
+    ],
+    "region": [
+      0.10248312,
+      0.68527316,
+      0.95426906,
+      0.70902613
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iib-question.png",
+    "imageSha256": "ab96bb656557dcef55a265947823c7591483a5d3cd5d7e6bcc8987b949cc7c55",
+    "text": " \n(b) Describe how Darius met his death.                                                                                                           (20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iiia-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      621.0,
+      568.0,
+      640.0
+    ],
+    "region": [
+      0.05880179,
+      0.73752969,
+      0.95426906,
+      0.76009501
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiia-question.png",
+    "imageSha256": "416354065194762c6aee5ac2993ab70a2d65a395a56bbb7250e110cb189a630a",
+    "text": " \n \n(iii) \n(a)  Why was the capture of the Rock of Aornos so important to Alexander?                                                  (10)  \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iiib-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      646.0,
+      568.0,
+      679.0
+    ],
+    "region": [
+      0.05880179,
+      0.7672209,
+      0.95426906,
+      0.8064133
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiib-question.png",
+    "imageSha256": "251a6c589fc655e4c8688e170131efc045fee26045088dfb68805e57a820deb8",
+    "text": " \n          (b)   Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable \nfortress.                                                                                                                                                       (40)   \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task. The printed referent this formidable fortress requires the separately labelled Rock of Aornos context in the card."
+  },
+  {
+    "key": "t2iva-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      697.0,
+      568.0,
+      716.0
+    ],
+    "region": [
+      0.05880179,
+      0.82779097,
+      0.95426906,
+      0.85035629
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iva-question.png",
+    "imageSha256": "2d0296a3c06881f76b1db03871b10a0b37f269758ded73473a6dd2e56ec11265",
+    "text": " \n(iv) \n(a) Describe how Alexander succeeded in crossing the Hydaspes River unopposed. \n \n (20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2ivb-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      722.0,
+      568.0,
+      742.0
+    ],
+    "region": [
+      0.10248312,
+      0.85748219,
+      0.95426906,
+      0.88123515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2ivb-question.png",
+    "imageSha256": "720c8812fe566160c13c01edfc77645991eb67b3b86980c69849196f8c5cb57f",
+    "text": "(b) Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes.  \n \n (30) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "general-valid-points",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      108.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.13636364
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/general-valid-points.png",
+    "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2i-scheme",
+    "kind": "scheme",
+    "pdfPage": 5,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      110.0,
+      514.0,
+      284.0
+    ],
+    "region": [
+      0.16666667,
+      0.13888889,
+      0.83986928,
+      0.35858586
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2i-scheme.png",
+    "imageSha256": "8458712889513ef2f570cf598769d7de163c7dafe0e26c31dcc5acb145652187",
+    "text": " \n(i) \n50 marks \n13, 13, 12, 12.  \n \nThe answer should include Olympias as the main woman in his life: his relationship with \nher when young and how he sided with her in the row with Philip; his comment to \nAntipater that 10,000 of his letters would not be worth one of her tears; his complaint to \nher later in a letter about how she was charging too much for the nine months in her \nwomb. Other possible inclusions Two or three of the following, would be Ada of Caria \n(his “adoptive” mother); the women of Darius’ family whom he treated with great \ncourtesy and respect; Barsine, his mistress; Thais (Plutarch’s story of the burning of \nPersepolis); Darius’ daughter; Roxane -  mother of his child. His encounter with the \nPythia could be included also. Timocleia at Thebes; Alexander’s treatment of her and \nher children. For high marks, examiners will expect candidates to highlight the aspects \nof Alexander shown, and not just give a narrative of his dealings with the women.        \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iia-scheme",
+    "kind": "scheme",
+    "pdfPage": 5,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      303.0,
+      514.0,
+      503.0
+    ],
+    "region": [
+      0.16666667,
+      0.38257576,
+      0.83986928,
+      0.63510101
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iia-scheme.png",
+    "imageSha256": "7696fc0080d28bc527e332f979b87379f7355e0fc4f92cece1f3d4034ba3f8c7",
+    "text": " \n \n(ii)   (a)  \n30 marks \n10, 10, 10 \n \nThis question calls for an evaluation or opinion. For full marks, candidates will be \nexpected to engage with that aspect of the question.   \n \nThe candidate could argue either way in the question, but it would be much easier to \nagree with Arrian. Evidence should be gleaned mainly from the Battles of Issus, his \ncorrespondence to Alexander, Gaugamela.  He allowed Alexander to build up \nmomentum in the first year.  Darius’ reliance on the advice of flatterers (eg in moving \nfrom a good location before Issus against Amyntas’ advice); his over reliance on greater \nnumbers of troops and his inflexible deployment of men (especially at Gaugamela); his \ncorrespondence to Alexander showed weakness; his anxiety on the night before battle of \nGaugamela and the failure of his scythe-chariot tactic; his hasty departure from both \nbattles; allowance could be made for the vast superiority of the military commander he \nwas up against so that point would be a valid one too.    \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iib-scheme",
+    "kind": "scheme",
+    "pdfPage": 5,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      510.0,
+      514.0,
+      607.0
+    ],
+    "region": [
+      0.16666667,
+      0.64393939,
+      0.83986928,
+      0.76641414
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iib-scheme.png",
+    "imageSha256": "9b31b1c06351fcf4c52957535a0f4f7f7a0b5a579aa3035d3e0177f6f23c5d5c",
+    "text": " \n       (b)  \n20 marks \n10 , 10  \n \nExaminers will expect a description of Darius’ capture by Bessus as well as a coherent \naccount both or either  accounts of  his death, Plutarch’s being more colourful and \nsuggesting the possible encounter between Alexander and Darius just before he dies. \nAlso the unlikely account of Darius being glad to surrender his empire to one so worthy \nmay be mentioned. \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2iiia-scheme",
+    "kind": "scheme",
+    "pdfPage": 5,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      613.0,
+      514.0,
+      685.0
+    ],
+    "region": [
+      0.16666667,
+      0.7739899,
+      0.83986928,
+      0.86489899
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiia-scheme.png",
+    "imageSha256": "cfdb72844944e61fe2c0157e8270d26f30573af10f305f4b22c223669cc4e1dc",
+    "text": " \n \n(iii) (a) \n10 marks \nOne developed point \n \nThe Rock was regarded as impregnable and Heracles had failed to capture it therefore it \nwould demonstrate to others the utter futility of resistance to Alexander. It was the \ncentre of Indian resistance and with its capture Alexander would win great glory.  \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task. One developed point is one 10-mark assessment; listed reasons are unpriced guidance."
+  },
+  {
+    "key": "t2iiib-scheme",
+    "kind": "scheme",
+    "pdfPage": 6,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      349.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.44065657
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiib-scheme.png",
+    "imageSha256": "075f5b7a6d5b8a0f9524b5d46ee52827abb2eb689a06a127c3215c5d6cdf0ee2",
+    "text": "       (b) \n40 marks \n 14,13,13. \n \nThe candidate would need to describe in some detail what the specific challenges were at \nAornos and explain what qualities of the genius of Alexander enabled him to overcome \nthe challenges.  \n \nMention could be made of Craterus staying at Embolima while Ptolemy went ahead and \nguided by locals, took up a good (unobserved) position. Alexander managed to join him, \ndespite attempts by natives to stop the two armies joining up. Alexander got each man to \ncut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 \nfeet high and it took 3 days to cross. The natives were shocked into seeking terms but \nhoped to scatter. Alexander attacked them before they could disappear.  \n \nIn order to emphasise Alexander’s genius as required by the question, rather than just \ntelling the story, points that should be made are Alexander’s his planning in advance of \nthe endeavour, his resourcefulness in building the earthwork, capacity for lateral \nthinking, (flexible in strategy) his absolute refusal to let geography hinder an attack; \n(determined) his ability to get his army to do the seemingly impossible; (he is a good \nmotivator) his awareness of the importance of psychological advantage over the enemy; \n(he is a good strategist) his ability to wrong-foot his enemy and use the element of \nsurprise.     \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task. All three complete paragraphs retained, including source600 feet/3 days and analysis qualifications."
+  },
+  {
+    "key": "t2iva-scheme",
+    "kind": "scheme",
+    "pdfPage": 6,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      355.0,
+      514.0,
+      452.0
+    ],
+    "region": [
+      0.16666667,
+      0.44823232,
+      0.83986928,
+      0.57070707
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iva-scheme.png",
+    "imageSha256": "4890a4edb9005c6e1c9eba9db3862e4a8ded1e50d04dfdad0b3bf5ff08ad9d13",
+    "text": " \n(iv) \n(a)  \n20 marks \n7, 7, 6  \n \nDescription of the location of the camp; the ploys used to keep Porus guessing and \nawake at night; the bringing of boats from the Indus; the splitting of the army into three \n(Craterus back at the camp with much of the cavalry; Meleager at the halfway point; \nAlexander and the picked troops crossing the river; weather conditions; the mistake \nabout the islands.                \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  },
+  {
+    "key": "t2ivb-scheme",
+    "kind": "scheme",
+    "pdfPage": 6,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      458.0,
+      514.0,
+      595.0
+    ],
+    "region": [
+      0.16666667,
+      0.57828283,
+      0.83986928,
+      0.75126263
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2ivb-scheme.png",
+    "imageSha256": "5659fda0c68f8683fe284011b0753cbfd45229bd67d0045bce7f49840ec93d39",
+    "text": " \n \n(b) \n30 marks \n10, 10, 10 \n \nThis question requires an analysis for high marks. \n \nInstead of a straight narrative, the candidate should analyse the key factors which \nallowed Alexander’s army to win: his swift and unexpected river crossing; his holding \nback of much of the cavalry till after the elephants were dealt with; his clever \ndeployment of the contingent under Coenus (brilliant strategy) in order to win the battle \nat a decisive point.    Porus’ deficiencies may also have contributed to Alexander’s \nvictory.        \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:33:29.143045+00:00",
+    "finding": "Complete own original excerpt visually inspected at native rendered size; all text, marks, punctuation and boundary lines legible, with no clipping or adjoining assessed task."
+  }
+]

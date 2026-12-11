@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-03T17:46:49.529196+00:00",
+  "status": "AUTHOR_TOPIC5_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "66c179260ceb7ab66381bfae7d4cbf77443523228fdbd4d1646f3f55ed409a4f",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "sourceExposureQualification": "Fivefullpages actual/inherited-byte-exact. AdjacentTopic4/6originalcontentvisible. Priorcatalogmetadata exposure includedcoarse2011Topic5 GreekDrama headings; no currentauthored/runtime orper-questionfilingfile inspected. Independentoriginal-firstpeerrequired.",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t5ia",
+      "topicId": "classical-studies-legacy-5",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "InterpretationofThebansviewofOedipusinSophoclesdrama, notmythologyretelling."
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "topicId": "classical-studies-legacy-5",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Character/fateanalysisinOedipustheKing, notgenericphilosophy."
+    },
+    {
+      "id": "clas-2011-hl-t5ii",
+      "topicId": "classical-studies-legacy-5",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "AristophaneswaradvicethroughFrogscharactersANDchorus; dramaticliteratureevenwhenpoliticaltheme."
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "topicId": "classical-studies-legacy-5",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "JasoncharacteranddownfallinEuripidesMedea, notmythologyheadingfromnames."
+    },
+    {
+      "id": "clas-2011-hl-t5iv",
+      "topicId": "classical-studies-legacy-5",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Charactersviewsofhumanity/mortalityinPrometheusBound; dramaticinterpretation, notstandalonephilosophyormythology."
+    }
+  ]
+}

@@ -192,7 +192,7 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
       label={`${item.subjectName}, ${level(item)}: average ${item.avgGradeLabel}. Open the grade breakdown`}
       meta={`${students(item.studentCount)} · ${item.avgConfidence !== null
         ? `confidence ${item.avgConfidence.toFixed(1)} of 5`
-        : item.gradeTrend === 'declining' ? 'down on last month' : item.gradeTrend === 'improving' ? 'up on last month' : 'mock average'}`}
+        : item.gradeTrend === 'declining' ? 'down on last month' : item.gradeTrend === 'improving' ? 'up on last month' : 'average exam result'}`}
       trailing={<><span className="gc8-g">{item.avgGradeLabel}<TrendIcon trend={item.gradeTrend} /></span>{chevron}</>}
       onPress={() => open(item)}
     />
@@ -230,11 +230,11 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
       <div className="gc8-sechead">
         <h2 id="gc8-health" className="gc8-h">Subject health</h2>
         <span className="gc8-meta">{wide
-          ? `${subjectHealthData.length} subjects · average mock grade, confidence out of 5 where given, and the change on last month`
+          ? `${subjectHealthData.length} subjects · average exam result, confidence out of 5 where given, and the change on last month`
           : `${subjectHealthData.length} subjects`}</span>
       </div>
       {wide ? (
-        <List className="gc8-list gc8-health">{subjectHealthData.map(laptopRow)}</List>
+        <List className={`gc8-list gc8-health${subjectHealthData.some(item => item.subjectName.length > 24) ? ' gc8-health--long' : ''}`}>{subjectHealthData.map(laptopRow)}</List>
       ) : (
         <>
           <List className="gc8-list">{subjectHealthData.slice(0, 3).map(phoneRow)}</List>
@@ -249,7 +249,7 @@ export const SubjectHealthPanel: React.FC<SubjectHealthPanelProps> = ({ studentD
       <Sheet open={opened !== null} title={opened ? `${opened.subjectName} · ${level(opened)}` : 'Subject'} onClose={() => setOpenKey(null)}>
         {opened && (
           <div className="gc8-gb">
-            <p className="gc8-meta">{`Each student’s latest mock · ${students(breakdownTotal)}${breakdownAverage ? ` · average ${breakdownAverage}` : ''}`}</p>
+            <p className="gc8-meta">{`Each student’s latest exam result · ${students(breakdownTotal)}${breakdownAverage ? ` · average ${breakdownAverage}` : ''}`}</p>
             <div className="gc8-gb-rows" role="table" aria-label={`${opened.subjectName}, ${level(opened)}: students on each grade`}>
               {breakdown.map(row => (
                 <div key={row.grade} className="gc8-gb-row" role="row">
