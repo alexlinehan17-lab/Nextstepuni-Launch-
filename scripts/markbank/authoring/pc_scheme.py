@@ -69,6 +69,15 @@ ANY_CLOSE_A = re.compile(r'\bany\s+(one|two|three|four|five|six|\d)(?:\s+correct
 # (2021 Ordinary p8, under Q2(b)(v)): read as an answer line, the three parts' joint card was scored on its "…1".
 ORDERED_A = re.compile(r'\b(first|1st)(?:\s+part)?(?:\s+of\s+[^…\d.]{0,40}?)?\s+correct\b[^…\d]{0,25}?' + DOTS
                        + r'\s*(\d{1,2})', re.I)
+# (E4) ... and a first step that counts its items, no dots before them: "first two correct 2×6, third correct …3"
+# (2018 Ordinary p13, under Q6(c)'s (i), (ii) and the detection). Read as an answer line, the three asks' closing was
+# lost. Outside 2023.
+# (E13) ... and a closing that names what is counted, opening its line: "first ray drawn correctly …6, second ray drawn
+# correctly …3" over the two rays (2019 Ordinary p9, Q3), "first line correct …5, second line correct …1" under the
+# table of the images' properties (p10). Read as answer lines, they ran into the next part's cell. Outside 2023.
+ORDERED_A_NAMED = re.compile(r'^\s*\[?\s*(first|1st)(?:\s+[a-z]+){1,2}\s+correct(?:ly)?\s*' + DOTS + r'\s*(\d{1,2})', re.I)
+ORDERED_A_COUNT = re.compile(r'\b(first|1st)\s+(?:two|three)\s+correct\s*(?:' + DOTS + r')?\s*(\d\s*[×x]\s*\d{1,2})',
+                             re.I)
 # (A later step may price several items, count × price: "subsequent …3×2" three more at 2 (2023 Ordinary p26, "any
 # six: first correct …9, second …6, third …3, subsequent …3×2"), "other three ...3×3" (2016 Higher p23); and a last
 # step printed with no dots, "third correct ……3, fourth correct 3" (2022 Ordinary p25, D17).)
@@ -127,7 +136,10 @@ def _subject_glyphs():
     for k, v in json.load(open(path, encoding='utf-8')).items():
         if len(k) != 1 or re.match(r'[\u0391-\u03a9\u03b1-\u03c9]', k) or re.search(r'[\ue000-\uf8ff]', v):
             continue
-        out[k] = v
+        # (E16) The maths italic letters are counted from U+1D44E, but italic h has no code there: U+1D455 is a gap,
+        # and the letter is U+210E. Read so, "E = hf" (2018 Ordinary Q7(h)) showed an empty box for h. No live card
+        # holds the gap (checked 11 Dec 2026).
+        out[k] = v.replace('\U0001D455', '\u210e')
     return out
 
 
@@ -444,6 +456,7 @@ class Unit:
     lead_tariff: str = None         # era A: a tariff printed on the lead-in above this part (and its siblings)
     repeated: bool = False          # era A: its roman is printed again under the same letter (a second run)
     table: bool = False             # era A: its priced lines are cells of a drawn table (S13)
+    span: str = None                # era A: the last roman printed inline in this roman's own line (E7), "ii"
     answers: list = field(default_factory=list)
     pages: set = field(default_factory=set)
 
@@ -454,7 +467,7 @@ class Unit:
 
 
 
-def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None):
+def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, own_line=False):
     """The text inside `clip` read as one line: every stacked fraction written
     numerator/denominator (bracketed when either holds more than one term),
     raised type as superscript, lowered as subscript. Built from the page's
@@ -521,6 +534,21 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None):
         cx = lambda s: (s['x0'] + s['x1']) / 2  # noqa: E731
         num = [i for i, s in enumerate(spans) if i not in used and bar.x0 - 1.5 <= cx(s) <= bar.x1 + 1.5
                and s['y1'] <= bar.y0 + 2.0 and bar.y0 - s['y1'] < 14]
+        if own_line:
+            # (E9, `own_line`: older era, outside 2023) A numerator stands over its bar alone: type on a line of the
+            # working above, with full-size type on its baseline either side of the bar that is no numerator itself,
+            # is that line's ("× 18 ×" of "20.25 = ½ × 18 × v²" over the root's bar in "v = √(20.25 × 2 / 18)", 2018
+            # Higher p15, Q6(a)(i): read as the root's numerator, the line above lost it).
+            def over_bar(o):
+                return any(b is not bar and b.x0 - 1.5 <= cx(o) <= b.x1 + 1.5 and o['y1'] <= b.y0 + 2.0
+                           and b.y0 - o['y1'] < 14 for b in bars)
+            # (Full-size type only: a stacked fraction's own small type shares a baseline with a power's raised
+            # figure, "v²" before "(y₂ − y₁)/(x₂ − x₁)", 2019 Higher p6.)
+            full = 0.85 * max((o['size'] for o in spans if not o.get('frac')), default=0)
+            num = [i for i in num if spans[i]['size'] < full or not any(
+                j not in num and abs(o['base'] - spans[i]['base']) < 1.5 and o['size'] >= full
+                and (o['x1'] < bar.x0 - 1.5 or o['x0'] > bar.x1 + 1.5) and not over_bar(o)
+                for j, o in enumerate(spans) if not o.get('frac'))]
         den = [i for i, s in enumerate(spans) if i not in used and bar.x0 - 1.5 <= cx(s) <= bar.x1 + 1.5
                and s['y0'] >= bar.y1 - 2.0 and s['y0'] - bar.y1 < 14]
         if not num or not den:
@@ -611,7 +639,17 @@ class Scheme:
         t = s.text.strip()
         if s.cell:
             return True
-        if s.x0 < 0.55 * self.width:
+        if s.x0 < 0.55 * self.width and not (
+                # (E16) ... the older era's two-column pages (a figure at the right) put a bold tariff nearer the middle:
+                # "2×3" at x 288 beside "that will conduct a larger current." (2018 Ordinary p10, Q5(b)(iii)'s further
+                # ask), read as words of the reprint. A lone bold tariff 60 points clear of the words before it.
+                self.era_hint == 'A' and self.year <= 2022 and row is not None and s.bold and s.x0 >= 0.4 * self.width
+                and (TARIFF.match(t) or TARIFF_A.match(t))
+                and s.size >= 0.85 * max(o.size for o in row.segs)
+                and not any(o is not s and o.x0 < s.x0 < o.x1 for o in row.segs)
+                and not self._in_figure(s.page, (s.x0, s.y0, s.x1, s.y1))
+                and any(o.x1 <= s.x0 and o.text.strip() for o in row.segs)
+                and s.x0 - max(o.x1 for o in row.segs if o.x1 <= s.x0 and o.text.strip()) >= 60):
             return False
         if SUMCELL.match(t) or ANYCELL.match(t) or DOT_CELL.fullmatch(t) \
                 or re.fullmatch(r'\[\s*any\s+\w+\s*\]\s*\[[^\]]+\]', t, re.I):
@@ -619,7 +657,8 @@ class Scheme:
         # A bare tariff ("2×3", "4, 2", "6") stands alone in the far-right marks
         # column, and only in the older era; a row holding several numbers is a
         # TABLE row ("r (degrees) 20 26 33 38 42 44"), never a cell.
-        if self.era_hint == 'A' and (TARIFF.match(t) or TARIFF_A.match(t)) and s.x0 >= 0.5 * self.width:
+        if self.era_hint == 'A' and (TARIFF.match(t) or TARIFF_A.match(t)) \
+                and (s.x0 >= 0.5 * self.width or (self.year <= 2022 and s.x0 >= 0.4 * self.width)):
             # (A nuclide's raised or lowered number in the row, set small, is not a table's number: "How many (i)
             # protons, (ii) neutrons are there in ¹¹₅B?  4, 2", 2021 Ordinary p19, kept its tariff as words.)
             big = max(o.size for o in row.segs) if row is not None else 0
@@ -731,11 +770,36 @@ class Scheme:
                 # the reprint line with them when re-read (_stack_fractions) and the second reaction's words became
                 # an answer, so the letter's six asks were read as eight. The paper gives the ask's words.
                 continue
+            if self.era == 'A' and self.year <= 2022 and q is not None and (self._eq_row(rows, idx) or (
+                    re.fullmatch(r'[\s\d⁰-⁹₀-₉⁺⁻₊₋?.,+ࠀ-ࣿ\U0001D400-\U0001D7FF]+', text)
+                    and any(0 <= j < len(rows) and rows[j].page == r.page and abs(rows[j].base - r.base) < 9
+                            and self._eq_row(rows, j) for j in (idx - 2, idx - 1, idx + 1, idx + 2)))):
+                # (E3) The question's own equation, printed in the reprint with its nuclides' numbers set apart and only
+                # some of its symbols in the reprint's bold: "²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₄Xe + X + 2¹₀n + energy  3×3" under
+                # "Identify X, y and z in the following nuclear reaction:" (2019 Higher p19, Q6(d)); "U + n ⟶ Kr + Ba +
+                # 3n + energy  3" under "(n) What name is given to the following type of nuclear reaction?" (2018
+                # Higher p6). Read as an answer line, its bold tariff became that line's price and the ask's tariff
+                # was lost. The paper prints the equation (a ledger crops it); its tariff is the ask's.
+                cell = ' '.join(s.text for s in segs if self._is_cell_seg(s, r)).strip()
+                if cell and self._eq_row(rows, idx):
+                    u = unit()
+                    if u.answers and u.answers[-1].reprint_like:
+                        self._further_ask(u, [], cell)
+                    elif not u.answers:
+                        u.tariff = u.tariff or cell
+                        u.tariffs.append(cell)
+                continue
             if self.era == 'A':
                 segs = [s for s in segs if not self._hidden(s)]
                 if not segs:
                     continue
                 text = ' '.join(s.text for s in segs)
+            if self.era == 'A' and self.year <= 2022 and (text.strip() == 'Blank Page' or self._figure_labels(rows, idx)):
+                # (E11) Page furniture "Blank Page" (2019 Ordinary p27, read as a note of Q12(c)(ii)), and a figure's own
+                # labels set across it above its caption, "rod A        rod B" over "Figure 11" (p16): read as an
+                # answer of Q6(d), its unpriced line ran into the romans' closing and pulled the letter into their
+                # joint card.
+                continue
             if self.era == 'A' and segs and segs[0].text.strip().startswith('['):
                 # (S9) ... the note is read again with that fraction, its denominator too where it is set on a row
                 # of its own just below ("0.693" over "[allow t½ = for …2]" over "λ", 2023 Ordinary p15: the note
@@ -822,6 +886,18 @@ class Scheme:
                 elif is_roman and is_letter:          # "(i)": letter i or roman i
                     is_roman = not (letter == 'h' and roman is None and (q, 'h', 'i') not in self.census) \
                         and not (letter == 'h' and (q, 'i', None) in self.census and (q, 'h', 'i') not in self.census)
+                if self.era == 'A' and self.year <= 2022 and is_roman and roman in ROMANS and tok in ROMANS \
+                        and ROMANS.index(tok) <= ROMANS.index(roman) and (q, letter, roman, None) in units \
+                        and units[(q, letter, roman, None)].further \
+                        and all(re.match(rf'^\(\s*{ROMAN_RE}\s*\)\s*:', a.text) for a in
+                                units[(q, letter, roman, None)].answers[units[(q, letter, roman, None)].further[-1][1]:]) \
+                        and re.match(r'^\s*:', head[mm.end():]) and not segs[0].bold:
+                    # (E4) An earlier roman printed in regular type with a colon, labelling an ANSWER of the open part's
+                    # further ask: "(i): addition …3", "(ii): substitution …3" under "Classify each of these reactions
+                    # as an addition or a substitution reaction.  2×3", asked after (c)(ii) (2019 Higher p29). Read as
+                    # markers, the answers went back to (i) and (ii) and the classification had none. The marker stays
+                    # in the answer's words.
+                    break
                 if is_roman and letter is not None or (is_roman and letter is None and tok != 'i'):
                     if roman is not None and tok == 'a':
                         pass
@@ -853,6 +929,19 @@ class Scheme:
                             elif (q, letter, nxt_r) in self._leaves() and (q, letter, nxt_r, None) not in units \
                                     and self._census_holds((q, letter, nxt_r), new_words):
                                 tok = nxt_r
+                    if self.era == 'A' and self.year <= 2022 and roman in ROMANS[:-1] and tok in ROMANS \
+                            and ROMANS.index(tok) < ROMANS.index(roman) and (q, letter, tok, None) in units:
+                        # (E6) An EARLIER roman printed again over a new ask in the reprint's type, where the census
+                        # holds the roman after the open one unopened with these words: "(ii) What mass of lead was
+                        # formed?  2×3" after (iii) (2019 Higher scheme p28), the paper's (iv). Read as a restart, the
+                        # ask went into (ii) and (iv) had no card.
+                        words_seg = segs[0] if head[mm.end():].strip() else (segs[1] if len(segs) > 1 else None)
+                        new_words = head[mm.end():].strip() or (segs[1].text if len(segs) > 1 else '')
+                        nxt_r = ROMANS[ROMANS.index(roman) + 1]
+                        if words_seg is not None and words_seg.bold and (q, letter, nxt_r) in self._leaves() \
+                                and (q, letter, nxt_r, None) not in units \
+                                and self._census_holds((q, letter, nxt_r), new_words):
+                            tok = nxt_r
                     if self.era == 'A' and roman in ROMANS and tok in ROMANS \
                             and ROMANS.index(tok) <= ROMANS.index(roman) and (q, letter, tok, None) in units:
                         restart = tok
@@ -873,11 +962,25 @@ class Scheme:
                     # letter's own words they headed every roman of (b). The roman stays open; the words are its
                     # tail, which pc_cards carries on to the next roman.
                     pass
+                elif self.era == 'A' and self.year <= 2022 and not is_roman and q is not None \
+                        and not any(k[0] == q and k[1] == tok for k in self._leaves()) \
+                        and (re.match(r'^\s*=', head[mm.end():]) or (letter is not None and tok != chr(ord(letter) + 1)
+                                                                      and not segs[0].bold)):
+                    # (E5) A bracketed quantity opening a line of working, "(m) = 0.018884 × 1.660 5402 × 10⁻²⁷ = ..."
+                    # under 2019 Higher Q6(d)(ii) (scheme p19), is no letter: the paper's census holds no Q6(m) and it is
+                    # not the next letter. Read as a marker, (ii)'s working went to a letter (m) and (ii) had none.
+                    break
                 else:
                     letter, roman, sub = tok, None, None
                     roman_x = None
                     letter_x = segs[0].x0
                 rest = head[mm.end():].strip()
+                if rest and self.era == 'A' and self.year <= 2022 and rest.startswith(':') and not segs[0].bold:
+                    # (An answer the scheme labels with its part's marker and a colon, "(i): 120", "(ii): 109.5 [104 to
+                    # 109.5]" under "State the size of the bond angle found in (i) BF₃, (ii) CH₄." (2019 Ordinary p26),
+                    # opens that part and keeps its label, as printed: read as ": 120" it said nothing of which part.)
+                    segs[0] = Seg(**{**segs[0].__dict__, 'text': head})
+                    break
                 if rest:
                     segs[0] = Seg(**{**segs[0].__dict__, 'text': rest})
                 else:
@@ -968,6 +1071,16 @@ class Scheme:
                     u.tariff = ctext
                     if self.era == 'A':
                         u.tariffs.append(ctext)
+                if self.era == 'A' and self.year <= 2022 and roman in ROMANS and sub is None and len(u.reprint) == 1:
+                    # (E7) A roman's line that prints the romans after it inline, all priced by one tariff: "(i) X,
+                    # (ii) Y. State and explain what is observed in each case.  4×3" (2019 Higher p29, Q11(b)). The
+                    # paper's census counts (ii) an ask, but the scheme prints it nowhere else: the unit is the span
+                    # (i)–(ii), carded as one (its rows as the cells price them), never (i) alone.
+                    later = [m.group(1) for m in re.finditer(rf'(?<=\s)\(({ROMAN_RE})\)(?=\s)', ' ' + btext)]
+                    k = ROMANS.index(roman)
+                    if later and later == ROMANS[k + 1:k + 1 + len(later)] \
+                            and all((q, letter, x) in self._leaves() for x in later):
+                        u.span = later[-1]
                 continue
             mid = re.search(rf'\s\(({ROMAN_RE})\)\s', btext) if self.era == 'A' and reprint and u.answers \
                 and roman in ROMANS[:-1] else None
@@ -1042,7 +1155,16 @@ class Scheme:
             ordered = None
             if self.era == 'A':
                 full = btext + (' ' + ctext if ctext else '')
-                first = ORDERED_A.search(full)
+                waiting = 0         # unpriced answer lines above, since the last priced line or closing
+                for x in reversed(u.answers):
+                    if x.cell or x.ordered or x.brk or x.reprint_like:
+                        break
+                    waiting += 0 if x.note or not x.text else 1
+                # (ORDERED_A_NAMED only over a list of lines it prices: with none above, "first ray refracted correctly
+                # …3 second ray refracted correctly …3" (2018 Ordinary p8) is two criteria, read as before.)
+                first = ORDERED_A.search(full) or (ORDERED_A_COUNT.search(full) or (ORDERED_A_NAMED.search(full)
+                                                                                     if waiting else None)
+                                                   if self.year <= 2022 else None)
                 prev = u.answers[-1] if u.answers else None
                 anyk = ANY_CLOSE_A.search(full)
                 if anyk:
@@ -1088,7 +1210,10 @@ class Scheme:
                                                     pretext.replace('[', '(').replace(']', ')')) == len(pretext) - 1))
                     btext, ctext = full[first.start():].strip(), None
                 elif prev is not None and prev.ordered and ORDERED_ALL_A.match(full) \
-                        and not ORDERED_ALL_A.sub('', full).strip(' ,;'):
+                        and not ORDERED_ALL_A.sub('', full).strip(' ,;') \
+                        and not (self.year <= 2022 and re.match(r'^\s*(?:first|1st)\b', full, re.I)):
+                    # (A line opening on "first" starts a closing of its own: "first line correct …5, second line correct
+                    # …1" under "first ray drawn correctly …6, second …3", 2019 Ordinary p9-10, outside 2023.)
                     # The closing line's next step printed on a line of its own: the list's closing continues.
                     prev.ordered += [x for m in ORDERED_ALL_A.finditer(full) for x in _steps(m.group(2))]
                     prev.text += ' ' + full
@@ -1097,8 +1222,18 @@ class Scheme:
                 # instead of refraction …(–1) [sines omitted (–3)]", its first bracket never closed, swallowed "and"
                 # and "the incident ray or beam, the refracted ray or beam and the normal in the same plane …6", the
                 # second law of refraction, 2022 Ordinary p11.)
+                # (E4, outside 2023: a note the scheme closes on ")" with no "(" left open, "[Allow dibromobenzene, etc)"
+                # (2019 Higher p29, Q11(c)(ii)), is closed; and a note never closed stops at a priced line that closes no
+                # bracket, "[Allow reflection, refraction, polarisation, dispersion, etc." over "any three from: orange,
+                # yellow, green, blue, indigo …6" (2018 Ordinary p12, Q6(c)). Wrapped on, each swallowed the answers
+                # and asks after it.)
+                old_closed = self.year <= 2022 and (
+                    prev is not None and prev.note and prev.text.rstrip().endswith(')')
+                    and prev.text.count(')') - prev.text.count('(') == prev.text.count('[') - prev.text.count(']'))
+                priced_line = self.year <= 2022 and (ctext or DOT_CELL_A.search(btext)) and ']' not in full
                 if not ordered and prev is not None and prev.note and prev.text.count('[') > prev.text.count(']') \
-                        and not (self.year <= 2022 and prev.text.rstrip().endswith(']')):
+                        and not (self.year <= 2022 and prev.text.rstrip().endswith(']')) \
+                        and not old_closed and not priced_line:
                     # A note wrapped onto a second line ("[if 80 km per hour given instead of km per minute, allow
                     # calculation based on 1.3, 1.33, 1.333," / "to give 3.462, 3.383, 3.376, respectively]",
                     # 2023 Higher p5): one note.
@@ -1156,18 +1291,39 @@ class Scheme:
                 u.table = sum(1 for a in u.answers if a.cell and a.bbox and a.text
                               and self._in_figure(a.page, a.bbox)) >= 2
         for n, u in enumerate(out):
-            while u.further and u.further[-1][1] == len(u.answers):
+            while u.further and (u.further[-1][1] == len(u.answers) or (
+                    self.era == 'A' and self.year <= 2022 and u.further[-1][1] < len(u.answers)
+                    and all(a.reprint_like for a in u.answers[u.further[-1][1]:]))):
                 # A "further ask" with no answer under it before the next part opens is that part's lead-in
                 # after all, its tariff the next parts' ("State  9, 3" over "(iv) one similarity, and" and
                 # "(v) one difference", 2023 Ordinary p10): back to the tail, where pc_cards carries it on.
-                start, _, tariff = u.further.pop()
-                for page, text in u.reprint[start:]:
-                    u.answers.append(Answer(text, None, page, None, reprint_like=True))
+                # (E3, outside 2023: ... with more lead-in lines after it, the tail in print order: "Figure 10 shows two
+                # airport trolleys ... suitcase of mass 10 kg.  2×3" then "What is the total mass of" over "(i) trolley
+                # A and its baggage" (2018 Ordinary p11). The "2×3" was read as the letter's own.)
+                start, at, tariff = u.further.pop()
+                if at == len(u.answers):
+                    for page, text in u.reprint[start:]:
+                        u.answers.append(Answer(text, None, page, None, reprint_like=True))
+                else:
+                    u.answers[at:at] = [Answer(text, None, page, None, reprint_like=True)
+                                        for page, text in u.reprint[start:]]
+                    if at:
+                        u.answers[at - 1].brk = False
                 del u.reprint[start:]
                 if tariff:
                     u.tariffs.remove(tariff)
                     if n + 1 < len(out):
                         out[n + 1].lead_tariff = tariff
+        if self.era == 'A' and self.year <= 2022:
+            self._missing_letter(out)
+            self._roman_past_census(out)
+            self._lead_tariff_per_roman(out)
+            keys = {u.key for u in out}
+            for u in out:
+                # (E7) Never a span whose later roman the scheme opens after all.
+                if u.span and any(u.key[:2] + (x, None) in keys for x in ROMANS[ROMANS.index(u.key[2]) + 1:
+                                                                                 ROMANS.index(u.span) + 1]):
+                    u.span = None
         for u in out:
             u.answers = self._stack_fractions(u.answers)
             if self.era != 'A':
@@ -1209,6 +1365,41 @@ class Scheme:
             return False
         words = [s for s in nb.segs if s.bold and len(re.findall(r'[A-Za-z]{2,}', s.text)) >= 2]
         return bool(words) and min(s.x0 for s in words) <= r.x0 and r.segs[-1].x1 <= max(s.x1 for s in nb.segs) + 2
+
+    def _figure_labels(self, rows, j):
+        """(E11) Whether rows[j] is a figure's labels: no cell, no dot leader, two or more short pieces of type (twelve
+        characters at most each) set 40 points or more apart, with the figure's bold caption "Figure N" on the same page
+        below it, within 80 points."""
+        r = rows[j]
+        segs = [s for s in r.segs if s.text.strip()]
+        if len(segs) < 2 or any(len(s.text.strip()) > 12 or self._is_cell_seg(s, r) for s in segs) \
+                or re.search(DOTS, r.text):
+            return False
+        if not any(b.x0 - a.x1 >= 40 for a, b in zip(segs, segs[1:])):
+            return False
+        return any(o.page == r.page and 0 < o.y - r.y <= 80 and re.fullmatch(r'Figure\s+\d+[a-z]?', o.text.strip())
+                   and o.segs[0].bold for o in rows[j + 1:j + 4])
+
+    def _eq_row(self, rows, j):
+        """(E3) Whether rows[j] is an equation printed in the reprint (older era, outside 2023): an arrow, some of its
+        symbols in the reprint's bold but not its first, no dot leader, any cell a bold tariff, and the line just above
+        it (past its nuclides' numbers) a reprint line on the same page."""
+        r = rows[j]
+        if not re.search(r'[→⟶⇌]', r.text) or re.search(DOTS, r.text) or r.segs[0].bold:
+            return False
+        cells = [s for s in r.segs if self._is_cell_seg(s, r)]
+        body = [s for s in r.segs if s not in cells]
+        if not any(s.bold and re.search(r'[A-Za-z]', s.text) for s in body) \
+                or any(not s.bold or not TARIFF_A.match(s.text.strip()) for s in cells):
+            return False
+        k = j - 1
+        while k >= 0 and rows[k].page == r.page and re.fullmatch(
+                r'[\s\d⁰-⁹₀-₉⁺⁻₊₋?.,+ࠀ-ࣿ\U0001D400-\U0001D7FF]+', rows[k].text):
+            k -= 1
+        p = rows[k] if k >= 0 else None
+        return p is not None and p.page == r.page and 0 < r.base - p.base < 30 and p.segs[-1].bold \
+            and any(s.bold and len(re.findall(r'[A-Za-z]{2,}', s.text)) >= 3 for s in p.segs) \
+            and not re.search(DOTS, p.text)
 
     def _unnumbered_roman(self, q, letter, roman, units, u, btext):
         """(D3) (the roman, how many of u's trailing reprint-type lines are its words) where the lines ending in btext
@@ -1289,6 +1480,121 @@ class Scheme:
                 for u, w in moved:
                     u.key = (q, a, w, None)
 
+    def _missing_letter(self, out):
+        """(E8) The scheme prints a letter's ask without its marker, straight after the letter before it: 2018 Higher
+        Q2(d), "Juno, shown in Figure 4, is a space probe ... Calculate the velocity, in km per hour, with which the
+        gases were expelled.  3×3", printed after (c)(iv)'s "Justify your answer." (scheme p8) with no "(d)". Read as a
+        further ask of (c)(iv), past the paper's "(33)", its unit was refused and Q2(d) had no card. Where the paper's
+        census holds the next letter whole, no unit is lettered so, and the further ask's words are that leaf's, the
+        further ask and everything after it in the unit open that letter. Older era, outside 2023."""
+        leaves = self._leaves()
+        for n in range(len(out)):
+            u = out[n]
+            q, a, r, s = u.key
+            if a is None or not re.fullmatch(LETTER_RE, a) or s is not None or not u.further:
+                continue
+            nl = chr(ord(a) + 1)
+            if (q, nl, None) not in leaves or any(v.key[:2] == (q, nl) for v in out):
+                continue
+            for i, (start, at, tariff) in enumerate(u.further):
+                end = u.further[i + 1][0] if i + 1 < len(u.further) else len(u.reprint)
+                if not self._census_holds((q, nl, None), ' '.join(t for _, t in u.reprint[start:end])):
+                    continue
+                new = Unit((q, nl, None, None))
+                new.reprint = u.reprint[start:]
+                new.answers = u.answers[at:]
+                new.pages = {p for p, _ in new.reprint} | {x.page for x in new.answers}
+                moved = u.further[i:]
+                new.tariff = tariff
+                new.further = [(f0 - start, f1 - at, f2) for f0, f1, f2 in moved[1:]]
+                new.tariffs = [f[2] for f in moved if f[2]]
+                del u.reprint[start:]
+                del u.answers[at:]
+                del u.further[i:]
+                for f in moved:
+                    if f[2]:
+                        u.tariffs.remove(f[2])
+                if u.answers:
+                    u.answers[-1].brk = False
+                out.insert(n + 1, new)
+                break
+
+    def _roman_past_census(self, out):
+        """(E12) The scheme numbers an ask the paper prints unnumbered after a letter's last roman: "(iv) Identify the
+        oxidising agent in this reaction.  3" (2019 Ordinary scheme p20), where the paper prints "Copy, complete and
+        balance the following equation: ... Identify the oxidising agent in this reaction. (9)" after "(ii) 2KI + Cl₂ →
+        2KCl + I₂ (18)" and the census files both in Q9(b)(ii)'s words. Where the census holds no such roman, the roman
+        before it is the letter's last in the census and holds its words, the unit is a further ask of that roman (an
+        unnumbered ask after the last roman is carded with it, ruling of 10 Dec 2026). Older era, outside 2023."""
+        leaves = self._leaves()
+        n = 1
+        while n < len(out):
+            u, p = out[n], out[n - 1]
+            q, a, r, s = u.key
+            if a is not None and r in ROMANS and s is None and (q, a, r) not in leaves and p.key[:2] == (q, a) \
+                    and p.key[2] in ROMANS and p.key[3] is None and ROMANS.index(p.key[2]) < ROMANS.index(r) \
+                    and (q, a, p.key[2]) in leaves \
+                    and not any(k[:2] == (q, a) and k[2] in ROMANS and ROMANS.index(k[2]) > ROMANS.index(p.key[2])
+                                for k in leaves) \
+                    and u.reprint and len(u.tariffs) == 1 + len([f for f in u.further if f[2]]) \
+                    and not re.search(rf'\(\s*{r}\s*\)', self._leaf_text.get((q, a, p.key[2]), '')) \
+                    and self._census_holds((q, a, p.key[2]), ' '.join(t for _, t in u.reprint)):
+                if p.answers:
+                    p.answers[-1].brk = True
+                base_r, base_a = len(p.reprint), len(p.answers)
+                p.further.append((base_r, base_a, u.tariffs[0]))
+                p.further += [(f0 + base_r, f1 + base_a, f2) for f0, f1, f2 in u.further]
+                p.reprint += u.reprint
+                p.answers += u.answers
+                p.tariffs += u.tariffs
+                p.pages |= u.pages
+                del out[n]
+                continue
+            n += 1
+
+    def _lead_tariff_per_roman(self, out):
+        """(E3; ruling of 11 Dec 2026 (2)) A count-by-price tariff "N×M" printed once on the lead-in above N romans,
+        each roman's own answer priced "…M" at its line's end: "What name is given to (i) angle A, (ii) angle B?  2×6"
+        over "(i) angle of incidence …6" and "(ii) angle of refraction …6" (2018 Ordinary p8, Q3); "... suitcase of
+        mass 10 kg.  2×3" over "What is the total mass of (i) trolley A ... 45 kg …3, (ii) trolley B ... 35 kg …3" (p11,
+        Q6(a)). The scheme lays its N items on the N romans one to one, so each roman's tariff is M (read as the
+        first roman's lead tariff, the second roman had none and its split could not price it). Only where the romans
+        run (i) to the N-th with no tariff of their own and the lines each prints before any further ask pay exactly M.
+        Older era, outside 2023."""
+        for n, x in enumerate(out):
+            m = re.fullmatch(r'\s*(\d)\s*[×x]\s*(\d{1,2})\s*', x.lead_tariff or '')
+            if not m or x.key[2] != 'i' or x.key[3] is not None or int(m.group(1)) < 2:
+                continue
+            N, M = int(m.group(1)), int(m.group(2))
+            run = out[n:n + N]
+            if len(run) != N or any(v.key[:2] != x.key[:2] or v.key[2] != ROMANS[k] or v.key[3] is not None
+                                    for k, v in enumerate(run)):
+                continue
+            if any(v.lead_tariff and v is not x or v.tariffs != [f[2] for f in v.further if f[2]] for v in run):
+                continue
+            if n + N < len(out) and out[n + N].key[:2] == x.key[:2] and out[n + N].key[2] in ROMANS \
+                    and not out[n + N].tariffs and not out[n + N].lead_tariff:
+                continue        # a further roman with no tariff of its own: the N items may be laid otherwise
+            pays = []
+            for v in run:
+                own = []
+                for a in v.answers:
+                    own.append(a)
+                    if a.brk:
+                        break
+                cells = [a.cell for a in own if not a.note and a.cell]
+                got = [DOT_CELL_A.search(c) for c in cells]
+                if not cells or not all(got) or len(cells) != len([a for a in own if not a.note and a.text]):
+                    pays.append(None)
+                    continue
+                pays.append(sum(sum(_steps(g.group(1).replace('–', '-'))) for g in got))
+            if pays != [M] * N:
+                continue
+            x.lead_tariff = None
+            for v in run:
+                v.tariffs.insert(0, str(M))
+                v.tariff = v.tariff or str(M)
+
     def _in_figure(self, page, box):
         """Whether `box` sits inside a drawn figure on the scheme page: a cluster of eight or more vector
         drawings at least 60 x 40 points (a graph's grid and axes, a ruled table)."""
@@ -1314,6 +1620,14 @@ class Scheme:
         while u.answers and u.answers[-1].reprint_like:
             a = u.answers.pop()
             head.insert(0, (a.page, a.text))
+        if self.era == 'A' and self.year <= 2022 and tariff is None and u.further \
+                and u.further[-1][1] == len(u.answers):
+            # (Outside 2023: lines with no tariff straight after a further ask that has no answer yet are that ask's own
+            # words: "Do these results verify the principle of conservation of momentum?  3, 6" then "Justify your
+            # answer." over the answers both are priced by (2018 Higher p8, Q2(c)(iv)). Read as an ask of their own,
+            # the first had no lines and the part could not be cut by its tariffs.)
+            u.reprint += head + lines
+            return
         if u.answers:
             u.answers[-1].brk = True
         u.further.append((len(u.reprint), len(u.answers), tariff))
@@ -1357,7 +1671,8 @@ class Scheme:
             y1 = max(x.bbox[3] for x in run)
             stats = {}
             lines = region_text(self.doc[a.page - 1], (x0 - 1, y0 - 1, x1 + 1, y1 + 1), lines=True,
-                                inside=self.era == 'A', stats=stats, glyphs=self.glyphs)
+                                inside=self.era == 'A', stats=stats, glyphs=self.glyphs,
+                                own_line=self.era == 'A' and self.year <= 2022)
             # (Older era: each line keeps its own width, so a line that stops short of the margin is not read as
             # wrapping into the next, pc_cards' ordered lists; 2013 Higher Q2(d)'s options were joined so.)
             rebuilt = [Answer(ln['text'], None, a.page, (ln['x0'] if self.era == 'A' else x0, ln['y0'],

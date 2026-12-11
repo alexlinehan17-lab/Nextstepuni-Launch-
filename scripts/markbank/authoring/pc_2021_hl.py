@@ -10,6 +10,11 @@ romans without their numbers in the scheme (read since D3); the letter's own two
 Q6(d) is split by the reader into one card per ask (its six tariffs, the paper's (15) and (18)); each card shows its
 reaction as printed (the nuclide notation the text layer cannot hold). Q11(b)(vii), which the scheme numbers "(vi)" a
 second time, is read as (vii) (D1). The check now reads every mark the paper prints (Q6(b)'s "(6)"), so no TOTALS.
+
+11 Dec 2026 (one card per ask the scheme prices with its own tariff): Q12(b), Q12(c) and Q12(d) are split, a card per
+ask; romans printed inline in one sentence ("Define (i) atomic number, (ii) atomic mass, (iii) relative atomic mass.",
+"Predict (i) the shape, (ii) the bond angle, ...") stay one card, their own units' lines read with {'unit': ...}.
+Q4(b)(ii) stays one card: "Explain your answer in each case." only explains the asks before it.
 """
 _UNDERLINE = 'The paper\'s sentence for {}, with the {} underlined.'
 
@@ -58,6 +63,11 @@ _Q9D = [_Q9B[2], _Q9B[3],
         'On average, 13.3 cm3 of 0.08 M NaOH were required to neutralise 25.0 cm3 of citric acid solution according '
         'to the balanced equation above.',
         'Calculate the concentration of citric acid (C6H8O7) in the fizzy drink']
+
+# Q7(a)'s line on the paper (p7), its ion in nuclide notation.
+_Q7A = {'page': 7, 'rect': (80, 133, 435, 157),
+        'alt': 'The paper\'s line for Q7(a): How many (i) neutrons, (ii) electrons, does a Ti²⁺ ion, with mass number '
+               '48 and atomic number 22, have?'}
 
 LEDGER = {
     # ---------------------------------------------------------------- Q1
@@ -176,14 +186,19 @@ LEDGER = {
     'Q6(c)(v)': {'picture': False},
     # (d): the reader's split, one card per ask ("3", "2×3", "6" under (15); "3", "3×3", "2×3" under (18)). Each card
     # shows its reaction as the paper prints it: the nuclide notation is lost in the text layer.
-    'Q6(d)': {'groups': [dict(picture=False, qfigure=_R1)] * 3 + [dict(picture=False, qfigure=_R2)] * 3},
+    # The text layer garbles the nuclide equations ("²³⁵ + n U ¹ → Ba …"): the stem keeps the paper's words up to
+    # the colon and the crop shows each equation as printed.
+    'Q6(d)': {'groups': [dict(picture=False, qfigure=_R1, stem=['Consider the nuclear reaction:'])] * 3
+                        + [dict(picture=False, qfigure=_R2, stem=['Consider the nuclear reaction:'])] * 3},
 
     # ---------------------------------------------------------------- Q7
     # The ion is set in nuclide notation the text layer cannot hold (the lift reads "a Ti²⁺ ion"): its line is shown.
-    'Q7(a)': {'picture': False,
-              'qfigure': {'page': 7, 'rect': (80, 133, 435, 157),
-                          'alt': 'The paper\'s line for Q7(a): How many (i) neutrons, (ii) electrons, does a Ti²⁺ ion, '
-                                 'with mass number 48 and atomic number 22, have?'}},
+    # (i) and (ii), printed inside one sentence and priced "2×3", each answer "…3": a card per roman (ruling of 11 Dec
+    # (2)), each with the paper's line (the ion's nuclide notation is lost in the text layer).
+    'Q7(a)': {'picture': False, 'split': [
+        {'question': 'How many (i) neutrons,', 'rows': [('pt', 0, 3)], 'roman': 'i', 'qfigure': _Q7A},
+        {'stem': ['How many'], 'question': 'electrons, does a Ti2+ ion have?', 'rows': [('pt', 1, 3)], 'roman': 'ii',
+         'qfigure': _Q7A}]},
     # "periodic table" reads as a table: there is no figure.
     'Q7(c)(ii)': {'picture': False},
     # Line 0 ends on a stray "/".
@@ -272,27 +287,65 @@ LEDGER = {
     'Q12(a)(ii)': {'picture': False},
     'Q12(a)(iii)': {'picture': False},
     'Q12(a)(iv)': {'picture': False},
-    # The reader joins (i) and (ii) to the letter without their lead-in "Predict": the letter's words are lifted whole.
-    'Q12(c)': {'question': 'Define electronegativity. Describe how electronegativity values can be used to predict '
-                           'the type of bond that occurs between a pair of atoms. Draw a dot and cross diagram to show '
-                           'the bonding in a molecule of BF3. Predict (i) the shape, (ii) the bond angle, in a BF3 '
-                           'molecule.',
-               'picture': False,
-               'solution': {'page': 33, 'rect': (70, 325, 390, 440),
-                            'alt': 'The marking scheme\'s two dot and cross diagrams of BF3, joined by "/": three '
-                                   'circles marked F overlapping a central circle marked B, a dot and a cross in each '
-                                   'overlap; and B with three F atoms around it, each joined to B by a dot and a '
-                                   'cross.'}},
-    # Line 5, "3x", is the numerator of the fraction in line 10's equation, and line 9 is the rule above the sum.
-    'Q12(d)': {'rows': [('pt', 0, 3), ('pt', [1, 2], 3), ('pt', 3, 3), ('pt', 4, 3, {'note': 0}), ('pt', 6, 2),
-                        ('pt', 7, 2), ('pt', 8, 2), ('pt', 10, 2), ('pt', 11, 2, {'note': 1})],
-               'picture': False,
-               'qfigure': {'page': 11, 'rect': (100, 641, 565, 748),
-                           'alt': 'The paper\'s equations for Q12(d): CxH2x (g) + 3x/2 O2 (g) gives x CO2 (g) + x H2O '
-                                  '(l), ΔH = –1412 kJ; then, under "Use Hess\'s law and the following information to '
-                                  'deduce the value of x in the formula CxH2x.": x C (s) + x H2 (g) gives CxH2x (g), '
-                                  'ΔH = 52 kJ; H2 (g) + ½O2 (g) gives H2O (l), ΔH = –286 kJ; C (s) + O2 (g) gives CO2 '
-                                  '(g), ΔH = –394 kJ.'}},
+    # Four asks, each priced with its own tariff (scheme p33): the definition "2×3", the description "3×3", the dot and
+    # cross diagram "3" (the scheme draws it, shown, and prices "3 bond pairs and no lone pairs in valence shell boron
+    # …3"), and the shape and angle, "(i) … 2", "(ii) … 2", printed inline in one sentence: their card holds both
+    # (the romans' own lines, merged into the letter).
+    'Q12(c)': {'split': [
+        {'question': 'Define electronegativity.', 'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0})]},
+        {'question': 'Describe how electronegativity values can be used to predict the type of bond that occurs '
+                     'between a pair of atoms.',
+         'rows': [('pt', [2, 3], 3), ('pt', [4, 5], 3), ('pt', [6, 7], 3, {'note': 1})]},
+        {'question': 'Draw a dot and cross diagram to show the bonding in a molecule of BF3.',
+         'rows': [('crit', 8, 3)],
+         'solution': {'page': 33, 'rect': (70, 325, 390, 440),
+                      'alt': 'The marking scheme\'s two dot and cross diagrams of BF3, joined by "/": three circles '
+                             'marked F overlapping a central circle marked B, a dot and a cross in each overlap; and B '
+                             'with three F atoms around it, each joined to B by a dot and a cross.'}},
+        # (i) and (ii), printed inside one sentence, each "2": a card per roman (ruling of 11 Dec (2)).
+        {'question': 'Predict (i) the shape,', 'rows': [('pt', 0, 2, {'unit': 'Q12(c)(i)'})], 'roman': 'i'},
+        {'stem': ['Predict'], 'question': 'the bond angle, in a BF3 molecule.',
+         'rows': [('pt', 0, 2, {'unit': 'Q12(c)(ii)', 'note': 0})], 'roman': 'ii'}],
+               'picture': False},
+    # Three asks, each with its own tariff (scheme p34): Hess's law "2×3", the heat of formation "2×3" and the value of
+    # x "5×2", whose card has the fuel's sentence as its stem and shows the paper's equations (stacked fractions the
+    # text layer garbles). Hess's law is printed in two forms side by side, "//" between them, each line's half "…3":
+    # a route each. Line 5, "3x", is the numerator of the fraction in line 10's equation, and line 9 is the rule above
+    # the sum.
+    'Q12(d)': {'split': [
+        {'question': 'State Hess’s law.',
+         'rows': [('pt', 0, 3, {'piece': 1, 'route': 'A'}), ('pt', [1, 2], 3, {'piece': 1, 'route': 'A'}),
+                  ('pt', 0, 3, {'piece': 2, 'route': 'B'}), ('pt', [1, 2], 3, {'piece': 2, 'route': 'B'})]},
+        {'question': 'Define heat of formation.', 'rows': [('pt', 3, 3), ('pt', 4, 3, {'note': 0})]},
+        {'stem': ['CxH2x is a gaseous fuel that burns completely in oxygen according to the following balanced '
+                  'equation.'],
+         'question': 'Use Hess’s law and the following information to deduce the value of x in the formula CxH2x.',
+         'rows': [('pt', 6, 2), ('pt', 7, 2), ('pt', 8, 2), ('pt', 10, 2), ('pt', 11, 2, {'note': 1})],
+         'qfigure': {'page': 11, 'rect': (100, 641, 565, 748),
+                     'alt': 'The paper\'s equations for Q12(d): CxH2x (g) + 3x/2 O2 (g) gives x CO2 (g) + x H2O (l), '
+                            'ΔH = –1412 kJ; then, under "Use Hess\'s law and the following information to deduce the '
+                            'value of x in the formula CxH2x.": x C (s) + x H2 (g) gives CxH2x (g), ΔH = 52 kJ; H2 (g) + '
+                            '½O2 (g) gives H2O (l), ΔH = –286 kJ; C (s) + O2 (g) gives CO2 (g), ΔH = –394 kJ.'}}],
+               'picture': False},
+    # The three definitions, "(i) … 3", "(ii) … 3", "(iii) … 2×3", printed inline in one sentence, are one card (the
+    # romans' own lines, merged into the letter); the calculation after them, "2×3, 4", is its own card, the isotope
+    # data its stem (scheme p32).
+    # The three definitions, romans printed inside one sentence, each with its own tariff ("3", "3", "2×3"): a card per
+    # roman (ruling of 11 Dec (2)); the calculation after them ("2×3, 4") the letter's own card.
+    'Q12(b)': {'split': [
+        {'question': 'Define (i) atomic number,', 'rows': [('pt', 0, 3, {'unit': 'Q12(b)(i)'})], 'roman': 'i'},
+        {'stem': ['Define'], 'question': 'atomic mass,', 'rows': [('pt', [0, 1], 3, {'unit': 'Q12(b)(ii)'})],
+         'roman': 'ii'},
+        {'stem': ['Define'], 'question': 'relative atomic mass.',
+         'rows': [('pt', [0, 1, 2, 3], 3, {'unit': 'Q12(b)(iii)'}), ('pt', 4, 3, {'unit': 'Q12(b)(iii)'})],
+         'roman': 'iii'},
+        {'stem': ['Silicon has three naturally occurring stable isotopes with mass numbers 28, 29 and 30. Silicon–28 '
+                  'occurs with 92.2% abundance, silicon–29 with 4.7 % abundance and silicon–30 with 3.1% abundance. '
+                  'Only traces of other radioactive isotopes exist.'],
+         'question': 'Use this data to calculate the relative atomic mass of silicon, correct to two decimal places.',
+         'rows': [('pt', 5, 3, {'unit': 'Q12(b)(iii)'}), ('pt', 6, 3, {'unit': 'Q12(b)(iii)'}),
+                  ('pt', 7, 4, {'unit': 'Q12(b)(iii)', 'note': 0})]}],
+               'picture': False},
 }
 
 # Figure 3: the charges' field pattern, drawn beside (m) and (n).

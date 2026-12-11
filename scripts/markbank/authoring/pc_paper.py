@@ -55,6 +55,7 @@ class Paper:
         # The 2025 and 2026 sittings are live, carded before glyph labels were left out of a lift (one card, 2025
         # Ordinary Q9(b)(ii), shows "the inert ‐ + electrodes."): they keep them until they are re-carded.
         self.glyph_labels = year not in LIVE_YEARS
+        self.year = year
         self.doc = fitz.open(self.path)
         self.segs = []      # (page, seg) in reading order
         for pno in range(self.doc.page_count):
@@ -238,6 +239,11 @@ class Paper:
                 if not runs:
                     continue
                 a = runs[lo_in][0] if i == first and lo_in < len(runs) else 0
+                if i == first and 0 < a and t[a - 1] == '[' and ']' in t[a:] and self.year <= 2022:
+                    # (E16) The bracket a lift opens on is the paper's: "[acceleration due to gravity, g = 9.8 m s–2]"
+                    # (2018 Ordinary Q2), "[N = 14; O = 16; Ag = 108]" (Q12(a)) were lifted from their first word,
+                    # their stems ending in a stray "]".
+                    a -= 1
                 b = runs[hi_in][1] if i == last and hi_in < len(runs) else len(t)
                 # Keep closing punctuation that follows the last word.
                 if i == last:

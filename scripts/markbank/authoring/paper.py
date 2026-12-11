@@ -343,6 +343,11 @@ WELDED_HEADS = {
     # Q1(m)(i) 'and', Q1(m)(ii) holding the page footer). Split off after the
     # ask, the labels stand as a block FIGURE_BLOCKS takes out.
     ('engineering', 2014, 'ol'): ['(m) Name the two drive systems shown at (i) and (ii).'],
+    # 2018 OL Physics and Chemistry page 3 (rendered and looked at, 11 Dec 2026) sets Question 2's last lines, its
+    # bracketed data "[acceleration due to gravity, g = 9.8 m s–2]", and the head "3. State Snell's law of refraction
+    # of light. (6)" as one block: the data ends on "]", not a full stop, so the "3." was never split off and all of
+    # Question 3 filed as the tail of Q2(ii) (the census held no leaf of Question 3).
+    ('physics-and-chemistry', 2018, 'ol'): ['[acceleration due to gravity, g = 9.8 m s–2]'],
 }
 # Subjects where a letter going BACKWARDS inside a question is never a new
 # part. Biology prints genotypes in brackets: 2020 OL Q11(c) sets the dogs'
