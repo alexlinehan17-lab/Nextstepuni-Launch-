@@ -1,0 +1,100 @@
+{
+  "at": "2026-12-11T00:15:30.877939+00:00",
+  "status": "PREPARED_SOURCE_COORDINATE_CORRECTION_ACTUAL_RENDER_NOT_YET_ACCEPTED",
+  "priorSourceHead": "d2c1cf6f00e9e6ddf98c1cd041d91d798ccac31a",
+  "priorSourceIndependentSha256": "ee7a770534be1b15f9264b55f5bb1df7fbef57dd562f0ba9e35e33740f6a3323",
+  "observedRun": 48677124626,
+  "observedPack": "context-successor-ui-preparation/run-48677124626/batch1-390-light-native",
+  "observedSheets": [
+    "sheets/source-004.png"
+  ],
+  "finding": "The two antecedent fragments were legible and complete but enlarged independently, substantially more than the own question. Preserve original relative type size and horizontal position.",
+  "retainedSourcePixels": [
+    {
+      "label": "t9ivc-necessary-context-1",
+      "exactRetainedRectangle": {
+        "p": 6,
+        "x0": 0.46723522890081753,
+        "y0": 0.3591163399666902,
+        "x1": 0.7783510478375699,
+        "y1": 0.374027083661947
+      },
+      "newRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.3591163399666902,
+        "x1": 0.9579987210938709,
+        "y1": 0.374027083661947,
+        "h": [
+          [
+            0.05040153468735503,
+            0.3591163399666902,
+            0.46723522890081753,
+            0.374027083661947
+          ],
+          [
+            0.7783510478375699,
+            0.3591163399666902,
+            0.9579987210938709,
+            0.374027083661947
+          ]
+        ]
+      },
+      "expectedText": "the primitive community developed into a"
+    },
+    {
+      "label": "t9ivc-necessary-context-2",
+      "exactRetainedRectangle": {
+        "p": 6,
+        "x0": 0.15681534839117464,
+        "y0": 0.3741518650372068,
+        "x1": 0.3301453873859167,
+        "y1": 0.3890626087324636
+      },
+      "newRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.3741518650372068,
+        "x1": 0.9579987210938709,
+        "y1": 0.3890626087324636,
+        "h": [
+          [
+            0.05040153468735503,
+            0.3741518650372068,
+            0.15681534839117464,
+            0.3890626087324636
+          ],
+          [
+            0.3301453873859167,
+            0.3741518650372068,
+            0.9579987210938709,
+            0.3890626087324636
+          ]
+        ]
+      },
+      "expectedText": "“civilised community.”"
+    }
+  ],
+  "changedCardIds": [
+    "clas-2012-hl-t9ivc"
+  ],
+  "onlyCardDelta": "First two printed-question region bounding widths plus h blank masks; no changed words, source ink, own question region, stem, tariff, guidance, identity or filing.",
+  "otherHigherCardsExact": 12,
+  "otherArtPhilosophyTasksExact": 33,
+  "filingBytesExact": true,
+  "sourceContractUnchangedSha256": "517200875d6f499ef3873941ba406018d46fd07df528a2e591e45a45567e9824",
+  "outputs": {
+    "higher-art-philosophy-source-regions-context-v4.json": "c14ef018284acb1f84e8fd1d1103d07bf633663c314988ad66767004f348ad7a",
+    "assemble-higher-existing-shapes13-context-v3.py": "aed93b3d5a3f038aac1fa61c0661f0005774353d4978f76e0036147ee9e45b58",
+    "higher-existing-shapes13-cards-proposal-context-v3.json": "1a6b2ae1b88048fd5c1f43be805830eed9396038ac5ab2f2727adb0e7da43c0a",
+    "higher-existing-shapes13-filings-proposal-context-v3.json": "1ed4792975940d3ed6ca474b9966634da6939bc91d47672bd81107a97e1e7313",
+    "higher-existing-shapes13-proposal-assembly-context-v3.json": "2026268e48b95aa8b03445988c7af6ccbfb6979153f3da8110465ddddb9821ee"
+  },
+  "preparationScriptSha256": "ef465b7218aaff0e806db840486be384fe68a45ad19b331ae243f765a3701853",
+  "sharedProductEdit": false,
+  "localRenderOrAppBuild": false,
+  "sourceIndependentAcceptancePending": true,
+  "freshActualUiRequired": true,
+  "productImported": false,
+  "releaseAccepted": false
+}

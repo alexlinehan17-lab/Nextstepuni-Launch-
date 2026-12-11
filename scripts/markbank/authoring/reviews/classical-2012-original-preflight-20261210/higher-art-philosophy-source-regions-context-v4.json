@@ -1,0 +1,3409 @@
+{
+  "at": "2026-12-11T00:15:30.877939+00:00",
+  "status": "SOURCE_REVIEWED_WORDS_READER_SCALE_SUCCESSOR_REQUIRES_ACTUAL_UI_AND_INDEPENDENT_ACCEPTANCE",
+  "sourceContractSha256": "517200875d6f499ef3873941ba406018d46fd07df528a2e591e45a45567e9824",
+  "figurePreflightSha256": "20813cd15e2a2a586cd6ee73222bbbb7c782a5ecb5c06d7c2bfb9d77174954b7",
+  "scriptSha256": "a70478de78d238617d53b70fc35d891a55c7d5f75d968e388098d4ce97dc1e28",
+  "coordinates": "Normalized x0,y0,x1,y1 endpoints, physical PDF pages one-based.",
+  "tasks": [
+    {
+      "sourceKey": "t8ia",
+      "paper": [
+        {
+          "label": "t8ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.43296393532651056,
+            "x1": 0.9579987210938709,
+            "y1": 0.4509625650075156
+          },
+          "expectedText": "(a)    Identify the type of vase shown in Photograph A on Paper X and say what it was used for.       (10)",
+          "originalRows": [
+            "(i) (a) Identify the type of vase shown in Photograph A on Paper X and say what it was used for. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.14499999855004442,
+            "x1": 0.9580026744585923,
+            "y1": 0.19698318979498064
+          },
+          "expectedText": "(a) 10 marks: 5, 5.\nA krater; it was used as a monument on a tomb; there was a hole in the bottom for\npouring drink offerings to the dead.",
+          "originalRows": [
+            "(i) (a) 10 marks: 5, 5.",
+            "A krater; it was used as a monument on a tomb; there was a hole in the bottom for",
+            "pouring drink offerings to the dead."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ia-photograph-A",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 1,
+            "x0": 0.14142670633271823,
+            "y0": 0.21840855106888363,
+            "x1": 0.8025940383614416,
+            "y1": 0.8555344418052256
+          },
+          "expectedText": "Complete original Photograph A and all internal labels.",
+          "requiredFigure": "A",
+          "originalImageBounds": [
+            85.68000030517578,
+            185.39996337890625,
+            476.2200012207031,
+            718.8599853515625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole krater, both handles, both funeral-scene bands, all geometric ornament and full foot; no cover banner/footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ib",
+      "paper": [
+        {
+          "label": "t8ib-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.22011422891763444,
+            "y0": 0.43450787831938464,
+            "x1": 0.6177519389701729,
+            "y1": 0.44941862201464144
+          },
+          "expectedText": "the type of vase shown in Photograph A on Paper X",
+          "requiredNeutralContext": "the type of vase shown in Photograph A on Paper X",
+          "originalRows": [
+            "the type of vase shown in Photograph A on Paper X"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t8ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.45897448034580984,
+            "x1": 0.9579987210938709,
+            "y1": 0.47697311002681486
+          },
+          "expectedText": "(b)   Describe the scene depicted on the vase.                                                        (20)",
+          "originalRows": [
+            "(b) Describe the scene depicted on the vase.                                                                                                                                 (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.20635834883698337,
+            "x1": 0.9580026744585923,
+            "y1": 0.28892733808599774
+          },
+          "expectedText": "(b) 20 marks. Four elements of description featuring both the upper and lower\npart of the scene: 5, 5, 5, 5.\nThe scene shown is the prothesis (or lying in state) and funeral procession with the\ndead person lying on a bier and mourners, horses, chariots, warriors along with\ngeometric patterns.",
+          "originalRows": [
+            "(b) 20 marks. Four elements of description featuring both the upper and lower",
+            "part of the scene:  5, 5, 5, 5.",
+            "The scene shown is the prothesis (or lying in state) and funeral procession with the",
+            "dead person lying on a bier and mourners, horses, chariots, warriors along with",
+            "geometric patterns."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ib-photograph-A",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 1,
+            "x0": 0.14142670633271823,
+            "y0": 0.21840855106888363,
+            "x1": 0.8025940383614416,
+            "y1": 0.8555344418052256
+          },
+          "expectedText": "Complete original Photograph A and all internal labels.",
+          "requiredFigure": "A",
+          "originalImageBounds": [
+            85.68000030517578,
+            185.39996337890625,
+            476.2200012207031,
+            718.8599853515625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole krater, both handles, both funeral-scene bands, all geometric ornament and full foot; no cover banner/footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ic",
+      "paper": [
+        {
+          "label": "t8ic-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.22011422891763444,
+            "y0": 0.43450787831938464,
+            "x1": 0.6177519389701729,
+            "y1": 0.44941862201464144
+          },
+          "expectedText": "the type of vase shown in Photograph A on Paper X",
+          "requiredNeutralContext": "the type of vase shown in Photograph A on Paper X",
+          "originalRows": [
+            "the type of vase shown in Photograph A on Paper X"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t8ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.48897387579331203,
+            "x1": 0.9579987210938709,
+            "y1": 0.506972505474317
+          },
+          "expectedText": "(c)  To which period of vase painting does it belong? Give reasons for your answer.                   (20)",
+          "originalRows": [
+            "(c)     To which period of vase painting does it belong? Give reasons for your answer.                                (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.2983691950847086,
+            "x1": 0.9580026744585923,
+            "y1": 0.4423766627909354
+          },
+          "expectedText": "(c) 20 marks. 7 for the period.\nThree examples of this period’s features: 5, 4, 4.\nIt belongs to the Geometric Period (Eighth Century BC). The typical features are:\nprofusion of geometric ornament covering the whole vessel (including friezes of\nzigzags and meanders filling in the blank spaces of earlier with strips of simple\npatterns). The zones are broken into panels with individual motifs of chequers,\ndiamonds and wavy lines. Stylised animal and human figures in silhouette (very\ntwo-dimensional), heads in profile with a dot for the eye; glazed with a dark brown\nwash.",
+          "originalRows": [
+            "(c)  20 marks. 7 for the period.",
+            "Three examples of this period’s features: 5, 4, 4.",
+            "It belongs to the Geometric Period (Eighth Century BC).  The typical features are:",
+            "profusion of geometric ornament covering the whole vessel (including friezes of",
+            "zigzags and meanders filling in the blank spaces of earlier with strips of simple",
+            "patterns). The zones are broken into panels with individual motifs of chequers,",
+            "diamonds and wavy lines. Stylised animal and human figures in silhouette (very",
+            "two-dimensional), heads in profile with a dot for the eye; glazed with a dark brown",
+            "wash."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ic-photograph-A",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 1,
+            "x0": 0.14142670633271823,
+            "y0": 0.21840855106888363,
+            "x1": 0.8025940383614416,
+            "y1": 0.8555344418052256
+          },
+          "expectedText": "Complete original Photograph A and all internal labels.",
+          "requiredFigure": "A",
+          "originalImageBounds": [
+            85.68000030517578,
+            185.39996337890625,
+            476.2200012207031,
+            718.8599853515625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole krater, both handles, both funeral-scene bands, all geometric ornament and full foot; no cover banner/footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iia",
+      "paper": [
+        {
+          "label": "t8iia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5285944632849614,
+            "x1": 0.9579987210938709,
+            "y1": 0.5465930929659665
+          },
+          "expectedText": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+          "originalRows": [
+            "(ii) Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5584830241078719,
+            "x1": 0.9579987210938709,
+            "y1": 0.5766642155953088
+          },
+          "expectedText": "(a)  Who designed this temple and when was it built?                                                (10)",
+          "originalRows": [
+            "(a)  Who designed this temple and when was it built? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.45175189433071716,
+            "x1": 0.9580026744585923,
+            "y1": 0.5190747818940566
+          },
+          "expectedText": "(a) 10 marks for either period or designer: Libon of Elis 10; Early Classical 10.\nClassical 7.\nIt was designed by Libon of Elis and it was built in the early classical period – about\n470-460 BC.",
+          "originalRows": [
+            "(ii) (a)  10 marks for either period or designer: Libon of Elis 10; Early Classical 10.",
+            "Classical 7.",
+            "It was designed by Libon of Elis and it was built in the early classical period – about",
+            "470-460 BC."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iia-photograph-B",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.2716642719648436,
+            "y0": 0.06306413301662708,
+            "x1": 0.5313329786740967,
+            "y1": 0.4765795724465558
+          },
+          "expectedText": "Complete original Photograph B and all internal labels.",
+          "requiredFigure": "B",
+          "originalImageBounds": [
+            163.1999969482422,
+            54.600006103515625,
+            314.760009765625,
+            399.7799987792969
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Full temple plan, entrance and0–20m scale. Exclude neighbouring C photograph. Original B identifier carried by explicit source metadata.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iib",
+      "paper": [
+        {
+          "label": "t8iib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5285944632849614,
+            "x1": 0.9579987210938709,
+            "y1": 0.5465930929659665
+          },
+          "expectedText": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+          "originalRows": [
+            "(ii) Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5844214070154765,
+            "x1": 0.9579987210938709,
+            "y1": 0.6176382323058937
+          },
+          "expectedText": "(b)   Using the correct architectural terms, give a full description of the temple. In your answer,\nrefer to both the plan and the temple itself.                                                     (20)",
+          "originalRows": [
+            "(b)    Using the correct architectural terms, give a full description of the temple.  In your answer,",
+            "refer to both the plan and the temple itself. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.5284500134338385,
+            "x1": 0.9580026744585923,
+            "y1": 0.7491692117011995
+          },
+          "expectedText": "(b) 20 marks. Four points of description: 5, 5, 5, 5. The correct architectural\nterms are required.\nThe temple is a peripteral temple in the Doric order.  It has 6 columns along the\nfront and back and 13 along each side, the standard proportions for a Doric temple\nof the era.   It has a ramp, a pronaos, and an opisthodomos.   It has two rows of\ncolumns in the naos/cella and a stairs leading to a gallery for viewing the statue of\nZeus made by Phidias.   It has a stylobate on which the column shafts are placed\ndirectly. The column capitals are made of or abacus and echinus. The columns are\nfluted in the Doric style and topped by the entablature. This consists of architrave,\nfrieze of metopes and triglyphs above the taenia and regula with guttae below.\nAbove the frieze there are more guttae below the mutule above which there is the\ncornice and the slanting cornice.\nThe temple was built of coarse local limestone (conglomerate) covered in stucco,\nbut its tiles and decorative features were made of Parian marble.",
+          "originalRows": [
+            "(b) 20 marks.  Four points of description: 5, 5, 5, 5.  The correct architectural",
+            "terms are required.",
+            "The temple is a peripteral temple in the Doric order.  It has 6 columns along the",
+            "front and back and 13 along each side, the standard proportions for a Doric temple",
+            "of the era.  It has a ramp, a pronaos, and an opisthodomos.  It has two rows of",
+            "columns in the naos/cella and a stairs leading to a gallery for viewing the statue of",
+            "Zeus made by Phidias.  It has a stylobate on which the column shafts are placed",
+            "directly.  The column capitals are made of or abacus and echinus. The columns are",
+            "fluted in the Doric style and topped by the entablature.  This consists of architrave,",
+            "frieze of metopes and triglyphs above the taenia and regula with guttae below.",
+            "Above the frieze there are more guttae below the mutule above which there is the",
+            "cornice and the slanting cornice.",
+            "The temple was built of coarse local limestone (conglomerate) covered in stucco,",
+            "but its tiles and decorative features were made of Parian marble."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iib-photograph-B",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.2716642719648436,
+            "y0": 0.06306413301662708,
+            "x1": 0.5313329786740967,
+            "y1": 0.4765795724465558
+          },
+          "expectedText": "Complete original Photograph B and all internal labels.",
+          "requiredFigure": "B",
+          "originalImageBounds": [
+            163.1999969482422,
+            54.600006103515625,
+            314.760009765625,
+            399.7799987792969
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Full temple plan, entrance and0–20m scale. Exclude neighbouring C photograph. Original B identifier carried by explicit source metadata.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iic",
+      "paper": [
+        {
+          "label": "t8iic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.5285944632849614,
+            "x1": 0.9579987210938709,
+            "y1": 0.5465930929659665
+          },
+          "expectedText": "Photograph B on Paper X shows the plan of the temple of Zeus at Olympia.",
+          "originalRows": [
+            "(ii) Photograph B on Paper X shows the plan of the temple of Zeus at Olympia."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6296393967580909,
+            "x1": 0.9579987210938709,
+            "y1": 0.647638098927405
+          },
+          "expectedText": "(c)   Give a description of the sculptural decoration of this temple.                                   (20)",
+          "originalRows": [
+            "(c)         Give a description of the sculptural decoration of this temple.                                                           (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 16,
+            "x0": 0.050396790649689195,
+            "y0": 0.7586110324510209,
+            "x1": 0.9580026744585923,
+            "y1": 0.9026320753663711
+          },
+          "expectedText": "(c) 20 marks. Three aspects of the sculptures fully described –  east and west\npediments and metopes: 7, 7, 6. Reference could also be made to the later\nstatue of Zeus for marks.\nThe main decorative features are the two pediments and the twelve sculpted\nmetopes over the entrance, (all made of marble). On the east pediment there are\nfigures representing the tense moments before the start of the chariot race of Pelops\nand Oenomaos. Zeus unseen by the contestants stands between the two,  his\ncommanding presence towering over the mortals. To the left stands Oenomaos,\nexplaining the conditions of the race. He is flanked by his wife with her arms",
+          "originalRows": [
+            "(c) 20 marks. Three aspects of the sculptures fully described –  east and west",
+            "pediments and metopes: 7, 7, 6. Reference could also be made to the later",
+            "statue of Zeus for marks.",
+            "The main decorative features are the two pediments and the twelve sculpted",
+            "metopes over the entrance, (all made of marble).  On the east pediment there are",
+            "figures representing the tense moments before the start of the chariot race of Pelops",
+            "and Oenomaos. Zeus unseen by the contestants stands between the two, his",
+            "commanding presence towering over the mortals. To the left stands Oenomaos,",
+            "explaining the conditions of the race. He is flanked by his wife with her arms"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.27362776928828786
+          },
+          "expectedText": "anxiously folded. Oenomaos has his hand placed confidently on his hip. On the right\nis Pelops, head bowed modestly as he listens. Next to him is the prospective bride\nadjusting her veil. Horses, chariots and gods representing the two rivers flank the\nprincipal figures.  The more famous west pediment shows Apollo calming the riot\nof Centaurs at the Lapith wedding. He dominates the scene which includes the\nwomen being manhandled by Centaurs, writhing  figures and,  in the  corners,\nreclining women.   It is a very successful composition where all the figures inter-\nrelated. The metopes show each of the tasks of Heracles, again, a mix of quiet and\naction-packed scenes. The one shown is the Golden Apples of the Hesperides being\nhanded over by Atlas to Heracles, with the stately Athena looking on.",
+          "originalRows": [
+            "anxiously folded. Oenomaos has his hand placed confidently on his hip. On the right",
+            "is Pelops, head bowed modestly as he listens. Next to him is the prospective bride",
+            "adjusting her veil. Horses, chariots and gods representing the two rivers flank the",
+            "principal figures.   The more famous west pediment shows Apollo calming the riot",
+            "of Centaurs at the Lapith wedding.  He dominates the scene which includes the",
+            "women being manhandled by Centaurs, writhing figures and, in the corners,",
+            "reclining women.  It is a very successful composition where all the figures inter-",
+            "related.  The metopes show each of the tasks of Heracles, again, a mix of quiet and",
+            "action-packed scenes.  The one shown is the Golden Apples of the Hesperides being",
+            "handed over by Atlas to Heracles, with the stately Athena looking on."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iic-photograph-B",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.2716642719648436,
+            "y0": 0.06306413301662708,
+            "x1": 0.5313329786740967,
+            "y1": 0.4765795724465558
+          },
+          "expectedText": "Complete original Photograph B and all internal labels.",
+          "requiredFigure": "B",
+          "originalImageBounds": [
+            163.1999969482422,
+            54.600006103515625,
+            314.760009765625,
+            399.7799987792969
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Full temple plan, entrance and0–20m scale. Exclude neighbouring C photograph. Original B identifier carried by explicit source metadata.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiia",
+      "paper": [
+        {
+          "label": "t8iiia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6692594768315766,
+            "x1": 0.9579987210938709,
+            "y1": 0.6872581790008907
+          },
+          "expectedText": "Photograph C on Paper X shows a statue of a god from Melos.",
+          "originalRows": [
+            "(iii) Photograph C on Paper X shows a statue of a god from Melos."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.699330671949228,
+            "x1": 0.9579987210938709,
+            "y1": 0.7173293741185421
+          },
+          "expectedText": "(a)   Which god is shown here and what reveals his identity?                                         (10)",
+          "originalRows": [
+            "(a) Which god is shown here and what reveals his identity? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.29839587426739184,
+            "x1": 0.9580026744585923,
+            "y1": 0.3503123494311752
+          },
+          "expectedText": "(a)10 marks: 5, 5.\nPoseidon – recognisable from either his trident (incomplete) and the dolphin beside\nhim.",
+          "originalRows": [
+            "(iii) (a)10 marks: 5, 5.",
+            "Poseidon – recognisable from either his trident (incomplete) and the dolphin beside",
+            "him."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iiia-photograph-C",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.24061692659743292,
+            "y0": 0.4941805225653207,
+            "x1": 0.5815329072227023,
+            "y1": 0.9188836104513065
+          },
+          "expectedText": "Complete original Photograph C and all internal labels.",
+          "requiredFigure": "C",
+          "originalImageBounds": [
+            144.72000122070312,
+            417.6000061035156,
+            344.6400146484375,
+            772.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole statue, raised arm, drapery and dolphin; exclude B plan and page footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiib",
+      "paper": [
+        {
+          "label": "t8iiib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6692594768315766,
+            "x1": 0.9579987210938709,
+            "y1": 0.6872581790008907
+          },
+          "expectedText": "Photograph C on Paper X shows a statue of a god from Melos.",
+          "originalRows": [
+            "(iii) Photograph C on Paper X shows a statue of a god from Melos."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7252690186126781,
+            "x1": 0.9579987210938709,
+            "y1": 0.7432677207819923
+          },
+          "expectedText": "(b)   To what period of Greek sculpture does this statue belong?                                         (5)",
+          "originalRows": [
+            "(b) To what period of Greek sculpture does this statue belong? (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.35975420642988604,
+            "x1": 0.9580026744585923,
+            "y1": 0.41167073596700365
+          },
+          "expectedText": "(b) 5 marks\nHellenistic – around 200 BC. Date of 130 B.C. is acceptable as Boardman supports\nthis view.",
+          "originalRows": [
+            "(b) 5 marks",
+            "Hellenistic – around 200 BC. Date of 130 B.C. is acceptable as Boardman supports",
+            "this view."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iiib-photograph-C",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.24061692659743292,
+            "y0": 0.4941805225653207,
+            "x1": 0.5815329072227023,
+            "y1": 0.9188836104513065
+          },
+          "expectedText": "Complete original Photograph C and all internal labels.",
+          "requiredFigure": "C",
+          "originalImageBounds": [
+            144.72000122070312,
+            417.6000061035156,
+            344.6400146484375,
+            772.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole statue, raised arm, drapery and dolphin; exclude B plan and page footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiic",
+      "paper": [
+        {
+          "label": "t8iiic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6692594768315766,
+            "x1": 0.9579987210938709,
+            "y1": 0.6872581790008907
+          },
+          "expectedText": "Photograph C on Paper X shows a statue of a god from Melos.",
+          "originalRows": [
+            "(iii) Photograph C on Paper X shows a statue of a god from Melos."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iiic-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7512072202995101,
+            "x1": 0.9579987210938709,
+            "y1": 0.7692059224688242
+          },
+          "expectedText": "(c)   What features of the period of Greek sculpture can be seen in this statue?                         (30)",
+          "originalRows": [
+            "(c) What features of the period of Greek sculpture can be seen in this statue? (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.4211126654634935,
+            "x1": 0.9580026744585923,
+            "y1": 0.503748497664774
+          },
+          "expectedText": "(c) 30 marks. Three developed points: 10, 10, 10.\nAlthough it is in stance very classical with the contraposto shift from one foot to\nanother, there is a very Hellenistic sway and shift in the parts of the body going in\ndifferent directions. The strong contrast in the folds of drapery make for a “restless\nimpression”. His elaborate hair and beard are typical of the period too.",
+          "originalRows": [
+            "(c) 30 marks.  Three developed points: 10, 10, 10.",
+            "Although it is in stance very classical with the contraposto shift from one foot to",
+            "another, there is a very Hellenistic sway and shift in the parts of the body going in",
+            "different directions.  The strong contrast in the folds of drapery make for a “restless",
+            "impression”.  His elaborate hair and beard are typical of the period too."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iiic-photograph-C",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.24061692659743292,
+            "y0": 0.4941805225653207,
+            "x1": 0.5815329072227023,
+            "y1": 0.9188836104513065
+          },
+          "expectedText": "Complete original Photograph C and all internal labels.",
+          "requiredFigure": "C",
+          "originalImageBounds": [
+            144.72000122070312,
+            417.6000061035156,
+            344.6400146484375,
+            772.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole statue, raised arm, drapery and dolphin; exclude B plan and page footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iiid",
+      "paper": [
+        {
+          "label": "t8iiid-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.6692594768315766,
+            "x1": 0.9579987210938709,
+            "y1": 0.6872581790008907
+          },
+          "expectedText": "Photograph C on Paper X shows a statue of a god from Melos.",
+          "originalRows": [
+            "(iii) Photograph C on Paper X shows a statue of a god from Melos."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iiid-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.7812783429288525,
+            "x1": 0.9579987210938709,
+            "y1": 0.7992770450981665
+          },
+          "expectedText": "(d)  Name one other sculpture from Melos.                                                              (5)",
+          "originalRows": [
+            "(d) Name one other sculpture from Melos. (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iiid-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.5131237292045558,
+            "x1": 0.9580026744585923,
+            "y1": 0.5497140107612803
+          },
+          "expectedText": "(d) 5 marks.\nThe Aphrodite of Melos.",
+          "originalRows": [
+            "(d) 5 marks.",
+            "The Aphrodite of Melos."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iiid-photograph-C",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 2,
+            "x0": 0.24061692659743292,
+            "y0": 0.4941805225653207,
+            "x1": 0.5815329072227023,
+            "y1": 0.9188836104513065
+          },
+          "expectedText": "Complete original Photograph C and all internal labels.",
+          "requiredFigure": "C",
+          "originalImageBounds": [
+            144.72000122070312,
+            417.6000061035156,
+            344.6400146484375,
+            772.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole statue, raised arm, drapery and dolphin; exclude B plan and page footer.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8iva",
+      "paper": [
+        {
+          "label": "t8iva-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8058628254435125,
+            "x1": 0.9579987210938709,
+            "y1": 0.8238615276128266
+          },
+          "expectedText": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+          "originalRows": [
+            "(iv) Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8358626195767147,
+            "x1": 0.9579987210938709,
+            "y1": 0.8538613217460288
+          },
+          "expectedText": "(a)   Where on the Parthenon was the frieze located?                                                      (5)",
+          "originalRows": [
+            "(a) Where on the Parthenon was the frieze located? (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.5591559402577702,
+            "x1": 0.9580026744585923,
+            "y1": 0.6110725422926668
+          },
+          "expectedText": "(a) 5 marks.\nThe  frieze  was  located  above  the  inner  row  of  columns,  inside  the\nperistyle/colonnade. (Candidates may use a sketch to indicate the position)",
+          "originalRows": [
+            "(iv) (a) 5 marks.",
+            "The frieze was located above the inner row of columns, inside the",
+            "peristyle/colonnade.  (Candidates may use a sketch to indicate the position)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8iva-photograph-D",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.22297638945685866,
+            "y0": 0.10368171021377671,
+            "x1": 0.7528981251597094,
+            "y1": 0.3783847980997625
+          },
+          "expectedText": "Complete original Photograph D and all internal labels.",
+          "requiredFigure": "D",
+          "originalImageBounds": [
+            134.22000122070312,
+            88.79997253417969,
+            446.6400146484375,
+            317.0999755859375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete original Parthenon frieze photo; no E plan.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ivb",
+      "paper": [
+        {
+          "label": "t8ivb-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8058628254435125,
+            "x1": 0.9579987210938709,
+            "y1": 0.8238615276128266
+          },
+          "expectedText": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+          "originalRows": [
+            "(iv) Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.865933742206057,
+            "x1": 0.9579987210938709,
+            "y1": 0.8839324443753711
+          },
+          "expectedText": "(b)   What important event is thought to be depicted on the Parthenon frieze?                            (5)",
+          "originalRows": [
+            "(b) What important event is thought to be depicted on the Parthenon frieze?                                            (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.6205144355402672,
+            "x1": 0.9580026744585923,
+            "y1": 0.6724310375751639
+          },
+          "expectedText": "(b) 5 marks.\nIt is thought to depict the procession of the Great Panathenaic Procession where the\nfolded peplos is being presented to Athene.",
+          "originalRows": [
+            "(b) 5 marks.",
+            "It is thought to depict the procession of the Great Panathenaic Procession where the",
+            "folded peplos is being presented to Athene."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ivb-photograph-D",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.22297638945685866,
+            "y0": 0.10368171021377671,
+            "x1": 0.7528981251597094,
+            "y1": 0.3783847980997625
+          },
+          "expectedText": "Complete original Photograph D and all internal labels.",
+          "requiredFigure": "D",
+          "originalImageBounds": [
+            134.22000122070312,
+            88.79997253417969,
+            446.6400146484375,
+            317.0999755859375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete original Parthenon frieze photo; no E plan.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ivc",
+      "paper": [
+        {
+          "label": "t8ivc-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8058628254435125,
+            "x1": 0.9579987210938709,
+            "y1": 0.8238615276128266
+          },
+          "expectedText": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+          "originalRows": [
+            "(iv) Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8959331738977138,
+            "x1": 0.9579987210938709,
+            "y1": 0.9139318760670279
+          },
+          "expectedText": "(c)   Give a description of the Parthenon frieze.                                                       (20)",
+          "originalRows": [
+            "(c) Give a description of the Parthenon frieze. (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 17,
+            "x0": 0.050396790649689195,
+            "y0": 0.6818729308227642,
+            "x1": 0.9580026744585923,
+            "y1": 0.8718594505857313
+          },
+          "expectedText": "(c) 20 marks. Three aspects fully described: 7, 7, 6.\nIt shows the seated deities above the east (entrance) side. They are in relaxed, easy\nand varied poses, each with an identifying feature. Next to them are maidens and\nofficials (including the child with the peplos).However the procession was shown\nforming up in the west porch and proceeding along both north and south sides of the\ntemple towards the east. There are burghers, water-bearers, musicians, charioteers,\nanimal sacrifices and horsemen. Massed cavalcades thunder along. Overlapping\nranks of horses give the illusion of depth although it is carved in bas (or shallow\nrelief) at its deepest 6cm.A man wearing a helmet and carrying a shield leaps on and\noff one chariot as it races along. There is a more dignified feel to the procession as it\nnears end. Sacrificial victims are led at a stately pace. One heifer raises its head in\nmild protest. Women, girls and gods are depicted on the east frieze.",
+          "originalRows": [
+            "(c) 20 marks. Three aspects fully described: 7, 7, 6.",
+            "It shows the seated deities above the east (entrance) side.  They are in relaxed, easy",
+            "and varied poses, each with an identifying feature. Next to them are maidens and",
+            "officials (including the child with the peplos).However the procession was shown",
+            "forming up in the west porch and proceeding along both north and south sides of the",
+            "temple towards the east. There are burghers, water-bearers, musicians, charioteers,",
+            "animal sacrifices and horsemen. Massed cavalcades thunder along. Overlapping",
+            "ranks of horses give the illusion of depth although it is carved in bas (or shallow",
+            "relief) at its deepest 6cm.A man wearing a helmet and carrying a shield leaps on and",
+            "off one chariot as it races along. There is a more dignified feel to the procession as it",
+            "nears end. Sacrificial victims are led at a stately pace. One heifer raises its head in",
+            "mild protest. Women, girls and gods are depicted on the east frieze."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ivc-photograph-D",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.22297638945685866,
+            "y0": 0.10368171021377671,
+            "x1": 0.7528981251597094,
+            "y1": 0.3783847980997625
+          },
+          "expectedText": "Complete original Photograph D and all internal labels.",
+          "requiredFigure": "D",
+          "originalImageBounds": [
+            134.22000122070312,
+            88.79997253417969,
+            446.6400146484375,
+            317.0999755859375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete original Parthenon frieze photo; no E plan.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t8ivd",
+      "paper": [
+        {
+          "label": "t8ivd-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.8058628254435125,
+            "x1": 0.9579987210938709,
+            "y1": 0.8238615276128266
+          },
+          "expectedText": "Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens.",
+          "originalRows": [
+            "(iv) Photograph D on Paper X shows a section of the frieze from the Parthenon in Athens."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t8ivd-question",
+          "kind": "paper",
+          "region": {
+            "p": 5,
+            "x0": 0.05040153468735503,
+            "y0": 0.9260042965270561,
+            "x1": 0.9579987210938709,
+            "y1": 0.9583687897815841
+          },
+          "expectedText": "(d)  Do you agree with the general view that the frieze represents the high point of Classical Greek art?\nGive reasons for your answer.                                                                   (20)",
+          "originalRows": [
+            "(d) Do you agree with the general view that the frieze represents the high point of Classical Greek art?",
+            "Give reasons for your answer.                                                                                                                (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t8ivd-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.1143608421805998,
+            "x1": 0.9580026744585923,
+            "y1": 0.2736144296969462
+          },
+          "expectedText": "(d) 20 marks. Two fully developed points 10,10, as to why they agree/disagree\nwith direct reference to the Parthenon frieze. Candidates may also make\nreference to other pieces of art to support their argument.\nIt is certainly open to candidates to argue with this, but on the assumption that they\nwill agree, the following points could be made: the varied and natural poses of the\nfigures, not all facing the same direction, some moving quickly, others slowly, some\nstatic;  the sense of perspective or 3D where, even though the relief is so shallow,\nthere is a great sense of depth (at its most obvious in the lines of horses); the drapery\nis beautifully depicted in flowing folds of great elegance, very  full, but also\nrevealing the bodies underneath.",
+          "originalRows": [
+            "(d) 20 marks. Two fully developed points 10,10, as to why they agree/disagree",
+            "with direct reference to the Parthenon frieze. Candidates may also make",
+            "reference to other pieces of art to support their argument.",
+            "It is certainly open to candidates to argue with this, but on the assumption that they",
+            "will agree, the following points could be made:  the varied and natural poses of the",
+            "figures, not all facing the same direction, some moving quickly, others slowly, some",
+            "static;  the sense of perspective or 3D where, even though the relief is so shallow,",
+            "there is a great sense of depth (at its most obvious in the lines of horses); the drapery",
+            "is beautifully depicted in flowing folds of great elegance, very full, but also",
+            "revealing the bodies underneath."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t8ivd-photograph-D",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.22297638945685866,
+            "y0": 0.10368171021377671,
+            "x1": 0.7528981251597094,
+            "y1": 0.3783847980997625
+          },
+          "expectedText": "Complete original Photograph D and all internal labels.",
+          "requiredFigure": "D",
+          "originalImageBounds": [
+            134.22000122070312,
+            88.79997253417969,
+            446.6400146484375,
+            317.0999755859375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete original Parthenon frieze photo; no E plan.",
+          "publishedCredit": "Photographs A, B, C, D are taken from A Handbook of Greek Art, G. Richter, Phaidon Press."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t9ia",
+      "paper": [
+        {
+          "label": "t9ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.08443767157982761,
+            "x1": 0.9579987210938709,
+            "y1": 0.10243631938290992
+          },
+          "expectedText": "(a)   Summarise Socrates’ views on physical education in his ideal state.                                (30)",
+          "originalRows": [
+            "(i)       (a) Summarise Socrates’ views on physical education in his ideal state. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.3137087645319986,
+            "x1": 0.9580026744585923,
+            "y1": 0.5037618372561157
+          },
+          "expectedText": "(a) 30 marks. Three points of explanation of Socrates’ views: 10, 10, 10.\nPhysical education is seen as essential for the development of balanced people. The\nmind is more important, but when it is properly trained, physical training will follow\nnaturally.  It will result in discipline and resilience, drunkenness (and girlfriends and\nthe wrong kinds of music) will be avoided. Men will be fitter, more energetic and\nalert. Guardians should not train like ordinary athletes. A better-adjusted training\nregime is needed for soldier-athletes to make them watchful, observant, healthy,\nable  to endure the  inevitable changes of  diet and temperature on campaign.\nEmphasis on training for war. He urges looking after one’s health. He warns against\nthe idle life and filling our bodies with gases and fluids, like a stagnant pool, and\ndriving the medical profession to invent names for our diseases like flatulence and\ncatarrh.",
+          "originalRows": [
+            "(i) (a) 30 marks. Three points of explanation of Socrates’ views: 10, 10, 10.",
+            "Physical education is seen as essential for the development of balanced people.  The",
+            "mind is more important, but when it is properly trained, physical training will follow",
+            "naturally.  It will result in discipline and resilience, drunkenness (and girlfriends and",
+            "the wrong kinds of music) will be avoided.  Men will be fitter, more energetic and",
+            "alert. Guardians should not train like ordinary athletes. A better-adjusted training",
+            "regime is needed for soldier-athletes to make them watchful, observant, healthy,",
+            "able to endure the inevitable changes of diet and temperature on campaign.",
+            "Emphasis on training for war. He urges looking after one’s health. He warns against",
+            "the idle life and filling our bodies with gases and fluids, like a stagnant pool, and",
+            "driving the medical profession to invent names for our diseases like flatulence and",
+            "catarrh."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9ib",
+      "paper": [
+        {
+          "label": "t9ib-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.3890423780188932,
+            "y0": 0.08598161457270172,
+            "x1": 0.6563300008490492,
+            "y1": 0.10089237639003582
+          },
+          "expectedText": "physical education in his ideal state.",
+          "requiredNeutralContext": "physical education in his ideal state",
+          "originalRows": [
+            "physical education in his ideal state."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t9ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.11450872172086086,
+            "x1": 0.9579987210938709,
+            "y1": 0.13250736952394318
+          },
+          "expectedText": "(b)   What kind of diet does Socrates recommend for those in training?                                 (10)",
+          "originalRows": [
+            "(b) What kind of diet does Socrates recommend for those in training? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.5131370687958975,
+            "x1": 0.9580026744585923,
+            "y1": 0.5651203325386127
+          },
+          "expectedText": "(b) 10 marks. Reference must be made to two aspects of the diet: 5, 5.\nRoast meat, no Syracusan spices or Attic confectionary. Nothing too fussy and all in\nmoderation.",
+          "originalRows": [
+            "(b) 10 marks. Reference must be made to two aspects of the diet: 5, 5.",
+            "Roast meat, no Syracusan spices or Attic confectionary. Nothing too fussy and all in",
+            "moderation."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9ic",
+      "paper": [
+        {
+          "label": "t9ic-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.3890423780188932,
+            "y0": 0.08598161457270172,
+            "x1": 0.6563300008490492,
+            "y1": 0.10089237639003582
+          },
+          "expectedText": "physical education in his ideal state.",
+          "requiredNeutralContext": "physical education in his ideal state",
+          "originalRows": [
+            "physical education in his ideal state."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t9ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.14450808092420855,
+            "x1": 0.9579987210938709,
+            "y1": 0.17754224473676886
+          },
+          "expectedText": "(c)  Do you think Socrates’ views on physical education would be acceptable in today’s world?\nGive reasons for your answer.                                                                    (10)",
+          "originalRows": [
+            "(c)  Do you think Socrates’ views on physical education would be acceptable in today’s world?",
+            "Give reasons for your answer. (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.5744955640783944,
+            "x1": 0.9580026744585923,
+            "y1": 0.6264922399102304
+          },
+          "expectedText": "(c) 10 marks: 7, 3. This question calls for ‘reasons’ so more than one point is\nrequired.\nCandidates may agree or not as long as it is backed up with a valid reference.",
+          "originalRows": [
+            "(c) 10 marks: 7, 3. This question calls for ‘reasons’ so more than one point is",
+            "required.",
+            "Candidates may agree or not as long as it is backed up with a valid reference."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9ii",
+      "paper": [
+        {
+          "label": "t9ii-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.20465019026731368,
+            "x1": 0.9579987210938709,
+            "y1": 0.23768434501883537
+          },
+          "expectedText": "Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?\nGive reasons for your answer.                                                                         (50)",
+          "originalRows": [
+            "(ii)      Do you think that Dion’s activities in Syracuse proved him a worthy follower of Plato?",
+            "Give reasons for your answer. (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.6358673627033435,
+            "x1": 0.9580026744585923,
+            "y1": 0.7952013865055244
+          },
+          "expectedText": "50 marks.  Four developed points: 13, 13, 12, 12.  Answers must include\nreference to his austerity for full marks.\nCandidates may agree or disagree. Main points might include: Dion meant well and\nwanted the best for his people. He was clever, principled and brave as well as\ndevoted to Plato’s ideas. He did do his best. He lived a modest, frugal life and tried\nto get Dionysius I and Dionysius II to rule according to Plato’s principles. He was\ngood to the Syracusans and forgave them their poor treatment of him “overcoming\nanger, envy and the spirit of rivalry”.  However, on the other side, he was very\npriggish, austere and unbending. He was extremely critical of others who did not\nmeet his own high standards.",
+          "originalRows": [
+            "(ii) 50 marks.  Four developed points: 13, 13, 12, 12.  Answers must include",
+            "reference to his austerity for full marks.",
+            "Candidates may agree or disagree.  Main points might include: Dion meant well and",
+            "wanted the best for his people.  He was clever, principled and brave as well as",
+            "devoted to Plato’s ideas.  He did do his best.  He lived a modest, frugal life and tried",
+            "to get Dionysius I and Dionysius II to rule according to Plato’s principles.  He was",
+            "good to the Syracusans and forgave them their poor treatment of him “overcoming",
+            "anger, envy and the spirit of rivalry”.  However, on the other side, he was very",
+            "priggish, austere and unbending.  He was extremely critical of others who did not",
+            "meet his own high standards."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9iii",
+      "paper": [
+        {
+          "label": "t9iii-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.26472059961169464,
+            "x1": 0.9579987210938709,
+            "y1": 0.2977547543632163
+          },
+          "expectedText": "In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”\nHow does Socrates refute Adeimantus’ allegation against philosophers?                                  (50)",
+          "originalRows": [
+            "(iii) In Plato’s Republic, Adeimantus claims that philosophers are “useless members of society.”",
+            "How does Socrates refute Adeimantus’ allegation against philosophers? (50)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 18,
+            "x0": 0.050396790649689195,
+            "y0": 0.8046432797531248,
+            "x1": 0.9580026744585923,
+            "y1": 0.902605396183688
+          },
+          "expectedText": "50 marks. Four developed points: 13, 13, 12, 12.\nSocrates blames democratic society for the uselessness of philosophy. He uses the\nSea Captain simile to show how society does not value its philosophers. He says\nthat the study of philosophy is very difficult and takes a long time; therefore  it\nshould be undertaken only by those who are exceptional.  He says that even\npotentially good philosophers may be corrupted by the evils of society – good looks,",
+          "originalRows": [
+            "(iii) 50 marks.  Four developed points: 13, 13, 12, 12.",
+            "Socrates blames democratic society for the uselessness of philosophy.  He uses the",
+            "Sea Captain simile to show how society does not value its philosophers.  He says",
+            "that the study of philosophy is very difficult and takes a long time; therefore it",
+            "should be undertaken only by those who are exceptional.  He says that even",
+            "potentially good philosophers may be corrupted by the evils of society – good looks,"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t9iii-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.19700986897766387
+          },
+          "expectedText": "money, public acclaim and the lures of popular success. He says there are bad\nphilosophers who give philosophy itself a bad name and singles out the Sophists\nwho claim to teach philosophy but do not. Thus true philosophers are highly useful,\nbut those who just pretend to study it give all of them a bad reputation. The Large\nand Powerful Animal myth may be included here too.",
+          "originalRows": [
+            "money, public acclaim and the lures of popular success.  He says there are bad",
+            "philosophers who give philosophy itself a bad name and singles out the Sophists",
+            "who claim to teach philosophy but do not.  Thus true philosophers are highly useful,",
+            "but those who just pretend to study it give all of them a bad reputation.  The Large",
+            "and Powerful Animal myth may be included here too."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9iva",
+      "paper": [
+        {
+          "label": "t9iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.32757303777046837,
+            "x1": 0.9579987210938709,
+            "y1": 0.34557166745147344
+          },
+          "expectedText": "(a)   According to Socrates, how did primitive society originate?                                        (20)",
+          "originalRows": [
+            "(iv) (a) According to Socrates, how did primitive society originate? (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.20638502801966663,
+            "x1": 0.9580026744585923,
+            "y1": 0.3042669256577325
+          },
+          "expectedText": "(a) 20 marks. Two developed points: 10, 10.\nSocrates explains that all humans are dependent; none of us is fully self-sufficient.\nTherefore, it makes sense for us to gather into groups and to each use our personal\naptitude for the good of the community.  Essentially he says that there should be\nonly a few types of worker: farmer; shoemaker; weaver and maybe a few others.\nThe common good is paramount.",
+          "originalRows": [
+            "(iv) (a)  20 marks. Two developed points: 10, 10.",
+            "Socrates explains that all humans are dependent; none of us is fully self-sufficient.",
+            "Therefore, it makes sense for us to gather into groups and to each use our personal",
+            "aptitude for the good of the community.  Essentially he says that there should be",
+            "only a few types of worker: farmer; shoemaker; weaver and maybe a few others.",
+            "The common good is paramount."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9ivb",
+      "paper": [
+        {
+          "label": "t9ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.35757239697381604,
+            "x1": 0.9579987210938709,
+            "y1": 0.39060655172533776
+          },
+          "expectedText": "(b)   Summarise Socrates’ explanation of how the primitive community developed into a\n“civilised community.”                                                                           (20)",
+          "originalRows": [
+            "(b)      Summarise Socrates’ explanation of how the primitive community developed into a",
+            "“civilised community.” (20)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.3137087645319986,
+            "x1": 0.9580026744585923,
+            "y1": 0.41167073596700365
+          },
+          "expectedText": "(b) 20 marks. Two developed points: 10, 10.\nGlaucon says that this society would be too basic so Socrates says that typically, we\ngo on to improve our standards to include more refined and luxurious items (food,\nfurniture, perfume ...etc). This, in turn, leads to the formation of larger cities, bigger\ncommunities and the need for more land.  It also leads to a greater specialisation and\nvariety of professions and trades.",
+          "originalRows": [
+            "(b) 20 marks.  Two developed points: 10, 10.",
+            "Glaucon says that this society would be too basic so Socrates says that typically, we",
+            "go on to improve our standards to include more refined and luxurious items (food,",
+            "furniture, perfume ...etc).  This, in turn, leads to the formation of larger cities, bigger",
+            "communities and the need for more land.  It also leads to a greater specialisation and",
+            "variety of professions and trades."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t9ivc",
+      "paper": [
+        {
+          "label": "t9ivc-necessary-context-1",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.3591163399666902,
+            "x1": 0.9579987210938709,
+            "y1": 0.374027083661947,
+            "h": [
+              [
+                0.05040153468735503,
+                0.3591163399666902,
+                0.46723522890081753,
+                0.374027083661947
+              ],
+              [
+                0.7783510478375699,
+                0.3591163399666902,
+                0.9579987210938709,
+                0.374027083661947
+              ]
+            ]
+          },
+          "expectedText": "the primitive community developed into a",
+          "requiredNeutralContext": "This question refers to Socrates’ account of a primitive community developing into a “civilised community”.",
+          "originalRows": [
+            "the primitive community developed into a"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Same exact antecedent pixels at original relative scale and horizontal position; existing h masks leave sibling command/marks blank.",
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "x0": 0.46723522890081753,
+            "y0": 0.3591163399666902,
+            "x1": 0.7783510478375699,
+            "y1": 0.374027083661947
+          }
+        },
+        {
+          "label": "t9ivc-necessary-context-2",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.3741518650372068,
+            "x1": 0.9579987210938709,
+            "y1": 0.3890626087324636,
+            "h": [
+              [
+                0.05040153468735503,
+                0.3741518650372068,
+                0.15681534839117464,
+                0.3890626087324636
+              ],
+              [
+                0.3301453873859167,
+                0.3741518650372068,
+                0.9579987210938709,
+                0.3890626087324636
+              ]
+            ]
+          },
+          "expectedText": "“civilised community.”",
+          "requiredNeutralContext": "This question refers to Socrates’ account of a primitive community developing into a “civilised community”.",
+          "originalRows": [
+            "“civilised community.”"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": false,
+          "scope": "Same exact antecedent pixels at original relative scale and horizontal position; existing h masks leave sibling command/marks blank.",
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "x0": 0.15681534839117464,
+            "y0": 0.3741518650372068,
+            "x1": 0.3301453873859167,
+            "y1": 0.3890626087324636
+          }
+        },
+        {
+          "label": "t9ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.40267904467367505,
+            "x1": 0.9579987210938709,
+            "y1": 0.42067767435468006
+          },
+          "expectedText": "(c)   According to Socrates, why is war inevitable in this “civilised community”?                        (10)",
+          "originalRows": [
+            "(c) According to Socrates, why is war inevitable in this “civilised community”? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t9ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.4211126654634935,
+            "x1": 0.9580026744585923,
+            "y1": 0.503748497664774
+          },
+          "expectedText": "(c)10 marks. One developed point.\nThe growth of large cities means there is a greater demand for food and other goods,\nthis leads to a desire for more land (which belongs to one’s neighbour and has to be\nfought for) and also for competition with neighbouring communities for trade.\nHence the need for armies.",
+          "originalRows": [
+            "(c)10 marks.  One developed point.",
+            "The growth of large cities means there is a greater demand for food and other goods,",
+            "this leads to a desire for more land (which belongs to one’s neighbour and has to be",
+            "fought for) and also for competition with neighbouring communities for trade.",
+            "Hence the need for armies."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": []
+    },
+    {
+      "sourceKey": "t10ia",
+      "paper": [
+        {
+          "label": "t10ia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.48227501368579273,
+            "x1": 0.9579987210938709,
+            "y1": 0.5002736433667978
+          },
+          "expectedText": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+          "originalRows": [
+            "(i) Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10ia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.5123461363151351,
+            "x1": 0.9579987210938709,
+            "y1": 0.5291037878910889
+          },
+          "expectedText": "(a)    Identify the features at aa, c, f, g, k.                                                             (15)",
+          "originalRows": [
+            "(a)  Identify the features at  aa, c, f, g, k. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.5591692798491118,
+            "x1": 0.9580026744585923,
+            "y1": 0.5957595614058363
+          },
+          "expectedText": "(a) 15 marks: 3, 3, 3, 3, 3.\naa= the decumanus; c = the forum; f = market; g = theatre; k = Severan forum.",
+          "originalRows": [
+            "(i) (a) 15 marks: 3, 3, 3, 3, 3.",
+            "aa= the decumanus; c = the forum; f = market; g = theatre; k = Severan forum."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10ia-photograph-E",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.11256342746842624,
+            "y0": 0.43942992874109266,
+            "x1": 0.8450657315913194,
+            "y1": 0.7719714964370546
+          },
+          "expectedText": "Complete original Photograph E and all internal labels.",
+          "requiredFigure": "E",
+          "originalImageBounds": [
+            78.12000274658203,
+            375.6600341796875,
+            480.8999938964844,
+            626.1600341796875
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete plan including its frame, north arrow, harbour, scale, c/f/g and overlaid vector a/a/k labels. Render the original PDF; extracting only the embedded bitmap would lose the added a/a/k.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ib",
+      "paper": [
+        {
+          "label": "t10ib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.48227501368579273,
+            "x1": 0.9579987210938709,
+            "y1": 0.5002736433667978
+          },
+          "expectedText": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+          "originalRows": [
+            "(i) Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10ib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.5286226757348576,
+            "x1": 0.9579987210938709,
+            "y1": 0.5591031833385911
+          },
+          "expectedText": "(b)   Using the plan, give a brief history of the two main stages in the development of the town and its\npublic buildings.                                                                                (25)",
+          "originalRows": [
+            "(b) Using the plan, give a brief history of the two main stages in the development of the town and its",
+            "public buildings. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 19,
+            "x0": 0.050396790649689195,
+            "y0": 0.6051348291945077,
+            "x1": 0.9580026744585923,
+            "y1": 0.9026187357750295
+          },
+          "expectedText": "(b) 25 marks. Two developed points: 13, 12.\nThe two obvious ‘main stages’ are the development which took place during\nthe reigns of Augustus and Tiberius and the development which took place in\nthe reign of Septimius Severus. Some marks will also be awarded for the\ndevelopment of the baths of Hadrian and the Hunting Baths.\nFirst built on the site of a Phoenician settlement on the coast of Tripolitania. A\npromontory by a harbour.  Early town was built in chessboard pattern in the\nAugustan era.  Forum, basilica with four sided colonnade.  Opposite side of the\nforum had three temples, central one dedicated to Augustus and Rome.  It stood on a\nhigh podium. Near this was the market (with its two circular halls and stones with\nmeasures marked on them) and the theatre.\nThen there was the southerly extension which goes in line with the bend in the\ncardo.  It is more rectangular in shape.  Its fortifications are maybe as early as AD\n69 (a local Berber tribe attacked then). But the main building work was from about\n109 -10 when the city received the rank of colonia. Under Hadrian, a fine new bath\nbuilding was built but  it was under Septimius Severus that the rally splendid\ncolonnaded street, forum and basilica were built. He came from Lepcis. Forum is\nenormous – 1,000 by 600 ft. Columns with arches, huge basilica with two apses,\n100 ft high. Columns of red Egyptian granite and green Euboean marble, pilasters of",
+          "originalRows": [
+            "(b) 25 marks. Two developed points: 13, 12.",
+            "The two obvious ‘main stages’ are the development which took place during",
+            "the reigns of Augustus and Tiberius and the development which took place in",
+            "the reign of Septimius Severus. Some marks will also be awarded for the",
+            "development of the baths of Hadrian and the Hunting Baths.",
+            "First built on the site of a Phoenician settlement on the coast of Tripolitania. A",
+            "promontory by a harbour.  Early town was built in chessboard pattern in the",
+            "Augustan era.  Forum, basilica with four sided colonnade.  Opposite side of the",
+            "forum had three temples, central one dedicated to Augustus and Rome.  It stood on a",
+            "high podium.  Near this was the market (with its two circular halls and stones with",
+            "measures marked on them) and the theatre.",
+            "Then there was the southerly extension which goes in line with the bend in the",
+            "cardo.  It is more rectangular in shape.  Its fortifications are maybe as early as AD",
+            "69 (a local Berber tribe attacked then).  But the main building work was from about",
+            "109 -10 when the city received the rank of colonia.  Under Hadrian, a fine new bath",
+            "building was built but it was under Septimius Severus that the rally splendid",
+            "colonnaded street, forum and basilica were built.  He came from Lepcis.  Forum is",
+            "enormous – 1,000 by 600 ft.  Columns with arches, huge basilica with two apses,",
+            "100 ft high. Columns of red Egyptian granite and green Euboean marble, pilasters of"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10ib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.11454757833493771,
+            "x1": 0.9580026744585923,
+            "y1": 0.16629067506016953
+          },
+          "expectedText": "white marble, carvings of Dionysus and Hercules.  There  is also a four way\ntriumphal arch at the junction of cardo and decumanus. The hunting baths are also\nof interest, with notable domes and vaults.",
+          "originalRows": [
+            "white marble, carvings of Dionysus and Hercules.  There is also a four way",
+            "triumphal arch at the junction of cardo and decumanus.  The hunting baths are also",
+            "of interest, with notable domes and vaults."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10ib-photograph-E",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.11256342746842624,
+            "y0": 0.43942992874109266,
+            "x1": 0.8450657315913194,
+            "y1": 0.7719714964370546
+          },
+          "expectedText": "Complete original Photograph E and all internal labels.",
+          "requiredFigure": "E",
+          "originalImageBounds": [
+            78.12000274658203,
+            375.6600341796875,
+            480.8999938964844,
+            626.1600341796875
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete plan including its frame, north arrow, harbour, scale, c/f/g and overlaid vector a/a/k labels. Render the original PDF; extracting only the embedded bitmap would lose the added a/a/k.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ic",
+      "paper": [
+        {
+          "label": "t10ic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.48227501368579273,
+            "x1": 0.9579987210938709,
+            "y1": 0.5002736433667978
+          },
+          "expectedText": "Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa.",
+          "originalRows": [
+            "(i) Photograph E on Paper X shows the plan of the town of Lepcis Magna in North Africa."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10ic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.5604035438664452,
+            "x1": 0.9579987210938709,
+            "y1": 0.5753797227583135
+          },
+          "expectedText": "(c)   Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.”    (10)",
+          "originalRows": [
+            "(c) Explain Wheeler’s statement that with the building of the harbour “the city over-reached itself.” (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10ic-question",
+            "kind": "paper",
+            "originalFile": "crop-062.png",
+            "originalSha256": "00a4e1d1eaf9962986bb7da692682ef2b141340f08033d7d26a75ba7a5ce50bb",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.5586220711823597,
+              "x1": 0.9579987210938709,
+              "y1": 0.5753797227583135
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.5604035438664452,
+              "x1": 0.9579987210938709,
+              "y1": 0.5753797227583135
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10ic-question.png",
+            "sha256": "016784254aea8c3e5bdddcc2c13411bb5fa84be720896fa1b5b289b08d060ca0",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.19105878003927348,
+            "x1": 0.9580026744585923,
+            "y1": 0.25836821926460285
+          },
+          "expectedText": "(c) 10 marks. One developed point.\nAt the same period, the harbour at the mouth of the Wadi Lebda was reconstructed\n(24 acres of a basin with quays, warehouses, temple, watchtower, lighthouse), but\nthere are no signs of use, the harbour quickly silted up.",
+          "originalRows": [
+            "(c) 10 marks. One developed point.",
+            "At the same period, the harbour at the mouth of the Wadi Lebda was reconstructed",
+            "(24 acres of a basin with quays, warehouses, temple, watchtower, lighthouse), but",
+            "there are no signs of use, the harbour quickly silted up."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10ic-photograph-E",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 3,
+            "x0": 0.11256342746842624,
+            "y0": 0.43942992874109266,
+            "x1": 0.8450657315913194,
+            "y1": 0.7719714964370546
+          },
+          "expectedText": "Complete original Photograph E and all internal labels.",
+          "requiredFigure": "E",
+          "originalImageBounds": [
+            78.12000274658203,
+            375.6600341796875,
+            480.8999938964844,
+            626.1600341796875
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete plan including its frame, north arrow, harbour, scale, c/f/g and overlaid vector a/a/k labels. Render the original PDF; extracting only the embedded bitmap would lose the added a/a/k.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iia",
+      "paper": [
+        {
+          "label": "t10iia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6023052152148901,
+            "x1": 0.9579987210938709,
+            "y1": 0.6204864429464816
+          },
+          "expectedText": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+          "originalRows": [
+            "(ii) Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6324871724688242,
+            "x1": 0.9579987210938709,
+            "y1": 0.6492447878006236
+          },
+          "expectedText": "(a)  Name the emperor whose colossal statue is located in the apse.                                        (5)",
+          "originalRows": [
+            "(a) Name the emperor whose colossal statue is located in the apse. (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.26766334075855586,
+            "x1": 0.9580026744585923,
+            "y1": 0.30425358606639086
+          },
+          "expectedText": "(a) 5 marks.\nThe Emperor Constantine.",
+          "originalRows": [
+            "(ii) (a) 5 marks.",
+            "The Emperor Constantine."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iia-photograph-F",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.11703236354403837,
+            "y0": 0.06377672209026129,
+            "x1": 0.8520883454244241,
+            "y1": 0.3841567695961995
+          },
+          "expectedText": "Complete original Photograph F and all internal labels.",
+          "requiredFigure": "F",
+          "originalImageBounds": [
+            71.16000366210938,
+            55.20001220703125,
+            505.67999267578125,
+            321.96002197265625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete basilica interior reconstruction, including statue,arches,vaults,columns,windows,niches; no G figure.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iib",
+      "paper": [
+        {
+          "label": "t10iib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6023052152148901,
+            "x1": 0.9579987210938709,
+            "y1": 0.6204864429464816
+          },
+          "expectedText": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+          "originalRows": [
+            "(ii) Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6505452570609411,
+            "x1": 0.9579987210938709,
+            "y1": 0.6642803128711402
+          },
+          "expectedText": "(b)   Give a full description of the Basilica Nova.                                                      (25)",
+          "originalRows": [
+            "(b) Give a full description of the Basilica Nova. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10iib-question",
+            "kind": "paper",
+            "originalFile": "crop-068.png",
+            "originalSha256": "8db93eb70a23b4b5ed6c907fb99d1d0c6bf1b31e19476be402044776bc8ccd84",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.6487637843768557,
+              "x1": 0.9579987210938709,
+              "y1": 0.6642803128711402
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.6505452570609411,
+              "x1": 0.9579987210938709,
+              "y1": 0.6642803128711402
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10iib-question.png",
+            "sha256": "a7e93154adc11bc752f3df24e3ca4619f7fe8e40647c873a4d9c82841e0762bd",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.31369542494065694,
+            "x1": 0.9580026744585923,
+            "y1": 0.503748497664774
+          },
+          "expectedText": "(b) 25 marks. A full description to include five features: 5, 5, 5, 5, 5.\nIt is in the Roman Forum.  Begun by Maxentius and finished after AD 313 by\nConstantine. Three massive cross vaults of the nave rise to 114 ft. A broad aisle on\neach side consists of three arched bays, the partition walls of which support the\ncross vaults. These walls are fronted on the nave side by massive Corinthian\ncolumns. The arched bays are linked by arched doorways flanked by arched niches\nwhich contained statuary. The many arched windows provide great natural light\nwhich must have lit the splendid interior with a kaleidoscope of coloured marble.\nThe ceilings were decorated with octagonal coffering.  There was an apse at the\nwestern end, and at the east end there was an entrance lobby with five doorways.\nThe structure was roofed with bronze tiles.  Constantine added an apse on the north\nside and another entrance on the south side.",
+          "originalRows": [
+            "(b) 25 marks. A full description to include five features:  5, 5, 5, 5, 5.",
+            "It is in the Roman Forum.  Begun by Maxentius and finished after AD 313 by",
+            "Constantine.  Three massive cross vaults of the nave rise to 114 ft.  A broad aisle on",
+            "each side consists of three arched bays, the partition walls of which support the",
+            "cross vaults. These walls are fronted on the nave side by massive Corinthian",
+            "columns. The arched bays are linked by arched doorways flanked by arched niches",
+            "which contained statuary. The many arched windows provide great natural light",
+            "which must have lit the splendid interior with a kaleidoscope of coloured marble.",
+            "The ceilings were decorated with octagonal coffering.  There was an apse at the",
+            "western end, and at the east end there was an entrance lobby with five doorways.",
+            "The structure was roofed with bronze tiles.    Constantine added an apse on the north",
+            "side and another entrance on the south side."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iib-photograph-F",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.11703236354403837,
+            "y0": 0.06377672209026129,
+            "x1": 0.8520883454244241,
+            "y1": 0.3841567695961995
+          },
+          "expectedText": "Complete original Photograph F and all internal labels.",
+          "requiredFigure": "F",
+          "originalImageBounds": [
+            71.16000366210938,
+            55.20001220703125,
+            505.67999267578125,
+            321.96002197265625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete basilica interior reconstruction, including statue,arches,vaults,columns,windows,niches; no G figure.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iic",
+      "paper": [
+        {
+          "label": "t10iic-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6023052152148901,
+            "x1": 0.9579987210938709,
+            "y1": 0.6204864429464816
+          },
+          "expectedText": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+          "originalRows": [
+            "(ii) Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iic-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6655807821314578,
+            "x1": 0.9579987210938709,
+            "y1": 0.6793159104299659
+          },
+          "expectedText": "(c)  What were basilicas used for?                                                                    (10)",
+          "originalRows": [
+            "(c)     What were basilicas used for? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10iic-question",
+            "kind": "paper",
+            "originalFile": "crop-070.png",
+            "originalSha256": "a53bae4aa1cac3a71f2e83e52e6b31f45b0570c565ab2dc811d4d1c1b80f51cc",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.6637993094473723,
+              "x1": 0.9579987210938709,
+              "y1": 0.6793159104299659
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.6655807821314578,
+              "x1": 0.9579987210938709,
+              "y1": 0.6793159104299659
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10iic-question.png",
+            "sha256": "a9de24813ef6e37d9a02ebe4944ca97dc113b68b12eb6758cd82af1ade85bbc2",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iic-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.5131237292045558,
+            "x1": 0.9580026744585923,
+            "y1": 0.5804332771765537
+          },
+          "expectedText": "(c) 10 marks: 5, 5 for two uses.\nThe function of basilicas was basically as an indoor extension to the forum or\nmarket area. Its rough equivalent today would be the town hall.   It usually held\noffices and an area which could be used as a law court, a general business centre.",
+          "originalRows": [
+            "(c) 10 marks:  5, 5 for two uses.",
+            "The function of basilicas was basically as an indoor extension to the forum or",
+            "market area. Its rough equivalent today would be the town hall.  It usually held",
+            "offices and an area which could be used as a law court, a general business centre."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iic-photograph-F",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.11703236354403837,
+            "y0": 0.06377672209026129,
+            "x1": 0.8520883454244241,
+            "y1": 0.3841567695961995
+          },
+          "expectedText": "Complete original Photograph F and all internal labels.",
+          "requiredFigure": "F",
+          "originalImageBounds": [
+            71.16000366210938,
+            55.20001220703125,
+            505.67999267578125,
+            321.96002197265625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete basilica interior reconstruction, including statue,arches,vaults,columns,windows,niches; no G figure.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iid",
+      "paper": [
+        {
+          "label": "t10iid-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.6023052152148901,
+            "x1": 0.9579987210938709,
+            "y1": 0.6204864429464816
+          },
+          "expectedText": "Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
+          "originalRows": [
+            "(ii) Photograph F on Paper X shows the reconstructed interior of the Basilica Nova in Rome."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iid-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.678834834517889,
+            "x1": 0.9579987210938709,
+            "y1": 0.6955925223379973
+          },
+          "expectedText": "(d)  What was distinctive about the basilicas in British towns?                                         (10)",
+          "originalRows": [
+            "(d)     What was distinctive about the basilicas in British towns? (10)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iid-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.5898085087163355,
+            "x1": 0.9580026744585923,
+            "y1": 0.6877840372360193
+          },
+          "expectedText": "(d) 10 marks. One distinctive feature.\nBasilicas in Britain tended to form one side of a square, enclosed forum.  It usually\nhad a range of offices at the back and its entrance was on the long side. It has its\nentrance on one of its long sides. Apse with tribunal at either end. This combination\nof hall and courtyard may have developed from the basic design of the headquarters\nof a typical military camp.",
+          "originalRows": [
+            "(d) 10 marks. One distinctive feature.",
+            "Basilicas in Britain tended to form one side of a square, enclosed forum.  It usually",
+            "had a range of offices at the back and its entrance was on the long side. It has its",
+            "entrance on one of its long sides. Apse with tribunal at either end.  This combination",
+            "of hall and courtyard may have developed from the basic design of the headquarters",
+            "of a typical military camp."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iid-photograph-F",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.11703236354403837,
+            "y0": 0.06377672209026129,
+            "x1": 0.8520883454244241,
+            "y1": 0.3841567695961995
+          },
+          "expectedText": "Complete original Photograph F and all internal labels.",
+          "requiredFigure": "F",
+          "originalImageBounds": [
+            71.16000366210938,
+            55.20001220703125,
+            505.67999267578125,
+            321.96002197265625
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete basilica interior reconstruction, including statue,arches,vaults,columns,windows,niches; no G figure.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iiia",
+      "paper": [
+        {
+          "label": "t10iiia-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7226287769308566,
+            "x1": 0.9579987210938709,
+            "y1": 0.7406274791001707
+          },
+          "expectedText": "Study Photograph G on Paper X.",
+          "originalRows": [
+            "(iii) Study Photograph G on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iiia-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7526998995601989,
+            "x1": 0.9579987210938709,
+            "y1": 0.7694575148919983
+          },
+          "expectedText": "(a)    In what ways is this sculpture typically Roman?                                                  (25)",
+          "originalRows": [
+            "(a) In what ways is this sculpture typically Roman? (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iiia-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 20,
+            "x0": 0.050396790649689195,
+            "y0": 0.7125521784640128,
+            "x1": 0.9580026744585923,
+            "y1": 0.8718861297684145
+          },
+          "expectedText": "(a) 25 marks. Three typically Roman elements well developed: 9, 8, 8.\nCandidates might mention: the very personal, deeply individual faces showing the\ndistinct character of each face – not just a generic type.  This is very Roman as\nopposed to Greek; the clothing of the main figure in his Roman toga in all its\ndignified folds; the fact that the man is depicted carrying his ancestors’ images\nwhich was a Roman custom and reminds us of the strong link between sculpture and\nfuneral customs. The  ‘dignitas’ and  ‘gravitas’ which pervade Roman  portrait\nsculpture is evident here.\nSuch a portrait is intended to convey something other than a likeness to the person –\nit ‘conveys a magisterial dignity and pomp and the Roman quality of gravitas’ (VP).",
+          "originalRows": [
+            "(iii) (a) 25 marks. Three typically Roman elements well developed: 9, 8, 8.",
+            "Candidates might mention: the very personal, deeply individual faces showing the",
+            "distinct character of each face – not just a generic type.  This is very Roman as",
+            "opposed to Greek; the clothing of the main figure in his Roman toga in all its",
+            "dignified folds; the fact that the man is depicted carrying his ancestors’ images",
+            "which was a Roman custom and reminds us of the strong link between sculpture and",
+            "funeral customs. The ‘dignitas’ and ‘gravitas’ which pervade Roman portrait",
+            "sculpture is evident here.",
+            "Such a portrait is intended to convey something other than a likeness to the person –",
+            "it ‘conveys a magisterial dignity and pomp and the Roman quality of gravitas’ (VP)."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iiia-photograph-G",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.27720844078045265,
+            "y0": 0.4351781472684086,
+            "x1": 0.7837438643883707,
+            "y1": 0.9153206650831355
+          },
+          "expectedText": "Complete original Photograph G and all internal labels.",
+          "requiredFigure": "G",
+          "originalImageBounds": [
+            166.5,
+            367.9200134277344,
+            465.0,
+            769.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete togatus statue and both ancestor portraits, full drapery and base with original frame; no F image or footer.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iiib",
+      "paper": [
+        {
+          "label": "t10iiib-shared-stem",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7226287769308566,
+            "x1": 0.9579987210938709,
+            "y1": 0.7406274791001707
+          },
+          "expectedText": "Study Photograph G on Paper X.",
+          "originalRows": [
+            "(iii) Study Photograph G on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        },
+        {
+          "label": "t10iiib-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.7707579841523158,
+            "x1": 0.9579987210938709,
+            "y1": 0.8006980334211699
+          },
+          "expectedText": "(b)   Wheeler remarks on the “range and vitality” of Roman portrait sculpture. Discuss this comment\nwith reference to two other examples of portrait sculpture on your course.                         (25)",
+          "originalRows": [
+            "(b)      Wheeler remarks on the “range and vitality” of Roman portrait sculpture.  Discuss this comment",
+            "with reference to two other examples of portrait sculpture on your course. (25)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10iiib-question",
+            "kind": "paper",
+            "originalFile": "crop-078.png",
+            "originalSha256": "313a152fb03d222472453362efdf5a8480952f173147a71d8d7d84d0e69c06bf",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.7689765114682303,
+              "x1": 0.9579987210938709,
+              "y1": 0.8006980334211699
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.7707579841523158,
+              "x1": 0.9579987210938709,
+              "y1": 0.8006980334211699
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10iiib-question.png",
+            "sha256": "1bba056747a59b477714d24151e8d83addd304b9f12b24c23fc00fccee5bbb5d",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iiib-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 21,
+            "x0": 0.050396790649689195,
+            "y0": 0.1143608421805998,
+            "x1": 0.9580026744585923,
+            "y1": 0.22764902534710849
+          },
+          "expectedText": "(b) 25 marks. Impression out of 13, 12 for two examples fully discussed. Range\nand vitality must be treated.\nThe outstanding qualities might include: astonishing realism in the depiction of\nindividuals’ faces showing an ability to reveal character; expressions, intimate\nemotions and  vitality are  all present; an amazing range of characters include\nwomen, young and old, Roman and foreign; skill in the rendering of drapery, skin,\nlines/wrinkles on faces and hair, contours in ears are all in evidence.",
+          "originalRows": [
+            "(b) 25 marks.  Impression out of 13, 12 for two examples fully discussed. Range",
+            "and vitality must be treated.",
+            "The outstanding qualities might include: astonishing realism in the depiction of",
+            "individuals’ faces showing an ability to reveal character; expressions, intimate",
+            "emotions and vitality are all present; an amazing range of characters include",
+            "women, young and old, Roman and foreign; skill in the rendering of drapery, skin,",
+            "lines/wrinkles on faces and hair, contours in ears are all in evidence."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iiib-photograph-G",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 4,
+            "x0": 0.27720844078045265,
+            "y0": 0.4351781472684086,
+            "x1": 0.7837438643883707,
+            "y1": 0.9153206650831355
+          },
+          "expectedText": "Complete original Photograph G and all internal labels.",
+          "requiredFigure": "G",
+          "originalImageBounds": [
+            166.5,
+            367.9200134277344,
+            465.0,
+            769.2000122070312
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Complete togatus statue and both ancestor portraits, full drapery and base with original frame; no F image or footer.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10iva",
+      "paper": [
+        {
+          "label": "t10iva-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.8428415765105404,
+            "x1": 0.9579987210938709,
+            "y1": 0.8595274284163451
+          },
+          "expectedText": "(a)    Identify the wall painting shown in Photograph H on Paper X.                                       (5)",
+          "originalRows": [
+            "(iv) (a)  Identify the wall painting shown in Photograph H on Paper X.                                                            (5)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10iva-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 21,
+            "x0": 0.050396790649689195,
+            "y0": 0.23709088234581935,
+            "x1": 0.9580026744585923,
+            "y1": 0.2736145021947253
+          },
+          "expectedText": "(a) 5 marks.\nThe wall painting is the Garden of Livia (from Prima Porta).",
+          "originalRows": [
+            "(iii) (a) 5 marks.",
+            "The wall painting is the Garden of Livia (from Prima Porta)."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10iva-photograph-H",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 5,
+            "x0": 0.12469339681651634,
+            "y0": 0.07517220902612827,
+            "x1": 0.9157958852692409,
+            "y1": 0.3423277909738717
+          },
+          "expectedText": "Complete original Photograph H and all internal labels.",
+          "requiredFigure": "H",
+          "originalImageBounds": [
+            75.72000122070312,
+            64.79498291015625,
+            543.5999755859375,
+            286.739990234375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole colour wall painting, including birds,fruit,plants,garden fence and source scan’s original vertical light seam. No repainting/retouching; omit unrelated footer but preserve attribution metadata.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ivb",
+      "paper": [
+        {
+          "label": "t10ivb-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.2200663160817729,
+            "y0": 0.8443855195034145,
+            "x1": 0.6313381119358693,
+            "y1": 0.8592963356869805
+          },
+          "expectedText": "the wall painting shown in Photograph H on Paper X.",
+          "requiredNeutralContext": "the wall painting shown in Photograph H on Paper X",
+          "originalRows": [
+            "the wall painting shown in Photograph H on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10ivb-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.8608996611026573,
+            "x1": 0.9579987210938709,
+            "y1": 0.8745630259751708
+          },
+          "expectedText": "(b)   This painting is a fresco. Explain the basic process of painting a fresco.                            (15)",
+          "originalRows": [
+            "(b)  This painting is a fresco.  Explain the basic process of painting a fresco. (15)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10ivb-question",
+            "kind": "paper",
+            "originalFile": "crop-084.png",
+            "originalSha256": "ad893b07e2c1937f3479c6ff9f83281f1a1b58f6cd3aaa7569a15e1358a7355a",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.8591181884185718,
+              "x1": 0.9579987210938709,
+              "y1": 0.8745630259751708
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.8608996611026573,
+              "x1": 0.9579987210938709,
+              "y1": 0.8745630259751708
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10ivb-question.png",
+            "sha256": "d5dcedb5125c5b4e932dc1b8848080329b70769adf4acfc1574db5d1460c4588",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ivb-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 21,
+            "x0": 0.050396790649689195,
+            "y0": 0.28298966123672803,
+            "x1": 0.9580026744585923,
+            "y1": 0.4577296987006803
+          },
+          "expectedText": "(b) 15 marks.\nA wall is plastered and while the plaster is still wet, the colour is applied quickly.\nWhole walls were plastered in this way. Frescoes were painted directly onto walls\nbut also onto portable panels. Walls were also divided into panels presumably for\naesthetic purposes but also for practicality given the speed with which the paint\nneeded to be applied. A wall was prepared by the application of 1-3 coats of mortar\n(lime and sand) followed by 1-3 coats of lime mixed with finely powdered marble;\ncoloured pigments were applied while the wall was still damp. Sometimes tempera\nand liquid wax were added after the wall had dried.\nOnly light, sketchy brushwork could be applied to such a soft surface. This hindered\nrefinement of detail. Therefore frescoes tended to be impressionistic in style.",
+          "originalRows": [
+            "(b) 15 marks.",
+            "A wall is plastered and while the plaster is still wet, the colour is applied quickly.",
+            "Whole walls were plastered in this way. Frescoes were painted directly onto walls",
+            "but also onto portable panels.  Walls were also divided into panels presumably for",
+            "aesthetic purposes but also for practicality given the speed with which the paint",
+            "needed to be applied. A wall was prepared by the application of 1-3 coats of mortar",
+            "(lime and sand) followed by 1-3 coats of lime mixed with finely powdered marble;",
+            "coloured pigments were applied while the wall was still damp. Sometimes tempera",
+            "and liquid wax were added after the wall had dried.",
+            "Only light, sketchy brushwork could be applied to such a soft surface. This hindered",
+            "refinement of detail. Therefore frescoes tended to be impressionistic in style."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10ivb-photograph-H",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 5,
+            "x0": 0.12469339681651634,
+            "y0": 0.07517220902612827,
+            "x1": 0.9157958852692409,
+            "y1": 0.3423277909738717
+          },
+          "expectedText": "Complete original Photograph H and all internal labels.",
+          "requiredFigure": "H",
+          "originalImageBounds": [
+            75.72000122070312,
+            64.79498291015625,
+            543.5999755859375,
+            286.739990234375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole colour wall painting, including birds,fruit,plants,garden fence and source scan’s original vertical light seam. No repainting/retouching; omit unrelated footer but preserve attribution metadata.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    },
+    {
+      "sourceKey": "t10ivc",
+      "paper": [
+        {
+          "label": "t10ivc-necessary-context",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.2200663160817729,
+            "y0": 0.8443855195034145,
+            "x1": 0.6313381119358693,
+            "y1": 0.8592963356869805
+          },
+          "expectedText": "the wall painting shown in Photograph H on Paper X.",
+          "requiredNeutralContext": "the wall painting shown in Photograph H on Paper X",
+          "originalRows": [
+            "the wall painting shown in Photograph H on Paper X."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "scope": "Only necessary neutral source context; no sibling command or marks."
+        },
+        {
+          "label": "t10ivc-question",
+          "kind": "paper",
+          "region": {
+            "p": 6,
+            "x0": 0.05040153468735503,
+            "y0": 0.8758634227471792,
+            "x1": 0.9579987210938709,
+            "y1": 0.9058752354420279
+          },
+          "expectedText": "(c)    In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for\nyour answer.                                                                                    (30)",
+          "originalRows": [
+            "(c) In your opinion, is Wheeler justified in calling this painting “a masterpiece”? Give reasons for",
+            "your answer. (30)"
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "cropCorrection": {
+            "label": "t10ivc-question",
+            "kind": "paper",
+            "originalFile": "crop-086.png",
+            "originalSha256": "6b2f6bf61f441729b597c85e49574c3428ac9993d31225f674a0e7f282bb5426",
+            "originalRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.8740819500630937,
+              "x1": 0.9579987210938709,
+              "y1": 0.9058752354420279
+            },
+            "correctedRegion": {
+              "p": 6,
+              "x0": 0.05040153468735503,
+              "y0": 0.8758634227471792,
+              "x1": 0.9579987210938709,
+              "y1": 0.9058752354420279
+            },
+            "trimTopPdfPoints": 1.5,
+            "file": "corrected-t10ivc-question.png",
+            "sha256": "1f854fbb9afd941bc18ba89c17c243f2d4210a044f636dd0903e914c8ca3e88e",
+            "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+            "actuallyViewed": false
+          }
+        }
+      ],
+      "scheme": [
+        {
+          "label": "t10ivc-scheme",
+          "kind": "scheme",
+          "region": {
+            "p": 21,
+            "x0": 0.050396790649689195,
+            "y0": 0.46710493024046207,
+            "x1": 0.9580026744585923,
+            "y1": 0.7032037348535828
+          },
+          "expectedText": "(c)  30  marks.  Three  developed  reasons:  10,  10,  10 why  candidates\nagree/disagree with direct reference to the painting. Other paintings may be\nreferred to in support of argument.\nA love of landscape, especially gardens with great attention to the detail of the\nnatural world; freshness of the depiction of a profusion of leaves, blossoms and fruit\nand flowers; birds in the bushes/trees. A desire to bring the outside indoors in a kind\nof optical illusion with a sense of depth (the wall built around the tree); a love of\nsubtle colour (faded greens and blues); elegance and grace and a keen observance of\nnature by the artist; a division of the plane of the painting into three distinct areas\n(garden fence, greenery and background landscape).\nA candidate may disagree with this statement and choose an/other painting/s to\nsupport his/her argument.\nDetailed study has shown that  all the species of plant and bird are accurately\nportrayed but all four seasons are shown together so the painting is both real and\nimpossible – a fantasy world drawn from life.",
+          "originalRows": [
+            "(c)    30 marks. Three developed reasons: 10, 10, 10 why candidates",
+            "agree/disagree with direct reference to the painting. Other paintings may be",
+            "referred to in support of argument.",
+            "A love of landscape, especially gardens with great attention to the detail of the",
+            "natural world; freshness of the depiction of a profusion of leaves, blossoms and fruit",
+            "and flowers; birds in the bushes/trees. A desire to bring the outside indoors in a kind",
+            "of optical illusion with a sense of depth (the wall built around the tree); a love of",
+            "subtle colour (faded greens and blues); elegance and grace and a keen observance of",
+            "nature by the artist; a division of the plane of the painting into three distinct areas",
+            "(garden fence, greenery and background landscape).",
+            "A candidate may disagree with this statement and choose an/other painting/s to",
+            "support his/her argument.",
+            "Detailed study has shown that all the species of plant and bird are accurately",
+            "portrayed but all four seasons are shown together so the painting is both real and",
+            "impossible – a fantasy world drawn from life."
+          ],
+          "wholeOwnTextMatched": true,
+          "neighbouringLinesExcluded": true,
+          "actuallyViewedAsCrop": true
+        }
+      ],
+      "picture": [
+        {
+          "label": "t10ivc-photograph-H",
+          "kind": "picture",
+          "sourceFileid": "LC008ALP004EV",
+          "region": {
+            "p": 5,
+            "x0": 0.12469339681651634,
+            "y0": 0.07517220902612827,
+            "x1": 0.9157958852692409,
+            "y1": 0.3423277909738717
+          },
+          "expectedText": "Complete original Photograph H and all internal labels.",
+          "requiredFigure": "H",
+          "originalImageBounds": [
+            75.72000122070312,
+            64.79498291015625,
+            543.5999755859375,
+            286.739990234375
+          ],
+          "wholeEmbeddedImageContained": true,
+          "neighbouringImagesExcluded": true,
+          "actuallyViewedAsCrop": true,
+          "note": "Whole colour wall painting, including birds,fruit,plants,garden fence and source scan’s original vertical light seam. No repainting/retouching; omit unrelated footer but preserve attribution metadata.",
+          "publishedCredit": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+        }
+      ]
+    }
+  ],
+  "generalScheme": [
+    {
+      "label": "general-marking-guidance",
+      "kind": "scheme",
+      "region": {
+        "p": 3,
+        "x0": 0.050396790649689195,
+        "y0": 0.1500710731976726,
+        "x1": 0.9580026744585923,
+        "y1": 0.8357937629580717
+      },
+      "expectedText": "Introduction\nThe Leaving Certificate course in Classical Studies is wide-ranging and varied.  It\npresents a study of history, historiography, philosophy, literature of different genres\n(including drama, epic and lyric poetry) as well as art and architecture. The questions on\nthe examination paper reflect this variety of approaches and skills; the marking scheme\nis therefore adapted to this differentiation between the individual topics and questions.\nIn discursive questions examiners look for developed points in candidates’ answers and\naward marks to the degree in which these points are developed. These points must be\nindividual and substantial. In general, a substantial and well-developed point is one\nwhich\n   takes due cognisance of the command words in the question e.g. comment on,\ndescribe, analyse, discuss, evaluate, give an opinion, etc.\n  addresses the question directly\n   establishes a clear link between the question asked and the prescribed material\n   clearly expresses either argument or information\n   fulfils all of the above at some length. This length depends on the context of the\nquestion but would generally comprise a substantial paragraph.\nIt is important to note that at Higher Level, where questions call for analysis, evaluation,\ncomment or discussion candidates are required to engage with that aspect of the question\nand not just present a narrative of the story. A display of knowledge which is not\napplied to answering the question directly, while garnering some marks, will not be\nrewarded with high marks.\nAs stated above, the variety inherent in the syllabus requires variety in the type of\nquestion asked and within the marking scheme. This is particularly apparent in the Art\nand Architecture questions (Topics 8 and 10) where occasionally a single word or brief\npoint may suffice for full marks. In these topics correct technical terms are expected for\nfull or high marks.\nThe allocation of marks for each question and sub-question is set out in the marking\nscheme below.\nIn marking a candidate’s work, examiners will approach the marking of a candidate’s\nwork with an open mind in the understanding that a candidate may present material,\nargument or views which are not set out in the marking scheme but which are equally\nvalid.\nExaminers will make use of the full range of marks available for each question or sub-\nquestion.",
+      "originalRows": [
+        "Introduction",
+        "The Leaving Certificate course in Classical Studies is wide-ranging and varied.  It",
+        "presents a study of history, historiography, philosophy, literature of different genres",
+        "(including drama, epic and lyric poetry) as well as art and architecture.  The questions on",
+        "the examination paper reflect this variety of approaches and skills; the marking scheme",
+        "is therefore adapted to this differentiation between the individual topics and questions.",
+        "In discursive questions examiners look for developed points in candidates’ answers and",
+        "award marks to the degree in which these points are developed.  These points must be",
+        "individual and substantial. In general, a substantial and well-developed point is one",
+        "which",
+        " takes due cognisance of the command words in the question e.g. comment on,",
+        "describe, analyse, discuss, evaluate, give an opinion, etc.",
+        " addresses the question directly",
+        " establishes a clear link between the question asked and the prescribed material",
+        " clearly expresses either argument or information",
+        " fulfils all of the above at some length.  This length depends on the context of the",
+        "question but would generally comprise a substantial paragraph.",
+        "It is important to note that at Higher Level, where questions call for analysis, evaluation,",
+        "comment or discussion candidates are required to engage with that aspect of the question",
+        "and not just present a narrative of the story.  A display of knowledge which is not",
+        "applied to answering the question directly, while garnering some marks, will not be",
+        "rewarded with high marks.",
+        "As stated above, the variety inherent in the syllabus requires variety in the type of",
+        "question asked and within the marking scheme.  This is particularly apparent in the Art",
+        "and Architecture questions (Topics 8 and 10) where occasionally a single word or brief",
+        "point may suffice for full marks.  In these topics correct technical terms are expected for",
+        "full or high marks.",
+        "The allocation of marks for each question and sub-question is set out in the marking",
+        "scheme below.",
+        "In marking a candidate’s work, examiners will approach the marking of a candidate’s",
+        "work with an open mind in the understanding that a candidate may present material,",
+        "argument or views which are not set out in the marking scheme but which are equally",
+        "valid.",
+        "Examiners will make use of the full range of marks available for each question or sub-",
+        "question."
+      ],
+      "wholeOwnTextMatched": true,
+      "neighbouringLinesExcluded": true,
+      "actuallyViewedAsCrop": true
+    }
+  ],
+  "counts": {
+    "tasks": 34,
+    "paperRegions": 60,
+    "schemeRegions": 37,
+    "generalRegions": 1,
+    "pictureRegions": 26
+  },
+  "remaining": "Independent original-first comparison, faithful controls, runtime, current-frame UI and release checks remain open.",
+  "initialRegionsSha256": "90f6243d45aa20f90e6b95a77740c7fb92ea6282bcba0bebaac92a5471a30019",
+  "corrections": [
+    {
+      "label": "t10ic-question",
+      "kind": "paper",
+      "originalFile": "crop-062.png",
+      "originalSha256": "00a4e1d1eaf9962986bb7da692682ef2b141340f08033d7d26a75ba7a5ce50bb",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5586220711823597,
+        "x1": 0.9579987210938709,
+        "y1": 0.5753797227583135
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.5604035438664452,
+        "x1": 0.9579987210938709,
+        "y1": 0.5753797227583135
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ic-question.png",
+      "sha256": "016784254aea8c3e5bdddcc2c13411bb5fa84be720896fa1b5b289b08d060ca0",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iib-question",
+      "kind": "paper",
+      "originalFile": "crop-068.png",
+      "originalSha256": "8db93eb70a23b4b5ed6c907fb99d1d0c6bf1b31e19476be402044776bc8ccd84",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6487637843768557,
+        "x1": 0.9579987210938709,
+        "y1": 0.6642803128711402
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6505452570609411,
+        "x1": 0.9579987210938709,
+        "y1": 0.6642803128711402
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iib-question.png",
+      "sha256": "a7e93154adc11bc752f3df24e3ca4619f7fe8e40647c873a4d9c82841e0762bd",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iic-question",
+      "kind": "paper",
+      "originalFile": "crop-070.png",
+      "originalSha256": "a53bae4aa1cac3a71f2e83e52e6b31f45b0570c565ab2dc811d4d1c1b80f51cc",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6637993094473723,
+        "x1": 0.9579987210938709,
+        "y1": 0.6793159104299659
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.6655807821314578,
+        "x1": 0.9579987210938709,
+        "y1": 0.6793159104299659
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iic-question.png",
+      "sha256": "a9de24813ef6e37d9a02ebe4944ca97dc113b68b12eb6758cd82af1ade85bbc2",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10iiib-question",
+      "kind": "paper",
+      "originalFile": "crop-078.png",
+      "originalSha256": "313a152fb03d222472453362efdf5a8480952f173147a71d8d7d84d0e69c06bf",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7689765114682303,
+        "x1": 0.9579987210938709,
+        "y1": 0.8006980334211699
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.7707579841523158,
+        "x1": 0.9579987210938709,
+        "y1": 0.8006980334211699
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10iiib-question.png",
+      "sha256": "1bba056747a59b477714d24151e8d83addd304b9f12b24c23fc00fccee5bbb5d",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10ivb-question",
+      "kind": "paper",
+      "originalFile": "crop-084.png",
+      "originalSha256": "ad893b07e2c1937f3479c6ff9f83281f1a1b58f6cd3aaa7569a15e1358a7355a",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8591181884185718,
+        "x1": 0.9579987210938709,
+        "y1": 0.8745630259751708
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8608996611026573,
+        "x1": 0.9579987210938709,
+        "y1": 0.8745630259751708
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ivb-question.png",
+      "sha256": "d5dcedb5125c5b4e932dc1b8848080329b70769adf4acfc1574db5d1460c4588",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    },
+    {
+      "label": "t10ivc-question",
+      "kind": "paper",
+      "originalFile": "crop-086.png",
+      "originalSha256": "6b2f6bf61f441729b597c85e49574c3428ac9993d31225f674a0e7f282bb5426",
+      "originalRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8740819500630937,
+        "x1": 0.9579987210938709,
+        "y1": 0.9058752354420279
+      },
+      "correctedRegion": {
+        "p": 6,
+        "x0": 0.05040153468735503,
+        "y0": 0.8758634227471792,
+        "x1": 0.9579987210938709,
+        "y1": 0.9058752354420279
+      },
+      "trimTopPdfPoints": 1.5,
+      "file": "corrected-t10ivc-question.png",
+      "sha256": "1f854fbb9afd941bc18ba89c17c243f2d4210a044f636dd0903e914c8ca3e88e",
+      "reason": "Actual source-sheet inspection found tiny preceding-line fragments at the top edge; trim only the original padding.",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-10T17:30:55.856541+00:00",
+      "result": "PASS_COMPLETE_OWN_QUESTION_NO_NEIGHBOUR_FRAGMENT"
+    }
+  ],
+  "contextRevision": {
+    "previousSha256": "cfcb6e53c05136717726666f4e4db0371de8e663c871f9a797166bc8e67d2113",
+    "findingSha256": "edc0a512155061383329701275dd6f93a062829d750708cbe59a5828a153e3a6",
+    "changedKey": "t9ivc",
+    "allOther33TasksExact": true,
+    "existingOwnQuestionAndSchemeAndFiguresExact": true
+  },
+  "readerScaleRevision": {
+    "finding": "The actual 390px reader scaled the two tight antecedent strips much larger than the own question.",
+    "priorRegionsSha256": "74ff3640290c9dbbfe4eb2a35d65cc2d39059d1cc6fbce8161a163d61c66ebb4",
+    "retainedContent": "Exactly the same source pixels; added surrounding blank paper uses existing region h masks.",
+    "allThreePaperRegionsSameWidth": 0.9075971864065158,
+    "sharedCodeChanged": false
+  }
+}
