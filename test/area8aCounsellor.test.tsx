@@ -288,6 +288,39 @@ describe('All students on a laptop (area 8a)', () => {
     expect(cellsOf('Liam Level')).toEqual(['77', '77', '0']);
   });
 
+  describe('exam results, and subject names on one line (Alex, 11 Dec 2026)', () => {
+    const withResults = (uid: string, name: string, subjectName: string): GCStudentFullData => ({
+      ...student(uid, name, 90, [1]),
+      subjectProfile: { subjects: [{ subjectName, level: 'Higher' as StudentSubject['level'], currentGrade: 'H4' as const, targetGrade: 'H2' as const }], examStartDate: null, restDays: [], createdAt: '', updatedAt: '' },
+      mockResults: [
+        { id: `${uid}-1`, subject: subjectName, grade: 'H5', date: keyDaysAgo(40), timestamp: Date.now() - 40 * DAY },
+        { id: `${uid}-2`, subject: subjectName, grade: 'H4', date: keyDaysAgo(0), timestamp: Date.now() },
+      ],
+    });
+    const cohort = (subjectName: string) => ['a', 'b', 'c'].map(id => withResults(id, `Student ${id.toUpperCase()}`, subjectName));
+
+    test('subject health and the subject gaps say exam results, never mocks', () => {
+      setWidth(1440);
+      renderOverview({ studentData: cohort('Construction Studies') });
+      const health = screen.getByRole('region', { name: 'Subject health' });
+      const gaps = screen.getByRole('region', { name: 'Subject-level gaps' });
+      for (const section of [health, gaps]) expect(section.textContent).not.toMatch(/mock/i);
+      expect(health.textContent).toMatch(/average exam result/);
+      expect(within(gaps).getByRole('columnheader', { name: 'First result' })).toBeInTheDocument();
+      expect(within(gaps).getByRole('table').getAttribute('aria-label')).not.toMatch(/mock/i);
+    });
+
+    test('a list with a name over 24 letters lays its rows two across', () => {
+      setWidth(1440);
+      const listOf = () => screen.getByRole('region', { name: 'Subject health' }).querySelector('.gc8-health');
+      const first = renderOverview({ studentData: cohort('Construction Studies') });
+      expect(listOf()?.classList.contains('gc8-health--long')).toBe(false);
+      first.unmount();
+      renderOverview({ studentData: cohort('Design and Communication Graphics') });
+      expect(listOf()?.classList.contains('gc8-health--long')).toBe(true);
+    });
+  });
+
   test('each status filter button keeps the same students as today', () => {
     setWidth(1280);
     renderOverview();

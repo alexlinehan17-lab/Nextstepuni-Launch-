@@ -783,7 +783,7 @@ export const GCStudentDetail: React.FC<GCStudentDetailProps> = ({ student, allCo
 
     return (
       <section className="gc8-sec gc8-sd-sec">
-        <SecHead over={takeInsightsLabel()} title="Mock trajectory" />
+        <SecHead over={takeInsightsLabel()} title="Exam results" />
         <table className="gc8-sd-table">
           <thead>
             <tr>
