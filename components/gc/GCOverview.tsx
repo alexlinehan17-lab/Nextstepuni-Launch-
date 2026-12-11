@@ -725,8 +725,8 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
   const gapGrade = (points: number | null, isHigher: boolean) => points === null ? '–' : gradeForPoints(points, isHigher);
   const gapLevel = (gap: typeof topGaps[number]) => (gap.isHigher ? 'Higher' : 'Ordinary');
   const gapPath = (gap: typeof topGaps[number]) => gap.withMocks
-    ? `First mock ${gapGrade(gap.firstMock, gap.isHigher)} · latest ${gapGrade(gap.latestMock, gap.isHigher)} · target ${gapGrade(gap.target, gap.isHigher)}`
-    : `No mocks yet · target ${gapGrade(gap.target, gap.isHigher)}`;
+    ? `First result ${gapGrade(gap.firstMock, gap.isHigher)} · latest ${gapGrade(gap.latestMock, gap.isHigher)} · target ${gapGrade(gap.target, gap.isHigher)}`
+    : `No exam results yet · target ${gapGrade(gap.target, gap.isHigher)}`;
   const gapRowPhone = (gap: typeof topGaps[number]) => (
     <div key={gap.key} className="gc8-pgap">
       <SubjectAvatar subject={gap.subjectName} className="gc8-art gc8-art--32" />
@@ -1214,13 +1214,13 @@ export const GCOverview: React.FC<GCOverviewProps> = ({ studentData, allCourses,
     <section className="gc8-sec" aria-labelledby="gc8-gaps">
       <div className="gc8-sechead">
         <div className="gc8-sechead-col"><p className="gc8-label">Subject analysis{cohortScopeLabel ? ` · ${cohortScopeLabel}` : ''}</p><h2 id="gc8-gaps" className="gc8-h">Subject-level gaps</h2></div>
-        <span className="gc8-meta">{wide ? 'Average mock grades and the gap to target, in points' : 'Points to target'}</span>
+        <span className="gc8-meta">{wide ? 'Average exam results and the gap to target, in points' : 'Points to target'}</span>
       </div>
       {wide ? (
-        <div className="gc8-gaptable" role="table" aria-label="Subject-level gaps: first mock, latest mock, target and the average gap">
+        <div className="gc8-gaptable" role="table" aria-label="Subject-level gaps: first exam result, latest exam result, target and the average gap">
           <div className="gc8-gaptr gc8-gaptr--head" role="row">
             <span role="columnheader" className="gc8-gaptr-subject">Subject</span>
-            <span role="columnheader">First mock</span>
+            <span role="columnheader">First result</span>
             <span role="columnheader">Latest</span>
             <span role="columnheader">Target</span>
             <span role="columnheader" className="gc8-gaptr-gap">Gap</span>

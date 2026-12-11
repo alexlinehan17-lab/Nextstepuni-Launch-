@@ -322,16 +322,19 @@
 .gc8-who { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); }
 .gc8-who .gc8-person { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-/* ── Subject health: four to a row on a laptop, laid on the page between hairlines ── */
-.gc8-health { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 28px; border-top: 1px solid var(--hairline); }
+/* ── Subject health on a laptop: rows laid across the page between hairlines. A row is never narrower than
+   300px, so a name such as "Construction Studies" stays on one line (Alex, 11 Dec 2026: four across wrapped long
+   names); that gives three across on a wide screen and two on a narrow one. A list holding a name over 24
+   letters ("Design and Communication Graphics") takes 360px rows, two across. ── */
+.gc8-health { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); column-gap: 28px; border-top: 1px solid var(--hairline); }
+.gc8-health--long { grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); }
 .gc8-hc { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; column-gap: 10px; min-height: 50px; border-bottom: 1px solid var(--hairline); }
 .gc8-hc-copy { display: flex; flex-direction: column; min-width: 0; padding: 6px 0; }
 .gc8-hc-copy .gc8-person { font-size: 15px; line-height: 20px; }
 .gc8-hc-copy .gc8-meta { overflow-wrap: anywhere; }
 .gc8-gcol { display: flex; flex-direction: column; align-items: flex-end; }
 .gc8-g { display: inline-flex; align-items: center; gap: 5px; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-@media (max-width: 1199px) { .gc8-health { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* Subject health on a laptop is a list of rows that open a subject (9 Dec 2026): the shared list, laid out four across. */
+/* Subject health on a laptop is a list of rows that open a subject (9 Dec 2026): the shared list, laid across the page. */
 .ui-list.gc8-health { display: grid; }
 .ui-list.gc8-health > .ui-row-item > .ui-row { min-height: 56px; }
 
