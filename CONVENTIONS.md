@@ -324,6 +324,21 @@ new validated field/collection needs matching rules.
 
 ---
 
+### Adding island scenery
+
+Decorative scenery uses the animals' existing `standsOn` mechanism in `functions/src/paperCatalogue.ts`:
+save the plain `meadow` or `water` tile as `kind`, and the scenery id as `appearance`. `AnimalKind` /
+`isAnimalKind` are legacy names for all of these appearances, not a check of the Animals shop category.
+This lets an older installed app draw the plain tile when it does not know the new picture. Shop grouping
+still follows `category`. Do not add a new saved tile kind for decorative scenery.
+
+The reading statue is `statue`, in **Little places**, 120 JP, `standsOn: 'meadow'`. Alex chose only candidate
+03 on 11 December 2026: "Statue 03 is the best. Just 03." There is no sunken statue. Its magenta source in
+`public/journey-art/tiles/statue.webp` is a lossless conversion of the chosen PNG (original SHA-256
+`9dc274d659b94bb94db73e44d49308618fedc30de04fd0e1f8cd57471503b2e9`), with identical pixels. Never redraw it.
+Bake only the new source with `bake(source, target, 512)` from `scripts/bake-journey-art-alpha.py`, into
+`public/journey-art/tiles-v2/`; do not rebake existing chosen pictures.
+
 ## 7. Verification
 
 - **`npm run build`** (vite) must pass — the headline gate to run before claiming done.
