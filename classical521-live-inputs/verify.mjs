@@ -45,7 +45,11 @@ for (const base of ['https://nextstepuni.com/', 'https://www.nextstepuni.com/', 
   };
   assert.equal(await entry(), captured.main);
   const modules = liveModules(base);
-  const discovery = await discoverLiveChunks(modules.source, captured.main, ['atlasModel', 'ReviseByTopic'], 256);
+  const entryDiscovery = await discoverLiveChunks(modules.source, captured.main, ['atlasModel', 'InnovationZone']);
+  const topicDiscovery = await discoverLiveChunks(modules.source, entryDiscovery.assets.InnovationZone, ['ReviseByTopic']);
+  const discovery = { assets: { ...entryDiscovery.assets, ...topicDiscovery.assets },
+    traversed: [...new Set([...entryDiscovery.traversed, ...topicDiscovery.traversed])],
+    stages: [entryDiscovery, topicDiscovery] };
   const atlasAsset = discovery.assets.atlasModel;
   const consumer = await modules.source(discovery.assets.ReviseByTopic);
   const atlas = await modules.load(atlasAsset);
