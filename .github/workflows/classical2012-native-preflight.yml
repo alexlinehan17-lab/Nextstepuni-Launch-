@@ -1,0 +1,25 @@
+name: Classical2012 native screenshot preflight
+on:
+  push:
+    branches: [codex/classical2012-native-preflight-20261211]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: classical2012-native-preflight
+      - run: python3 -m pip install Pillow==11.3.0
+      - name: Verify the three immutable official native packs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 classical2012-native-preflight/verify.py
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical2012-native-preflight
+          path: ${{ runner.temp }}/classical2012-native-preflight
+          retention-days: 7

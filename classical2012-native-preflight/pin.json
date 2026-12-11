@@ -1,0 +1,27 @@
+{
+  "repository": "alexlinehan17-lab/Nextstepuni-Launch-",
+  "run": 48670641451,
+  "packs": [
+    {
+      "mode": "1280-light",
+      "artifactId": 16468526334,
+      "archiveBytes": 4680424,
+      "archiveSha256": "e8a190e9f1f60b699d9c1db4adbea6f6a295ed72d9440f77cc37f253855ec4b9",
+      "manifestSha256": "1fc784d9ce6e08032375b4a525967bd561182dce7d3b08870bdb0b6f7d681ef3"
+    },
+    {
+      "mode": "1280-dark",
+      "artifactId": 16468360302,
+      "archiveBytes": 4664212,
+      "archiveSha256": "9ae96201192c8cbd8de622d646e236b3da984b79399af03ced5463485e264669",
+      "manifestSha256": "f2aaaca84258b53e5af3d933b87866735a47f1b0d73f33f1df89ec3c7c2bd2bc"
+    },
+    {
+      "mode": "390-dark",
+      "artifactId": 16466624206,
+      "archiveBytes": 3734093,
+      "archiveSha256": "24a9a6f399fd130d6f87f4ded653fcba7dde686289ff77e89f62357118e6b981",
+      "manifestSha256": "a494550cdf245e7359cdab46057751e878fe9d6b375677390b7c15fabaedd7e8"
+    }
+  ]
+}
