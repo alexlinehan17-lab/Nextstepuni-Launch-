@@ -1,0 +1,983 @@
+{
+  "at": "2026-12-11T12:31:17.110509+00:00",
+  "status": "PREPARED_SOURCE_ONLY_SCALE_SUCCESSOR_REQUIRES_INDEPENDENT_AND_ACTUAL_UI",
+  "priorSourceHead": "820fcf3802951b89df69790d43aaece297a221ec",
+  "findingSha256": "c662ea3eb80b22f533417667f1f0c680db4543ebdd7c6aba29bc85330cc0f60d",
+  "inputBindings": {
+    "higher-existing-shapes13-cards-proposal-context-v3.json": "1a6b2ae1b88048fd5c1f43be805830eed9396038ac5ab2f2727adb0e7da43c0a",
+    "ordinary-literature-whole18-cards-proposal.json": "0a448f4d610669eddf246cdd47960b0c9d555bd79e4f3b63d52f21c9fd6f9195",
+    "ordinary-history-art-whole31-cards-proposal.json": "cdddad4126f97135191f09158590e02eba45a3bda8138afab3d4215c4f554b1d"
+  },
+  "originalPdfBindings": {
+    "LC008ALP000EV": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+    "LC008GLP000EV": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531"
+  },
+  "outputBindings": {
+    "higher-existing-shapes13-cards-proposal-scale17-v1.json": "5998b4a5db1f842f023319260dba9fc1a55235dcbbe3511b5f66e676d78d3df5",
+    "ordinary-literature-whole18-cards-proposal-scale17-v1.json": "a4b34affeed44e136bc4c7ae8d7109ad2381ca2fccc66cce1a7786438313ae5d",
+    "ordinary-history-art-whole31-cards-proposal-scale17-v1.json": "37ad47891dcb19e63c768bf99674682e01fa32b48c32e4b7316eba38de4b32bf"
+  },
+  "preparationScriptSha256": "d102e120421c8551d3dcb62200b437ad03095dbc3576d44502f39e5229e0b82e",
+  "changedCards": [
+    {
+      "id": "clas-2012-hl-t10ivb",
+      "input": "higher-existing-shapes13-cards-proposal-context-v3.json",
+      "output": "higher-existing-shapes13-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008ALP000EV",
+      "originalPdfSha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.2200663160817729,
+              0.8443855195034145,
+              0.6313381119358693,
+              0.8592963356869805
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.8443855195034145,
+              0.9579987210938709,
+              0.8592963356869805
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.8443855195034145,
+                0.2200663160817729,
+                0.8592963356869805
+              ],
+              [
+                0.6313381119358693,
+                0.8443855195034145,
+                0.9579987210938709,
+                0.8592963356869805
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t5iib",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.15780985377074275,
+              0.22643192680884427,
+              0.33134648963236984,
+              0.24134267050410108
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.22643192680884427,
+              0.9579987210938709,
+              0.24134267050410108
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.22643192680884427,
+                0.15780985377074275,
+                0.24134267050410108
+              ],
+              [
+                0.33134648963236984,
+                0.22643192680884427,
+                0.9579987210938709,
+                0.24134267050410108
+              ]
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.47610292323158826,
+              0.22643192680884427,
+              0.8221833199960131,
+              0.24134267050410108
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.22643192680884427,
+              0.9579987210938709,
+              0.24134267050410108
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.22643192680884427,
+                0.47610292323158826,
+                0.24134267050410108
+              ],
+              [
+                0.8221833199960131,
+                0.22643192680884427,
+                0.9579987210938709,
+                0.24134267050410108
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t6ib",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.16052892643254507,
+              0.4967848317923286,
+              0.2792319877474394,
+              0.5116955754875854
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.4967848317923286,
+              0.9579987210938709,
+              0.5116955754875854
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.4967848317923286,
+                0.16052892643254507,
+                0.5116955754875854
+              ],
+              [
+                0.2792319877474394,
+                0.4967848317923286,
+                0.9579987210938709,
+                0.5116955754875854
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t6ic",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.16052892643254507,
+              0.4967848317923286,
+              0.2792319877474394,
+              0.5116955754875854
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.4967848317923286,
+              0.9579987210938709,
+              0.5116955754875854
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.4967848317923286,
+                0.16052892643254507,
+                0.5116955754875854
+              ],
+              [
+                0.2792319877474394,
+                0.4967848317923286,
+                0.9579987210938709,
+                0.5116955754875854
+              ]
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.7176898496772588,
+              0.4967848317923286,
+              0.8649599203616376,
+              0.5116955754875854
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.4967848317923286,
+              0.9579987210938709,
+              0.5116955754875854
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.4967848317923286,
+                0.7176898496772588,
+                0.5116955754875854
+              ],
+              [
+                0.8649599203616376,
+                0.4967848317923286,
+                0.9579987210938709,
+                0.5116955754875854
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t6iic",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.15778958887146582,
+              0.6019620338131866,
+              0.293749756462311,
+              0.6168728137525981
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.6019620338131866,
+              0.9579987210938709,
+              0.6168728137525981
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.6019620338131866,
+                0.15778958887146582,
+                0.6168728137525981
+              ],
+              [
+                0.293749756462311,
+                0.6019620338131866,
+                0.9579987210938709,
+                0.6168728137525981
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t6iiib",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.260941297265282,
+              0.7221747246604067,
+              0.7049010549950144,
+              0.7370855408439727
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.7221747246604067,
+              0.9579987210938709,
+              0.7370855408439727
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.7221747246604067,
+                0.260941297265282,
+                0.7370855408439727
+              ],
+              [
+                0.7049010549950144,
+                0.7221747246604067,
+                0.9579987210938709,
+                0.7370855408439727
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t6ivb",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.04032312478030337,
+        0.9579987210938709
+      ],
+      "regions": [
+        {
+          "index": 1,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.5479687931318065,
+              0.8423158333024049,
+              0.7476262817260393,
+              0.8572266494859709
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.04032312478030337,
+              0.8423158333024049,
+              0.9579987210938709,
+              0.8572266494859709
+            ],
+            "h": [
+              [
+                0.04032312478030337,
+                0.8423158333024049,
+                0.5479687931318065,
+                0.8572266494859709
+              ],
+              [
+                0.7476262817260393,
+                0.8423158333024049,
+                0.9579987210938709,
+                0.8572266494859709
+              ]
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "retainedOriginalRectangle": {
+            "p": 4,
+            "r": [
+              0.05040153468735503,
+              0.8726244131346497,
+              0.9579987210938709,
+              0.8888416426198783
+            ]
+          },
+          "replacement": {
+            "p": 4,
+            "r": [
+              0.04032312478030337,
+              0.8726244131346497,
+              0.9579987210938709,
+              0.8888416426198783
+            ],
+            "h": [
+              [
+                0.04032312478030337,
+                0.8726244131346497,
+                0.05040153468735503,
+                0.8888416426198783
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t7iib",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9600649461181836
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 5,
+            "r": [
+              0.15779510051390042,
+              0.16044712383786744,
+              0.39233583816546286,
+              0.17535786753312424
+            ]
+          },
+          "replacement": {
+            "p": 5,
+            "r": [
+              0.05040153468735503,
+              0.16044712383786744,
+              0.9600649461181836,
+              0.17535786753312424
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.16044712383786744,
+                0.15779510051390042,
+                0.17535786753312424
+              ],
+              [
+                0.39233583816546286,
+                0.16044712383786744,
+                0.9600649461181836,
+                0.17535786753312424
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t7iic",
+      "input": "ordinary-literature-whole18-cards-proposal.json",
+      "output": "ordinary-literature-whole18-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9600503851279378
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 5,
+            "r": [
+              0.15779510051390042,
+              0.16044712383786744,
+              0.39233583816546286,
+              0.17535786753312424
+            ]
+          },
+          "replacement": {
+            "p": 5,
+            "r": [
+              0.05040153468735503,
+              0.16044712383786744,
+              0.9600503851279378,
+              0.17535786753312424
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.16044712383786744,
+                0.15779510051390042,
+                0.17535786753312424
+              ],
+              [
+                0.39233583816546286,
+                0.16044712383786744,
+                0.9600503851279378,
+                0.17535786753312424
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t2iic",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9600890435316185
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 2,
+            "r": [
+              0.6140051398244724,
+              0.6661696046661594,
+              0.7616071908322365,
+              0.6810804208497254
+            ]
+          },
+          "replacement": {
+            "p": 2,
+            "r": [
+              0.05040153468735503,
+              0.6661696046661594,
+              0.9600890435316185,
+              0.6810804208497254
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.6661696046661594,
+                0.6140051398244724,
+                0.6810804208497254
+              ],
+              [
+                0.7616071908322365,
+                0.6661696046661594,
+                0.9600890435316185,
+                0.6810804208497254
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t3ivb",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9601131409450534
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 3,
+            "r": [
+              0.30458501998137016,
+              0.42310717077549737,
+              0.5455397328406933,
+              0.43801791447075417
+            ]
+          },
+          "replacement": {
+            "p": 3,
+            "r": [
+              0.05040153468735503,
+              0.42310717077549737,
+              0.9601131409450534,
+              0.43801791447075417
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.42310717077549737,
+                0.30458501998137016,
+                0.43801791447075417
+              ],
+              [
+                0.5455397328406933,
+                0.42310717077549737,
+                0.9601131409450534,
+                0.43801791447075417
+              ]
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "retainedOriginalRectangle": {
+            "p": 3,
+            "r": [
+              0.5897731910430632,
+              0.42310717077549737,
+              0.7885970116746328,
+              0.43801791447075417
+            ]
+          },
+          "replacement": {
+            "p": 3,
+            "r": [
+              0.05040153468735503,
+              0.42310717077549737,
+              0.9601131409450534,
+              0.43801791447075417
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.42310717077549737,
+                0.5897731910430632,
+                0.43801791447075417
+              ],
+              [
+                0.7885970116746328,
+                0.42310717077549737,
+                0.9601131409450534,
+                0.43801791447075417
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t4ib",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9614982807777291
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 3,
+            "r": [
+              0.4349938638756598,
+              0.5462426989775089,
+              0.6671658386043434,
+              0.5611534426727657
+            ]
+          },
+          "replacement": {
+            "p": 3,
+            "r": [
+              0.05040153468735503,
+              0.5462426989775089,
+              0.9614982807777291,
+              0.5611534426727657
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.5462426989775089,
+                0.4349938638756598,
+                0.5611534426727657
+              ],
+              [
+                0.6671658386043434,
+                0.5462426989775089,
+                0.9614982807777291,
+                0.5611534426727657
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t9iib",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.960092940134642
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.40056338214478054,
+              0.21044715283319107,
+              0.8464163147077076,
+              0.2272581340581391
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.21044715283319107,
+              0.960092940134642,
+              0.2272581340581391
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.21044715283319107,
+                0.40056338214478054,
+                0.2272581340581391
+              ],
+              [
+                0.8464163147077076,
+                0.21044715283319107,
+                0.960092940134642,
+                0.2272581340581391
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t9iiib",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9594211862818245
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.28883677068409175,
+              0.2837963475750631,
+              0.4879575278473811,
+              0.2987070912703199
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.2837963475750631,
+              0.9594211862818245,
+              0.2987070912703199
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.2837963475750631,
+                0.28883677068409175,
+                0.2987070912703199
+              ],
+              [
+                0.4879575278473811,
+                0.2837963475750631,
+                0.9594211862818245,
+                0.2987070912703199
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t10ib",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9593254118811938
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.20107170939052615,
+              0.46429495550957545,
+              0.5797329883540789,
+              0.47920569920483225
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.46429495550957545,
+              0.9593254118811938,
+              0.47920569920483225
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.46429495550957545,
+                0.20107170939052615,
+                0.47920569920483225
+              ],
+              [
+                0.5797329883540789,
+                0.46429495550957545,
+                0.9593254118811938,
+                0.47920569920483225
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t10ic",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9596761061533104
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.20107170939052615,
+              0.46429495550957545,
+              0.5797329883540789,
+              0.47920569920483225
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.46429495550957545,
+              0.9596761061533104,
+              0.47920569920483225
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.46429495550957545,
+                0.20107170939052615,
+                0.47920569920483225
+              ],
+              [
+                0.5797329883540789,
+                0.46429495550957545,
+                0.9596761061533104,
+                0.47920569920483225
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "clas-2012-ol-t10iib",
+      "input": "ordinary-history-art-whole31-cards-proposal.json",
+      "output": "ordinary-history-art-whole31-cards-proposal-scale17-v1.json",
+      "sourceFileid": "LC008GLP000EV",
+      "originalPdfSha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531",
+      "commonHorizontalSpan": [
+        0.05040153468735503,
+        0.9615960034798716
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "retainedOriginalRectangle": {
+            "p": 6,
+            "r": [
+              0.20105139322015683,
+              0.5694721575304335,
+              0.5911054806336778,
+              0.5843829012256903
+            ]
+          },
+          "replacement": {
+            "p": 6,
+            "r": [
+              0.05040153468735503,
+              0.5694721575304335,
+              0.9615960034798716,
+              0.5843829012256903
+            ],
+            "h": [
+              [
+                0.05040153468735503,
+                0.5694721575304335,
+                0.20105139322015683,
+                0.5843829012256903
+              ],
+              [
+                0.5911054806336778,
+                0.5694721575304335,
+                0.9615960034798716,
+                0.5843829012256903
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "otherWholeCardsExactlyPreserved": 45,
+  "filingsAndAllOtherFilesUnchanged": true,
+  "geometryProof": "Each visible rectangle after the existing h boundary masks is exactly the original rectangle. All regions on each changed printed-question source use a common horizontal span. No sibling content or marks are exposed.",
+  "preserved": "Every question, stem, row, published total, guidance, source file, page, visible original rectangle, inline illustration, identity, topic, and all filings. Previously corrected T9ivc remains exact.",
+  "sharedProductEdit": false,
+  "localRenderOrAppBuild": false,
+  "productImported": false,
+  "sourceIndependentAcceptancePending": true,
+  "freshActualUiRequired": true,
+  "releaseAccepted": false
+}
