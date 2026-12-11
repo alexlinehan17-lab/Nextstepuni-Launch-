@@ -161,7 +161,8 @@ def apply_reading_review(cards):
                           atlasQuestionId=str(number+(6 if passage=='B' else 0)),
                           markingGuideNote='Retained complete printed question. Score each published part separately using these SEC allocations. Two-answer grammar is one 0/2/3 placement; opinion and insight conditions remain inside their respective response awards.')
             parent['schemePage']=parent['schemePages'][0]
-            if number==6:parent['additionalTopicIds']=['irish-3-3']
+            # The whole Ceist 6 stays under Reading only; its 6(a) card is the one under Grammar (control desk, 11 Dec 2026).
+            if number==6:parent.pop('additionalTopicIds',None)
             assert sum(c['maxMarks'] for c in parent['criteria'])==parent['totalMarks']
             reviewed.append(parent_id)
             questions[f'{passage}{number}']=[m['id'] for m in members]
