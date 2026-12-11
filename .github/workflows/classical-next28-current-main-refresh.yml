@@ -35,8 +35,10 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12'
-      - name: Install the census PDF reader on the runner
-        run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Install and check the census PDF reader and picture preview dependencies
+        run: |
+          python3 -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+          python3 -c "import fitz; from PIL import Image; print('PDF and picture preview imports passed')"
       - name: Verify the merged footer, integrate main and rebuild generated data
         run: >-
           python3 "$GITHUB_WORKSPACE/harness/scripts/markbank/serving-audit/classical-next28-refresh-20261210/refresh.py"
