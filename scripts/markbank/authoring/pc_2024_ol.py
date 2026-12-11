@@ -42,6 +42,8 @@ def _list(cell):
 
 
 LEDGER = {
+    # Complete in words and pointing at nothing printed: no page picture (cut review, 11 Dec 2026).
+    'Q1(n)': {'picture': False},
     # The ask names the angle labelled X: the card carries Figure 6 with its label (build-deck drops a card that
     # names a lettered part without one). Crop opened and looked at, 10 Dec 2026.
     'Q3(b)(i)': {'qfigure': {'page': 4, 'rect': (385, 219, 545, 333),

@@ -23,6 +23,8 @@ _SUBST = 'The scheme also accepts the values substituted into the formula.'
 _UNIT = '[no unit or incorrect unit (-1)]'
 
 LEDGER = {
+    # Complete in words and pointing at nothing printed: no page picture (cut review, 11 Dec 2026).
+    'Q6(b)(vii)': {'picture': False},
     # ---------------------------------------------------------------- Q1 --
     # "or": the law in words, or as a formula with correct notation; the cell [4+2] closes both. The formula is set
     # in the maths font the text layer garbles, so it is shown as printed and the words are one row of the cell.

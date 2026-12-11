@@ -5982,16 +5982,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "coil of wire / metal (iron core) / source of EMF", marks: null, group: {"claimMax":2,"perOption":4,"options":["coil of wire","metal (iron core)","source of EMF"],"perOptionSteps":[4,2]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                2
-          ],
-          "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -8987,16 +8977,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "(W =) F × s / (W =) 20 × 2.5 / = 50 (J)", marks: null, group: {"claimMax":2,"perOption":4,"options":["(W =) F × s / (W =) 20 × 2.5","= 50 (J)"],"perOptionSteps":[4,2]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                2
-          ],
-          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -9186,16 +9166,6 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "correct circuit symbol used for capacitor", marks: 4 },
     { id: "r2", kind: "point", verbatim: "parallel connection of two capacitors", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                2
-          ],
-          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
     figure: {
           "candId": "physics-and-chemistry-2023-ol-q1-m-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-ol-q1-m-scheme.png",
@@ -9254,16 +9224,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "current or charge / force / push / pull / movement", marks: null, group: {"claimMax":2,"perOption":4,"options":["current or charge","force / push / pull / movement"],"perOptionSteps":[4,2]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                2
-          ],
-          "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",

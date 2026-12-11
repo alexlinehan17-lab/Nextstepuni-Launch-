@@ -19,6 +19,8 @@ TOTALS = {'Q10(a)': 'the scheme\'s tariffs for (i)-(iv) are 3 + 3×3 + 6, 3 + 6,
 G_ROUTES = 'The scheme accepts either method, each priced "…3"; its pendulum formulas are printed as fractions, so its answer is shown in the solution.'
 
 LEDGER = {
+    # Complete in words and pointing at nothing printed: no page picture (cut review, 11 Dec 2026).
+    'Q1(b)': {'picture': False},
     # ---------------------------------------------------------------- Q1 --
     # The scheme rewords the paper's ask ("What is the displacement of A from B in Figure 2?"); the reworded reprint
     # finds no page, so Figure 2 is shown as a crop.
@@ -32,11 +34,11 @@ LEDGER = {
     'Q1(h)': {'topic': 'physics-and-chemistry-3-1'},
     # "the underlined term" is seen only on the page.
     'Q1(j)': {'picture': True},
-    'Q1(m)': {'solution': {'page': 6, 'rect': (238, 96, 402, 218),
+    'Q1(m)': {'picture': False, 'solution': {'page': 6, 'rect': (238, 96, 402, 218),
                            'alt': 'The marking scheme\'s diagram: two capacitors, each drawn as a pair of short '
                                   'parallel lines, one in the top wire and one in the bottom wire of a rectangle, the '
                                   'two wires joined at a dot on each side with a lead going out from each dot.'}},
-    'Q1(p)': {'topic': 'physics-and-chemistry-6-15'},
+    'Q1(p)': {'picture': False, 'topic': 'physics-and-chemistry-6-15'},
     # The scheme rewords the paper's ask ("The charge on an electron is –1. ...").
     'Q1(q)': {'question': 'Taking the charge of an electron as –1, what is the charge of an alpha particle?'},
 
