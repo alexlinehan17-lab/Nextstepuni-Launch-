@@ -1253,6 +1253,7 @@
   "year": 2026,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2026-hl-q11-c-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "Y",
@@ -3002,6 +3003,7 @@
   "year": 2026,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2026-hl-q4-b-iv-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "C",
@@ -9038,6 +9040,7 @@
   "year": 2026,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2026-ol-q6-b-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -11429,6 +11432,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q10-b-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -11504,7 +11508,8 @@
   ],
   "year": 2025,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2025-hl-q10-c-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2025-hl-q10-c-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2025-hl-q10-c-ii",
@@ -11681,6 +11686,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q11-a-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -11911,6 +11917,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q11-b-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -11966,6 +11973,7 @@
   "level": "higher",
   "figureKey": "physics-and-chemistry-2025-hl-q11-b-ii-scheme",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q11-b-ii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -12038,6 +12046,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q11-b-iv-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "Z",
@@ -13825,6 +13834,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q5-a-ii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -13877,6 +13887,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q5-a-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "Z",
@@ -14478,6 +14489,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q6-b-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -14559,6 +14571,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q6-b-v-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -15149,6 +15162,7 @@
   "year": 2025,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2025-hl-q7-a-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -17025,6 +17039,7 @@
   "year": 2025,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2025-ol-q10-a-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -21737,6 +21752,7 @@
   "year": 2024,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2024-hl-q1-q-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -22020,6 +22036,7 @@
   "year": 2024,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2024-hl-q10-b-ii-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -25777,6 +25794,7 @@
   "year": 2024,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2024-hl-q6-c-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -26200,7 +26218,8 @@
   ],
   "year": 2024,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-c-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-c-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2024-hl-q7-c-ii",
@@ -26225,7 +26244,8 @@
   ],
   "year": 2024,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-c-ii-paper"
+  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-c-ii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2024-hl-q7-d",
@@ -26441,7 +26461,8 @@
   ],
   "year": 2024,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-j-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-j-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2024-hl-q7-j-ii",
@@ -26472,7 +26493,8 @@
   ],
   "year": 2024,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-j-ii-paper"
+  "questionFigureKey": "physics-and-chemistry-2024-hl-q7-j-ii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2024-hl-q7-k",
@@ -29080,6 +29102,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q12-a-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -29163,6 +29186,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q12-a-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -29889,6 +29913,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q2-c-ii-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -29925,6 +29950,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q2-c-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -30123,6 +30149,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q3-b-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -30601,6 +30628,7 @@
   "year": 2024,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2024-ol-q4-c-i-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -33263,6 +33291,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q1-k-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -33466,6 +33495,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q1-r-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "D",
@@ -33941,6 +33971,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q10-b-vii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -33989,6 +34020,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q11-a-i-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -34287,6 +34319,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q11-b-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -34332,6 +34365,7 @@
   "level": "higher",
   "figureKey": "physics-and-chemistry-2023-hl-q11-b-iv-scheme",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q11-b-iv-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "X",
@@ -35132,19 +35166,13 @@
    {
     "id": "r5",
     "kind": "point",
-    "verbatim": "energy transferred when a force",
-    "marks": 3,
-    "route": "A3"
+    "verbatim": "energy transferred when a force acts over a distance",
+    "marks": 6,
+    "route": "A3",
+    "contextNote": "The scheme prices this answer in parts: 3 + 3."
    },
    {
     "id": "r6",
-    "kind": "point",
-    "verbatim": "acts over a distance",
-    "marks": 3,
-    "route": "A3"
-   },
-   {
-    "id": "r7",
     "kind": "point",
     "verbatim": "force × displacement / force × distance / Fs / Fd / change in kinetic energy or (gravitational) potential energy",
     "marks": 6,
@@ -35532,46 +35560,18 @@
    {
     "id": "r4",
     "kind": "point",
-    "verbatim": "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻²",
-    "marks": 3,
-    "route": "B"
+    "verbatim": "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² (v² = u² + 2as ⇒) v² = (2 × 2.03(125) × 31.25 =) 126.953(125) (v =) 11.2 – 11.3 m s⁻¹",
+    "marks": 6,
+    "route": "B",
+    "contextNote": "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1."
    },
    {
     "id": "r5",
     "kind": "point",
-    "verbatim": "(v² = u² + 2as ⇒) v² = (2 × 2.03(125) × 31.25 =) 126.953(125)",
-    "marks": 2,
-    "route": "B"
-   },
-   {
-    "id": "r6",
-    "kind": "point",
-    "verbatim": "(v =) 11.2 – 11.3 m s⁻¹",
-    "marks": 1,
-    "contextNote": "[no unit or incorrect unit (–1)]",
-    "route": "B"
-   },
-   {
-    "id": "r7",
-    "kind": "point",
-    "verbatim": "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻²",
-    "marks": 3,
-    "route": "C"
-   },
-   {
-    "id": "r8",
-    "kind": "point",
-    "verbatim": "s = ut + ½at² ⇒ t = 5.55 (s)",
-    "marks": 2,
-    "route": "C"
-   },
-   {
-    "id": "r9",
-    "kind": "point",
-    "verbatim": "(v = u + at = 2.03(125) × 5.55 =) 11.2 – 11.3 m s⁻¹",
-    "marks": 1,
-    "contextNote": "[no unit or incorrect unit (–1)]",
-    "route": "C"
+    "verbatim": "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² s = ut + ½at² ⇒ t = 5.55 (s) (v = u + at = 2.03(125) × 5.55 =) 11.2 – 11.3 m s⁻¹",
+    "marks": 6,
+    "route": "C",
+    "contextNote": "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1."
    }
   ],
   "year": 2023,
@@ -35822,7 +35822,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q3-b-iii-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q3-b-iii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q3-b-iv",
@@ -35878,7 +35879,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q3-b-v-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q3-b-v-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q3-b-vi",
@@ -36473,62 +36475,34 @@
    {
     "id": "r3",
     "kind": "point",
-    "verbatim": "I ∝",
-    "marks": 3,
-    "route": "B"
+    "verbatim": "I ∝ V at constant temperature",
+    "marks": 6,
+    "route": "B",
+    "contextNote": "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3."
    },
    {
     "id": "r4",
     "kind": "point",
-    "verbatim": "V at constant temperature",
-    "marks": 3,
-    "contextNote": "[‘at constant temperature’ omitted (–1)]",
-    "route": "B"
+    "verbatim": "voltage or potential difference proportional to I at constant temperature",
+    "marks": 6,
+    "route": "C",
+    "contextNote": "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3."
    },
    {
     "id": "r5",
     "kind": "point",
-    "verbatim": "voltage or potential difference proportional to",
-    "marks": 3,
-    "route": "C"
+    "verbatim": "V ∝ current (in a conductor) at constant temperature",
+    "marks": 6,
+    "route": "D",
+    "contextNote": "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3."
    },
    {
     "id": "r6",
     "kind": "point",
-    "verbatim": "I at constant temperature",
-    "marks": 3,
-    "contextNote": "[‘at constant temperature’ omitted (–1)]",
-    "route": "C"
-   },
-   {
-    "id": "r7",
-    "kind": "point",
-    "verbatim": "V ∝",
-    "marks": 3,
-    "route": "D"
-   },
-   {
-    "id": "r8",
-    "kind": "point",
-    "verbatim": "current (in a conductor) at constant temperature",
-    "marks": 3,
-    "contextNote": "[‘at constant temperature’ omitted (–1)]",
-    "route": "D"
-   },
-   {
-    "id": "r9",
-    "kind": "point",
-    "verbatim": "V =",
-    "marks": 3,
-    "route": "E"
-   },
-   {
-    "id": "r10",
-    "kind": "point",
-    "verbatim": "IR at constant temperature",
-    "marks": 3,
-    "contextNote": "[‘at constant temperature’ omitted (–1)]",
-    "route": "E"
+    "verbatim": "V = IR at constant temperature",
+    "marks": 6,
+    "route": "E",
+    "contextNote": "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3."
    }
   ],
   "year": 2023,
@@ -36680,6 +36654,7 @@
   "year": 2023,
   "level": "higher",
   "questionFigureKey": "physics-and-chemistry-2023-hl-q5-c-i-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -37311,7 +37286,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q6-d-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q6-d-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q6-d-ii",
@@ -37335,7 +37311,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q6-d-ii-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q6-d-ii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q6-d-iii",
@@ -37540,7 +37517,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q7-b-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q7-b-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q7-c",
@@ -37948,7 +37926,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q7-o-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q7-o-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q7-p",
@@ -38410,7 +38389,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q9-a-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q9-a-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q9-a-ii",
@@ -38435,7 +38415,8 @@
   ],
   "year": 2023,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2023-hl-q9-a-ii-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-hl-q9-a-ii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-hl-q9-a-iii",
@@ -38880,6 +38861,7 @@
   "year": 2023,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2023-ol-q1-c-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -39445,6 +39427,7 @@
   "year": 2023,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2023-ol-q10-a-ii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",
@@ -40419,6 +40402,7 @@
   "level": "ordinary",
   "figureKey": "physics-and-chemistry-2023-ol-q12-b-scheme",
   "questionFigureKey": "physics-and-chemistry-2023-ol-q12-b-paper",
+  "questionFigureIncludesPrompt": false,
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "OFFICIAL QUESTION PAGE",
@@ -41211,7 +41195,8 @@
   ],
   "year": 2023,
   "level": "ordinary",
-  "questionFigureKey": "physics-and-chemistry-2023-ol-q3-a-i-paper"
+  "questionFigureKey": "physics-and-chemistry-2023-ol-q3-a-i-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2023-ol-q3-a-ii",
@@ -42453,6 +42438,7 @@
   "year": 2023,
   "level": "ordinary",
   "questionFigureKey": "physics-and-chemistry-2023-ol-q6-b-iii-paper",
+  "questionFigureIncludesPrompt": false,
   "labelKey": [
    {
     "letter": "A",

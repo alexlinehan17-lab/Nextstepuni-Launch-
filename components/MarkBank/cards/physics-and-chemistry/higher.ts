@@ -750,7 +750,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aedbadcec7a28193a0fdf13029b6fd5c",
           "alt": "Apparatus for preparing a gas: a dropping funnel of water above a conical flask holding lumps of a solid labelled Y; a delivery tube runs from the flask to an upturned gas jar standing in a trough of water.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1761,7 +1762,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "edf3007c2906dbc450bc57f5e21af048",
           "alt": "A constant volume gas thermometer: a round glass bulb joined by a narrow tube, labelled C, to a U-tube holding a liquid whose open arm rises above it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3684,7 +3686,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "56a2445966c8bade2b417c3a8790c782",
           "alt": "The two cells of Q10(b). Cell A: a zinc electrode in ZnSO4 and a magnesium electrode in a solution labelled X, joined through a galvanometer G. Cell B: a zinc electrode in ZnCl2 and a silver electrode in AgCl, joined through G.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3730,7 +3733,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bd6a427f9f6ede1db352ac3b2f86e896",
           "alt": "The paper's sentence opening Q10(c), with the words \"inert electrodes\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3847,7 +3851,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "386ba9ed021605b95436548574ebb6fc",
           "alt": "The apparatus of Q11(a): a test tube clamped over a Bunsen burner, with glass wool soaked in X at its closed end and a solid labelled Y heated in the middle; a delivery tube leads to an inverted tube of ethene collected over water.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4001,7 +4006,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4023,7 +4029,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
     figure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-ii-scheme",
@@ -4092,7 +4099,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5099,7 +5107,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd06b54379d38fc368c73cef10549cf0",
           "alt": "The circuit for Q5(a): a battery, a meter labelled Y and a variable resistor labelled Z in series with a resistor R, and a meter labelled X connected across R.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5131,7 +5140,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd06b54379d38fc368c73cef10549cf0",
           "alt": "The circuit for Q5(a): a battery, a meter labelled Y and a variable resistor labelled Z in series with a resistor R, and a meter labelled X connected across R.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5510,7 +5520,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4ed3b52c59248c61b217b8194c20937d",
           "alt": "The strip of radiation types in Q6(b), in order of increasing wavelength: gamma, X-rays, ultraviolet, a narrow band labelled A, infrared, a narrow band labelled B, and radio (radar, TV, FM, AM).",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5566,7 +5577,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "01c3457c4797683b52862698fa57fe22",
           "alt": "The paper's sentence before Q6(b)(v), with the word \"photons\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5938,7 +5950,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "658f670de24bf329484a6e1a8649b954",
           "alt": "The paper's line for Q7(a), ending with the ion: Fe with mass number 56, atomic number 26 and charge 3+.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6951,7 +6964,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0b7bc72e48388c658b4ce4d5b96c5ac3",
           "alt": "The paper's line for Q1(q): hydrogen-2 (mass number 2, atomic number 1) plus hydrogen-3 (mass number 3, atomic number 1) gives helium-4 (mass number 4, atomic number 2) plus X. Identify X.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7117,7 +7131,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2429cdc4047e7db18bd24f56ed925410",
           "alt": "The paper's list for Q10(a): metals arranged in order of their increasing ability to act as oxidising agents: K, Mg, Zn, Fe, Ni, Pb.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9431,7 +9446,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ccd198065e65b0022a4f8e9787c1b98d",
           "alt": "The apparatus of Q6(c): a U-shaped magnet standing on an electronic balance, its two poles labelled Y (left) and X (right); a wire carrying a current I, its direction shown by arrows, runs between the poles.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9698,7 +9714,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b5ce08b0340693b855afc7d6845b23d5",
           "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9720,7 +9737,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b5ce08b0340693b855afc7d6845b23d5",
           "alt": "The paper's line for Q7(c): the set of quantum numbers {3, 1, 0, 1/2} describes one of the electrons in an atom.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9836,7 +9854,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2bcba356fec42a3de99f54a93008cb1e",
           "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9859,7 +9878,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2bcba356fec42a3de99f54a93008cb1e",
           "alt": "The paper's line for Q7(j): an atom has 2 more protons and 3 more neutrons than an atom of iron-56 (mass number 56, atomic number 26).",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10863,7 +10883,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c19dca746be00b30d6d781a6458c5fc5",
           "alt": "Figure 2: a longitudinal wave drawn as a row of vertical lines, bunched close together in places and spread apart between them, with an arrow pointing right. A bracket labelled A spans a stretch of the wave from above.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10966,7 +10987,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a55e12862d50b0e2fe99af8901590e96",
           "alt": "Figure 3: three circles joined by arrows. A circle marked Bi–211, an arrow marked –α to a circle marked D, then an arrow marked –β to a circle marked with a question mark.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11252,7 +11274,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7d452e5046992d311c475321e08d191a",
           "alt": "Figure 15: a solar panel, its terminals marked – and +, wired to two electrodes standing in a dish of acidified water, X on the left and Y on the right, each under an upturned gas tube; the tube over Y is labelled H2.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11284,7 +11307,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "edb55eb806263a807a992734fcc86337",
           "alt": "The paper's sentence for Q11(a)(i), with the word \"hydrocarbon\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11456,7 +11480,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1f4cc8d25b445d5d10aa8c80537b1b5e",
           "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11488,7 +11513,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1f4cc8d25b445d5d10aa8c80537b1b5e",
           "alt": "Figure 16: a reaction scheme of five boxes. Arrow 1 runs from C2H5OH (ethanol) up to C2H4 (ethene) and arrow 2 back down; arrow 3 runs from ethanol to CH3CHO (ethanal), and arrow 4 from ethanal to CH3COOH (ethanoic acid); lines from ethanoic acid and ethanol join into arrow 5, which points to a box labelled X.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
     figure: {
           "candId": "physics-and-chemistry-2023-hl-q11-b-iv-scheme",
@@ -11950,9 +11976,8 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "moves in direction of force", marks: 3, route: "A1" },
     { id: "r3", kind: "point", verbatim: "application of a force", marks: 3, route: "A2" },
     { id: "r4", kind: "point", verbatim: "over a distance", marks: 3, route: "A2" },
-    { id: "r5", kind: "point", verbatim: "energy transferred when a force", marks: 3, route: "A3" },
-    { id: "r6", kind: "point", verbatim: "acts over a distance", marks: 3, route: "A3" },
-    { id: "r7", kind: "point", verbatim: "force × displacement / force × distance / Fs / Fd / change in kinetic energy or (gravitational) potential energy", marks: 6, route: "B" },
+    { id: "r5", kind: "point", verbatim: "energy transferred when a force acts over a distance", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", route: "A3" },
+    { id: "r6", kind: "point", verbatim: "force × displacement / force × distance / Fs / Fd / change in kinetic energy or (gravitational) potential energy", marks: 6, route: "B" },
     ],
   } as SecCard,
   {
@@ -12179,12 +12204,8 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "work done = EK or ½ mv²", marks: 3, route: "A" },
     { id: "r2", kind: "point", verbatim: "1925 = ½ mv² or ½ × 32.0 × v²", marks: 2, route: "A" },
     { id: "r3", kind: "point", verbatim: "(v =) 10.9 – 11.0 m s⁻¹", marks: 1, contextNote: "[no unit or incorrect unit (–1)]", route: "A" },
-    { id: "r4", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻²", marks: 3, route: "B" },
-    { id: "r5", kind: "point", verbatim: "(v² = u² + 2as ⇒) v² = (2 × 2.03(125) × 31.25 =) 126.953(125)", marks: 2, route: "B" },
-    { id: "r6", kind: "point", verbatim: "(v =) 11.2 – 11.3 m s⁻¹", marks: 1, contextNote: "[no unit or incorrect unit (–1)]", route: "B" },
-    { id: "r7", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻²", marks: 3, route: "C" },
-    { id: "r8", kind: "point", verbatim: "s = ut + ½at² ⇒ t = 5.55 (s)", marks: 2, route: "C" },
-    { id: "r9", kind: "point", verbatim: "(v = u + at = 2.03(125) × 5.55 =) 11.2 – 11.3 m s⁻¹", marks: 1, contextNote: "[no unit or incorrect unit (–1)]", route: "C" },
+    { id: "r4", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² (v² = u² + 2as ⇒) v² = (2 × 2.03(125) × 31.25 =) 126.953(125) (v =) 11.2 – 11.3 m s⁻¹", marks: 6, contextNote: "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1.", route: "B" },
+    { id: "r5", kind: "point", verbatim: "(acceleration = F ÷ m = 65 ÷ 32 =) 2.03(125) m s ⁻² s = ut + ½at² ⇒ t = 5.55 (s) (v = u + at = 2.03(125) × 5.55 =) 11.2 – 11.3 m s⁻¹", marks: 6, contextNote: "[no unit or incorrect unit (–1)] The scheme prices this answer in parts: 3 + 2 + 1.", route: "C" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12333,7 +12354,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6d527c97ab60f7e347c1c15c66fd21d3",
           "alt": "The paper's sentence for Q3(b)(iii), with the words \"thermometric property\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12369,7 +12391,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "779f5083054fa7eb7c21de028f886eb0",
           "alt": "The paper's definition before Q3(b)(v): T = 273.16 multiplied by the fraction P with subscript T over P with subscript tp, where these are the pressure readings of a constant volume gas thermometer at temperature T and at the triple point temperature of water.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12692,14 +12715,10 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "current (in a conductor) proportional to", marks: 3, route: "A" },
     { id: "r2", kind: "point", verbatim: "potential difference or voltage at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "A" },
-    { id: "r3", kind: "point", verbatim: "I ∝", marks: 3, route: "B" },
-    { id: "r4", kind: "point", verbatim: "V at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "B" },
-    { id: "r5", kind: "point", verbatim: "voltage or potential difference proportional to", marks: 3, route: "C" },
-    { id: "r6", kind: "point", verbatim: "I at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "C" },
-    { id: "r7", kind: "point", verbatim: "V ∝", marks: 3, route: "D" },
-    { id: "r8", kind: "point", verbatim: "current (in a conductor) at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "D" },
-    { id: "r9", kind: "point", verbatim: "V =", marks: 3, route: "E" },
-    { id: "r10", kind: "point", verbatim: "IR at constant temperature", marks: 3, contextNote: "[‘at constant temperature’ omitted (–1)]", route: "E" },
+    { id: "r3", kind: "point", verbatim: "I ∝ V at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "B" },
+    { id: "r4", kind: "point", verbatim: "voltage or potential difference proportional to I at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "C" },
+    { id: "r5", kind: "point", verbatim: "V ∝ current (in a conductor) at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "D" },
+    { id: "r6", kind: "point", verbatim: "V = IR at constant temperature", marks: 6, contextNote: "[‘at constant temperature’ omitted (–1)] The scheme prices this answer in parts: 3 + 3.", route: "E" },
     ],
   } as SecCard,
   {
@@ -12770,7 +12789,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0797c4cbae78ca17461766eca0104b3e",
           "alt": "Figure 7: a dynamo. A rectangular loop sits between the N and S poles of a horseshoe magnet; below it two dark blocks press against a ring on the loop's axle, and the blocks are wired to a meter marked G. Labels A, B and C point to parts of it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13086,7 +13106,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "239631c7d0d356aaf447105c5325da3f",
           "alt": "The paper's reaction (i): uranium-235 (mass number 235, atomic number 92) plus a neutron gives krypton-92 (atomic number 36) plus barium-141 (atomic number 56) plus three neutrons plus energy.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13107,7 +13128,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4326d562becdc69a15a1f2a7a9121d31",
           "alt": "The paper's reaction (ii): two helium-3 nuclei (mass number 3, atomic number 2) give a helium-4 nucleus (mass number 4, atomic number 2) plus two hydrogen-1 nuclei (mass number 1, atomic number 1) plus energy.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13231,7 +13253,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7e8f1d69443f97b12a7d05bf9ece82da",
           "alt": "Figure 9: six boxes in a row, the first labelled 4s and the other five 3d. The 4s box and the first two 3d boxes each hold a pair of opposed arrows; the last three 3d boxes hold one arrow each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13438,7 +13461,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c4e9e1fdd910b8f92dcda40e5e1ebcdc",
           "alt": "Figure 11: a benzene ring drawn as a hexagon with a circle inside, with a CH3 group bonded to one corner.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13701,7 +13725,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4ebdeb7e0ca5ce0c91bfac7f032f09b0",
           "alt": "The opening of Question 9 on the paper, with the words \"standard solution\" underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13723,7 +13748,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e96ea06a1e8922f2de50e15ccef870e1",
           "alt": "Figure 13: a flask with a long narrow neck, a mark on the neck, a round stopper and a wide pear-shaped base printed with 250 cm³.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {

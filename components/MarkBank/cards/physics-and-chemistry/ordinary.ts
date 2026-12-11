@@ -2011,7 +2011,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bc5563b4239aef6630ea0fb91f434c81",
           "alt": "A transformer: a square grey frame with a coil of wire wound round its left side, labelled primary coil, and a second coil round its right side, labelled secondary coil. An arrow labelled A points down at the top of the frame.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3239,7 +3240,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4a44a798afc6b3c38d69e8c79a3529bb",
           "alt": "Two pieces of glassware: on the left, labelled A, a long thin upright glass tube with a bulb part-way down and a mark near its top; on the right, labelled B, a vessel with a wide flat base narrowing to a short neck.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6564,7 +6566,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "65bef82334ceafaa660218045564c944",
           "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6620,7 +6623,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "65bef82334ceafaa660218045564c944",
           "alt": "Figure 23: three upright tubes joined by bent glass tubing, headed Stage I, Stage II and Stage III from left to right. A tap funnel labelled B sits in the top of the left-hand tube, which holds a solid labelled A at its bottom and stands over a Bunsen burner. The middle tube holds a liquid labelled B; the right-hand tube is labelled SO2.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7089,7 +7093,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe8ebbd8916c05ffd67fe82a948671d",
           "alt": "The paper's equation: g equals G M over r squared.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7121,7 +7126,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe8ebbd8916c05ffd67fe82a948671d",
           "alt": "The paper's equation: g equals G M over r squared.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7252,7 +7258,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "77083b826cd957c02162c0142584a1e0",
           "alt": "Figure 6: a semicircular glass block, flat side up, with a dashed normal at the centre of the flat face. A ray inside the glass meets the flat face at the centre and leaves along the face; the angle between the ray in the glass and the normal is marked X.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7552,7 +7559,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2d06acf669864281597b9f46fc2ed7f3",
           "alt": "The paper's list of five terms: temperature, pressure, mass, volume, inversely.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9018,7 +9026,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3f242a01b5a26fe8c3a6766e1ba38ec3",
           "alt": "Figure 2: a vertical line marked 5 m with point A at its top end and point B at its bottom end, beside a compass showing N up, S down, W to the left and E to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9337,7 +9346,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "25af268459ffa60d3188c2629a1de9eb",
           "alt": "Figure 18: three pieces of apparatus side by side: A, a long upright graduated glass tube with a tap near its narrow lower end; B, a long thin glass tube with a bulb part-way down; C, a plastic bottle with a screw cap and a bent spout.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9952,7 +9962,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6db8dfc973876127d5241bf86b05ec44",
           "alt": "The paper's table for Q12(b): seven descriptions lettered A to G. A, loss of electrons during a reaction; B, negative electrode; C, electrode where oxidation occurs; D, species oxidised during the electrolysis; E, particles that conduct electricity through the molten electrolyte; F, gain of electrons during a reaction; G, species reduced during the electrolysis.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
     figure: {
           "candId": "physics-and-chemistry-2023-ol-q12-b-scheme",
@@ -10355,7 +10366,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9d3525008758aae9fe6584bdadf0a973",
           "alt": "The paper's sentence for Q3(a): Figure 6 shows a mirror ball made of small plane mirrors attached to a spherical structure which rotates while illuminated with a beam of light. The words plane mirrors are underlined.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11130,7 +11142,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "382110bc7a9b1cd8c1887e1d8538272b",
           "alt": "Figure 12: a transformer drawn as a square grey frame with a coil of wire wound round its left side, joined to two leads labelled input, and a coil wound round its right side, joined to two leads labelled output. A points to the left coil, B to the top of the frame and C to the right coil.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {

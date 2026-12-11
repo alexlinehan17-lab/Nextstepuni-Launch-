@@ -664,12 +664,12 @@
   },
   "physics-and-chemistry": {
     "cards": 1284,
-    "contentHash": "5f2546e72c3090c5",
-    "coveragePct": 36.0,
+    "contentHash": "916d57e4458d9f71",
+    "coveragePct": 35.9,
     "covered": 1282,
     "excluded": 0,
-    "leaves": 3560,
-    "open": 2278,
+    "leaves": 3571,
+    "open": 2289,
     "orphans": 0,
     "papers": {
       "count": 33,
