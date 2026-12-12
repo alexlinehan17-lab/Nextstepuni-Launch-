@@ -12,8 +12,6 @@ carded with that ask. Asks the scheme prices together with one closing ("first c
 card. Romans printed inside a sentence of a letter the census holds whole (Q8(a), Q9(a)) are a card each where each
 prints its own marks (ruling of 11 Dec 2026 (2)); Q3(c) and Q6(d), whose romans one closing prices, stay the reader's
 joint card on the printed total.
-
-Reader defect left standing (see Q9(b)): the scheme letters the pH asks "(b)" and the paper's Q9(b) "(c)".
 """
 P = 'physics-and-chemistry-'
 
@@ -21,6 +19,10 @@ P = 'physics-and-chemistry-'
 # and "22" for the printed "19.6 × 0.18" and "25", looked at on the page); the font's bold digits run 2777 (𝟎) to
 # 2786 (𝟗).
 GLYPHS = {'CambriaMath': {2782: '𝟓', 2785: '𝟖', 2786: '𝟗'}}
+
+# The scheme letters Q9's pH asks "(b)" (p22), printed in the paper's Q9(a) after (iv), before its "(12)", and the
+# paper's Q9(b) "(c)": the paper has no Q9(c). Each marker takes the paper's letter.
+LETTERS = {9: {'b': 'a', 'c': 'b'}}
 
 _FIG5 = ('Figure 5 shows two snooker balls each of mass 0.15 kg on a smooth horizontal table. Ball A is moving at a '
          'velocity of 0.8 m s–1 towards stationary ball B. After the collision ball A continues to move in the same '
@@ -52,10 +54,11 @@ _F6 = {'page': 3, 'rect': (410, 438, 528, 551),
               'level, travels to the upper sloping face at the point marked X, turns straight down to the lower sloping '
               'face, and leaves through the left face level again, travelling back to the left below the incoming ray.',
        'labels': [('X', 'the point on the upper sloping face of the prism where the ray turns downward', True)]}
-_F7 = {'page': 3, 'rect': (213, 591, 445, 694),
-       'alt': 'Figure 7: a convex lens standing upright on a horizontal principal axis. To its left a short upright '
-              'object stands on the axis at the point marked O, and a point marked F lies on the axis between the object '
-              'and the lens.',
+_F7 = {'page': 3, 'rect': (122, 561, 530, 694), 'prompt': True,
+       'alt': 'The paper\'s Q3(d)(i), "Copy Figure 7 and complete it to show the formation of the image of object O by '
+              'using any two rays.", and Figure 7: a convex lens standing upright on a horizontal principal axis. To its '
+              'left a short upright object stands on the axis at the point marked O, and a point marked F lies on the '
+              'axis between the object and the lens.',
        'labels': [('O', 'the point on the axis where the upright object stands', True),
                   ('F', 'the point marked on the axis between the object and the lens', True)]}
 _TABLE5 = {'page': 4, 'rect': (105, 460, 545, 515),
@@ -356,7 +359,7 @@ LEDGER = {
         {'stem': ['Define'], 'question': 'mass number, of an element.', 'rows': [('pt', [0, 1], 6)], 'roman': 'ii'},
         {'stem': ['State'], 'question': 'the atomic number of an atom of oxygen,', 'rows': [('pt', 2, 6)],
          'roman': 'iii',
-         'qfigure': {'page': 8, 'rect': (354, 68, 378, 94),
+         'qfigure': {'page': 8, 'rect': (350, 71, 376, 91),
                      'alt': 'The paper\'s symbol for the oxygen atom: O with 16 written above and 8 below on its left, '
                             'followed by a full stop.'}}]},
     'Q8(a)(iv)': {'split': [
@@ -368,20 +371,15 @@ LEDGER = {
         {'question': 'Use electronegativity values (page 81 of the Formulae and Tables booklet) to explain why the '
                      'bonding in a water molecule is not pure covalent.', 'rows': [('pt', 2, 6, {'note': 1})]}],
         'picture': False, 'topic': P + '8-1'},
-    # The charges are drawn on Figure 17 (the scheme's completed figure shown).
+    # The charges: each row says where (the scheme's one completed Figure 17 marks both charges, so it goes on
+    # neither card, as 2022 OL Q8(b)).
     'Q8(b)(i)': {'stem': [_F17, 'Copy the diagram into your answerbook and show the location of'], 'picture': False,
                  'topic': P + '8-1',
-                 'qfigure': _FIG17,
-                 'solution': {'page': 20, 'rect': (325, 530, 485, 652),
-                              'alt': 'The marking scheme\'s Figure 17 completed: the water molecule with δ+ written '
-                                     'beside the upper H and δ– beside the O.'}},
+                 'qfigure': _FIG17},
     # (ii) ("3", its item of the "2×3" over both charges) and the shape ("6"), printed after (ii) before the (12).
     'Q8(b)(ii)': {'split': [
         {'stem': [_F17, 'Copy the diagram into your answerbook and show the location of'],
-         'question': 'a partial positive charge.', 'rows': [('pt', 0, 3)], 'qfigure': _FIG17,
-         'solution': {'page': 20, 'rect': (325, 530, 485, 652),
-                      'alt': 'The marking scheme\'s Figure 17 completed: the water molecule with δ+ written beside the '
-                             'upper H and δ– beside the O.'}},
+         'question': 'a partial positive charge.', 'rows': [('pt', 0, 3)], 'qfigure': _FIG17},
         {'stem': [_F17], 'question': 'State the shape of a molecule of water.', 'rows': [('pt', 1, 6, {'note': 0})]}],
         'picture': False, 'topic': P + '8-1'},
     # Four asks, one tariff "9, 3×3" and one closing "[9 + 3 + 3 + 3]", one addend per answer (each answer wraps onto
@@ -398,16 +396,16 @@ LEDGER = {
                    'rows': [('pt', 0, 5, {'piece': 2, 'sep': ')'}), ('pt', 1, 1, {'note': 0})], 'picture': False},
     'Q9(a)(iv)': {'stem': [_ACIDS, 'Identify'], 'question': 'one acid-base pair, in the following equation.',
                   'rows': [('pt', 0, 3)], 'picture': False},
-    # READER DEFECT: the scheme letters the pH asks "(b)" and the paper's Q9(b) "(c)"; the paper prints the pH asks in
-    # Q9(a) (its "(12)" after them) and has no Q9(c). Settled here as the reader reads the units, a card per ask; their
-    # letters follow the scheme until the reader reads the paper's.
-    'Q9(b)': {'split': [
+    # The pH asks the paper prints after (iv), in Q9(a) before its "(12)" (LETTERS: the scheme letters them "(b)"),
+    # read as the letter's own asks: a card each on its own tariff ("6", "5, 1"). The "4×3" is (i) and (ii)'s.
+    'Q9(a)': {'split': [
         {'question': 'Define pH.', 'rows': [('pt', [0, 1], 6, {'note': 0})]},
         {'question': 'Calculate the pH of a 0.025 M solution of nitric acid (HNO3).',
          'rows': [('pt', 2, 5), ('pt', 3, 1)]}],
+        'shared': {'4×3': 'printed beside the letter\'s opening over (i) and (ii), carded at each roman ("…3" lines)'},
         'picture': False, 'topic': P + '8-2'},
     # Four asks each its own tariff ("6"), the last two priced together ("first correct…6, second correct …3").
-    'Q9(c)': {'split': [
+    'Q9(b)': {'split': [
         {'question': 'Define reduction, in terms of electron transfer.', 'rows': [('pt', 0, 6, {'note': 0})]},
         {'question': 'What other chemical process always occurs at the same time as reduction?',
          'rows': [('pt', 1, 6, {'note': 1})]},

@@ -19,10 +19,11 @@ P = 'physics-and-chemistry-'
 # looked at on those two pages.
 GLYPHS = {'CambriaMath': {2777 + d: chr(0x1D7CE + d) for d in range(10)}}
 
-_Q1C = {'page': 2, 'rect': (98, 232, 345, 258),
+# (The typed text flattens the fraction, "g = GM d²": the crop prints the whole ask and stands for it.)
+_Q1C = {'page': 2, 'rect': (98, 232, 345, 258), 'prompt': True,
         'alt': 'The paper\'s line for Q1(c): In the equation g = GM over d squared, set as a fraction, what does d '
                'represent?'}
-_FIG4 = {'page': 2, 'rect': (434, 605, 568, 714),
+_FIG4 = {'page': 2, 'rect': (432, 605, 568, 714),
          'alt': 'Figure 4: a straight vertical wire passing through the centre of three flat concentric circles drawn '
                 'in perspective around it, the magnetic field lines, each with an arrowhead.'}
 _FIG7 = {'page': 3, 'rect': (418, 505, 576, 640),
@@ -37,19 +38,18 @@ _FIG9 = {'page': 4, 'rect': (378, 55, 562, 212),
 _KWH = {'page': 4, 'rect': (85, 372, 525, 442),
         'alt': 'The paper\'s table for Q5(a): kilowatt hours (kW h) 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 2.8 against time '
                '(hours) 0, 1, 2, 3, 4, 5, 6, 7.'}
-_FIG10 = {'page': 4, 'rect': (140, 630, 530, 715),
+_FIG10 = {'page': 4, 'rect': (140, 630, 530, 716.3),
           'alt': 'Figure 10: on the left, A, two 100 Ω resistors side by side in two branches joined at a dot at each '
                  'end; on the right, B, two 100 Ω resistors one after the other in one line.',
           'labels': [('A', 'the two resistors in two branches, on the left', True),
                      ('B', 'the two resistors one after the other, on the right', True)]}
-_Q7E = {'page': 7, 'rect': (98, 314, 482, 336),
-        'alt': 'The paper\'s line for Q7(e): How many (i) protons, (ii) neutrons, are there in an atom of potassium, K '
-               'with mass number 39 and atomic number 19?'}
+_Q7E = {'page': 7, 'rect': (449, 314, 482, 336),
+        'alt': 'The paper\'s symbol for potassium in Q7(e): K with mass number 39 and atomic number 19.'}
 _FIG12 = {'page': 6, 'rect': (215, 165, 375, 297),
           'alt': 'Figure 12: a rod held slanting down towards two touching spheres on insulated stands; the sphere '
                  'nearer the rod is marked X and the other Y.',
           'labels': [('X', 'the sphere nearer the rod', True), ('Y', 'the sphere further from the rod', True)]}
-_TABLE6D = {'page': 6, 'rect': (88, 445, 562, 615),
+_TABLE6D = {'page': 6, 'rect': (88, 440, 562, 617),
             'alt': 'The paper\'s table for Q6(d): seven descriptions lettered A to G. A, part of the electromagnetic '
                    'spectrum that has a heating effect; B, the change in direction of light which can occur when light '
                    'moves to a denser medium; C, a type of wave motion; D, where parallel rays meet after passing '
@@ -59,10 +59,10 @@ _GA = {'page': 8, 'rect': (98, 70, 450, 90),
        'alt': 'The paper\'s line for Q8(a): The element gallium (Ga) exists as two isotopes, Ga with mass number 69 and '
               'atomic number 31 and Ga with mass number 71 and atomic number 31; the words element and isotopes are '
               'underlined.'}
-_GA60 = {'page': 8, 'rect': (98, 117, 420, 135),
+_GA60 = {'page': 8, 'rect': (98, 119, 420, 135),
          'alt': 'The paper\'s line for Q8(a): A sample of gallium consists of 60% Ga with mass number 69 and atomic '
                 'number 31 and 40% Ga with mass number 71 and atomic number 31.'}
-_TABLE8 = {'page': 8, 'rect': (125, 225, 410, 322),
+_TABLE8 = {'page': 8, 'rect': (125, 220, 410, 322),
            'alt': 'The paper\'s table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. '
                   'B: 0, 100. C: 730, 1380. D: –183, –162.'}
 _FIG17 = {'page': 9, 'rect': (436, 100, 576, 350),
@@ -76,7 +76,7 @@ _FIG21 = {'page': 10, 'rect': (180, 395, 450, 616),
           'labels': [('A', 'the liquid in the dropping funnel', True), ('B', 'the solid in the bottom of the flask', True)]}
 _HYDRIDES = ('The elements carbon, nitrogen, oxygen and chlorine all react with hydrogen to form compounds '
              'called hydrides. The table below refers to the simplest hydride of each of these elements.')
-_TABLE12C = {'page': 11, 'rect': (88, 125, 535, 225),
+_TABLE12C = {'page': 11, 'rect': (84, 125, 535, 226),
              'alt': 'The paper\'s table for Q12(c): the simplest hydride of carbon, nitrogen, oxygen and chlorine. Name '
                     'of hydride: blank, ammonia, blank, hydrogen chloride. Formula of hydride: CH4, blank, blank, '
                     'blank.'}
@@ -209,12 +209,7 @@ LEDGER = {
     'Q4(b)': {'groups': [{'topic': P + '1-1'}, {}, {}]},
 
     # ---------------------------------------------------------------- Q5 --
-    # Five asks, each with its own tariff ("5×3" (15); "6", "3", "3" (12); "6" (6)). The scheme sets "What is the power
-    # rating of the appliance in watts?" in bold with its tariff "3", but the reader reads it as an answer line (line 7,
-    # cell "3"), so its tariff is not in the unit's run and no split card can pay it (reported as a reader defect).
-    # Until the reader reads it as an ask, the fallback of the 10 Dec ruling: one card per printed subtotal, the (12)
-    # group's three asks on one card, each row at its own cell. (Once read, split the group into its three asks; the
-    # lines after line 7 are named by their words so that they keep their place.)
+    # Five asks, each with its own tariff ("5×3" (15); "6", "3", "3" (12); "6" (6)): a card each.
     'Q5(a)': {'split': [
         {'stem': ['Electrical energy is bought by consumers in units of kilowatt hours (kW h). The table below shows '
                   'the number of kilowatt hours used by a single appliance running continuously for a period of seven '
@@ -222,13 +217,13 @@ LEDGER = {
          'question': 'Draw a graph of kilowatt hours (y‐axis) against time (x‐axis).',
          'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3), ('crit', 4, 3, {'note': 0})],
          'qfigure': _KWH, 'topic': P + '6-12'},
-        {'question': 'From your graph estimate the number of kilowatt hours used after 6.5 hours. Calculate the cost of '
-                     'using the appliance for 6.5 hours if the cost of each unit (kW h) was 20 cent. What is the power '
-                     'rating of the appliance in watts?',
-         'rows': [('pt', 5, 6), ('pt', 6, 3), ('pt', '400 W', 3, {'note': 1})],
-         'note': 'The scheme prices each of the three asks apart: the estimate "6", the cost "3" and the power rating '
-                 '"3".',
-         'qfigure': _KWH, 'topic': P + '6-12'},
+        {'question': 'From your graph estimate the number of kilowatt hours used after 6.5 hours.',
+         'rows': [('pt', 5, 6)], 'qfigure': _KWH, 'topic': P + '6-12'},
+        {'question': 'Calculate the cost of using the appliance for 6.5 hours if the cost of each unit (kW h) was 20 '
+                     'cent.',
+         'rows': [('pt', 6, 3)], 'topic': P + '6-12'},
+        {'question': 'What is the power rating of the appliance in watts?',
+         'rows': [('pt', '400 W', 3, {'note': 1})], 'qfigure': _KWH, 'topic': P + '6-12'},
         {'question': 'The appliance contains a transformer. What is the purpose of a transformer?',
          'rows': [('pt', 'changes(ac)', 6)], 'topic': P + '6-18'}],
         'picture': False},
@@ -321,7 +316,7 @@ LEDGER = {
     # Figure 14 is a photograph of the tub; the data are in the words.
     'Q7(h)': {'picture': False},
     'Q7(k)': {'picture': False,
-              'qfigure': {'page': 7, 'rect': (448, 545, 545, 618),
+              'qfigure': {'page': 7, 'rect': (448, 539, 545, 618),
                           'alt': 'Figure 15: a regular hexagon with a circle drawn inside it.'}},
     'Q7(l)': {'picture': False, 'topic': P + '8-0'},
     # The data bracket (line 0) is read as an answer line, its cell the ask's tariff "2×3".
@@ -485,28 +480,20 @@ LEDGER = {
                'rows': [('any', [0, 1], 2, [9, 3])],
                'note': 'The scheme adds "[allow any acid dropped on to any carbonate or hydrogencarbonate]".',
                'picture': False, 'qfigure': _FIG21},
-    # The properties and the uses. (i)'s answer line ("dense, colourless, ... any one") is read as a note of Q12(b) and
-    # no unit (i) is opened, so no row can name it: the properties, priced together "first correct…9, second
-    # correct…3" ("9, 3"), are one card on the printed (12), answered by the scheme's lines shown as a crop. The uses
-    # ("6, 3", a list closed "first correct…6, second correct …3"). The census holds Q12(b) whole: filed there.
+    # The properties, priced together "first correct…9, second correct…3" ("9, 3"): one card on the printed total, its
+    # two answers the menu ((i)'s line is read under Q12(b), whose further ask it answers). The uses ("6, 3", a list
+    # closed "first correct…6, second correct …3"). The census holds Q12(b) whole: filed there.
     'Q12(b)(ii)': {'split': [
         {'question': 'State (i) one physical property of CO2, (ii) one chemical property of CO2.',
-         'rows': [('ask', 12, {'note': 'The scheme\'s answers are shown below, priced together "first correct…9, '
-                                       'second correct…3".'})],
-         'solution': {'page': 28, 'rect': (45, 160, 545, 262),
-                      'alt': 'The marking scheme\'s answers for Q12(b). State (i) one physical property of CO2: dense, '
-                             'colourless, no odour or faint sweet odour, soluble in water, tasteless, etc, any one. '
-                             '(ii) one chemical property of CO2: acidic, reacts with water to form carbonic acid, reacts '
-                             'with bases, reacts with limewater, etc, any one. Then 9, 3: first correct…9, second '
-                             'correct…3.'},
-         'stem': [], 'at': 'Q12(b)'},
+         'rows': [('any', [{'unit': 'Q12(b)', 'line': 3}, 0], 2, [9, 3])], 'stem': [], 'at': 'Q12(b)',
+         'note': 'The scheme accepts any one property from each line, (i) physical then (ii) chemical, and prices '
+                 'them "first correct…9, second correct…3".'},
         {'stem': [], 'question': 'Give two uses for carbon dioxide.', 'rows': [('any', [2, 3, 4, 5, 6], 2, [6, 3], {'sep': '/'})],
          'note': 'The scheme prices the uses "first correct…6, second correct …3".', 'at': 'Q12(b)'}],
         'picture': False, 'topic': P + '8-5'},
     # The table ("3×4, 2, 1") is answered in the scheme's completed table, which the reader does not read as lines: an
     # 'ask' row, the table shown. The acidic and amphoteric hydrides ("4, 2", "first correct…4, second correct …2")
-    # are one card: (i)'s line is in unit Q12(c)(i) and (ii)'s in Q12(c)(ii), and a ledger row for the diagram and
-    # shape asks in (ii)'s unit dissolves the reader's joint, so their answers are shown as the scheme's crop.
+    # are one card, its menu (i)'s line in unit Q12(c)(i) and (ii)'s in Q12(c)(ii).
     'Q12(c)': {'split': [
         {'stem': [_HYDRIDES], 'question': 'Copy the table above and complete it by filling in the missing compound '
                                           'names and formulae.',
@@ -518,19 +505,16 @@ LEDGER = {
                              'methane under carbon, water under oxygen. Formula of hydride: NH3 under nitrogen, H2O '
                              'under oxygen, HCl under chlorine.'}},
         {'stem': [_HYDRIDES], 'question': 'Identify in your table (i) an acidic hydride, (ii) an amphoteric substance.',
-         'rows': [('ask', 6, {'note': 'The scheme\'s answers are shown below, priced together "first correct…4, '
-                                      'second correct …2".'})],
-         'qfigure': _TABLE12C,
-         'solution': {'page': 29, 'rect': (45, 442, 545, 506),
-                      'alt': 'The marking scheme\'s answers: (i) acidic: HCl or hydrogen chloride; (ii) amphoteric: '
-                             'H2O or water; first correct…4, second correct …2.'}}],
+         'rows': [('any', [{'unit': 'Q12(c)(i)', 'line': 0}, {'unit': 'Q12(c)(ii)', 'line': 0}], 2, [4, 2])],
+         'note': 'The scheme prices the two together, "first correct…4, second correct …2".',
+         'qfigure': _TABLE12C}],
         'picture': False, 'topic': P + '8-5'},
     'Q12(c)(i)': {'skip': 'its answer line, "acidic: HCl or hydrogen chloride", is answered on the Q12(c) card that '
                           'asks (i) and (ii) together, shown in its crop'},
     # The diagram ("9"; the scheme's drawings are read as lines 3 to 8) and the shape ("3"), a card each.
     'Q12(c)(ii)': {'split': [
         {'question': 'Draw a diagram to show the bonding in a CH4 molecule.', 'rows': [('pt', 'four bond pairs', 9)],
-         'solution': {'page': 29, 'rect': (75, 527, 470, 606),
+         'solution': {'page': 29, 'rect': (75, 525.7, 470, 606),
                       'alt': 'The marking scheme\'s three diagrams of methane: a structural formula with C joined by '
                              'single lines to four H atoms; a dot and cross diagram with a pair of electrons, a dot and '
                              'a cross, between C and each H; and a shell diagram, a central atom with four outer '

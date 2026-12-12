@@ -65,10 +65,13 @@ _Q12D = ['The shape of a molecule is determined by the number of bonding pairs a
 
 LEDGER = {
     # ---------------------------------------------------------------- Q1
-    # NOT SPLIT (reader defect, reported 11 Dec): "2×3", (i) momentum and (ii) kinetic energy …3 each, would be a card
-    # per roman, but (ii)'s own words cannot be lifted whole: the paper lift drops the "½" that opens "½mv²." (it
-    # starts at the first word), so (ii) would read "defined by mv²". The reader's one card at the letter stands, each
-    # roman's answer a row with its marks.
+    # "2×3", (i) momentum and (ii) kinetic energy …3 each, printed inside one sentence: a card per roman (ruling of 11
+    # Dec (2)).
+    'Q1(b)': {'split': [
+        {'question': 'State the property of a body of mass m moving with velocity v defined by (i) mv,',
+         'rows': [('pt', 0, 3, {'unit': 'Q1(b)(i)'})], 'roman': 'i'},
+        {'stem': ['State the property of a body of mass m moving with velocity v defined by'], 'question': '½mv².',
+         'rows': [('pt', 0, 3, {'unit': 'Q1(b)(ii)', 'note': 0})], 'roman': 'ii'}]},
     # "2×3" at (i) prices (i) and (ii), …3 each. The reprint runs (ii)'s words and the list into (i); each roman is
     # asked in its own words, and the list is shown.
     'Q1(f)(i)': {'stem': _Q1F, 'question': 'the longest wavelength,', 'picture': False, 'qfigure': _LIST},
@@ -169,11 +172,19 @@ LEDGER = {
                                                  '3 marks.'}),
                            ('pt', 3, 3, {'note': 0})],
                   'picture': False,
-                  'solution': {'page': 12, 'rect': (52, 160, 548, 232),
+                  'solution': {'page': 12, 'rect': (52, 196.5, 545, 230),
                                'alt': 'The marking scheme\'s working for Q4(d)(ii): PV = nRT ⇒ P × 0.35 = 248 × 8.31 × '
                                       '255 / P1 × V1 over T1 = P2 × V2 over T2 / (⇒) 1.6 × 10⁶ × 0.38 over 295 = P2 × '
                                       '0.35 over 255, …3.'}},
-    'Q4(d)(iii)': {'picture': False},
+    # "the change in conditions from (i) to (ii) above": the two asks that set those conditions are its stem.
+    'Q4(d)(iii)': {'picture': False, 'stem': [
+        'Airplane tyres must perform through a broader temperature range and withstand different types of stresses '
+        'compared to the tyres on road vehicles, e.g. the sudden increase in pressure on landing, as in Figure 9. For '
+        'safety reasons airplane tyres are often filled with nitrogen gas instead of air.',
+        'Calculate the number of moles of nitrogen gas occupying a volume of 0.380 m3 at a pressure of 1.60 × 106 Pa '
+        'inside an airplane tyre on the ground where the temperature is 295 K.',
+        'Calculate the pressure of the gas inside this tyre at high altitude where the temperature of the gas in the '
+        'tyre has decreased by 40 ºC and the volume occupied has decreased to 0.350 m3.']},
 
     # ---------------------------------------------------------------- Q5
     # The definition "2×3" and the unit "3", a card each. After "or" the scheme gives V as a stacked fraction (lines 3
@@ -190,7 +201,7 @@ LEDGER = {
     # The table of data is in the stem; only the plot needs it as printed.
     'Q5(b)(i)': {'picture': False},
     'Q5(b)(ii)': {'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3)],
-                  'solution': {'page': 13, 'rect': (140, 455, 470, 665),
+                  'solution': {'page': 13, 'rect': (147, 455, 483, 659),
                                'alt': 'The marking scheme\'s graph of V (units or V), 0 to 7, against I (A), 0 to 5: '
                                       'eight points, the origin among them, on a straight line through the origin '
                                       'that reaches about 6.4 at 4.5 A.'}},
@@ -219,44 +230,38 @@ LEDGER = {
                      'gaps.',
          'rows': [('crit', 1, 6, {'note': 'The scheme prices this line "…2×3".'}), ('crit', 2, 3)],
          'qfigure': _FIG11,
-         'solution': {'page': 16, 'rect': (95, 140, 470, 266),
+         'solution': {'page': 16, 'rect': (68, 133, 462, 262),
                       'alt': 'The marking scheme\'s two completed diagrams: in each, straight wavefronts meet the '
                              'barrier and three curved wavefronts spread out beyond the gap; the wavefronts on the left '
                              'are spaced further apart than those on the right.'}}],
         'picture': False},
-    # The scheme numbers the paper's (iii) and (iv) a second (i) and (ii). (i) "3" and (iii) "2×3" are read into one
-    # unit, (ii) "3", (iv) "3", the cost "6" and the benefit "3" into the other: a card each, (iii) and (iv) at their
-    # printed romans. The cost and the benefit, printed after (iv) before the paper's (18), are filed at the letter
-    # (the census reads no (iii) and holds them in (iv)'s text; a ledger split files a second card at a roman under
-    # no number of its own). Figure 12 is a photograph of a CFL that no part needs.
-    'Q6(c)(i)': {'split': [
-        {'stem': _Q6C, 'question': 'is used to define the unit of current, i.e. the ampere,', 'rows': [('pt', 0, 3)],
-         'topic': P + '6-12'},
-        {'stem': _CFL + [_CURRENT], 'question': 'through (iii) a 100 W filament bulb,',
-         'rows': [('pt', 1, 3), ('pt', 2, 3, {'note': 0})], 'roman': 'iii'}],
-        'picture': False},
-    'Q6(c)(ii)': {'split': [
-        {'stem': _Q6C, 'question': 'causes a filament bulb to produce incandescent light?', 'rows': [('pt', 0, 3)],
-         'topic': P + '6-12'},
-        {'stem': _CFL + [_CURRENT + ' through'], 'question': 'a 25 W CFL.', 'rows': [('pt', 1, 3, {'note': 0})],
-         'roman': 'iv'},
+    # The scheme numbers the paper's (iii) and (iv) a second (i) and (ii); the census holds them (paper.py
+    # INLINE_SENTENCE_MARKERS) and the reader reads them under the paper's numbers. A card each; the cost "6" and the
+    # benefit "3", printed after (iv) before the paper's (18), are filed at the letter. Figure 12 is a photograph of a
+    # CFL that no part needs.
+    'Q6(c)(i)': {'stem': _Q6C, 'topic': P + '6-12', 'picture': False},
+    'Q6(c)(ii)': {'stem': _Q6C, 'topic': P + '6-12', 'picture': False},
+    'Q6(c)(iii)': {'stem': _CFL + [_CURRENT], 'question': 'through (iii) a 100 W filament bulb,',
+                   'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0})], 'picture': False},
+    'Q6(c)(iv)': {'split': [
+        {'stem': _CFL + [_CURRENT + ' through'], 'question': 'a 25 W CFL.', 'rows': [('pt', 0, 3, {'note': 0})]},
         {'stem': _CFL, 'question': 'Calculate the cost saving in a week when a 100 W bulb in use for 5 hours a day is '
                                    'replaced by a 25 W bulb. Take the cost of a unit of electricity (1 kW h) as 20 '
                                    'cent.',
-         'rows': [('pt', 2, 6, {'note': 1})], 'at': 'Q6(c)', 'topic': P + '6-13',
+         'rows': [('pt', 1, 6, {'note': 1})], 'at': 'Q6(c)', 'topic': P + '6-13',
          'note': 'The scheme adds "[Attempt involving conversion of W to kW …3]" and "[fail to subtract …(–1)]".'},
         {'stem': _CFL, 'question': 'Suggest a benefit to the environment of switching to CFLs.',
-         'rows': [('pt', [3, 4], 3)], 'at': 'Q6(c)', 'topic': P + '6-13'}],
+         'rows': [('pt', [2, 3], 3)], 'at': 'Q6(c)', 'topic': P + '6-13'}],
         'picture': False},
     # The graph's four criteria, and the scheme's graph.
     'Q6(d)(ii)': {'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3)],
-                  'solution': {'page': 18, 'rect': (140, 446, 445, 655),
+                  'solution': {'page': 18, 'rect': (130, 444, 505, 649),
                                'alt': 'The marking scheme\'s graph of mass (mg), 0 to 450, against time (hours), 0 to '
                                       '80: eight points joined by a smooth curve that falls from 400 at 0 hours, ever '
                                       'less steeply, to about 13 at 70 hours.'}},
     # The nuclides' numbers are set as stacked scripts: the scheme's line is shown too.
     'Q6(d)(iv)': {'picture': False,
-                  'solution': {'page': 18, 'rect': (52, 299, 545, 316),
+                  'solution': {'page': 18, 'rect': (52, 299, 545, 330),
                                'alt': 'The marking scheme\'s equation: sodium-24, atomic number 11, gives magnesium-24, '
                                       'atomic number 12, plus an electron, mass number 0 and atomic number –1; …6.'}},
     'Q6(d)(v)': {'picture': False},
@@ -291,7 +296,7 @@ LEDGER = {
     # The graph's criteria ("6, 3×3"), and the scheme's graph; the values are in the Formulae and Tables booklet.
     'Q8(b)': {'rows': [('crit', 0, 6), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3, {'note': 0})],
               'picture': False,
-              'solution': {'page': 21, 'rect': (55, 290, 545, 540),
+              'solution': {'page': 21, 'rect': (69, 286, 530, 570),
                            'alt': 'The marking scheme\'s graph of ionisation energy (kJ/mol), 0 to 2500, against '
                                   'atomic number, its ten points numbered 1 to 10 along the axis and joined by '
                                   'straight lines: about 520, 900, 800, 1090, 1400, 1310, 1680, 2080, 500 and 740.'}},

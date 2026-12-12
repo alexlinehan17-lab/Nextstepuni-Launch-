@@ -187,7 +187,20 @@ def ledger_rows(u, spec, units=None):
             rows.append(r)
         elif kind == 'any':
             sels, claim, steps = item[1], item[2], item[3]
-            lines = [' '.join(_line(u, y) for y in x) if isinstance(x, (list, tuple)) else _line(u, x) for x in sels]
+
+            def one(x):
+                # (F8) An option may be a line of another part of the same letter, {'unit': 'Q12(b)', 'line': 3}: one
+                # closing ("first correct…9, second correct…3") prices answers the scheme prints under two parts,
+                # "State (i) one physical property of CO₂," (a further ask of Q12(b)) and "(ii) one chemical property
+                # of CO₂." (2017 Ordinary p28). Split cards only (`units` holds the letter's parts).
+                if isinstance(x, dict):
+                    if not units or x['unit'] not in units or units[x['unit']].key[:2] != home.key[:2]:
+                        raise ValueError(f'{home.label}: an option reads unit {x["unit"]!r}, not a part of this letter')
+                    return _line(units[x['unit']], x['line'])
+                return ' '.join(_line(u, y) for y in x) if isinstance(x, (list, tuple)) else _line(u, x)
+            lines = [one(x) for x in sels]
+            # (The scheme's margin closing glued to a line, "... tasteless, etc  any one" (S4), is no option's words.)
+            lines = [re.sub(r'\s+any\s+(?:one|two|three|four)\s*$', '', t) for t in lines]
             if opts.get('sep'):
                 opt_list = []
                 for t in lines:
@@ -242,7 +255,11 @@ class Sitting:
         self.ledger = getattr(self.mod, 'LEDGER', {}) if self.mod else {}
         # GLYPHS (optional): {font: {glyph id: character}} for glyphs the scheme's subset font maps wrong, each looked
         # at on the page (2017 Higher's CambriaMath gives "Kr" and "Rb" as "KK" and "RR": {1870: '𝑟', 1854: '𝑏'}).
-        self.draft = _Draft(year, level, deferred, ledger=self.ledger, glyphs=getattr(self.mod, 'GLYPHS', None))
+        # LETTERS (optional, 2010-2022): {question: {scheme letter: paper letter}} where the scheme letters a question's
+        # asks other than the paper does (2016 Ordinary Q9: the scheme's "(b) Define pH." is printed in the paper's
+        # Q9(a), and its "(c)" is the paper's Q9(b)): read from the scheme, each marker takes the paper's letter.
+        self.draft = _Draft(year, level, deferred, ledger=self.ledger, glyphs=getattr(self.mod, 'GLYPHS', None),
+                            letters=getattr(self.mod, 'LETTERS', None))
         d = self.draft
         # (A joint card's whole stem, each piece lifted, is a joint key too outside the live years: 2019 Ordinary
         # Q6(d)(i)-(ii), whose lead-ins carry the table's ask before them.)
@@ -751,8 +768,9 @@ class Sitting:
 
     # (R5) The words a run of romans' shared closing opens on: a joining word ("(i) the mass, (ii) the weight, of
     # Ingenuity on the surface of Mars?") or a verb's auxiliary ("(i) neutrons, (ii) electrons, does a Ti²⁺ ion have?").
+    # (F2: "according to": "What is (i) an acid, (ii) a base, according to the Brønsted-Lowry theory?", 2016 OL Q9(a).)
     CLOSE_OPEN = re.compile(r'^(?:when|where|in|of|for|from|on|at|to|with|and|as|during|after|before|between|showing|'
-                            r'using|by|does|do|did|is|are|was|were|has|have|had)\b')
+                            r'using|by|according|does|do|did|is|are|was|were|has|have|had)\b')
     MARKER = r'\(\s*(?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\s*\)'
 
     def _inline_openings(self):
@@ -805,12 +823,14 @@ class Sitting:
                     c.pop('stem', None)
             c['questionText'] = new
 
-        def unfinished(opening, lower):
+        def unfinished(opening, lower, label=False):
             # An opening asks ("Define", "What is meant by"), or, before words in lower case, ends on a joining word
             # ("Study Figure 12 and", 2019 Higher Q6(c); "Refer to the Brønsted‐Lowry theory to", 2018 Higher Q12(b)).
+            # (F) Before a roman that is only a name or formula, it may end on a colon: "What is the conjugate base of
+            # each of the following species: (i) H₃O⁺, (ii) HCO₃⁻?" (2017 Higher Q7(h)).
             if foreign.search(opening):
                 return False
-            return _lead_phrase(opening, colon=lower) or (
+            return _lead_phrase(opening, colon=lower or label) or (
                 lower and not re.search(r'[.?!:;→⇌=]', opening)
                 and bool(re.search(r'\b(?:and|to|of|in|for|with|by|on|at|from|between|that|the)$', opening)))
 
@@ -826,14 +846,15 @@ class Sitting:
             # The card's words carry on the opening's sentence: lower case, after a marker, or a label or name
             # ("B.", "pH."); never a fresh ask ("Calculate the ...").
             goes_on = lower or words != own or (len(own.split()) <= 3 and not ASKS.match(own))
-            if own and goes_on and not unfinished(opening, lower):
+            label = not lower and len(own.split()) <= 3 and not ASKS.match(own)
+            if own and goes_on and not unfinished(opening, lower, label):
                 # (An equation printed with no stop before the opening stays in the stem: "... 5Na₂O (s) + K₂O (s) +
                 # N₂ (g) Calculate" over "the total volume, at s.t.p., ...", 2018 Higher Q12(a)(iii).)
                 cut = [m.start() for m in re.finditer(r'(?<=\s)(?=[A-Z][a-z])', opening)
-                       if ASKS.match(opening[m.start():]) and unfinished(opening[m.start():], lower)]
+                       if ASKS.match(opening[m.start():]) and unfinished(opening[m.start():], lower, label)]
                 if cut:
                     opening = opening[cut[-1]:]
-            if not own or not goes_on or not unfinished(opening, lower):
+            if not own or not goes_on or not unfinished(opening, lower, label):
                 continue
             rest = stem[:stem.rfind(opening)].strip()
             retext(c, f'{opening} {own}', rest)
@@ -846,7 +867,9 @@ class Sitting:
                 continue
             before = ' '.join(m.group(1).split())
             opening = breaks.split(before)[-1].strip() if before else ''
-            if not opening or not unfinished(opening, bool(re.match(r'^[a-z]', m.group(3)))):
+            low3 = bool(re.match(r'^[a-z]', m.group(3)))
+            lab3 = not low3 and len(m.group(3).split()) <= 3 and not ASKS.match(m.group(3))
+            if not opening or not unfinished(opening, low3, lab3):
                 continue
             # Its run: another card of its letter asked on the same opening (joined above, or lifted so).
             if not any(x is not c and letter(x) == L and x['questionText'].startswith(f'{opening} ')
@@ -869,12 +892,26 @@ class Sitting:
                     continue
                 own = words[len(opening):].strip()
                 head, sep, tail = own.partition(', ')
+                # (F7) ... or where each roman is only a question word, "Explain (i) how, and (ii) why, electronegativity
+                # values across the second period are influenced by atomic radius." (2017 Higher Q8(c)).
+                wh = r'(?:how|why|what|where|when|which)'
+                whs = re.fullmatch(wh, head) is not None and all(
+                    re.fullmatch(wh + r',(?:\s+and)?', x['questionText'][len(opening):].strip()) for x in pending)
                 if pending and any(x is t for x in pending + [c] for t in touched) and sep \
                         and re.fullmatch(r'[^.?!]*[.?!]', tail) and len(head.split()) <= 8 \
-                        and self.CLOSE_OPEN.match(tail):
+                        and (self.CLOSE_OPEN.match(tail) or whs):
                     for x in pending:
                         retext(x, f'{x["questionText"]} {tail}')
                 pending = []
+            if len(pending) >= 2 and any(x is t for x in pending for t in touched):
+                # (F8) ... or where the run's last card ends on a comma because the paper ends the sentence on a
+                # nuclide the text layer cannot hold ("How many (i) protons, (ii) neutrons, are there in an atom of
+                # potassium, ³⁹₁₉K?", 2017 Ordinary Q7(e)): its words after the first comma are the closing.
+                c = pending[-1]
+                head, sep, tail = c['questionText'][len(opening):].strip().partition(', ')
+                if sep and re.fullmatch(r'[^.?!]*,', tail) and len(head.split()) <= 8 and self.CLOSE_OPEN.match(tail):
+                    for x in pending[:-1]:
+                        retext(x, f'{x["questionText"]} {tail}')
 
     def _closing(self, lifted):
         """Closing words a run of romans shares, printed once after the last of them: "State whether a change occurs
@@ -1307,7 +1344,8 @@ class Sitting:
             if any(mark(t) for t in range(got[2] + 1, got[3])):
                 self.problems.append(f'{u.label}: split card {j + 1}\'s words hold a mark the paper prints inside them')
                 return []
-            card_rows, total = self._rows(u, ledger_rows(u, g, merged) if g.get('rows') else [])
+            card_rows, total = self._rows(u, ledger_rows(u, g, {**{x.label: x for x in d.units if x.key[:2] == u.key[:2]},
+                                                                **merged}) if g.get('rows') else [])
             if card_rows is None:
                 return []
             acc, first = 0, ti
@@ -1547,6 +1585,12 @@ class Sitting:
                 if not text:
                     self.problems.append(f'{u.label}: an empty row')
                     return None, 0
+                if self.year <= 2017 and re.search(r'\s⁼\s', text):
+                    # (A stacked fraction's "=" set level with the bars reads as raised type, "(19.6 × 0.18)/1 ⁼ (25 ×
+                    # M₂)/1" (2016 Ordinary Q10(h), scheme p23): it is the equation's equals sign. The .md's reader
+                    # block holds the line so read.)
+                    text = re.sub(r'(?<=\s)⁼(?=\s)', '=', text)
+                    self.md_extra.append(text)
                 row = {'id': f'r{i}', 'kind': r['kind'], 'verbatim': text, 'marks': r['marks']}
                 worth = r['marks']
                 if r.get('joined') and self.year <= 2022:
@@ -1846,6 +1890,13 @@ FILING_READ = {
                         'orders metals by how readily they give up electrons: the activity series'),
     'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),
     'pc-2024-hl-q7-i': ('c-thermochemistry', "states Hess's law"),
+    # Read 12 Dec 2026 against the StudyClix headings for 2016/2017 Higher.
+    'pc-2017-hl-q7-l': ('c-thermochemistry', 'calculates a heat of solution from the energy released'),
+    'pc-2016-hl-q5-b-vi-2': ('p-electromagnetic-induction-ac-dc-transformers',
+                             'why electricity is transmitted at high voltage (as the shipped transmission asks)'),
+    'pc-2016-hl-q2-a-i': ('p-acceleration', 'defines mass (as 2023 OL Q2(a)(i))'),
+    'pc-2016-hl-q2-c-i': ('p-acceleration', "a car's velocity after it accelerates from P to Q"),
+    'pc-2016-hl-q2-c-ii': ('p-acceleration', "the car's velocity-time graph through acceleration and braking"),
 }
 
 

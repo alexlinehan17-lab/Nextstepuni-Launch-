@@ -11,10 +11,6 @@ reason for your answer.", "Explain your answer.") staying with the ask it explai
 printed inside one sentence are a card each where each carries its own tariff or one item of "N×M" (ruling of 11 Dec
 (2)); asks printed after them in a letter the census holds whole are the letter's ('at').
 
-Not settled here (a reader defect, reported): the scheme's "(i) Explain why boron trifluoride (BF₃) does not have a
-dipole moment." (p21) is item Q7(i), but the reader files it as a roman of Q7(h), because the census holds Q7(h)'s
-inline romans "(i) H₃O⁺, (ii) HCO₃⁻": its card is drafted as Q7(h)(i) and Q7(i) stays uncovered. For the same reason
-Q7(h) stays the reader's one card on its "2×3" (its romans' cards would take the id Q7(h)(i)).
 """
 # The scheme's subset Cambria Math font maps letters wrongly (each glyph id cropped at 150 dpi and looked at, 11 Dec
 # 2026): "Kr" and "Rb" in Q6(c)'s nuclear equation read "KK" and "RR" (1870, 1854); "mv − mu" in Q2(a) read
@@ -133,7 +129,7 @@ LEDGER = {
                                   'the lines.'}},
     # The reaction is set in nuclide notation the text layer cannot hold: the paper's line is shown.
     'Q1(n)': {'picture': False,
-              'qfigure': {'page': 2, 'rect': (215, 686, 410, 708),
+              'qfigure': {'page': 2, 'rect': (215, 690, 410, 706),
                           'alt': 'The paper\'s reaction for Q1(n): hydrogen-2 (mass number 2, atomic number 1) plus '
                                  'hydrogen-3 (mass number 3, atomic number 1) gives helium-4 (mass number 4, atomic '
                                  'number 2) plus a neutron (mass number 1, atomic number 0) plus energy.'}},
@@ -147,7 +143,7 @@ LEDGER = {
     'Q2(b)(ii)': {'rows': [('crit', 0, 3, {'note': 0}), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3),
                            ('crit', 4, 3, {'note': 1})],
                   'note': 'The scheme gives at most 12 marks if graph paper is not used.',
-                  'solution': {'page': 8, 'rect': (80, 424, 500, 712),
+                  'solution': {'page': 8, 'rect': (78, 424, 508, 730),
                                'alt': 'The marking scheme\'s completed table, 1/m (kg⁻¹) 0.25, 0.29, 0.33, 0.4, 0.5 '
                                       'and 0.67 under the masses 4.0 to 1.5 kg, and its graph of a (m s⁻²), 0 to '
                                       '2.5, against 1/m (kg⁻¹), 0 to 0.8: six points on a straight line rising from '
@@ -236,7 +232,7 @@ LEDGER = {
                                    'distance between them.',
          'rows': [('pt', 1, 6, {'note': 1})], 'topic': _P + '0-4',
          'note': 'The scheme also allows 3 marks for the relationship between g and G; its lines are shown below.',
-         'solution': {'page': 16, 'rect': (52, 176, 545, 232),
+         'solution': {'page': 16, 'rect': (52, 176.5, 545, 242),
                       'alt': 'The marking scheme\'s equation, F = GMm/d², …6, with its notes: [square omitted …(−3)]'
                              '[sum instead of product …(−3)] and [accept relationship between g and G / g = GM/d² '
                              'for …(3)].'}},
@@ -277,7 +273,7 @@ LEDGER = {
                                    '3 cm?', 'rows': [('pt', 4, 3)], 'topic': _P + '6-4'},
         {'stem': _Q6D, 'question': 'Draw a diagram to show the electrical field around these two positive charges.',
          'rows': [('crit', 5, 3), ('crit', 6, 3)], 'topic': _P + '6-5',
-         'solution': {'page': 19, 'rect': (276, 286, 430, 378),
+         'solution': {'page': 19, 'rect': (279, 290, 428, 374),
                       'alt': 'The marking scheme\'s field diagram: two positive charges side by side, field lines '
                              'running out from each and curving away from the other, none crossing the space '
                              'between them, arrows pointing outwards.'}},
@@ -297,15 +293,19 @@ LEDGER = {
     # Solubility by polarity, and valency: bonding.
     'Q7(e)': {'topic': _P + '8-1'},
     'Q7(f)(ii)': {'topic': _P + '8-1'},
-    # The species are in the words (Figure 11, beside (k), is not needed). (Its romans are not carded apart: see the
-    # docstring.)
-    'Q7(h)': {'picture': False},
+    # The species are in the words (Figure 11, beside (k), is not needed). "2×3", the romans printed inside one
+    # sentence, each answer line its own "...3": a card per roman (ruling of 11 Dec (2)).
+    'Q7(h)': {'picture': False, 'split': [
+        {'question': 'What is the conjugate base of each of the following species: (i) H₃O⁺,', 'rows': [('pt', 0, 3)],
+         'roman': 'i'},
+        {'stem': ['What is the conjugate base of each of the following species:'], 'question': 'HCO₃⁻?',
+         'rows': [('pt', 1, 3, {'note': 0})], 'roman': 'ii', 'topic': _P + '8-2'}]},
     # Figure 11 is a photograph of a hip joint that the calculation does not need.
     'Q7(k)': {'picture': False},
     # (i): the scheme circles the group on its drawing of vanillin and prints no words. Both romans need Figure 12.
     'Q7(n)(i)': {'rows': [('ask', 3, {'note': 'The scheme circles the carbonyl group on its drawing, shown below.'})],
                  'picture': False, 'topic': _P + '8-4',
-                 'qfigure': {'page': 7, 'rect': (398, 624, 562, 725),
+                 'qfigure': {'page': 7, 'rect': (398, 623.7, 562, 725),
                              'alt': 'Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on one '
                                     'corner, an OH group on the corner below it, and on a third corner a carbon '
                                     'double-bonded to O and bonded to H.'},
@@ -313,7 +313,7 @@ LEDGER = {
                               'alt': 'The marking scheme\'s drawing of vanillin with a circle drawn round the C=O '
                                      'carbon and its double-bonded oxygen, with the H on that carbon.'}},
     'Q7(n)(ii)': {'picture': False, 'topic': _P + '8-4',
-                  'qfigure': {'page': 7, 'rect': (398, 624, 562, 725),
+                  'qfigure': {'page': 7, 'rect': (398, 623.7, 562, 725),
                               'alt': 'Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on '
                                      'one corner, an OH group on the corner below it, and on a third corner a carbon '
                                      'double-bonded to O and bonded to H.'}},
@@ -342,14 +342,17 @@ LEDGER = {
         {'stem': _Q8C, 'question': 'Draw a graph to show the relationship between electronegativity value and atomic number (Z) for '
                      'elements 3 to 9.',
          'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3, {'note': 0})],
-         'solution': {'page': 23, 'rect': (130, 245, 432, 495),
+         'solution': {'page': 23, 'rect': (133, 250, 440, 493),
                       'alt': 'The marking scheme\'s graph of electronegativity, 0 to 4.5, against atomic number, 0 to '
                              '10: seven points from about 1.0 at 3 to 4.0 at 9, joined by straight lines rising '
                              'steadily.'}},
         {'stem': _Q8C, 'question': 'Why is there a decrease in atomic radius from element 3 to element 9?',
          'rows': [('pt', 3, 3), ('pt', 4, 3)]},
-        {'stem': _Q8C, 'question': 'Explain (i) how, and (ii) why, electronegativity values across the second period '
-                                   'are influenced by atomic radius.', 'rows': [('pt', [5, 6], 3), ('pt', [7, 8], 3)]},
+        # "2×3" over (i) and (ii), printed inside one sentence, one "...3" line each: a card per roman (ruling of 11 Dec
+        # (2)).
+        {'stem': _Q8C, 'question': 'Explain (i) how,', 'rows': [('pt', [5, 6], 3)], 'roman': 'i'},
+        {'stem': _Q8C + ['Explain'], 'question': 'why, electronegativity values across the second period are influenced '
+                                                 'by atomic radius.', 'rows': [('pt', [7, 8], 3)], 'roman': 'ii'},
         {'stem': _Q8C, 'question': 'Why do the electronegativity values of the alkali metals decrease as their atomic numbers '
                      'increase?', 'rows': [('pt', 9, 3)]}]},
 
@@ -423,7 +426,7 @@ LEDGER = {
     # 0 to 6 below line 2 are the drawing's atoms.
     'Q11(d)': {'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3)], 'picture': False,
                'qfigure': _fig(_FIG16, _FIG16_LABELS),
-               'solution': {'page': 29, 'rect': (290, 392, 470, 462),
+               'solution': {'page': 29, 'rect': (296, 396, 468, 462),
                             'alt': 'The marking scheme\'s structure of the ester: a CH3 group bonded to a carbon that '
                                    'carries a double-bonded oxygen above and a single-bonded oxygen, which is bonded '
                                    'to a CH2 group and then a CH3 group.'}},

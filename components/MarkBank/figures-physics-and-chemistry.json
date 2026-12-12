@@ -1,4 +1,2806 @@
 {
+ "physics-and-chemistry-2016-hl-q1-f-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q1-f-i-paper.png",
+  "md5": "7fc2ee9ef4cea8e23720b0e8b3d5aeae",
+  "alt": "The paper's list for Q1(f): gamma rays, microwaves, ultraviolet rays, x-rays.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q1(f)(i)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   110,
+   313,
+   525,
+   332
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q1-f-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q1-f-ii-paper.png",
+  "md5": "7fc2ee9ef4cea8e23720b0e8b3d5aeae",
+  "alt": "The paper's list for Q1(f): gamma rays, microwaves, ultraviolet rays, x-rays.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q1(f)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   110,
+   313,
+   525,
+   332
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q10-a-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q10-a-iii-paper.png",
+  "md5": "a38ef4a69f317e540e3b840c941a7409",
+  "alt": "The paper's equation for Q10(a): PbO + H2 → Pb + H2O.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q10(a)(iii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   195,
+   74,
+   420,
+   92
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q10-a-iv-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q10-a-iv-paper.png",
+  "md5": "a38ef4a69f317e540e3b840c941a7409",
+  "alt": "The paper's equation for Q10(a): PbO + H2 → Pb + H2O.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q10(a)(iv)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   195,
+   74,
+   420,
+   92
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q11-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q11-a-i-paper.png",
+  "md5": "fa046c25a9d14c7486ec22a3600b016a",
+  "alt": "The paper's sentence for Q11(a), with the words \"hydrocarbon\" and \"unsaturated\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q11(a)(i)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   80,
+   463,
+   382,
+   520
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q11-a-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q11-a-ii-scheme.png",
+  "md5": "c6218501cc8890f344a33b17880547f0",
+  "alt": "The marking scheme's structure of ethene: two carbon atoms joined by a double bond, each carrying two hydrogen atoms.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q11(a)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 27,
+  "sourceRect": [
+   330,
+   150,
+   455,
+   240
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q11-b-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q11-b-i-scheme.png",
+  "md5": "84f80672c2934e4d2279fbe5665d5987",
+  "alt": "The marking scheme's structures: ethanol written CH3CH2OH with the OH circled, then \"/\" and ethanol drawn in full, two carbon atoms each with its hydrogen atoms and an OH on the second, the OH circled; ethanoic acid drawn in full, a carbon with three hydrogen atoms joined to a carbon with a double-bonded O and an OH, that group circled, then \"/\" and CH3COOH with the COOH circled.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q11(b)(i)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 27,
+  "sourceRect": [
+   52,
+   478,
+   545,
+   553
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q12-b-iii-4-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q12-b-iii-4-paper.png",
+  "md5": "bf557dd992aa4fa1f596faeddb013abf",
+  "alt": "The paper's sentence for Q12(b), with the word \"amphoteric\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q12(b)(iii) — Explain the underlined term",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   80,
+   340,
+   392,
+   359
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q2-b-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q2-b-iv-scheme.png",
+  "md5": "7623d15f90d163baa94daa38fb5975c7",
+  "alt": "The marking scheme's answer to Q2(b)(iv): T = 2π√(l/g) / T² = 4π² l/g // s = ½gt² // v² = 2gs // find slope m, …3; g = 4π²/m / √g = 2π/m // g = 2 × m // g = ½ × m, …3; [allow g = 4π²m / √g = 2πm // g = 2 × 1/m // g = ½ × 1/m if consistent with graph in (iii)].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q2(b)(iv)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   52,
+   512,
+   545,
+   578
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q2-c-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q2-c-ii-scheme.png",
+  "md5": "6aa26b37077fc46a91697d71e0fb87c7",
+  "alt": "The marking scheme's velocity-time graph: velocity (meters per second), 0 to 30, against time (seconds), 0 to 70. The line rises from 5 at 0 s to 25 at 8 s, stays at 25 until 28 s, then falls in a straight line to 0 at 58 s.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q2(c)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   125,
+   222,
+   450,
+   428
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q4-a-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q4-a-2-paper.png",
+  "md5": "45d0dbc1f9a8f476014a94bfa808e285",
+  "alt": "Figure 8: two axes meeting at the origin, neither labelled, and a straight line rising from the origin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q4(a) — Copy Figure 8 into your answerbook and label",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   380,
+   40,
+   560,
+   155
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q4-b-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q4-b-2-paper.png",
+  "md5": "45d0dbc1f9a8f476014a94bfa808e285",
+  "alt": "Figure 8: two axes meeting at the origin, neither labelled, and a straight line rising from the origin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q4(b) — Make another copy of Figure 8 in your",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   380,
+   40,
+   560,
+   155
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q4-d-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q4-d-ii-scheme.png",
+  "md5": "736142db1cca1bb8ee2fa006a180ac44",
+  "alt": "The marking scheme's working for Q4(d)(ii): PV = nRT ⇒ P × 0.35 = 248 × 8.31 × 255 / P1 × V1 over T1 = P2 × V2 over T2 / (⇒) 1.6 × 10⁶ × 0.38 over 295 = P2 × 0.35 over 255, …3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q4(d)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 12,
+  "sourceRect": [
+   52,
+   196,
+   545,
+   230
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q5-a-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q5-a-scheme.png",
+  "md5": "20dffa1f5e4307542feeef4f322b651c",
+  "alt": "The marking scheme's answer to Q5(a)'s definition: the work done (against the electric field), …3; in moving unit charge or a charge of one coulomb from one point to the other, …3; or V = W over q, …3; V, W, q explained, …3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q5(a) — Define electrical potential difference (V) between two points",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   52,
+   70,
+   545,
+   165
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q5-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q5-b-ii-scheme.png",
+  "md5": "b48a395c419dbd955c0a7f2ed604b52c",
+  "alt": "The marking scheme's graph of V (units or V), 0 to 7, against I (A), 0 to 5: eight points, the origin among them, on a straight line through the origin that reaches about 6.4 at 4.5 A.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q5(b)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   147,
+   455,
+   483,
+   659
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q6-b-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q6-b-2-paper.png",
+  "md5": "62cc81159fe2b3920c9ad9e69e08812d",
+  "alt": "Figure 11: two drawings, each of straight parallel wavefronts with an arrow labelled A or B moving towards a barrier with a gap in it. The wavefronts of A are spaced further apart than those of B; the two gaps are the same width.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q6(b) — Copy and complete the diagram in your answerbook",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   425,
+   228,
+   565,
+   418
+  ]
+ },
+ "physics-and-chemistry-2016-hl-q6-b-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q6-b-2-scheme.png",
+  "md5": "6562ca825040e140cac481b4778f5ed4",
+  "alt": "The marking scheme's two completed diagrams: in each, straight wavefronts meet the barrier and three curved wavefronts spread out beyond the gap; the wavefronts on the left are spaced further apart than those on the right.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q6(b) — Copy and complete the diagram in your answerbook",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 16,
+  "sourceRect": [
+   68,
+   133,
+   462,
+   262
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q6-d-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q6-d-ii-scheme.png",
+  "md5": "1acc28fe7e52ab0b8fae721ec76889e4",
+  "alt": "The marking scheme's graph of mass (mg), 0 to 450, against time (hours), 0 to 80: eight points joined by a smooth curve that falls from 400 at 0 hours, ever less steeply, to about 13 at 70 hours.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q6(d)(ii)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 18,
+  "sourceRect": [
+   130,
+   444,
+   505,
+   649
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q6-d-iv-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q6-d-iv-scheme.png",
+  "md5": "6617b2770ba6ebc56094762192987b2a",
+  "alt": "The marking scheme's equation: sodium-24, atomic number 11, gives magnesium-24, atomic number 12, plus an electron, mass number 0 and atomic number –1; …6.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q6(d)(iv)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 18,
+  "sourceRect": [
+   52,
+   299,
+   545,
+   330
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q8-b-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q8-b-scheme.png",
+  "md5": "823cb45e0643baa2dce31dfdba991520",
+  "alt": "The marking scheme's graph of ionisation energy (kJ/mol), 0 to 2500, against atomic number, its ten points numbered 1 to 10 along the axis and joined by straight lines: about 520, 900, 800, 1090, 1400, 1310, 1680, 2080, 500 and 740.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q8(b)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 21,
+  "sourceRect": [
+   69,
+   286,
+   530,
+   570
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-hl-q9-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q9-a-i-paper.png",
+  "md5": "a03ea93e289e6ada7270e8c5753caa75",
+  "alt": "The paper's sentence for Q9, with the word \"anhydrous\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 HL Q9(a)(i)",
+  "year": 2016,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   52,
+   388,
+   352,
+   433
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q1-f-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q1-f-paper.png",
+  "md5": "f3df26af71c16384896a0302bb1950c8",
+  "alt": "Figure 2: a wave drawn as a smooth curve with two crests; above it a double-headed arrow labelled X runs from the top of the first crest to the top of the second.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q1(f)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   440,
+   294,
+   556,
+   389
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q1-j-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q1-j-paper.png",
+  "md5": "1e4f418ac086597308b0fbe1df31bd6c",
+  "alt": "Figure 3: a small circle with a plus sign inside it.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q1(j)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   466,
+   500,
+   532,
+   560
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q1-j-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q1-j-scheme.png",
+  "md5": "0954145b3bfadf2edf0cf3fe7afeae50",
+  "alt": "The marking scheme's Figure 3 completed: the circle with a plus sign, and five straight lines drawn out from its edge in different directions, each with an arrowhead pointing away from the circle.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q1(j)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   295,
+   672,
+   450,
+   802
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q10-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q10-b-paper.png",
+  "md5": "0a3b1243c6cefc997c2a1465d3c69000",
+  "alt": "Figure 19: three pieces of glassware side by side. A, on the left, a long thin glass tube with a bulb part-way down; B, in the middle, a tall thin tube marked with a scale along its length and a tap near its foot; C, on the right, a cone-shaped flask with a narrow neck.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q10(b)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   404,
+   46,
+   572,
+   331
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q10-e-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q10-e-paper.png",
+  "md5": "0a3b1243c6cefc997c2a1465d3c69000",
+  "alt": "Figure 19: three pieces of glassware side by side. A, on the left, a long thin glass tube with a bulb part-way down; B, in the middle, a tall thin tube marked with a scale along its length and a tap near its foot; C, on the right, a cone-shaped flask with a narrow neck.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q10(e)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   404,
+   46,
+   572,
+   331
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q10-f-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q10-f-paper.png",
+  "md5": "0a3b1243c6cefc997c2a1465d3c69000",
+  "alt": "Figure 19: three pieces of glassware side by side. A, on the left, a long thin glass tube with a bulb part-way down; B, in the middle, a tall thin tube marked with a scale along its length and a tap near its foot; C, on the right, a cone-shaped flask with a narrow neck.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q10(f)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   404,
+   46,
+   572,
+   331
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q10-g-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q10-g-paper.png",
+  "md5": "0a3b1243c6cefc997c2a1465d3c69000",
+  "alt": "Figure 19: three pieces of glassware side by side. A, on the left, a long thin glass tube with a bulb part-way down; B, in the middle, a tall thin tube marked with a scale along its length and a tap near its foot; C, on the right, a cone-shaped flask with a narrow neck.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q10(g)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   404,
+   46,
+   572,
+   331
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q10-h-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q10-h-scheme.png",
+  "md5": "74fed10fcd568309c14611a2dc42deda",
+  "alt": "The marking scheme's working: V1M1/n1 = V2M2/n2 / (19.6 × 0.18)/1 = (25 × M2)/1, …6; (M2 =) 0.14 – 0.14112 (mol/l), …3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q10(h)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 23,
+  "sourceRect": [
+   45,
+   564,
+   545,
+   609
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q11-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q11-b-i-paper.png",
+  "md5": "560c31824a8887e9c0ae0c8fb2bfa365",
+  "alt": "Figure 21: a test tube lying on its side, a speckled plug labelled ethanol at its closed left end and a small lump labelled C part-way along it. A stopper closes its right end; a delivery tube runs from it down into a trough of water and up under an upturned test tube labelled ethene, with bubbles rising in it.",
+  "lettersVisible": [
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q11(b)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   340,
+   624,
+   556,
+   746
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q11-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q11-b-ii-paper.png",
+  "md5": "560c31824a8887e9c0ae0c8fb2bfa365",
+  "alt": "Figure 21: a test tube lying on its side, a speckled plug labelled ethanol at its closed left end and a small lump labelled C part-way along it. A stopper closes its right end; a delivery tube runs from it down into a trough of water and up under an upturned test tube labelled ethene, with bubbles rising in it.",
+  "lettersVisible": [
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q11(b)(ii)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   340,
+   624,
+   556,
+   746
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q11-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q11-b-paper.png",
+  "md5": "560c31824a8887e9c0ae0c8fb2bfa365",
+  "alt": "Figure 21: a test tube lying on its side, a speckled plug labelled ethanol at its closed left end and a small lump labelled C part-way along it. A stopper closes its right end; a delivery tube runs from it down into a trough of water and up under an upturned test tube labelled ethene, with bubbles rising in it.",
+  "lettersVisible": [
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q11(b)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   340,
+   624,
+   556,
+   746
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q12-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q12-b-i-paper.png",
+  "md5": "17f2b322a650f0a729d067daee8d4ced",
+  "alt": "Figure 22: a funnel with a tap, holding liquid A, fitted into the neck of a cone-shaped flask with solid B at its bottom. A delivery tube from the flask's side arm runs down into a trough of water and up under an upturned test tube labelled oxygen, with bubbles rising in it.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q12(b)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   125,
+   360,
+   452,
+   626
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q12-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q12-c-paper.png",
+  "md5": "03ac9e30e729278b933c5de8245bb1f6",
+  "alt": "The paper's table for Q12(c): seven descriptions lettered A to G. A, a substance capable of acting as an acid or as a base in a reaction; B, an element in group 18 of the periodic table; C, a group of very reactive elements; D, a substance which does not cause litmus solutions to change colour; E, a binary compound containing the eighth element in the periodic table; F, a subatomic particle found in the nucleus of every atom; G, a subatomic particle with a negative charge.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q12(c) — In your answerbook match each term below with",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   102,
+   108,
+   530,
+   298
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q2-b-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q2-b-2-scheme.png",
+  "md5": "ae975f46f5b699405ac042a01f7cd45b",
+  "alt": "The marking scheme's Measurements / Data handing. Pendulum: find g from formula T = 2π√(l/g) or T² = 4π²l/g, or graph of T versus √l or T² versus l and find g from slope of graph //. Free fall apparatus or freely falling object: find g using formula s = ½gt², or graph s versus t² and find g from slope of graph. Any one…3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q2(b) — Describe with the aid of a labelled diagram",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   45,
+   50,
+   555,
+   150
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q3-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q3-b-i-paper.png",
+  "md5": "4835bd10bf2f7b502b4bda0d6dee47b7",
+  "alt": "Figure 6: a triangular prism pointing to the right. A ray drawn with an arrow enters its left face level, travels to the upper sloping face at the point marked X, turns straight down to the lower sloping face, and leaves through the left face level again, travelling back to the left below the incoming ray.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q3(b)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   410,
+   438,
+   528,
+   551
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q3-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q3-c-paper.png",
+  "md5": "4332521743d9431f362bf867ff778a87",
+  "alt": "The paper's sentence for Q3(c): Real images can be formed by lenses. The words real images are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q3(c)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   98,
+   504,
+   292,
+   525
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q3-d-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q3-d-i-paper.png",
+  "md5": "65f96a5303de6977bda81a2369e49796",
+  "alt": "The paper's Q3(d)(i), \"Copy Figure 7 and complete it to show the formation of the image of object O by using any two rays.\", and Figure 7: a convex lens standing upright on a horizontal principal axis. To its left a short upright object stands on the axis at the point marked O, and a point marked F lies on the axis between the object and the lens.",
+  "lettersVisible": [
+   "O",
+   "F"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q3(d)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   122,
+   561,
+   530,
+   694
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q3-d-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q3-d-i-scheme.png",
+  "md5": "84e000d806b3d54416d3edc1ef5ba5b0",
+  "alt": "The marking scheme's Figure 7 completed: from the top of the object at O three rays run to the lens. One travels parallel to the axis and is bent down through the lens to cross the axis; one passes straight through the centre of the lens; one passes through F and leaves the lens parallel to the axis below it. Beyond the lens they meet below the axis at the tip of a downward arrow, the image.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q3(d)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   55,
+   648,
+   310,
+   765
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q5-a-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q5-a-2-paper.png",
+  "md5": "6aaa937f0b6dc487a54e23d48cd67258",
+  "alt": "The paper's table for Q5(a): potential difference (V) 0, 1, 2, 3, 4, 5, 6; current (A) 0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q5(a) — Draw a graph (on graph paper) of current",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   105,
+   460,
+   545,
+   515
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q5-a-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q5-a-2-scheme.png",
+  "md5": "1ee49c808a94219f15910f522aa524e9",
+  "alt": "The marking scheme's graph of current (A), 0 to 0.35, against potential difference (V), 0 to 7: seven points from (0, 0) to (6, 0.3) on a straight line through the origin.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q5(a) — Draw a graph (on graph paper) of current",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 13,
+  "sourceRect": [
+   110,
+   395,
+   490,
+   616
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q5-a-3-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q5-a-3-paper.png",
+  "md5": "6aaa937f0b6dc487a54e23d48cd67258",
+  "alt": "The paper's table for Q5(a): potential difference (V) 0, 1, 2, 3, 4, 5, 6; current (A) 0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q5(a) — Do you think that the data shows that",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   105,
+   460,
+   545,
+   515
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q6-a-iv-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q6-a-iv-paper.png",
+  "md5": "680a4157bc62bfd92e5221282db0c109",
+  "alt": "Figure 10: a graph of velocity (m s⁻¹), 0 to 18, against time (s), 0 to 30. A straight line rises from the origin to a velocity of 16.5 at 5.5 s, then runs level to 30 s. A running horse and a finishing post are drawn above the line.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q6(a)(iv)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 5,
+  "sourceRect": [
+   90,
+   322,
+   515,
+   606
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q6-c-4-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q6-c-4-paper.png",
+  "md5": "dc75663a10addb302dcdafb557701084",
+  "alt": "Figure 11: a circuit drawn as a rectangle with a 9 V battery in its top wire. The left-hand wire holds a switch A in its upper part and a switch B in its lower part, drawn open. Between them a wire crosses the middle of the circuit to the right-hand wire through a parallel plate capacitor C. The bottom wire holds a bulb, drawn as a circle with a cross in it.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q6(c) — Copy the circuit and show the distribution of",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   385,
+   55,
+   555,
+   310
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q6-c-4-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q6-c-4-scheme.png",
+  "md5": "67a9dd37bada6cb70b1fe3ebcd13d515",
+  "alt": "The marking scheme's Figure 11 completed: the same circuit, with four plus signs beside the left plate of the capacitor C and four minus signs beside its right plate.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q6(c) — Copy the circuit and show the distribution of",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 16,
+  "sourceRect": [
+   300,
+   272,
+   500,
+   535
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q6-c-5-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q6-c-5-paper.png",
+  "md5": "dc75663a10addb302dcdafb557701084",
+  "alt": "Figure 11: a circuit drawn as a rectangle with a 9 V battery in its top wire. The left-hand wire holds a switch A in its upper part and a switch B in its lower part, drawn open. Between them a wire crosses the middle of the circuit to the right-hand wire through a parallel plate capacitor C. The bottom wire holds a bulb, drawn as a circle with a cross in it.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q6(c) — What happens when switch A is then opened",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   385,
+   55,
+   555,
+   310
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q6-d-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q6-d-paper.png",
+  "md5": "c8ce89ce9d824ed878979c53aca1d19f",
+  "alt": "Figure 13: a lamp at the top left shines dashed rays down onto a flat plate M. A rod runs down from the plate through a small block into a round case A standing on a base; inside the case a short line slants out from the foot of the rod.",
+  "lettersVisible": [
+   "A",
+   "M"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q6(d)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   385,
+   544,
+   565,
+   795
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q7-b-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-b-scheme.png",
+  "md5": "3bacd35e6ef76d20f6ead70c2f76ac42",
+  "alt": "The marking scheme's drawing of a p orbital: a figure of eight lying on its side, two loops meeting at a point in the middle.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q7(b)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 18,
+  "sourceRect": [
+   240,
+   155,
+   430,
+   222
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q7-e-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-e-paper.png",
+  "md5": "3e77c8fceaab4bd5e566da58525cf3a1",
+  "alt": "The paper's symbol for the argon atom: Ar with 40 written above and 18 below on its left, followed by a question mark.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q7(e)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   424,
+   297,
+   460,
+   322
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q7-n-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-n-scheme.png",
+  "md5": "8dc51476224c22bb7a386f7beccf650e",
+  "alt": "The marking scheme's two drawings, a slash between them. Left: a regular hexagon. Right: a regular hexagon with a short line drawn inside three of its sides, every other side.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q7(n)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 19,
+  "sourceRect": [
+   110,
+   285,
+   320,
+   355
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q7-o-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-paper.png",
+  "md5": "fcdfd3859278af8c9959d26fbb76e3e7",
+  "alt": "Figure 16: a structural formula. A carbon atom C is joined to an H on its left by a single line, to an O above it by a double line, and to an O below right by a single line; that O is joined to an H on its right.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q7(o)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   415,
+   655,
+   530,
+   762
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q7-o-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-scheme.png",
+  "md5": "8c4b7a580e997563bfd2e98e86c46c66",
+  "alt": "The marking scheme's Figure 16 completed: the same structural formula with a circle drawn round the H joined to the lower O.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q7(o)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 19,
+  "sourceRect": [
+   290,
+   460,
+   445,
+   580
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2016-ol-q8-a-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q8-a-iii-paper.png",
+  "md5": "470a770d9e95c8a935cd1ac3235cffc1",
+  "alt": "The paper's symbol for the oxygen atom: O with 16 written above and 8 below on its left, followed by a full stop.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q8(a)(iii)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   350,
+   71,
+   376,
+   91
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q8-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q8-b-i-paper.png",
+  "md5": "934b646a1e509eb5925c67890d3de73f",
+  "alt": "Figure 17: a ball-and-stick model of a water molecule: a white ball marked O on the right joined by two sticks to two dark balls marked H, one above and one below on the left.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q8(b)(i)",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   445,
+   150,
+   548,
+   258
+  ]
+ },
+ "physics-and-chemistry-2016-ol-q8-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q8-b-ii-paper.png",
+  "md5": "934b646a1e509eb5925c67890d3de73f",
+  "alt": "Figure 17: a ball-and-stick model of a water molecule: a white ball marked O on the right joined by two sticks to two dark balls marked H, one above and one below on the left.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2016 OL Q8(b)(ii) — a partial positive charge",
+  "year": 2016,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   445,
+   150,
+   548,
+   258
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q1-c-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-c-i-paper.png",
+  "md5": "487f9c264953fe8de2d5a814f5ea87a2",
+  "alt": "Figure 1: a graph of distance (m), 0 to 200, against time (minutes), 0 to 10. A straight line rises from O at the origin to A at 2 minutes and 200 m, runs level to B at 6 minutes, then falls in a straight line to C at 10 minutes and 0 m.",
+  "lettersVisible": [
+   "O",
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(c)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   354,
+   134,
+   567,
+   285
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q1-c-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-c-ii-paper.png",
+  "md5": "487f9c264953fe8de2d5a814f5ea87a2",
+  "alt": "Figure 1: a graph of distance (m), 0 to 200, against time (minutes), 0 to 10. A straight line rises from O at the origin to A at 2 minutes and 200 m, runs level to B at 6 minutes, then falls in a straight line to C at 10 minutes and 0 m.",
+  "lettersVisible": [
+   "O",
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(c)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   354,
+   134,
+   567,
+   285
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q1-f-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-f-paper.png",
+  "md5": "754c680d240ae4047a8e18a5b990590d",
+  "alt": "The paper's sentence for Q1(f), with the words \"longitudinal waves\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(f)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   108,
+   347,
+   408,
+   393
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q1-l-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-l-paper.png",
+  "md5": "a6b176170d1312d6dd261fe17d7f03f5",
+  "alt": "Figure 3: a coil of wire, a solenoid, in a circuit with a cell and an open switch.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(l)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   395,
+   562,
+   535,
+   650
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q1-l-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-l-scheme.png",
+  "md5": "43d66579370f14edc8347dab3e7872d7",
+  "alt": "The marking scheme's \"Figure 3 completed\": the solenoid with field lines drawn through it and looping round from one end to the other outside it, arrows on the lines.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(l)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   312,
+   396,
+   545,
+   500
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q1-n-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q1-n-paper.png",
+  "md5": "58edb58baea74b53bd825e4943949593",
+  "alt": "The paper's reaction for Q1(n): hydrogen-2 (mass number 2, atomic number 1) plus hydrogen-3 (mass number 3, atomic number 1) gives helium-4 (mass number 4, atomic number 2) plus a neutron (mass number 1, atomic number 0) plus energy.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q1(n)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   215,
+   690,
+   410,
+   706
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q10-e-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q10-e-i-paper.png",
+  "md5": "eb9f17b2878805042da10304f62c7a15",
+  "alt": "Figure 15: two rods dipping into a dish of molten LiCl heated by a Bunsen burner, wired through a bulb to a battery above; the rod on the left is labelled X and the rod on the right Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q10(e)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   405,
+   155,
+   572,
+   436
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q10-e-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q10-e-ii-paper.png",
+  "md5": "eb9f17b2878805042da10304f62c7a15",
+  "alt": "Figure 15: two rods dipping into a dish of molten LiCl heated by a Bunsen burner, wired through a bulb to a battery above; the rod on the left is labelled X and the rod on the right Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q10(e)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   405,
+   155,
+   572,
+   436
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-a-i-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(a)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-a-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-a-ii-paper.png",
+  "md5": "85073300ee525a57dd737d0ca5a8b077",
+  "alt": "The paper's sentence for Q11(a)(ii), with the words \"hydrocarbon\" and \"unsaturated\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(a)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   138,
+   590,
+   486,
+   608
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-a-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-a-iii-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(a)(iii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-a-iv-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-a-iv-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(a)(iv)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-a-v-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-a-v-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(a)(v)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-b-i-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(b)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-b-ii-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(b)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-c-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(c)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-c-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-c-scheme.png",
+  "md5": "5ce60b18da78ebeb343b8cef76164601",
+  "alt": "The marking scheme's apparatus: a sloping test tube with ethanol held in glass wool at its closed end and Al2O3 in the middle, heated by a Bunsen burner; a delivery tube runs from it into a trough of water, where C2H4 collects in an upturned test tube.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(c)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 29,
+  "sourceRect": [
+   135,
+   74,
+   545,
+   211
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q11-d-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-d-paper.png",
+  "md5": "b2b356f1569c025d9fdf6fa77572e0ce",
+  "alt": "Figure 16: a reaction scheme of four boxes in a row, each lettered below. Box A holds CH2=CH2 and box B CH3CH2OH; an arrow labelled X runs from A to B and an arrow labelled W from B back to A. An arrow labelled Y runs from B to box C, CH3CHO, and an arrow labelled Z from C to box D, CH3COOH.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(d)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   85,
+   488,
+   530,
+   572
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q11-d-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q11-d-scheme.png",
+  "md5": "c051e5c84a6d635c631ea5476f031c60",
+  "alt": "The marking scheme's structure of the ester: a CH3 group bonded to a carbon that carries a double-bonded oxygen above and a single-bonded oxygen, which is bonded to a CH2 group and then a CH3 group.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q11(d)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 29,
+  "sourceRect": [
+   296,
+   396,
+   468,
+   462
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q12-d-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q12-d-2-paper.png",
+  "md5": "34c75ad9acffe2b346c315b3dca26e50",
+  "alt": "The paper's three heats of formation for Q12(d): ½H2(g) + ½Cl2(g) → HCl(g), ΔH = –92.3 kJ mol⁻¹; C(s) + 2H2(g) → CH4(g), ΔH = –74.6 kJ mol⁻¹; C(s) + 1½H2(g) + ½Cl2(g) → CH3Cl(g), ΔH = –81.9 kJ mol⁻¹.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q12(d) — Use the heats of formation above to calculate",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   105,
+   633,
+   470,
+   696
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q12-d-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q12-d-2-scheme.png",
+  "md5": "4ec7ef99cc39464b551db5897908e0f3",
+  "alt": "The marking scheme's working: CH4(g) → C(s) + 2H2(g), ΔH = 74.6 kJ mol⁻¹, …3; C(s) + 1½H2(g) + ½Cl2(g) → CH3Cl(g), ΔH = –81.9 kJ mol⁻¹, …3; ½H2(g) + ½Cl2(g) → HCl(g), ΔH = –92.3 kJ mol⁻¹, …3; added: CH4(g) + Cl2(g) → CH3Cl(g) + HCl(g), ΔH = –99.6 kJ mol⁻¹, …3.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q12(d) — Use the heats of formation above to calculate",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 33,
+  "sourceRect": [
+   52,
+   272,
+   545,
+   344
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q12-d-3-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q12-d-3-paper.png",
+  "md5": "34c75ad9acffe2b346c315b3dca26e50",
+  "alt": "The paper's three heats of formation for Q12(d): ½H2(g) + ½Cl2(g) → HCl(g), ΔH = –92.3 kJ mol⁻¹; C(s) + 2H2(g) → CH4(g), ΔH = –74.6 kJ mol⁻¹; C(s) + 1½H2(g) + ½Cl2(g) → CH3Cl(g), ΔH = –81.9 kJ mol⁻¹.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q12(d) — Is this reaction exothermic or endothermic",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   105,
+   633,
+   470,
+   696
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q2-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q2-b-ii-scheme.png",
+  "md5": "2e5c471c2b97ec9e2f0c834296da5e20",
+  "alt": "The marking scheme's completed table, 1/m (kg⁻¹) 0.25, 0.29, 0.33, 0.4, 0.5 and 0.67 under the masses 4.0 to 1.5 kg, and its graph of a (m s⁻²), 0 to 2.5, against 1/m (kg⁻¹), 0 to 0.8: six points on a straight line rising from about 0.75 at 0.25 to 2.0 at 0.67.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q2(b)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   78,
+   424,
+   508,
+   730
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q3-e-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q3-e-scheme.png",
+  "md5": "58602296e1224d655917a49cc25b97c7",
+  "alt": "The marking scheme's ray diagram: an upright object arrow in front of a convex mirror; two rays from its tip strike the mirror and reflect outwards, and dashed lines traced back from them meet behind the mirror at a smaller upright image, labelled image.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q3(e) — Draw a ray diagram to show image formation",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   160,
+   538,
+   432,
+   672
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q6-a-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q6-a-2-scheme.png",
+  "md5": "29180964a3c2e9b9be5199a6b4d733f0",
+  "alt": "The marking scheme's equation, F = GMm/d², …6, with its notes: [square omitted …(−3)][sum instead of product …(−3)] and [accept relationship between g and G / g = GM/d² for …(3)].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q6(a) — Write an equation for the size of this",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 16,
+  "sourceRect": [
+   52,
+   176,
+   545,
+   242
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q6-c-3-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q6-c-3-scheme.png",
+  "md5": "60dc5aebb793fb58905c0aa07fda06c8",
+  "alt": "The marking scheme's equation: krypton-85 (mass number 85, atomic number 36) gives rubidium-85 (mass number 85, atomic number 37) plus an electron (mass number 0, atomic number −1).",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q6(c) — Write a nuclear equation to represent the beta‐decay",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 18,
+  "sourceRect": [
+   52,
+   194,
+   170,
+   214
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q6-d-3-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q6-d-3-scheme.png",
+  "md5": "c6b5e8270ffb6785e3f5e7a4111535c5",
+  "alt": "The marking scheme's field diagram: two positive charges side by side, field lines running out from each and curving away from the other, none crossing the space between them, arrows pointing outwards.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q6(d) — Draw a diagram to show the electrical field",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 19,
+  "sourceRect": [
+   279,
+   290,
+   428,
+   374
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q7-n-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-paper.png",
+  "md5": "726390a1a89085bdc280ad3952497835",
+  "alt": "Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on one corner, an OH group on the corner below it, and on a third corner a carbon double-bonded to O and bonded to H.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q7(n)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   398,
+   624,
+   562,
+   725
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q7-n-i-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-scheme.png",
+  "md5": "5835e076150ac58e8d84fe279ed92b1c",
+  "alt": "The marking scheme's drawing of vanillin with a circle drawn round the C=O carbon and its double-bonded oxygen, with the H on that carbon.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q7(n)(i)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 21,
+  "sourceRect": [
+   318,
+   445,
+   502,
+   546
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q7-n-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-ii-paper.png",
+  "md5": "726390a1a89085bdc280ad3952497835",
+  "alt": "Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on one corner, an OH group on the corner below it, and on a third corner a carbon double-bonded to O and bonded to H.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q7(n)(ii)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   398,
+   624,
+   562,
+   725
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q7-o-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-o-scheme.png",
+  "md5": "9615737bf0eb474964778259feea319c",
+  "alt": "The marking scheme's lines: C6H6 + 7½O2 → 6CO2 + 3H2O / 2C6H6 + 15O2 → 12CO2 + 6H2O, then \"formulae …3\" and \"balanced …3\".",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q7(o)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 21,
+  "sourceRect": [
+   52,
+   563,
+   540,
+   605
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q8-c-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q8-c-scheme.png",
+  "md5": "a3bccdb5a216630c4fdcad60d0d3370d",
+  "alt": "The marking scheme's graph of electronegativity, 0 to 4.5, against atomic number, 0 to 10: seven points from about 1.0 at 3 to 4.0 at 9, joined by straight lines rising steadily.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q8(c) — Draw a graph to show the relationship between",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 23,
+  "sourceRect": [
+   133,
+   250,
+   440,
+   493
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-hl-q9-a-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q9-a-paper.png",
+  "md5": "aa81de5264f260af2da579b1cdfd29c9",
+  "alt": "The paper's sentence for Question 9, with the words \"weak acid\", \"monoprotic\" and \"standard solution\" underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q9(a)",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   80,
+   55,
+   545,
+   117
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q9-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q9-b-paper.png",
+  "md5": "bdacefe98dab1029f8256b279fd66a4b",
+  "alt": "Figure 13: a hazard symbol in a diamond: liquid dripping from two test tubes onto a bar and onto a hand, each marked as being eaten away.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q9(b) — Identify the hazard symbol in Figure 13 used",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   420,
+   135,
+   550,
+   264
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q9-c-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q9-c-2-paper.png",
+  "md5": "2da20e36df4e58c24e7d98e383f7bf87",
+  "alt": "Figure 14: a long, narrow glass tube with a bulb near its top, labelled X; beside it a round rubber bulb with three valves, labelled Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q9(c) — Describe how X was rinsed before use",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   395,
+   280,
+   552,
+   630
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q9-c-3-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q9-c-3-paper.png",
+  "md5": "2da20e36df4e58c24e7d98e383f7bf87",
+  "alt": "Figure 14: a long, narrow glass tube with a bulb near its top, labelled X; beside it a round rubber bulb with three valves, labelled Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q9(c) — What is the advantage of attaching a suction",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   395,
+   280,
+   552,
+   630
+  ]
+ },
+ "physics-and-chemistry-2017-hl-q9-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q9-c-paper.png",
+  "md5": "2da20e36df4e58c24e7d98e383f7bf87",
+  "alt": "Figure 14: a long, narrow glass tube with a bulb near its top, labelled X; beside it a round rubber bulb with three valves, labelled Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 HL Q9(c) — The equipment in Figure 14 is used to",
+  "year": 2017,
+  "level": "higher",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023ALP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   395,
+   280,
+   552,
+   630
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q1-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q1-c-paper.png",
+  "md5": "676aa6166a2c90d1cd6a5f0891408bee",
+  "alt": "The paper's line for Q1(c): In the equation g = GM over d squared, set as a fraction, what does d represent?",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q1(c)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   98,
+   232,
+   345,
+   258
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q1-l-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q1-l-paper.png",
+  "md5": "19f6527219ea4d7f85f04e030428fc42",
+  "alt": "Figure 4: a straight vertical wire passing through the centre of three flat concentric circles drawn in perspective around it, the magnetic field lines, each with an arrowhead.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q1(l)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 2,
+  "sourceRect": [
+   432,
+   605,
+   568,
+   714
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q1-l-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q1-l-scheme.png",
+  "md5": "ca635530a476bde04a397520c872e1b5",
+  "alt": "The marking scheme's Figure 4 completed: the vertical wire through the circular field lines, with an arrowhead drawn at its top end pointing up.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q1(l)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   338,
+   200,
+   505,
+   338
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q10-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-b-ii-paper.png",
+  "md5": "ff606501c12776d8f2e0f4482d8027f3",
+  "alt": "Figure 17: two pieces of glassware. A, a funnel, wide at the top narrowing to a stem. B, a pipette, a long tube with a bulb in its middle and a mark near its top, labelled 20 cm3.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(b)(ii)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   436,
+   100,
+   576,
+   350
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q10-b-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-b-iii-paper.png",
+  "md5": "ff606501c12776d8f2e0f4482d8027f3",
+  "alt": "Figure 17: two pieces of glassware. A, a funnel, wide at the top narrowing to a stem. B, a pipette, a long tube with a bulb in its middle and a mark near its top, labelled 20 cm3.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(b)(iii)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   436,
+   100,
+   576,
+   350
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q10-b-iv-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-b-iv-paper.png",
+  "md5": "ff606501c12776d8f2e0f4482d8027f3",
+  "alt": "Figure 17: two pieces of glassware. A, a funnel, wide at the top narrowing to a stem. B, a pipette, a long tube with a bulb in its middle and a mark near its top, labelled 20 cm3.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(b)(iv)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   436,
+   100,
+   576,
+   350
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q10-b-v-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-b-v-paper.png",
+  "md5": "ff606501c12776d8f2e0f4482d8027f3",
+  "alt": "Figure 17: two pieces of glassware. A, a funnel, wide at the top narrowing to a stem. B, a pipette, a long tube with a bulb in its middle and a mark near its top, labelled 20 cm3.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(b)(v)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   436,
+   100,
+   576,
+   350
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q10-b-vi-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-b-vi-paper.png",
+  "md5": "ff606501c12776d8f2e0f4482d8027f3",
+  "alt": "Figure 17: two pieces of glassware. A, a funnel, wide at the top narrowing to a stem. B, a pipette, a long tube with a bulb in its middle and a mark near its top, labelled 20 cm3.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(b)(vi)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   436,
+   100,
+   576,
+   350
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q10-c-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q10-c-scheme.png",
+  "md5": "6534a64fa2914aadd40f39d516d00e82",
+  "alt": "The marking scheme's working: the formula V1M1 over n1 equals V2M2 over n2, …6; then 23.6 × 0.15 over 1 equals 20 × M2 over 1, or (M2 =) 0.177 – 0.18 (mole/l), …3; [correct formula, incorrect substitution …(6) max].",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q10(c)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 25,
+  "sourceRect": [
+   45,
+   124,
+   545,
+   205
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q11-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q11-paper.png",
+  "md5": "e27557587aa5f5d1e3c29b1886ec1639",
+  "alt": "Figure 19: a hazard symbol, a black flame on a white square standing on one corner, inside a red border.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q11 — What does this symbol tell you about butane",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 9,
+  "sourceRect": [
+   430,
+   645,
+   560,
+   782
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q12-b-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q12-b-paper.png",
+  "md5": "994cca714930f5efdd96f0ef7b85044e",
+  "alt": "Figure 21: a dropping funnel with a tap above a conical flask; a delivery tube from the flask's side arm runs to an upturned gas jar. A points at the liquid in the funnel; B at the lumps of solid in the bottom of the flask.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q12(b)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   180,
+   395,
+   450,
+   616
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q12-c-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q12-c-2-paper.png",
+  "md5": "9dddf1178b14f4d61b5afb8379010a70",
+  "alt": "The paper's table for Q12(c): the simplest hydride of carbon, nitrogen, oxygen and chlorine. Name of hydride: blank, ammonia, blank, hydrogen chloride. Formula of hydride: CH4, blank, blank, blank.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q12(c) — Identify in your table (i) an acidic hydride",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   84,
+   125,
+   535,
+   226
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q12-c-3-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q12-c-3-scheme.png",
+  "md5": "dfa8c9deda5340d589fd4aac8444d200",
+  "alt": "The marking scheme's three diagrams of methane: a structural formula with C joined by single lines to four H atoms; a dot and cross diagram with a pair of electrons, a dot and a cross, between C and each H; and a shell diagram, a central atom with four outer circles each sharing a dot and a cross with it.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q12(c) — Draw a diagram to show the bonding in",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 29,
+  "sourceRect": [
+   75,
+   526,
+   470,
+   606
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q12-c-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q12-c-paper.png",
+  "md5": "9dddf1178b14f4d61b5afb8379010a70",
+  "alt": "The paper's table for Q12(c): the simplest hydride of carbon, nitrogen, oxygen and chlorine. Name of hydride: blank, ammonia, blank, hydrogen chloride. Formula of hydride: CH4, blank, blank, blank.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q12(c) — Copy the table above and complete it by",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 11,
+  "sourceRect": [
+   84,
+   125,
+   535,
+   226
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q12-c-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q12-c-scheme.png",
+  "md5": "0d98e7d5e73e3953c4adca2c20d40cf0",
+  "alt": "The marking scheme's table with the missing entries filled in. Name of hydride: methane under carbon, water under oxygen. Formula of hydride: NH3 under nitrogen, H2O under oxygen, HCl under chlorine.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q12(c) — Copy the table above and complete it by",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 29,
+  "sourceRect": [
+   95,
+   290,
+   535,
+   400
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q3-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q3-2-paper.png",
+  "md5": "3116e120a2eba4a975bfaf791bd50084",
+  "alt": "Figure 7: a laser beam drawn as a downward arrow at the upper left, pointing at a slanted, hatched mirror; two horizontal lines, one above the other, run right towards a second slanted, hatched mirror at the upper right; X is marked below and to the right of the second mirror.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q3 — Copy and complete Figure 7 to show the",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 3,
+  "sourceRect": [
+   418,
+   505,
+   576,
+   640
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q3-2-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q3-2-scheme.png",
+  "md5": "8c85e9b710e4c6fd6c82f8b3b8b1e7f6",
+  "alt": "The marking scheme's Figure 7 completed: the laser beam comes down onto the first mirror, turns through 90° and travels right between the two horizontal lines to the second mirror, where it turns down through 90° towards X.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q3 — Copy and complete Figure 7 to show the",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 10,
+  "sourceRect": [
+   318,
+   302,
+   490,
+   434
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q4-a-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q4-a-2-paper.png",
+  "md5": "649fedfa8b569e23112f7ff6af8dc8f8",
+  "alt": "Figure 9: a graph of volume (cm3) on the vertical axis against temperature (K) on the horizontal axis; a straight line rises from the corner where the axes meet; an arrow labelled A points at that corner.",
+  "lettersVisible": [
+   "A"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q4(a) — What is the value of A on the",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   378,
+   55,
+   562,
+   212
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q4-a-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q4-a-paper.png",
+  "md5": "649fedfa8b569e23112f7ff6af8dc8f8",
+  "alt": "Figure 9: a graph of volume (cm3) on the vertical axis against temperature (K) on the horizontal axis; a straight line rises from the corner where the axes meet; an arrow labelled A points at that corner.",
+  "lettersVisible": [
+   "A"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q4(a) — What term is given to the temperature at",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   378,
+   55,
+   562,
+   212
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-a-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-a-2-paper.png",
+  "md5": "79ebad9717c5dc855505aa2528b3007e",
+  "alt": "The paper's table for Q5(a): kilowatt hours (kW h) 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 2.8 against time (hours) 0, 1, 2, 3, 4, 5, 6, 7.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(a) — From your graph estimate the number of kilowatt",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   85,
+   372,
+   525,
+   442
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-a-4-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-a-4-paper.png",
+  "md5": "79ebad9717c5dc855505aa2528b3007e",
+  "alt": "The paper's table for Q5(a): kilowatt hours (kW h) 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 2.8 against time (hours) 0, 1, 2, 3, 4, 5, 6, 7.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(a) — What is the power rating of the appliance",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   85,
+   372,
+   525,
+   442
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-a-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-a-paper.png",
+  "md5": "79ebad9717c5dc855505aa2528b3007e",
+  "alt": "The paper's table for Q5(a): kilowatt hours (kW h) 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 2.8 against time (hours) 0, 1, 2, 3, 4, 5, 6, 7.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(a) — Draw a graph of kilowatt hours (y‐axis) against",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   85,
+   372,
+   525,
+   442
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-b-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-b-2-paper.png",
+  "md5": "c3e97b302f5c5fe28c6402414dfda773",
+  "alt": "The paper's sentence for Q5(b): In an electrical circuit resistors are used to control the current. The words electrical circuit are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(b) — What is meant by the underlined term",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   98,
+   572,
+   470,
+   590
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-b-i-paper.png",
+  "md5": "3986b67b938a3e8d4262a2aedcd7b69a",
+  "alt": "Figure 10: on the left, A, two 100 Ω resistors side by side in two branches joined at a dot at each end; on the right, B, two 100 Ω resistors one after the other in one line.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(b)(i)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   140,
+   630,
+   530,
+   716
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-b-ii-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-b-ii-2-paper.png",
+  "md5": "3986b67b938a3e8d4262a2aedcd7b69a",
+  "alt": "Figure 10: on the left, A, two 100 Ω resistors side by side in two branches joined at a dot at each end; on the right, B, two 100 Ω resistors one after the other in one line.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(b)(ii) — A potential difference of 5 V is then",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   140,
+   630,
+   530,
+   716
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q5-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q5-b-ii-paper.png",
+  "md5": "3986b67b938a3e8d4262a2aedcd7b69a",
+  "alt": "Figure 10: on the left, A, two 100 Ω resistors side by side in two branches joined at a dot at each end; on the right, B, two 100 Ω resistors one after the other in one line.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q5(b)(ii) — series arrangement in B",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 4,
+  "sourceRect": [
+   140,
+   630,
+   530,
+   716
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q6-c-3-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q6-c-3-paper.png",
+  "md5": "f7af4b03a1117895b0480c93257e82fb",
+  "alt": "Figure 12: a rod held slanting down towards two touching spheres on insulated stands; the sphere nearer the rod is marked X and the other Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q6(c) — State the net charge on sphere X and",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   215,
+   165,
+   375,
+   297
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q6-c-4-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q6-c-4-paper.png",
+  "md5": "f7af4b03a1117895b0480c93257e82fb",
+  "alt": "Figure 12: a rod held slanting down towards two touching spheres on insulated stands; the sphere nearer the rod is marked X and the other Y.",
+  "lettersVisible": [
+   "X",
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q6(c) — What is the net charge on sphere Y",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   215,
+   165,
+   375,
+   297
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q6-d-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q6-d-paper.png",
+  "md5": "eceb4f718b446748975e2bf76cdf9a30",
+  "alt": "The paper's table for Q6(d): seven descriptions lettered A to G. A, part of the electromagnetic spectrum that has a heating effect; B, the change in direction of light which can occur when light moves to a denser medium; C, a type of wave motion; D, where parallel rays meet after passing through a convex lens; E, a phenomenon which occurs when two or more waves meet; F, the splitting of light into its component colours; G, the distance between two consecutive crests of a wave.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q6(d) — In your answerbook match each term below with",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 6,
+  "sourceRect": [
+   88,
+   440,
+   562,
+   617
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q7-e-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-e-i-paper.png",
+  "md5": "48c8a4680cf4f9426236f602b8735d4e",
+  "alt": "The paper's symbol for potassium in Q7(e): K with mass number 39 and atomic number 19.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q7(e)(i)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   449,
+   314,
+   482,
+   336
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q7-e-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-e-ii-paper.png",
+  "md5": "48c8a4680cf4f9426236f602b8735d4e",
+  "alt": "The paper's symbol for potassium in Q7(e): K with mass number 39 and atomic number 19.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q7(e)(ii)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   449,
+   314,
+   482,
+   336
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q7-k-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-k-paper.png",
+  "md5": "fde0183281fab45234d4bb85d4943635",
+  "alt": "Figure 15: a regular hexagon with a circle drawn inside it.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q7(k)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   448,
+   539,
+   545,
+   618
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q7-o-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-paper.png",
+  "md5": "970153bba3496fafc879eb4853915f24",
+  "alt": "Figure 16: the structural formula of ethanol, H–C–C–O–H in a row, with an H above and below each carbon atom.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q7(o)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 7,
+  "sourceRect": [
+   440,
+   652,
+   548,
+   734
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q7-o-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-scheme.png",
+  "md5": "b31a897e2fc1ec977547903e787985b5",
+  "alt": "The marking scheme's Figure 16 completed: the structural formula of ethanol with a circle drawn around the OH group on the right.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q7(o)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 20,
+  "sourceRect": [
+   298,
+   452,
+   470,
+   566
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q8-a-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-a-2-paper.png",
+  "md5": "5a130c32e90c6abe8f075f1901167d11",
+  "alt": "The paper's line for Q8(a): The element gallium (Ga) exists as two isotopes, Ga with mass number 69 and atomic number 31 and Ga with mass number 71 and atomic number 31; the words element and isotopes are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(a) — What is meant by each of the underlined",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   98,
+   70,
+   450,
+   90
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-a-3-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-a-3-paper.png",
+  "md5": "5a130c32e90c6abe8f075f1901167d11",
+  "alt": "The paper's line for Q8(a): The element gallium (Ga) exists as two isotopes, Ga with mass number 69 and atomic number 31 and Ga with mass number 71 and atomic number 31; the words element and isotopes are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(a) — State the number of neutrons in each of",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   98,
+   70,
+   450,
+   90
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-a-4-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-a-4-paper.png",
+  "md5": "e562b844ce56e3533fe0967d594d5c0c",
+  "alt": "The paper's line for Q8(a): A sample of gallium consists of 60% Ga with mass number 69 and atomic number 31 and 40% Ga with mass number 71 and atomic number 31.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(a) — Calculate the relative atomic mass (Ar) of this",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   98,
+   119,
+   420,
+   135
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-b-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-b-i-paper.png",
+  "md5": "15fa85ee26af85e64bf89c516165033b",
+  "alt": "The paper's table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. B: 0, 100. C: 730, 1380. D: –183, –162.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(b)(i)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   125,
+   220,
+   410,
+   322
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-b-ii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-b-ii-paper.png",
+  "md5": "15fa85ee26af85e64bf89c516165033b",
+  "alt": "The paper's table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. B: 0, 100. C: 730, 1380. D: –183, –162.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(b)(ii)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   125,
+   220,
+   410,
+   322
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-b-ii-scheme": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-b-ii-scheme.png",
+  "md5": "9acb7e79e1d40021efe35ebf9fa547a0",
+  "alt": "The marking scheme's drawing of the test: a battery, a bulb and a switch in a circuit with two electrodes dipping into a beaker, labelled solution of C in water / molten C.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(b)(ii)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 22,
+  "sourceRect": [
+   255,
+   104,
+   480,
+   310
+  ],
+  "solution": true
+ },
+ "physics-and-chemistry-2017-ol-q8-b-iii-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-b-iii-2-paper.png",
+  "md5": "15fa85ee26af85e64bf89c516165033b",
+  "alt": "The paper's table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. B: 0, 100. C: 730, 1380. D: –183, –162.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(b)(iii) — What do the low values of the melting",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   125,
+   220,
+   410,
+   322
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q8-b-iii-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q8-b-iii-paper.png",
+  "md5": "15fa85ee26af85e64bf89c516165033b",
+  "alt": "The paper's table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. B: 0, 100. C: 730, 1380. D: –183, –162.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q8(b)(iii) — What is the difference (in °C) between the",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   125,
+   220,
+   410,
+   322
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q9-a-i-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q9-a-i-paper.png",
+  "md5": "4c0d4f9e1c3dbc01d4178c08e8b80bf8",
+  "alt": "The paper's sentence for Q9(a): When sodium metal reacts with chlorine gas, sodium is oxidised and chlorine is reduced. The words oxidised and reduced are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q9(a)(i)",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   98,
+   467,
+   560,
+   487
+  ]
+ },
+ "physics-and-chemistry-2017-ol-q9-b-2-paper": {
+  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q9-b-2-paper.png",
+  "md5": "de92f5f4b675527489c7707fcc11a4c7",
+  "alt": "The paper's sentence for Q9(b): Sulfuric acid is a strong acid commonly used in school laboratories. The words strong acid are underlined.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2017 OL Q9(b) — What is meant by the underlined term",
+  "year": 2017,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+  "sourceDocument": "LC023GLP000EV.pdf",
+  "sourcePage": 8,
+  "sourceRect": [
+   98,
+   647,
+   470,
+   667
+  ]
+ },
  "physics-and-chemistry-2018-hl-q1-k-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q1-k-paper.png",
   "md5": "766f5c5303d946ed4abe639f7d059eba",

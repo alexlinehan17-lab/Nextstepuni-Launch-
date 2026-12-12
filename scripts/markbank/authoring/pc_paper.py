@@ -230,7 +230,12 @@ class Paper:
                 # mains supply". (A table's cells are labels too, and stay: only an echo is dropped.)
                 continue
             if i == first or i == last:
-                spans = [m.span() for m in re.finditer(r'[A-Za-z0-9\u00b2\u00b3\u00b9À-ɏͰ-Ͽ⁰-₟]+', t)]
+                # (F6, F10: a vulgar fraction is a word's too, "½mv²", "½H₂ + ½Cl₂ → HCl" (2016 and 2017 Higher): left
+                # out of the runs, it shifted the token-to-text map and the lift lost the "½" it opens on. Outside the
+                # live sittings.)
+                word = r'[A-Za-z0-9\u00b2\u00b3\u00b9À-ɏͰ-Ͽ⁰-₟]+' if self.year in LIVE_YEARS \
+                    else r'[A-Za-z0-9\u00b2\u00b3\u00b9\u00bc-\u00beÀ-ɏͰ-Ͽ⁰-₟\u2150-\u215e]+'
+                spans = [m.span() for m in re.finditer(word, t)]
                 # Map tokens to character spans by folding each run.
                 runs = []
                 for a, b in spans:
