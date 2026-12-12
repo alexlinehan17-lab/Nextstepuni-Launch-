@@ -32005,7 +32005,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q1-m-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q1-m-scheme.png",
-          "srcHash": "307dfa773e3fdab39fb65b9446439c12",
+          "srcHash": "54a3dc1664e069d65793b563f2d4e628",
           "alt": "The marking scheme's drawing: a vertical wire with an arrow pointing up passes through a sheet; around the wire on the sheet, four concentric circles with arrows going anticlockwise.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -32175,7 +32175,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q10-e-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q10-e-scheme.png",
-          "srcHash": "6d2f4b488a9efa9e3a63f2b18e3d1645",
+          "srcHash": "5c77f7c01d703e7211f404da6cd8bf37",
           "alt": "The marking scheme's answer: I⁻ // I⁻ – e⁻ // 2I⁻ // 2I⁻ – 2e⁻, …3; (→ I + e⁻) → ½I2 + e⁻ // (→ I) → ½I2 // (→ 2I + 2e⁻) → I2 + 2e⁻ // (→ 2I) → I2, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -32756,7 +32756,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q2-b-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q2-b-scheme.png",
-          "srcHash": "00b4b32726a4184f0da601fb031f464c",
+          "srcHash": "a13f5a7a5f9b0e58bf199fb61abf8653",
           "alt": "The marking scheme's answer: F ∝ // F = // F =, …3; (mv – mu) over t // k(mv – mu) over t, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -32930,7 +32930,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q3-c-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q3-c-scheme.png",
-          "srcHash": "296e5ae2adfbbb64ab504b218aed54f7",
+          "srcHash": "4d32880c0900b976ee3b45117e56d750",
           "alt": "The marking scheme's diagram: a light source, a lens, a triangular prism, a second lens and a screen, with the beam drawn through them.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33152,7 +33152,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-hl-q4-c-i-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q4-c-i-paper.png",
-          "srcHash": "ec43874b7007acfb8e668b1c3e034167",
+          "srcHash": "07efd27848ac5aabee529b769ee85653",
           "alt": "The paper's table: temperature (°C) –13, 17, 37, 57, 87, 117; volume (cm³) 800, 900, 960, 1020, 1110, 1200.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level examination paper — © State Examinations Commission",
@@ -33255,7 +33255,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q4-e-ii-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q4-e-ii-scheme.png",
-          "srcHash": "a5312af02c75f07183877b91f0c326ec",
+          "srcHash": "7dc310fa66b85f0f0ee62bd541aa3d0b",
           "alt": "The marking scheme's answer: θ = (pθ – p0) over (p100 – p0) × 100 / θ = (Xθ – X0) over (X100 – X0) × 100, …3; [pressure differences inverted (–1)].",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33308,7 +33308,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q5-b-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q5-b-scheme.png",
-          "srcHash": "a156ba861d76838755acf8e2cf644ab1",
+          "srcHash": "1ab871acf8dd47965db20d5bacc6fc54",
           "alt": "The marking scheme's diagram: a coil in water in an insulated container, with a thermometer in the water; the coil is wired to a battery through a variable resistor and an ammeter.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33377,7 +33377,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q5-d-i-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q5-d-i-scheme.png",
-          "srcHash": "4c99e15f20e042e20384036f4f7991e9",
+          "srcHash": "577e84d81f250dc3d43895a61a89cb22",
           "alt": "The marking scheme's working: V = IR / V over I = R / I = V over R, …3; I = 2.8 over 64 = 0.04375 A, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33457,7 +33457,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q6-a-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-a-2-scheme.png",
-          "srcHash": "e608ac248a6dee3816b08a43aac3aa97",
+          "srcHash": "c9031b1c3c2dfba7072adbab964870ee",
           "alt": "The marking scheme's working: c = fλ, …3; f = c over λ = 3 × 10⁸ over 2.0 × 10⁻⁷ Hz = 1.5 × 10¹⁵ Hz, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33551,7 +33551,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q6-b-3-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-b-3-scheme.png",
-          "srcHash": "ee505b78e6b644c2b87502d3bdc405d0",
+          "srcHash": "ca3298f1ae308fb6ed7ca4ad2b9aa6bd",
           "alt": "The marking scheme's working: GM over d² = g, …3; 8.61 = 6.6742 × 10⁻¹¹ × 5.97 × 10²⁴ over d², …7; d = 6.80 × 10⁶ m, …3; r = 6.80 × 10⁶ – 6.37 × 10⁶ = 4.3 × 10⁵ m = 430 km, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -33686,7 +33686,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-hl-q6-d-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-paper.png",
-          "srcHash": "d0c0b90cad4cb9144d1c743e7527fc6d",
+          "srcHash": "b14ba4dc66159a7104fcde5266b67bce",
           "alt": "The paper's equation: hydrogen-3 (atomic number 1) plus hydrogen-2 (1) gives helium-4 (2), a neutron and energy.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level examination paper — © State Examinations Commission",
@@ -33709,7 +33709,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-hl-q6-d-2-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-2-paper.png",
-          "srcHash": "d0c0b90cad4cb9144d1c743e7527fc6d",
+          "srcHash": "b14ba4dc66159a7104fcde5266b67bce",
           "alt": "The paper's equation: hydrogen-3 (atomic number 1) plus hydrogen-2 (1) gives helium-4 (2), a neutron and energy.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level examination paper — © State Examinations Commission",
@@ -33749,7 +33749,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-hl-q6-d-4-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-4-paper.png",
-          "srcHash": "4128e27e26ed2abb94a155a587d3cef9",
+          "srcHash": "86148a3087e8970eaf07e87597b6936e",
           "alt": "The paper's equation: lithium-7 (atomic number 3) plus hydrogen-1 (1) gives two helium-4 (2) nuclei and energy.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level examination paper — © State Examinations Commission",
@@ -33965,7 +33965,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q7-k-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q7-k-scheme.png",
-          "srcHash": "069b35606701c1c2507d48749cab67a1",
+          "srcHash": "b5f3202c8ab3ad72f8d0b74caca2dc2e",
           "alt": "The marking scheme's answer: (i) sodium oxide or Na2O, lithium oxide or Li2O, magnesium oxide or MgO, etc; (ii) aluminium oxide or Al2O3, zinc oxide or ZnO, water or H2O etc; first correct …5, second correct …1.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -34012,7 +34012,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q7-m-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q7-m-scheme.png",
-          "srcHash": "98122bda9f727db86754e40911fa93f6",
+          "srcHash": "2699be27d9bf9e1fab7b914b8d1f1a06",
           "alt": "The marking scheme's drawing: benzocaine, a benzene ring with H2N on one side and C(=O)–O–CH2–CH3 on the other, the C=O group circled.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -34371,7 +34371,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-hl-q9-e-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q9-e-scheme.png",
-          "srcHash": "bdbda73c36142a762d7184b75b380ad7",
+          "srcHash": "218e2b48989c91d97f72beab5a72da04",
           "alt": "The marking scheme's answer: pH = – log [H⁺] / hydrogen ion concentration; …3 for each line.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -34397,7 +34397,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-hl-q9-e-2-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q9-e-2-paper.png",
-          "srcHash": "63ea416d7169d40e6e1805d41489e4fc",
+          "srcHash": "0a50917e6c029f128403db1872b3a794",
           "alt": "The paper's table: volume (cm³) of NH4OH added 0.0, 6.0, 10.0, 11.0, 11.7, 12.0, 12.2, 12.4, 12.9, 15.0, 20.0, 22.0; pH 1.0, 1.2, 1.5, 1.7, 2.0, 2.7, 4.7, 7.2, 8.0, 8.6, 8.8, 9.0.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level examination paper — © State Examinations Commission",
@@ -34472,7 +34472,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q1-c-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-c-scheme.png",
-          "srcHash": "3576e1ea912cd27bf242c2e690f90c2e",
+          "srcHash": "51b880f0c12f88ee86e391f0fd9414d1",
           "alt": "The marking scheme's first working for Q1(c): E2 over E1 equals half m v2 squared over half m v1 squared, equals v2 squared over v1 squared, equals 1600 over 100 / E2 = 16 × E1.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -34509,7 +34509,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-hl-q1-e-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-e-paper.png",
-          "srcHash": "7ebd0945e79e9a8772a35d161d5ba284",
+          "srcHash": "77f47a64594b0c383c31ac2720faaa10",
           "alt": "Figure 1: a concave mirror on the left with its principal axis; along the axis the focus F, then an upright arrow O standing between F and C, then the centre of curvature C.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level examination paper — © State Examinations Commission",
@@ -34518,7 +34518,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q1-e-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-e-scheme.png",
-          "srcHash": "8461e4c99dfd6446f2b716de2d34d0d2",
+          "srcHash": "a954eb0ddb91d24d8eee834b3017e79a",
           "alt": "The marking scheme's ray diagram: a concave mirror on the left, an upright object between the focus and the centre of curvature, two rays from the top of the object reflected by the mirror and crossing beyond the centre of curvature, where a larger inverted image is drawn.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -34986,7 +34986,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q11-b-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q11-b-2-scheme.png",
-          "srcHash": "17238c4d21391cb904734b70ad31c800",
+          "srcHash": "b7f386f10da93524fd61f75b818c7f49",
           "alt": "The marking scheme's three alkenes: but-1-ene or 1-butene, …3, CH2=CHCH2CH3 or its skeletal formula or its full structural formula, …3; but-2-ene or 2-butene, …3, CH3CH=CHCH3 or its skeletal or full structural formula, …3; methyl propene, …3, CH3C(CH3)CH2 or its skeletal or full structural formula, …3; [any two correct names and corresponding structures].",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -35138,7 +35138,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q12-a-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q12-a-2-scheme.png",
-          "srcHash": "2547cc313f644c18aaca6b6d3e8e0f94",
+          "srcHash": "bd45d06add1af404612d3624bc989661",
           "alt": "The marking scheme's sketch of a p-orbital: two lobes meeting at a point, one above the other, like a figure of eight.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -35813,7 +35813,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q3-c-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q3-c-scheme.png",
-          "srcHash": "3f4813fe2f52c20034b597515606c884",
+          "srcHash": "b659acd41447af770c680c9b56e79e59",
           "alt": "The marking scheme's table: sin i 0.09, 0.26, 0.42, 0.57, 0.71, 0.81, 0.89; sin r 0.05, 0.17, 0.29, 0.39, 0.47, 0.54, 0.59.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -35871,7 +35871,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q3-d-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q3-d-scheme.png",
-          "srcHash": "1c9e1626b7abdb4ba40044b8a3d0fe82",
+          "srcHash": "5caeb251b90da48d2bf7ec1960c88ffd",
           "alt": "The marking scheme's answer to Q3(d): choose two points on the graph (x1, y1) and (x2, y2) and calculate y2 − y1, …3; calculate x2 − x1, …3; slope = (y2 − y1) over (x2 − x1) = approx 1.5, …3; [accept values 1.48 – 1.52].",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36069,7 +36069,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q4-c-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q4-c-2-scheme.png",
-          "srcHash": "3c97fc36f2e49fa52b62950443c71599",
+          "srcHash": "ef0f384f6abee8c09465228486dbe5b2",
           "alt": "The marking scheme's answer: T over T_tp = P_t over P_tp, …3; T over 273.16 = 9.0 × 10⁻³ over 8.25 × 10⁻³ = 9.0 over 8.25; ⇒ T = 9.0 × 273.16 over 8.25 = 298 K or 25 °C, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36199,7 +36199,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q5-c-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q5-c-scheme.png",
-          "srcHash": "291e6f75a8469c5d146f9775e033067e",
+          "srcHash": "9b5c53b04b2934b366c7ff02f6f2cf3f",
           "alt": "The marking scheme's ratios: Np over Ns = Vp over Vs / Np over Ns = Is over Ip.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36400,7 +36400,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q6-a-ii-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-a-ii-scheme.png",
-          "srcHash": "550f15efc4f62da9854dac197b03e67c",
+          "srcHash": "291df4df4f6c7c4dbd3b1536c0735f98",
           "alt": "The marking scheme's substitution: F = 6.6742 × 10⁻¹¹ × 47.46 × 0.74 over 0.125², …3; = 1.5 × 10⁻⁷ N, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36461,7 +36461,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q6-b-3-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-b-3-scheme.png",
-          "srcHash": "5ce19ddcc34b36a3a9426570f5344fe0",
+          "srcHash": "c256d973e85757db85a80ab64e3d771f",
           "alt": "The marking scheme's working: 12 + 8 = 20 µF, …3; 1 over C = 1 over 20 + 1 over 4 = 3 over 10 ⇒ C = 3.33 µF, …3; [no unit or incorrect unit …(−1)]; [failure to invert 1 over C ...(−1)][reversal of formulae...(−3)].",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36542,7 +36542,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q6-c-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-c-2-scheme.png",
-          "srcHash": "a0e9058667b6dc5bbe2ed36b78ed3f84",
+          "srcHash": "58ebf74c6d030896f01b9d8850df2be2",
           "alt": "The marking scheme's working: nλ = d sin θ, …3; tan θ = 3.12 × 10⁻² over 2.4 = 0.013, …3; sin θ ≈ tan θ = 0.013 / tan⁻¹ = 0.7448° ⇒ sin θ = 0.013, …3; 6λ = 0.3 × 10⁻³ × 0.013, λ = 6.5 × 10⁻⁷ m or 650 nm, …3; [no unit or incorrect unit …(−1)][tan θ = 1.3 …(−1)]; or nλ = dx over D, …6; 6λ = 0.3 × 10⁻³ × 3.12 × 10⁻² over 2.4, …3; λ = 6.5 × 10⁻⁷ m or 650 nm, …3; [no unit or incorrect unit …(−1)][failure to convert mm to m...(−1)][failure to convert cm to m...(−1)].",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -36592,7 +36592,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-hl-q6-d-2-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-d-2-paper.png",
-          "srcHash": "c43dd0b7d5323601fd48a90f643362dd",
+          "srcHash": "2c39f2105c0ee6fb42fba36ac73c922e",
           "alt": "Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling from 20 at 0 days through marked points at about 10, 5 and 2.5; the paper's mark \"(15)\" for the part beside it.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level examination paper — © State Examinations Commission",
@@ -37159,7 +37159,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-hl-q9-b-2-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q9-b-2-paper.png",
-          "srcHash": "3c988c426d0655a49f0646568c4a2b90",
+          "srcHash": "2c160ddd46acc88e985db99f92da6d4c",
           "alt": "Figure 14: a pipette marked 25 cm³ with its graduation mark circled and drawn enlarged beside an eye level with it; in the enlarged view the curved surface of the liquid dips down to the mark line.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level examination paper — © State Examinations Commission",
@@ -37287,7 +37287,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-hl-q9-f-i-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q9-f-i-scheme.png",
-          "srcHash": "96c9ad6230c9a53f16f49c517263cc4a",
+          "srcHash": "6aa00722d69ea227a1473a3e19a1b7d4",
           "alt": "The marking scheme's answer to Q9(f)(i): M1V1 over n1 = M2V2 over n2 / 25 × M1 over 1 = 23.08 × 0.18 over 2 / (volume × molarity × proticity)1 = (volume × molarity × proticity)2, …3; (M1) = 0.083 (M), …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level marking scheme — © State Examinations Commission",
           "solution": true,

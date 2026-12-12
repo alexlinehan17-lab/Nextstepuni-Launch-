@@ -57,7 +57,7 @@ def _asking(fig, *letters):
 
 
 # Paper figures and lines (each crop opened and looked at).
-_F2 = {'page': 2, 'rect': (418, 268, 535, 362),
+_F2 = {'page': 2, 'rect': (418, 258, 535, 362),
        'alt': 'Figure 2: a rectangular glass block. A ray of light with an arrowhead comes down from the upper left to '
               'the top face at the point marked X, bends to run more steeply down through the block, and leaves through '
               'the bottom face, going on down to the right.',
@@ -67,7 +67,7 @@ _F5 = {'page': 3, 'rect': (420, 428, 488, 557),
               'left, one ray runs up to the mirror and one runs level to the foot of the mirror, each with an '
               'arrowhead.',
        'labels': [('O', 'the dot to the lower left of the mirror, the object', True)]}
-_F6 = {'page': 3, 'rect': (330, 595, 530, 700),
+_F6 = {'page': 3, 'rect': (330, 590, 540, 705),
        'alt': 'Figure 6: a concave mirror at the right, hatched on its back, on a horizontal axis. A short upright line, '
               'the pin, stands on the axis at the left, and a point marked F lies on the axis between the pin and the '
               'mirror.',
@@ -85,7 +85,7 @@ _Q6B = {'page': 5, 'rect': (98, 455, 520, 474),
 _F11 = {'page': 5, 'rect': (322, 488, 445, 630),
         'alt': 'Figure 11: four straight upright lines, the wavefronts, with an arrow running right through them towards '
                'a thick upright barrier on the right, broken in the middle by a narrow gap.'}
-_F12 = {'page': 5, 'rect': (178, 688, 455, 752),
+_F12 = {'page': 5, 'rect': (178, 691, 455, 754),
         'alt': 'Figure 12: a strip on a black background showing a row of bright upright bands, brightest in the middle '
                'and fading towards each end, with dark gaps between them.'}
 _Q6D = {'page': 6, 'rect': (98, 444, 520, 477),
@@ -109,14 +109,14 @@ _Q8C = {'page': 8, 'rect': (70, 307, 450, 327), 'prompt': True,
 _Q11 = {'page': 9, 'rect': (70, 510, 400, 530),
         'alt': 'The paper\'s sentence for Q11: Methane is the first member of the homologous series of alkanes. The '
                'words homologous series are underlined.'}
-_F20 = {'page': 10, 'rect': (372, 262, 565, 505),
+_F20 = {'page': 10, 'rect': (376, 224, 565, 505),
         'alt': 'Figure 20: on the left, a funnel with a tap fitted into a stoppered boiling tube held over a Bunsen '
                'burner, a dark lump at the bottom of the tube; a delivery tube runs from it into a second tube and on to '
                'a third tube on the right, marked SO2. B points to the funnel at the top; A points to the lump at the '
                'bottom of the first tube.',
         'labels': [('A', 'the lump at the bottom of the heated tube, below the funnel', True),
                    ('B', 'the liquid in the funnel with a tap, at the top of the heated tube', True)]}
-_T12C = {'page': 10, 'rect': (130, 512, 515, 678),
+_T12C = {'page': 10, 'rect': (126, 512, 515, 678),
          'alt': 'The paper\'s table for Q12(c): seven descriptions lettered A to G. A, group of atoms chemically combined '
                 'together; B, the type of bond where electrons are shared between atoms; C, the subatomic particle with a '
                 'negative charge; D, the type of attraction between water molecules; E, located in the nucleus of an '
@@ -141,7 +141,7 @@ LEDGER = {
     'Q1(n)': {'topic': P + '7-8'},
     # The answer is a drawing: its two criteria ("…5", "…1") and the scheme's drawing.
     'Q1(i)': {'rows': [('crit', 0, 5), ('crit', 1, 1)],
-              'solution': {'page': 5, 'rect': (228, 646, 382, 714),
+              'solution': {'page': 5, 'rect': (230, 649, 390, 730),
                            'alt': 'The marking scheme\'s drawing: a bar magnet, its left half grey and marked N, its '
                                   'right half white and marked S, with dashed field lines looping from end to end above '
                                   'and below it and lines spreading out from each end; the arrowheads point away from N '
@@ -194,7 +194,7 @@ LEDGER = {
         {'stem': ['A shoe shop uses plane mirrors to allow customers to look at shoes while trying them on.'],
          'question': 'Copy and complete Figure 5 to show how an image of object O is formed by a plane mirror.',
          'rows': [('crit', 3, 9), ('crit', [4, 5], 3)], 'qfigure': _F5,
-         'solution': {'page': 8, 'rect': (325, 295, 470, 460),
+         'solution': {'page': 8, 'rect': (325, 267, 470, 460),
                       'alt': 'The marking scheme\'s Figure 5 completed: the ray from O meets the mirror and is reflected '
                              'up and away to the upper left; a dotted line runs from where it meets the mirror back '
                              'behind the mirror to a point marked image, level with O.'},
@@ -347,7 +347,7 @@ LEDGER = {
         {'stem': ['Figure 11 shows a wavefront of monochromatic light approaching a single narrow slit.'],
          'question': 'Copy the diagram and show the path of the wavefront after passing through the slit.',
          'rows': [('crit', 3, 9)], 'qfigure': _F11,
-         'solution': {'page': 14, 'rect': (330, 215, 490, 336),
+         'solution': {'page': 14, 'rect': (330, 215, 497, 341),
                       'alt': 'The marking scheme\'s Figure 11 completed: the straight wavefronts and arrow on the left of '
                              'the barrier, and three curved wavefronts spreading out from the gap on its right, each an '
                              'arc centred on the gap.'}},
@@ -451,7 +451,7 @@ LEDGER = {
                                        'numbers priced "first two correct...2×5, second two correct ...2×3, third two '
                                        'correct ...2×1".'})],
          'qfigure': _Q8T,
-         'solution': {'page': 19, 'rect': (100, 336, 470, 400),
+         'solution': {'page': 19, 'rect': (98, 330, 490, 401),
                       'alt': 'The marking scheme\'s table completed. Lithium-6: atomic number 3, number of neutrons 3, '
                              'mass number 6. Lithium-7: atomic number 3, number of neutrons 4, mass number 7.'},
          'topic': P + '8-0'},
@@ -537,7 +537,7 @@ LEDGER = {
     # is shown.
     'Q10(e)': {'rows': [('pt', 0, 3, {'note': 'The scheme\'s formula is set as fractions, shown below.'}), ('pt', 2, 3),
                         ('pt', 3, 3, {'note': 0})],
-               'solution': {'page': 22, 'rect': (45, 337, 200, 386),
+               'solution': {'page': 22, 'rect': (45, 337, 200, 387),
                             'alt': 'The marking scheme\'s working: V1M1/n1 = V2M2/n2, …3; (18.6 × 0.15)/1 = (20 × '
                                    'M2)/1, …3.'}},
     'Q10(f)': {'rows': [('any', [0], 1, [6], {'sep': ','})]},

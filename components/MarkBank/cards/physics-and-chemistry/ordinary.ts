@@ -26693,7 +26693,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q1-d-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q1-d-paper.png",
-          "srcHash": "34fb021448502322215d7932da7e293d",
+          "srcHash": "4009679bcf05d1dc2cbe5921de89c7d1",
           "alt": "Figure 2: a rectangular glass block. A ray of light with an arrowhead comes down from the upper left to the top face at the point marked X, bends to run more steeply down through the block, and leaves through the bottom face, going on down to the right.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -26769,7 +26769,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-ol-q1-i-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q1-i-scheme.png",
-          "srcHash": "e864121524fa12f2bf6130407364562f",
+          "srcHash": "c47f1c5ad804190a89fca7c99abe22e0",
           "alt": "The marking scheme's drawing: a bar magnet, its left half grey and marked N, its right half white and marked S, with dashed field lines looping from end to end above and below it and lines spreading out from each end; the arrowheads point away from N and towards S.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -26979,7 +26979,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-ol-q10-e-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q10-e-scheme.png",
-          "srcHash": "d5ae42faaff7684b32cb7188893480f5",
+          "srcHash": "1939192d18d6ba9aa7b8bbc6e3fd9495",
           "alt": "The marking scheme's working: V1M1/n1 = V2M2/n2, …3; (18.6 × 0.15)/1 = (20 × M2)/1, …3.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -27277,7 +27277,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q12-b-i-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-b-i-paper.png",
-          "srcHash": "8289bdbc10a15b4bd4735ee7b92b5667",
+          "srcHash": "33c81d3247972de0da688cdcdfab236f",
           "alt": "Figure 20: on the left, a funnel with a tap fitted into a stoppered boiling tube held over a Bunsen burner, a dark lump at the bottom of the tube; a delivery tube runs from it into a second tube and on to a third tube on the right, marked SO2. B points to the funnel at the top; A points to the lump at the bottom of the first tube.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -27300,7 +27300,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q12-b-ii-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-b-ii-paper.png",
-          "srcHash": "8289bdbc10a15b4bd4735ee7b92b5667",
+          "srcHash": "33c81d3247972de0da688cdcdfab236f",
           "alt": "Figure 20: on the left, a funnel with a tap fitted into a stoppered boiling tube held over a Bunsen burner, a dark lump at the bottom of the tube; a delivery tube runs from it into a second tube and on to a third tube on the right, marked SO2. B points to the funnel at the top; A points to the lump at the bottom of the first tube.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -27323,7 +27323,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q12-c-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-c-paper.png",
-          "srcHash": "009d0e6397b4df07ad74cae1c093c8ee",
+          "srcHash": "cb18760b5cb01f45e4658a94e8a3591f",
           "alt": "The paper's table for Q12(c): seven descriptions lettered A to G. A, group of atoms chemically combined together; B, the type of bond where electrons are shared between atoms; C, the subatomic particle with a negative charge; D, the type of attraction between water molecules; E, located in the nucleus of an atom; F, a group of electrons not involved in bonding; G, the shape of the methane (CH4) molecule.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -27545,7 +27545,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-ol-q3-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q3-2-scheme.png",
-          "srcHash": "ae1183275ec83e2a4ff60a21e2bf41e6",
+          "srcHash": "06797cd02d7d733997f781240caee56d",
           "alt": "The marking scheme's Figure 5 completed: the ray from O meets the mirror and is reflected up and away to the upper left; a dotted line runs from where it meets the mirror back behind the mirror to a point marked image, level with O.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -27585,7 +27585,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q3-4-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q3-4-paper.png",
-          "srcHash": "d04cdffc13fdf3cb0a776a2c6f030173",
+          "srcHash": "923be3cdead497a04f18fde958d9e525",
           "alt": "Figure 6: a concave mirror at the right, hatched on its back, on a horizontal axis. A short upright line, the pin, stands on the axis at the left, and a point marked F lies on the axis between the pin and the mirror.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -28024,7 +28024,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-ol-q6-b-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q6-b-2-scheme.png",
-          "srcHash": "75ac36bdb405c8780ecccb4d45b36827",
+          "srcHash": "3ba6cdc2d66f9bcd8049773459fca219",
           "alt": "The marking scheme's Figure 11 completed: the straight wavefronts and arrow on the left of the barrier, and three curved wavefronts spreading out from the gap on its right, each an arc centred on the gap.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -28047,7 +28047,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q6-b-3-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q6-b-3-paper.png",
-          "srcHash": "97f826a2c798381197cbc89aaceda5cc",
+          "srcHash": "47f76218305b6454d147ad3da8af521f",
           "alt": "Figure 12: a strip on a black background showing a row of bright upright bands, brightest in the middle and fading towards each end, with dark gaps between them.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
@@ -28440,7 +28440,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2015-ol-q8-2-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q8-2-scheme.png",
-          "srcHash": "55abe04525dc8884d5202f6577188f29",
+          "srcHash": "7e3f8f4ff084aa0b0bc7517486f53f39",
           "alt": "The marking scheme's table completed. Lithium-6: atomic number 3, number of neutrons 3, mass number 6. Lithium-7: atomic number 3, number of neutrons 4, mass number 7.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -29699,7 +29699,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "physics-and-chemistry-2014-ol-q3-8-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q3-8-scheme.png",
-          "srcHash": "c64f5a313f818f3fc63680aa1ae9299f",
+          "srcHash": "34d3b956bb7a739a0612bd385bfb64de",
           "alt": "The marking scheme's Figure 8 completed: from the top of the object at O three rays run to the lens: one parallel to the axis, bent down through the focus on the far side; one straight through the centre of the lens; and one through F, leaving the lens parallel to the axis. Beyond the lens they meet below the axis at the tip of a downward arrow, the image.",
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Ordinary Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -30603,8 +30603,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q8-a-iii-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q8-a-iii-paper.png",
-          "srcHash": "f7152db8bcc4e6ff71694c454ad8d196",
-          "alt": "The paper's line for Q8(a): State (iii) the atomic number, (iv) the number of neutrons, in an atom of fluorine, F with mass number 19 written above and atomic number 9 below on its left.",
+          "srcHash": "6bba64e5a5c6bd4f57229a07b1bfe816",
+          "alt": "The paper's symbol for fluorine in Q8(a): F with mass number 19 written above and atomic number 9 below on its left.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Ordinary Level examination paper — © State Examinations Commission",
           "includesPrompt": false
@@ -30625,8 +30625,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q8-a-iv-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q8-a-iv-paper.png",
-          "srcHash": "f7152db8bcc4e6ff71694c454ad8d196",
-          "alt": "The paper's line for Q8(a): State (iii) the atomic number, (iv) the number of neutrons, in an atom of fluorine, F with mass number 19 written above and atomic number 9 below on its left.",
+          "srcHash": "6bba64e5a5c6bd4f57229a07b1bfe816",
+          "alt": "The paper's symbol for fluorine in Q8(a): F with mass number 19 written above and atomic number 9 below on its left.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Ordinary Level examination paper — © State Examinations Commission",
           "includesPrompt": false

@@ -73,9 +73,9 @@ _FIG18 = {'page': 10, 'rect': (352, 477, 560, 640),
                  'rising in it.',
           'labels': [('A', 'the liquid in the dropping funnel above the flask', True),
                      ('B', 'the dark solid on the bottom of the flask', True)]}
-_NUCLIDE = {'page': 8, 'rect': (98, 73, 520, 100),
-            'alt': 'The paper\'s line for Q8(a): State (iii) the atomic number, (iv) the number of neutrons, in an atom '
-                   'of fluorine, F with mass number 19 written above and atomic number 9 below on its left.'}
+_NUCLIDE = {'page': 8, 'rect': (492.75, 75, 518, 100),
+            'alt': 'The paper\'s symbol for fluorine in Q8(a): F with mass number 19 written above and atomic number 9 '
+                   'below on its left.'}
 
 
 def _asking(fig, *letters):
@@ -234,7 +234,7 @@ LEDGER = {
                                                                       'one correct ray for a mirror ….3, two intersecting '
                                                                       'incorrect rays to get image….3]".',
          'qfigure': _asking(_FIG8, 'O'),
-         'solution': {'page': 9, 'rect': (320, 88, 570, 180),
+         'solution': {'page': 9, 'rect': (320, 84, 570, 180),
                       'alt': 'The marking scheme\'s Figure 8 completed: from the top of the object at O three rays run '
                              'to the lens: one parallel to the axis, bent down through the focus on the far side; one '
                              'straight through the centre of the lens; and one through F, leaving the lens parallel to '

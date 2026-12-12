@@ -1722,7 +1722,19 @@ class Sitting:
                 if key not in leafset:
                     # (A letter's own words stop where its inline romans start: "Define (i) potential energy, (ii) work.
                     # (6)" is (i)'s and (ii)'s text too, 2016 Higher Q6(a).)
-                    t = re.split(r'\(\s*i\s*\)', t)[0]
+                    cut = re.split(r'\(\s*i\s*\)', t)
+                    if self.year <= 2017 and len(cut) > 1 and (q, a, 'i') in {tuple(x[-3:]) for x in leaves}:
+                        # (... cut only at the "(i)" whose words are the leaf (i)'s: a first run of romans inside one
+                        # sentence, "Define (i) velocity, (ii) acceleration. (12)", before the run the census counts,
+                        # "Calculate (i) the acceleration of the walrus ...", keeps its "(12)" (2013 Ordinary Q2(a)).)
+                        own = texts.get(next(x for x in leaves if tuple(x[-3:]) == (q, a, 'i')))
+                        own = ' '.join(own) if isinstance(own, list) else (own or '')
+                        head = ' '.join(own.split()[:3])
+                        at = [m.start() for m in re.finditer(r'\(\s*i\s*\)\s*', t)
+                              if head and t[m.end():].startswith(head)]
+                        t = t[:at[0]] if at else t
+                    else:
+                        t = cut[0]
                 got = [int(x.group(1)) for x in mark.finditer(t)]
                 if got:
                     totals[(q, a)] = totals.get((q, a), 0) + sum(got)

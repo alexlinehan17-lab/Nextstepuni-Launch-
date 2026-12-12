@@ -23,16 +23,16 @@ _FIG7_LABELS = [('A', 'the rings on the coil\'s axle'), ('B', 'the blocks pressi
 _FISSION = {'page': 5, 'rect': (190, 555, 510, 578),
             'alt': 'The paper\'s equation: uranium-235 (atomic number 92) plus a neutron gives barium-141 (56), '
                    'krypton-92 (36), three neutrons and energy.'}
-_FUSION = {'page': 5, 'rect': (190, 646, 435, 667),
+_FUSION = {'page': 5, 'rect': (190, 648.5, 435, 667),
            'alt': 'The paper\'s equation: hydrogen-3 (atomic number 1) plus hydrogen-2 (1) gives helium-4 (2), a '
                   'neutron and energy.'}
-_LITHIUM = {'page': 5, 'rect': (190, 726, 432, 747),
+_LITHIUM = {'page': 5, 'rect': (190, 728.5, 432, 747),
             'alt': 'The paper\'s equation: lithium-7 (atomic number 3) plus hydrogen-1 (1) gives two helium-4 (2) '
                    'nuclei and energy.'}
-_Q4TABLE = {'page': 4, 'rect': (120, 145, 560, 188),
+_Q4TABLE = {'page': 4, 'rect': (115, 141, 525, 196),
             'alt': 'The paper\'s table: temperature (°C) –13, 17, 37, 57, 87, 117; volume (cm³) 800, 900, 960, 1020, '
                    '1110, 1200.'}
-_Q9TABLE = {'page': 8, 'rect': (55, 572, 565, 620),
+_Q9TABLE = {'page': 8, 'rect': (50, 566, 572, 627),
             'alt': 'The paper\'s table: volume (cm³) of NH4OH added 0.0, 6.0, 10.0, 11.0, 11.7, 12.0, 12.2, 12.4, '
                    '12.9, 15.0, 20.0, 22.0; pH 1.0, 1.2, 1.5, 1.7, 2.0, 2.7, 4.7, 7.2, 8.0, 8.6, 8.8, 9.0.'}
 _Q10EQ = {'page': 9, 'rect': (165, 182, 385, 238),
@@ -75,7 +75,7 @@ _HESS = ('Use Hess’s law and the heats of formation above to calculate the hea
 LEDGER = {
     # ---------------------------------------------------------------- Q1
     # The drawing, "2×3", is the scheme's too.
-    'Q1(m)': {'solution': {'page': 5, 'rect': (295, 385, 475, 618),
+    'Q1(m)': {'solution': {'page': 5, 'rect': (295, 359, 475, 618),
                            'alt': 'The marking scheme\'s drawing: a vertical wire with an arrow pointing up passes '
                                   'through a sheet; around the wire on the sheet, four concentric circles with '
                                   'arrows going anticlockwise.'}},
@@ -87,7 +87,7 @@ LEDGER = {
         {'stem': ['Define'], 'question': 'momentum.', 'rows': [('pt', 0, 3, {'unit': 'Q2(a)(ii)', 'note': 0})],
          'roman': 'ii'}]},
     # The expression is printed as fractions: the scheme's lines are shown.
-    'Q2(b)': {'solution': {'page': 6, 'rect': (52, 193, 545, 256),
+    'Q2(b)': {'solution': {'page': 6, 'rect': (52, 197, 545, 256),
                            'alt': 'The marking scheme\'s answer: F ∝ // F = // F =, …3; (mv – mu) over t // k(mv – '
                                   'mu) over t, …3.'}},
     'Q2(e)': {'picture': False, 'note': 'The scheme adds "[no labels…(–1)]" and "[‘ticker tape’ instead of ‘ticker (tape) timer’…(–1)]".'},
@@ -104,7 +104,7 @@ LEDGER = {
         {'question': 'Describe with the aid of a labelled diagram how you would use a prism and lenses to project a '
                      'spectrum of white light onto a screen.',
          'rows': [('pt', 3, 3), ('pt', 4, 3), ('pt', 5, 3, {'note': 0})],
-         'solution': {'page': 8, 'rect': (140, 283, 400, 408),
+         'solution': {'page': 8, 'rect': (140, 283, 425, 408),
                       'alt': 'The marking scheme\'s diagram: a light source, a lens, a triangular prism, a second '
                              'lens and a screen, with the beam drawn through them.'}},
         {'question': 'Show on your diagram where you would expect to be able to detect infrared radiation.',
@@ -147,7 +147,7 @@ LEDGER = {
     'Q4(e)(i)': {'note': 'The scheme adds "[marks available for clear diagrams]".'},
     # The equation is printed as fractions (line 1 is its subscripts): shown.
     'Q4(e)(ii)': {'rows': [('pt', 0, 3, {'note': 'The scheme\'s equation is shown below.'})],
-                  'solution': {'page': 11, 'rect': (52, 680, 545, 735),
+                  'solution': {'page': 11, 'rect': (52, 685, 545, 735),
                                'alt': 'The marking scheme\'s answer: θ = (pθ – p0) over (p100 – p0) × 100 / θ = (Xθ – '
                                       'X0) over (X100 – X0) × 100, …3; [pressure differences inverted (–1)].'}},
 
@@ -167,7 +167,7 @@ LEDGER = {
                      'investigation into the heating effect of an electric current in a coil of wire.',
          'rows': [('any', [4, 5, 6, 7, 8, 9, 10], 3, [6, 3, 3])],
          'note': 'The scheme adds "[labels omitted …(–1)][all marks available from good diagram]".',
-         'solution': {'page': 12, 'rect': (130, 178, 470, 472),
+         'solution': {'page': 12, 'rect': (130, 196, 470, 472),
                       'alt': 'The marking scheme\'s diagram: a coil in water in an insulated container, with a '
                              'thermometer in the water; the coil is wired to a battery through a variable resistor '
                              'and an ammeter.'}},
@@ -184,7 +184,7 @@ LEDGER = {
                  'rows': [('pt', 0, 3),
                           ('ask', 3, {'note': 'The scheme\'s calculation, shown below, is priced …3. ' +
                                               'It adds "[no unit or incorrect unit …(–1)]".'})],
-                 'solution': {'page': 13, 'rect': (52, 145, 545, 234),
+                 'solution': {'page': 13, 'rect': (52, 148, 545, 234),
                               'alt': 'The marking scheme\'s working: V = IR / V over I = R / I = V over R, …3; I = 2.8 '
                                      'over 64 = 0.04375 A, …3.'}},
     # The scheme rewords both asks ("minimized", "over long distances"): the paper's words. The way "9" and the
@@ -222,7 +222,7 @@ LEDGER = {
                                 'note': 'The scheme\'s whole line, with its answer, is shown below. It adds "[no unit or '
                                         'incorrect unit …(–1)]".'})],
          'at': 'Q6(a)',
-         'solution': {'page': 14, 'rect': (52, 383, 545, 436),
+         'solution': {'page': 14, 'rect': (52, 387, 545, 436),
                       'alt': 'The marking scheme\'s working: c = fλ, …3; f = c over λ = 3 × 10⁸ over 2.0 × 10⁻⁷ Hz = '
                              '1.5 × 10¹⁵ Hz, …3.'}},
         {'stem': ['Calculate the frequency of radiation of wavelength 2.0 × 10–7 m.'],
@@ -250,7 +250,7 @@ LEDGER = {
          'rows': [('ask', 3, {'note': 'The scheme\'s formula, shown below, is priced …3.'}),
                   ('ask', 7, {'note': 'The scheme\'s substitution, shown below, is priced …7.'}),
                   ('pt', 17, 3), ('pt', 18, 3, {'note': 4})],
-         'solution': {'page': 15, 'rect': (52, 408, 545, 523),
+         'solution': {'page': 15, 'rect': (52, 413, 545, 523),
                       'alt': 'The marking scheme\'s working: GM over d² = g, …3; 8.61 = 6.6742 × 10⁻¹¹ × 5.97 × 10²⁴ '
                              'over d², …7; d = 6.80 × 10⁶ m, …3; r = 6.80 × 10⁶ – 6.37 × 10⁶ = 4.3 × 10⁵ m = 430 km, '
                              '…3.'}},
@@ -319,7 +319,7 @@ LEDGER = {
     'Q7(k)': {'split': [
         {'question': 'Name or give the formula of an oxide that is (i) basic, (ii) amphoteric.',
          'rows': [('any', [{'unit': 'Q7(k)(i)', 'line': 0}, {'unit': 'Q7(k)(ii)', 'line': 0}], 2, [5, 1])],
-         'solution': {'page': 19, 'rect': (80, 103, 545, 166),
+         'solution': {'page': 19, 'rect': (80, 121, 545, 166),
                       'alt': 'The marking scheme\'s answer: (i) sodium oxide or Na2O, lithium oxide or Li2O, magnesium '
                              'oxide or MgO, etc; (ii) aluminium oxide or Al2O3, zinc oxide or ZnO, water or H2O etc; '
                              'first correct …5, second correct …1.'}}]},
@@ -328,7 +328,7 @@ LEDGER = {
     # The structure "5" is drawn (lines 0 to 9 are its atoms); the circled group "1".
     'Q7(m)': {'rows': [('ask', 5, {'note': 'The scheme draws the structure, shown below, and prices it …5.'}),
                        ('pt', 10, 1, {'note': 0})],
-              'solution': {'page': 19, 'rect': (135, 368, 310, 500),
+              'solution': {'page': 19, 'rect': (135, 385, 310, 500),
                            'alt': 'The marking scheme\'s drawing: benzocaine, a benzene ring with H2N on one side and '
                                   'C(=O)–O–CH2–CH3 on the other, the C=O group circled.'}},
 
@@ -383,7 +383,7 @@ LEDGER = {
         {'stem': [], 'question': 'Define pH.',
          'rows': [('pt', 0, 3), ('ask', 3, {'note': 'The scheme\'s second half of the definition, shown below, is '
                                                     'priced …3.'})],
-         'solution': {'page': 23, 'rect': (52, 155, 545, 188),
+         'solution': {'page': 23, 'rect': (52, 158, 545, 188),
                       'alt': 'The marking scheme\'s answer: pH = – log [H⁺] / hydrogen ion concentration; …3 for each '
                              'line.'}},
         {'stem': _Q9E,
@@ -423,7 +423,7 @@ LEDGER = {
     'Q10(e)': {'split': [
         {'stem': _Q10E, 'question': 'Write a balanced equation for the reaction that took place at the anode.',
          'rows': [('pt', 0, 3), ('ask', 3, {'note': 'The scheme\'s right-hand sides, shown below, are priced …3.'})],
-         'solution': {'page': 25, 'rect': (52, 66, 545, 122),
+         'solution': {'page': 25, 'rect': (52, 70, 545, 122),
                       'alt': 'The marking scheme\'s answer: I⁻ // I⁻ – e⁻ // 2I⁻ // 2I⁻ – 2e⁻, …3; (→ I + e⁻) → ½I2 '
                              '+ e⁻ // (→ I) → ½I2 // (→ 2I + 2e⁻) → I2 + 2e⁻ // (→ 2I) → I2, …3.'}},
         {'stem': _Q10E,

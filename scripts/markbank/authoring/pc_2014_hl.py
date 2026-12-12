@@ -16,7 +16,7 @@ P = 'physics-and-chemistry-'
 _WHOLE = 'The scheme\'s whole line for these 3 marks is shown below.'
 
 # ---------------------------------------------------------------- paper crops (each opened and looked at)
-_FIG1 = {'page': 2, 'rect': (380, 276, 560, 392),
+_FIG1 = {'page': 2, 'rect': (366, 276, 560, 392),
          'alt': 'Figure 1: a concave mirror on the left with its principal axis; along the axis the focus F, then an '
                 'upright arrow O standing between F and C, then the centre of curvature C.',
          'labels': [('O', 'the object', True), ('F', 'the focus', True), ('C', 'the centre of curvature', True)]}
@@ -50,7 +50,7 @@ _FIG5 = {'page': 4, 'rect': (370, 335, 545, 517),
 _FIG8 = {'page': 5, 'rect': (405, 280, 535, 400),
          'alt': 'Figure 8: a 12 µF and an 8 µF capacitor connected in parallel, and that pair in series with a 4 µF '
                 'capacitor.'}
-_FIG10 = {'page': 5, 'rect': (363, 615, 575, 790),
+_FIG10 = {'page': 5, 'rect': (363, 625, 575, 790),
           'alt': 'Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling '
                  'from 20 at 0 days through marked points at about 10, 5 and 2.5; the paper\'s mark "(15)" for the '
                  'part beside it.'}
@@ -59,7 +59,7 @@ _Q6CU = {'page': 5, 'rect': (80, 411, 392, 491),
                 'underlined.'}
 _Q9U = {'page': 7, 'rect': (30, 402, 545, 458),
         'alt': 'The paper\'s paragraph for Q9, with the words "primary standard" underlined.'}
-_FIG14 = {'page': 7, 'rect': (428, 548, 590, 792),
+_FIG14 = {'page': 7, 'rect': (428, 552, 590, 792),
           'alt': 'Figure 14: a pipette marked 25 cm³ with its graduation mark circled and drawn enlarged beside an eye '
                  'level with it; in the enlarged view the curved surface of the liquid dips down to the mark line.'}
 _Q11U = {'page': 8, 'rect': (30, 493, 500, 510),
@@ -75,14 +75,14 @@ LEDGER = {
     'Q1(c)': {'rows': [('pt', 1, 3, {'route': 'A', 'piece': 2, 'sep': ' / ', 'note': _WHOLE}),
                        ('pt', 2, 3, {'route': 'A'}),
                        ('pt', 4, 3, {'route': 'B'}), ('pt', 5, 3, {'route': 'B'})],
-              'solution': {'page': 4, 'rect': (80, 271, 300, 303),
+              'solution': {'page': 4, 'rect': (80, 273.8, 300, 303),
                            'alt': 'The marking scheme\'s first working for Q1(c): E2 over E1 equals half m v2 squared '
                                   'over half m v1 squared, equals v2 squared over v1 squared, equals 1600 over 100 / '
                                   'E2 = 16 × E1.'}},
     # "5, 1": the first ray …5, the second meeting it …1; the scheme draws the diagram.
     'Q1(e)': {'rows': [('crit', 0, 5, {'piece': 1, 'sep': '…'}), ('crit', 1, 1)],
               'picture': False, 'qfigure': _FIG1,
-              'solution': {'page': 4, 'rect': (85, 541, 545, 682),
+              'solution': {'page': 4, 'rect': (140, 528, 500, 682),
                            'alt': 'The marking scheme\'s ray diagram: a concave mirror on the left, an upright object '
                                   'between the focus and the centre of curvature, two rays from the top of the object '
                                   'reflected by the mirror and crossing beyond the centre of curvature, where a larger '
@@ -167,7 +167,7 @@ LEDGER = {
          'rows': [('crit', 0, 3, {'note': 'The scheme\'s table of sines is shown below.'}), ('crit', 3, 3),
                   ('crit', 4, 3), ('crit', 5, 3), ('crit', 6, 3, {'note': 0})],
          'note': 'The scheme adds "[max 9 if i versus r graphed]".',
-         'solution': {'page': 9, 'rect': (100, 488, 470, 526),
+         'solution': {'page': 9, 'rect': (100, 488, 478, 526),
                       'alt': 'The marking scheme\'s table: sin i 0.09, 0.26, 0.42, 0.57, 0.71, 0.81, 0.89; sin r '
                              '0.05, 0.17, 0.29, 0.39, 0.47, 0.54, 0.59.'}},
         {'stem': ['Using the data above, draw a suitable graph to verify Snell’s law.'],
@@ -179,7 +179,7 @@ LEDGER = {
                                        'note': 'The scheme\'s three lines for this part are shown below.'}),
                        ('ask', 3, {'note': 'This row is the scheme\'s second line, shown below, priced …3.'}),
                        ('pt', 2, 3, {'piece': 3, 'sep': ' = ', 'note': 0})],
-              'solution': {'page': 9, 'rect': (80, 672, 545, 753),
+              'solution': {'page': 9, 'rect': (80, 674.2, 545, 753),
                            'alt': 'The marking scheme\'s answer to Q3(d): choose two points on the graph (x1, y1) and '
                                   '(x2, y2) and calculate y2 − y1, …3; calculate x2 − x1, …3; slope = (y2 − y1) over '
                                   '(x2 − x1) = approx 1.5, …3; [accept values 1.48 – 1.52].'}},
@@ -231,7 +231,7 @@ LEDGER = {
          'rows': [('ask', 3, {'note': 'This row is the scheme\'s first line, shown below, priced …3.'}),
                   ('pt', 8, 3, {'unit': 'Q4(c)(ii)', 'piece': 3, 'sep': ' = ',
                                 'note': 'The scheme\'s working for these 3 marks is shown below.'})],
-         'solution': {'page': 12, 'rect': (52, 320.5, 545, 428),
+         'solution': {'page': 12, 'rect': (52, 323.7, 545, 428),
                       'alt': 'The marking scheme\'s answer: T over T_tp = P_t over P_tp, …3; T over 273.16 = 9.0 × '
                              '10⁻³ over 8.25 × 10⁻³ = 9.0 over 8.25; ⇒ T = 9.0 × 273.16 over 8.25 = 298 K or 25 °C, '
                              '…3.'}},
@@ -260,7 +260,7 @@ LEDGER = {
         {'stem': ['Figure 6 shows a step-down transformer.'], 'question': 'Explain the operation of a transformer.',
          'rows': [('any', [[0, 1, 2]], 2, [3, 3], {'sep': '/'})],
          'note': 'The scheme also lists the turns ratios shown below among the points it accepts.',
-         'solution': {'page': 13, 'rect': (52, 422, 545, 460),
+         'solution': {'page': 13, 'rect': (52, 424.6, 545, 460),
                       'alt': 'The marking scheme\'s ratios: Np over Ns = Vp over Vs / Np over Ns = Is over Ip.'}},
         {'question': 'State one cause of energy loss in a transformer.',
          'rows': [('any', [[9, 10]], 1, [6], {'sep': '/'})]}],
@@ -298,7 +298,7 @@ LEDGER = {
          'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', [2, 3], 3),
                   ('ask', 3, {'note': 'This row is the scheme\'s substitution, shown below, priced …3.'}),
                   ('pt', 6, 3, {'note': 0})],
-         'solution': {'page': 15, 'rect': (52, 448.5, 545, 498),
+         'solution': {'page': 15, 'rect': (52, 451.5, 545, 498),
                       'alt': 'The marking scheme\'s substitution: F = 6.6742 × 10⁻¹¹ × 47.46 × 0.74 over 0.125², …3; '
                              '= 1.5 × 10⁻⁷ N, …3.'}},
         {'question': 'How would you expect the gravitational force between the two spheres to change as they are moved '
@@ -315,7 +315,7 @@ LEDGER = {
          'rows': [('pt', 8, 3), ('pt', 9, 3, {'note': 1})],
          'note': 'The scheme\'s working and its notes are shown below.',
          'qfigure': _FIG8,
-         'solution': {'page': 16, 'rect': (52, 243.5, 345, 330),
+         'solution': {'page': 16, 'rect': (52, 246.1, 345, 335),
                       'alt': 'The marking scheme\'s working: 12 + 8 = 20 µF, …3; 1 over C = 1 over 20 + 1 over 4 = 3 '
                              'over 10 ⇒ C = 3.33 µF, …3; [no unit or incorrect unit …(−1)]; [failure to invert 1 over C '
                              '...(−1)][reversal of formulae...(−3)].'}},
@@ -339,7 +339,7 @@ LEDGER = {
                   ('ask', 3, {'note': 'This row is the scheme\'s line for tan θ, shown below, priced …3.'}),
                   ('pt', 9, 3), ('pt', [10, 11], 3)],
          'note': 'The scheme also accepts the second method shown below, after "or", priced …6, …3 and …3.',
-         'solution': {'page': 17, 'rect': (52, 269.5, 545, 518),
+         'solution': {'page': 17, 'rect': (52, 271.8, 545, 518),
                       'alt': 'The marking scheme\'s working: nλ = d sin θ, …3; tan θ = 3.12 × 10⁻² over 2.4 = 0.013, …3; '
                              'sin θ ≈ tan θ = 0.013 / tan⁻¹ = 0.7448° ⇒ sin θ = 0.013, …3; 6λ = 0.3 × 10⁻³ × 0.013, λ = '
                              '6.5 × 10⁻⁷ m or 650 nm, …3; [no unit or incorrect unit …(−1)][tan θ = 1.3 …(−1)]; or nλ '
@@ -486,7 +486,7 @@ LEDGER = {
               'picture': False},
     # The formula's first forms are stacked fractions, read with reversed digits: the worded form is the row, all shown.
     'Q9(f)(i)': {'rows': [('pt', 2, 3, {'note': 'The scheme also accepts the formulas shown below.'}), ('pt', 3, 3)],
-                 'solution': {'page': 24, 'rect': (52, 130, 545, 194),
+                 'solution': {'page': 24, 'rect': (52, 132.8, 545, 194),
                               'alt': 'The marking scheme\'s answer to Q9(f)(i): M1V1 over n1 = M2V2 over n2 / 25 × M1 '
                                      'over 1 = 23.08 × 0.18 over 2 / (volume × molarity × proticity)1 = (volume × '
                                      'molarity × proticity)2, …3; (M1) = 0.083 (M), …3.'}},
@@ -535,7 +535,7 @@ LEDGER = {
          'rows': [('ask', 12, {'note': 'The scheme names three alkenes, shown below, each with its formulae; it gives '
                                        '…3 for each correct name and …3 for its structure, for any two correct names '
                                        'and corresponding structures.'})],
-         'solution': {'page': 27, 'rect': (52, 293, 545, 563),
+         'solution': {'page': 27, 'rect': (52, 296.6, 545, 563),
                       'alt': 'The marking scheme\'s three alkenes: but-1-ene or 1-butene, …3, CH2=CHCH2CH3 or its '
                              'skeletal formula or its full structural formula, …3; but-2-ene or 2-butene, …3, '
                              'CH3CH=CHCH3 or its skeletal or full structural formula, …3; methyl propene, …3, '
@@ -565,7 +565,7 @@ LEDGER = {
         {'question': 'What is an atomic orbital?', 'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0})]},
         {'question': 'Sketch the shape of a p-orbital.',
          'rows': [('ask', 3, {'note': 'The scheme\'s sketch is shown below.'})],
-         'solution': {'page': 29, 'rect': (360, 88, 425, 198),
+         'solution': {'page': 29, 'rect': (360, 88, 425, 210),
                       'alt': 'The marking scheme\'s sketch of a p-orbital: two lobes meeting at a point, one above the '
                              'other, like a figure of eight.'}},
         {'question': 'What is the maximum number of electrons that can occupy a single p-orbital?',

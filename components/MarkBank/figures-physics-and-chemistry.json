@@ -1,7 +1,7 @@
 {
  "physics-and-chemistry-2014-hl-q1-c-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-c-scheme.png",
-  "md5": "3576e1ea912cd27bf242c2e690f90c2e",
+  "md5": "51b880f0c12f88ee86e391f0fd9414d1",
   "alt": "The marking scheme's first working for Q1(c): E2 over E1 equals half m v2 squared over half m v1 squared, equals v2 squared over v1 squared, equals 1600 over 100 / E2 = 16 × E1.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -13,7 +13,7 @@
   "sourcePage": 4,
   "sourceRect": [
    80,
-   271,
+   274,
    300,
    303
   ],
@@ -21,7 +21,7 @@
  },
  "physics-and-chemistry-2014-hl-q1-e-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-e-paper.png",
-  "md5": "7ebd0945e79e9a8772a35d161d5ba284",
+  "md5": "77f47a64594b0c383c31ac2720faaa10",
   "alt": "Figure 1: a concave mirror on the left with its principal axis; along the axis the focus F, then an upright arrow O standing between F and C, then the centre of curvature C.",
   "lettersVisible": [
    "O",
@@ -36,7 +36,7 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 2,
   "sourceRect": [
-   380,
+   366,
    276,
    560,
    392
@@ -44,7 +44,7 @@
  },
  "physics-and-chemistry-2014-hl-q1-e-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q1-e-scheme.png",
-  "md5": "8461e4c99dfd6446f2b716de2d34d0d2",
+  "md5": "a954eb0ddb91d24d8eee834b3017e79a",
   "alt": "The marking scheme's ray diagram: a concave mirror on the left, an upright object between the focus and the centre of curvature, two rays from the top of the object reflected by the mirror and crossing beyond the centre of curvature, where a larger inverted image is drawn.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -55,9 +55,9 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 4,
   "sourceRect": [
-   85,
-   541,
-   545,
+   140,
+   528,
+   500,
    682
   ],
   "solution": true
@@ -143,7 +143,7 @@
  },
  "physics-and-chemistry-2014-hl-q11-b-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q11-b-2-scheme.png",
-  "md5": "17238c4d21391cb904734b70ad31c800",
+  "md5": "b7f386f10da93524fd61f75b818c7f49",
   "alt": "The marking scheme's three alkenes: but-1-ene or 1-butene, …3, CH2=CHCH2CH3 or its skeletal formula or its full structural formula, …3; but-2-ene or 2-butene, …3, CH3CH=CHCH3 or its skeletal or full structural formula, …3; methyl propene, …3, CH3C(CH3)CH2 or its skeletal or full structural formula, …3; [any two correct names and corresponding structures].",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -155,7 +155,7 @@
   "sourcePage": 27,
   "sourceRect": [
    52,
-   293,
+   297,
    545,
    563
   ],
@@ -183,7 +183,7 @@
  },
  "physics-and-chemistry-2014-hl-q12-a-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q12-a-2-scheme.png",
-  "md5": "2547cc313f644c18aaca6b6d3e8e0f94",
+  "md5": "bd45d06add1af404612d3624bc989661",
   "alt": "The marking scheme's sketch of a p-orbital: two lobes meeting at a point, one above the other, like a figure of eight.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -197,7 +197,7 @@
    360,
    88,
    425,
-   198
+   210
   ],
   "solution": true
  },
@@ -283,7 +283,7 @@
  },
  "physics-and-chemistry-2014-hl-q3-c-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q3-c-scheme.png",
-  "md5": "3f4813fe2f52c20034b597515606c884",
+  "md5": "b659acd41447af770c680c9b56e79e59",
   "alt": "The marking scheme's table: sin i 0.09, 0.26, 0.42, 0.57, 0.71, 0.81, 0.89; sin r 0.05, 0.17, 0.29, 0.39, 0.47, 0.54, 0.59.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -296,14 +296,14 @@
   "sourceRect": [
    100,
    488,
-   470,
+   478,
    526
   ],
   "solution": true
  },
  "physics-and-chemistry-2014-hl-q3-d-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q3-d-scheme.png",
-  "md5": "1c9e1626b7abdb4ba40044b8a3d0fe82",
+  "md5": "5caeb251b90da48d2bf7ec1960c88ffd",
   "alt": "The marking scheme's answer to Q3(d): choose two points on the graph (x1, y1) and (x2, y2) and calculate y2 − y1, …3; calculate x2 − x1, …3; slope = (y2 − y1) over (x2 − x1) = approx 1.5, …3; [accept values 1.48 – 1.52].",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -315,7 +315,7 @@
   "sourcePage": 9,
   "sourceRect": [
    80,
-   672,
+   674,
    545,
    753
   ],
@@ -343,7 +343,7 @@
  },
  "physics-and-chemistry-2014-hl-q4-c-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q4-c-2-scheme.png",
-  "md5": "3c97fc36f2e49fa52b62950443c71599",
+  "md5": "ef0f384f6abee8c09465228486dbe5b2",
   "alt": "The marking scheme's answer: T over T_tp = P_t over P_tp, …3; T over 273.16 = 9.0 × 10⁻³ over 8.25 × 10⁻³ = 9.0 over 8.25; ⇒ T = 9.0 × 273.16 over 8.25 = 298 K or 25 °C, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -355,7 +355,7 @@
   "sourcePage": 12,
   "sourceRect": [
    52,
-   320,
+   324,
    545,
    428
   ],
@@ -386,7 +386,7 @@
  },
  "physics-and-chemistry-2014-hl-q5-c-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q5-c-scheme.png",
-  "md5": "291e6f75a8469c5d146f9775e033067e",
+  "md5": "9b5c53b04b2934b366c7ff02f6f2cf3f",
   "alt": "The marking scheme's ratios: Np over Ns = Vp over Vs / Np over Ns = Is over Ip.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -398,7 +398,7 @@
   "sourcePage": 13,
   "sourceRect": [
    52,
-   422,
+   425,
    545,
    460
   ],
@@ -446,7 +446,7 @@
  },
  "physics-and-chemistry-2014-hl-q6-a-ii-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-a-ii-scheme.png",
-  "md5": "550f15efc4f62da9854dac197b03e67c",
+  "md5": "291df4df4f6c7c4dbd3b1536c0735f98",
   "alt": "The marking scheme's substitution: F = 6.6742 × 10⁻¹¹ × 47.46 × 0.74 over 0.125², …3; = 1.5 × 10⁻⁷ N, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -458,7 +458,7 @@
   "sourcePage": 15,
   "sourceRect": [
    52,
-   448,
+   452,
    545,
    498
   ],
@@ -505,7 +505,7 @@
  },
  "physics-and-chemistry-2014-hl-q6-b-3-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-b-3-scheme.png",
-  "md5": "5ce19ddcc34b36a3a9426570f5344fe0",
+  "md5": "c256d973e85757db85a80ab64e3d771f",
   "alt": "The marking scheme's working: 12 + 8 = 20 µF, …3; 1 over C = 1 over 20 + 1 over 4 = 3 over 10 ⇒ C = 3.33 µF, …3; [no unit or incorrect unit …(−1)]; [failure to invert 1 over C ...(−1)][reversal of formulae...(−3)].",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -517,15 +517,15 @@
   "sourcePage": 16,
   "sourceRect": [
    52,
-   244,
+   246,
    345,
-   330
+   335
   ],
   "solution": true
  },
  "physics-and-chemistry-2014-hl-q6-c-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-c-2-scheme.png",
-  "md5": "a0e9058667b6dc5bbe2ed36b78ed3f84",
+  "md5": "58ebf74c6d030896f01b9d8850df2be2",
   "alt": "The marking scheme's working: nλ = d sin θ, …3; tan θ = 3.12 × 10⁻² over 2.4 = 0.013, …3; sin θ ≈ tan θ = 0.013 / tan⁻¹ = 0.7448° ⇒ sin θ = 0.013, …3; 6λ = 0.3 × 10⁻³ × 0.013, λ = 6.5 × 10⁻⁷ m or 650 nm, …3; [no unit or incorrect unit …(−1)][tan θ = 1.3 …(−1)]; or nλ = dx over D, …6; 6λ = 0.3 × 10⁻³ × 3.12 × 10⁻² over 2.4, …3; λ = 6.5 × 10⁻⁷ m or 650 nm, …3; [no unit or incorrect unit …(−1)][failure to convert mm to m...(−1)][failure to convert cm to m...(−1)].",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -537,7 +537,7 @@
   "sourcePage": 17,
   "sourceRect": [
    52,
-   270,
+   272,
    545,
    518
   ],
@@ -564,7 +564,7 @@
  },
  "physics-and-chemistry-2014-hl-q6-d-2-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-d-2-paper.png",
-  "md5": "c43dd0b7d5323601fd48a90f643362dd",
+  "md5": "2c39f2105c0ee6fb42fba36ac73c922e",
   "alt": "Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling from 20 at 0 days through marked points at about 10, 5 and 2.5; the paper's mark \"(15)\" for the part beside it.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -576,7 +576,7 @@
   "sourcePage": 5,
   "sourceRect": [
    363,
-   615,
+   625,
    575,
    790
   ]
@@ -625,7 +625,7 @@
  },
  "physics-and-chemistry-2014-hl-q9-b-2-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q9-b-2-paper.png",
-  "md5": "3c988c426d0655a49f0646568c4a2b90",
+  "md5": "2c160ddd46acc88e985db99f92da6d4c",
   "alt": "Figure 14: a pipette marked 25 cm³ with its graduation mark circled and drawn enlarged beside an eye level with it; in the enlarged view the curved surface of the liquid dips down to the mark line.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -637,14 +637,14 @@
   "sourcePage": 7,
   "sourceRect": [
    428,
-   548,
+   552,
    590,
    792
   ]
  },
  "physics-and-chemistry-2014-hl-q9-f-i-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q9-f-i-scheme.png",
-  "md5": "96c9ad6230c9a53f16f49c517263cc4a",
+  "md5": "6aa00722d69ea227a1473a3e19a1b7d4",
   "alt": "The marking scheme's answer to Q9(f)(i): M1V1 over n1 = M2V2 over n2 / 25 × M1 over 1 = 23.08 × 0.18 over 2 / (volume × molarity × proticity)1 = (volume × molarity × proticity)2, …3; (M1) = 0.083 (M), …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -656,7 +656,7 @@
   "sourcePage": 24,
   "sourceRect": [
    52,
-   130,
+   133,
    545,
    194
   ],
@@ -1012,7 +1012,7 @@
  },
  "physics-and-chemistry-2014-ol-q3-8-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q3-8-scheme.png",
-  "md5": "c64f5a313f818f3fc63680aa1ae9299f",
+  "md5": "34d3b956bb7a739a0612bd385bfb64de",
   "alt": "The marking scheme's Figure 8 completed: from the top of the object at O three rays run to the lens: one parallel to the axis, bent down through the focus on the far side; one straight through the centre of the lens; and one through F, leaving the lens parallel to the axis. Beyond the lens they meet below the axis at the tip of a downward arrow, the image.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1024,7 +1024,7 @@
   "sourcePage": 9,
   "sourceRect": [
    320,
-   88,
+   84,
    570,
    180
   ],
@@ -1315,8 +1315,8 @@
  },
  "physics-and-chemistry-2014-ol-q8-a-iii-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q8-a-iii-paper.png",
-  "md5": "f7152db8bcc4e6ff71694c454ad8d196",
-  "alt": "The paper's line for Q8(a): State (iii) the atomic number, (iv) the number of neutrons, in an atom of fluorine, F with mass number 19 written above and atomic number 9 below on its left.",
+  "md5": "6bba64e5a5c6bd4f57229a07b1bfe816",
+  "alt": "The paper's symbol for fluorine in Q8(a): F with mass number 19 written above and atomic number 9 below on its left.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2014 OL Q8(a)(iii)",
@@ -1326,16 +1326,16 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 8,
   "sourceRect": [
-   98,
-   73,
-   520,
+   493,
+   75,
+   518,
    100
   ]
  },
  "physics-and-chemistry-2014-ol-q8-a-iv-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q8-a-iv-paper.png",
-  "md5": "f7152db8bcc4e6ff71694c454ad8d196",
-  "alt": "The paper's line for Q8(a): State (iii) the atomic number, (iv) the number of neutrons, in an atom of fluorine, F with mass number 19 written above and atomic number 9 below on its left.",
+  "md5": "6bba64e5a5c6bd4f57229a07b1bfe816",
+  "alt": "The paper's symbol for fluorine in Q8(a): F with mass number 19 written above and atomic number 9 below on its left.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2014 OL Q8(a)(iv)",
@@ -1345,9 +1345,9 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 8,
   "sourceRect": [
-   98,
-   73,
-   520,
+   493,
+   75,
+   518,
    100
   ]
  },
@@ -1449,7 +1449,7 @@
  },
  "physics-and-chemistry-2015-hl-q1-m-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q1-m-scheme.png",
-  "md5": "307dfa773e3fdab39fb65b9446439c12",
+  "md5": "54a3dc1664e069d65793b563f2d4e628",
   "alt": "The marking scheme's drawing: a vertical wire with an arrow pointing up passes through a sheet; around the wire on the sheet, four concentric circles with arrows going anticlockwise.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1461,7 +1461,7 @@
   "sourcePage": 5,
   "sourceRect": [
    295,
-   385,
+   359,
    475,
    618
   ],
@@ -1507,7 +1507,7 @@
  },
  "physics-and-chemistry-2015-hl-q10-e-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q10-e-scheme.png",
-  "md5": "6d2f4b488a9efa9e3a63f2b18e3d1645",
+  "md5": "5c77f7c01d703e7211f404da6cd8bf37",
   "alt": "The marking scheme's answer: I⁻ // I⁻ – e⁻ // 2I⁻ // 2I⁻ – 2e⁻, …3; (→ I + e⁻) → ½I2 + e⁻ // (→ I) → ½I2 // (→ 2I + 2e⁻) → I2 + 2e⁻ // (→ 2I) → I2, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1519,7 +1519,7 @@
   "sourcePage": 25,
   "sourceRect": [
    52,
-   66,
+   70,
    545,
    122
   ],
@@ -1663,7 +1663,7 @@
  },
  "physics-and-chemistry-2015-hl-q2-b-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q2-b-scheme.png",
-  "md5": "00b4b32726a4184f0da601fb031f464c",
+  "md5": "a13f5a7a5f9b0e58bf199fb61abf8653",
   "alt": "The marking scheme's answer: F ∝ // F = // F =, …3; (mv – mu) over t // k(mv – mu) over t, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1675,7 +1675,7 @@
   "sourcePage": 6,
   "sourceRect": [
    52,
-   193,
+   197,
    545,
    256
   ],
@@ -1683,7 +1683,7 @@
  },
  "physics-and-chemistry-2015-hl-q3-c-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q3-c-scheme.png",
-  "md5": "296e5ae2adfbbb64ab504b218aed54f7",
+  "md5": "4d32880c0900b976ee3b45117e56d750",
   "alt": "The marking scheme's diagram: a light source, a lens, a triangular prism, a second lens and a screen, with the beam drawn through them.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1696,7 +1696,7 @@
   "sourceRect": [
    140,
    283,
-   400,
+   425,
    408
   ],
   "solution": true
@@ -1723,7 +1723,7 @@
  },
  "physics-and-chemistry-2015-hl-q4-c-i-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q4-c-i-paper.png",
-  "md5": "ec43874b7007acfb8e668b1c3e034167",
+  "md5": "07efd27848ac5aabee529b769ee85653",
   "alt": "The paper's table: temperature (°C) –13, 17, 37, 57, 87, 117; volume (cm³) 800, 900, 960, 1020, 1110, 1200.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1734,10 +1734,10 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 4,
   "sourceRect": [
-   120,
-   145,
-   560,
-   188
+   115,
+   141,
+   525,
+   196
   ]
  },
  "physics-and-chemistry-2015-hl-q4-c-i-scheme": {
@@ -1762,7 +1762,7 @@
  },
  "physics-and-chemistry-2015-hl-q4-e-ii-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q4-e-ii-scheme.png",
-  "md5": "a5312af02c75f07183877b91f0c326ec",
+  "md5": "7dc310fa66b85f0f0ee62bd541aa3d0b",
   "alt": "The marking scheme's answer: θ = (pθ – p0) over (p100 – p0) × 100 / θ = (Xθ – X0) over (X100 – X0) × 100, …3; [pressure differences inverted (–1)].",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1774,7 +1774,7 @@
   "sourcePage": 11,
   "sourceRect": [
    52,
-   680,
+   685,
    545,
    735
   ],
@@ -1782,7 +1782,7 @@
  },
  "physics-and-chemistry-2015-hl-q5-b-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q5-b-scheme.png",
-  "md5": "a156ba861d76838755acf8e2cf644ab1",
+  "md5": "1ab871acf8dd47965db20d5bacc6fc54",
   "alt": "The marking scheme's diagram: a coil in water in an insulated container, with a thermometer in the water; the coil is wired to a battery through a variable resistor and an ammeter.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1794,7 +1794,7 @@
   "sourcePage": 12,
   "sourceRect": [
    130,
-   178,
+   196,
    470,
    472
   ],
@@ -1802,7 +1802,7 @@
  },
  "physics-and-chemistry-2015-hl-q5-d-i-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q5-d-i-scheme.png",
-  "md5": "4c99e15f20e042e20384036f4f7991e9",
+  "md5": "577e84d81f250dc3d43895a61a89cb22",
   "alt": "The marking scheme's working: V = IR / V over I = R / I = V over R, …3; I = 2.8 over 64 = 0.04375 A, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1814,7 +1814,7 @@
   "sourcePage": 13,
   "sourceRect": [
    52,
-   145,
+   148,
    545,
    234
   ],
@@ -1822,7 +1822,7 @@
  },
  "physics-and-chemistry-2015-hl-q6-a-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-a-2-scheme.png",
-  "md5": "e608ac248a6dee3816b08a43aac3aa97",
+  "md5": "c9031b1c3c2dfba7072adbab964870ee",
   "alt": "The marking scheme's working: c = fλ, …3; f = c over λ = 3 × 10⁸ over 2.0 × 10⁻⁷ Hz = 1.5 × 10¹⁵ Hz, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1834,7 +1834,7 @@
   "sourcePage": 14,
   "sourceRect": [
    52,
-   383,
+   387,
    545,
    436
   ],
@@ -1862,7 +1862,7 @@
  },
  "physics-and-chemistry-2015-hl-q6-b-3-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-b-3-scheme.png",
-  "md5": "ee505b78e6b644c2b87502d3bdc405d0",
+  "md5": "ca3298f1ae308fb6ed7ca4ad2b9aa6bd",
   "alt": "The marking scheme's working: GM over d² = g, …3; 8.61 = 6.6742 × 10⁻¹¹ × 5.97 × 10²⁴ over d², …7; d = 6.80 × 10⁶ m, …3; r = 6.80 × 10⁶ – 6.37 × 10⁶ = 4.3 × 10⁵ m = 430 km, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1874,7 +1874,7 @@
   "sourcePage": 15,
   "sourceRect": [
    52,
-   408,
+   413,
    545,
    523
   ],
@@ -1948,7 +1948,7 @@
  },
  "physics-and-chemistry-2015-hl-q6-d-2-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-2-paper.png",
-  "md5": "d0c0b90cad4cb9144d1c743e7527fc6d",
+  "md5": "b14ba4dc66159a7104fcde5266b67bce",
   "alt": "The paper's equation: hydrogen-3 (atomic number 1) plus hydrogen-2 (1) gives helium-4 (2), a neutron and energy.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1960,14 +1960,14 @@
   "sourcePage": 5,
   "sourceRect": [
    190,
-   646,
+   648,
    435,
    667
   ]
  },
  "physics-and-chemistry-2015-hl-q6-d-4-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-4-paper.png",
-  "md5": "4128e27e26ed2abb94a155a587d3cef9",
+  "md5": "86148a3087e8970eaf07e87597b6936e",
   "alt": "The paper's equation: lithium-7 (atomic number 3) plus hydrogen-1 (1) gives two helium-4 (2) nuclei and energy.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1979,7 +1979,7 @@
   "sourcePage": 5,
   "sourceRect": [
    190,
-   726,
+   728,
    432,
    747
   ]
@@ -2024,7 +2024,7 @@
  },
  "physics-and-chemistry-2015-hl-q6-d-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q6-d-paper.png",
-  "md5": "d0c0b90cad4cb9144d1c743e7527fc6d",
+  "md5": "b14ba4dc66159a7104fcde5266b67bce",
   "alt": "The paper's equation: hydrogen-3 (atomic number 1) plus hydrogen-2 (1) gives helium-4 (2), a neutron and energy.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2036,7 +2036,7 @@
   "sourcePage": 5,
   "sourceRect": [
    190,
-   646,
+   648,
    435,
    667
   ]
@@ -2062,7 +2062,7 @@
  },
  "physics-and-chemistry-2015-hl-q7-k-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q7-k-scheme.png",
-  "md5": "069b35606701c1c2507d48749cab67a1",
+  "md5": "b5f3202c8ab3ad72f8d0b74caca2dc2e",
   "alt": "The marking scheme's answer: (i) sodium oxide or Na2O, lithium oxide or Li2O, magnesium oxide or MgO, etc; (ii) aluminium oxide or Al2O3, zinc oxide or ZnO, water or H2O etc; first correct …5, second correct …1.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2074,7 +2074,7 @@
   "sourcePage": 19,
   "sourceRect": [
    80,
-   103,
+   121,
    545,
    166
   ],
@@ -2082,7 +2082,7 @@
  },
  "physics-and-chemistry-2015-hl-q7-m-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q7-m-scheme.png",
-  "md5": "98122bda9f727db86754e40911fa93f6",
+  "md5": "2699be27d9bf9e1fab7b914b8d1f1a06",
   "alt": "The marking scheme's drawing: benzocaine, a benzene ring with H2N on one side and C(=O)–O–CH2–CH3 on the other, the C=O group circled.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2094,7 +2094,7 @@
   "sourcePage": 19,
   "sourceRect": [
    135,
-   368,
+   385,
    310,
    500
   ],
@@ -2142,7 +2142,7 @@
  },
  "physics-and-chemistry-2015-hl-q9-e-2-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q9-e-2-paper.png",
-  "md5": "63ea416d7169d40e6e1805d41489e4fc",
+  "md5": "0a50917e6c029f128403db1872b3a794",
   "alt": "The paper's table: volume (cm³) of NH4OH added 0.0, 6.0, 10.0, 11.0, 11.7, 12.0, 12.2, 12.4, 12.9, 15.0, 20.0, 22.0; pH 1.0, 1.2, 1.5, 1.7, 2.0, 2.7, 4.7, 7.2, 8.0, 8.6, 8.8, 9.0.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2153,10 +2153,10 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 8,
   "sourceRect": [
-   55,
+   50,
+   566,
    572,
-   565,
-   620
+   627
   ]
  },
  "physics-and-chemistry-2015-hl-q9-e-2-scheme": {
@@ -2181,7 +2181,7 @@
  },
  "physics-and-chemistry-2015-hl-q9-e-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q9-e-scheme.png",
-  "md5": "bdbda73c36142a762d7184b75b380ad7",
+  "md5": "218e2b48989c91d97f72beab5a72da04",
   "alt": "The marking scheme's answer: pH = – log [H⁺] / hydrogen ion concentration; …3 for each line.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2193,7 +2193,7 @@
   "sourcePage": 23,
   "sourceRect": [
    52,
-   155,
+   158,
    545,
    188
   ],
@@ -2201,7 +2201,7 @@
  },
  "physics-and-chemistry-2015-ol-q1-d-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q1-d-paper.png",
-  "md5": "34fb021448502322215d7932da7e293d",
+  "md5": "4009679bcf05d1dc2cbe5921de89c7d1",
   "alt": "Figure 2: a rectangular glass block. A ray of light with an arrowhead comes down from the upper left to the top face at the point marked X, bends to run more steeply down through the block, and leaves through the bottom face, going on down to the right.",
   "lettersVisible": [
    "X"
@@ -2215,14 +2215,14 @@
   "sourcePage": 2,
   "sourceRect": [
    418,
-   268,
+   258,
    535,
    362
   ]
  },
  "physics-and-chemistry-2015-ol-q1-i-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q1-i-scheme.png",
-  "md5": "e864121524fa12f2bf6130407364562f",
+  "md5": "c47f1c5ad804190a89fca7c99abe22e0",
   "alt": "The marking scheme's drawing: a bar magnet, its left half grey and marked N, its right half white and marked S, with dashed field lines looping from end to end above and below it and lines spreading out from each end; the arrowheads point away from N and towards S.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2233,10 +2233,10 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 5,
   "sourceRect": [
-   228,
-   646,
-   382,
-   714
+   230,
+   649,
+   390,
+   730
   ],
   "solution": true
  },
@@ -2282,7 +2282,7 @@
  },
  "physics-and-chemistry-2015-ol-q10-e-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q10-e-scheme.png",
-  "md5": "d5ae42faaff7684b32cb7188893480f5",
+  "md5": "1939192d18d6ba9aa7b8bbc6e3fd9495",
   "alt": "The marking scheme's working: V1M1/n1 = V2M2/n2, …3; (18.6 × 0.15)/1 = (20 × M2)/1, …3.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2296,7 +2296,7 @@
    45,
    337,
    200,
-   386
+   387
   ],
   "solution": true
  },
@@ -2321,7 +2321,7 @@
  },
  "physics-and-chemistry-2015-ol-q12-b-i-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-b-i-paper.png",
-  "md5": "8289bdbc10a15b4bd4735ee7b92b5667",
+  "md5": "33c81d3247972de0da688cdcdfab236f",
   "alt": "Figure 20: on the left, a funnel with a tap fitted into a stoppered boiling tube held over a Bunsen burner, a dark lump at the bottom of the tube; a delivery tube runs from it into a second tube and on to a third tube on the right, marked SO2. B points to the funnel at the top; A points to the lump at the bottom of the first tube.",
   "lettersVisible": [
    "A",
@@ -2335,15 +2335,15 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 10,
   "sourceRect": [
-   372,
-   262,
+   376,
+   224,
    565,
    505
   ]
  },
  "physics-and-chemistry-2015-ol-q12-b-ii-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-b-ii-paper.png",
-  "md5": "8289bdbc10a15b4bd4735ee7b92b5667",
+  "md5": "33c81d3247972de0da688cdcdfab236f",
   "alt": "Figure 20: on the left, a funnel with a tap fitted into a stoppered boiling tube held over a Bunsen burner, a dark lump at the bottom of the tube; a delivery tube runs from it into a second tube and on to a third tube on the right, marked SO2. B points to the funnel at the top; A points to the lump at the bottom of the first tube.",
   "lettersVisible": [
    "A",
@@ -2357,8 +2357,8 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 10,
   "sourceRect": [
-   372,
-   262,
+   376,
+   224,
    565,
    505
   ]
@@ -2385,7 +2385,7 @@
  },
  "physics-and-chemistry-2015-ol-q12-c-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q12-c-paper.png",
-  "md5": "009d0e6397b4df07ad74cae1c093c8ee",
+  "md5": "cb18760b5cb01f45e4658a94e8a3591f",
   "alt": "The paper's table for Q12(c): seven descriptions lettered A to G. A, group of atoms chemically combined together; B, the type of bond where electrons are shared between atoms; C, the subatomic particle with a negative charge; D, the type of attraction between water molecules; E, located in the nucleus of an atom; F, a group of electrons not involved in bonding; G, the shape of the methane (CH4) molecule.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2396,7 +2396,7 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 10,
   "sourceRect": [
-   130,
+   126,
    512,
    515,
    678
@@ -2425,7 +2425,7 @@
  },
  "physics-and-chemistry-2015-ol-q3-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q3-2-scheme.png",
-  "md5": "ae1183275ec83e2a4ff60a21e2bf41e6",
+  "md5": "06797cd02d7d733997f781240caee56d",
   "alt": "The marking scheme's Figure 5 completed: the ray from O meets the mirror and is reflected up and away to the upper left; a dotted line runs from where it meets the mirror back behind the mirror to a point marked image, level with O.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2437,7 +2437,7 @@
   "sourcePage": 8,
   "sourceRect": [
    325,
-   295,
+   267,
    470,
    460
   ],
@@ -2445,7 +2445,7 @@
  },
  "physics-and-chemistry-2015-ol-q3-4-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q3-4-paper.png",
-  "md5": "d04cdffc13fdf3cb0a776a2c6f030173",
+  "md5": "923be3cdead497a04f18fde958d9e525",
   "alt": "Figure 6: a concave mirror at the right, hatched on its back, on a horizontal axis. A short upright line, the pin, stands on the axis at the left, and a point marked F lies on the axis between the pin and the mirror.",
   "lettersVisible": [
    "F"
@@ -2459,9 +2459,9 @@
   "sourcePage": 3,
   "sourceRect": [
    330,
-   595,
-   530,
-   700
+   590,
+   540,
+   705
   ]
  },
  "physics-and-chemistry-2015-ol-q3-4-scheme": {
@@ -2585,7 +2585,7 @@
  },
  "physics-and-chemistry-2015-ol-q6-b-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q6-b-2-scheme.png",
-  "md5": "75ac36bdb405c8780ecccb4d45b36827",
+  "md5": "3ba6cdc2d66f9bcd8049773459fca219",
   "alt": "The marking scheme's Figure 11 completed: the straight wavefronts and arrow on the left of the barrier, and three curved wavefronts spreading out from the gap on its right, each an arc centred on the gap.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2598,14 +2598,14 @@
   "sourceRect": [
    330,
    215,
-   490,
-   336
+   497,
+   341
   ],
   "solution": true
  },
  "physics-and-chemistry-2015-ol-q6-b-3-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q6-b-3-paper.png",
-  "md5": "97f826a2c798381197cbc89aaceda5cc",
+  "md5": "47f76218305b6454d147ad3da8af521f",
   "alt": "Figure 12: a strip on a black background showing a row of bright upright bands, brightest in the middle and fading towards each end, with dark gaps between them.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2617,9 +2617,9 @@
   "sourcePage": 5,
   "sourceRect": [
    178,
-   688,
+   691,
    455,
-   752
+   754
   ]
  },
  "physics-and-chemistry-2015-ol-q6-b-paper": {
@@ -2721,7 +2721,7 @@
  },
  "physics-and-chemistry-2015-ol-q8-2-scheme": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q8-2-scheme.png",
-  "md5": "55abe04525dc8884d5202f6577188f29",
+  "md5": "7e3f8f4ff084aa0b0bc7517486f53f39",
   "alt": "The marking scheme's table completed. Lithium-6: atomic number 3, number of neutrons 3, mass number 6. Lithium-7: atomic number 3, number of neutrons 4, mass number 7.",
   "lettersVisible": [],
   "labelMeanings": [],
@@ -2732,10 +2732,10 @@
   "sourceDocument": "LC023GLP000EV.pdf",
   "sourcePage": 19,
   "sourceRect": [
-   100,
-   336,
-   470,
-   400
+   98,
+   330,
+   490,
+   401
   ],
   "solution": true
  },
