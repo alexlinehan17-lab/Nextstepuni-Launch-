@@ -370,20 +370,15 @@ LEDGER = {
         {'question': 'Use electronegativity values (page 81 of the Formulae and Tables booklet) to explain why the '
                      'bonding in a water molecule is not pure covalent.', 'rows': [('pt', 2, 6, {'note': 1})]}],
         'picture': False, 'topic': P + '8-1'},
-    # The charges are drawn on Figure 17 (the scheme's completed figure shown).
+    # The charges: each row says where (the scheme's one completed Figure 17 marks both charges, so it goes on
+    # neither card, as 2022 OL Q8(b)).
     'Q8(b)(i)': {'stem': [_F17, 'Copy the diagram into your answerbook and show the location of'], 'picture': False,
                  'topic': P + '8-1',
-                 'qfigure': _FIG17,
-                 'solution': {'page': 20, 'rect': (325, 530, 485, 652),
-                              'alt': 'The marking scheme\'s Figure 17 completed: the water molecule with δ+ written '
-                                     'beside the upper H and δ– beside the O.'}},
+                 'qfigure': _FIG17},
     # (ii) ("3", its item of the "2×3" over both charges) and the shape ("6"), printed after (ii) before the (12).
     'Q8(b)(ii)': {'split': [
         {'stem': [_F17, 'Copy the diagram into your answerbook and show the location of'],
-         'question': 'a partial positive charge.', 'rows': [('pt', 0, 3)], 'qfigure': _FIG17,
-         'solution': {'page': 20, 'rect': (325, 530, 485, 652),
-                      'alt': 'The marking scheme\'s Figure 17 completed: the water molecule with δ+ written beside the '
-                             'upper H and δ– beside the O.'}},
+         'question': 'a partial positive charge.', 'rows': [('pt', 0, 3)], 'qfigure': _FIG17},
         {'stem': [_F17], 'question': 'State the shape of a molecule of water.', 'rows': [('pt', 1, 6, {'note': 0})]}],
         'picture': False, 'topic': P + '8-1'},
     # Four asks, one tariff "9, 3×3" and one closing "[9 + 3 + 3 + 3]", one addend per answer (each answer wraps onto

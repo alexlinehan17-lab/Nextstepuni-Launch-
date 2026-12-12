@@ -523,6 +523,28 @@ INLINE_SENTENCE_MARKERS[('physics', 2018, 'hl')] = [
 # Q6(c) without (iii) and Q10(d) without (vii) and (viii), their words in (ii)'s and (vi)'s.
 INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2016, 'hl')] = [
     '(iii) a 100 W filament bulb,', '(vii) the current I,', '(viii) the mass of oxygen gas released.']
+# 2014 and 2015 Physics and Chemistry (census audit, 12 Dec 2026, each page rendered and looked at; the scheme prices
+# every one of these romans on its own). Repaired where a letter's romans open lines of their own (2014 HL Q2(c),
+# Q2(d), Q6(a); 2015 HL Q5(d), Q6(d), Q12(c)) or where the census reads some of a run and misses the rest (2014 OL
+# Q2: (i), (ii), (v) read; 2015 OL Q2: (v) only). Romans printed inside one sentence of a letter the census holds
+# whole ("Define (i) work, (ii) power.") stay one leaf, as in every other sitting of the subject; their cards are
+# filed per roman by the ledger. 2015 OL Q9(a) is split as well: "The following reaction occurs:" is read as page
+# furniture, and the asks after it fell out of the leaf's text.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2014, 'hl')] = [
+    '(i) one precaution taken', '(ii) how the applied force was measured,', '(iii) how the timing system',
+    '(i) the acceleration of the object,', '(ii) the force applied to the object,', '(iii) the work done,',
+    '(iv) the power developed.', '(v) the distance travelled,', '(vi) the force acting on the object?',
+    '(i) the mass of sphere A', '(ii) the gravitational force between']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2014, 'ol')] = [
+    '(iii) the weight of the bale of hay,', '(iv) the potential energy lost by the bale of hay in its fall,']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'hl')] = [
+    '(i) the current drawn from a 2.8 V battery', '(ii) the electrical energy that would be used',
+    '(i) advantageous to the environment,', '(ii) harmful to the environment.',
+    '(i) the number of moles contained', '(ii) the number of moles of sulfuric acid', '(iii) the volume of oxygen,',
+    '(iv) the number of moles of calcium carbonate', '(v) the mass of calcium sulfate formed.']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'ol')] = [
+    '(i) mass,', '(ii) acceleration.', '(iii) the acceleration of the toy car',
+    '(iv) the net force produced by the toy car', '(i) oxidised,', '(ii) reduced.']
 PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
     '(iii) the value of d,', '(iv) the value of',
     '(i) displacement,', '(ii) velocity.',
