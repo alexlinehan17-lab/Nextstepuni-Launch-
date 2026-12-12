@@ -118,8 +118,10 @@ GLUED = re.compile(r'^(.*?\S)?\s{4,}(\S(?:.*\S)?)\s*$')
 GLUED_LAST = re.compile(r'^(.*\S)\s{4,}(\S+)\s*$')
 # (... and the older footers "marking scheme 2011" (2011, both levels) and "Physics & Chemistry2015", its year set
 # with no space (2015 Higher): read as answer lines, they priced nothing and refused the part they ended.)
+# A page number is a bare number, never the whole part of a decimal: "0.08 M sodium carbonate solution." printed low on
+# 2016 Higher p8 is the second line of Q9(d)(iii), not page furniture.
 FURNITURE = re.compile(r'^(?:Leaving Certificate Examination|Leaving Certificate,? \d{4}\s*$|Marking Scheme|Physics (?:and|&) Chemistry|Page \d+'
-                       r'|page \d+|\d{1,2}|Higher Level|Ordinary Level|marking scheme \d{4}'
+                       r'|page \d+|\d{1,2}(?![.,]\d)|Higher Level|Ordinary Level|marking scheme \d{4}'
                        r'|Physics & Chemistry\s*\d{4})\b')
 WORD = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6}
 
@@ -597,8 +599,10 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
 
 
 class Scheme:
-    def __init__(self, year, level, deferred=False, glyphs=None, roman_under=None):
-        """`roman_under`: the census keys, used to tell letter (i) from roman (i)."""
+    def __init__(self, year, level, deferred=False, glyphs=None, roman_under=None, letters=None):
+        """`roman_under`: the census keys, used to tell letter (i) from roman (i). `letters`: a sitting ledger's
+        LETTERS, {question: {scheme letter: paper letter}} (F1)."""
+        self.letters = letters or {}
         self.year, self.level, self.deferred = year, level, deferred
         self.path = scheme_path(year, level, deferred)
         self.doc = fitz.open(self.path)
@@ -863,6 +867,15 @@ class Scheme:
                 tok = mm.group(1)
                 is_roman = re.fullmatch(ROMAN_RE, tok) is not None
                 is_letter = re.fullmatch(LETTER_RE, tok) is not None
+                if not is_roman and tok in self.letters.get(q, {}):
+                    # (F1) The sitting ledger's LETTERS: the scheme letters this ask other than the paper does. A
+                    # marker given the open letter's own name is read as more of that letter (S6 below): 2016
+                    # Ordinary's "(b) Define pH." is printed in the paper's Q9(a), after (iv), and its "(c) Define
+                    # reduction" is the paper's Q9(b). The open letter's name reopens the letter itself: its asks are
+                    # the letter's own, after its romans.
+                    tok = self.letters[q][tok]
+                    if tok == letter:
+                        roman = sub = None
                 if is_roman and is_letter and self.era == 'A' and letter == 'h':
                     # Older era: the census (read here, not passed in) says. Romans never run backwards, so
                     # an "(i)" after (h)'s "(ii)" is the letter (2023 Higher Q7: "(h) Identify (i) the
@@ -878,6 +891,16 @@ class Scheme:
                         # Higher Q1(h), p5); the letter (i) is the next "(i)" in the reprint's bold ("(i) What are the
                         # two fixed points ...?"). Read as the letter, (h)'s answers became letter (i)'s.
                         is_roman = True
+                    elif is_roman and words is not None and words.bold and tok == 'i' and self.year <= 2022 \
+                            and (q, 'i', None) in leaves and (q, 'h', None, None) in units \
+                            and units[(q, 'h', None, None)].answers \
+                            and self._census_holds((q, 'i', None), head[mm.end():].strip() or words.text):
+                        # (F5) ... and an "(i)" opening a new bold ask AFTER (h)'s answers is the letter, where (h)
+                        # printed its romans inside its sentence ("What is the conjugate base of each of the following
+                        # species: (i) H₃O⁺, (ii) HCO₃⁻?") and the paper's letter (i) holds these words: "(i) Explain
+                        # why boron trifluoride (BF₃) does not have a dipole moment." (2017 Higher p21) was read as
+                        # (h)'s roman (i).
+                        is_roman = False
                 elif is_roman and is_letter and self.era == 'B' and letter == 'h' and letter_x is not None:
                     # The later schemes set a letter's own romans indented from its marker: (h)'s "(i) amplitude
                     # = 8 (m)" and "(ii) frequency" at x 64 under "(h)" at x 36, then the letter "(i) What
@@ -1099,7 +1122,14 @@ class Scheme:
                     u.tariff = ctext
                     u.tariffs.append(ctext)
                 continue
-            if self.era == 'A' and reprint and u.answers and ctext and cells[0].bold and not btext.startswith('['):
+            # (F8) ... a tariff the scheme sets in regular type beside a bold ask is still its tariff: "What is the power
+            # rating of the appliance in watts?  3" after (a)'s cost answer (2017 Ordinary p13); read as an answer line,
+            # the ask and its "3" were lost to the run.
+            plain_tariff = self.era == 'A' and self.year <= 2022 and ctext is not None and not cells[0].bold \
+                and re.fullmatch(r'\d{1,2}', ctext.strip()) is not None and all(s.bold for s in body) \
+                and len(re.findall(r'[A-Za-z]{3,}', btext)) >= 4
+            if self.era == 'A' and reprint and u.answers and ctext and (cells[0].bold or plain_tariff) \
+                    and not btext.startswith('['):
                 opened = self._unnumbered_roman(q, letter, roman, units, u, btext)
                 if opened:
                     # (D3) The scheme reprints a roman WITHOUT its number: "How much potential energy was required to

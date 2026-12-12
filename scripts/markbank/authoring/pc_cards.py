@@ -160,10 +160,10 @@ def options_of(lines):
 class Draft:
     """One sitting: units read, rows priced where the cells say how, refusals named."""
 
-    def __init__(self, year, level, deferred=False, ledger=None, glyphs=None):
+    def __init__(self, year, level, deferred=False, ledger=None, glyphs=None, letters=None):
         self.year, self.level, self.deferred = year, level, deferred
         self.ledger = ledger or {}
-        self.scheme = PS.Scheme(year, level, deferred, glyphs=glyphs)
+        self.scheme = PS.Scheme(year, level, deferred, glyphs=glyphs, letters=letters)
         self.paper = PP.Paper(year, level, deferred)
         self.units = self.scheme.units
         self.rows = {}        # unit key -> [row dict]
@@ -355,7 +355,11 @@ class Draft:
             remark = set(range(last + 1, len(u.answers))) if self.scheme.era == 'A' and self.year <= 2022 \
                 and last is not None and (u.answers[last].ordered or re.match(r'^\s*(?:first|1st)\b.*\bcorrect',
                                                                              u.answers[last].text, re.I)) \
-                and all(not a.note and a.text for a in u.answers[last + 1:]) else set()
+                and all(not a.note and a.text for a in u.answers[last + 1:]) \
+                and not any(f[1] is not None and f[1] > last for f in u.further) else set()
+            # (F8 ... but lines after a further ask printed after the closing answer that ask: "State (i) one physical
+            # property of CO₂," then "dense, colourless, ... etc  any one" after (b)'s "first correct…9, second
+            # correct…3", 2017 Ordinary Q12(b) p28.)
             for i, a in enumerate(u.answers):
                 if i in remark:
                     a.note = True
@@ -605,7 +609,13 @@ class Draft:
             # answer, then "infrared: using a (sensitive) thermometer, ..., etc" and "ultraviolet: by fluorescence, ..."
             # the detection's, 2018 Ordinary Q6(c), scheme p13.)
             after_brk = self.year <= 2022 and last is not None and (last.brk or re.search(r'\betc\.?$', prev['text'] if prev else ''))
-            if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and not after_brk and \
+            # (F3, 2010-2017) ... nor under a short line: the line above stopped well short of the margin, so this one
+            # is a new answer, an alternative the scheme sets on a line of its own with no "/" ("negative charges or
+            # electrons released from metal (causing less divergence ...)" under "... negatively" / "charged)", 2016
+            # Ordinary Q6(d)(vi), scheme p17).
+            short = self.year <= 2017 and last is not None and last.bbox and a.bbox and last.page == a.page \
+                and last.bbox[2] < 0.6 * self.scheme.width
+            if prev and prev['unit'] == u.key and re.match(r'^[a-z(]', t) and not after_brk and not short and \
                     not re.search(r'(?:/|//|;)\s*$', prev['text']) and ('/' not in t or margin):
                 prev['text'] += ' ' + t        # a wrapped line
                 last = a
@@ -613,6 +623,11 @@ class Draft:
             last = a
             jrows.append({'kind': 'point', 'text': t, 'marks': None, 'unit': u.key,
                           'notes': a.__dict__.get('notes')})
+        if self.year <= 2017:
+            # (F12) A joint row ending on the scheme's separator, "height / volume / length //" over "(ii) pressure"
+            # (2016 Higher Q1(h)): the separator is dropped, the words kept as printed (as Sitting._rows does).
+            for r in jrows:
+                r['text'] = re.sub(r'\s*/{1,2}\s*$', '', r['text']) or r['text']
         here = [k for k in self.joint if k[:2] == parent[:2]]
         if here and self.scheme.era == 'A' and self.year <= 2022 and self.year not in PP.LIVE_YEARS \
                 and not {u.key for u in units} & {k for h in here for k in self.joint[h]['units']} \

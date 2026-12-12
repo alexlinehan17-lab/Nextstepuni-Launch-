@@ -516,6 +516,13 @@ INLINE_SENTENCE_MARKERS[('physics', 2018, 'hl')] = [
     '(ii) name a pair of complementary colours of light.',
     '(iii) a long straight current‐carrying wire,',
     '(iv) a current‐carrying solenoid.']
+# 2016 HL Physics and Chemistry, paper pp4/8 and scheme pp17/26 (rendered and looked at, 12 Dec 2026): Q6(c) prints
+# "... calculate the current flowing through (iii) a 100 W filament bulb," inside the paragraph after (ii), then
+# "(iv) a 25 W CFL." on a line of its own; Q10(d) prints "... calculate (vii) the current I, (viii) the mass of oxygen
+# gas released. (33)" after (vi). The scheme prices each roman on its own ("6", "3"; "6", "9"); the census read
+# Q6(c) without (iii) and Q10(d) without (vii) and (viii), their words in (ii)'s and (vi)'s.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2016, 'hl')] = [
+    '(iii) a 100 W filament bulb,', '(vii) the current I,', '(viii) the mass of oxygen gas released.']
 PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
     '(iii) the value of d,', '(iv) the value of',
     '(i) displacement,', '(ii) velocity.',

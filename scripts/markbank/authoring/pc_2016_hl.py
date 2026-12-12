@@ -65,10 +65,13 @@ _Q12D = ['The shape of a molecule is determined by the number of bonding pairs a
 
 LEDGER = {
     # ---------------------------------------------------------------- Q1
-    # NOT SPLIT (reader defect, reported 11 Dec): "2×3", (i) momentum and (ii) kinetic energy …3 each, would be a card
-    # per roman, but (ii)'s own words cannot be lifted whole: the paper lift drops the "½" that opens "½mv²." (it
-    # starts at the first word), so (ii) would read "defined by mv²". The reader's one card at the letter stands, each
-    # roman's answer a row with its marks.
+    # "2×3", (i) momentum and (ii) kinetic energy …3 each, printed inside one sentence: a card per roman (ruling of 11
+    # Dec (2)).
+    'Q1(b)': {'split': [
+        {'question': 'State the property of a body of mass m moving with velocity v defined by (i) mv,',
+         'rows': [('pt', 0, 3, {'unit': 'Q1(b)(i)'})], 'roman': 'i'},
+        {'stem': ['State the property of a body of mass m moving with velocity v defined by'], 'question': '½mv².',
+         'rows': [('pt', 0, 3, {'unit': 'Q1(b)(ii)', 'note': 0})], 'roman': 'ii'}]},
     # "2×3" at (i) prices (i) and (ii), …3 each. The reprint runs (ii)'s words and the list into (i); each roman is
     # asked in its own words, and the list is shown.
     'Q1(f)(i)': {'stem': _Q1F, 'question': 'the longest wavelength,', 'picture': False, 'qfigure': _LIST},
@@ -224,29 +227,23 @@ LEDGER = {
                              'barrier and three curved wavefronts spread out beyond the gap; the wavefronts on the left '
                              'are spaced further apart than those on the right.'}}],
         'picture': False},
-    # The scheme numbers the paper's (iii) and (iv) a second (i) and (ii). (i) "3" and (iii) "2×3" are read into one
-    # unit, (ii) "3", (iv) "3", the cost "6" and the benefit "3" into the other: a card each, (iii) and (iv) at their
-    # printed romans. The cost and the benefit, printed after (iv) before the paper's (18), are filed at the letter
-    # (the census reads no (iii) and holds them in (iv)'s text; a ledger split files a second card at a roman under
-    # no number of its own). Figure 12 is a photograph of a CFL that no part needs.
-    'Q6(c)(i)': {'split': [
-        {'stem': _Q6C, 'question': 'is used to define the unit of current, i.e. the ampere,', 'rows': [('pt', 0, 3)],
-         'topic': P + '6-12'},
-        {'stem': _CFL + [_CURRENT], 'question': 'through (iii) a 100 W filament bulb,',
-         'rows': [('pt', 1, 3), ('pt', 2, 3, {'note': 0})], 'roman': 'iii'}],
-        'picture': False},
-    'Q6(c)(ii)': {'split': [
-        {'stem': _Q6C, 'question': 'causes a filament bulb to produce incandescent light?', 'rows': [('pt', 0, 3)],
-         'topic': P + '6-12'},
-        {'stem': _CFL + [_CURRENT + ' through'], 'question': 'a 25 W CFL.', 'rows': [('pt', 1, 3, {'note': 0})],
-         'roman': 'iv'},
+    # The scheme numbers the paper's (iii) and (iv) a second (i) and (ii); the census holds them (paper.py
+    # INLINE_SENTENCE_MARKERS) and the reader reads them under the paper's numbers. A card each; the cost "6" and the
+    # benefit "3", printed after (iv) before the paper's (18), are filed at the letter. Figure 12 is a photograph of a
+    # CFL that no part needs.
+    'Q6(c)(i)': {'stem': _Q6C, 'topic': P + '6-12', 'picture': False},
+    'Q6(c)(ii)': {'stem': _Q6C, 'topic': P + '6-12', 'picture': False},
+    'Q6(c)(iii)': {'stem': _CFL + [_CURRENT], 'question': 'through (iii) a 100 W filament bulb,',
+                   'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0})], 'picture': False},
+    'Q6(c)(iv)': {'split': [
+        {'stem': _CFL + [_CURRENT + ' through'], 'question': 'a 25 W CFL.', 'rows': [('pt', 0, 3, {'note': 0})]},
         {'stem': _CFL, 'question': 'Calculate the cost saving in a week when a 100 W bulb in use for 5 hours a day is '
                                    'replaced by a 25 W bulb. Take the cost of a unit of electricity (1 kW h) as 20 '
                                    'cent.',
-         'rows': [('pt', 2, 6, {'note': 1})], 'at': 'Q6(c)', 'topic': P + '6-13',
+         'rows': [('pt', 1, 6, {'note': 1})], 'at': 'Q6(c)', 'topic': P + '6-13',
          'note': 'The scheme adds "[Attempt involving conversion of W to kW …3]" and "[fail to subtract …(–1)]".'},
         {'stem': _CFL, 'question': 'Suggest a benefit to the environment of switching to CFLs.',
-         'rows': [('pt', [3, 4], 3)], 'at': 'Q6(c)', 'topic': P + '6-13'}],
+         'rows': [('pt', [2, 3], 3)], 'at': 'Q6(c)', 'topic': P + '6-13'}],
         'picture': False},
     # The graph's four criteria, and the scheme's graph.
     'Q6(d)(ii)': {'rows': [('crit', 0, 3), ('crit', 1, 3), ('crit', 2, 3), ('crit', 3, 3)],

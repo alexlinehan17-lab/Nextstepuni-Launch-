@@ -11,10 +11,6 @@ reason for your answer.", "Explain your answer.") staying with the ask it explai
 printed inside one sentence are a card each where each carries its own tariff or one item of "N×M" (ruling of 11 Dec
 (2)); asks printed after them in a letter the census holds whole are the letter's ('at').
 
-Not settled here (a reader defect, reported): the scheme's "(i) Explain why boron trifluoride (BF₃) does not have a
-dipole moment." (p21) is item Q7(i), but the reader files it as a roman of Q7(h), because the census holds Q7(h)'s
-inline romans "(i) H₃O⁺, (ii) HCO₃⁻": its card is drafted as Q7(h)(i) and Q7(i) stays uncovered. For the same reason
-Q7(h) stays the reader's one card on its "2×3" (its romans' cards would take the id Q7(h)(i)).
 """
 # The scheme's subset Cambria Math font maps letters wrongly (each glyph id cropped at 150 dpi and looked at, 11 Dec
 # 2026): "Kr" and "Rb" in Q6(c)'s nuclear equation read "KK" and "RR" (1870, 1854); "mv − mu" in Q2(a) read
@@ -297,9 +293,13 @@ LEDGER = {
     # Solubility by polarity, and valency: bonding.
     'Q7(e)': {'topic': _P + '8-1'},
     'Q7(f)(ii)': {'topic': _P + '8-1'},
-    # The species are in the words (Figure 11, beside (k), is not needed). (Its romans are not carded apart: see the
-    # docstring.)
-    'Q7(h)': {'picture': False},
+    # The species are in the words (Figure 11, beside (k), is not needed). "2×3", the romans printed inside one
+    # sentence, each answer line its own "...3": a card per roman (ruling of 11 Dec (2)).
+    'Q7(h)': {'picture': False, 'split': [
+        {'question': 'What is the conjugate base of each of the following species: (i) H₃O⁺,', 'rows': [('pt', 0, 3)],
+         'roman': 'i'},
+        {'stem': ['What is the conjugate base of each of the following species:'], 'question': 'HCO₃⁻?',
+         'rows': [('pt', 1, 3, {'note': 0})], 'roman': 'ii', 'topic': _P + '8-2'}]},
     # Figure 11 is a photograph of a hip joint that the calculation does not need.
     'Q7(k)': {'picture': False},
     # (i): the scheme circles the group on its drawing of vanillin and prints no words. Both romans need Figure 12.
@@ -348,8 +348,11 @@ LEDGER = {
                              'steadily.'}},
         {'stem': _Q8C, 'question': 'Why is there a decrease in atomic radius from element 3 to element 9?',
          'rows': [('pt', 3, 3), ('pt', 4, 3)]},
-        {'stem': _Q8C, 'question': 'Explain (i) how, and (ii) why, electronegativity values across the second period '
-                                   'are influenced by atomic radius.', 'rows': [('pt', [5, 6], 3), ('pt', [7, 8], 3)]},
+        # "2×3" over (i) and (ii), printed inside one sentence, one "...3" line each: a card per roman (ruling of 11 Dec
+        # (2)).
+        {'stem': _Q8C, 'question': 'Explain (i) how,', 'rows': [('pt', [5, 6], 3)], 'roman': 'i'},
+        {'stem': _Q8C + ['Explain'], 'question': 'why, electronegativity values across the second period are influenced '
+                                                 'by atomic radius.', 'rows': [('pt', [7, 8], 3)], 'roman': 'ii'},
         {'stem': _Q8C, 'question': 'Why do the electronegativity values of the alkali metals decrease as their atomic numbers '
                      'increase?', 'rows': [('pt', 9, 3)]}]},
 

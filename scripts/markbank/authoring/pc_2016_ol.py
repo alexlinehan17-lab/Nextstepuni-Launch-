@@ -12,8 +12,6 @@ carded with that ask. Asks the scheme prices together with one closing ("first c
 card. Romans printed inside a sentence of a letter the census holds whole (Q8(a), Q9(a)) are a card each where each
 prints its own marks (ruling of 11 Dec 2026 (2)); Q3(c) and Q6(d), whose romans one closing prices, stay the reader's
 joint card on the printed total.
-
-Reader defect left standing (see Q9(b)): the scheme letters the pH asks "(b)" and the paper's Q9(b) "(c)".
 """
 P = 'physics-and-chemistry-'
 
@@ -21,6 +19,10 @@ P = 'physics-and-chemistry-'
 # and "22" for the printed "19.6 × 0.18" and "25", looked at on the page); the font's bold digits run 2777 (𝟎) to
 # 2786 (𝟗).
 GLYPHS = {'CambriaMath': {2782: '𝟓', 2785: '𝟖', 2786: '𝟗'}}
+
+# The scheme letters Q9's pH asks "(b)" (p22), printed in the paper's Q9(a) after (iv), before its "(12)", and the
+# paper's Q9(b) "(c)": the paper has no Q9(c). Each marker takes the paper's letter.
+LETTERS = {9: {'b': 'a', 'c': 'b'}}
 
 _FIG5 = ('Figure 5 shows two snooker balls each of mass 0.15 kg on a smooth horizontal table. Ball A is moving at a '
          'velocity of 0.8 m s–1 towards stationary ball B. After the collision ball A continues to move in the same '
@@ -398,16 +400,16 @@ LEDGER = {
                    'rows': [('pt', 0, 5, {'piece': 2, 'sep': ')'}), ('pt', 1, 1, {'note': 0})], 'picture': False},
     'Q9(a)(iv)': {'stem': [_ACIDS, 'Identify'], 'question': 'one acid-base pair, in the following equation.',
                   'rows': [('pt', 0, 3)], 'picture': False},
-    # READER DEFECT: the scheme letters the pH asks "(b)" and the paper's Q9(b) "(c)"; the paper prints the pH asks in
-    # Q9(a) (its "(12)" after them) and has no Q9(c). Settled here as the reader reads the units, a card per ask; their
-    # letters follow the scheme until the reader reads the paper's.
-    'Q9(b)': {'split': [
+    # The pH asks the paper prints after (iv), in Q9(a) before its "(12)" (LETTERS: the scheme letters them "(b)"),
+    # read as the letter's own asks: a card each on its own tariff ("6", "5, 1"). The "4×3" is (i) and (ii)'s.
+    'Q9(a)': {'split': [
         {'question': 'Define pH.', 'rows': [('pt', [0, 1], 6, {'note': 0})]},
         {'question': 'Calculate the pH of a 0.025 M solution of nitric acid (HNO3).',
          'rows': [('pt', 2, 5), ('pt', 3, 1)]}],
+        'shared': {'4×3': 'printed beside the letter\'s opening over (i) and (ii), carded at each roman ("…3" lines)'},
         'picture': False, 'topic': P + '8-2'},
     # Four asks each its own tariff ("6"), the last two priced together ("first correct…6, second correct …3").
-    'Q9(c)': {'split': [
+    'Q9(b)': {'split': [
         {'question': 'Define reduction, in terms of electron transfer.', 'rows': [('pt', 0, 6, {'note': 0})]},
         {'question': 'What other chemical process always occurs at the same time as reduction?',
          'rows': [('pt', 1, 6, {'note': 1})]},
