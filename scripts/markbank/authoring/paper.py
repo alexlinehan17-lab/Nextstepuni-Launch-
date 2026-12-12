@@ -545,6 +545,19 @@ INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'hl')] = [
 INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'ol')] = [
     '(i) mass,', '(ii) acceleration.', '(iii) the acceleration of the toy car',
     '(iv) the net force produced by the toy car', '(i) oxidised,', '(ii) reduced.']
+# 2012 and 2013 Physics and Chemistry (census audit, 12 Dec 2026, pages rendered and looked at): 2012 OL Q2 reads
+# only (v) of its five romans (the scheme prices each); 2013 HL Q6(b)'s three "Calculate" romans open lines of their
+# own, and Q2(e)(i) opens its own line under "(e) Calculate" (its text took (iv)'s closing ask). 2012 HL Q1(e) "What
+# phenomenon occurs at (i) A, (ii) B?" and 2013 HL Q7(i) "Identify (i) the conjugate acid of H2PO4– (ii) the
+# conjugate base of HF." are one sentence of a short item, held whole as the subject's other such items are.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2012, 'ol')] = [
+    '(i) acceleration,', '(ii) kinetic energy.', '(iii) the acceleration of the athlete',
+    '(iv) the net force produced by the athlete']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2013, 'hl')] = [
+    '(i) the refractive index of the glass', '(ii) the critical angle for the glass',
+    '(iii) the speed of light in the glass.', '(i) the change in momentum when a large raindrop']
+INLINE_NOT_MARKERS[('physics-and-chemistry', 2012, 'hl')] = ['(i) A,', '(ii) B?']
+INLINE_NOT_MARKERS[('physics-and-chemistry', 2013, 'hl')] = ['(ii) the conjugate base of HF.']
 PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
     '(iii) the value of d,', '(iv) the value of',
     '(i) displacement,', '(ii) velocity.',
@@ -1143,7 +1156,7 @@ def _blocks(path, subject=None, strip_pages=(), any_space=False, wide=False, mat
                     yield text
 
 
-def _i_is_letter(blocks, index, letters=None):
+def _i_is_letter(blocks, index, letters=None, head_ends=False):
     """Is a lone "(i)" after "(h)" the ninth letter or the first roman?
 
     Decided by what follows: a "(j)" ahead of any "(ii)" means the letter run
@@ -1167,6 +1180,11 @@ def _i_is_letter(blocks, index, letters=None):
     for text in blocks[index + 1:index + 10]:
         t = text.strip()
         if letters is not None and re.match(r'^\(i\)', t):
+            return True
+        if head_ends and re.match(r'^\d{1,2}\.\s', t):
+            # (Physics and Chemistry 2010-2017: the next question's head ahead of any "(ii)" ends the run at a lone
+            # "(i)", and a roman run never stops at (i): it was the letter. 2012 Higher Q11(i), "Name and draw the
+            # structural formula of CH3COOC2H5 ...", the last item before "12. Answer any three".)
             return True
         if re.match(r'^\(ii\)', t):
             return False
@@ -1594,7 +1612,8 @@ class Paper:
                 self.parts[open_key].append(text)
                 continue
             if found_roman == 'i' and not found_letter and letter == 'h' \
-                    and _i_is_letter(blocks, index, letters):
+                    and _i_is_letter(blocks, index, letters,
+                                     head_ends=self.subject == 'physics-and-chemistry' and self.year <= 2017):
                 # Not gated on (h) being roman-free: Physics 2025 HL Q6 sets
                 # romans UNDER (h) and then continues the letter run at (i) —
                 # the (j) ahead already decides, and demanding a roman-free (h)

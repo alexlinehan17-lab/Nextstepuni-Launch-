@@ -196,6 +196,9 @@ def ledger_rows(u, spec, units=None):
                 if isinstance(x, dict):
                     if not units or x['unit'] not in units or units[x['unit']].key[:2] != home.key[:2]:
                         raise ValueError(f'{home.label}: an option reads unit {x["unit"]!r}, not a part of this letter')
+                    # (R7: its lines may be several, joined: a "describe and explain" pair, 2015 Higher Q6(a).)
+                    if isinstance(x['line'], (list, tuple)):
+                        return ' '.join(_line(units[x['unit']], y) for y in x['line'])
                     return _line(units[x['unit']], x['line'])
                 return ' '.join(_line(u, y) for y in x) if isinstance(x, (list, tuple)) else _line(u, x)
             lines = [one(x) for x in sels]
@@ -209,8 +212,17 @@ def ledger_rows(u, spec, units=None):
             else:
                 opt_list = PCC.options_of(lines)
             r = {'kind': 'anyN', 'options': opt_list, 'claim': claim, 'steps': steps, 'lines': lines}
+            if any(isinstance(x, (list, tuple)) and any(isinstance(p, int) and isinstance(q, int) and q != p + 1
+                                                        for p, q in zip(x, x[1:])) for x in sels):
+                # (R7) An option joining lines the scheme does not print together (2015 Ordinary Q3: the rays' line and
+                # the image's, its closing between them): the .md's reader block holds it, as for a 'pt' row.
+                r['joined'] = True
             if 'route' in opts:
                 r['route'] = opts['route']
+            if 'note' in opts:
+                # (R7: a menu takes a note as a point row does, shown with the scheme's answers.)
+                r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
+                              [a for a in u.answers if a.note][opts['note']].text]
             rows.append(r)
         elif kind == 'rp':
             # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
@@ -424,7 +436,12 @@ class Sitting:
                 got, pos = self.lift(text, after)
                 if got:
                     lifted[u.key] = got
-                    after = pos
+                    # (R7, 2010-2017: a reprint of one or two words, "F" from a bold answer read as a reprint (2013
+                    # Higher Q7(i), scheme p19), matched far ahead, at Q10(f)'s "(f)", and every ask after it was then
+                    # looked for past that point and not found. Such a match never moves the place the next lift
+                    # starts from.)
+                    if not (self.year <= 2017 and len(PCC.PP.tokens(text)) < 3):
+                        after = pos
                     self.at[u.key] = self.where[text]
                 else:
                     lifted[u.key] = None
@@ -1372,7 +1389,15 @@ class Sitting:
             for x in card_rows:
                 if x.get('verbatim') == '__ASK__':
                     x['verbatim'] = got[0]
-            names.append(re.sub(r'[\s,.;:?]+$', '', ' '.join(SENTENCES.split(got[0])[0].split()[:8])))
+            # (R7: a name another card of the split already has is read further, four words at a time: two asks opening
+            # "Calculate the change in length of the liquid ..." in 2015 Ordinary Q4(b).)
+            k, nm = 8, None
+            while nm is None or (nm in names and k <= len(got[0].split())):
+                nm = re.sub(r'[\s,.;:?]+$', '', ' '.join(SENTENCES.split(got[0])[0].split()[:k]))
+                if nm in names:
+                    nm = re.sub(r'[\s,.;:?]+$', '', ' '.join(got[0].split()[:k + 4]))
+                k += 4
+            names.append(nm)
             stem = ' '.join(stems)
             # (The part's own cards are numbered among themselves: plain, -2 ...; a card filed elsewhere, 'roman' or
             # 'at', takes no number of the part's.)
@@ -1383,6 +1408,14 @@ class Sitting:
                 c['id'] = PCC.card_id(self.year, self.level, key, self.deferred)
                 c['conceptId'] = c['id'][len('pc-'):]
                 c['questionRef'] = PCC.ref_of(self.year, self.level, key, self.deferred)
+                if g.get('span'):
+                    # (R7) 'span': 'iii' files one card over the romans from 'roman' to it, as the reader's joints
+                    # are filed ("-i-iii", "(i)–(iii)"): one closing pricing answers the scheme prints under three
+                    # romans, "first two correct describe and explain pairs ... 2 × 6, ...3 for remainder" (2015 Higher
+                    # Q6(a)).
+                    c['id'] += '-' + g['span']
+                    c['conceptId'] = c['id'][len('pc-'):]
+                    c['questionRef'] += f'–({g["span"]})'
             elif g.get('at'):
                 # (E2) A group's 'at': 'Q2' files its card at the question (or letter) the part belongs to, where the
                 # ask is that question's own, not the part's: 2018 Ordinary Q2 prints "What is meant by (i) potential
@@ -1564,6 +1597,8 @@ class Sitting:
                 if len(opts) < r['claim']:
                     self.problems.append(f'{u.label}: menu with {len(opts)} options for {r["claim"]} marks')
                     return None, 0
+                if r.get('joined') and self.year <= 2022:
+                    self.md_extra.extend(opts)
                 group = {'claimMax': r['claim'], 'perOption': max(steps), 'options': opts}
                 if len(set(steps)) > 1:
                     group['perOptionSteps'] = steps
@@ -1712,6 +1747,16 @@ class Sitting:
                         at = stem.find(' '.join(trail[1].split()[:6]))
                         if at > 0:
                             stem = stem[:at]
+                        elif self.year <= 2017:
+                            # (... or any later sentence of the leaf's, a printed mark before it left out: the stem holds
+                            # "Explain why the bale of hay may not land ... (12)" but not "(18) What energy conversion
+                            # ...?", the sentence before it in 2014 Ordinary Q2(v)'s text.)
+                            for sent in re.split(r'(?<=[.?!])\s+', trail[1]):
+                                sent = re.sub(r'^\(\s*\d{1,3}\s*\)\s*', '', sent)
+                                at = stem.find(' '.join(sent.split()[:6])) if len(sent.split()) >= 6 else -1
+                                if at > 0:
+                                    stem = stem[:at]
+                                    break
                     if leaf[-1] == 'i' and lt:
                         m = re.search(r'\(\s*i\s*\)\s*' + re.escape(' '.join(lt.split()[:3])), stem)
                         if m:

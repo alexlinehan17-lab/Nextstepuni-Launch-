@@ -367,6 +367,24 @@ def _join_chunks(segs):
     return out
 
 
+def _page_dict(page, glyphs=None, **kw):
+    """PRL._page_dict, with a span the PDF stores right to left read in printed order: its glyphs' origins run
+    leftwards, so "1.5" read "5.1", "3.12" ".312" and "41.8" "418." (2010-2016 schemes: 2014 Higher pp9-24, 2013
+    Higher, 2016 Higher p12; reader pass 7). A span with one glyph, or glyphs in reading order, is untouched."""
+    raw = PRL._page_dict(page, glyphs, **kw)
+    for b in raw['blocks']:
+        for ln in b.get('lines', []):
+            for sp in ln['spans']:
+                xs = [ch['origin'][0] for ch in sp.get('chars', []) if ch['c'].strip()]
+                g = sp.get('glyphs') or []
+                if len(xs) >= 2 and all(xs[i] > xs[i + 1] + 0.5 for i in range(len(xs) - 1)) \
+                        and len(g) == len(sp.get('text', '')):
+                    order = sorted(range(len(g)), key=lambda i: g[i][0])
+                    sp['text'] = ''.join(sp['text'][i] for i in order)
+                    sp['glyphs'] = [g[i] for i in order]
+    return raw
+
+
 def page_segments(page, pno, glyphs=None, split_tariff=False, chunks=False):
     """Every printed line object on the page as a Seg, text rebuilt by phys_review_lib.
     `split_tariff` (older-era schemes only): a tariff glued to its reprint line becomes a cell Seg of its own.
@@ -375,7 +393,7 @@ def page_segments(page, pno, glyphs=None, split_tariff=False, chunks=False):
     segs = []
     height = page.rect.height
     unders = _underlines(page) if split_tariff else []
-    for blk in PRL._page_dict(page, glyphs)['blocks']:
+    for blk in _page_dict(page, glyphs)['blocks']:
         for ln in blk.get('lines', []):
             spans = _word_bullet([s for s in ln['spans'] if s['text'].strip()])
             if not spans:
@@ -490,7 +508,7 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
                 bars.append(r)
     bars = sorted({(round(b.x0, 1), round(b.y0, 1), round(b.x1, 1)): b for b in bars}.values(), key=lambda b: b.width)
     spans = []
-    for blk in PRL._page_dict(page, glyphs, clip=rect)['blocks']:
+    for blk in _page_dict(page, glyphs, clip=rect)['blocks']:
         for ln in blk.get('lines', []):
             for sp in ln['spans']:
                 t = ''.join(PRL._GLYPHMAP.get(c, c) for c in symbol_text(sp['text'], sp.get('font', '')))
@@ -867,6 +885,15 @@ class Scheme:
                 tok = mm.group(1)
                 is_roman = re.fullmatch(ROMAN_RE, tok) is not None
                 is_letter = re.fullmatch(LETTER_RE, tok) is not None
+                if not is_roman and q in self.letters:
+                    # (R7) A key may name the marker's printing: 'g2' is the question's second "(g)" (2013 Higher
+                    # Q11: the scheme prints (h) as a second "(g)", scheme p26).
+                    seen = self.__dict__.setdefault('_letter_seen', {})
+                    seen[(q, tok)] = seen.get((q, tok), 0) + 1
+                    nth = f'{tok}{seen[(q, tok)]}'
+                    if nth in self.letters[q]:
+                        self.letters[q][tok + '#'] = self.letters[q][nth]
+                        tok = tok + '#'
                 if not is_roman and tok in self.letters.get(q, {}):
                     # (F1) The sitting ledger's LETTERS: the scheme letters this ask other than the paper does. A
                     # marker given the open letter's own name is read as more of that letter (S6 below): 2016
@@ -874,6 +901,17 @@ class Scheme:
                     # reduction" is the paper's Q9(b). The open letter's name reopens the letter itself: its asks are
                     # the letter's own, after its romans.
                     tok = self.letters[q][tok]
+                    if tok is None:
+                        # (R7) ... or no letter at all: the paper prints the question's romans with no letter, where
+                        # the scheme heads them "(a)" and "(b)" (2012 Higher Q4, scheme pp9-10). The marker is
+                        # dropped; the romans after it are the question's own.
+                        letter, roman, sub, roman_x = None, None, None, None
+                        rest = head[mm.end():].strip()
+                        if rest:
+                            segs[0] = Seg(**{**segs[0].__dict__, 'text': rest})
+                        else:
+                            segs = segs[1:]
+                        continue
                     if tok == letter:
                         roman = sub = None
                 if is_roman and is_letter and self.era == 'A' and letter == 'h':
