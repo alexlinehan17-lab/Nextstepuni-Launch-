@@ -1890,6 +1890,13 @@ FILING_READ = {
                         'orders metals by how readily they give up electrons: the activity series'),
     'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),
     'pc-2024-hl-q7-i': ('c-thermochemistry', "states Hess's law"),
+    # Read 12 Dec 2026 against the StudyClix headings for 2016/2017 Higher.
+    'pc-2017-hl-q7-l': ('c-thermochemistry', 'calculates a heat of solution from the energy released'),
+    'pc-2016-hl-q5-b-vi-2': ('p-electromagnetic-induction-ac-dc-transformers',
+                             'why electricity is transmitted at high voltage (as the shipped transmission asks)'),
+    'pc-2016-hl-q2-a-i': ('p-acceleration', 'defines mass (as 2023 OL Q2(a)(i))'),
+    'pc-2016-hl-q2-c-i': ('p-acceleration', "a car's velocity after it accelerates from P to Q"),
+    'pc-2016-hl-q2-c-ii': ('p-acceleration', "the car's velocity-time graph through acceleration and braking"),
 }
 
 

@@ -54,10 +54,11 @@ _F6 = {'page': 3, 'rect': (410, 438, 528, 551),
               'level, travels to the upper sloping face at the point marked X, turns straight down to the lower sloping '
               'face, and leaves through the left face level again, travelling back to the left below the incoming ray.',
        'labels': [('X', 'the point on the upper sloping face of the prism where the ray turns downward', True)]}
-_F7 = {'page': 3, 'rect': (213, 591, 445, 694),
-       'alt': 'Figure 7: a convex lens standing upright on a horizontal principal axis. To its left a short upright '
-              'object stands on the axis at the point marked O, and a point marked F lies on the axis between the object '
-              'and the lens.',
+_F7 = {'page': 3, 'rect': (122, 561, 530, 694), 'prompt': True,
+       'alt': 'The paper\'s Q3(d)(i), "Copy Figure 7 and complete it to show the formation of the image of object O by '
+              'using any two rays.", and Figure 7: a convex lens standing upright on a horizontal principal axis. To its '
+              'left a short upright object stands on the axis at the point marked O, and a point marked F lies on the '
+              'axis between the object and the lens.',
        'labels': [('O', 'the point on the axis where the upright object stands', True),
                   ('F', 'the point marked on the axis between the object and the lens', True)]}
 _TABLE5 = {'page': 4, 'rect': (105, 460, 545, 515),
@@ -358,7 +359,7 @@ LEDGER = {
         {'stem': ['Define'], 'question': 'mass number, of an element.', 'rows': [('pt', [0, 1], 6)], 'roman': 'ii'},
         {'stem': ['State'], 'question': 'the atomic number of an atom of oxygen,', 'rows': [('pt', 2, 6)],
          'roman': 'iii',
-         'qfigure': {'page': 8, 'rect': (354, 68, 378, 94),
+         'qfigure': {'page': 8, 'rect': (350, 71, 376, 91),
                      'alt': 'The paper\'s symbol for the oxygen atom: O with 16 written above and 8 below on its left, '
                             'followed by a full stop.'}}]},
     'Q8(a)(iv)': {'split': [

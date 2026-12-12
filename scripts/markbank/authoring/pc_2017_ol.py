@@ -19,10 +19,11 @@ P = 'physics-and-chemistry-'
 # looked at on those two pages.
 GLYPHS = {'CambriaMath': {2777 + d: chr(0x1D7CE + d) for d in range(10)}}
 
-_Q1C = {'page': 2, 'rect': (98, 232, 345, 258),
+# (The typed text flattens the fraction, "g = GM d²": the crop prints the whole ask and stands for it.)
+_Q1C = {'page': 2, 'rect': (98, 232, 345, 258), 'prompt': True,
         'alt': 'The paper\'s line for Q1(c): In the equation g = GM over d squared, set as a fraction, what does d '
                'represent?'}
-_FIG4 = {'page': 2, 'rect': (434, 605, 568, 714),
+_FIG4 = {'page': 2, 'rect': (432, 605, 568, 714),
          'alt': 'Figure 4: a straight vertical wire passing through the centre of three flat concentric circles drawn '
                 'in perspective around it, the magnetic field lines, each with an arrowhead.'}
 _FIG7 = {'page': 3, 'rect': (418, 505, 576, 640),
@@ -37,19 +38,18 @@ _FIG9 = {'page': 4, 'rect': (378, 55, 562, 212),
 _KWH = {'page': 4, 'rect': (85, 372, 525, 442),
         'alt': 'The paper\'s table for Q5(a): kilowatt hours (kW h) 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4, 2.8 against time '
                '(hours) 0, 1, 2, 3, 4, 5, 6, 7.'}
-_FIG10 = {'page': 4, 'rect': (140, 630, 530, 715),
+_FIG10 = {'page': 4, 'rect': (140, 630, 530, 716.3),
           'alt': 'Figure 10: on the left, A, two 100 Ω resistors side by side in two branches joined at a dot at each '
                  'end; on the right, B, two 100 Ω resistors one after the other in one line.',
           'labels': [('A', 'the two resistors in two branches, on the left', True),
                      ('B', 'the two resistors one after the other, on the right', True)]}
-_Q7E = {'page': 7, 'rect': (98, 314, 482, 336),
-        'alt': 'The paper\'s line for Q7(e): How many (i) protons, (ii) neutrons, are there in an atom of potassium, K '
-               'with mass number 39 and atomic number 19?'}
+_Q7E = {'page': 7, 'rect': (449, 314, 482, 336),
+        'alt': 'The paper\'s symbol for potassium in Q7(e): K with mass number 39 and atomic number 19.'}
 _FIG12 = {'page': 6, 'rect': (215, 165, 375, 297),
           'alt': 'Figure 12: a rod held slanting down towards two touching spheres on insulated stands; the sphere '
                  'nearer the rod is marked X and the other Y.',
           'labels': [('X', 'the sphere nearer the rod', True), ('Y', 'the sphere further from the rod', True)]}
-_TABLE6D = {'page': 6, 'rect': (88, 445, 562, 615),
+_TABLE6D = {'page': 6, 'rect': (88, 440, 562, 617),
             'alt': 'The paper\'s table for Q6(d): seven descriptions lettered A to G. A, part of the electromagnetic '
                    'spectrum that has a heating effect; B, the change in direction of light which can occur when light '
                    'moves to a denser medium; C, a type of wave motion; D, where parallel rays meet after passing '
@@ -59,10 +59,10 @@ _GA = {'page': 8, 'rect': (98, 70, 450, 90),
        'alt': 'The paper\'s line for Q8(a): The element gallium (Ga) exists as two isotopes, Ga with mass number 69 and '
               'atomic number 31 and Ga with mass number 71 and atomic number 31; the words element and isotopes are '
               'underlined.'}
-_GA60 = {'page': 8, 'rect': (98, 117, 420, 135),
+_GA60 = {'page': 8, 'rect': (98, 119, 420, 135),
          'alt': 'The paper\'s line for Q8(a): A sample of gallium consists of 60% Ga with mass number 69 and atomic '
                 'number 31 and 40% Ga with mass number 71 and atomic number 31.'}
-_TABLE8 = {'page': 8, 'rect': (125, 225, 410, 322),
+_TABLE8 = {'page': 8, 'rect': (125, 220, 410, 322),
            'alt': 'The paper\'s table for Q8(b): melting point and boiling point (°C) of four substances. A: –114, 78. '
                   'B: 0, 100. C: 730, 1380. D: –183, –162.'}
 _FIG17 = {'page': 9, 'rect': (436, 100, 576, 350),
@@ -76,7 +76,7 @@ _FIG21 = {'page': 10, 'rect': (180, 395, 450, 616),
           'labels': [('A', 'the liquid in the dropping funnel', True), ('B', 'the solid in the bottom of the flask', True)]}
 _HYDRIDES = ('The elements carbon, nitrogen, oxygen and chlorine all react with hydrogen to form compounds '
              'called hydrides. The table below refers to the simplest hydride of each of these elements.')
-_TABLE12C = {'page': 11, 'rect': (88, 125, 535, 225),
+_TABLE12C = {'page': 11, 'rect': (84, 125, 535, 226),
              'alt': 'The paper\'s table for Q12(c): the simplest hydride of carbon, nitrogen, oxygen and chlorine. Name '
                     'of hydride: blank, ammonia, blank, hydrogen chloride. Formula of hydride: CH4, blank, blank, '
                     'blank.'}
@@ -316,7 +316,7 @@ LEDGER = {
     # Figure 14 is a photograph of the tub; the data are in the words.
     'Q7(h)': {'picture': False},
     'Q7(k)': {'picture': False,
-              'qfigure': {'page': 7, 'rect': (448, 545, 545, 618),
+              'qfigure': {'page': 7, 'rect': (448, 539, 545, 618),
                           'alt': 'Figure 15: a regular hexagon with a circle drawn inside it.'}},
     'Q7(l)': {'picture': False, 'topic': P + '8-0'},
     # The data bracket (line 0) is read as an answer line, its cell the ask's tariff "2×3".
@@ -514,7 +514,7 @@ LEDGER = {
     # The diagram ("9"; the scheme's drawings are read as lines 3 to 8) and the shape ("3"), a card each.
     'Q12(c)(ii)': {'split': [
         {'question': 'Draw a diagram to show the bonding in a CH4 molecule.', 'rows': [('pt', 'four bond pairs', 9)],
-         'solution': {'page': 29, 'rect': (75, 527, 470, 606),
+         'solution': {'page': 29, 'rect': (75, 525.7, 470, 606),
                       'alt': 'The marking scheme\'s three diagrams of methane: a structural formula with C joined by '
                              'single lines to four H atoms; a dot and cross diagram with a pair of electrons, a dot and '
                              'a cross, between C and each H; and a shell diagram, a central atom with four outer '

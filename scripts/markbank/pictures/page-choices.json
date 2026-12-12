@@ -11232,5 +11232,2046 @@
       ]
     ],
     "why": "The rules' cut drew the question's head and every ask of part (b). The cut is part (b)'s lead-in, then this ask with its table, read off the paper."
+  },
+  "pc-2016-hl-q1-e": {
+    "regions": [
+      [
+        2,
+        0.085,
+        0.2905,
+        0.67,
+        0.329
+      ]
+    ],
+    "why": "This item refers to nothing printed: the rules' cut drew the question's instruction line and item (k)'s Figure 1. The cut is this item's own lines, read off the paper."
+  },
+  "pc-2016-hl-q1-k": {
+    "regions": [
+      [
+        2,
+        0.085,
+        0.5665,
+        0.62,
+        0.6045
+      ],
+      [
+        2,
+        0.64,
+        0.452,
+        0.925,
+        0.562
+      ]
+    ],
+    "why": "Figure 1 is printed beside items (h) to (j): the rules' cut drew the question's instruction line and only the first line of this item. The cut is this item's two lines, then Figure 1 whole with its labels and caption, read off the paper."
+  },
+  "pc-2016-hl-q1-l-i": {
+    "regions": [
+      [
+        2,
+        0.085,
+        0.612,
+        0.62,
+        0.6928
+      ],
+      [
+        2,
+        0.7,
+        0.586,
+        0.925,
+        0.752
+      ]
+    ],
+    "why": "Figure 2 is printed beside items (k) to (m): the rules' cut drew the end of item (k), the opening of item (m) and the question's instruction line. The cut is this item's lead-in and its part (i), then Figure 2 whole with its labels and caption, read off the paper."
+  },
+  "pc-2016-hl-q1-l-ii": {
+    "regions": [
+      [
+        2,
+        0.085,
+        0.612,
+        0.62,
+        0.6778
+      ],
+      [
+        2,
+        0.085,
+        0.6928,
+        0.62,
+        0.708
+      ],
+      [
+        2,
+        0.7,
+        0.586,
+        0.925,
+        0.752
+      ]
+    ],
+    "why": "Figure 2 is printed beside items (k) to (m): the rules' cut drew the end of item (k), the opening of item (m) and the question's instruction line. The cut is this item's lead-in and its part (ii), without part (i), then Figure 2 whole with its labels and caption, read off the paper."
+  },
+  "pc-2016-hl-q1-m-ii": {
+    "regions": [
+      [
+        2,
+        0.085,
+        0.717,
+        0.665,
+        0.7518
+      ],
+      [
+        2,
+        0.085,
+        0.7669,
+        0.665,
+        0.7845
+      ],
+      [
+        2,
+        0.655,
+        0.784,
+        0.915,
+        0.901
+      ]
+    ],
+    "why": "Figure 3 is printed beside items (n) and (o): the rules' cut drew the question's instruction line, Figure 2's caption beside this item's lead-in and a sliver of part (i). The cut is this item's lead-in and its part (ii), then Figure 3 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q10-d-iii": {
+    "regions": [
+      [
+        9,
+        0.085,
+        0.2555,
+        0.645,
+        0.2915
+      ],
+      [
+        9,
+        0.645,
+        0.2419,
+        0.925,
+        0.4985,
+        [
+          [
+            0.645,
+            0.2419,
+            0.69,
+            0.2505
+          ]
+        ]
+      ],
+      [
+        9,
+        0.085,
+        0.329,
+        0.64,
+        0.347
+      ]
+    ],
+    "why": "Figure 19 is printed beside part (d): the rules' cut drew part (c)'s mark (6) above the figure and slices of the figure beside this part's line. The cut is part (d)'s lead-in, Figure 19 whole with its caption (part (c)'s mark beside its top left blank), then this part, read off the paper."
+  },
+  "pc-2016-hl-q10-d-v": {
+    "regions": [
+      [
+        9,
+        0.085,
+        0.2555,
+        0.645,
+        0.2915
+      ],
+      [
+        9,
+        0.645,
+        0.2419,
+        0.925,
+        0.4985,
+        [
+          [
+            0.645,
+            0.2419,
+            0.69,
+            0.2505
+          ]
+        ]
+      ],
+      [
+        9,
+        0.085,
+        0.3655,
+        0.64,
+        0.4185
+      ]
+    ],
+    "why": "Figure 19 is printed beside part (d): the rules' cut drew part (c)'s mark (6) above the figure. The cut is part (d)'s lead-in, Figure 19 whole with its caption (part (c)'s mark beside its top left blank), then this part with its equation, read off the paper."
+  },
+  "pc-2016-hl-q11-a-iv": {
+    "regions": [
+      [
+        9,
+        0.05,
+        0.552,
+        0.66,
+        0.6185
+      ],
+      [
+        9,
+        0.662,
+        0.5575,
+        0.95,
+        0.7065
+      ],
+      [
+        9,
+        0.085,
+        0.676,
+        0.655,
+        0.725
+      ]
+    ],
+    "why": "Figure 20 is printed beside part (a): the rules' cut drew this part's lines across the page with the foot of Figure 20 and its caption a second time. The cut is part (a)'s opening, Figure 20 whole with its caption, then this part, read off the paper."
+  },
+  "pc-2016-hl-q11-c": {
+    "regions": [
+      [
+        9,
+        0.085,
+        0.8432,
+        0.93,
+        0.935,
+        [
+          [
+            0.635,
+            0.876,
+            0.69,
+            0.8955
+          ]
+        ]
+      ]
+    ],
+    "why": "The rules' cut drew the question's mark (6) between this part's words and Figure 21. The cut is this part's lines and Figure 21 whole, with the mark left blank, read off the paper."
+  },
+  "pc-2016-hl-q12-c-i": {
+    "regions": [
+      [
+        10,
+        0.085,
+        0.4495,
+        0.7,
+        0.5245
+      ],
+      [
+        10,
+        0.085,
+        0.5245,
+        0.7,
+        0.5598
+      ]
+    ],
+    "why": "Figure 22 is only a photograph of a rescue worker, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q12-c-i-2": {
+    "regions": [
+      [
+        10,
+        0.085,
+        0.4495,
+        0.7,
+        0.5245
+      ],
+      [
+        10,
+        0.085,
+        0.5245,
+        0.7,
+        0.579
+      ]
+    ],
+    "why": "Figure 22 is only a photograph of a rescue worker, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in, part (i)'s first ask (which \"this volume\" points to) and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q12-c-ii": {
+    "regions": [
+      [
+        10,
+        0.085,
+        0.4495,
+        0.7,
+        0.5245
+      ],
+      [
+        10,
+        0.085,
+        0.579,
+        0.88,
+        0.6005
+      ]
+    ],
+    "why": "Figure 22 is only a photograph of a rescue worker, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q12-c-ii-2": {
+    "regions": [
+      [
+        10,
+        0.085,
+        0.4495,
+        0.7,
+        0.5245
+      ],
+      [
+        10,
+        0.085,
+        0.579,
+        0.88,
+        0.6195
+      ]
+    ],
+    "why": "Figure 22 is only a photograph of a rescue worker, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in, part (ii)'s first ask (the reaction it continues) and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q12-d-iii": {
+    "regions": [
+      [
+        10,
+        0.085,
+        0.6485,
+        0.92,
+        0.6965
+      ],
+      [
+        10,
+        0.085,
+        0.7655,
+        0.92,
+        0.916
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line and stopped above the table's last row (D and E). The cut is part (d)'s lead-in, then this part with the whole table, read off the paper."
+  },
+  "pc-2016-hl-q2-b-iv": {
+    "regions": [
+      [
+        3,
+        0.085,
+        0.0955,
+        0.62,
+        0.1305
+      ],
+      [
+        3,
+        0.085,
+        0.2005,
+        0.85,
+        0.22
+      ],
+      [
+        3,
+        0.085,
+        0.2395,
+        0.85,
+        0.2575
+      ]
+    ],
+    "why": "This part does not use Figure 4 (the map is for part (v)): the rules' cut drew it. The cut is part (b)'s lead-in, the line about the straight-line graph and this part, without part (iii), read off the paper."
+  },
+  "pc-2016-hl-q2-b-v": {
+    "regions": [
+      [
+        3,
+        0.085,
+        0.0955,
+        0.62,
+        0.1305
+      ],
+      [
+        3,
+        0.6397,
+        0.0524,
+        0.8859,
+        0.1904
+      ],
+      [
+        3,
+        0.085,
+        0.2575,
+        0.8935,
+        0.336
+      ]
+    ],
+    "why": "The rules' cut drew the question's mark (33) under this part. The cut is part (b)'s lead-in, Figure 4 whole, then this part's lines without the mark, read off the paper."
+  },
+  "pc-2016-hl-q2-c-i": {
+    "regions": [
+      [
+        3,
+        0.085,
+        0.352,
+        0.92,
+        0.5345
+      ]
+    ],
+    "why": "The rules' cut drew Figure 4 (part (b)'s map) above part (c), and its foot touched part (ii)'s line. The cut is part (c)'s lead-in with Figure 5 and this part, read off the paper."
+  },
+  "pc-2016-hl-q2-c-ii": {
+    "regions": [
+      [
+        3,
+        0.085,
+        0.352,
+        0.92,
+        0.505
+      ],
+      [
+        3,
+        0.085,
+        0.5345,
+        0.92,
+        0.5528
+      ]
+    ],
+    "why": "The rules' cut drew Figure 4 (part (b)'s map) above part (c). The cut is part (c)'s lead-in with Figure 5, then this part, read off the paper."
+  },
+  "pc-2016-hl-q2-c-iii": {
+    "regions": [
+      [
+        3,
+        0.085,
+        0.352,
+        0.92,
+        0.505
+      ],
+      [
+        3,
+        0.085,
+        0.5528,
+        0.92,
+        0.572,
+        [
+          [
+            0.86,
+            0.5528,
+            0.92,
+            0.572
+          ]
+        ]
+      ]
+    ],
+    "why": "The rules' cut drew Figure 4 (part (b)'s map) above part (c) and the question's mark (21). The cut is part (c)'s lead-in with Figure 5, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2016-hl-q3-c-i": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.0915,
+        0.61,
+        0.1755
+      ],
+      [
+        4,
+        0.085,
+        0.1755,
+        0.61,
+        0.194
+      ],
+      [
+        4,
+        0.615,
+        0.025,
+        0.935,
+        0.374
+      ]
+    ],
+    "why": "Figure 6 is printed beside parts (a) to (c): the rules' cut drew slices of the graph beside the lead-in and this part, and Figure 7 (part (d)'s telescope) in place of Figure 6. The cut is part (c)'s lead-in, this part, then Figure 6 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q3-c-ii": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.0915,
+        0.61,
+        0.1755
+      ],
+      [
+        4,
+        0.085,
+        0.194,
+        0.61,
+        0.2126
+      ],
+      [
+        4,
+        0.615,
+        0.025,
+        0.935,
+        0.374
+      ]
+    ],
+    "why": "Figure 6 is printed beside parts (a) to (c): the rules' cut drew slices of the graph beside the lead-in and this part, and Figure 7 (part (d)'s telescope) in place of Figure 6. The cut is part (c)'s lead-in, this part, then Figure 6 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q3-c-iii": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.0915,
+        0.61,
+        0.1755
+      ],
+      [
+        4,
+        0.085,
+        0.2126,
+        0.61,
+        0.2462
+      ],
+      [
+        4,
+        0.615,
+        0.025,
+        0.935,
+        0.374
+      ]
+    ],
+    "why": "Figure 6 is printed beside parts (a) to (c): the rules' cut drew slices of the graph beside the lead-in and this part, and Figure 7 (part (d)'s telescope) in place of Figure 6. The cut is part (c)'s lead-in, this part, then Figure 6 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q3-c-iv": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.0915,
+        0.61,
+        0.1755
+      ],
+      [
+        4,
+        0.085,
+        0.2462,
+        0.61,
+        0.2648
+      ],
+      [
+        4,
+        0.615,
+        0.025,
+        0.935,
+        0.374
+      ]
+    ],
+    "why": "Figure 6 is printed beside parts (a) to (c): the rules' cut drew slices of the graph beside the lead-in and this part, and Figure 7 (part (d)'s telescope) in place of Figure 6. The cut is part (c)'s lead-in, this part, then Figure 6 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q3-c-v": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.0915,
+        0.61,
+        0.1755
+      ],
+      [
+        4,
+        0.085,
+        0.2648,
+        0.61,
+        0.3165,
+        [
+          [
+            0.555,
+            0.2965,
+            0.61,
+            0.3165
+          ]
+        ]
+      ],
+      [
+        4,
+        0.615,
+        0.025,
+        0.935,
+        0.374
+      ]
+    ],
+    "why": "Figure 6 is printed beside parts (a) to (c): the rules' cut drew slices of the graph beside the lead-in and this part, and Figure 7 (part (d)'s telescope) in place of Figure 6. The cut is part (c)'s lead-in, this part with the question's mark (33) left blank, then Figure 6 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q3-d-iv": {
+    "regions": [
+      [
+        4,
+        0.0478,
+        0.3756,
+        0.9452,
+        0.5618
+      ],
+      [
+        4,
+        0.0478,
+        0.6136,
+        0.9452,
+        0.6381,
+        [
+          [
+            0.88,
+            0.6136,
+            0.9452,
+            0.6381
+          ]
+        ]
+      ]
+    ],
+    "why": "The rules' cut drew the question's mark (15) at the end of this part's line. The cut is part (d)'s lead-in with Figure 7, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2016-hl-q4-d-i": {
+    "regions": [
+      [
+        5,
+        0.05,
+        0.3085,
+        0.92,
+        0.3745
+      ],
+      [
+        5,
+        0.085,
+        0.3745,
+        0.694,
+        0.4229
+      ]
+    ],
+    "why": "Figure 9 is only a photograph of an airplane's wheels, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q4-d-ii": {
+    "regions": [
+      [
+        5,
+        0.05,
+        0.3085,
+        0.92,
+        0.3745
+      ],
+      [
+        5,
+        0.085,
+        0.4229,
+        0.694,
+        0.4716
+      ]
+    ],
+    "why": "Figure 9 is only a photograph of an airplane's wheels, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q4-d-iii": {
+    "regions": [
+      [
+        5,
+        0.05,
+        0.3085,
+        0.92,
+        0.3745
+      ],
+      [
+        5,
+        0.085,
+        0.4716,
+        0.694,
+        0.5235,
+        [
+          [
+            0.595,
+            0.502,
+            0.694,
+            0.5235
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 9 is only a photograph of an airplane's wheels, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask (the question's mark (21) left blank), without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-a-iii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.0995,
+        0.677,
+        0.1645
+      ],
+      [
+        6,
+        0.13,
+        0.1645,
+        0.677,
+        0.2133
+      ]
+    ],
+    "why": "Figure 10 is only a photograph of the diving tower, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-a-iv": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.0995,
+        0.677,
+        0.1645
+      ],
+      [
+        6,
+        0.13,
+        0.2133,
+        0.677,
+        0.2319
+      ]
+    ],
+    "why": "Figure 10 is only a photograph of the diving tower, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-a-v": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.0995,
+        0.677,
+        0.1645
+      ],
+      [
+        6,
+        0.13,
+        0.2319,
+        0.677,
+        0.2505
+      ]
+    ],
+    "why": "Figure 10 is only a photograph of the diving tower, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-a-v-2": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.0995,
+        0.677,
+        0.1489
+      ],
+      [
+        6,
+        0.13,
+        0.2505,
+        0.86,
+        0.272
+      ]
+    ],
+    "why": "Figure 10 is only a photograph of the diving tower, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-c-2": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.5885,
+        0.812,
+        0.6213
+      ],
+      [
+        6,
+        0.13,
+        0.679,
+        0.82,
+        0.7124
+      ]
+    ],
+    "why": "Figure 12 is only a photograph of a CFL bulb, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-c-3": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.5885,
+        0.812,
+        0.6213
+      ],
+      [
+        6,
+        0.13,
+        0.7124,
+        0.7,
+        0.731
+      ]
+    ],
+    "why": "Figure 12 is only a photograph of a CFL bulb, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-c-iii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.5885,
+        0.812,
+        0.638
+      ],
+      [
+        6,
+        0.13,
+        0.638,
+        0.812,
+        0.6566
+      ]
+    ],
+    "why": "Figure 12 is only a photograph of a CFL bulb, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-c-iv": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.5885,
+        0.812,
+        0.638
+      ],
+      [
+        6,
+        0.13,
+        0.6566,
+        0.812,
+        0.6755
+      ]
+    ],
+    "why": "Figure 12 is only a photograph of a CFL bulb, which this part does not need: the rules' cut drew it with the question's instruction line or other parts. The cut is this part's own printed words, its lead-in and the ask, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q6-d-ii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.7675,
+        0.92,
+        0.8385
+      ],
+      [
+        6,
+        0.13,
+        0.8385,
+        0.92,
+        0.8605
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line and Figure 10 (part (a)'s diving photograph) and left the sodium-24 table out. The cut is the line that introduces the table, the table, then this part, read off the paper."
+  },
+  "pc-2016-hl-q6-d-iii": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.7675,
+        0.92,
+        0.8385
+      ],
+      [
+        6,
+        0.13,
+        0.8605,
+        0.92,
+        0.879
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line and Figure 10 (part (a)'s diving photograph) and left the sodium-24 table out. The cut is the line that introduces the table, the table, then this part, read off the paper."
+  },
+  "pc-2016-hl-q6-d-iv": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.8792,
+        0.92,
+        0.8978
+      ]
+    ],
+    "why": "This part needs nothing printed, not the sodium-24 table: the rules' cut drew the question's instruction line and Figure 10 (part (a)'s diving photograph). The cut is this part's own line, read off the paper."
+  },
+  "pc-2016-hl-q6-d-v": {
+    "regions": [
+      [
+        6,
+        0.13,
+        0.8978,
+        0.94,
+        0.9458,
+        [
+          [
+            0.895,
+            0.9285,
+            0.94,
+            0.9458
+          ]
+        ]
+      ]
+    ],
+    "why": "This part needs nothing printed, not the sodium-24 table: the rules' cut drew the question's instruction line and Figure 10 (part (a)'s diving photograph). The cut is this part's own lines, with the question's mark (27) left blank, read off the paper."
+  },
+  "pc-2016-hl-q7-c": {
+    "regions": [
+      [
+        7,
+        0.085,
+        0.2255,
+        0.7,
+        0.2865
+      ],
+      [
+        7,
+        0.745,
+        0.169,
+        0.921,
+        0.312
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line. The cut is this item's lines, then Figure 13 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q7-h": {
+    "regions": [
+      [
+        7,
+        0.085,
+        0.4655,
+        0.69,
+        0.501
+      ]
+    ],
+    "why": "Figure 14 is only a photograph of sodium being dropped into water, which this item does not need: the rules' cut drew it with the question's instruction line. The cut is this item's own lines, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q7-l": {
+    "regions": [
+      [
+        7,
+        0.085,
+        0.616,
+        0.6,
+        0.6815
+      ]
+    ],
+    "why": "Figure 15 is only a photograph of dental implants, which this item does not need: the rules' cut drew it with the question's instruction line and item (k)'s line. The cut is this item's own lines, without the photograph, read off the paper."
+  },
+  "pc-2016-hl-q7-n": {
+    "regions": [
+      [
+        7,
+        0.085,
+        0.7205,
+        0.92,
+        0.8855
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line. The cut is this item's lines with Figure 16 and its caption, read off the paper."
+  },
+  "pc-2016-hl-q9-b-i": {
+    "regions": [
+      [
+        8,
+        0.05,
+        0.4625,
+        0.618,
+        0.5115
+      ],
+      [
+        8,
+        0.085,
+        0.6215,
+        0.618,
+        0.6795
+      ],
+      [
+        8,
+        0.6265,
+        0.4725,
+        0.93,
+        0.7243
+      ]
+    ],
+    "why": "Figure 18 is printed beside parts (a) and (b): the rules' cut sliced the question's first line and left Figure 18's caption out. The cut is the question's opening, part (b)'s lead-in and this part, then Figure 18 whole with its caption, read off the paper."
+  },
+  "pc-2016-hl-q9-b-ii": {
+    "regions": [
+      [
+        8,
+        0.05,
+        0.4625,
+        0.618,
+        0.5115
+      ],
+      [
+        8,
+        0.085,
+        0.6215,
+        0.618,
+        0.66
+      ],
+      [
+        8,
+        0.6265,
+        0.4725,
+        0.93,
+        0.7243
+      ],
+      [
+        8,
+        0.085,
+        0.68,
+        0.618,
+        0.714,
+        [
+          [
+            0.57,
+            0.6955,
+            0.618,
+            0.714
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 18 is printed beside parts (a) and (b): the rules' cut sliced the question's first line and drew Figure 18's caption and the mark (9) across this part's lines. The cut is the question's opening, part (b)'s lead-in, Figure 18 whole with its caption, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2016-ol-q10-a": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.2369,
+        0.6,
+        0.256
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut put the figure first with the ends of part (h)'s line under it, and drew slivers of the glassware beside the stem. The cut is the stem, this part's line, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q10-c": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.2733,
+        0.6,
+        0.291
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut drew slivers of the glassware beside the stem, the foot of part (b)'s line above this part, and the ends of part (h)'s line under the figure. The cut is the stem, this part's line, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q10-d": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.291,
+        0.6,
+        0.3086
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut drew slivers of the glassware beside the stem, the foot of part (c)'s line above this part, and the ends of part (h)'s line under the figure. The cut is the stem, this part's line, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q10-h": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.3953,
+        0.8,
+        0.4139
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut drew slivers of the glassware beside the stem, and held the lead-in printed under this part for parts (i) and (j) (\"The procedure was then repeated ...\"). The cut is the stem, this part's line, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q10-i": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.4139,
+        0.89,
+        0.4841
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut drew slivers of the glassware beside the stem and left out the lead-in this part needs (\"The procedure was then repeated ... without the indicator.\"). The cut is the stem, the lead-in and this part, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q10-j": {
+    "regions": [
+      [
+        9,
+        0.07,
+        0.064,
+        0.685,
+        0.2369
+      ],
+      [
+        9,
+        0.07,
+        0.4139,
+        0.86,
+        0.449
+      ],
+      [
+        9,
+        0.07,
+        0.4841,
+        0.74,
+        0.51
+      ],
+      [
+        9,
+        0.69,
+        0.064,
+        0.94,
+        0.3939
+      ]
+    ],
+    "why": "Figure 19 is printed beside the stem and parts (a) to (g): the rules' cut drew slivers of the glassware beside the stem, the top of question 11's Figure 20 under this part, and left out the lead-in \"these experiments\" refers to. The cut is the stem, the lead-in, this part's line, then Figure 19 whole with its caption, read off the paper."
+  },
+  "pc-2016-ol-q12-b-ii": {
+    "regions": [
+      [
+        10,
+        0.0644,
+        0.3795,
+        0.9387,
+        0.7471
+      ],
+      [
+        10,
+        0.0644,
+        0.7981,
+        0.87,
+        0.823
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line (\"Answer any two of the following parts\") above part (b). The cut is part (b)'s lead-in with Figure 22 whole and its caption, then this part's line, read off the paper."
+  },
+  "pc-2016-ol-q12-b-iii": {
+    "regions": [
+      [
+        10,
+        0.0644,
+        0.3795,
+        0.9387,
+        0.7471
+      ],
+      [
+        10,
+        0.0644,
+        0.823,
+        0.87,
+        0.848
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line (\"Answer any two of the following parts\") above part (b). The cut is part (b)'s lead-in with Figure 22 whole and its caption, then this part's line, read off the paper."
+  },
+  "pc-2016-ol-q12-b-iv": {
+    "regions": [
+      [
+        10,
+        0.0644,
+        0.3795,
+        0.9387,
+        0.7471
+      ],
+      [
+        10,
+        0.0644,
+        0.848,
+        0.87,
+        0.873
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line (\"Answer any two of the following parts\") above part (b). The cut is part (b)'s lead-in with Figure 22 whole and its caption, then this part's line, read off the paper."
+  },
+  "pc-2016-ol-q12-b-v": {
+    "regions": [
+      [
+        10,
+        0.0644,
+        0.3795,
+        0.9387,
+        0.7471
+      ],
+      [
+        10,
+        0.0644,
+        0.873,
+        0.87,
+        0.899
+      ]
+    ],
+    "why": "The rules' cut drew the question's instruction line (\"Answer any two of the following parts\") above part (b). The cut is part (b)'s lead-in with Figure 22 whole and its caption, then this part's line, read off the paper."
+  },
+  "pc-2016-ol-q7-k": {
+    "regions": [
+      [
+        7,
+        0.07,
+        0.645,
+        0.66,
+        0.711
+      ]
+    ],
+    "why": "Figure 15 is a photograph printed beside items (i) to (k): the rules' cut drew the question's instruction line and the photograph, which the item does not need. The cut is this item's three lines only, read off the paper."
+  },
+  "pc-2017-hl-q10-e-iii": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.2602,
+        0.683,
+        0.2985
+      ],
+      [
+        10,
+        0.13,
+        0.3523,
+        0.683,
+        0.3697
+      ],
+      [
+        10,
+        0.683,
+        0.189,
+        0.95,
+        0.53
+      ]
+    ],
+    "why": "Figure 15 is printed beside part (e)'s lead-in and all six parts: the rules' cut sliced the figure through its electrode X label and caption and drew a sliver of part (iv) under this part. The cut is the lead-in, this part, then Figure 15 whole with its labels and caption, read off the paper."
+  },
+  "pc-2017-hl-q10-e-iv": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.2602,
+        0.683,
+        0.2985
+      ],
+      [
+        10,
+        0.13,
+        0.3697,
+        0.683,
+        0.4046
+      ],
+      [
+        10,
+        0.683,
+        0.189,
+        0.95,
+        0.53
+      ]
+    ],
+    "why": "Figure 15 is printed beside part (e)'s lead-in and all six parts: the rules' cut sliced the figure through its electrode X label and caption, and cut through that label again at the end of this part's line. The cut is the lead-in, this part, then Figure 15 whole with its labels and caption, read off the paper."
+  },
+  "pc-2017-hl-q10-e-v": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.2602,
+        0.683,
+        0.2985
+      ],
+      [
+        10,
+        0.13,
+        0.4046,
+        0.683,
+        0.4569
+      ],
+      [
+        10,
+        0.683,
+        0.189,
+        0.95,
+        0.53
+      ]
+    ],
+    "why": "Figure 15 is printed beside part (e)'s lead-in and all six parts: the rules' cut sliced the figure through its electrode X label and caption and drew a sliver of part (vi) under this part. The cut is the lead-in, this part, then Figure 15 whole with its labels and caption, read off the paper."
+  },
+  "pc-2017-hl-q10-e-vi": {
+    "regions": [
+      [
+        10,
+        0.13,
+        0.2602,
+        0.683,
+        0.2985
+      ],
+      [
+        10,
+        0.13,
+        0.4569,
+        0.683,
+        0.528,
+        [
+          [
+            0.6,
+            0.4917,
+            0.683,
+            0.528
+          ]
+        ]
+      ],
+      [
+        10,
+        0.683,
+        0.189,
+        0.95,
+        0.53
+      ]
+    ],
+    "why": "Figure 15 is printed beside part (e)'s lead-in and all six parts: the rules' cut sliced the figure through its electrode X label and caption and drew the burner's base and the caption again beside this part. The cut is the lead-in, this part with the mark \"(36)\" left blank, then Figure 15 whole with its labels and caption, read off the paper."
+  },
+  "pc-2017-hl-q2-b-v": {
+    "regions": [
+      [
+        3,
+        0.0835,
+        0.1121,
+        0.9521,
+        0.2426
+      ],
+      [
+        3,
+        0.0835,
+        0.3375,
+        0.9521,
+        0.3618,
+        [
+          [
+            0.86,
+            0.3375,
+            0.9521,
+            0.3618
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (v) is the last of part (b)'s asks and part (b)'s mark \"(39)\" is printed at the end of its line: the rules' cut drew that mark on this card. The cut is part (b)'s lead-in with its table, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q2-c-i": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.3605,
+        0.83,
+        0.4167,
+        [
+          [
+            0.62,
+            0.3807,
+            0.83,
+            0.4167
+          ]
+        ]
+      ],
+      [
+        3,
+        0.13,
+        0.4167,
+        0.62,
+        0.4562
+      ]
+    ],
+    "why": "Figure 4 is a photograph of a drone that no calculation needs: the rules' cut drew a slice of it beside the lead-in, then the photograph again with a line of words cut through above it. The cut is the lead-in (the photograph beside it left blank), then this part, read off the paper."
+  },
+  "pc-2017-hl-q2-c-ii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.3605,
+        0.83,
+        0.4167,
+        [
+          [
+            0.62,
+            0.3807,
+            0.83,
+            0.4167
+          ]
+        ]
+      ],
+      [
+        3,
+        0.13,
+        0.4562,
+        0.62,
+        0.4946
+      ]
+    ],
+    "why": "Figure 4 is a photograph of a drone that no calculation needs: the rules' cut drew a slice of it beside the lead-in, then the photograph again with a line of words cut through above it. The cut is the lead-in (the photograph beside it left blank), then this part, read off the paper."
+  },
+  "pc-2017-hl-q2-c-iii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.3605,
+        0.83,
+        0.4167,
+        [
+          [
+            0.62,
+            0.3807,
+            0.83,
+            0.4167
+          ]
+        ]
+      ],
+      [
+        3,
+        0.13,
+        0.4946,
+        0.62,
+        0.5444,
+        [
+          [
+            0.55,
+            0.5139,
+            0.62,
+            0.5444
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 4 is a photograph of a drone that no calculation needs: the rules' cut drew a slice of it beside the lead-in, then the photograph again with a line of words cut through above it. The cut is the lead-in (the photograph beside it left blank), then this part with the mark \"(15)\" left blank, read off the paper."
+  },
+  "pc-2017-hl-q3-f": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.7045,
+        0.93,
+        0.8405
+      ],
+      [
+        3,
+        0.13,
+        0.8889,
+        0.93,
+        0.9375,
+        [
+          [
+            0.86,
+            0.9087,
+            0.93,
+            0.9375
+          ]
+        ]
+      ]
+    ],
+    "why": "The convex-mirror ask is printed under part (f)'s four calculations: the rules' cut held all of them and the part's mark. The cut is part (f)'s lead-in with its table, then this ask with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q3-f-i": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.7045,
+        0.93,
+        0.8664,
+        [
+          [
+            0.6242,
+            0.8405,
+            0.93,
+            0.8664
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (f)'s four calculations are printed two to a line under the mirrors' table: the rules' cut drew Question 2's table and its drone photograph with a slice of its words, then part (f)'s table without its lead-in or this ask. The cut is part (f)'s lead-in with its table, then this ask's words on its printed line, with part (ii)'s words left blank, read off the paper."
+  },
+  "pc-2017-hl-q3-f-ii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.7045,
+        0.93,
+        0.8664,
+        [
+          [
+            0.268,
+            0.8405,
+            0.6242,
+            0.8664
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (f)'s four calculations are printed two to a line under the mirrors' table: the rules' cut drew Question 2's table and its drone photograph with a slice of its words, then part (f)'s table without its lead-in or this ask. The cut is part (f)'s lead-in with its table, then this ask's words on its printed line, with part (i)'s words left blank, read off the paper."
+  },
+  "pc-2017-hl-q3-f-iii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.7045,
+        0.93,
+        0.8889,
+        [
+          [
+            0.13,
+            0.8405,
+            0.93,
+            0.8664
+          ],
+          [
+            0.634,
+            0.8664,
+            0.93,
+            0.8889
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (f)'s four calculations are printed two to a line under the mirrors' table: the rules' cut drew Question 2's table and its drone photograph with a slice of its words, then part (f)'s table without its lead-in or this ask. The cut is part (f)'s lead-in with its table, then this ask's words on its printed line, with the line of parts (i) and (ii) and part (iv)'s words left blank, read off the paper."
+  },
+  "pc-2017-hl-q3-f-iv": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.7045,
+        0.93,
+        0.8889,
+        [
+          [
+            0.13,
+            0.8405,
+            0.93,
+            0.8664
+          ],
+          [
+            0.268,
+            0.8664,
+            0.634,
+            0.8889
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (f)'s four calculations are printed two to a line under the mirrors' table: the rules' cut drew Question 2's table and its drone photograph with a slice of its words, then part (f)'s table without its lead-in or this ask. The cut is part (f)'s lead-in with its table, then this ask's words on its printed line, with the line of parts (i) and (ii) and part (iii)'s words left blank, read off the paper."
+  },
+  "pc-2017-hl-q4-a-iii": {
+    "regions": [
+      [
+        4,
+        0.0835,
+        0.0666,
+        0.9274,
+        0.38
+      ],
+      [
+        4,
+        0.0835,
+        0.4447,
+        0.9274,
+        0.4691,
+        [
+          [
+            0.86,
+            0.4447,
+            0.9274,
+            0.4691
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (a)'s mark \"(18)\" for parts (i) to (iii) is printed at the end of this part's line: the rules' cut drew it on this card. The cut is the lead-in with Figure 5, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q4-a-v": {
+    "regions": [
+      [
+        4,
+        0.0835,
+        0.0666,
+        0.9274,
+        0.38
+      ],
+      [
+        4,
+        0.0835,
+        0.492,
+        0.9274,
+        0.5359
+      ]
+    ],
+    "why": "Part (v) prints two asks under one sentence: the rules' cut held both, with the mark. The cut is the lead-in with Figure 5, then part (v)'s sentence and this ask, read off the paper."
+  },
+  "pc-2017-hl-q4-a-v-2": {
+    "regions": [
+      [
+        4,
+        0.0835,
+        0.0666,
+        0.9274,
+        0.38
+      ],
+      [
+        4,
+        0.0835,
+        0.492,
+        0.9274,
+        0.5149
+      ],
+      [
+        4,
+        0.0835,
+        0.5359,
+        0.9274,
+        0.5586,
+        [
+          [
+            0.86,
+            0.5359,
+            0.9274,
+            0.5586
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (v) prints two asks under one sentence: the rules' cut held both, with the mark. The cut is the lead-in with Figure 5, part (v)'s sentence, then this ask with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q5-b-i": {
+    "regions": [
+      [
+        5,
+        0.12,
+        0.2098,
+        0.898,
+        0.3563,
+        [
+          [
+            0.62,
+            0.26,
+            0.898,
+            0.3563
+          ]
+        ]
+      ],
+      [
+        5,
+        0.12,
+        0.3563,
+        0.62,
+        0.3766
+      ]
+    ],
+    "why": "Figure 6 is a photograph of a cup warmer the ask does not need: the rules' cut drew it with the mark \"(18)\" cut through and a sliver of the next part under this one. The cut is the lead-in with its numbers (the photograph beside it left blank), then this part, read off the paper."
+  },
+  "pc-2017-hl-q5-b-ii": {
+    "regions": [
+      [
+        5,
+        0.12,
+        0.2098,
+        0.898,
+        0.3563,
+        [
+          [
+            0.62,
+            0.26,
+            0.898,
+            0.3563
+          ]
+        ]
+      ],
+      [
+        5,
+        0.12,
+        0.3766,
+        0.62,
+        0.3976
+      ]
+    ],
+    "why": "Figure 6 is a photograph of a cup warmer the ask does not need: the rules' cut drew it with the mark \"(18)\" cut through. The cut is the lead-in with its numbers (the photograph beside it left blank), then this part, read off the paper."
+  },
+  "pc-2017-hl-q5-b-iii": {
+    "regions": [
+      [
+        5,
+        0.12,
+        0.2098,
+        0.898,
+        0.3563,
+        [
+          [
+            0.62,
+            0.26,
+            0.898,
+            0.3563
+          ]
+        ]
+      ],
+      [
+        5,
+        0.12,
+        0.3976,
+        0.62,
+        0.4448
+      ]
+    ],
+    "why": "Figure 6 is a photograph of a cup warmer the ask does not need: the rules' cut drew it with the mark \"(18)\" cut through, then its caption and the mark again beside this part. The cut is the lead-in with its numbers (the photograph beside it left blank), then this part, read off the paper."
+  },
+  "pc-2017-hl-q5-c-i": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.4448,
+        0.612,
+        0.6137
+      ],
+      [
+        5,
+        0.652,
+        0.442,
+        0.93,
+        0.676
+      ]
+    ],
+    "why": "Figure 7 is printed beside part (c)'s lead-in and both parts: the rules' cut drew a slice of the figure with its battery cut off. The cut is the lead-in and this part, then Figure 7 whole with its label and caption, read off the paper."
+  },
+  "pc-2017-hl-q5-c-ii": {
+    "regions": [
+      [
+        5,
+        0.13,
+        0.4448,
+        0.612,
+        0.5847
+      ],
+      [
+        5,
+        0.13,
+        0.6137,
+        0.612,
+        0.645
+      ],
+      [
+        5,
+        0.652,
+        0.442,
+        0.93,
+        0.676
+      ]
+    ],
+    "why": "Figure 7 is printed beside part (c)'s lead-in and both parts: the rules' cut drew a slice of the figure beside the lead-in and cut through the mark \"(9)\" at the end of this part's line. The cut is the lead-in, this part without the mark, then Figure 7 whole with its label and caption, read off the paper."
+  },
+  "pc-2017-hl-q6-a-i": {
+    "regions": [
+      [
+        6,
+        0.15,
+        0.1734,
+        0.665,
+        0.228
+      ],
+      [
+        6,
+        0.15,
+        0.228,
+        0.665,
+        0.2658
+      ]
+    ],
+    "why": "Figure 8 is a photograph of the telescope that no calculation needs: the rules' cut drew the question's instruction line, part (a)'s gravitation asks above this part and the photograph. The cut is the Hubble lead-in with its numbers, then this part, read off the paper."
+  },
+  "pc-2017-hl-q6-a-ii": {
+    "regions": [
+      [
+        6,
+        0.15,
+        0.1734,
+        0.665,
+        0.228
+      ],
+      [
+        6,
+        0.15,
+        0.2658,
+        0.665,
+        0.2866
+      ]
+    ],
+    "why": "Figure 8 is a photograph of the telescope that no calculation needs: the rules' cut drew the question's instruction line, part (a)'s gravitation asks above this part and the photograph. The cut is the Hubble lead-in with its numbers, then this part, read off the paper."
+  },
+  "pc-2017-hl-q6-a-iii": {
+    "regions": [
+      [
+        6,
+        0.15,
+        0.1734,
+        0.665,
+        0.228
+      ],
+      [
+        6,
+        0.15,
+        0.2866,
+        0.665,
+        0.332,
+        [
+          [
+            0.627,
+            0.306,
+            0.665,
+            0.332
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 8 is a photograph of the telescope that no calculation needs: the rules' cut drew the question's instruction line, part (a)'s gravitation asks above this part and the photograph, and cut through the mark \"(18)\". The cut is the Hubble lead-in with its numbers, then this part with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q6-c-6": {
+    "regions": [
+      [
+        6,
+        0.15,
+        0.6734,
+        0.705,
+        0.736
+      ],
+      [
+        6,
+        0.757,
+        0.4343,
+        0.955,
+        0.725
+      ]
+    ],
+    "why": "Part (c)'s six asks are printed one under another beside Figure 9: the rules' cut drew the question's instruction line and all of part (c). The cut is this ask's lines, then Figure 9 whole with its caption, read off the paper."
+  },
+  "pc-2017-hl-q7-d": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.3015,
+        0.7,
+        0.383
+      ],
+      [
+        7,
+        0.737,
+        0.232,
+        0.945,
+        0.385
+      ]
+    ],
+    "why": "Figure 10 is printed beside items (b) to (d): the rules' cut drew the question's instruction line, split this item's last line across two pieces with the figure's caption beside it, and cut through the figure's \"red light\" label. The cut is this item's lines, then Figure 10 whole with its label and caption, read off the paper."
+  },
+  "pc-2017-hl-q7-k": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.5768,
+        0.74,
+        0.6582
+      ]
+    ],
+    "why": "Figure 11 is an X-ray photograph of a hip joint that the calculation does not need: the rules' cut drew the question's instruction line and the photograph. The cut is this item's lines with its relative atomic masses, read off the paper."
+  },
+  "pc-2017-hl-q8-c": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.3704,
+        0.93,
+        0.5509
+      ],
+      [
+        8,
+        0.13,
+        0.5509,
+        0.93,
+        0.5955,
+        [
+          [
+            0.86,
+            0.5764,
+            0.93,
+            0.5955
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (c)'s asks are printed one under another under the table: the rules' cut held every one of them with the marks. The cut is part (c)'s lead-in with its table, then this ask with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q8-c-2": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.3704,
+        0.93,
+        0.5509
+      ],
+      [
+        8,
+        0.13,
+        0.5955,
+        0.93,
+        0.6166
+      ]
+    ],
+    "why": "Part (c)'s asks are printed one under another under the table: the rules' cut held every one of them with the marks. The cut is part (c)'s lead-in with its table, then this ask, read off the paper."
+  },
+  "pc-2017-hl-q8-c-3": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.3704,
+        0.93,
+        0.5509
+      ],
+      [
+        8,
+        0.13,
+        0.655,
+        0.93,
+        0.7043,
+        [
+          [
+            0.86,
+            0.6742,
+            0.93,
+            0.7043
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (c)'s asks are printed one under another under the table: the rules' cut held every one of them with the marks. The cut is part (c)'s lead-in with its table, then this ask with the mark left blank, read off the paper."
+  },
+  "pc-2017-hl-q8-c-i": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.3704,
+        0.93,
+        0.5509
+      ],
+      [
+        8,
+        0.13,
+        0.6166,
+        0.93,
+        0.655,
+        [
+          [
+            0.318,
+            0.6166,
+            0.4234,
+            0.6358
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (c)'s asks are printed one under another under the table: the rules' cut drew the table alone, without the lead-in or the ask. The cut is part (c)'s lead-in with its table, then this ask on its printed line with part (ii)'s words \"and (ii) why,\" left blank, read off the paper."
+  },
+  "pc-2017-hl-q8-c-ii": {
+    "regions": [
+      [
+        8,
+        0.13,
+        0.3704,
+        0.93,
+        0.5509
+      ],
+      [
+        8,
+        0.13,
+        0.6166,
+        0.93,
+        0.655,
+        [
+          [
+            0.2515,
+            0.6166,
+            0.3535,
+            0.6358
+          ]
+        ]
+      ]
+    ],
+    "why": "Part (c)'s asks are printed one under another under the table: the rules' cut drew the table alone, without the lead-in or the ask. The cut is part (c)'s lead-in with its table, then this ask on its printed line with part (i)'s words \"(i) how, and\" left blank, read off the paper."
   }
 }
