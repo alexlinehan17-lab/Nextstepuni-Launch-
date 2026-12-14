@@ -1,0 +1,155 @@
+{
+  "at": "2026-12-03T17:25:28.444799+00:00",
+  "status": "PASS_BOUNDED_ACTUAL_PEER_VISUAL_REVIEW",
+  "qaHead": "de32e1621492f23e57984eda695ec60dfb8d2fa1",
+  "artifactBindingSha256": "aac4ce6a637aa9872129fbc399825266b67a64f0ef0f4d8729df8c35de3924fa",
+  "actualViews": [
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-2.png",
+      "sha256": "a4d1a551439b77cb2a5a9e4c3c759307e8fc9c7fdfa15c593cdaa998dd31b2c9",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-2.png",
+      "sha256": "4fdf9833001ab835f5732fc362b8f931d762eb94fd552042284af022f0748f98",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "15880e31eff7a9ecb0443a2dcd5d94fbaaa8d5e4ea24b52f201041fd753f1256",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-2.png",
+      "sha256": "97655dfdd1c2b3a0cad390c5a5d5aa8bcef0bb7352ea8bae8800452115d86d69",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-2.png",
+      "sha256": "b931591df7dc4ab98bc602de4f6edc95caa4454d0f80b525674ffd3bfd377465",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-2.png",
+      "sha256": "2a447a4e10f59e65612dc530624d4cbb7141ea1b158906001e5d26f9c2ba49d5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "9760e49a67cd2d84aaf77c65d48889c7da7e07324b98e7c73feed10f7dccbeee",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-2.png",
+      "sha256": "77fb356246030da61c5dfcf36efcbee01dc40568a31cfc4349fa5d5a17cb30b7",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-2.png",
+      "sha256": "507a50fd18c2aeceae0d5eec91a095378a08ef7caa94011e8f4dc5a3fb80b36d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-2.png",
+      "sha256": "786f3265c2e19483ffbe886920d4f3b6583194d027dcb1c11b89825a348f23e7",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-2.png",
+      "sha256": "41b18fceaff6492347d9b72566cc0592468316481273aa1500371609640f215a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-2.png",
+      "sha256": "c9bb08d8e889632cfd17884baba8a09fe1ac8a88e997e4c72ba92310bb255fc2",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-complete-reference-1.png",
+      "sha256": "28155daf389c7dae8b245a77971f51d63fd9d1178a2eb82cc82c4039887b1e70",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-1.png",
+      "sha256": "81bab410bd69939c05c02107ef7c0921442f8de76ef10ce2a207463ffed99445",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-0.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-2.png",
+      "sha256": "0271314e1464d3f774b7585217ba2ad4ed7ebd75b31cfd28ccb73e22edccb50a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-2.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-question-0.png",
+      "sha256": "5845ca552995c7254855eb5084cc2514a7a790189f3bf144228cc11d28424506",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-2.png",
+      "sha256": "b86d547b5d49d9f094cf47b45c4a456627680d8794f3fc64cbad800f60cd1f4a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "bfa0e4d7549a96e402701f6f80997e4bc2f104f07aa2d75127b53d3a38b95b51",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a10b2fb5bc6abe18a81fd36ccee851e12fc6d0a0a81e90a511a55271a5dbb50d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311",
+      "actuallyViewed": true
+    }
+  ],
+  "findings": [
+    "Full40 and unpricedreference endings viewed in all16card/mode/width/theme combinations; visible unobscured selected outlines and appropriate normal/Study action footer.",
+    "Additional original task and pending22/partial25/explicit0 captures distinguish untouched and zero correctly. No source answer prices invented forAgis10.",
+    "Mantinea PDF3/4 both original guidance parts visible in laptopfit and phone200percent pan captures, with originalprinted10/20/10 and validotherpoints. Right-pan screenshots are deliberately partial; companionleft andfit captures show full text.",
+    "Approved white/charcoal frame and neutralborders retained; no clipped final controls or decorative accent rail."
+  ],
+  "scope": "28actualrawcaptures inspected byServing; all55owner-native-sheets rehashed with159distinct/117duplicate accounting. No claim Serving individuallyviewedall276captures; no authenticated/native-device test."
+}

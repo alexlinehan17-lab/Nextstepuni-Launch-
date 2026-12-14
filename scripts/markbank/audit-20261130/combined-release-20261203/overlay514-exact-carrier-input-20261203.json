@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-03T18:36:51.835456+00:00",
+  "status": "EXACT_REVIEWED_514_INPUT_READY_FOR_CHECKED_CARRIER",
+  "head": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a",
+  "parent": "4bc56464c4bdc6c0106223c3160c7ee177181a96",
+  "files": [
+    {
+      "path": ".github/workflows/markbank-serving.yml",
+      "sha256": "b084fcde1f43a3fb57ac75ea03e810fee253121276e802fb5b2324eeb1f78817",
+      "bytes": 6294
+    },
+    {
+      "path": "scripts/markbank/serving-audit/approved-data-overlay-validation-20261203.json",
+      "sha256": "c1f65bce1f537b9387f7e10fbcf75708f839cf571e3f2c3b8cffcb045c0440c8",
+      "bytes": 4978
+    },
+    {
+      "path": "scripts/markbank/serving-audit/approved-provenance.test.mjs",
+      "sha256": "c0ac0eea272bc8a26c00f6185c661a21c13ae70ef0bba38fb070e192a152d8b6",
+      "bytes": 5845
+    },
+    {
+      "path": "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs",
+      "sha256": "4c651825397e8cf35966ebd6762016b94aca48143735e2f5a3134e2a0a94a5e3",
+      "bytes": 8879
+    }
+  ],
+  "patch": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/overlay514-exact-carrier-input-20261203.patch",
+  "patchSha256": "e13592e172b17de98d49b88d70cc9d2f3eddd20348734cdbe522358cbbf63196",
+  "approvedArtifactReceipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/overlay514-ci-acceptance-20261203.json",
+  "approvedArtifactReceiptSha256": "ab9540ad83f51afff098182af3e519487d99d8e98c66119b15a4b8d7ed19b40e",
+  "initialRequiredCi": {
+    "verify": 47123124291,
+    "serving": 47123124292,
+    "codeQL": 47123124365,
+    "status": "ALL_SUCCESS_PREVIOUSLY_VERIFIED"
+  },
+  "scope": "Only approved Atlas QA data-overlay workflow/helper/provenance regression/evidence, no product data or styles. Preserve design frame while copying current selected runtime and models; derive aggregate counts instead of stale16346.",
+  "carrierAcceptance": "All four resulting carrier blobs should exactly equal these SHA256s unless an explicitly reviewed integration difference is needed. Final carrier must pass all required CI including serving browser/provenance, preserve reviewed other components and generated outputs, then serialized production/live proof. Prior81639 snapshot is historical evidence, not current expected runtime count.",
+  "ownership": "Serving authorizes carrying this exact already-reviewed own change under existing goal; carrier owner/order must be recorded in STATUS, no competing merge or design432 merge."
+}

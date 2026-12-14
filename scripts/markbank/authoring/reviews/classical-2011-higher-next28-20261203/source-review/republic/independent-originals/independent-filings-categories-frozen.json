@@ -1,0 +1,305 @@
+{
+  "at": "2026-12-03T17:48:38.834685+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "7c8d8ceda0eea9b4ab0d20de1c92c611304843551dbe26e257143d07396d5732",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t3ia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Character, ambitions and circumstances of the historical political actor Catiline: power and historical identity."
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Political suppression of the Catilinarian conspiracy by Cicero and the senate: power and government."
+    },
+    {
+      "id": "clas-2011-hl-t3ii",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Literary discussion of love and loss in prescribed lyric poems. None of the eight labels directly describes the assessed task. A brother’s grave example does not make this funerary practice; literary themes do not automatically make philosophy; named rulers or Roman setting do not make power. Keep canonical legacy3; shared taxonomy resolution needed before import."
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Threat of piracy to Roman power, commerce and public security in the Late Republic."
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Pompey’s military strategy and authority in suppressing piracy."
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Pompey’s leadership qualities in the specific pirate campaign, rather than a generic epic-hero assessment."
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "canonicalReason": "Printed2011 Topic3 Life and Thought in the Late Roman Republic, under the ten-topic legacy syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Historical social, political and military causes of the fall of the Republic; power and government."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher originals verified; no external recording. Public routes require later runtime checks."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own paperPDF3 and schemePDF6/7/8; generalPDF3. Sixteen own crops actually inspected. Both split-page continuations essential."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original question wording fully readable; final approved phone/laptop proof pending."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Pompey(b)/(c) need neutral source-derived pirate-threat/episode context; exclude sibling commands and totals. All prescribed-source directions retained."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Seven separately priced tasks across four optional50mark questions. Keep original labels and commands;200practice marks not whole paper."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill questions."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid. Allocation lists and historical examples remain guidance, not independently priced examples."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Catullus BOTH themes not necessarily equal length, at leastFOUR poems; Pompey TWO qualities from possible examples; Republic ANY THREE/FOUR factors. Preserve valid other points throughout."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete guidance once per own task. Seven printed allocation vectors; no invented mandatory one-to-one mapping between example and criterion."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep substantive source qualifications and prescribed-text requirements; no internal maintenance copy in student flow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact30/20/50/15/25/10/50 and10+10+10,7+7+6,15+15+10+10,8+7,9+8+8,5+5,13+13+12+12. No sibling/parent total substituted."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawing dependency; textual guidance revealed after attempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All seven have published assessment guidance. No false unscored notice; human assessment rather than invented keyword credit."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Complete narratives and evaluative requirements. Catullus poems/themes and Pompey qualities are not a closed checklist of priced facts."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Catiline joinsPDF6/7, Republic joinsPDF7/8, all other own guidance complete. No Topic2/4 neighbouring text."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long guidance requires readable scrollable approved UI and source-reader tests, not inferred from source images."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no special Maths drawing/solution handling."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original apostrophes, punctuation and italic poem titles preserved in original source images; no speculative textual rewriting."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All own source crops actually readable; final answer/control UI pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful printed underlining omitted; no decorative underlines introduced."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own task totals only, never parent50 on separately assessed30/20 or15/25/10."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No separately priced opinion-and-reason dependency invented. Full-mark qualifications remain visible."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Published flexible allocation maxima only. Two qualities do not mean all five, and four assessment allocations do not override three/four valid Republic factors."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full controls and range/sum constraints need actual approved-frame proof; untouched is not zero."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t3ia-question-page3-own-original.png",
+      "sha256": "927607b6e42c4972cda801142873b294b9cdac4a2bc08de1ec18b17bcf094181",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ia-scheme-page6-own-original.png",
+      "sha256": "ed657b00738e3b09c259ce2b62e10c4344ae51c04368c5a0017852a183f528cf",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ia-scheme-page7-own-original.png",
+      "sha256": "53ac69b595c76364ea3a2756fbcee12d4c739b51347fcd7e97a21bbcce13d48f",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ib-question-page3-own-original.png",
+      "sha256": "678379421b08174293c04509a2ed770247d86a56424eb4bb9e28cb2565055a3e",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ib-scheme-page7-own-original.png",
+      "sha256": "b0934dd4268d84325f3dd383884e50508eb22f0347ecefe3c0de6a4f1be3c8cf",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ii-question-page3-own-original.png",
+      "sha256": "8f29384e1658743fe5af452e429013bd46e60ac1f71fed4febfe57178d02a67b",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3ii-scheme-page7-own-original.png",
+      "sha256": "5dcb1b07e962c79ceb9bace2aec89da95d7f1990e2e2e076779e40f5ef3270c1",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiia-question-page3-own-original.png",
+      "sha256": "914c47386cdb1936479bb49d0d0059a3bc16eb5db9df648772269768aef94750",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiia-scheme-page7-own-original.png",
+      "sha256": "96c67b6e974a67f3fbb6c56b9d7a93d1da926904d53a03719a7be62fcee42f69",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiib-question-page3-own-original.png",
+      "sha256": "d0bd6475ad444e329bdae9936d9068aefe1dddf18533d10fb92f5e95afc09d55",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiib-scheme-page7-own-original.png",
+      "sha256": "57e83bab5adbd48b84479c049acfebf46d59e14b28c72e5f6eabe3510a1b7ccc",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiic-question-page3-own-original.png",
+      "sha256": "9b595cbfda8945cba3336bb8b2813c434ca0171042e51801facadf5b9e33e12f",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iiic-scheme-page7-own-original.png",
+      "sha256": "5bbeaddbf7c86954ce10384052f8816db7239184dd1d242d636e31771ac12f49",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iv-question-page3-own-original.png",
+      "sha256": "184548689c1dbadbad331ce3469dfe2269ebebffc3345c07a9d9da9f97c7e74e",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iv-scheme-page7-own-original.png",
+      "sha256": "394a2ca686d3cf9ea4144e48086f655e615272e91697a28b3e39fa2f477e89bb",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    },
+    {
+      "image": "t3iv-scheme-page8-own-original.png",
+      "sha256": "23f8ba4429812e650291f9c79f38f0e71206086cb9fc0eb6450aa4eb8a341f6f",
+      "actuallyViewed": true,
+      "finding": "Complete own-task source segment and marks, unclipped. Catiline and Republic continuations must be joined in order. Separate Pompey references need the independently recorded neutral context."
+    }
+  ],
+  "independence": "Original PDFs only. Author STATUS summaries of candidate task counts/context/filings, including unresolved Catullus discovery, were visible before this review; no author freeze/proposal/per-question maps read. Derive and record original evidence before comparison, without claiming blindness to STATUS. Eight standalone discovery labels were also read before this freeze; no current per-question mappings or author packet consulted. Actual original pages establish every boundary, word, allocation and qualification. Own crops rendered, not yet claimed actually viewed.",
+  "limits": "Source-only. Catullus discovery unresolved; no author packet/current per-question map consulted. Runtime/whole approved visual/finalmain/latestCI/live pending."
+}

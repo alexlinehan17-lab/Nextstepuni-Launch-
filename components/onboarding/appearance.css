@@ -9,9 +9,12 @@
   width: 100%;
   padding: 0;
   margin-bottom: 8px;
-  font: 500 28px/1.2 'Source Serif 4', Georgia, serif;
-  letter-spacing: -.5px;
+  /* The set-up's own heading, as the page's other headings ("Your North Star"): onboarding.css .setup-flow h2,
+     and on a laptop desktop.css .setup-review-heading h2. One typeface, regular weight. */
+  font: 400 21px/26px var(--font-ui);
+  letter-spacing: -.03em;
 }
+.desk-flow .setup-appearance legend { font: 400 22px/1.3 var(--font-ui); }
 .setup-appearance > p {
   clear: both;
   font-size: 15px;
@@ -25,24 +28,26 @@
   gap: 12px;
   margin-top: 20px;
 }
+/* A picture you press is a set-up choice tile (onboarding.css .setup-choice): a thin line on the paper; chosen
+   is the ink outline and the shared drawn tick (SelectionMark), as the year tiles. Never an orange disc: the
+   set-up's orange is its orange pages only. */
 .setup-appearance-card {
   position: relative;
   min-width: 0;
   padding: 7px;
-  border: 1px solid var(--setup-line);
-  border-radius: 13px;
-  background: var(--setup-bg);
-  color: var(--setup-ink);
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--r-sm);
+  background: var(--surface-paper);
+  color: var(--ink-primary);
   cursor: pointer;
-  transition: border-color .16s, box-shadow .16s;
+  transition: border-color var(--t-ui) var(--ease-out), box-shadow var(--t-ui) var(--ease-out);
 }
-.setup-appearance-card:hover { border-color: var(--setup-ink); }
 .setup-appearance-card[data-selected=true] {
-  border-color: var(--setup-ink);
-  box-shadow: 0 0 0 1px var(--setup-ink);
+  border-color: var(--ink-primary);
+  box-shadow: inset 0 0 0 1px var(--ink-primary);
 }
 .setup-appearance-card:has(input:focus-visible) {
-  outline: 3px solid var(--setup-ink);
+  outline: 2px solid var(--outline-strong);
   outline-offset: 4px;
 }
 .setup-appearance-card > input {
@@ -65,48 +70,36 @@
   font-size: 15px;
   font-weight: 500;
 }
-.setup-appearance-name > i {
-  display: grid;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  border: 1px solid var(--setup-muted);
-  border-radius: 50%;
-}
-.setup-appearance-card[data-selected=true] .setup-appearance-name > i {
-  background: var(--nsu-orange);
-  border-color: var(--nsu-orange);
-  color: #1a1a1a;
-}
+.setup-appearance-name > .ui-mark { margin: 0; }
+/* The two little pictures show the app as it is now (12d piece 7): the one typeface, a regular headline, ink
+   marks, the charcoal main button (white in dark) with its forward arrow; orange only as the wordmark's full
+   stop. Each depicts its own theme whichever theme is showing, so its colours are its own. */
 .setup-appearance-preview {
-  border: 1px solid #dedbd6;
+  --mini-paper: #fff; --mini-ink: #1a1a1a; --mini-edge: #dedbd6; --mini-line: #88888840;
+  border: 1px solid var(--mini-edge);
   border-radius: 7px;
-  background: #fff;
-  color: #1a1a1a;
+  background: var(--mini-paper);
+  color: var(--mini-ink);
   overflow: hidden;
 }
-.setup-appearance-preview[data-mode=dark] {
-  background: #1a1a1a;
-  color: #fff;
-  border-color: #454545;
-}
+.setup-appearance-preview[data-mode=dark] { --mini-paper: #181818; --mini-ink: #fff; --mini-edge: #454545; }
 .setup-appearance-mini-nav {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  align-items: baseline;
+  gap: 1px;
   padding: 10px;
-  border-bottom: 1px solid #88888840;
+  border-bottom: 1px solid var(--mini-line);
 }
 .setup-appearance-mini-nav b { font-size: 9px; letter-spacing: -.3px; }
-.setup-appearance-mini-nav > i { width: 8px; height: 8px; background: var(--nsu-orange); border-radius: 50%; }
+.setup-appearance-mini-nav > i { display: inline-block; width: 2.5px; height: 2.5px; background: var(--nsu-orange); border-radius: 50%; }
 .setup-appearance-mini-content { padding: 14px 12px; }
 .setup-appearance-mini-content > small { display: block; font-size: 7px; letter-spacing: .1em; opacity: .7; margin-bottom: 9px; }
-.setup-appearance-mini-content > strong { display: block; font: 500 20px/1.1 'Source Serif 4', Georgia, serif; letter-spacing: -.4px; }
-.setup-appearance-mini-subjects { display: grid; grid-template-columns: 1fr auto; gap: 9px; border-top: 1px solid #88888840; padding-top: 10px; margin-top: 16px; }
+.setup-appearance-mini-content > strong { display: block; font: 400 20px/1.1 var(--font-ui); letter-spacing: -.04em; }
+.setup-appearance-mini-subjects { display: grid; grid-template-columns: 1fr auto; gap: 9px; border-top: 1px solid var(--mini-line); padding-top: 10px; margin-top: 16px; }
 .setup-appearance-mini-subjects span { font-size: 8px; opacity: .8; }
-.setup-appearance-mini-subjects i { width: 25px; height: 3px; background: var(--nsu-orange); align-self: center; border-radius: 2px; }
+.setup-appearance-mini-subjects i { width: 25px; height: 3px; background: currentColor; align-self: center; border-radius: 2px; }
 .setup-appearance-mini-subjects i:last-child { width: 17px; }
-.setup-appearance-mini-action { display: flex; align-items: center; justify-content: space-between; background: var(--nsu-orange); color: #1a1a1a; padding: 8px; margin-top: 15px; border-radius: 5px; font-size: 8px; }
+.setup-appearance-mini-action { display: flex; align-items: center; justify-content: space-between; background: var(--mini-ink); color: var(--mini-paper); padding: 8px; margin-top: 15px; border-radius: 5px; font-size: 8px; }
 .setup-appearance .setup-appearance-help { font-size: 14px; margin-top: 16px; }
 .setup-flow[data-step=summary][data-surface=ink] { color-scheme: dark; }
 .desk-flow[data-step=summary][data-surface=paper] .desk-ready-note em { color: #c44d0f; }

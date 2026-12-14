@@ -124,7 +124,9 @@ describe('which deck', () => {
   });
 
   test('a subject with no deck gets no quiz', () => {
-    expect(resolveQuizDeck('Hebrew Studies', undefined, [])).toBeNull();
+    // Agricultural Economics: a real subject (it is in the curriculum) that will never have a deck, because it is
+    // no longer examined. Hebrew Studies served here until it was carded (8 Dec 2026).
+    expect(resolveQuizDeck('Agricultural Economics', undefined, [])).toBeNull();
     expect(resolveQuizDeck('Not a subject', undefined, [])).toBeNull();
   });
 });

@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-03T17:21:05.846184+00:00",
+  "status": "PASS_OWNER_WHOLE_APPROVED_DESIGN_REVIEW",
+  "sourceHead": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "qaHead": "de32e1621492f23e57984eda695ec60dfb8d2fa1",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "sourceOverlaysExact": 10,
+  "frameFilesExact": 26,
+  "cards": 2,
+  "cases": 16,
+  "run": 47158094166,
+  "officialArtifact": 15751154892,
+  "officialArchiveSha256": "02579cb52ce4d73965dc4334ea0b7b456034e2ee0e22f07edc8d75c80ffea10a",
+  "resultsSha256": "a217e367f7ef9848225b16f018a52e96ec38b5f866d49bd7667c2e9ff69fa511",
+  "manifestSha256": "8268dfd938e2cf136c340aa36df484c500d62db9175ad1344bd58c3f34f5c032",
+  "rawImages": 276,
+  "distinctActuallyViewed": 159,
+  "nativeSheetsActuallyViewed": 55,
+  "exactDuplicates": 117,
+  "inheritedImages": 0,
+  "rawJobSha256": "212446850692eec7355d911e4a8cce215a73454aeab37cb8deab66ebb7ad6037",
+  "browserComponentTests": 10,
+  "errors": 0,
+  "writes": 0,
+  "findings": [
+    "Both Mantinea40 and Agis10 inspected in normal and Study flows,390/1280 light/dark. Whole questions, necessary context, all own guidance and complete original source readers are visible.",
+    "Mantinea10/20/10 supports incomplete placement,25partial,40full and explicit zero; final controls and selected outlines remain visible in complete scroll sequence. Study and normal callback values are asserted. Agis stays unpriced whole-response guidance with no invented answer-level awards.",
+    "Full original Mantinea guidance across PDF3/4 and the general allowance are present. Phone fit and200percent left/right pan captures include all text ends and reader navigation. No confirmed visual defect."
+  ],
+  "independentRuntimeLocalBinding": {
+    "file": "classical518-4717-independent-source-local-binding-20261203.json",
+    "sha256": "17daad407813690b03ec2d19621e2765f4c86bbf191f26c51426390455d398d1"
+  },
+  "failedPredecessor": {
+    "run": 47156894395,
+    "qaHead": "20042d99e5daf173c68e2f1db35799b7af50da45",
+    "reason": "Untouched normal copy expectation corrected in QA harness only; original24captures and failure evidence retained. No production/source/control change."
+  },
+  "limits": [
+    "Owner whole visual review only. Independent QA binding/review remains pending; independent source/runtime/local acceptance is separately bound.",
+    "Approved-frame overlay review only: no production UI, native-device, account or persistence acceptance. Final-main integration, latest-head CI and serialized owner/independent live proof remain required. No QA/design branch merge. Four unsupported2011 allocation tasks remain absent."
+  ]
+}

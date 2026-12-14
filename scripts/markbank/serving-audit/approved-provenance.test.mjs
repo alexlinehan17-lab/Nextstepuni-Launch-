@@ -45,6 +45,14 @@ for (const additions of [0, 42]) {
     assert.ok(report.reports.every(r => r.allMenuFilingsAndStudioExact));
   });
 }
+test('requires repaired Agricultural Science objects even when the total stays unchanged', async () => {
+  const historical = inventory(42), source = structuredClone(historical);
+  const repaired = source.decks.find(d => d.subjectId === 'agricultural-science' && d.level === 'higher');
+  repaired.cards[0].hash = 'b'.repeat(64);
+  const report = await verify(source, structuredClone(source));
+  assert.equal(report.cards, 16388);
+  await assert.rejects(verify(source, historical));
+});
 const bad = {
   'missing deck': d => { d.decks.shift(); },
   'duplicate deck': d => { d.decks[1] = structuredClone(d.decks[0]); },

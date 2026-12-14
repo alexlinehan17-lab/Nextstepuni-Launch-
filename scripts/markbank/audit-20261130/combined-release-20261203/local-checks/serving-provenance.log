@@ -1,0 +1,27 @@
+✔ accepts exact source parity at 16346 cards (73.26525ms)
+✔ accepts exact source parity at 16388 cards (62.603375ms)
+✔ requires repaired Agricultural Science objects even when the total stays unchanged (114.192625ms)
+✔ rejects missing deck (40.621416ms)
+✔ rejects duplicate deck (42.361209ms)
+✔ rejects same total but substituted full object (44.562375ms)
+✔ rejects duplicate identity (55.721375ms)
+✔ rejects stale advertised size (41.692084ms)
+✔ rejects loaded count detached from captured objects (40.796541ms)
+✔ rejects wrong listening count (41.545958ms)
+✔ rejects missing menu route (41.444417ms)
+✔ rejects topic resolves different cards (42.809917ms)
+✔ rejects missing Studio route (40.877209ms)
+✔ rejects missing route evidence (41.768167ms)
+✔ rejects different menu heading (42.480958ms)
+✔ rejects different card filing (41.419542ms)
+✔ rejects different Studio structure (41.17125ms)
+✔ rejects invalid source counts even when the approved capture repeats them (44.847625ms)
+✔ copies Classical registry and manifest changes only (15.020209ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 945.839542

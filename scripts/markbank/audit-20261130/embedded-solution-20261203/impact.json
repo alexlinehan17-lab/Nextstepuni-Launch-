@@ -1,0 +1,2124 @@
+{
+  "at": "2026-12-03T10:45:35.936562+00:00",
+  "source": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "inventorySha256": "5069afb182d4574961cfd3a9c28145e13e6c35c5cfa739460e954021fabdeb11",
+  "affectedCards": 132,
+  "uniqueFigureFiles": 132,
+  "allExistingFigureHashesVerified": true,
+  "authoredGeneratedAndFigureRegistryDiff": "empty",
+  "figures": [
+    {
+      "id": "mus-2025-hl-l-q1-g",
+      "cardSha256": "38e298dc7120f37de032506c64ccc686744e88e336e0a28dc0690f4cf79dd31d",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p14-l-q1-g",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p14-l-q1-g.png",
+        "srcHash": "e1fbbe2c8b57ac4269c430bed2907c86",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(g): the four missing notes printed on a treble stave, with the marking rule, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "30ee681e90ad38d2f626835279ad82baea784b5db6fa253f759799caaad1d3dd",
+      "width": 1390,
+      "height": 551
+    },
+    {
+      "id": "mus-2025-hl-l-q2-c",
+      "cardSha256": "340da34b3ce94f6cff9424afecca4428231b1f9c25f3b794a48f4487a380194f",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p15-l-q2-c",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p15-l-q2-c.png",
+        "srcHash": "f9efc97dd0d2fce709b3e6ff8a62dbb0",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(c): the time signatures at X and Y, X printed in music notation, with \"Allow 4/8\", cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "23921f70c5fae17e50289d4678fbc01ab781aa7fa3007a4d6d47bdd9141f8fa9",
+      "width": 1390,
+      "height": 293
+    },
+    {
+      "id": "mus-2025-hl-l-q3-a",
+      "cardSha256": "a08be7e687f365e10eb9759ce17caad480bb8909d45e677ede10f2f3d134d9f2",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p16-l-q3-a",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p16-l-q3-a.png",
+        "srcHash": "b74bc47dc5583c1d595ca91cc0ac4b08",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(a): the vocal line with a tick at each bar where the chord changes, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "75a44f07b896324ad67b41080f8ef588235e36820cf3b6cc8bfeda8aa1a06877",
+      "width": 1390,
+      "height": 480
+    },
+    {
+      "id": "mus-2025-hl-l-q5-a-d",
+      "cardSha256": "05f1cf8e94031adbfc9dd867c7481a6ae1facba9e21232652384d92057fd2973",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p18-l-q5-a-d",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p18-l-q5-a-d.png",
+        "srcHash": "8e02c08af818f4bb4123a4db5fb71f41",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(d): the dance, its time signature in music notation, and the rhythm rule, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "86a6d7d8fc4dc0992340b8a6f79091ae3b98a1c465dac4adc935eb4a4ca22bbf",
+      "width": 1390,
+      "height": 317
+    },
+    {
+      "id": "mus-2025-hl-l-q6-d",
+      "cardSha256": "eac39d4811f35adc992ef226adad288cdde61672e11cd8e9796b63f9fc8ba9c8",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p21-l-q6-d",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p21-l-q6-d.png",
+        "srcHash": "d7625232649eea17f201ca5153c555a2",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(d): the correct melody printed on a treble stave, cropped from page 21 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "5b13dd82a4331a9ce55a551b1c6a9ef6bed8db74931069f553c2023e4f0ce3d7",
+      "width": 1390,
+      "height": 258
+    },
+    {
+      "id": "mus-2025-hl-l-q6-e",
+      "cardSha256": "016dcf06074aeed335092896587daf0baa9b0b9635ea4fba4256060a6594659e",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p21-l-q6-e",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p21-l-q6-e.png",
+        "srcHash": "27091ec25efe1e2e8a8f249f6b97d914",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(e): the key, printed with a music-font flat sign, cropped from page 21 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1813f4443030ec05b386f0f94614cd12e80f0db0ec4ccab91977431857946b91",
+      "width": 1390,
+      "height": 118
+    },
+    {
+      "id": "mus-2026-hl-l-q1-e",
+      "cardSha256": "7752b4bacaeea4e1c2278f81fefedd482e1959b05ddb5e3be956f77b188e1a98",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p19-l-q1-e",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p19-l-q1-e.png",
+        "srcHash": "08af5b25c482d8a875f8ddf2295f6f8e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(e): the time signature at X, printed in music notation, and the half-mark alternatives, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "98add42ae62e972383cbd1588f4d6da84a7ec74b34a49092d8695b3cc1ac8470",
+      "width": 720,
+      "height": 445
+    },
+    {
+      "id": "mus-2026-hl-l-q1-f",
+      "cardSha256": "38e2c5a9ae9278ab63957db055d49ab5a88b6149cc36ebb50b404e4c5325cbc7",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p19-l-q1-f",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p19-l-q1-f.png",
+        "srcHash": "2c8d48d32a4b7dddd7b45e9cda7322e3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(f): the four notes at Y printed on the treble stave, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "90b3e9b3859df4b540727d549d59664238ca93b6430d2461d327d88a1555c3c1",
+      "width": 1184,
+      "height": 234
+    },
+    {
+      "id": "mus-2026-hl-l-q1-h",
+      "cardSha256": "46a2376b63be673c766daae7b202a7e448c7d6001c2676c09fb05042116857da",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p20-l-q1-h",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p20-l-q1-h.png",
+        "srcHash": "ca8dc67eaaf1e744dfeee8022b61427d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(h): the option the scheme ticks, cropped from page 20 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "6926d48258d8299e67d4c0669d9ee008cfdf567ad9356698d239024f84fa6154",
+      "width": 1010,
+      "height": 258
+    },
+    {
+      "id": "mus-2026-hl-l-q2-c",
+      "cardSha256": "c58842e2a02f2c611e4da37326a2d5d7cc6d80b2fe1b3eeab66219fc7ab94ec0",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p23-l-q2-c",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p23-l-q2-c.png",
+        "srcHash": "9b6faf2fc01dcd14c6bd0f4193c372d6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(c): the example differences, the metre printed in music-font time signatures, cropped from page 23 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "2636c33ea0c690d45e814a4cdb834d4480bb9a12e44b6bc8d50683ccc01515d7",
+      "width": 959,
+      "height": 814
+    },
+    {
+      "id": "mus-2026-hl-l-q3-a",
+      "cardSha256": "e51370f09fc83ec1837178e6dec3b6fbe7688081763284e5c9a9f6c99909ed82",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p24-l-q3-a",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p24-l-q3-a.png",
+        "srcHash": "b3a50f69d381dd031f3b62d8403f9f72",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(a): the completed rhythm and its three one-mark groupings, cropped from page 24 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "71346d01ce708adf370c954fdb0652b1edd1a298cd49f8b79c945cbd789cc563",
+      "width": 1506,
+      "height": 433
+    },
+    {
+      "id": "mus-2026-hl-l-q4-c",
+      "cardSha256": "0d8f6f7716d2efa8fd40a2d63bd9161c372faa3703f2d60f51792045e4a4592a",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p26-l-q4-c",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p26-l-q4-c.png",
+        "srcHash": "4c9d4fc8063000c331e9a2d8b3370def",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(c): the two chords printed in the bar 2 chord boxes, cropped from page 26 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "24df3f4e0a34d1c0db1f91ab2836d7f03ed3fc3af7c641b7e6fe958bb3107ddb",
+      "width": 1390,
+      "height": 457
+    },
+    {
+      "id": "mus-2026-hl-l-q4-e",
+      "cardSha256": "3acdfe83be85c4aa3f05bb02afc90d6140d44749c4ba8df509333bd93b8e6344",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p27-l-q4-e",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p27-l-q4-e.png",
+        "srcHash": "dfe74596682875e2f0321d20882a9187",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(e): the option the scheme ticks, cropped from page 27 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "fc323220d0ab79f53b090a76059ddaa925547555b2377a7af419831695091920",
+      "width": 1010,
+      "height": 246
+    },
+    {
+      "id": "mus-2026-hl-l-q5-a-a",
+      "cardSha256": "f41dae2ec7a6ba12e69e0709b4420ec6eaca33501e627012f357ab8e0f0de1d2",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p28-l-q5-a-a",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p28-l-q5-a-a.png",
+        "srcHash": "982c9f865f2c833d2572a0df8c445e23",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(a): the two dances, their time signatures in music notation, and the rhythm rule, cropped from page 28 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "3c90243d16c5a57efab0568c8d16067f273d0bb78d8c6771990bde0b1b046049",
+      "width": 1490,
+      "height": 311
+    },
+    {
+      "id": "mus-2026-hl-l-q5-a-e",
+      "cardSha256": "330b61308ebc3f01e6704c57fb00ebe4060db146066095e784904626c8624d8c",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p29-l-q5-a-e",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p29-l-q5-a-e.png",
+        "srcHash": "3c607c30c9955111ac5b579dc2c78283",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(e): the option the scheme ticks, printed on a treble stave, cropped from page 29 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f12ac249ff30d237a1a8cadc4c8b0c1ed48088940a19368dd4e23b4d5bcc762f",
+      "width": 1490,
+      "height": 224
+    },
+    {
+      "id": "mus-2026-hl-l-q5-a-f",
+      "cardSha256": "75c85ac0c2adb35ff8119243669d788dcf8b5634738d6b36cb57c4729976733e",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p29-l-q5-a-f",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p29-l-q5-a-f.png",
+        "srcHash": "3b4e2f44d81d5e70b54f6672ab632aac",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(f): the option the scheme ticks, printed on a treble stave, cropped from page 29 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1d819af8b16d4dda1b4ef3b9f5a3f22639ef156ffe7d09383ff2e198076ef50f",
+      "width": 1490,
+      "height": 212
+    },
+    {
+      "id": "mus-2026-hl-l-q6-f",
+      "cardSha256": "d0b53bab622869df0d6ab0c5399b2015f8c674fc133354fd959a63f1445ba2c9",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p32-l-q6-f",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p32-l-q6-f.png",
+        "srcHash": "816be9d4b055d685e6561c1f12e47b1f",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(f): the option the scheme ticks, printed on treble staves, cropped from page 32 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "16a8f353dc51e7603a8fc7e7de528f9bbeb5504b3b5f555ec3705e1fa78024a6",
+      "width": 1126,
+      "height": 543
+    },
+    {
+      "id": "mus-2026-hl-l-q6-h",
+      "cardSha256": "ab7d1c360642bc9ebf45abe05635a81c6b6fa9d4805027d225c64a371bb35bf7",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p33-l-q6-h",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p33-l-q6-h.png",
+        "srcHash": "a823ebb4f811045971c0034b01a7c7cc",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(h): the True or False box the scheme ticks for each statement, cropped from page 33 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "d6fb7c3f599b19dbced32d67617786fe52163b43ff3425885eb791775f10f085",
+      "width": 1307,
+      "height": 516
+    },
+    {
+      "id": "mus-2024-hl-l-q3-c",
+      "cardSha256": "09418054d55176cee9624ed98b0e230fe20696cf0e38e9f52dd74d106a794c52",
+      "figure": {
+        "candId": "music-2024-HL-scheme-p17-l-q3-c",
+        "src": "/exam-figures/music/markbank/music-2024-HL-scheme-p17-l-q3-c.png",
+        "srcHash": "619e08f92881c9d27153c272a7c982d9",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(c): the four missing notes printed on a treble stave with their words, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2024 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "4860e9a4bf8b051a72cf747f888174fd7174f395f982854dc7c4de4120934537",
+      "width": 497,
+      "height": 211
+    },
+    {
+      "id": "mus-2024-hl-l-q5-a-a",
+      "cardSha256": "a0b1a5735068496d837911b9f061a1646039b1a740978a29f59fdc8b25f64461",
+      "figure": {
+        "candId": "music-2024-HL-scheme-p19-l-q5-a-a",
+        "src": "/exam-figures/music/markbank/music-2024-HL-scheme-p19-l-q5-a-a.png",
+        "srcHash": "2eca933b8352143c7f78877e902bfb5d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(a): the dance (Reel, allow Polka), the time signatures accepted for each, stacked as in music, and the rhythm rule, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2024 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "b4e0c48170e731adde1204b91ef04d068008dc7981cb5d7c8a34b03df399accf",
+      "width": 1092,
+      "height": 268
+    },
+    {
+      "id": "mus-2023-hl-l-q4-a",
+      "cardSha256": "09705f7d42a0fe198ac9d314a2d6e8dfb0563fd38105724972b291cc98c2eb9c",
+      "figure": {
+        "candId": "music-2023-HL-scheme-p15-l-q4-a",
+        "src": "/exam-figures/music/markbank/music-2023-HL-scheme-p15-l-q4-a.png",
+        "srcHash": "d319973b9d49bc275b8b747a33fc98a1",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(a): the four notes at X printed on a treble stave, with the pitch and rhythm rates, cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "899cb7fa312882cfc1f6379468a9c75860a973a83ab78206ffb0cd0b4728045f",
+      "width": 1026,
+      "height": 305
+    },
+    {
+      "id": "mus-2023-hl-l-q5-a-d",
+      "cardSha256": "1b3f485e5b4bf71e22156cd200942af2a5cc4bc548694fb12231a0c1a8e6d80f",
+      "figure": {
+        "candId": "music-2023-HL-scheme-p16-l-q5-a-d",
+        "src": "/exam-figures/music/markbank/music-2023-HL-scheme-p16-l-q5-a-d.png",
+        "srcHash": "c3534e27df01c5bd7c34c4410da471ef",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(d): the dance type, its time signatures printed stacked, and the rhythm line, for the reel and the allowed polka, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1605fef47a4f2dfde0cfdda3ad21b991a6156b46631fd4cd4a6d65e81fdccec3",
+      "width": 1067,
+      "height": 237
+    },
+    {
+      "id": "mus-2023-hl-l-q6-g",
+      "cardSha256": "787476537c0675bb691408904db969ce4ac12b4179c0ca62f81347d5b61e1c18",
+      "figure": {
+        "candId": "music-2023-HL-scheme-p19-l-q6-g",
+        "src": "/exam-figures/music/markbank/music-2023-HL-scheme-p19-l-q6-g.png",
+        "srcHash": "de153d3bc1368fd5101b1e98e173b0d5",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(g): the option it accepts, printed on a treble stave, named \"2nd figure\", cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "36b766ea880b7a2d035ca349a26b1ca1056e6e2b6a10442a932d94e8159095d3",
+      "width": 1017,
+      "height": 254
+    },
+    {
+      "id": "mus-2022-hl-l-q1-c",
+      "cardSha256": "98c86bd2c7963f8d3e8d4163d4ba0669cc3e1f3064fb2769e76db3798b31642c",
+      "figure": {
+        "candId": "music-2022-HL-scheme-p11-l-q1-c",
+        "src": "/exam-figures/music/markbank/music-2022-HL-scheme-p11-l-q1-c.png",
+        "srcHash": "d8714eaa4d8dcc921eee53d3fc804f0d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(c): the four notes at X printed on a treble stave, with the pitch and rhythm rates, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "515d61460d16b9e9565f5bc3bb543801867ea8bec127dcac3431d75c35fb2ad7",
+      "width": 1126,
+      "height": 286
+    },
+    {
+      "id": "mus-2022-hl-l-q4-c",
+      "cardSha256": "b58f30aebfaa1a96f17e527dbbb344c41105a7038f31fe0ef4bc6999ba69608e",
+      "figure": {
+        "candId": "music-2022-HL-scheme-p15-l-q4-c",
+        "src": "/exam-figures/music/markbank/music-2022-HL-scheme-p15-l-q4-c.png",
+        "srcHash": "01cfc351d6f924815d8f18661ae92d00",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(c): the rhythm the scheme accepts, printed in notation, cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8e7dad0574349585625ff8d73c3b8bc554e3a9f5bb700df294ed6c52363eca34",
+      "width": 953,
+      "height": 127
+    },
+    {
+      "id": "mus-2022-hl-l-q5-a-a",
+      "cardSha256": "f4afd7f623c7bcb1bede24900ddb992758ad183d2bcedc054a8725cd6f419e43",
+      "figure": {
+        "candId": "music-2022-HL-scheme-p16-l-q5-a-a",
+        "src": "/exam-figures/music/markbank/music-2022-HL-scheme-p16-l-q5-a-a.png",
+        "srcHash": "58dd4299499096722c4abed15306ccf1",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(a): the dance type, the allowed polka, its time signatures printed stacked, and the rhythm line, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f748fcd8ee8583ef13dcadd98ff7e2236ab53eee150a6e6a963a966771b0404c",
+      "width": 1076,
+      "height": 146
+    },
+    {
+      "id": "mus-2022-hl-l-q6-d",
+      "cardSha256": "b557d8a60ba5b89b1c8dcad5d884092bfe6ec34a6c8e238842029da70ff55999",
+      "figure": {
+        "candId": "music-2022-HL-scheme-p19-l-q6-d",
+        "src": "/exam-figures/music/markbank/music-2022-HL-scheme-p19-l-q6-d.png",
+        "srcHash": "e3aaf6a8480dc85dd5976422e8734ac9",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(d): the five notes at X printed on a treble stave, with the pitch and rhythm rates, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "ca495a23968f95103b6a7f60f585f7160d0b2de7ba119c06a83f064e5ee2c4ac",
+      "width": 1010,
+      "height": 366
+    },
+    {
+      "id": "mus-2021-hl-l-q1-e",
+      "cardSha256": "a76834daa02b62d33315f695537cb46c6ce46b71ab275960260d98e7e696e9b0",
+      "figure": {
+        "candId": "music-2021-HL-scheme-p12-l-q1-e",
+        "src": "/exam-figures/music/markbank/music-2021-HL-scheme-p12-l-q1-e.png",
+        "srcHash": "35c814f01aa1c3cd3ea25bd7b0420b3a",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(e): the four notes at X printed on a treble stave, with the marking rule, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "2121fc2388aa714ed1279701ba873382aa77d3bdaee8a08430aa409cdf1b1491",
+      "width": 1142,
+      "height": 237
+    },
+    {
+      "id": "mus-2021-hl-l-q4-c",
+      "cardSha256": "2ad0099608cb17a304da7881f891c243fc0f472548801f184150a8d82a38ff2b",
+      "figure": {
+        "candId": "music-2021-HL-scheme-p16-l-q4-c",
+        "src": "/exam-figures/music/markbank/music-2021-HL-scheme-p16-l-q4-c.png",
+        "srcHash": "006e4ffdcf15faf821762c99de7c279b",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(c): the rhythm the scheme accepts, printed in notation, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8b5e3534e30f6074fb98d8da66144d0af24ab45e3db33836ef90b4c21addd6ab",
+      "width": 1224,
+      "height": 106
+    },
+    {
+      "id": "mus-2021-hl-l-q5-a-a",
+      "cardSha256": "e5e22b46f8a5836cc59be9d2009aac79629af899dd431ea0f9f76f29c57a6a18",
+      "figure": {
+        "candId": "music-2021-HL-scheme-p17-l-q5-a-a",
+        "src": "/exam-figures/music/markbank/music-2021-HL-scheme-p17-l-q5-a-a.png",
+        "srcHash": "7baf9bb81d5ae7afb2840e50b239d8e3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(a): the two dances, their time signatures printed stacked as in music, the rhythm lines and the marks, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "258a3faa14470306b1acdaa64ccc73f7eac4d36eaea332cf18318e3f09bafc22",
+      "width": 1241,
+      "height": 272
+    },
+    {
+      "id": "mus-2021-hl-l-q6-c",
+      "cardSha256": "35bc49e4ce91754c43e22d73666e678e5c12e54ba2179c099dbb56c54d06c780",
+      "figure": {
+        "candId": "music-2021-HL-scheme-p19-l-q6-c",
+        "src": "/exam-figures/music/markbank/music-2021-HL-scheme-p19-l-q6-c.png",
+        "srcHash": "d8c23f879910a704adaf424723435641",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(c): the four notes at X printed on a treble stave, with the pitch rate, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "90997a6fbac2324d9a6a28226dfe90bb3c487bed1506111b1d5b795917e8e83f",
+      "width": 1158,
+      "height": 176
+    },
+    {
+      "id": "mus-2020-hl-l-q1-e",
+      "cardSha256": "384edc5b51cbffe2bb9125321ac358415eba9f77fd12e75a0ab408ad27cba61e",
+      "figure": {
+        "candId": "music-2020-HL-scheme-p10-l-q1-e",
+        "src": "/exam-figures/music/markbank/music-2020-HL-scheme-p10-l-q1-e.png",
+        "srcHash": "49a1c3d5dd9a94f8085bebc2ca6c2726",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(e): the four notes printed on a treble stave, with its pitch-only rule, cropped from page 10 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2020 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f7325f7de5fc2ffc6c12fd81052342e4cad4d439f460e59500adf00975da90a5",
+      "width": 1125,
+      "height": 286
+    },
+    {
+      "id": "mus-2020-hl-l-q1-h",
+      "cardSha256": "df0941bece9a21d4bdfd6de5b1b6a50a546f031cde0d33b7fbae29522bb4d301",
+      "figure": {
+        "candId": "music-2020-HL-scheme-p11-l-q1-h",
+        "src": "/exam-figures/music/markbank/music-2020-HL-scheme-p11-l-q1-h.png",
+        "srcHash": "c3b29ca254097b9451af4aa9796c6013",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(h): the rhythm the scheme accepts, printed in notation, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2020 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0562b28c18177a430630b193dafbc584ef11571e331433863dc976044ee7d708",
+      "width": 1125,
+      "height": 104
+    },
+    {
+      "id": "mus-2020-hl-l-q5-a-a",
+      "cardSha256": "5bbac9e7492c02e9396ff94ef02fc4ec698aef62905e838e08e7fb4c7ed7436a",
+      "figure": {
+        "candId": "music-2020-HL-scheme-p15-l-q5-a-a",
+        "src": "/exam-figures/music/markbank/music-2020-HL-scheme-p15-l-q5-a-a.png",
+        "srcHash": "5245e9795f156f66505963444ea023c3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(a): the table of the two dances, their time signatures, a bar of rhythm for each printed in notation, and the marks, cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2020 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "ea11fa4b29a3398e302b3df54dd1c22fdd152aa7c63ce8651c70d61b3eb6aa0f",
+      "width": 1241,
+      "height": 223
+    },
+    {
+      "id": "mus-2020-hl-l-q6-a",
+      "cardSha256": "545148bd35d184ba68d25239a93a5251206368384a216c3ed4f916337c13610a",
+      "figure": {
+        "candId": "music-2020-HL-scheme-p17-l-q6-a",
+        "src": "/exam-figures/music/markbank/music-2020-HL-scheme-p17-l-q6-a.png",
+        "srcHash": "7e7c3c2a55164dc0d71fd4a664c63c6a",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(a): the four notes printed on a bass stave, with the marking rule, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2020 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "c0b96602014d91ad8c27cd72bb5eee192f0686dc48b36c1022053b69535a7ff3",
+      "width": 877,
+      "height": 247
+    },
+    {
+      "id": "mus-2020-hl-l-q6-e",
+      "cardSha256": "5b9d36953d6290861f2560dad47c6a85532edac2d2220bf00b7e9e66ed643339",
+      "figure": {
+        "candId": "music-2020-HL-scheme-p17-l-q6-e",
+        "src": "/exam-figures/music/markbank/music-2020-HL-scheme-p17-l-q6-e.png",
+        "srcHash": "58de27fd9a1e29319990376faf51ee99",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(e): the rhythm the scheme accepts, printed in notation, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2020 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "52f142492485e0772eb421d12bca45379c20c152b2b1198b8c215c1d44653284",
+      "width": 877,
+      "height": 99
+    },
+    {
+      "id": "mus-2019-hl-l-q1-d",
+      "cardSha256": "4f96d83f785fef686fed0c235af5f5387e44986223e0d49386c5990b42fa0922",
+      "figure": {
+        "candId": "music-2019-HL-scheme-p12-l-q1-d",
+        "src": "/exam-figures/music/markbank/music-2019-HL-scheme-p12-l-q1-d.png",
+        "srcHash": "3bb120ed73dc294c09d2c7d782f87d18",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(d): the five notes printed on a treble stave, with the note-by-note marking rules, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2019 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "a8c7e5f2132334ca93b4ff38de51f501c34f5a94f59334f8b6269ecbeab9e0df",
+      "width": 1134,
+      "height": 555
+    },
+    {
+      "id": "mus-2019-hl-l-q6-a",
+      "cardSha256": "3b8ae015576aa0c67907c2ebcc4a7c6a154bf52d533cb26baeb1ecbcfa7d4418",
+      "figure": {
+        "candId": "music-2019-HL-scheme-p20-l-q6-a",
+        "src": "/exam-figures/music/markbank/music-2019-HL-scheme-p20-l-q6-a.png",
+        "srcHash": "eb6c04d87daea31e258d641cd567fce8",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(a): the four notes printed on a treble stave, with the pitch-only marking rules, cropped from page 20 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2019 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "3529575efd84722874e6cbf60378db9d96708c9ad83cc0861bba3ab770c3c012",
+      "width": 1054,
+      "height": 251
+    },
+    {
+      "id": "mus-2018-hl-l-q1-x1-iv",
+      "cardSha256": "83a621fbf1e059be3fe32904c25f9b325fa1980d20ec900dca8a7295ec028524",
+      "figure": {
+        "candId": "music-2018-HL-scheme-p12-l-q1-x1-iv",
+        "src": "/exam-figures/music/markbank/music-2018-HL-scheme-p12-l-q1-x1-iv.png",
+        "srcHash": "90b4e61c5b5e4f1f5191d14ea9ffc32c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 1(iv): the four notes printed on a treble stave, with the rhythm and pitch marking lines, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "7840423f892c7ab082081f3c4c72c638b945f5edd03933c5bef867b3d3ab68cf",
+      "width": 1250,
+      "height": 225
+    },
+    {
+      "id": "mus-2018-hl-l-q1-x4-i",
+      "cardSha256": "1a56dd3c9818c64b54f49c14fa7e75a91a7a03dd274520d7a2a6472bdfc37bc6",
+      "figure": {
+        "candId": "music-2018-HL-scheme-p13-l-q1-x4-i",
+        "src": "/exam-figures/music/markbank/music-2018-HL-scheme-p13-l-q1-x4-i.png",
+        "srcHash": "c6bebde93fa946c8b5c51a4a22ab0449",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 4(i): the rhythm printed on a stave, cropped from page 13 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "49b8e4f7bff708349976b561545f636a0e5ab6a81f13c3daf8fe6f2aa0c62f2d",
+      "width": 200,
+      "height": 109
+    },
+    {
+      "id": "mus-2018-hl-l-q6-x2-i",
+      "cardSha256": "1f3a028d77c0a5f10262f1d3a4d0a2e3d619e9c83da2ef276c3822628e12456b",
+      "figure": {
+        "candId": "music-2018-HL-scheme-p19-l-q6-x2-i",
+        "src": "/exam-figures/music/markbank/music-2018-HL-scheme-p19-l-q6-x2-i.png",
+        "srcHash": "f0c1c29a10375e72e7a1f5ddd843bc05",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(i): the five notes printed on a stave, with the marking line, cropped from page 19 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "af56694159f4a6ef4a345be5b5a5fc9cc4ee94c98c5f4804b05d58104e8bc72e",
+      "width": 696,
+      "height": 211
+    },
+    {
+      "id": "mus-2017-hl-l-q2-ii",
+      "cardSha256": "0d4d872a5db41d71d258da4a9b1fbeec2da5982627d68158594b24681c1bf694",
+      "figure": {
+        "candId": "music-2017-HL-scheme-p12-l-q2-ii",
+        "src": "/exam-figures/music/markbank/music-2017-HL-scheme-p12-l-q2-ii.png",
+        "srcHash": "6d3ef4f484dd403a4d05d4a6087b4561",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(ii): the five notes printed on a treble stave, with the marking line, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2017 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "7caf661c471f9bdbff42e495d5d947645c06be698012d731e980700e0050e336",
+      "width": 778,
+      "height": 240
+    },
+    {
+      "id": "mus-2017-hl-l-q6-x2-i",
+      "cardSha256": "67b19a4df58e12b12602c1956542d2bd4264d2b03ee522db2a4aba13c26ab98b",
+      "figure": {
+        "candId": "music-2017-HL-scheme-p17-l-q6-x2-i",
+        "src": "/exam-figures/music/markbank/music-2017-HL-scheme-p17-l-q6-x2-i.png",
+        "srcHash": "342e4a3bca94e8d243dc539249fc7cfc",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(i): the chosen notes printed on a treble stave, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2017 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "b6ee4d63cff172b458edd1e046f7cd37824df58b62cc5a9e117410d1c2ea96df",
+      "width": 431,
+      "height": 133
+    },
+    {
+      "id": "mus-2015-hl-l-q1-x2-ii",
+      "cardSha256": "7fff853115d9c10e320e056f3cdc742b55ba463c0c845238c3b9a697ecd2ea70",
+      "figure": {
+        "candId": "music-2015-HL-scheme-p11-l-q1-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2015-HL-scheme-p11-l-q1-x2-ii.png",
+        "srcHash": "fee7acfec09a496ede60867c81f51783",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(ii): the rhythmic figure printed as a picture, with the instrument line of the same part, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "ccafd9079c0df1a6c911691dac011e5f60e732b2fc23179c3e2afeab25444ac1",
+      "width": 795,
+      "height": 202
+    },
+    {
+      "id": "mus-2015-hl-l-q3-ii",
+      "cardSha256": "390533aaec97b503b5383ca2f20f9466a2b0fe202115a8110bbaff07e24a1d48",
+      "figure": {
+        "candId": "music-2015-HL-scheme-p13-l-q3-ii",
+        "src": "/exam-figures/music/markbank/music-2015-HL-scheme-p13-l-q3-ii.png",
+        "srcHash": "a69cf7f31448ed3e2fac2f108da06cdf",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(ii): the five notes printed on a stave, with the marking line, cropped from page 13 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "b22388844f724af2d120310b4f7b113c7ee01a4af3bd094a3b457493e2ea45fc",
+      "width": 795,
+      "height": 179
+    },
+    {
+      "id": "mus-2015-hl-l-q4-i",
+      "cardSha256": "2cd054678f9e0af4f3e118810b532b52ed82113362fa674da7904f19602def3d",
+      "figure": {
+        "candId": "music-2015-HL-scheme-p14-l-q4-i",
+        "src": "/exam-figures/music/markbank/music-2015-HL-scheme-p14-l-q4-i.png",
+        "srcHash": "298260964ee7ef94123fd75835681ed6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(i): the rhythm printed as a picture of a stave, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "440f939003206147dc31fc1128d432e4dd215183964a44e277ef39bfcc4c3198",
+      "width": 795,
+      "height": 163
+    },
+    {
+      "id": "mus-2015-hl-l-q6-x1-ii",
+      "cardSha256": "c3518c16efc5eaa37b04f046f9419070428040d2c61d76c0157a348e1c0777fc",
+      "figure": {
+        "candId": "music-2015-HL-scheme-p16-l-q6-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2015-HL-scheme-p16-l-q6-x1-ii.png",
+        "srcHash": "a5a38fa1cc1d09ed79b7dd61b10d7e8d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(ii): the five notes printed on a treble stave, with the marking line, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0d012f6369b18f02c6282a2c79389566a9c24239ee5939517499284505f813b1",
+      "width": 795,
+      "height": 193
+    },
+    {
+      "id": "mus-2014-hl-l-q1-x2-ii",
+      "cardSha256": "11cb69f9dd8273dc8b1a64ed01de9e77518bdf5425a431ec14faa805bd6fe3fa",
+      "figure": {
+        "candId": "music-2014-HL-scheme-p11-l-q1-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2014-HL-scheme-p11-l-q1-x2-ii.png",
+        "srcHash": "60c5662b9d5359621432f590292fa5b6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(ii): the eight notes printed on a treble stave, with the marking line, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "07aa03894128b9ff7a8ad5e6692eeb8dd2b117563d8cce592756f823ff8c03eb",
+      "width": 794,
+      "height": 199
+    },
+    {
+      "id": "mus-2014-hl-l-q2-iii",
+      "cardSha256": "1ffb9d178162246ace4e516abc0f6b7115503bdd3dd9a75b6dda9db67d71758e",
+      "figure": {
+        "candId": "music-2014-HL-scheme-p12-l-q2-iii",
+        "src": "/exam-figures/music/markbank/music-2014-HL-scheme-p12-l-q2-iii.png",
+        "srcHash": "d2265c4586fac7a7ef3a1d59c243effc",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(iii): the chosen rhythm printed as a picture of a stave, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "bda9fa6bfd7cededab564242f4acc1f0cbae9a56188e5fe237de958138e93546",
+      "width": 794,
+      "height": 154
+    },
+    {
+      "id": "mus-2014-hl-l-q6-x1-ii",
+      "cardSha256": "f882673c2f05c81e3bf615755d6dafe6f872d283ae2ce04bd113fee482fc58b9",
+      "figure": {
+        "candId": "music-2014-HL-scheme-p16-l-q6-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2014-HL-scheme-p16-l-q6-x1-ii.png",
+        "srcHash": "f3af6003cfa9deb77b90d743914bfb1c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(ii): the chosen notes printed on a treble stave, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "5a76b5e5cc915e26f6b7ebe6560948d046cafe55658263c6caa903bbc3dca11c",
+      "width": 794,
+      "height": 131
+    },
+    {
+      "id": "mus-2013-hl-l-q1-x1-ii",
+      "cardSha256": "589a7b93a95cf4c95f4987c4f57c7c3a67f3f46b6c8f7563c73121d49711adad",
+      "figure": {
+        "candId": "music-2013-HL-scheme-p8-l-q1-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2013-HL-scheme-p8-l-q1-x1-ii.png",
+        "srcHash": "369b639c992c0e4b1cb8832417f0c91e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 1(ii): the chosen rhythm (four groups of semiquaver triplets) printed as a picture, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "46824fc8f67a68ca2c54843e6e2f3f93dedc75ffde497284c252c7307f00b406",
+      "width": 795,
+      "height": 125
+    },
+    {
+      "id": "mus-2013-hl-l-q1-x2-i",
+      "cardSha256": "90bfb30ce3addcb25918cd562912e1dff9d4cde392be146e0a2e187e76851bfe",
+      "figure": {
+        "candId": "music-2013-HL-scheme-p8-l-q1-x2-i",
+        "src": "/exam-figures/music/markbank/music-2013-HL-scheme-p8-l-q1-x2-i.png",
+        "srcHash": "23bfdb1023b881bef79241a0ec12cbe3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(i): the four notes printed on a treble stave, with the marking line, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "65c87e25c4223dd48216fedf5a7a94fe5c7a782ad6af2d2b396cb31f8d14bcca",
+      "width": 795,
+      "height": 160
+    },
+    {
+      "id": "mus-2013-hl-l-q6-x1-iii",
+      "cardSha256": "84920a2865d8079679fdd8d400d86707695aad2de0d9065d0d034a309f2003d9",
+      "figure": {
+        "candId": "music-2013-HL-scheme-p11-l-q6-x1-iii",
+        "src": "/exam-figures/music/markbank/music-2013-HL-scheme-p11-l-q6-x1-iii.png",
+        "srcHash": "ba1f6bf04876c3afc58db3207474c822",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(iii): the five notes printed on a stave with their words, and the marking line, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "c8b8965c36bbc0ee1679c2479438739ed6c83f05e00c6643be3d110a4f62e5e6",
+      "width": 795,
+      "height": 216
+    },
+    {
+      "id": "mus-2013-hl-l-q6-x2-ii",
+      "cardSha256": "9306deeea97d115e83b11966ae4e78d016602ed716110ac1fb9526e620c89ec5",
+      "figure": {
+        "candId": "music-2013-HL-scheme-p11-l-q6-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2013-HL-scheme-p11-l-q6-x2-ii.png",
+        "srcHash": "55dc8c8b37570d7e8891bf8b6f22494a",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(ii): the chosen rhythmic figure printed as a picture, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0614bca4e349d7234706a203d2ed48ffdd9e0cabdb0ea84c65ef2f59eb7b52e9",
+      "width": 795,
+      "height": 122
+    },
+    {
+      "id": "mus-2013-hl-l-q6-x3-i",
+      "cardSha256": "de32a8df7509c3adaff104efa5a54cd8b3da15358e4b40428336b3e587b31f4b",
+      "figure": {
+        "candId": "music-2013-HL-scheme-p11-l-q6-x3-i",
+        "src": "/exam-figures/music/markbank/music-2013-HL-scheme-p11-l-q6-x3-i.png",
+        "srcHash": "43759e7c7e58dfc45ed099753b75dab1",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 3(i): the chosen trumpet bar printed on a treble stave, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "3ed2af43e3d4e14861222c8b9cb590d0caf2aacc86fc30a07ebdb75a8f39368b",
+      "width": 795,
+      "height": 118
+    },
+    {
+      "id": "mus-2011-hl-l-q3-ii",
+      "cardSha256": "9b11b858b560753e57430b255c83a127b2b289e60d1d41c2f430cc892338d086",
+      "figure": {
+        "candId": "music-2011-HL-scheme-p9-l-q3-ii",
+        "src": "/exam-figures/music/markbank/music-2011-HL-scheme-p9-l-q3-ii.png",
+        "srcHash": "2a8fd30c85a707a2f55ba886ddda2b77",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(ii): the four notes printed on a treble stave, with the mark .5 x 4, cropped from page 9 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2011 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f6dd8baabe3ef416e59c62960e9b9a1d23e5cb48af760f93b8c4fc66aa153fe7",
+      "width": 1026,
+      "height": 151
+    },
+    {
+      "id": "mus-2011-hl-l-q5-a-x2-ii",
+      "cardSha256": "c5b7a981a62832e46dccf9ce5f810053b54dc33060bf60d300c959bec91337af",
+      "figure": {
+        "candId": "music-2011-HL-scheme-p10-l-q5-a-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2011-HL-scheme-p10-l-q5-a-x2-ii.png",
+        "srcHash": "145295cdcd9016cdefb0df515d8c1cbd",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A Excerpt 2(ii): a bar of reel rhythm (two groups of four beamed quavers), with its mark, cropped from page 10 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2011 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "18efcc8d8db28a3a3dd104202338e6545bfec73e49a66fab4d612b38d5408735",
+      "width": 977,
+      "height": 79
+    },
+    {
+      "id": "mus-2010-hl-l-q1-x2-i",
+      "cardSha256": "46e377fa1af832fdb17a81d0a3f39cd5cce9a3b2b541130df656b4c8ccf73323",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p8-l-q1-x2-i",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p8-l-q1-x2-i.png",
+        "srcHash": "01a0358e378903313b2ff592418313ff",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(i): the five notes printed on a treble stave, with the rule line and the mark 1 x 5, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "3fa1fff8aa176b8693c9b0642721d427c574b33981b2fc01a4e5074292aab9b3",
+      "width": 960,
+      "height": 190
+    },
+    {
+      "id": "mus-2010-hl-l-q1-x2-iii",
+      "cardSha256": "ff7a8f2b715efb52c0841ca4eac61a3c1153d64d8667bbe117dfb545784d460f",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p8-l-q1-x2-iii",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p8-l-q1-x2-iii.png",
+        "srcHash": "45881772d747a9fe572d18ae8a489fc6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(iii): the rhythm printed on a stave (four semiquavers), with its mark, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "22ccd170aa1fb0d7f4f15be048c5fdc746eadfa9d071512d8cc9ca05e5c75038",
+      "width": 960,
+      "height": 132
+    },
+    {
+      "id": "mus-2010-hl-l-q2-iii",
+      "cardSha256": "6c2bfa7bfd219d87cc1944b0c912b50f5881c4af1f4871c1e061ae143914b8f4",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p9-l-q2-iii",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p9-l-q2-iii.png",
+        "srcHash": "de930b9936239785353c162cf72449fe",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(iii): the countermelody rhythm drawn on a stave for (iii), cropped from page 9 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "087a59a0667cd918643bba6ab6fa038f888a0c55de6fdd05be8a0091c3aa6d50",
+      "width": 960,
+      "height": 207
+    },
+    {
+      "id": "mus-2010-hl-l-q3-iii",
+      "cardSha256": "9c0e8073694499adae75729e5a45d449006bfbb836363cb281096666fea6220c",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p10-l-q3-iii",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p10-l-q3-iii.png",
+        "srcHash": "24128965c24b58b40b5c81dea19738d4",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(iii): the answer table (Feature / Bars 1 - 4 / Bars 5 - 8; Melody and Acc. rows) with its marks and rule line, cropped from page 10 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1975075aef704ec5090667c8b7be85f5c4c97af02c8bd1d192adc7b3b544eba1",
+      "width": 960,
+      "height": 689
+    },
+    {
+      "id": "mus-2010-hl-l-q4-v",
+      "cardSha256": "09f7c4368d0a029e872ac8a2412f320b007d0832714746efcb079f1389704c84",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p11-l-q4-v",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p11-l-q4-v.png",
+        "srcHash": "ce2ca7a265ebcbebe1686ddb4595d17b",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(v): the last two notes printed on a treble stave under the words Bye bye., with the mark, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "b5a2df6a5144984cfa6130747342b1acb42de56d95bb88aa78567d2f87af40fe",
+      "width": 960,
+      "height": 209
+    },
+    {
+      "id": "mus-2010-hl-l-q6-x1-i",
+      "cardSha256": "16d81d35fddcf20c5ed2f518d9bb021c63372ae26401532f5c2f44c775b6aa40",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p14-l-q6-x1-i",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p14-l-q6-x1-i.png",
+        "srcHash": "0733c0108ae43a2ee0d74aabd18184cf",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(i): the five notes printed on a treble stave, with the rule line and the mark 1 x 5, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0ea6c5ffe473ba280bcae33a91a3986e5e7131a65ce9cc2ee00d12ab6b7b8ef3",
+      "width": 985,
+      "height": 167
+    },
+    {
+      "id": "mus-2010-hl-l-q6-x2-i",
+      "cardSha256": "542f89ca55bdf75ff61c9176fd06c7828b5a5e1aaaed92fe5bef7bcd214664e6",
+      "figure": {
+        "candId": "music-2010-HL-scheme-p14-l-q6-x2-i",
+        "src": "/exam-figures/music/markbank/music-2010-HL-scheme-p14-l-q6-x2-i.png",
+        "srcHash": "f074d16caf878a0fb4d7a7bc226b1757",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(i): the melodic figure printed on a treble stave, with its mark, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "4b5a56c3451301e64595872fedffe7c9316ecdbaf89f674cc8ca927bb25b501f",
+      "width": 985,
+      "height": 143
+    },
+    {
+      "id": "mus-2012-hl-l-q1-x2-ii",
+      "cardSha256": "097153aa3197179ed44132cd91675261e97f99e7d6ec558fc44e0fc292383c1b",
+      "figure": {
+        "candId": "music-2012-HL-scheme-p8-l-q1-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2012-HL-scheme-p8-l-q1-x2-ii.png",
+        "srcHash": "f31947d81a05207e566852bf5b00556c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(ii): the five notes printed on a treble stave, the mark 2.5 and \".5 per correct note\", cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8daa6922c0d741b4e2e7852a0c0bea52ae5c092186a43aa396f7f3652cc79d22",
+      "width": 952,
+      "height": 198
+    },
+    {
+      "id": "mus-2012-hl-l-q2-iii",
+      "cardSha256": "1a448f7811afd3f24be99fbae4a0fe7eecc10674aa52b7e9e97d212ec344bf3d",
+      "figure": {
+        "candId": "music-2012-HL-scheme-p9-l-q2-iii",
+        "src": "/exam-figures/music/markbank/music-2012-HL-scheme-p9-l-q2-iii.png",
+        "srcHash": "9b326707596eb87de9db6def3791d779",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(iii): the rhythmic figure printed in notation, with its mark 1, cropped from page 9 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "9fa6d8989dc6f50ceb689163d94fe671fb0e33eb76b8491d92b2f9b3297155c4",
+      "width": 993,
+      "height": 132
+    },
+    {
+      "id": "mus-2012-hl-l-q6-x2-ii",
+      "cardSha256": "a9972579ac5dd1bb7de1191c11608e83d5a9f2da935d358cf5d4eb36751409ba",
+      "figure": {
+        "candId": "music-2012-HL-scheme-p11-l-q6-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2012-HL-scheme-p11-l-q6-x2-ii.png",
+        "srcHash": "338b6561b2df35f7f60fdacdd8b5ee2f",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(ii): the rhythmic figure printed in notation, with its mark 1.5, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "59b002f2da39337751b50644a01250fdd22c5863167131ddb04e52bb196fd27b",
+      "width": 977,
+      "height": 118
+    },
+    {
+      "id": "mus-2012-hl-l-q6-x3-ii",
+      "cardSha256": "f6993c7e8c90162732c362833528b9601a7b4b344f504e1397a24038c562b6da",
+      "figure": {
+        "candId": "music-2012-HL-scheme-p11-l-q6-x3-ii",
+        "src": "/exam-figures/music/markbank/music-2012-HL-scheme-p11-l-q6-x3-ii.png",
+        "srcHash": "5714a6c1e9210ddb551874f3fef2f8c0",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 3(ii): the four notes printed on a stave, the mark 4 and \"One mark per correct note (.5 pitch, .5 rhythm)\", cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "58a3300c42acb9bcb4b2dececdb1d74b002f545e1bcbaa25bd6a5807fd243b0b",
+      "width": 977,
+      "height": 170
+    },
+    {
+      "id": "mus-2026-ol-l-q1-a",
+      "cardSha256": "3b34c76f3f94dc3e8ce4cfd722b657f99451c37fda64d0ee5cf1b6f2e3ccec1a",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p20-l-q1-a",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p20-l-q1-a.png",
+        "srcHash": "96671a4ad004b4be138bff0826d7f94e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(a): the printed options with the scheme\u2019s tick against timpani and its 1 mark, cropped from page 20 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "9e696dc298a86d3ef1b75aa3bed3969f964f074a0f1434967fb0ebcc84282f76",
+      "width": 1059,
+      "height": 265
+    },
+    {
+      "id": "mus-2026-ol-l-q1-d",
+      "cardSha256": "6ffbd80b99a5f4ea7cb37a72767f567d39ce3d7589e686ae2eb1dbf051723e1d",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p21-l-q1-d",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p21-l-q1-d.png",
+        "srcHash": "a788cff349f7775166c485132670cdc2",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(d): the three printed options with the scheme\u2019s tick against the second (3 marks) and its note that the first earns 1 mark, cropped from page 21 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "db516a22f46f4f0dd4dd327b5a619902519024a2b4230568e02658dce8c16a02",
+      "width": 1101,
+      "height": 567
+    },
+    {
+      "id": "mus-2026-ol-l-q1-e",
+      "cardSha256": "204d68fb868befc01a6dabd6d9632adf7bcfd4f0462489013af850083b96e525",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p22-l-q1-e",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p22-l-q1-e.png",
+        "srcHash": "2fee826d7f4292b46766a46c7c2301cb",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(e): the four statements with the scheme\u2019s ticks and \"4 x 2.5 marks\", cropped from page 22 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0ccab5a2806a28d008b9b2256312895ccde692f5dda33096bfd686acdcb6b893",
+      "width": 1357,
+      "height": 499
+    },
+    {
+      "id": "mus-2026-ol-l-q2-a",
+      "cardSha256": "c638492a66f224b1eec75cdb07deea3df1efbf65a06d886f5aa429791cc0172b",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p23-l-q2-a",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p23-l-q2-a.png",
+        "srcHash": "d8f0844f71a4b3fea2cae4805c435457",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(a): the printed options with the scheme\u2019s tick against major and its 1 mark, cropped from page 23 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "86e22661473d1a2dd47c7de46e3458c4a9a1b39ac85c9ddc4ab03363b30912c2",
+      "width": 1110,
+      "height": 165
+    },
+    {
+      "id": "mus-2026-ol-l-q2-c",
+      "cardSha256": "e492b15e01f6d79f3262c557b069f56383fe5a6b755d56552125c570c408715d",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p23-l-q2-c",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p23-l-q2-c.png",
+        "srcHash": "7b3b4d7de25c9c51ca54457b4221a38d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(c): the printed options with the scheme\u2019s tick against Adagio and its 1 mark, cropped from page 23 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "e4fe8d6410ed30bcb4f9cbf5100aa9b56278069b4c600ddf14d4d850f709be8a",
+      "width": 1101,
+      "height": 158
+    },
+    {
+      "id": "mus-2026-ol-l-q3-a",
+      "cardSha256": "be5bd16767cd319565ee8f2d54557b13746cef3aa1db9c131b18be62f510e40a",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p25-l-q3-a",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p25-l-q3-a.png",
+        "srcHash": "e1bdfa56028cabdedb13d71857f6cd17",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(a): the score with the time signature printed in the box at X, and \"2 marks\", cropped from page 25 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "e9026afc9dc0337d0175d0cb7d6cb5d1320ae2d11504fe344bb226065576ebe8",
+      "width": 1341,
+      "height": 379
+    },
+    {
+      "id": "mus-2026-ol-l-q4-a",
+      "cardSha256": "4bd40f1fdca1f5e404139635de21562f29b6c121427b9abb1aa5009fbf837912",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p27-l-q4-a",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p27-l-q4-a.png",
+        "srcHash": "783c18d35bd8a9f815392e3cd363fece",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(a): the two printed time signatures with the scheme\u2019s tick, and \"1 mark\", cropped from page 27 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "d828717d841f418360d114ec2f138820f8e447c3568b5f26eced2fd51d2c81b9",
+      "width": 1142,
+      "height": 195
+    },
+    {
+      "id": "mus-2026-ol-l-q4-e",
+      "cardSha256": "fd50e216d564d7b299d71aadf7c88641f6485b42ec13449b7845fdefc57445fe",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p28-l-q4-e",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p28-l-q4-e.png",
+        "srcHash": "fd7d4225afd5c1e613b64554c8b959a8",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(e): the four printed features with the scheme\u2019s ticks against Drum kit back beat and Distortion, and its marks, cropped from page 28 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8d59894f937acc74af9e8fcc2660cfe90c2b2c54e8ff07e83b20194c83b2083e",
+      "width": 1092,
+      "height": 356
+    },
+    {
+      "id": "mus-2026-ol-l-q4-f",
+      "cardSha256": "483fe9750b47f1191629a099effffcb2bcb290e6ce12913a5c878c02a27b7b03",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p28-l-q4-f",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p28-l-q4-f.png",
+        "srcHash": "d75b3cd91ea45e55394b63b385ab47dd",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(f): the printed options with the scheme\u2019s tick against falling chord and its mark, cropped from page 28 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "6a4075fb52f3a5234ea821e411d4917737611f6a0ac6842ef0c89b922928f26b",
+      "width": 1092,
+      "height": 347
+    },
+    {
+      "id": "mus-2026-ol-l-q5-c-i",
+      "cardSha256": "fe9c7d4b98bc8fd9df51557254d0daa37cb2efb02eafeea9d0334c9c4ab85d61",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p29-l-q5-c-i",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p29-l-q5-c-i.png",
+        "srcHash": "652c59de5e03a0d20e2138c324f904ad",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(c)(i): the printed options with the scheme\u2019s tick against a reel and \"2 marks\", cropped from page 29 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "5ec3f960c169ab73a8bef048b4357d2148fdbee88e0e7d517ee9b8cb811fcd20",
+      "width": 1184,
+      "height": 137
+    },
+    {
+      "id": "mus-2026-ol-l-q5-c-ii",
+      "cardSha256": "7ba4e96baa4622e57074c9d87ff076ab144c638bdd9b901cd735aec42b922550",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p29-l-q5-c-ii",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p29-l-q5-c-ii.png",
+        "srcHash": "3872373c47a3637b3e551b7cf8b1bd5a",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(c)(ii): the three printed time signatures with the scheme\u2019s tick, and \"2 marks\", cropped from page 29 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "fe44fc05540d88f662bfee507cf911ffd42efb573f7e8c2c389ebd8011070763",
+      "width": 1184,
+      "height": 172
+    },
+    {
+      "id": "mus-2026-ol-l-q5-c-iii",
+      "cardSha256": "047f07099a141a5e5a6210f07fb961b526e9f5de884db66ddb6b9d8f9e533f54",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p29-l-q5-c-iii",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p29-l-q5-c-iii.png",
+        "srcHash": "48c28150314d453fd64095df74b9ce24",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(c)(iii): the three printed rhythms with the scheme\u2019s tick, and \"2 marks\", cropped from page 29 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "dd0f382d0611d23898cd20489e9339f70128f9ff1f35a4837081022ea13feb18",
+      "width": 1184,
+      "height": 309
+    },
+    {
+      "id": "mus-2026-ol-l-q5-d",
+      "cardSha256": "dd0ce828801bf2b171feb9f5cb5cf10372f4caa67205f1956ce5146afe68c65c",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p30-l-q5-d",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p30-l-q5-d.png",
+        "srcHash": "4b9ff0f36b414a44e6cd9a1303202d42",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(d): the two printed options for bar 6 with the scheme\u2019s tick, and \"3 marks\", cropped from page 30 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "92b61fa6242b52b6ac592e51151beaa5a4e5e355c8cd67787c681659983d25ca",
+      "width": 1242,
+      "height": 295
+    },
+    {
+      "id": "mus-2026-ol-l-q6-a",
+      "cardSha256": "65db876e0df8b902bce1ec2577de6d892a8783e38f585cc2aad2656c0e37381d",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p31-l-q6-a",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p31-l-q6-a.png",
+        "srcHash": "dd597c6da83d4cccfd2c97f844eb18eb",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(a): the printed options with the scheme\u2019s tick against Oboe and its 1 mark, cropped from page 31 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "df7188fef8def2a7429bc8dd67dc98280a642e2efd303c054c6c47b71f66cb47",
+      "width": 1126,
+      "height": 249
+    },
+    {
+      "id": "mus-2026-ol-l-q6-c",
+      "cardSha256": "9f434cfe0345533539bcb68142808f7de546b5953c828a20fe483956f4350e88",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p31-l-q6-c",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p31-l-q6-c.png",
+        "srcHash": "c5fd74ce345b613f27a732568e6db1dc",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(c): the printed options with the scheme\u2019s tick against AABB and \"3 marks\", cropped from page 31 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "615ccf7e510ddaa641587707834479daa27710b9722e7a055b5297675f2e95d8",
+      "width": 1159,
+      "height": 148
+    },
+    {
+      "id": "mus-2026-ol-l-q6-e",
+      "cardSha256": "61a82b4d9bf8b426caf77549b1463e35b9eab3b0bb872ee7a166a6795b7f2f68",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p32-l-q6-e",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p32-l-q6-e.png",
+        "srcHash": "894f1c2b7a7016b270eee314bc086f89",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(e): the printed options with the scheme\u2019s ticks against Chromatic movement and Repeated notes, and \"2 x 1 mark\", cropped from page 32 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "bdc76cf4b34bae20e067066a64729a01796c285373ebb0ef99fa3a180c567aca",
+      "width": 1043,
+      "height": 335
+    },
+    {
+      "id": "mus-2026-ol-l-q6-f",
+      "cardSha256": "8cc99d8ccdbe4e6d82339cb6cce0a8ad833cb14f70aa936ed8360c7284ca807b",
+      "figure": {
+        "candId": "music-2026-OL-scheme-p33-l-q6-f",
+        "src": "/exam-figures/music/markbank/music-2026-OL-scheme-p33-l-q6-f.png",
+        "srcHash": "7159bc1547adef8974ef5b9d138b153e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(f): the four statements with the scheme\u2019s ticks and \"4 x 1 mark\", cropped from page 33 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "4571b5d85345d1745ce914756904b83e722eb73df0995a92f2a2e2d8336d1605",
+      "width": 1398,
+      "height": 513
+    },
+    {
+      "id": "mus-2025-ol-l-q1-h",
+      "cardSha256": "c0c6e734df6d19a1da7a69d70e665ae985e250085a4cd490878abc1e00d2ee3d",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p13-l-q1-h",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p13-l-q1-h.png",
+        "srcHash": "e76dccd8ddaa99b7c3169fc60de7a68e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(h): the two notes at X printed on a treble stave, with the pitch rule and \"2 + 2\", cropped from page 13 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8ee4386eda5b9df8e5693ace90585ecedcc6282b2057a33051b17ad421a77893",
+      "width": 1357,
+      "height": 434
+    },
+    {
+      "id": "mus-2025-ol-l-q2-b",
+      "cardSha256": "556cab16630262a86ec3268340584b67a6011b57f3ee526b90549f8adaab8044",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p14-l-q2-b",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p14-l-q2-b.png",
+        "srcHash": "6fd5b91d5c65f2071c66ff8b6910cca2",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(b): the time signature the scheme prints at X, in music font, with its 2 marks, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "982f7d62d065d777adc7b9e76ba8b73e62ba16a31876ba7d35e262db676b103b",
+      "width": 1357,
+      "height": 137
+    },
+    {
+      "id": "mus-2025-ol-l-q5-c-ii",
+      "cardSha256": "5891fade78f6d4842a4aa0da0c4b4fb6279fcba9cc4d890b4d7c3a4d6dbe2cab",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p17-l-q5-c-ii",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p17-l-q5-c-ii.png",
+        "srcHash": "4ea59d14878cc9df764abdf5575da24c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(c)(ii): the time signature the scheme prints for (ii), in music font, with its 3 marks, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "c9e7c12f96734adfedcd7e55f4c15e36c14c87a1f8ea05eacf61c7c3ce48fe34",
+      "width": 1241,
+      "height": 111
+    },
+    {
+      "id": "mus-2025-ol-l-q5-c-iii",
+      "cardSha256": "d779928fd34ea7df6a753d299b38187c6eba1ccd38dc7a42952e5bd70ea87de1",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p17-l-q5-c-iii",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p17-l-q5-c-iii.png",
+        "srcHash": "823699ebaf88225276c8090dd19a4bcf",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(c)(iii): the bar of rhythm the scheme prints for (iii), in notation, with its 3 marks, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f548f0b5c519e6b716a9ab82c79b3c7d923af1bd55bc6adde0e1cec6228b075d",
+      "width": 1241,
+      "height": 113
+    },
+    {
+      "id": "mus-2025-ol-l-q6-a",
+      "cardSha256": "469a2cd45e5180b25d21888886fa6d2d891b4bfd4518a4cfb19ecc2f01143fc8",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p18-l-q6-a",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p18-l-q6-a.png",
+        "srcHash": "402b12f9300cc4a6bd2ea62a9a5cbfce",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(a): the time signature the scheme prints for (a), in music font, with its 2 marks, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "2fb25363be5a75aaaff46216f6a671c2775ff3e19bc89cb3c0ecf09e1044f050",
+      "width": 1308,
+      "height": 182
+    },
+    {
+      "id": "mus-2025-ol-l-q6-d",
+      "cardSha256": "5b04ebdd896a1096a4a8bd45dce1c6cbce2eca8f68fff37d115cd00e64f3167b",
+      "figure": {
+        "candId": "music-2025-OL-scheme-p18-l-q6-d",
+        "src": "/exam-figures/music/markbank/music-2025-OL-scheme-p18-l-q6-d.png",
+        "srcHash": "0121aedf0d999f772c80ce6d4adb9911",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(d): the notes at X the scheme prints on a treble stave under the words \"days like this\", with its 3 marks, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "531e514a153dbb3d3826c504f8577cb44fed1c20517698bafc4c476fc8264b31",
+      "width": 1308,
+      "height": 205
+    },
+    {
+      "id": "mus-2023-ol-l-q4-a",
+      "cardSha256": "8ca3886c27ea0fdcaf7f533a3c9e43bc6ec012d950cbae286ccbac93f793fcce",
+      "figure": {
+        "candId": "music-2023-OL-scheme-p15-l-q4-a",
+        "src": "/exam-figures/music/markbank/music-2023-OL-scheme-p15-l-q4-a.png",
+        "srcHash": "426196d9f43b5ab4dadd97caa6d38d2a",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(a): the two notes at X printed on a treble stave, with \"Mark the first two notes from left to right.\" and \"1 + 1\", cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "f41875442128e2eabaa091846f3585c25f212892042cdfc3b833d51ec6098953",
+      "width": 1324,
+      "height": 258
+    },
+    {
+      "id": "mus-2023-ol-l-q5-d-ii",
+      "cardSha256": "fbf6d27ec18269c7b4e5ae856c7a4ce024ec12c17664472b9878445d13db7a5d",
+      "figure": {
+        "candId": "music-2023-OL-scheme-p16-l-q5-d-ii",
+        "src": "/exam-figures/music/markbank/music-2023-OL-scheme-p16-l-q5-d-ii.png",
+        "srcHash": "88d7ba939f05025661f6556692a5bf45",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(d)(ii): the time signature the scheme prints for (ii), stacked, with \"Option 3:\" and its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8dcd802d787d70a38cbbd72c872517c75414f6d886b45ae10c0f77bcbfc13909",
+      "width": 1241,
+      "height": 104
+    },
+    {
+      "id": "mus-2023-ol-l-q5-d-iii",
+      "cardSha256": "6495bd21f57f0115e237188619fb95b00d00525c16b1119cdf516b977e9c016c",
+      "figure": {
+        "candId": "music-2023-OL-scheme-p16-l-q5-d-iii",
+        "src": "/exam-figures/music/markbank/music-2023-OL-scheme-p16-l-q5-d-iii.png",
+        "srcHash": "beb62141a51d4f055d62bd8a7ad1ee05",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(d)(iii): the bar of rhythm the scheme prints for (iii) (\"Option 2:\", two groups of four quavers), with its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "53a58530e653714af3aae528d7caabbba519cf8b81db01e2de14b6e0c8474ce5",
+      "width": 1241,
+      "height": 123
+    },
+    {
+      "id": "mus-2023-ol-l-q6-h",
+      "cardSha256": "ffc94c3dc2afcafcbb5c690357240d804b55d9dbf00cc25f1bae831de88926ad",
+      "figure": {
+        "candId": "music-2023-OL-scheme-p17-l-q6-h",
+        "src": "/exam-figures/music/markbank/music-2023-OL-scheme-p17-l-q6-h.png",
+        "srcHash": "77edbf1478bd9a980d0039a8701ad04f",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(h): the scheme's \"Option 1:\" with the notes at X printed on a treble stave, and its 2 marks, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2023 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "ef2b1e9cec7a79e047c0527a622a237c75e6f684dae200cb7ded29d5c7efc2c8",
+      "width": 1308,
+      "height": 213
+    },
+    {
+      "id": "mus-2022-ol-l-q1-d",
+      "cardSha256": "d2ac074e2588d53400df053c209a3c4bf72aee2941a109a116fa1e0b7d5b563f",
+      "figure": {
+        "candId": "music-2022-OL-scheme-p11-l-q1-d",
+        "src": "/exam-figures/music/markbank/music-2022-OL-scheme-p11-l-q1-d.png",
+        "srcHash": "1c800eb32b0fec04859b402e166e29e9",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(d): the two missing notes printed on a treble stave, with its marking lines and \"2 + 2\", cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1dcca1caa63351f8d5afef6ff6fbdc21727327490834658ffaa8372f6324181b",
+      "width": 1275,
+      "height": 293
+    },
+    {
+      "id": "mus-2022-ol-l-q5-a-ii",
+      "cardSha256": "9a54bd67767b20e7c687e5d1f620b1a561f0a280ae83159ed96394da0ecd1ad3",
+      "figure": {
+        "candId": "music-2022-OL-scheme-p16-l-q5-a-ii",
+        "src": "/exam-figures/music/markbank/music-2022-OL-scheme-p16-l-q5-a-ii.png",
+        "srcHash": "3c36c8fc6138cb3845be8494980565ce",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(a)(ii): the time signature printed as stacked figures, and its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "fac488ed14d7f183a2d01f891eefd43d38cc84fa24522cb7097e9c905fd0d071",
+      "width": 1209,
+      "height": 103
+    },
+    {
+      "id": "mus-2022-ol-l-q5-a-iii",
+      "cardSha256": "f0b05b45d3d4e010fca760779fb4091e24ccf9c95e6d0facfa8e2ff709693233",
+      "figure": {
+        "candId": "music-2022-OL-scheme-p16-l-q5-a-iii",
+        "src": "/exam-figures/music/markbank/music-2022-OL-scheme-p16-l-q5-a-iii.png",
+        "srcHash": "8e8ee9349a109e5400fa2e7b09093c6d",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(a)(iii): the bar of rhythm printed in notation, and its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "29be43428b962314d5a070525448f3d7fcf78b7cd9db9f9d7c81f85a5640a9c2",
+      "width": 1209,
+      "height": 109
+    },
+    {
+      "id": "mus-2022-ol-l-q6-e",
+      "cardSha256": "317e4fcfb001d1a32268ffcf0c78b785a9d687765e49327f38c506a96ba8879d",
+      "figure": {
+        "candId": "music-2022-OL-scheme-p17-l-q6-e",
+        "src": "/exam-figures/music/markbank/music-2022-OL-scheme-p17-l-q6-e.png",
+        "srcHash": "a3c1315d58ccefa658498d5426e27ea7",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(e): the missing notes printed on a treble stave, and their 3 marks, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2022 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "d3dd59cf741693231221967b06bb674cf785d7a69cac50af5d599634cd4e0201",
+      "width": 1259,
+      "height": 211
+    },
+    {
+      "id": "mus-2024-ol-l-q3-e",
+      "cardSha256": "48479904d03ab152f6d5adf740f0881271ff0ff6f6126360e2e25ebb6729a3ec",
+      "figure": {
+        "candId": "music-2024-OL-scheme-p14-l-q3-e",
+        "src": "/exam-figures/music/markbank/music-2024-OL-scheme-p14-l-q3-e.png",
+        "srcHash": "30002fd3e1d80b467a8d4e27bb3c2ebc",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(e): the two missing notes printed on a treble stave, with \"Mark the first two notes from left to right\" and \"1 + 1\", cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2024 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "429925576b65384fcde0880b262bfa3c5271c5739e7f4fe256c9611c46fc096d",
+      "width": 1257,
+      "height": 247
+    },
+    {
+      "id": "mus-2024-ol-l-q5-a-iii",
+      "cardSha256": "9d3c3e1327292b9803eca04f1670c4420969c543c09d6d9a4cf4fe9f1cb70462",
+      "figure": {
+        "candId": "music-2024-OL-scheme-p16-l-q5-a-iii",
+        "src": "/exam-figures/music/markbank/music-2024-OL-scheme-p16-l-q5-a-iii.png",
+        "srcHash": "2c021214c15cade51a6d9181dc041257",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(a)(iii): the bar of rhythm printed in notation, and its 3 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2024 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "438b6a78f1661ef6e8854ffa0b64f3dd2ed555d34c85dcc4fbbbcdaac6be79cb",
+      "width": 1208,
+      "height": 141
+    },
+    {
+      "id": "mus-2021-ol-l-q1-h",
+      "cardSha256": "15c49ee7254795be252f00b6823dec3f4bb8ad570c7c3f6f7b7d58774e813b91",
+      "figure": {
+        "candId": "music-2021-OL-scheme-p11-l-q1-h",
+        "src": "/exam-figures/music/markbank/music-2021-OL-scheme-p11-l-q1-h.png",
+        "srcHash": "8588678d18145275770db597d13bcb01",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(h): the notes printed on a treble stave, with its marking line and \"1+1\", cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "82eb351cf25f22e2b359a28abb1c56d5293af6b40259d7bb8a520785ffd7bdaa",
+      "width": 1258,
+      "height": 148
+    },
+    {
+      "id": "mus-2021-ol-l-q5-a-ii",
+      "cardSha256": "2ee63da57914e34aad8166b6d4c880a9b0f3872aefcd593ec4c244f737426592",
+      "figure": {
+        "candId": "music-2021-OL-scheme-p16-l-q5-a-ii",
+        "src": "/exam-figures/music/markbank/music-2021-OL-scheme-p16-l-q5-a-ii.png",
+        "srcHash": "bb4b4340143395d5ef3159fbd88d42cf",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(a)(ii): the time signature printed as stacked figures, and its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "4ccff85a6172ac9464126e31a59b4351c2f9868f7d19586d889b445a939c0119",
+      "width": 1208,
+      "height": 99
+    },
+    {
+      "id": "mus-2021-ol-l-q5-b-ii",
+      "cardSha256": "4b4d9ab65e5d592478790e4587c74087916c5e586fd1f30ef12f7a2671c596f5",
+      "figure": {
+        "candId": "music-2021-OL-scheme-p16-l-q5-b-ii",
+        "src": "/exam-figures/music/markbank/music-2021-OL-scheme-p16-l-q5-b-ii.png",
+        "srcHash": "ff22dd2a481b233333348c7adc2260cd",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5(b)(ii): the bar of rhythm printed in notation, and its 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "1597ebfc2d7a40e42569b375f87a105b39772c4b6f5790b50b62d4816bf139e6",
+      "width": 1208,
+      "height": 99
+    },
+    {
+      "id": "mus-2021-ol-l-q6-d",
+      "cardSha256": "5e7777c8db32bfa1961c51494cdf2ae9edbf483f54f1032059e629327e524f17",
+      "figure": {
+        "candId": "music-2021-OL-scheme-p18-l-q6-d",
+        "src": "/exam-figures/music/markbank/music-2021-OL-scheme-p18-l-q6-d.png",
+        "srcHash": "5506f94f4ee3571adb22a506b5cb44e4",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(d): the missing notes printed on a treble stave, and their 3 marks, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2021 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "d55a180ecf284872b7a7453abcc02cee9dd602c60c54350b93bf3a2e9a4eded5",
+      "width": 1137,
+      "height": 123
+    },
+    {
+      "id": "mus-2019-ol-l-q1-e",
+      "cardSha256": "154d3fbc2f4fe456a18fef70d9f19c41ae79c56dbbfb17eb03ae3e554acd96e4",
+      "figure": {
+        "candId": "music-2019-OL-scheme-p11-l-q1-e",
+        "src": "/exam-figures/music/markbank/music-2019-OL-scheme-p11-l-q1-e.png",
+        "srcHash": "8496fc1110d2492cc65232a2b828ec63",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(e): the notes printed on a treble stave, with \"Option 3\" and its 3 marks, cropped from page 11 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2019 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "324d3dcd5644adc97e9b4ba7d3e198f5600ef89fea9f4a89b1a990e1b8f7abb1",
+      "width": 1291,
+      "height": 261
+    },
+    {
+      "id": "mus-2019-ol-l-q6-a",
+      "cardSha256": "dd7815d3a39e0d4e8d6dec04a09343cb15cb5b223dcb887bb804f2ee6f5e7b06",
+      "figure": {
+        "candId": "music-2019-OL-scheme-p16-l-q6-a",
+        "src": "/exam-figures/music/markbank/music-2019-OL-scheme-p16-l-q6-a.png",
+        "srcHash": "4070368563c3a37d4f91798aaedac399",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6(a): the four notes printed on a treble stave, with its marking line and 2 marks, cropped from page 16 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2019 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "98e5bc8bf8129682189f951c9169db13580fe64f5f76b0868445001457b99cc3",
+      "width": 1291,
+      "height": 181
+    },
+    {
+      "id": "mus-2018-ol-l-q1-x1-iv",
+      "cardSha256": "4f08f9c7f37b0442803cd8c1e00e15b48c357213a45cdf2931d724f767ae3b1e",
+      "figure": {
+        "candId": "music-2018-OL-scheme-p12-l-q1-x1-iv",
+        "src": "/exam-figures/music/markbank/music-2018-OL-scheme-p12-l-q1-x1-iv.png",
+        "srcHash": "8675e99bcee7432c99797caa7158eec0",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 1(iv): the four-note rhythm printed on a stave, with its 2 marks, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "161295f9b4f31bad7de720e28fac53dff2240466f3f3a355e50978538168ffaa",
+      "width": 1225,
+      "height": 146
+    },
+    {
+      "id": "mus-2018-ol-l-q5-x3-ii",
+      "cardSha256": "67a803510cdc575c93797d422b63687595613f73e8ac72edb9c3e2f0e8c02691",
+      "figure": {
+        "candId": "music-2018-OL-scheme-p17-l-q5-x3-ii",
+        "src": "/exam-figures/music/markbank/music-2018-OL-scheme-p17-l-q5-x3-ii.png",
+        "srcHash": "97572d1e49e69d72b7753ba4599cb1c8",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 3(ii): \"Reel\" and the reel rhythm printed on a stave, with the marks 2 and 1, cropped from page 17 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "3e621cb92679840706faf427dee1051fb63c2ed3079a56f1096685daba983e3b",
+      "width": 1307,
+      "height": 139
+    },
+    {
+      "id": "mus-2018-ol-l-q6-x2-i",
+      "cardSha256": "778928719a3644e63a6bebf07d2d6360824c647a340d51ed6e5fd6f0c8074c60",
+      "figure": {
+        "candId": "music-2018-OL-scheme-p18-l-q6-x2-i",
+        "src": "/exam-figures/music/markbank/music-2018-OL-scheme-p18-l-q6-x2-i.png",
+        "srcHash": "df5ccfda495f7eaf6f093cb59c95775e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(i): the five notes printed on a treble stave, with its 2 marks, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2018 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "18b05211ee2c8df885b8291c2ff52219acf7c30bad564f5ad863df59cbf6aba0",
+      "width": 1290,
+      "height": 223
+    },
+    {
+      "id": "mus-2017-ol-l-q4-ii",
+      "cardSha256": "f2f66c8b792d8e811bc8ca33f06fd69b6b97997de5f4e69e271346bfbe1d119a",
+      "figure": {
+        "candId": "music-2017-OL-scheme-p13-l-q4-ii",
+        "src": "/exam-figures/music/markbank/music-2017-OL-scheme-p13-l-q4-ii.png",
+        "srcHash": "d42914fd8336e3a93603fa47555ef950",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q4(ii): the opening rhythm printed in notation, with its 1 mark, cropped from page 13 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2017 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "6a9bb25e6ac7845b0884661b36d347235ab164a5823617569be0c7b764e23a4b",
+      "width": 1001,
+      "height": 151
+    },
+    {
+      "id": "mus-2017-ol-l-q5-x1-iii",
+      "cardSha256": "b56fd144f060bb4a6ad3abdd204b5ad5f73ebc3b0ef13e525889fcac32dc0473",
+      "figure": {
+        "candId": "music-2017-OL-scheme-p14-l-q5-x1-iii",
+        "src": "/exam-figures/music/markbank/music-2017-OL-scheme-p14-l-q5-x1-iii.png",
+        "srcHash": "74305f8567131c79339f04e5230484f6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(iii): the bar of rhythm printed in notation, with its 2 marks, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2017 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "ed84051b7df6353a8f3433b9236b540136a73dede8828cb2aa6a0d53e3b104fc",
+      "width": 1001,
+      "height": 123
+    },
+    {
+      "id": "mus-2017-ol-l-q6-x2-i",
+      "cardSha256": "54e89b8c6ec53405be7dbb969661f6731e51489f522dcaebcbc1e3158309e6ee",
+      "figure": {
+        "candId": "music-2017-OL-scheme-p15-l-q6-x2-i",
+        "src": "/exam-figures/music/markbank/music-2017-OL-scheme-p15-l-q6-x2-i.png",
+        "srcHash": "ff77154e33bb4527556a81ce98034c06",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 2(i): the three missing notes printed on a treble stave, with their 2 marks, cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2017 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "defbd15cdd97792bc49cf4c56c277837100b724fba80396a278a3a2df483627d",
+      "width": 1001,
+      "height": 188
+    },
+    {
+      "id": "mus-2016-ol-l-q5-x1-iii",
+      "cardSha256": "6e6d8d12d4bc792e30ac1955c1735d7fb07ea6850cb851dc818d2dff3b15e292",
+      "figure": {
+        "candId": "music-2016-OL-scheme-p14-l-q5-x1-iii",
+        "src": "/exam-figures/music/markbank/music-2016-OL-scheme-p14-l-q5-x1-iii.png",
+        "srcHash": "a840289e5861ef6baf9f82a59fa7971c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(iii): the bar of rhythm printed in notation, with its 3 marks, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2016 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "24446f3b0aeec4514472e09d52165152f8d7527e1b07fe97a3de460d1247715d",
+      "width": 1001,
+      "height": 120
+    },
+    {
+      "id": "mus-2015-ol-l-q3-ii",
+      "cardSha256": "db354dcc52930bcf3f66cc4a6ffd86c524fea831bb1f807914376233c2727406",
+      "figure": {
+        "candId": "music-2015-OL-scheme-p12-l-q3-ii",
+        "src": "/exam-figures/music/markbank/music-2015-OL-scheme-p12-l-q3-ii.png",
+        "srcHash": "5452b6de7e0e381b58c4a1a35b0b62f1",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q3(ii): the three missing notes printed on a treble stave, with its 2 marks, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8d0c64dda29f76070cb1db3cd30e254876b0d89e32c58db9e01feb3b056d8370",
+      "width": 993,
+      "height": 190
+    },
+    {
+      "id": "mus-2015-ol-l-q5-x1-iv",
+      "cardSha256": "efd8688a8caf284826251153e2dc02eca7929fbdfd8b4ebddc9a1dbc131b68c0",
+      "figure": {
+        "candId": "music-2015-OL-scheme-p14-l-q5-x1-iv",
+        "src": "/exam-figures/music/markbank/music-2015-OL-scheme-p14-l-q5-x1-iv.png",
+        "srcHash": "42003f9270592bad3efd0812964a8812",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(iv): the bar of rhythm printed in notation, with its 2 marks, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "77dce628ae005849c2c381937aab9ccffce869ceae7a1fa29ea7cb42f5551945",
+      "width": 993,
+      "height": 158
+    },
+    {
+      "id": "mus-2015-ol-l-q6-x1-i",
+      "cardSha256": "cc864960afa4ffdc18a2b0512959b63bd5b7e5d47aab91a69ada8f245e03626c",
+      "figure": {
+        "candId": "music-2015-OL-scheme-p15-l-q6-x1-i",
+        "src": "/exam-figures/music/markbank/music-2015-OL-scheme-p15-l-q6-x1-i.png",
+        "srcHash": "a9bb5514f7c67664fd03d872f9c29fff",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(i): the three missing notes printed on a treble stave, with their marks 1+1+1, cropped from page 15 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2015 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "03606cceb76542f0920744ce5e2d4e6a17feada57d4349f7ab82c32a803345d7",
+      "width": 1018,
+      "height": 174
+    },
+    {
+      "id": "mus-2014-ol-l-q1-x1-ii",
+      "cardSha256": "89189dcb78544b7ae516bc4623443e0366d4cf8f8397cacd5ce35728cdecf836",
+      "figure": {
+        "candId": "music-2014-OL-scheme-p7-l-q1-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2014-OL-scheme-p7-l-q1-x1-ii.png",
+        "srcHash": "da21560890cb4b619c88f4573afc62b5",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 1(ii): the four missing notes printed on a treble stave, with \"1 mark for each correct melody note\" and its 4 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "9adef2bcf73ce1a4f8fd2b08db885c0fb1f80fcb9c3d3a0280b666fd6567f540",
+      "width": 992,
+      "height": 140
+    },
+    {
+      "id": "mus-2014-ol-l-q2-iii",
+      "cardSha256": "d6c7788e1d62b56316aada8cd30d4bb16fd39a579ede2a05c1f7874bb51fc11f",
+      "figure": {
+        "candId": "music-2014-OL-scheme-p8-l-q2-iii",
+        "src": "/exam-figures/music/markbank/music-2014-OL-scheme-p8-l-q2-iii.png",
+        "srcHash": "862df6b22c44a778f6efaaba5e8d4652",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(iii): the rhythm printed on a stave, with its 2 marks, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "92189a58af9dcc76837f917763b5cb1e8742bd4074077c6cc7c656e0733f6ca4",
+      "width": 968,
+      "height": 133
+    },
+    {
+      "id": "mus-2014-ol-l-q6-x1-ii",
+      "cardSha256": "ae1f81af4859fbb561d3844e3dde62bdc4802293094006de90296fc6bc585e47",
+      "figure": {
+        "candId": "music-2014-OL-scheme-p12-l-q6-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2014-OL-scheme-p12-l-q6-x1-ii.png",
+        "srcHash": "6d2b13556ab8227dfaff4295fc7f1a3e",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(ii): the missing notes printed on a treble stave, with their 2 marks, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "d60e55f7a7b4946761b45dcb777f548817ddc704d40a0eaddd5096aad5648a20",
+      "width": 984,
+      "height": 121
+    },
+    {
+      "id": "mus-2014-ol-l-q6-x3-iv",
+      "cardSha256": "50a943f78a5e5570ce313267f61e5ac917c4185de6bfd67d7a1af331582a6650",
+      "figure": {
+        "candId": "music-2014-OL-scheme-p12-l-q6-x3-iv",
+        "src": "/exam-figures/music/markbank/music-2014-OL-scheme-p12-l-q6-x3-iv.png",
+        "srcHash": "22e2508da4303a60a947597274571fc3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 3(iv): the line of words with the second \"never\" circled, with its 2 marks, cropped from page 12 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2014 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "fe21c5b4ce4eaa5e08bc640aad8ce6a7d2df53222cc5a2581ff2d2b2d350c238",
+      "width": 984,
+      "height": 104
+    },
+    {
+      "id": "mus-2013-ol-l-q1-x2-ii",
+      "cardSha256": "9925e703317046f24b4a25598310b11111d68d9fdb9a767c08042e8078bc3340",
+      "figure": {
+        "candId": "music-2013-OL-scheme-p5-l-q1-x2-ii",
+        "src": "/exam-figures/music/markbank/music-2013-OL-scheme-p5-l-q1-x2-ii.png",
+        "srcHash": "5f8b2958a5794c168c3c4fee69b3e06f",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(ii): the two missing notes printed on a treble stave, with their marks 2+2, cropped from page 5 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "00d177ea312aef62879b2cb857b90ae193ca13fdff9e3c337befbd7dfd6dca88",
+      "width": 993,
+      "height": 97
+    },
+    {
+      "id": "mus-2013-ol-l-q5-x1-ii",
+      "cardSha256": "a685e8e88380cf851a2cc96f26d1d05fc66b951c20e7c9eb8862b330334cf3f5",
+      "figure": {
+        "candId": "music-2013-OL-scheme-p7-l-q5-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2013-OL-scheme-p7-l-q5-x1-ii.png",
+        "srcHash": "9eb38a7fadf9e64da3a7ac4603ffe232",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(ii): the bar of rhythm printed in notation, with its 3 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "71b3f1816bb4d9da6b06e452f2b67abb7843fd34fdd96169746ace79b770efe4",
+      "width": 993,
+      "height": 135
+    },
+    {
+      "id": "mus-2013-ol-l-q6-x1-iii",
+      "cardSha256": "50c6a5ecd29c4225f1e5dc15edc9d8ca1cfa7e6453579f3dcddd0736e9799545",
+      "figure": {
+        "candId": "music-2013-OL-scheme-p8-l-q6-x1-iii",
+        "src": "/exam-figures/music/markbank/music-2013-OL-scheme-p8-l-q6-x1-iii.png",
+        "srcHash": "e2d0c1e5491888d864fabae5df1ccced",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(iii): the three missing notes printed on a treble stave, with their marks 1+1+1, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "bc7e8cfcdfb640ec7ae6cb72a0d8bc12c9af4ddb9a16c089c07d9b2fd075bbe7",
+      "width": 993,
+      "height": 116
+    },
+    {
+      "id": "mus-2013-ol-l-q6-x3-i",
+      "cardSha256": "d199e483c00a4e098cc8d366a2c4cf06569989d26e1a3dcf2c386fe3b5a2c80c",
+      "figure": {
+        "candId": "music-2013-OL-scheme-p8-l-q6-x3-i",
+        "src": "/exam-figures/music/markbank/music-2013-OL-scheme-p8-l-q6-x3-i.png",
+        "srcHash": "b78bac9dac50d8fda649beb688b57a93",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 3(i): the rhythm printed in notation, with its 2 marks, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2013 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "760d17120cb57515b52653088da4d53788574f6ffca96a91fc090dfd24831213",
+      "width": 993,
+      "height": 115
+    },
+    {
+      "id": "mus-2011-ol-l-q5-x2-iii",
+      "cardSha256": "db341c268a540667c9c8b89782b7d31dba0d71b144d42f0b1b90f5343b3992f9",
+      "figure": {
+        "candId": "music-2011-OL-scheme-p7-l-q5-x2-iii",
+        "src": "/exam-figures/music/markbank/music-2011-OL-scheme-p7-l-q5-x2-iii.png",
+        "srcHash": "742a065a6b629bff558f11811292fe89",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 2(iii): the bar of rhythm printed in notation, with its 2 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2011 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "73399e0e1b032fc1ef3b507b3ba17900e9723a82e10b2c38bc2d134d3a065ae5",
+      "width": 993,
+      "height": 80
+    },
+    {
+      "id": "mus-2011-ol-l-q6-x1-ii",
+      "cardSha256": "df8634bda1f1891d4acbb4e7ec8859af521f21d3b4ee04ed226f12106c1e0de3",
+      "figure": {
+        "candId": "music-2011-OL-scheme-p8-l-q6-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2011-OL-scheme-p8-l-q6-x1-ii.png",
+        "srcHash": "835867807032edbe7fd376584ef4a445",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(ii): the three missing notes printed on a treble stave, with their 3 marks, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2011 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "e02d5a7906bda4ce21049968510c4d9605789a142cb1f2e66df439737356bd0b",
+      "width": 993,
+      "height": 111
+    },
+    {
+      "id": "mus-2010-ol-l-q5-x1-ii",
+      "cardSha256": "ae15bc1339a5719eed8fc42c2c0286bf774448b654bda069e9767d5cfe3130c1",
+      "figure": {
+        "candId": "music-2010-OL-scheme-p7-l-q5-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2010-OL-scheme-p7-l-q5-x1-ii.png",
+        "srcHash": "e05fa46080fd7ea2f81c68507f37b197",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(ii): the two bars of rhythm printed on staves with \"OR\" between them, and their 2 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "7001c312c1222a645b3ed714ea309f180ed016c4e263cad38d4a297f54d21477",
+      "width": 993,
+      "height": 314
+    },
+    {
+      "id": "mus-2010-ol-l-q6-x1-i",
+      "cardSha256": "9dd335482610a80dd5ee02bed4849ef0f8006f53483991623b7cc0e30fc85574",
+      "figure": {
+        "candId": "music-2010-OL-scheme-p8-l-q6-x1-i",
+        "src": "/exam-figures/music/markbank/music-2010-OL-scheme-p8-l-q6-x1-i.png",
+        "srcHash": "ff4eca13bb7a430651c3bd149c193a5c",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 1(i): the four notes printed on a treble stave, with the rule line \"(4 X 1 mark pitch only)\" and the mark 4, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2010 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "0723f6cebfbb8ae8713838c408d0b8736970a44ab6a9d32d7eefe888e6d61a59",
+      "width": 993,
+      "height": 214
+    },
+    {
+      "id": "mus-2012-ol-l-q1-x2-i",
+      "cardSha256": "e9a779417ba690fe3dc24c41f30f9e1eb3c8e3f927061bd3ccaf7b6e00ac17ba",
+      "figure": {
+        "candId": "music-2012-OL-scheme-p5-l-q1-x2-i",
+        "src": "/exam-figures/music/markbank/music-2012-OL-scheme-p5-l-q1-x2-i.png",
+        "srcHash": "4f4b96d5ce71c95456f9b98a983342f2",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1 Excerpt 2(i): the five rhythms printed on a stave, with \"1 mark for each correct rhythm.\" and its 5 marks, cropped from page 5 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "faa741746eeb442b0c8035f2c99483ad1b287b0523c517fe7e64fbb658cfcf02",
+      "width": 993,
+      "height": 192
+    },
+    {
+      "id": "mus-2012-ol-l-q5-x1-ii",
+      "cardSha256": "8c54cb76fc9a2d8756470feb7ba33a31daaeef8a6cfff13fd74c42fd960937e3",
+      "figure": {
+        "candId": "music-2012-OL-scheme-p7-l-q5-x1-ii",
+        "src": "/exam-figures/music/markbank/music-2012-OL-scheme-p7-l-q5-x1-ii.png",
+        "srcHash": "1b3c0c7703ae7fc6218b40172b646635",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 1(ii): the bar of rhythm printed in notation, with its 3 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "11e9195af037a3b593bed7112cfb795bedcd28a67ad269d209e34a6f5678a2d1",
+      "width": 993,
+      "height": 129
+    },
+    {
+      "id": "mus-2012-ol-l-q6-x3-ii",
+      "cardSha256": "2bd3d06bb983ed1ad4c43089ec7af3d6eea1d254ec2693ed67e610289e7cb1a9",
+      "figure": {
+        "candId": "music-2012-OL-scheme-p8-l-q6-x3-ii",
+        "src": "/exam-figures/music/markbank/music-2012-OL-scheme-p8-l-q6-x3-ii.png",
+        "srcHash": "71b4318d60804ff5958721f1e52475f3",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q6 Excerpt 3(ii): the four missing notes printed on a treble stave, with \".5 mark per correct pitch.\" and its 2 marks, cropped from page 8 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2012 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "8f3516ea1b68662762dfdbca5bf3e033f9ad09e9e466057075111b60ed461a41",
+      "width": 993,
+      "height": 170
+    }
+  ],
+  "scope": "Shared embedded renderer repair; original card objects and all solution images unchanged. Source contents not re-authored or newly accepted by this inventory."
+}

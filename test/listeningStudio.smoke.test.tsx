@@ -125,7 +125,7 @@ describe('Music 2025 Higher, Question 5', () => {
     expect(screen.getByText('Sean-nós').closest('button')).toBeDisabled();
   });
 
-  it('asks before leaving once there is work that would be lost', () => {
+  it('asks before leaving once there is work that would be lost', async () => {
     const { onClose } = mount();
     fireEvent.click(screen.getByRole('button', { name: 'Leave this sitting' }));
     expect(onClose).toHaveBeenCalledTimes(1);
@@ -137,7 +137,8 @@ describe('Music 2025 Higher, Question 5', () => {
     expect(second.onClose).not.toHaveBeenCalled();
     const confirm = screen.getByRole('alertdialog', { name: 'Leave this sitting?' });
     fireEvent.click(within(confirm).getByRole('button', { name: 'Stay' }));
-    expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument();
+    // The confirm is the shared one now (area 7b): it leaves with its short fade.
+    await waitFor(() => expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument());
     fireEvent.click(screen.getByRole('button', { name: 'Leave this sitting' }));
     fireEvent.click(within(screen.getByRole('alertdialog')).getByRole('button', { name: 'Leave' }));
     expect(second.onClose).toHaveBeenCalledTimes(1);
@@ -153,7 +154,8 @@ describe('Music 2025 Higher, Question 5', () => {
     expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
     expect(screen.queryByText(/checked without marks/)).not.toBeInTheDocument();
     const save = screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' });
-    expect(save).toBeDisabled();
+    // The design system's button is never silently dead: it is marked unavailable and pressing it saves nothing.
+    expect(save).toHaveAttribute('aria-disabled', 'true');
     fireEvent.click(save);
     expect(onGrade).not.toHaveBeenCalled();
     expect(screen.getByText('1 part has an unfinished assessment and will not be saved.')).toBeInTheDocument();
@@ -184,11 +186,11 @@ describe('Music 2025 Higher, Question 5', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
     const award = screen.getByRole('button', { name: 'Award 2 marks for The scheme prints no answer for this part.' });
     fireEvent.click(award);
-    expect(screen.getByRole('button', { name: 'Save 2 of 15 to Mark Bank' })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Save 2 of 15 to Mark Bank' })).not.toHaveAttribute('aria-disabled');
     fireEvent.click(screen.getByRole('button', { name: 'Back to my answers' }));
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
     expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toHaveAttribute('aria-disabled', 'true');
     expect(onGrade).not.toHaveBeenCalled();
   });
 
@@ -212,7 +214,7 @@ describe('Music 2025 Higher, Question 5', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
     fireEvent.click(screen.getByRole('button', { name: 'Award 1 marks for Synthetic first component' }));
     expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toHaveAttribute('aria-disabled', 'true');
     fireEvent.click(screen.getByText('Sean-nós'));
     fireEvent.click(screen.getByRole('button', { name: 'Save 1 of 15 to Mark Bank' }));
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: 'mus-2025-hl-l-q5-a-a', grade: 'got', marksClaimed: 1, marksAvailable: 1 });
@@ -257,7 +259,8 @@ describe('Irish', () => {
     if (document.querySelector('audio')?.getAttribute('src')) {
       await waitFor(() => expect(screen.getByLabelText(`0 of ${cuid.marks} marks`)).toBeInTheDocument());
     } else {
-      expect(screen.getByRole('button', { name: 'Recording needed before saving' })).toBeDisabled();
+      // The design system's button is never silently dead: it is marked unavailable and pressing it saves nothing.
+      expect(screen.getByRole('button', { name: 'Recording needed before saving' })).toHaveAttribute('aria-disabled', 'true');
       expect(screen.getByText('Marking guidance · no attempt saved.')).toBeInTheDocument();
     }
   });

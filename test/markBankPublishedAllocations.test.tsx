@@ -72,7 +72,7 @@ describe('complete account with published allocations', () => {
     choose(0, 0);
     expect(within(allocation(0)).getByRole('button', { name: /^Award 0 marks/ })).toHaveAttribute('aria-pressed', 'true');
     expect(within(allocation(1)).getByRole('button', { name: /^Award 0 marks/ })).toHaveAttribute('aria-pressed', 'false');
-    expect(screen.getByText(/Your complete-account assessment is not finished/)).toBeInTheDocument();
+    expect(screen.getByText(/Your assessment is not finished/)).toBeInTheDocument();
     expect(screen.queryByText(/You claimed 0 of 35 marks/)).not.toBeInTheDocument();
     choose(1, 0); choose(2, 0);
     expect(screen.getByText(/You claimed 0 of 35 marks/)).toBeInTheDocument();

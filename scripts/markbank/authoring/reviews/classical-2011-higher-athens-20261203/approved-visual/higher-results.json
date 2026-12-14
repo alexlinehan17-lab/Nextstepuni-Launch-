@@ -1,0 +1,1511 @@
+{
+  "integration": {
+    "at": "2026-12-03T16:57:25.693792+00:00",
+    "qaBaseline": "e555aeb5a1ea11076a199ab4dac4d859fba91268",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "sourceHead": "4717ffb877617a077a12c1b315e02462af0077c2",
+    "sourceWorkingTree": false,
+    "cards": 2,
+    "expectedCases": 16,
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+      "components/MarkBank/SourceMaterialReader.tsx": "9ab53df197b33110ebcf2bef07b5aa2cc9da4308c19ca07335ac0fd3e9e74e4c",
+      "components/MarkBank/stemText.ts": "2695193ebee0d1f1e2acc79cc6233b9779bf7612e4a3206bbfce2cd658512c52",
+      "components/PaperTrail/atlas.css": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb"
+    },
+    "application": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "data/atlasModel/classical-studies.json": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867"
+    },
+    "exactSourceOverlays": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "data/atlasModel/classical-studies.json": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+      "scripts/atlas-model/filings/classical-studies.json": "b8ea80ec0f427c7692b276c91ddc5c849d0dd07d747ef6514ff09d28a64c2a50",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/cards.json": "25b2ec7b246d4f12272a06a5926c7b10f11b4a5b4f26537bffbc00858a8e77a0",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/filings.json": "36b6803d722aca7b8c759f2324c6daa32682fee33f031e7369b6f8a3548c655e",
+      "test/classical2011HigherAthens.test.tsx": "e82bae119e9a1906c01ed7308ffc1311ef727206539e8bbf980e309ab9bf00ec",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+    },
+    "cardsSha256": "53a2517f89d823fb5c3102a854a60667054d57e3723dda013de0bbffb2758cf4",
+    "acceptedSessionSha256": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+    "acceptedConditionalQA": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+    "scope": "Two source-approved 2011 Higher tasks. Normal/Study in phone/laptop light/dark; complete own question/readers, full two-page Mantinea guidance, exact10/20/10 controls, pending/partial/full/zero, reference unpriced, actual callbacks. No sharedcontrol or frame change; QA never merges."
+  },
+  "results": [
+    {
+      "name": "clas-2011-hl-t1iia-390-light-normal",
+      "card": "clas-2011-hl-t1iia",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "geometry": {
+        "top": 706,
+        "bottom": 742,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-390-light-study",
+      "card": "clas-2011-hl-t1iia",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "geometry": {
+        "top": 716,
+        "bottom": 734,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "missed",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-390-light-normal",
+      "card": "clas-2011-hl-t1iib",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "geometry": {
+        "top": 670,
+        "bottom": 742,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-390-light-study",
+      "card": "clas-2011-hl-t1iib",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "geometry": {
+        "top": 698,
+        "bottom": 734,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "shaky",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-390-dark-normal",
+      "card": "clas-2011-hl-t1iia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "geometry": {
+        "top": 706,
+        "bottom": 742,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-390-dark-study",
+      "card": "clas-2011-hl-t1iia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "geometry": {
+        "top": 716,
+        "bottom": 734,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "missed",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-390-dark-normal",
+      "card": "clas-2011-hl-t1iib",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "geometry": {
+        "top": 670,
+        "bottom": 742,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-390-dark-study",
+      "card": "clas-2011-hl-t1iib",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "geometry": {
+        "top": 698,
+        "bottom": 734,
+        "viewport": 844,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "shaky",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-1280-light-normal",
+      "card": "clas-2011-hl-t1iia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "geometry": {
+        "top": 840,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-1280-light-study",
+      "card": "clas-2011-hl-t1iia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "missed",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-1280-light-normal",
+      "card": "clas-2011-hl-t1iib",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "geometry": {
+        "top": 822,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-1280-light-study",
+      "card": "clas-2011-hl-t1iib",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "shaky",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-1280-dark-normal",
+      "card": "clas-2011-hl-t1iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "geometry": {
+        "top": 840,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iia-1280-dark-study",
+      "card": "clas-2011-hl-t1iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iia",
+        "grade": "missed",
+        "marksClaimed": 0,
+        "marksAvailable": 40
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-1280-dark-normal",
+      "card": "clas-2011-hl-t1iib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "geometry": {
+        "top": 822,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    },
+    {
+      "name": "clas-2011-hl-t1iib-1280-dark-study",
+      "card": "clas-2011-hl-t1iib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t1iib",
+        "grade": "shaky",
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      }
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "images": [
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-0.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-1.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-0.png",
+      "sha256": "88a1f2c78d2e5832722657544363050629529d9dd56fab002fcb277072778509"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-1.png",
+      "sha256": "ec14949be06d3fe17368c13755a78997db71abb13bf18a3cedde2236f47abdfc"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-2.png",
+      "sha256": "6bc40e172520190cf2a487193407fa066731fbd53e98700e30fa4daf2e2c63b4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-3.png",
+      "sha256": "293c2938eb0c5712abb50c2898776b37a1ad38cc63643d65d98e7839ab872699"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-untouched-pending.png",
+      "sha256": "ea5ac9d923372d3bf4d5552571c75955fc6d91dd515c061f11b758d7b0419aff"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-0.png",
+      "sha256": "de2cca89d75eb0b516a4510a16c7c2ab38a87abd1b4fcdbc82275a3690bc8790"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-1.png",
+      "sha256": "9a4698a7daeb6d7f2cc74d2767842ff384321ac078c769eb2adbcfeefac2d86c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-2.png",
+      "sha256": "0271314e1464d3f774b7585217ba2ad4ed7ebd75b31cfd28ccb73e22edccb50a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-0.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-1.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-2.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-0.png",
+      "sha256": "7a5fe417c790856192665e8b027c7671b7c1e584b14985d9b89fa8fb93560a9c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-1.png",
+      "sha256": "7a5fe417c790856192665e8b027c7671b7c1e584b14985d9b89fa8fb93560a9c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-2.png",
+      "sha256": "a4d1a551439b77cb2a5a9e4c3c759307e8fc9c7fdfa15c593cdaa998dd31b2c9"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-final-guidance.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-untouched-pending.png",
+      "sha256": "b58f56b9bd78d9936d6b2f9764e5329d3a749da09556f776f66e858c21942497"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-0.png",
+      "sha256": "e2af69a8ae935c27e8db704fc6c14ae63a3e7f7df80ba32ce67eeebea2d63a5b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-1.png",
+      "sha256": "e10ed8c82ac73991fe219bb1027d71258e8fd5ada4964f2687e0162032acf159"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-2.png",
+      "sha256": "5e6ff32e42e661abfcc04462cb80f35fb0bd9fbf4c22cca087596d534dab896e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-0.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-1.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-2.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-0.png",
+      "sha256": "8a96554a844acac0187642a106bec2aaf46fb20fe41ffb46cc331d0b10acf31c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-1.png",
+      "sha256": "8a96554a844acac0187642a106bec2aaf46fb20fe41ffb46cc331d0b10acf31c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-2.png",
+      "sha256": "4fdf9833001ab835f5732fc362b8f931d762eb94fd552042284af022f0748f98"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-1.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-2.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-final-guidance.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-question-0.png",
+      "sha256": "c175fd3bdb78d6bf3be0ab2bf11c7eaf9ff213fc61dddbe461357294321fc357"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-question-1.png",
+      "sha256": "7cef93354d91c864e65cfd276b91d642b00866c7a0534a7ad7b24fb3fda22179"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "2f79bbd944b73a1daa4124ab3fff8bb2d707ebce5ac191555ecef0e5866e1e1e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "2f79bbd944b73a1daa4124ab3fff8bb2d707ebce5ac191555ecef0e5866e1e1e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "958850465c4d39f79163126b0fd709b354f1ae9f95aa1709630509dd6794df60"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "e4ae1f5f261e3e629c06ddd4b6771f58066689925879dc5335afe9d6914bfab8"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "958850465c4d39f79163126b0fd709b354f1ae9f95aa1709630509dd6794df60"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "e4ae1f5f261e3e629c06ddd4b6771f58066689925879dc5335afe9d6914bfab8"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-0.png",
+      "sha256": "c2947fb683857de4dfe64458a1a2114778d79d01fc239afe6454569c909cdc05"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-1.png",
+      "sha256": "47c01b6e9526cc8762bd1b6cfc78d60f3d5c052b8c4db57233ab81e8d594c90e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-2.png",
+      "sha256": "8da73a2087ca79265380873f113f21b20c77b44490279d5194c5aae7c0befce9"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "5925a06a631c7c99882f58fd82ecd35c2bda69db78813443ba64ecbfc74185cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "5925a06a631c7c99882f58fd82ecd35c2bda69db78813443ba64ecbfc74185cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "4ccf9d8dc9ccf1b9f03d8d7d7aa6f6da915d0dcf55a0d309e786bd152b857dea"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "f89a94138e9aa7c6e8684faaf63c84631c78f81ec700514a77525101554c57b7"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "4ccf9d8dc9ccf1b9f03d8d7d7aa6f6da915d0dcf55a0d309e786bd152b857dea"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "f89a94138e9aa7c6e8684faaf63c84631c78f81ec700514a77525101554c57b7"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "b04bec7f0649597580b74f049030e52943f55a75879074ea12ce59c7336a1993"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "b04bec7f0649597580b74f049030e52943f55a75879074ea12ce59c7336a1993"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "a64dd8f00a4c10afd17b726ef7052c8472e27da851b01a795387e51b4ccef073"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "bd5bf6e10b0e56498de687bb87771b91ac0a00613ba7e1c1b17ab14dcfc38850"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "a64dd8f00a4c10afd17b726ef7052c8472e27da851b01a795387e51b4ccef073"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "bd5bf6e10b0e56498de687bb87771b91ac0a00613ba7e1c1b17ab14dcfc38850"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-0.png",
+      "sha256": "ee4294bd97d51414ee11487437d250468c04f2ffd30a6d46d1257246c0ac833d"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-1.png",
+      "sha256": "bc805bc8212b4c2fedc81020de2d45e6946c6f8b83bae1963f728fcaa7980220"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-2.png",
+      "sha256": "507a50fd18c2aeceae0d5eec91a095378a08ef7caa94011e8f4dc5a3fb80b36d"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-final-guidance.png",
+      "sha256": "507a50fd18c2aeceae0d5eec91a095378a08ef7caa94011e8f4dc5a3fb80b36d"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-0.png",
+      "sha256": "ebb0096a0a6da284021e7b780198306d469b658d9e0827bc0ad5988d755e9d52"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-1.png",
+      "sha256": "f40d52682a4debaed0c881ebb736273b44a01deff54bca589b1bdea864a94c8e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-2.png",
+      "sha256": "786f3265c2e19483ffbe886920d4f3b6583194d027dcb1c11b89825a348f23e7"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-final-guidance.png",
+      "sha256": "786f3265c2e19483ffbe886920d4f3b6583194d027dcb1c11b89825a348f23e7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-question-0.png",
+      "sha256": "eff1213e2d326d08149fcc31b631fd01005c5f55ffb4f67f569f36ff5da43c25"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-question-1.png",
+      "sha256": "eff1213e2d326d08149fcc31b631fd01005c5f55ffb4f67f569f36ff5da43c25"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "df1307e7fc54496bfe3f6996cd8cc83b0daf7333c33eda31afd8813b5261622c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "df1307e7fc54496bfe3f6996cd8cc83b0daf7333c33eda31afd8813b5261622c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "180e00cef3ef4a352e5bd96bcbcfc6d53d044c33502486bc4caa841d3f6ae3c6"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "594f2ac7c373daf32759888710a292ddd204eef9962851c33ba9571ecec36b79"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "180e00cef3ef4a352e5bd96bcbcfc6d53d044c33502486bc4caa841d3f6ae3c6"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "594f2ac7c373daf32759888710a292ddd204eef9962851c33ba9571ecec36b79"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-0.png",
+      "sha256": "992b9d9cda3e386a89f7c8042ea62b99d6853e7afe2e356de99aaeb56389d013"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-1.png",
+      "sha256": "671a0aec890bbcea67421a33b2a6c8e4a72b410c8f4bc2dace47ea0e073b8f20"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-2.png",
+      "sha256": "04b24b282dbff92be0c8ae58f4b33925a93bcbe639b7e0d1123b254f68c02e54"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-3.png",
+      "sha256": "a75fcc999ebea66315fdd80d856936c20aeb2e959a6e9d25d46a882f54d6f133"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "6eebdc59665eaa9490f0bd16ae0b99031243ecb2db2041df35a543ea8fce73a7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "6eebdc59665eaa9490f0bd16ae0b99031243ecb2db2041df35a543ea8fce73a7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "dca8b893d7299270488f441bed273b67cc8b30700efa9d728be8f97c7be1f8d4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "64fd4b167d2da30ff0ddeb45a2b6ef6fdea6d7c4d6cda0a645af81f57e50f2ba"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "dca8b893d7299270488f441bed273b67cc8b30700efa9d728be8f97c7be1f8d4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "64fd4b167d2da30ff0ddeb45a2b6ef6fdea6d7c4d6cda0a645af81f57e50f2ba"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a4a9ef106b20549ebd56ccd5530fdf695aa3dd39f4e28b3062c3e8ca589d8c1b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a4a9ef106b20549ebd56ccd5530fdf695aa3dd39f4e28b3062c3e8ca589d8c1b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "8d9d39c135e871042bbc54ca1e043d510b96e0ec200de75aeabc314da1ba95f5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "1608690cd2be49d03d25acc08cf4a3848f067241faf016a6e7968b92d1d89ede"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "8d9d39c135e871042bbc54ca1e043d510b96e0ec200de75aeabc314da1ba95f5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "1608690cd2be49d03d25acc08cf4a3848f067241faf016a6e7968b92d1d89ede"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-untouched-pending.png",
+      "sha256": "03bb17bd3cd0509df78c5e4079955cea7165999b01c4afee99dcdc7970565ba4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-0.png",
+      "sha256": "3356c649a3a6595523fae2fca50291936d2eda3ef2884f961edd6a46608c4caa"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-1.png",
+      "sha256": "277adf70b7f8d66a753680a7ea80ec73a727712ba8732b6feab8aecfe5cd73db"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-2.png",
+      "sha256": "3a9220f4dcef36d60abdbb700f6e728dad1df15d2029894f8f2843e1c2cb87c9"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-0.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-1.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-2.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-0.png",
+      "sha256": "93887784cb7dc14e4852a2dba071e2f261267919c4072adbfa86bc7d41546803"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-1.png",
+      "sha256": "93887784cb7dc14e4852a2dba071e2f261267919c4072adbfa86bc7d41546803"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "15880e31eff7a9ecb0443a2dcd5d94fbaaa8d5e4ea24b52f201041fd753f1256"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-final-guidance.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-untouched-pending.png",
+      "sha256": "1810286591f819060b7b272715f97c5616ac989d4efeea92ff1b94f149f2f5b4"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-0.png",
+      "sha256": "3c1baa3944709a59dda3157708cf50e0faf02d513b273c2ee7af8f5e4070cf02"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-1.png",
+      "sha256": "c5c29819cd8c592b79f9902567ce5cd9bc50109293f8080997f5bacea55f548a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-2.png",
+      "sha256": "4d3c8ab6828bdeea86ba9d914ed190c86664e5820ee80971fe44de0741868ed1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-0.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-1.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-2.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-0.png",
+      "sha256": "8bed7242dcd6bfdb006f752a8ecc25052050f579a9ef6a3a5a808ff67998b5a1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-1.png",
+      "sha256": "8bed7242dcd6bfdb006f752a8ecc25052050f579a9ef6a3a5a808ff67998b5a1"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-2.png",
+      "sha256": "97655dfdd1c2b3a0cad390c5a5d5aa8bcef0bb7352ea8bae8800452115d86d69"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-1.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-2.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-final-guidance.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-question-0.png",
+      "sha256": "9a14b185e6d8283bb8d9ccb6854760c4518b63f2bb143369c84a854f4ef4fd7c"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-question-1.png",
+      "sha256": "9448610a0b3f3c58d01aa77983a61d7f8c8ab865c31650679895066212f8d384"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f634bbb6ddd91496046359d9646a14a96975515ffa607791dbf08be2f1ada053"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f634bbb6ddd91496046359d9646a14a96975515ffa607791dbf08be2f1ada053"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "e7e8f911931f6c0191bbd1a374e31627b54508f5627b93af6c5734c6058cdc91"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "518a72be15c9c6755064135ad04a5fe5932d6ffafb4bec74f175491cdbda9671"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "e7e8f911931f6c0191bbd1a374e31627b54508f5627b93af6c5734c6058cdc91"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "518a72be15c9c6755064135ad04a5fe5932d6ffafb4bec74f175491cdbda9671"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-0.png",
+      "sha256": "0fd57f49a796405088a5add72a6584fb9bec1ae7a7e5a58394c9c5d16559cbe1"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-1.png",
+      "sha256": "2b70aad5d7b89a366ecd143fcbb70ef97ad8c03485e92b34259c434c41fc9490"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-2.png",
+      "sha256": "3d1c0900d30562db370f462eb7187bb3b79c5c254a8b361640819369753f0eca"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "202896a3a8b0c5aa42eb1c290b0442aebeba93dedf9e0756e8ce6b6b9312f42c"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "202896a3a8b0c5aa42eb1c290b0442aebeba93dedf9e0756e8ce6b6b9312f42c"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "d32ae2b5655ff3eaccd090755618c4fd242ea0a76389239fb31809dd181915cb"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "2a37049907f4c7e82e800f6e3ec3fccbd59919b6cccbeb2cd4b77051ddfe6d75"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "d32ae2b5655ff3eaccd090755618c4fd242ea0a76389239fb31809dd181915cb"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "2a37049907f4c7e82e800f6e3ec3fccbd59919b6cccbeb2cd4b77051ddfe6d75"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "1a1bc75344e4000774a6779318457953b0573ca6d5916ce8a2df7035c870179e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "1a1bc75344e4000774a6779318457953b0573ca6d5916ce8a2df7035c870179e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "e37b40ca7f61bdd9b8c008cb6f45059af5349427c9ba46cb4153edb6e0f37dfb"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "2aee8f81a677440aebfd2fd115e6514a803f1fae5dc9605e257c7c68ae5bbd51"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "e37b40ca7f61bdd9b8c008cb6f45059af5349427c9ba46cb4153edb6e0f37dfb"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "2aee8f81a677440aebfd2fd115e6514a803f1fae5dc9605e257c7c68ae5bbd51"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-0.png",
+      "sha256": "09575efc6f3e76fa0790990ede18c693a392ae871b2d99e4530fa2286b551521"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-1.png",
+      "sha256": "7e2dfe2df3ab1fd7cdac9262ac541ab92a9573d9d562cb94c8e4b62145d462fe"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-2.png",
+      "sha256": "41b18fceaff6492347d9b72566cc0592468316481273aa1500371609640f215a"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-final-guidance.png",
+      "sha256": "41b18fceaff6492347d9b72566cc0592468316481273aa1500371609640f215a"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-0.png",
+      "sha256": "258c3e8936c92ed02fff132a5cd5c29a949fa6f595090554dfa6096a11b748a3"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-1.png",
+      "sha256": "04de1c7be575f218157286e99c06dadf2779c81e9dc545c0453ea906f7b1039b"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-2.png",
+      "sha256": "c9bb08d8e889632cfd17884baba8a09fe1ac8a88e997e4c72ba92310bb255fc2"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-final-guidance.png",
+      "sha256": "c9bb08d8e889632cfd17884baba8a09fe1ac8a88e997e4c72ba92310bb255fc2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-question-0.png",
+      "sha256": "d50cd484c2d5d851ac2bde338371240d217e3766fbb95cbccead571095f7046c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-question-1.png",
+      "sha256": "d50cd484c2d5d851ac2bde338371240d217e3766fbb95cbccead571095f7046c"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f635834a5d49c386b3c2391cdae21fbbb2b905a89c5dd82bf0c47356af16cacd"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f635834a5d49c386b3c2391cdae21fbbb2b905a89c5dd82bf0c47356af16cacd"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "cfef6cbfe700ed51ab3e353c0f32df12fa8d17b711099bbd1cf274f7ccd05b83"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "94eafdbeb0bf002cd07fbb81f6697fa57d2eb5599f98f0747e8522de2be837dc"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-2.png",
+      "sha256": "d7dbd853479760d7a3b8566e2d63976f6990bb0693becf0c2a89239bea907638"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "bfa0e4d7549a96e402701f6f80997e4bc2f104f07aa2d75127b53d3a38b95b51"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "bfa0e4d7549a96e402701f6f80997e4bc2f104f07aa2d75127b53d3a38b95b51"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a10b2fb5bc6abe18a81fd36ccee851e12fc6d0a0a81e90a511a55271a5dbb50d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a10b2fb5bc6abe18a81fd36ccee851e12fc6d0a0a81e90a511a55271a5dbb50d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-untouched-pending.png",
+      "sha256": "8e540e270469fe074b6e56df141e4a177897525b60194f62b0e33144476296ae"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-0.png",
+      "sha256": "05ce398282263b7d30d8de389667a0aa17d79990f78221cc9273d123c8060da0"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-1.png",
+      "sha256": "05ce398282263b7d30d8de389667a0aa17d79990f78221cc9273d123c8060da0"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-2.png",
+      "sha256": "7a6760f94168f3797ef5dbbc7f380d3d71b0aef00b50b5ffa2aae30749de140b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-0.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-1.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-2.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-0.png",
+      "sha256": "27efbca9d6c9acc8d864e2004d116bec2c7488f0cfe8a8a7410b6c5c6ee7a043"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-1.png",
+      "sha256": "27efbca9d6c9acc8d864e2004d116bec2c7488f0cfe8a8a7410b6c5c6ee7a043"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-2.png",
+      "sha256": "b931591df7dc4ab98bc602de4f6edc95caa4454d0f80b525674ffd3bfd377465"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-final-guidance.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-untouched-pending.png",
+      "sha256": "240cc8cf6798e0f51c9df88d611d3110641d247f8c86a0a14d88ab2622f3a740"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-0.png",
+      "sha256": "b7fdbb1c1890540dc1ddc26e952d384dba96200a36a6c591a245fbd9303eaedd"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-1.png",
+      "sha256": "b7fdbb1c1890540dc1ddc26e952d384dba96200a36a6c591a245fbd9303eaedd"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-2.png",
+      "sha256": "1b9bf5017980208aafedd4eda7e3505b60252d5fdbcf5838fa95503c79be90c7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-0.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-1.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-2.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-0.png",
+      "sha256": "3a040474bea37f240576c899632c26cdc4e63010d8e8da7b615ba772f540a04b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-1.png",
+      "sha256": "3a040474bea37f240576c899632c26cdc4e63010d8e8da7b615ba772f540a04b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-2.png",
+      "sha256": "2a447a4e10f59e65612dc530624d4cbb7141ea1b158906001e5d26f9c2ba49d5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-1.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-2.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-final-guidance.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-question-0.png",
+      "sha256": "c2bbf9d408bdaa46954faa2ba81d110b76b41c5d1f54f3e491eb2c4b7b196168"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-question-1.png",
+      "sha256": "c2bbf9d408bdaa46954faa2ba81d110b76b41c5d1f54f3e491eb2c4b7b196168"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f4deaa1b9d819c5ef70f2886002f210b9d372f0ae95ccf456ee72665cc09ee16"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f4deaa1b9d819c5ef70f2886002f210b9d372f0ae95ccf456ee72665cc09ee16"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "b1ebdca4cd3fddf2e0ebce91ea044fe11d9980564ecffcb68007904f5c6fa85e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "ebd73555ac0ca108c99160f6e6955617a2c958306a9d937ef3cbd6f2a405b9f9"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "ebd73555ac0ca108c99160f6e6955617a2c958306a9d937ef3cbd6f2a405b9f9"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "b807c3fe581b75c89b2b06a9e670e31b95bb935a0340f3ad1fed723fc68722c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "b807c3fe581b75c89b2b06a9e670e31b95bb935a0340f3ad1fed723fc68722c4"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-0.png",
+      "sha256": "b1ebdca4cd3fddf2e0ebce91ea044fe11d9980564ecffcb68007904f5c6fa85e"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-final-guidance.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-complete-reference-0.png",
+      "sha256": "6fc10c047c1ab08d12c1b7da2df9979e0f8a60a95f544f291fe8181924e8c0de"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-complete-reference-1.png",
+      "sha256": "28155daf389c7dae8b245a77971f51d63fd9d1178a2eb82cc82c4039887b1e70"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-final-guidance.png",
+      "sha256": "28155daf389c7dae8b245a77971f51d63fd9d1178a2eb82cc82c4039887b1e70"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-question-0.png",
+      "sha256": "f0e279e5bbb92e0094e94648ed4e0143f8397248dea9aab274cd8ac5033225d9"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-question-1.png",
+      "sha256": "f0e279e5bbb92e0094e94648ed4e0143f8397248dea9aab274cd8ac5033225d9"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "fa8d9bbf670ce5041d296f249938e23ea4bec0bcb544a9d87891e455ebee7648"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "fa8d9bbf670ce5041d296f249938e23ea4bec0bcb544a9d87891e455ebee7648"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-0.png",
+      "sha256": "b405d1a5f7613a69711763709677fcf6e0279e8a7db965aec60f0784d401227d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-1.png",
+      "sha256": "f0ac8c6c1593f5f39c23e6d678355bd5ab87ef96af5251975ae6fd634373613a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-2.png",
+      "sha256": "b86d547b5d49d9f094cf47b45c4a456627680d8794f3fc64cbad800f60cd1f4a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "4d28ce205b0b3096cae12c0e9f55fe75575d5da57638190282c9642cf798c39e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "4d28ce205b0b3096cae12c0e9f55fe75575d5da57638190282c9642cf798c39e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "488baba4903cc1ae360ca770607bb7fcd0baac985ae4fc93490e7ade3cdd9a15"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "488baba4903cc1ae360ca770607bb7fcd0baac985ae4fc93490e7ade3cdd9a15"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-untouched-pending.png",
+      "sha256": "87348844b6fe171581f9de3c5f4e822e98844512c0b2d82909eefbf763e0744d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-0.png",
+      "sha256": "3ac2715667cb84494fd4dd261938efdf576e8900dfff2cfc9a2fee56a388eca3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-1.png",
+      "sha256": "3ac2715667cb84494fd4dd261938efdf576e8900dfff2cfc9a2fee56a388eca3"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-2.png",
+      "sha256": "40f4595a7091f336a9853da2a68ee703deb39ef11b677a06bd3e09b10249669a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-0.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-1.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-2.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-0.png",
+      "sha256": "2b72976fb97d7c3e3f21f18b1aae1230fd3fed01440fcde0bdb6d15780fb52b0"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-1.png",
+      "sha256": "2b72976fb97d7c3e3f21f18b1aae1230fd3fed01440fcde0bdb6d15780fb52b0"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "9760e49a67cd2d84aaf77c65d48889c7da7e07324b98e7c73feed10f7dccbeee"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-final-guidance.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-untouched-pending.png",
+      "sha256": "70bd343cc2bbf0006f6a4eac1bd29e653329631bf10a47bc31e1702f9eea6376"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-0.png",
+      "sha256": "bdb42eb4c28b8b5adb2a6b0e172a43da260f52ec2e2c1fedfb36e370eb090668"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-1.png",
+      "sha256": "bdb42eb4c28b8b5adb2a6b0e172a43da260f52ec2e2c1fedfb36e370eb090668"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-2.png",
+      "sha256": "9a9bcfff41dbdeb442f31254bd7c529cae96582e95f36be523850d32131f1acb"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-0.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-1.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-2.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-0.png",
+      "sha256": "ad69fde826d168f1d813cf109faecf530bf2b60c33a21887d1bc14d4ad1f4cad"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-1.png",
+      "sha256": "ad69fde826d168f1d813cf109faecf530bf2b60c33a21887d1bc14d4ad1f4cad"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-2.png",
+      "sha256": "77fb356246030da61c5dfcf36efcbee01dc40568a31cfc4349fa5d5a17cb30b7"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-1.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-2.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-final-guidance.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-question-0.png",
+      "sha256": "5845ca552995c7254855eb5084cc2514a7a790189f3bf144228cc11d28424506"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-question-1.png",
+      "sha256": "5845ca552995c7254855eb5084cc2514a7a790189f3bf144228cc11d28424506"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "63a39912f85da21149c323b33a12ee1ffedce17e2e1fb6282d36af0452547448"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "63a39912f85da21149c323b33a12ee1ffedce17e2e1fb6282d36af0452547448"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-untouched-0.png",
+      "sha256": "a0055ec4992259f92ed3ff9e1a5e0616b9d306bb50edaaf66747685b1aed1764"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-untouched-1.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "2f4cf4d9f49ac1590ff818b5cc9c57ae3567277c2f20d2b85795bc7c5d565d90"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "2f4cf4d9f49ac1590ff818b5cc9c57ae3567277c2f20d2b85795bc7c5d565d90"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-0.png",
+      "sha256": "ab3a142c41910642d67ed21cc171f2245e2a5b3ac3ed90e2ee621e75dc2e40f9"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-final-guidance.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-0.png",
+      "sha256": "ad101fe6dd6a85cab2a2a8b87a6452327282a1ed1e62621d85e975778c07dd6c"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-1.png",
+      "sha256": "81bab410bd69939c05c02107ef7c0921442f8de76ef10ce2a207463ffed99445"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-final-guidance.png",
+      "sha256": "81bab410bd69939c05c02107ef7c0921442f8de76ef10ce2a207463ffed99445"
+    }
+  ],
+  "serverLog": "\n  \u001b[32m\u001b[1mVITE\u001b[22m v6.4.4\u001b[39m  \u001b[2mready in \u001b[0m\u001b[1m476\u001b[22m\u001b[2m\u001b[0m ms\u001b[22m\n\n  \u001b[32m➜\u001b[39m  \u001b[1mLocal\u001b[22m:   \u001b[36mhttp://127.0.0.1:\u001b[1m5341\u001b[22m/\u001b[39m\n"
+}

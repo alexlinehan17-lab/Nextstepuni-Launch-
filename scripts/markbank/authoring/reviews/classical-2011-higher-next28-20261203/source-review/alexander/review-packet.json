@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T17:33:29.264362+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_CONCRETE_RECONCILIATION_REQUIRED",
+  "tasks": 7,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "5c555808e5035b2674a196ae1a780b9d7c6c0db9cdf4f48a73d30ca6ca6d9554",
+  "sourceRegionsSha256": "7a54c87e79fe5fc9276be454e46bfdc681fb26948d9011cc43d3f4e0fa5aaf2d",
+  "authorBoundaryFreezeSha256": "8c2a807a41b9a9a7c16e05120cd0b3745f2e1b4cf628e2a674d6aa4acc72d9a9",
+  "authorFilingFreezeSha256": "29a3f1ce502628c2e2a5a179e96ca32ad232bfe1111cd4fd4407930572953daf",
+  "allocationContractsSha256": "23c0020c86e2a0b502649f33754b9090b87f931705f3528a81d179ff784f8099",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "sourceExposure": "Original Topic2 task boundaries frozen17:01; filings frozen17:22 before first peer freeze body read17:29. Only standalone legacy registry and discovery heading labels used before filing freeze. No Topic2 current authored/runtime/per-question map consulted."
+}

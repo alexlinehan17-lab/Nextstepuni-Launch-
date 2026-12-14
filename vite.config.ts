@@ -6,7 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { standaloneDocumentRoutes } from './utils/pwaNavigation';
 import { createReadStream, readdirSync, readFileSync, statSync } from 'node:fs';
 import type { LegalDoc } from './components/legal/legalContent';
-import { renderLegalPage } from './components/legal/legalPage';
+import { LEGAL_ARCHIVE, renderLegalPage } from './components/legal/legalPage';
 import { PDFJS_RESOURCE_DIRS, pdfjsResourceFile, pdfjsResourceRoot } from './components/PaperTrail/pdfjsResources';
 
 // The app and public documents share the same copy, renderer helpers and CSS.
@@ -43,17 +43,19 @@ function legalStaticPages(): Plugin {
     configureServer(server) {
       server.middlewares.use((req: IncomingMessage, res: ServerResponse, next: () => void) => {
         const url = (req.url || '').split('?')[0];
-        const archive = url.match(/^\/legal\/2026-09-24\/(privacy|terms)\.html$/);
-        const doc = routes[url] || (archive?.[1] as LegalDoc | undefined);
-        if (!doc) return next();
+        const archive = url.match(/^\/legal\/(\d{4}-\d{2}-\d{2})\/(privacy|terms)\.html$/);
+        const doc = routes[url] || (archive?.[2] as LegalDoc | undefined);
+        if (!doc || (archive && !LEGAL_ARCHIVE[doc].some(entry => entry.version === archive[1]))) return next();
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
-        res.end(renderLegalPage(doc, legalStyles(), !!archive));
+        res.end(renderLegalPage(doc, legalStyles(), archive?.[1]));
       });
     },
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: 'privacy.html', source: renderLegalPage('privacy', legalStyles()) });
       this.emitFile({ type: 'asset', fileName: 'terms.html', source: renderLegalPage('terms', legalStyles()) });
-      for (const doc of ['privacy', 'terms'] as const) this.emitFile({ type: 'asset', fileName: `legal/2026-09-24/${doc}.html`, source: renderLegalPage(doc, legalStyles(), true) });
+      for (const doc of ['privacy', 'terms'] as const) {
+        for (const { version } of LEGAL_ARCHIVE[doc]) this.emitFile({ type: 'asset', fileName: `legal/${version}/${doc}.html`, source: renderLegalPage(doc, legalStyles(), version) });
+      }
     },
   };
 }

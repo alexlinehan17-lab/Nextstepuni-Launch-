@@ -1,0 +1,215 @@
+{
+  "at": "2026-12-03T18:21:43.468226+00:00",
+  "status": "PASS_SIX_SOURCE_BOUNDARIES_CONTEXT_FILINGS_FIVE_ASSESSMENT_CONTRACTS_VOYAGES_ASSESSMENT_HELD",
+  "pins": {
+    "cards-source-proposal.json": "7e569376cb81c1880548702846355b290e0407eb632f5a0e95b7a59de354c544",
+    "assessment-contracts.json": "d80e57491c9132c19d736d87f78b85c8f435a80045d42a421dbe6a6bedfc18a2",
+    "regions.json": "cc99baf8409218825b944e0e302243724c512dc9fe2fae15773aca1828861f53"
+  },
+  "boundaryFreezeSha256": "082590ea2b41bfb51b3217d19227bfaa58130b189bc0921f30381d960e24e44e",
+  "filings25CategoryFreezeSha256": "888c59a139dc98c1f57cf9dd4ad7e957585f8b57214575e38778b14ed8f40d44",
+  "authorBoundarySha256": "feae3f3272fd056094ecb974049243c765afd8fb1103d725bb05ea68f8d133b2",
+  "authorFilingsSha256": "bbf070c66566b61a8834ebbd89af485a465e3bb97ff6fbfb801fa8bf7154cfff",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "t6ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6ia-question.png",
+      "sha256": "3d1c93c75feefd6c874476972504cec2052048408e78dcf7703a778b6779a964",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6ib-question.png",
+      "sha256": "2448886a02329af690f5d5c33fa837d3e8c3b06f81487c6ea47fdf85458a9344",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iia-question.png",
+      "sha256": "1b2b97c0743edc0179502f96adaee3efa4877d867d93577565d72b402de5acf6",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iib-question.png",
+      "sha256": "be23efa812d5dff441bcad097a0ccbfe62d38d80fed8389719c08499557f66e4",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iii-question.png",
+      "sha256": "7af2ad4f522e5c9a80bbfdf4503ebdf73c117ae2d36b12a81cbc29591e033ae7",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iv-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iv-question.png",
+      "sha256": "5b3558981ad678f6680c02452130c71e14a00f1301b831949bdbe6840334803d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6ia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6ia-scheme.png",
+      "sha256": "6ede7a3d8a4a49f045976098117685ab65e43cbf16e5026dfa7085b26b76bb5f",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6ib-scheme.png",
+      "sha256": "62f9c3c841d9f3279b6cc79cf20c3c3b6dd30129fcac052a92c2300a85819196",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iia-scheme.png",
+      "sha256": "84d56711471b056611de9c4bcdba4f275504fb35b9d4160a453a4e830c89fdc9",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iib-scheme.png",
+      "sha256": "c1c921e0cd4f33d3edd60a8aa5814a8a219045cb8fc57c9d7d6816ad5a8f2bf9",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iii-scheme.png",
+      "sha256": "19a93ad5a387542e9e5d1fdfb92f48bd65c7d88019996e7fd082a1de7e05bf81",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t6iv-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/t6iv-scheme.png",
+      "sha256": "5c62652b442e51b08409e47e7c2552900f22e1e46aa26d923b71aa2866402a17",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 18,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t6ia",
+      "totalMarks": 30,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance before flexible published maxima; no named-example prices. Shared implementation and approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "totalMarks": 20,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: Homer’s Odyssey.",
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "PASS source contract: complete guidance before flexible published maxima; no named-example prices. Shared implementation and approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "totalMarks": 25,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        9,
+        8,
+        8
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance before flexible published maxima; no named-example prices. Shared implementation and approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t6iib",
+      "totalMarks": 25,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        9,
+        8,
+        8
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "PASS source contract: complete guidance before flexible published maxima; no named-example prices. Shared implementation and approved UI still pending."
+    },
+    {
+      "id": "clas-2011-hl-t6iii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        12,
+        12,
+        12,
+        14
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "HOLD proposed four controls: parenthetical suballocation notation and minor-point credit require an explicit source-faithful contract. Full source wording and boundaries accepted."
+    },
+    {
+      "id": "clas-2011-hl-t6iv",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "PASS source contract: complete guidance before flexible published maxima; no named-example prices. Shared implementation and approved UI still pending."
+    }
+  ],
+  "contextReconciliation": "Odysseus rejection sentence retained. Neutral Context: Homer’s Odyssey. supplies source identity from(a), with no sibling command or30mark total. Other questions independently name relevant works.",
+  "all25Categories": "All25 source dispositions in888c59 applied. Full six questions and guidance, three Phaeacian event choices, required opinion, Books2to6 versus scheme2/3/6, all fatherhood examples, both voyages and minor-point alternative, BOTH oral epics and full feature pool retained.",
+  "filingsDecision": "All six canonicallegacy6/discoveryWorld of Heroes based on epic narrative, characters and form, not incidental gods, funerals or political vocabulary.",
+  "sharedControlRequirements": [
+    "Five source assessment contracts accepted subject to shared whole approval, descriptor extension and own approved UI. Literal Three developed points9,8,8 and Four features13,13,12,12 stay exact.",
+    "Voyages(iii): wording,50total, source crops, canonical/discovery filing accepted. Proposed four controls NOT accepted as a completed assessment contract. Preserve12,12,12,14 (4+3/4+3), comparisons AND differences, and accumulation of minor points. Do not silently drop notation, invent fixed named-fact prices or suppress minor-point credit. Shared owner must provide explicit source-faithful manual assessment interpretation with own approved proof; an unpriced whole-total reference contract is an available alternative requiring concrete review."
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, unusual4+3/4+3 notation and proposed filings were visible in STATUS summaries; no blindness claim. Paper4/scheme11/general3 were already actually viewed in Topic5 source review; scheme12 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No runtime import or UI/live acceptance; voyages assessment remains explicitly held. The other five still need shared implementation/wholeQA, own canonical/runtime/approvedUI/latestmainCI/live."
+}

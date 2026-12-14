@@ -450,48 +450,31 @@ export const SessionMixChart: React.FC<{ values: RankedValue[]; editorial?: bool
   );
 };
 
+/** Study rhythm as a month you can read like a calendar: one row a week (the newest last), Monday to Sunday
+ *  across, one box a day. A day with no study is an outlined box; one, two, three or more sessions deepen the
+ *  orange. (Alex, 2 Dec 2026: "have it track the last month, and lay it out in a way so it aligns size wise
+ *  with the bit on the left. We don't want loads of white space." It was thirteen weeks as thin columns.) */
 export const StudyRhythmChart: React.FC<{ weeks: RhythmDay[][] }> = ({ weeks }) => {
   const hasData = weeks.some(week => week.some(day => day.sessions > 0));
   const visibleDays = weeks.flat().filter(day => !day.isFuture);
   const totalSessions = visibleDays.reduce((sum, day) => sum + day.sessions, 0);
   const activeDays = visibleDays.filter(day => day.sessions > 0).length;
-  const cellColor = (day: RhythmDay) => {
-    if (day.isFuture) return 'transparent';
-    if (day.sessions === 0) return 'var(--dashboard-track)';
-    if (day.sessions === 1) return 'var(--dashboard-heat-1)';
-    if (day.sessions === 2) return 'var(--dashboard-heat-2)';
-    return 'var(--accent-hex)';
-  };
+  const level = (day: RhythmDay) => day.isFuture ? 'future' : String(Math.min(3, day.sessions));
+  const dayLabel = (date: Date) => date.toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
   return (
-    <div className="flex min-h-[210px] flex-col justify-center" role="img" aria-label={`Thirteen week study rhythm: ${totalSessions} sessions across ${activeDays} active ${activeDays === 1 ? 'day' : 'days'}`}>
-      <div className="flex items-stretch gap-2">
-        <div className="grid grid-rows-7 gap-1 pt-px text-[9px] text-[var(--ink-muted)]" aria-hidden="true">
-          {['M', '', 'W', '', 'F', '', 'S'].map((label, index) => <span key={index} className="flex h-full min-h-[12px] items-center">{label}</span>)}
-        </div>
-        <div aria-hidden="true" className="grid min-w-0 flex-1 gap-1" style={{ gridTemplateColumns: `repeat(${weeks.length}, minmax(0, 1fr))` }}>
-          {weeks.map((week, weekIndex) => (
-            <div key={weekIndex} className="grid grid-rows-7 gap-1">
-              {week.map(day => (
-                <span
-                  key={day.key}
-                  className="aspect-square min-h-[7px] rounded-[3px] border border-[var(--dashboard-cell-border)]"
-                  style={{ background: cellColor(day), opacity: day.isFuture ? 0.35 : 1 }}
-                  title={`${day.date.toLocaleDateString('en-IE', { day: 'numeric', month: 'short' })}: ${day.sessions} session${day.sessions === 1 ? '' : 's'}, ${day.minutes} minute${day.minutes === 1 ? '' : 's'}`}
-                />
-              ))}
-            </div>
-          ))}
-        </div>
+    <div className="mp-rhythm-chart" role="img" aria-label={`Study rhythm, the last ${weeks.length} weeks: ${totalSessions} session${totalSessions === 1 ? '' : 's'} across ${activeDays} active ${activeDays === 1 ? 'day' : 'days'}`}>
+      <div className="mp-rhythm-grid" aria-hidden="true">
+        <span />
+        {['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((label, index) => <span key={index} className="t-label mp-rhythm-day">{label}</span>)}
+        {weeks.map(week => <React.Fragment key={week[0].key}>
+          <span className="t-readout mp-rhythm-week">{dayLabel(week[0].date)}</span>
+          {week.map(day => <span key={day.key} className="mp-rhythm-cell" data-level={level(day)}
+            title={day.isFuture ? undefined : `${dayLabel(day.date)}: ${day.sessions} session${day.sessions === 1 ? '' : 's'}, ${day.minutes} minute${day.minutes === 1 ? '' : 's'}`} />)}
+        </React.Fragment>)}
       </div>
-      <div className="mt-5 flex items-center justify-between gap-3 text-[10px] text-[var(--ink-muted)]">
-        <span>{hasData ? 'Each square is one day' : 'Your study days will build a rhythm here'}</span>
-        <span className="flex items-center gap-1.5" aria-label="Study intensity legend">
-          Less
-          {[0, 1, 2, 3].map(level => (
-            <span key={level} className="h-2.5 w-2.5 rounded-[2px] border border-[var(--dashboard-cell-border)]" style={{ background: level === 0 ? 'var(--dashboard-track)' : level === 1 ? 'var(--dashboard-heat-1)' : level === 2 ? 'var(--dashboard-heat-2)' : 'var(--accent-hex)' }} />
-          ))}
-          More
-        </span>
+      <div className="mp-rhythm-key">
+        <span className="t-meta">{hasData ? 'One box for each day' : 'Your study days will build a rhythm here'}</span>
+        <span className="t-meta mp-rhythm-scale" aria-hidden="true">Less{['0', '1', '2', '3'].map(step => <i key={step} className="mp-rhythm-cell" data-level={step} />)}More</span>
       </div>
     </div>
   );

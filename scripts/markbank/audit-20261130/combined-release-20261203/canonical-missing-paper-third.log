@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/reconcile.py", line 1124, in <module>
+    main()
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/reconcile.py", line 1086, in main
+    r = reconcile_subject(s)
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/reconcile.py", line 707, in reconcile_subject
+    census = census or census_subject(subject)
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/paper_census.py", line 4565, in census_subject
+    result = _census_subject(subject)
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/paper_census.py", line 4758, in _census_subject
+    for year, level, comps in sittings(subject):
+  File "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/authoring/paper_census.py", line 557, in sittings
+    for f in sorted(os.listdir(root)):
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/examiner-reports/classical-studies/papers'

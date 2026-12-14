@@ -1,0 +1,139 @@
+[
+  {
+    "id": "clas-2011-hl-t2i",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t2i-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2i-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 13,13,12,12. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "arrian-quotation",
+      "t2iia-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t2iib-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iiia",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t2iiia-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Exactly one published developed-point criterion, maximum10. Complete possible reasons remain unpriced guidance. Integer placements are student assessments within the published maximum, not invented SEC bands, fixed fact prices or a5+5 split. Explicit pending/zero/partial/full control proof required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iiib",
+    "totalMarks": 40,
+    "questionRegions": [
+      "t2iiib-question"
+    ],
+    "contextEvidenceRegion": "t2iiia-question",
+    "schemeRegions": [
+      "t2iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      14,
+      13,
+      13
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 14,13,13. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iva",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t2iva-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iva-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 7,7,6. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2ivb",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t2ivb-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2ivb-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

@@ -1,0 +1,168 @@
+{
+  "integration": {
+    "at": "2026-12-03T16:57:25.693792+00:00",
+    "qaBaseline": "e555aeb5a1ea11076a199ab4dac4d859fba91268",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "sourceHead": "4717ffb877617a077a12c1b315e02462af0077c2",
+    "sourceWorkingTree": false,
+    "cards": 2,
+    "expectedCases": 16,
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+      "components/MarkBank/SourceMaterialReader.tsx": "9ab53df197b33110ebcf2bef07b5aa2cc9da4308c19ca07335ac0fd3e9e74e4c",
+      "components/MarkBank/stemText.ts": "2695193ebee0d1f1e2acc79cc6233b9779bf7612e4a3206bbfce2cd658512c52",
+      "components/PaperTrail/atlas.css": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb"
+    },
+    "application": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "data/atlasModel/classical-studies.json": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867"
+    },
+    "exactSourceOverlays": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "data/atlasModel/classical-studies.json": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+      "scripts/atlas-model/filings/classical-studies.json": "b8ea80ec0f427c7692b276c91ddc5c849d0dd07d747ef6514ff09d28a64c2a50",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/cards.json": "25b2ec7b246d4f12272a06a5926c7b10f11b4a5b4f26537bffbc00858a8e77a0",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/filings.json": "36b6803d722aca7b8c759f2324c6daa32682fee33f031e7369b6f8a3548c655e",
+      "test/classical2011HigherAthens.test.tsx": "e82bae119e9a1906c01ed7308ffc1311ef727206539e8bbf980e309ab9bf00ec",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+    },
+    "cardsSha256": "53a2517f89d823fb5c3102a854a60667054d57e3723dda013de0bbffb2758cf4",
+    "acceptedSessionSha256": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+    "acceptedConditionalQA": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+    "scope": "Two source-approved 2011 Higher tasks. Normal/Study in phone/laptop light/dark; complete own question/readers, full two-page Mantinea guidance, exact10/20/10 controls, pending/partial/full/zero, reference unpriced, actual callbacks. No sharedcontrol or frame change; QA never merges."
+  },
+  "results": [],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /assessment is not finished|Assessment not finished/. Input:\n\n'No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.'\n\n    at file:///home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-athens2011-review-inputs/verify.mjs:161:14"
+  ],
+  "writes": [],
+  "images": [
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-0.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-1.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-0.png",
+      "sha256": "88a1f2c78d2e5832722657544363050629529d9dd56fab002fcb277072778509"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-1.png",
+      "sha256": "7fff29de0ac2d9350d6c23d188200aae3a7e148970e8caf5b4a0f0361b41f655"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-2.png",
+      "sha256": "0a147b4c71859fc66a1dd4d82750539fbdab07a713d5cbb174706746aa829c30"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-3.png",
+      "sha256": "293c2938eb0c5712abb50c2898776b37a1ad38cc63643d65d98e7839ab872699"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627"
+    }
+  ],
+  "serverLog": "\n  \u001b[32m\u001b[1mVITE\u001b[22m v6.4.4\u001b[39m  \u001b[2mready in \u001b[0m\u001b[1m486\u001b[22m\u001b[2m\u001b[0m ms\u001b[22m\n\n  \u001b[32m➜\u001b[39m  \u001b[1mLocal\u001b[22m:   \u001b[36mhttp://127.0.0.1:\u001b[1m5341\u001b[22m/\u001b[39m\n"
+}

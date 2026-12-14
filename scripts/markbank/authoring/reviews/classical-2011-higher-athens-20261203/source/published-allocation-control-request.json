@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-03T16:32:48.899Z",
+  "status": "FOUR_SOURCE_PROPOSALS_NEED_SHARED_PUBLISHED_ALLOCATION_EXTENSION_NO_RUNTIME_IMPORT",
+  "sourceSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "helperSha256": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+  "currentContract": "Exactly three parts, parenthesized comma sequence, labels First/Second/Third, event-specific 2010 instructional copy.",
+  "observed": [
+    {
+      "id": "clas-2011-hl-t1ia",
+      "total": 35,
+      "parts": [
+        12,
+        12,
+        11
+      ],
+      "sourceHeader": "35 marks 12, 12, 11.",
+      "acceptedByCurrentHelper": false
+    },
+    {
+      "id": "clas-2011-hl-t1ib",
+      "total": 15,
+      "parts": [
+        8,
+        7
+      ],
+      "sourceHeader": "15 marks 8,7.",
+      "acceptedByCurrentHelper": false
+    },
+    {
+      "id": "clas-2011-hl-t1iii",
+      "total": 50,
+      "parts": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceHeader": "50 marks 13,13,12,12.",
+      "acceptedByCurrentHelper": false
+    },
+    {
+      "id": "clas-2011-hl-t1iv",
+      "total": 50,
+      "parts": [
+        17,
+        17,
+        16
+      ],
+      "sourceHeader": "50 marks 17, 17, 16.",
+      "acceptedByCurrentHelper": false
+    }
+  ],
+  "requirements": [
+    "Preserve exact printed comma allocations without adding unprinted parentheses or rewriting original source guidance. Support these own-source two/three/four contribution maxima.",
+    "Neutral ordinal published-allocation controls with exact total and full guidance; no named-fact prices or invented SEC bands. New2011 tasks must not inherit 2010 all-events/combined-treatment instruction.",
+    "Preserve complete-assessment semantics: untouched or missing one allocation is unassessed (0/0 callback), all explicit zeros scored0/fulltotal, partial and full explicit allocations submitted exactly in normal/Study/embedded; invalid/NaN/out-of-range/boolean/obsolete claims cannot produce valid allocations.",
+    "Canonical compiler must accept only supported exact source contracts; preserve every existing card and previous2010 behavior. Full approved phone/laptop light/dark source/control review before import."
+  ],
+  "otherTwoTasks": "Mantinea40 named10/20/10 and Agis10 reference use existing supported contracts and can proceed separately after source confirmation.",
+  "runtimeImported": false
+}

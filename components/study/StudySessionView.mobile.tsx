@@ -9,15 +9,12 @@ import { readPlannerTodos } from '../launchpad/plannerTodos';
  */
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { AnimatePresence } from 'framer-motion';
-import { MotionDiv } from '../Motion';
 import { BookOpen, Target, RotateCcw, type LucideIcon } from 'lucide-react';
 import StudySessionSetup from './StudySessionSetup';
 import type { PlanStep } from '../approved-ui-runtime';
-import StudySessionRoom from './StudySessionRoom';
+import StudyLiveRoom from './StudyLiveRoom';
 import StudySessionFinish from './StudySessionFinish';
 import { useStudyTimerAppearance } from '../../hooks/useStudyTimerAppearance';
-import { getSubjectFill } from '../../utils/subjectColors';
 import PointsExplainer from '../PointsExplainer';
 import { doc, updateDoc, arrayUnion, getDoc, setDoc } from 'firebase/firestore';
 import { db } from '../../firebase';
@@ -29,8 +26,8 @@ import { type CourseData } from '../Library';
 import { STRATEGY_REGISTRY } from '../../studySessionData';
 import { type StreakData } from '../../hooks/useStreak';
 import { MIN_STUDY_SESSION_MINUTES } from '../../hooks/useStudySession';
-import { useSharedStudySession } from '../../contexts/StudySessionContext';
-import StudyTimeUp from './StudyTimeUp';
+import { useSteadyStudySession } from '../../contexts/StudySessionContext';
+import StudyTimeUp, { sessionTodosFor } from './StudyTimeUp';
 import { useStudyTransitionSound } from '../../hooks/useStudyTransitionSound';
 import StudySessionCompletion from './StudySessionCompletion';
 import StrategyPickerStep from './StrategyPickerStep';
@@ -48,7 +45,6 @@ import { logError } from '../../utils/logError';
 import { useProgress } from '../../contexts/ProgressContext';
 import { useSettingsContext } from '../../contexts/SettingsContext';
 import { DEMO_STUDENT_UID } from '../../data/devStudent';
-import { useModal } from '../../hooks/useModal';
 
 const CONFIDENCE_SCORE: Record<StudyConfidenceLabel, number> = {
   lost: 1,
@@ -79,6 +75,9 @@ export interface TimetableBlockContext {
   dateKey: string;
   blockId: string;
 }
+
+/** No blocks supplied: one shared empty list, so the today-blocks memo is not recomputed every render. */
+const NO_BLOCKS: TimetableBlockContext[] = [];
 
 interface StudySessionViewProps {
   user: SessionUser;
@@ -121,7 +120,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   weeklyChallenge,
   timetableBlock: suppliedTimetableBlock,
   onTimetableBlockComplete,
-  todayBlocks = [],
+  todayBlocks = NO_BLOCKS,
   onStudyBlock,
   onSetUpProfile,
   onMinimise,
@@ -129,7 +128,8 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
 }) => {
   // One running session for the whole app (contexts/StudySessionContext); the
   // default export renders this only once that session exists.
-  const session = useSharedStudySession()!;
+  // Steady: held while only the clock moves, so the clock does not re-render this view every second.
+  const session = useSteadyStudySession()!;
   const [openEndedChoice, setOpenEndedChoice] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const [savedSummary, setSavedSummary] = useState<{
@@ -164,8 +164,6 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   const [selectedMinutes, setSelectedMinutes] = useState<number>(timetableBlock?.durationMinutes ?? 0);
   const [_blockCompleteBanner, setBlockCompleteBanner] = useState<{ done: number; total: number } | null>(null);
   const [confirmQuit, setConfirmQuit] = useState(false);
-  const exitDialogRef = useRef<HTMLDivElement>(null);
-  useModal(confirmQuit, () => setConfirmQuit(false), exitDialogRef);
 
   // Re-sync selections when timetable block changes
   useEffect(() => {
@@ -297,7 +295,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   };
 
   /** JP this session earns on saving, before any debrief bonus. */
-  const sessionPoints = session.basePointsEarned + (session.extensionBonus ?? 0);
+  const sessionPoints = session.basePointsEarned + (session.extensionBonus ?? 0) + (session.finishBonus ?? 0) + (session.streakBonus ?? 0);
   const rememberSaved = (debriefBonus: number) => setSavedSummary({
     subject: session.subject, seconds: session.elapsedSeconds, points: sessionPoints + debriefBonus,
     topicSelection: session.topicSelection ?? undefined,
@@ -496,6 +494,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
           onSubject={setSelectedSubject}
           onType={setSelectedType}
           onMinutes={minutes => { setOpenEndedChoice(false); setSelectedMinutes(minutes); }}
+          onClear={() => { setSelectedSubject(''); setSelectedType(''); setOpenEndedChoice(false); setSelectedMinutes(0); }}
           todayBlocks={computedTodayBlocks}
           onBlock={block => {
             setTopicLaunch(undefined);
@@ -519,6 +518,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
           onStart={handleStart}
           canStart={canStart}
           startHint={startHint}
+          onIsland={onGoToIsland}
         />
 
         {/* Points Explainer (first visit) */}
@@ -546,108 +546,22 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
     ? <StudyTimeUp subject={session.subject} elapsedSeconds={session.elapsedSeconds}
         extendedMinutes={session.extendedMinutes ?? 0} extensionBonus={session.extensionBonus ?? 0}
         sessionPoints={sessionPoints} onKeepGoing={minutes => { session.extendSession(minutes); }}
+        todos={sessionTodos ?? sessionTodosFor(session.subject, session.sessionType, session.plannedSeconds ?? session.totalDuration)}
         onFinish={() => setFinishing(true)} /> : null;
 
   // ── ACTIVE / PAUSED PHASE ──
+  // The room reads the live session itself (it shows the time); this view reads the steady one.
   if (session.phase === 'active' || session.phase === 'paused' || timeUp) {
-    const subjectHex = getSubjectFill(session.subject);
-    const typeConfig = SESSION_TYPE_CONFIG[session.sessionType];
-
-    const handleEndEarly = () => {
-      if (!session.canRecordSession) return;
-      session.endSession();
-      setConfirmQuit(false);
-    };
-
-    const handleDiscard = () => {
-      session.cancelSession();
-      setConfirmQuit(false);
-    };
-
     return (
-      <div className={`ss-timer-view${timeUp ? ' ss-timer-complete' : ''}`}>
-        <StudySessionRoom
-          completion={timeUp}
-          sound={transitionSound}
-          appearance={timerAppearance}
-          subject={session.subject}
-          subjectColor={subjectHex}
-          type={typeConfig.label}
-          totalSeconds={session.totalDuration}
-          elapsedSeconds={session.elapsedSeconds}
-          plannedSeconds={session.plannedSeconds}
-          extendedMinutes={session.extendedMinutes}
-          openEnded={session.openEnded}
-          canFinish={session.canRecordSession}
-          onFinish={() => { if (session.canRecordSession) session.endSession(); }}
-          onMinimise={onMinimise}
-          paused={session.phase === 'paused'}
-          onLeave={() => setConfirmQuit(true)}
-          onPause={session.pauseSession}
-          onResume={session.resumeSession}
-          prompt={session.currentPrompt}
-          onCompletePrompt={session.completePrompt}
-          onSkipPrompt={session.dismissPrompt}
-        />
-
-        <AnimatePresence>
-          {confirmQuit && (
-            <MotionDiv
-              className="frame-sheet-backdrop [--frame-gap:1rem] z-[var(--z-dialog)] flex items-end sm:items-center justify-center bg-[#1A1A1A]/55"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="study-exit-title"
-              tabIndex={-1}
-              ref={exitDialogRef}
-            >
-              <MotionDiv
-                initial={{ opacity: 0, y: 12, scale: 0.98 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: 8, scale: 0.98 }}
-                transition={{ type: 'spring', stiffness: 280, damping: 28, mass: 0.85 }}
-                className="ss-exit-panel"
-              >
-                <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#9E9186]">Leave session</p>
-                <h2 id="study-exit-title" className="font-serif text-2xl font-bold text-[#1A1A1A]">End this study session?</h2>
-                <p className="mt-2 text-sm leading-relaxed text-[#7A7068]">
-                  {session.canRecordSession
-                    ? 'End early to record the time you have studied and continue to your debrief, or discard the session without saving it.'
-                    : `Study for at least ${MIN_STUDY_SESSION_MINUTES} minutes to record this session. You can keep studying or discard this start.`}
-                </p>
-                <div className="mt-6 grid gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setConfirmQuit(false)}
-                    className="ss-keep-studying"
-                  >
-                    Keep studying
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleEndEarly}
-                    disabled={!session.canRecordSession}
-                    className="ss-end-early"
-                  >
-                    {session.canRecordSession
-                      ? 'End early and debrief'
-                      : `End early after ${MIN_STUDY_SESSION_MINUTES} min`}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleDiscard}
-                    className="ss-discard"
-                  >
-                    Discard without saving
-                  </button>
-                </div>
-              </MotionDiv>
-            </MotionDiv>
-          )}
-        </AnimatePresence>
-      </div>
+      <StudyLiveRoom
+        type={SESSION_TYPE_CONFIG[session.sessionType].label}
+        timeUp={timeUp}
+        sound={transitionSound}
+        appearance={timerAppearance}
+        onMinimise={onMinimise}
+        confirmQuit={confirmQuit}
+        setConfirmQuit={setConfirmQuit}
+      />
     );
   }
 
@@ -679,6 +593,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
       subject={session.subject} elapsedSeconds={session.elapsedSeconds}
       plannedSeconds={session.openEnded ? session.elapsedSeconds : (session.plannedSeconds ?? session.totalDuration)} practice={SESSION_TYPE_CONFIG[session.sessionType].label}
       character={user.avatar} basePoints={session.basePointsEarned} extensionBonus={session.extensionBonus ?? 0}
+      finishBonus={session.finishBonus ?? 0} streakBonus={session.streakBonus ?? 0}
       strategies={[...new Set([...session.getTrackedStrategies(), ...selectedStrategies])].map(id => STRATEGY_REGISTRY.find(strategy => strategy.moduleId === id)?.strategyName ?? id)}
       isSaving={isSaving} mode={reflectionMode} onModeChange={setReflectionMode}
       onSave={handleSaveWithReflection} onSkip={handleSkipReflection}

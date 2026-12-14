@@ -1,8 +1,10 @@
 import { markBankCurriculumMenu, cardsForMenuTopic } from './curriculumMenu';
 import { consumeInitialPracticeLink, readInitialPracticeLink } from './markBankDeepLink';
+import { linkOpenedInPlace } from '../../utils/inPlaceLink';
+import { listSavedQuestions, syncSavedQuestions, toggleSavedQuestion } from './savedQuestions';
+import { useOptionalNavigation } from '../../contexts/NavigationContext';
 import { loadAtlasModel } from '../PaperTrail/atlasModel';
 import { resolveSubjectId } from '../../curriculumRegistry';
-import { COLORS } from '../../design/tokens';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -25,15 +27,17 @@ import { COLORS } from '../../design/tokens';
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import MarkBankLibrary from './MarkBankLibrary';
+import MarkBankLibrary, { type LibraryPage } from './MarkBankLibrary';
 import ListeningStudio from '../ListeningStudio';
 import { LISTENING_SUBJECT_IDS } from '../ListeningStudio/model';
 import StartingPointCheck from './StartingPointCheck';
 import { useSubjectAccess } from '../launchpad/SubjectAccess';
 import SessionScreen, { type SessionCardResult } from './SessionScreen';
 import {
-  NEW_CARD, grade as gradeCard, intervalWords, retentionFor,
+  NEW_CARD, grade as gradeCard, intervalWords, isDue, retentionFor,
 } from './scheduler';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
+import { irishDay } from '../../functions/src/journeyRules';
 import {
   listeningExerciseKey,
   nextSessionActionLabel,
@@ -47,31 +51,15 @@ import {
 } from './store';
 import { MARK_BANK_LEVEL_LABELS, isConfidenceReviewCard, isUnpricedSectionCard, type SecCard } from '../../types/markBank';
 
-import PrimaryActionButton from '../ui/PrimaryActionButton';
-import { ResultStatGrid } from '../ui/ProductPatterns';
+import { Button } from '../ui/Button';
+import { AnswerTick } from '../ui/Choice';
 import { trackProgrammeEvent } from '../../utils/programmeAnalytics';
 import { DEMO_STUDENT_UID } from '../../data/devStudent';
-
-const INK = 'var(--mb-ink)';
-const INK_2 = 'var(--mb-ink-2)';
-const MUTED = 'var(--mb-muted)';
-const LABEL = 'var(--mb-label)';
-const MUTED_BORDER = 'var(--mb-border)';
-const SUCCESS = 'var(--mb-success)';
-const SUCCESS_TINT = 'var(--mb-success-tint)';
-const SUCCESS_TEXT = 'var(--mb-success-text)';
-
-const SERIF = "'Source Serif 4', Georgia, serif";
-const SANS = "'DM Sans', system-ui, sans-serif";
-
-/** Accent means "this is the action / do this now". Never "correct". */
-const ACCENT = COLORS.accent;
-const HAIRLINE = 'var(--mb-hairline)';
 
 type Screen =
   | { name: 'board' }
   | { name: 'starting-point' }
-  | { name: 'session'; cards: SecCard[]; topicId?: string }
+  | { name: 'session'; cards: SecCard[]; topicId?: string; byLink?: boolean }
   | { name: 'close'; results: SessionCardResult[]; topicId?: string };
 
 export interface MarkBankProps {
@@ -90,18 +78,18 @@ export interface MarkBankProps {
   onLeaveStudio?: () => void;
   /** Injected for tests. */
   now?: () => number;
+  /** A link on a practice card opened another tool in place: the run stays as it is, out of sight,
+   *  until Back returns to it (launchpad/openInPlace.ts). Default false. */
+  away?: boolean;
 }
 
 const isListeningSubject = (subjectId: string) => (LISTENING_SUBJECT_IDS as readonly string[]).includes(subjectId);
 
-/* ------------------------------------------------------------------ bits ---- */
+/** This device's copy of a deck has been synced or graded before. The first open writes the
+ *  merged deck back with the remote's `updatedAt` (ensureDeck stamps it), and a grade adds a card. */
+const heldOnDevice = (held: DeckState) => held.updatedAt > 0 || Object.keys(held.cards).length > 0;
 
-const Eyebrow: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <span style={{
-    font: `700 9.5px/1.5 ${SANS}`, letterSpacing: '.13em',
-    textTransform: 'uppercase', color: LABEL,
-  }}>{children}</span>
-);
+/* ------------------------------------------------------------------ bits ---- */
 
 /**
  * A compact group of mutually exclusive choices using the platform selection
@@ -146,7 +134,8 @@ export function profileDeckChoice(studentSubjects?: MarkBankProps['studentSubjec
   return null;
 }
 
-const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, now = () => Date.now() }) => {
+const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, now = () => Date.now(), away = false }) => {
+  const nav = useOptionalNavigation();
   const canSelectSubject = useSubjectAccess();
   /* Read synchronously on mount. A Chemistry Ordinary student must never watch
      the tool open on Biology Higher and correct it — that is two clicks every
@@ -175,7 +164,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     const linkLevel = link && levelsFor(link.subjectId).find(l => l === link.level);
     // The deck choice is rebuilt from the deck's own subject and level values, never copied from the URL.
     return link && subject && linkLevel && canSelectSubject(subject.title) && deckSize(subject.id, linkLevel) > 0
-      ? { subjectId: subject.id, level: linkLevel, ids: link.ids } : null;
+      ? { subjectId: subject.id, level: linkLevel, ids: link.ids, inPlace: linkOpenedInPlace() } : null;
   });
   const linkedChoice = practiceLink ? { subjectId: practiceLink.subjectId, level: practiceLink.level } : null;
   const studioSubjects = useMemo(
@@ -190,6 +179,17 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       if (choice && isListeningSubject(choice.subjectId)) ids.add(choice.subjectId);
     }
     return [...ids];
+  }, [studentSubjects, canSelectSubject]);
+  // The subjects the student takes (Your setup, the same list study set-up reads), as Mark Bank
+  // subjects with questions: the only ones its subject button offers (Alex, 26 Nov 2026: "it should
+  // only show you your subjects, not every subject"). A student with none set is offered every subject.
+  const mySubjectIds = useMemo(() => {
+    const ids: string[] = [];
+    for (const profileSubject of studentSubjects ?? []) {
+      const choice = canSelectSubject(profileSubject.subjectName) ? profileDeckChoice([profileSubject]) : null;
+      if (choice && !ids.includes(choice.subjectId)) ids.push(choice.subjectId);
+    }
+    return ids;
   }, [studentSubjects, canSelectSubject]);
   const firstStudioSubject = studioSubjects[0];
   const fallbackChoice = studio && firstStudioSubject
@@ -219,7 +219,31 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const deckId = `${subjectId}-${level}`;
   const [deck, setDeck] = useState<DeckState>(() => readLocal(uid, deckId));
   const [screen, setScreen] = useState<Screen>({ name: 'board' });
-  const [loaded, setLoaded] = useState(false);
+  // Saved questions (the bookmark on the practice card), per deck, most recently saved first: this device's
+  // list at once, then joined with the account's (savedQuestions.ts), so they follow the student.
+  const [savedIds, setSavedIds] = useState<string[]>(() => listSavedQuestions(uid, deckId).map(entry => entry.id));
+  useEffect(() => {
+    let current = true;
+    setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
+    void syncSavedQuestions(uid, deckId).then(list => { if (current && list) setSavedIds(list.map(entry => entry.id)); });
+    return () => { current = false; };
+  }, [uid, deckId]);
+  const toggleSaved = useCallback((cardId: string) => {
+    toggleSavedQuestion(uid, deckId, cardId, now());
+    setSavedIds(listSavedQuestions(uid, deckId).map(entry => entry.id));
+  }, [uid, deckId, now]);
+  const isSaved = useCallback((cardId: string) => savedIds.includes(cardId), [savedIds]);
+  // The library's page (a strand, a topic), held here so a practice run returns
+  // the student to where they started it; a new subject or level opens on its home.
+  const [libraryPlace, setLibraryPlace] = useState<{ deckId: string; pages: LibraryPage[] }>({ deckId, pages: [{ at: 'home' }] });
+  const libraryPages = libraryPlace.deckId === deckId ? libraryPlace.pages : undefined;
+  const setLibraryPages = useCallback((pages: LibraryPage[]) => setLibraryPlace({ deckId, pages }), [deckId]);
+  // Ready to schedule as soon as this device holds a copy of the deck (every open writes the
+  // merged deck back, every grade writes here first), so Practise works at once instead of
+  // waiting on the network on every open; the remote copy is merged in when it arrives. A
+  // device that has never opened this deck still waits, so its first queue is not built
+  // from nothing.
+  const [deckReady, setDeckReady] = useState(() => heldOnDevice(deck));
   const [online, setOnline] = useState(() => typeof navigator === 'undefined' ? true : navigator.onLine);
 
   useEffect(() => {
@@ -237,8 +261,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   // snapshot, which is what makes other tools lose state saved this session.
   useEffect(() => {
     let cancelled = false;
-    setLoaded(false);
-    setDeck(readLocal(uid, deckId));
+    const local = readLocal(uid, deckId);
+    setDeck(local);
+    setDeckReady(heldOnDevice(local));
     // The deck document must exist before any per-card updateDoc: updateDoc
     // fails on a missing document, and those writes are fired and never awaited,
     // so without this every single review was silently lost.
@@ -250,7 +275,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       const merged = mergeDecks(readLocal(uid, deckId), remote);
       writeLocal(uid, deckId, merged);
       setDeck(merged);
-      setLoaded(true);
+      setDeckReady(true);
     });
     return () => { cancelled = true; };
   }, [uid, deckId]);
@@ -293,7 +318,8 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     if (!queue.length) return;
     practiceLinkUsed.current = true;
     consumeInitialPracticeLink();
-    setScreen({ name: 'session', cards: queue });
+    // Opened by a link pressed in the Topic Atlas inside the app: closing the practice returns there.
+    setScreen(practiceLink.inPlace ? { name: 'session', cards: queue, byLink: true } : { name: 'session', cards: queue });
   }, [practiceLink, cards, cardsLoading, cardsError, subjectId, level]);
 
   const memories = deck.cards;
@@ -314,23 +340,66 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     const queue = preparedQueue
       ?? resolveSessionQueue(pool, memories, now(), deck.examTs);
     if (!queue.length) return;
-    // Give the selected row and board time to hand off visually before the
-    // fixed question workspace takes over. This is deliberately brief: it is
-    // navigation continuity, not a loading interstitial.
+    // A few frames for the pressed row to show before the fixed question
+    // workspace takes over: navigation continuity, not a loading interstitial
+    // (it was 180ms, which read as a slow tap).
     setLaunchingTopicId(topicId ?? '__all__');
     launchTimerRef.current = window.setTimeout(() => {
       setScreen({ name: 'session', cards: queue, topicId });
       setLaunchingTopicId(null);
       launchTimerRef.current = null;
-    }, 180);
+    }, 60);
   };
+
+  // Journey Points (4 Dec 2026): each card tried pays by its size, whatever the
+  // grade, once its think time has passed; the server checks and adds it.
+  const journey = useOptionalProgress();
+  const sendJourneyEvent = journey?.sendJourneyEvent;
+  const gradeNotes = useRef(new Map<string, string>());
+  const cardTimings = useRef(new Map<string, { shownAt: number; revealedAt: number }>());
+  const dueClearedSent = useRef(false);
+  /** Cards due when this deck was first opened today: clearing them all pays once. */
+  const dueAtStart = useMemo(() => {
+    const day = irishDay(now());
+    const key = `nextstepuni:mb-due-start:v1:${uid ?? 'anon'}:${deckId}:${day}`;
+    try {
+      const saved = Number(localStorage.getItem(key));
+      if (saved > 0) return saved;
+    } catch { /* storage unavailable: count afresh */ }
+    const t = now();
+    const count = reviewCards.filter(card => memories[card.id] && isDue(card.id, memories[card.id], t, retention)).length;
+    try { localStorage.setItem(key, String(count)); } catch { /* not kept */ }
+    return count;
+    // Counted once per deck and day (kept in storage), so later grades do not move it.
+  }, [uid, deckId, reviewCards.length]);
 
   const handleGrade = useCallback((r: SessionCardResult): string => {
     const t = now();
     const before = memories[r.cardId] ?? NEW_CARD;
     const after = gradeCard(before, r.grade, t, retention);
-    setDeck(commitReview(uid, deckId, r.cardId, after, t));
+    const nextDeck = commitReview(uid, deckId, r.cardId, after, t);
+    setDeck(nextDeck);
     const card = cards.find(candidate => candidate.id === r.cardId);
+    // Only a practice card carries its think time; Listening Studio and the starting-point check earn their own way.
+    const timing = cardTimings.current.get(r.cardId);
+    cardTimings.current.delete(r.cardId);
+    if (sendJourneyEvent && card && timing && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+      const marks = r.marksAvailable || card.totalMarks || 0;
+      const outcome = sendJourneyEvent('card', r.cardId, {
+        marks,
+        shownAt: timing.shownAt,
+        revealedAt: timing.revealedAt,
+        due: Boolean(memories[r.cardId]) && isDue(r.cardId, before, t, retention),
+        fresh: !memories[r.cardId],
+      });
+      const line = outcome?.lines[0];
+      if (line) gradeNotes.current.set(r.cardId, line.jp > 0 ? `+${line.jp} JP.` : line.reason?.startsWith('Answer shown') ? 'Take the full think time to earn points.' : '');
+      const stillDue = reviewCards.filter(c => nextDeck.cards[c.id] && isDue(c.id, nextDeck.cards[c.id], t, retention)).length;
+      if (dueAtStart >= 5 && stillDue === 0 && !dueClearedSent.current) {
+        dueClearedSent.current = true;
+        sendJourneyEvent('due-cleared', deckId, { due: dueAtStart });
+      }
+    }
     // A confidence review has no mark total, and a section-total card (CARD-STANDARD 10i)
     // has no marks of its own, so neither is an assessed zero: they record no accuracy at all.
     if (uid && uid !== DEMO_STUDENT_UID && card && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
@@ -344,7 +413,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       });
     }
     return intervalWords(r.cardId, after, t, retention);
-  }, [cards, memories, uid, deckId, retention, now]);
+  }, [cards, memories, uid, deckId, retention, now, sendJourneyEvent, reviewCards, dueAtStart]);
 
   /* ------------------------------------------------------------ session ---- */
 
@@ -370,11 +439,19 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         reviewPoolTotal={reviewPool.length}
         reviewPoolLabel={reviewPoolLabel}
         onGrade={handleGrade}
-        onExit={() => setScreen({ name: 'board' })}
+        gradeNote={cardId => gradeNotes.current.get(cardId)}
+        onCardTiming={(cardId, timing) => cardTimings.current.set(cardId, timing)}
+        onExit={() => { if (screen.byLink && nav) nav.goBack(); else setScreen({ name: 'board' }); }}
         onFinish={results => setScreen({ name: 'close', results, topicId: screen.topicId })}
+        away={away}
+        isSaved={isSaved}
+        onToggleSaved={toggleSaved}
       />
     );
   }
+
+  // Kept out of sight while a link it opened is on screen: only a practice run is kept (above).
+  if (away) return null;
 
   /* -------------------------------------------------------------- close ---- */
 
@@ -407,75 +484,67 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
       subject.title,
     );
 
+    // The end of a run, in the agreed look (mark-bank-library.css, "The end of a practice
+    // run"): a light headline on the white page, the three figures in one line, the next
+    // review under a rule, and two buttons of one height (the charcoal one goes back).
+    const figures = [
+      { label: 'Marks banked', value: claimed, success: true },
+      { label: 'Available', value: available, success: false },
+      { label: 'To revisit', value: Math.max(0, left), success: false },
+    ];
     return (
-      <div className="mark-bank-theme" style={{ minHeight: '100dvh', fontFamily: SANS, padding: '56px 16px 72px', background: 'var(--mb-canvas)' }}>
-        <div style={{ maxWidth: 620, margin: '0 auto', textAlign: 'center' }}>
-          <div style={{
-            width: 76, height: 76, margin: '0 auto 20px', borderRadius: 24,
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            background: reviewOnly ? 'var(--mb-raised)' : left === 0 ? SUCCESS_TINT : '#FFF0E6',
-            color: reviewOnly ? INK_2 : left === 0 ? SUCCESS : ACCENT,
-          }}>
-            <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-              {left === 0 ? (
-                <path d="M10 20.5l6.5 6.5L30.5 13" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-              ) : (
-                <>
-                  <path d="M11 11.5h18v21H11z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
-                  <path d="M15 8h10v7H15zM16 21h8M16 26h5" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                </>
-              )}
-            </svg>
-          </div>
-          <Eyebrow>Session complete</Eyebrow>
-          <h2 style={{ font: `700 32px/1.15 ${SERIF}`, color: INK, margin: '7px 0 8px' }}>
+      <div className="mark-bank-theme mb-close">
+        <div className="mb-close-col">
+          <span className="t-label mb-close-label">Session complete</span>
+          <h2 className="t-title mb-close-title">
             {reviewOnly ? 'Your review is complete.' : left === 0 ? 'Every mark banked.' : 'Good work. Keep building.'}
           </h2>
-          <p style={{ font: `400 14px/1.5 ${SANS}`, color: MUTED, margin: '0 0 28px' }}>
+          <p className="t-sub mb-close-sub">
             {distinct} {distinct === 1 ? 'question' : 'questions'} reviewed · {subject.title} · {MARK_BANK_LEVEL_LABELS[level]} level
           </p>
 
-          {!reviewOnly && <ResultStatGrid items={[
-            { label: 'Marks banked', value: claimed, tone: 'success' },
-            { label: 'Available', value: available },
-            { label: 'To revisit', value: Math.max(0, left) },
-          ]} />}
-          {unscoredCount > 0 && <p style={{ font: `400 14px/1.5 ${SANS}`, color: MUTED }}>
+          {!reviewOnly && (
+            <dl className="mb-close-figures">
+              {figures.map(figure => (
+                <div key={figure.label} className="mb-close-fig">
+                  <dt className="t-label mb-close-fig-name">
+                    {figure.success && figure.value > 0 ? <AnswerTick className="mb-close-tick" /> : null}
+                    {figure.label}
+                  </dt>
+                  <dd className="mb-close-fig-value">{figure.value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          {unscoredCount > 0 && <p className="t-meta mb-close-note">
             {unscoredCount} {unscoredCount === 1 ? 'answer review had' : 'answer reviews had'} no calculated marks
             {reviewOnly ? '.' : unscoredCount === 1 ? ' and is excluded from these totals.' : ' and are excluded from these totals.'}
           </p>}
 
-          {!reviewOnly && <div style={{ marginTop: 14, background: 'var(--mb-paper)', border: `1px solid ${HAIRLINE}`, borderRadius: 16, padding: '17px 19px', textAlign: 'left' }}>
+          {!reviewOnly && ((left > 0 && worstCard) || left === 0) && <section className="mb-close-next">
             {left > 0 && worstCard && (
               <>
-                <Eyebrow>Best next review</Eyebrow>
-                <p style={{ font: `600 14px/1.5 ${SANS}`, color: INK, margin: '7px 0 2px' }}>
+                <span className="t-label mb-close-label">Best next review</span>
+                <p className="t-row mb-close-next-title">
                   {worstCard.questionRef} · {worstGap} {worstGap === 1 ? 'mark' : 'marks'} to recover
                 </p>
-                <p style={{ font: `400 13px/1.5 ${SANS}`, color: MUTED, margin: 0 }}>{worstCard.questionText}</p>
+                <p className="t-meta mb-close-next-text">{worstCard.questionText}</p>
               </>
             )}
             {left === 0 && (
-              <p style={{ font: `500 14px/1.55 ${SANS}`, color: SUCCESS_TEXT, margin: 0 }}>
-                Nothing left behind. The scheduler will bring these marks back before they fade.
+              <p className="t-body mb-close-next-done">
+                <AnswerTick className="mb-close-tick" />
+                <span>Nothing left behind. The scheduler will bring these marks back before they fade.</span>
               </p>
             )}
-          </div>}
+          </section>}
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 22, textAlign: 'left' }}>
-            <PrimaryActionButton label="Back to Mark Bank" onClick={() => setScreen({ name: 'board' })} className="w-full" />
+          <div className="mb-close-acts">
+            <Button kind="main" size="lg" block onClick={() => setScreen({ name: 'board' })}>Back to Mark Bank</Button>
             {nextQueue.length > 0 && (
-              <button
-                type="button"
-                onClick={() => startSession(screen.topicId, nextQueue)}
-                style={{
-                  padding: '13px 20px', borderRadius: 12, cursor: 'pointer',
-                  background: 'var(--mb-paper)', color: INK_2, border: `1px solid ${MUTED_BORDER}`,
-                  font: `600 14px/1 ${SANS}`,
-                }}
-              >
+              <Button size="lg" block onClick={() => startSession(screen.topicId, nextQueue)}>
                 {nextAction}
-              </button>
+              </Button>
             )}
           </div>
         </div>
@@ -493,9 +562,10 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
 
   return <MarkBankLibrary key={deckId} examDate={examDate} subjectId={subjectId} level={level} cards={reviewCards} state={deck} now={now}
     listeningCount={listeningCount} onOpenListeningStudio={onOpenListeningStudio}
+    pages={libraryPages} onPagesChange={setLibraryPages} mySubjectIds={mySubjectIds}
     chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject}
     onStartingPoint={() => setScreen({ name: 'starting-point' })}
-    onStart={startSession} busy={launchingTopicId!==null} ready={loaded&&!cardsLoading&&!cardsError}
+    onStart={startSession} busy={launchingTopicId!==null} ready={deckReady&&!cardsLoading&&!cardsError} savedIds={savedIds}
     loading={cardsLoading} error={cardsError} onRetry={()=>setCardsAttempt(value=>value+1)} online={online}/>;
 };
 export default MarkBank;

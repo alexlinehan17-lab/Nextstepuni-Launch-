@@ -1,4 +1,4 @@
-import { tileById, type TileKind } from "./paperCatalogue";
+import { isAnimalKind, tileBase, tileById, type AnimalKind, type TileKind } from "./paperCatalogue";
 import { NEIGHBOURS, axialDistance } from "./paperGeometry";
 import { isPaperVisitorId, visitorHasAnchor, visitorWishFulfilled, type PaperVisitorId } from "./paperVisitors";
 export { NEIGHBOURS, axialDistance } from "./paperGeometry";
@@ -77,15 +77,20 @@ export interface PaperTile {
   kind: TileKind;
   edge: { variant: (typeof PAPER_EDGES)[number]; seed: number };
   cost: number;
-  // Old installed clients can still draw the pond without knowing this sprite.
-  appearance?: "capybara";
+  // An animal is saved as the plain tile it stands on (paperCatalogue.ts, `standsOn`), so an
+  // installed app that has never heard of it still draws that tile: the capybara's pond, the cow's meadow.
+  appearance?: AnimalKind;
   // Older clients still draw the meadow beneath this earned Wonder.
   wonderId?: PaperVisitorId;
 }
 export function paperTileKind(tile: Pick<PaperTile, "kind" | "appearance">): TileKind {
-  return tile.kind === "water" && tile.appearance === "capybara"
-    ? "capybara"
+  return isAnimalKind(tile.appearance) && tileBase(tile.appearance) === tile.kind
+    ? tile.appearance
     : tile.kind;
+}
+/** How a chosen tile is saved: an animal as its plain tile wearing its appearance. */
+export function paperSavedKind(kind: TileKind): Pick<PaperTile, "kind" | "appearance"> {
+  return isAnimalKind(kind) ? { kind: tileBase(kind), appearance: kind } : { kind };
 }
 export interface PaperIsland {
   version: 1;
@@ -291,8 +296,7 @@ export function applyPaperCommand(
           id: command.requestId,
           q: old.q,
           r: old.r,
-          kind: command.kind === "capybara" ? "water" : command.kind,
-          ...(command.kind === "capybara" ? { appearance: "capybara" as const } : {}),
+          ...paperSavedKind(command.kind),
           cost: price.cost,
           edge: old.edge,
         };
@@ -350,8 +354,7 @@ export function applyPaperCommand(
         id: command.requestId,
         q: command.q,
         r: command.r,
-        kind: command.kind === "capybara" ? "water" : command.kind,
-        ...(command.kind === "capybara" ? { appearance: "capybara" as const } : {}),
+        ...paperSavedKind(command.kind),
         cost,
         edge: {
           variant: PAPER_EDGES[Math.min(3, Math.floor(random() * 4))],

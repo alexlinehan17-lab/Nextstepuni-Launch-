@@ -6,6 +6,7 @@
 import type React from 'react';
 import { lazy } from 'react';
 import { type ModuleProgress } from './types';
+import { loadInnovationZone } from './components/viewLoaders';
 
 type ModuleComponent = React.LazyExoticComponent<React.FC<{
   onBack: () => void;
@@ -21,7 +22,7 @@ function createSubjectModule(subjectId: string): ModuleComponent {
   });
 }
 
-export const InnovationZone = lazy(() => import('./components/InnovationZone'));
+export const InnovationZone = lazy(loadInnovationZone);
 
 export const moduleComponents: { [key: string]: ModuleComponent } = {
   'agency-protocol': lazy(() => import('./components/AgencyProtocolModule')),

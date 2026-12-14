@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T16:03:08.028861+00:00",
+  "status": "PASS_SOURCE_RUNTIME_ARTIFACT_AND_OWNER_WHOLE_BINDING_NOT_PEER_VISUAL_OR_RELEASE",
+  "source": "24bb766e6e51b1f13fd351abcc29dce851a21760",
+  "qa": "fa0b1fff4d61d429577ea376ba3046b68694cb70",
+  "supplement": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+  "successor": "51c8c31276c773ea615ba745e4e256d522b705f5",
+  "ownerReceiptSha256": "771abaed1ae7259200e36f174457b0086e58c387333d64ee8cc82458799789a5",
+  "originalEvidenceBindingSha256": "eff34b27216cb9cb544c7a4e720f5a53fedcfd3205fb2424058dc64cba0dbe02",
+  "independentRuntimeSha256": "f965007f41ba3b64228ad6000aab0b3479c82b5288ac9e10b3b1ca771f266f81",
+  "runs": [
+    {
+      "raw": 960,
+      "newDistinct": 408,
+      "ownerNativeSheets": 143,
+      "cases": 24
+    },
+    {
+      "raw": 110,
+      "newDistinct": 24,
+      "ownerNativeSheets": 9,
+      "cases": 12
+    }
+  ],
+  "originalManifestSerialization": {
+    "localSha256": "38aa01b3fb0cd61b04f20200e6d00956bb6949d485e7c83e54f70fed4d1e2d2e",
+    "committedSha256": "3b30a2b8c6900ab364435901486140304e99556fc939b458f4d4b7125668b263",
+    "completeParsedJsonExact": true,
+    "historicalTopLevelAcceptanceStillPending": "Original sheet-level actual observations and final whole owner receipt govern; do not rewrite historical metadata."
+  },
+  "sourcePdfsRehashed": 12,
+  "sourceCropsEndpointAndOriginalTextReverified": 22,
+  "maximumCropEndpointErrorPoints": 4.139999994379195e-06,
+  "localRawLogsRehashed": 4,
+  "testsBound": {
+    "latestPassed": 508,
+    "latestSuites": 5,
+    "additionalCases": 8,
+    "combinedDistinctAcrossPriorAndSuccessorRuns": 781,
+    "qualification": "The five affected Business suites pass after the five additional source-boundary corrections. Prior other-suite results are preserved, not represented as a new combined run."
+  },
+  "supplementApplicationChanges": [],
+  "limits": [
+    "Owner actual152 native sheets bound by original markers and complete432 distinct-image membership; no new peer actual viewing claimed here.",
+    "Original hidden laptop capture gap retained, settled supplement separately required and bound.",
+    "Review-only QA branches and209 heuristic must not merge. Bounded release exact objects/controls, finalmain/latestCI and serialized live gates remain open."
+  ]
+}

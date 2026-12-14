@@ -5,8 +5,11 @@
 //  Island. The countdown is drawn by the system from two dates
 //  (Text(timerInterval:)), so it keeps time with the app asleep.
 //
-//  Identity: white paper and ink with the brand orange (dark mode: ink paper),
-//  the app icon's figure stepping onto the star, serif subject. No emojis.
+//  Identity (the design system, 3 December 2026): white paper and ink, the one
+//  orange on the bar that measures the session, the app icon's figure stepping
+//  onto the star. One typeface, the iPhone's own, at regular weight: no serif,
+//  no bold. Small labels are 11 point capitals. "Paused" is said in ink, so its
+//  meaning never rests on a colour. No emojis.
 //
 //  SPDX-License-Identifier: Apache-2.0
 //
@@ -27,15 +30,18 @@ private struct Palette {
     let accent: Color
     let success: Color
 
-    static let light = Palette(paper: .rgb(0xFFFFFF), ink: .rgb(0x1A1A1A), muted: .rgb(0x6F6963),
-                               accent: .rgb(0xF26B1F), success: .rgb(0x3A8D5F))
-    static let dark = Palette(paper: .rgb(0x1C1C1B), ink: .rgb(0xF7F5F1), muted: .rgb(0xB7B2AB),
-                              accent: .rgb(0xFF862C), success: .rgb(0x5DB884))
+    // The app's own values (index.css): --ink-primary, --ink-muted, --nsu-orange; dark: --surface-paper.
+    static let light = Palette(paper: .rgb(0xFFFFFF), ink: .rgb(0x171717), muted: .rgb(0x6B6B6B),
+                               accent: .rgb(0xEB692A), success: .rgb(0x3A8D5F))
+    static let dark = Palette(paper: .rgb(0x242424), ink: .rgb(0xF5F5F5), muted: .rgb(0x9A9A9A),
+                              accent: .rgb(0xEB692A), success: .rgb(0x5DB884))
 
     static func `for`(_ scheme: ColorScheme) -> Palette { scheme == .dark ? dark : light }
 
-    /// The Dynamic Island is always black.
-    static let islandAccent = Color.rgb(0xFF862C)
+    /// The Dynamic Island is always black. The bar and ring take the one orange; the small running time is
+    /// orange as text, which on black is the app's lighter text orange (--accent-text in dark).
+    static let islandAccent = Color.rgb(0xEB692A)
+    static let islandAccentText = Color.rgb(0xF58C4E)
     static let islandMuted = Color.white.opacity(0.62)
 }
 
@@ -66,20 +72,21 @@ struct StudyTimerLiveActivity: Widget {
                     VStack(alignment: .trailing, spacing: 1) {
                         if state.phase == .done || stale {
                             Text(state.completionLabel)
-                                .font(.system(size: 20, weight: .semibold, design: .serif))
+                                .font(.system(size: 20, weight: .regular))
+                                .tracking(-0.3)
                                 .foregroundColor(.white)
                                 .minimumScaleFactor(0.7)
                         } else {
                             TimerText(state: state)
-                                .font(.system(size: TimerText.long(state) ? 26 : 30, weight: .medium).monospacedDigit())
+                                .font(.system(size: TimerText.long(state) ? 26 : 30, weight: .regular).monospacedDigit())
                                 .foregroundColor(state.phase == .running ? .white : Palette.islandMuted)
                                 .multilineTextAlignment(.trailing)
                                 .frame(width: TimerText.long(state) ? 112 : 92, alignment: .trailing)
                                 .minimumScaleFactor(0.8)
                             Text(TimerText.caption(state))
-                                .font(.system(size: 10, weight: .semibold))
-                                .tracking(0.6)
-                                .foregroundColor(state.phase == .paused ? Palette.islandAccent : Palette.islandMuted)
+                                .font(.system(size: 11, weight: .regular))
+                                .tracking(1.1)
+                                .foregroundColor(state.phase == .paused ? .white : Palette.islandMuted)
                         }
                     }
                     .lineLimit(1)
@@ -88,7 +95,8 @@ struct StudyTimerLiveActivity: Widget {
                 DynamicIslandExpandedRegion(.center) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(state.subject)
-                            .font(.system(size: 17, weight: .semibold, design: .serif))
+                            .font(.system(size: 17, weight: .regular))
+                            .tracking(-0.3)
                             .foregroundColor(.white)
                             .minimumScaleFactor(0.75)
                         Text(state.phase == .done || stale ? "Tap to log your session" : state.detail)
@@ -117,8 +125,8 @@ struct StudyTimerLiveActivity: Widget {
                         .accessibilityLabel(state.completionLabel)
                 } else {
                     TimerText(state: state)
-                        .font(.system(size: 15, weight: .semibold).monospacedDigit())
-                        .foregroundColor(state.phase == .paused ? Palette.islandMuted : Palette.islandAccent)
+                        .font(.system(size: 15, weight: .regular).monospacedDigit())
+                        .foregroundColor(state.phase == .paused ? Palette.islandMuted : Palette.islandAccentText)
                         .multilineTextAlignment(.trailing)
                         .frame(width: state.countsDown ? 50 : 62, alignment: .trailing)
                 }
@@ -148,11 +156,12 @@ private struct LockScreenView: View {
                 AppMark(size: 44)
                 VStack(alignment: .leading, spacing: 2) {
                     Text("STUDY ROOM")
-                        .font(.system(size: 10, weight: .bold))
-                        .tracking(1.2)
+                        .font(.system(size: 11, weight: .regular))
+                        .tracking(1.1)
                         .foregroundColor(palette.muted)
                     Text(state.subject)
-                        .font(.system(size: 21, weight: .semibold, design: .serif))
+                        .font(.system(size: 21, weight: .regular))
+                        .tracking(-0.4)
                         .foregroundColor(palette.ink)
                         .minimumScaleFactor(0.75)
                     Text(finished ? "Tap to log your session" : state.detail)
@@ -166,20 +175,21 @@ private struct LockScreenView: View {
                 VStack(alignment: .trailing, spacing: 1) {
                     if finished {
                         Text(state.completionLabel)
-                            .font(.system(size: 24, weight: .semibold, design: .serif))
+                            .font(.system(size: 24, weight: .regular))
+                            .tracking(-0.4)
                             .foregroundColor(palette.ink)
                     } else {
                         TimerText(state: state)
-                            .font(.system(size: TimerText.long(state) ? 30 : 36, weight: .medium).monospacedDigit())
+                            .font(.system(size: TimerText.long(state) ? 30 : 36, weight: .regular).monospacedDigit())
                             .foregroundColor(state.phase == .paused ? palette.muted : palette.ink)
                             .multilineTextAlignment(.trailing)
                             // The system's timer text is as wide as it is allowed to be.
                             .frame(width: TimerText.long(state) ? 128 : 112, alignment: .trailing)
                             .minimumScaleFactor(0.8)
                         Text(TimerText.caption(state))
-                            .font(.system(size: 11, weight: .semibold))
-                            .tracking(0.6)
-                            .foregroundColor(state.phase == .paused ? palette.accent : palette.muted)
+                            .font(.system(size: 11, weight: .regular))
+                            .tracking(1.1)
+                            .foregroundColor(state.phase == .paused ? palette.ink : palette.muted)
                     }
                 }
                 .lineLimit(1)

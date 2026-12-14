@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-03T09:07:05.171119+00:00",
+  "status": "PASS_SOURCE_RUNTIME_AND_LOCAL_NOT_DESIGN_OR_LIVE",
+  "reviewedCards": 6,
+  "additionalChangedCards": 5,
+  "unchangedControl": "bus-2010-ol-s2-q3ai",
+  "sourcePagesInspected": 18,
+  "sourceRegionsInspected": 22,
+  "sourcePdfHashesVerified": 12,
+  "preservation": {
+    "total": 2163,
+    "changed": 5,
+    "unchangedFullObjects": 2158,
+    "idsOrderAndPublishedAllocationsExact": true,
+    "previous25RepairsStillExact": true
+  },
+  "tests": {
+    "latestPassed": 508,
+    "latestSuites": 5,
+    "additionalCases": 8,
+    "combinedDistinctAcrossPriorAndSuccessorRuns": 781,
+    "qualification": "The five affected Business suites pass after the five additional source-boundary corrections. Prior other-suite results are preserved, not represented as a new combined run."
+  },
+  "testTypes": "PASS default12GiB",
+  "applicationCode": "No app/type code changed from b651f0ad, whose application typecheck passed; this update changes source JSON and tests only.",
+  "lint": "PASS",
+  "canonical": "PASS same established explicit incomplete-review flag; all three generated outputs byte-identical to b651f0ad. Unchanged Irish inventory remains open.",
+  "syntax": "PASS",
+  "logs": [
+    {
+      "name": "markbank-business-six-build-20261203.log",
+      "sha256": "c54dcd56f9f385b874fe3ad2ad84c087786e7fb152bfaf9f8d0d8150d30481c5"
+    },
+    {
+      "name": "markbank-business-six-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "markbank-business-six-test-types-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "name": "markbank-business-six-tests-20261203.log",
+      "sha256": "bf8ffeaa62aca9e916ccae76d20e672887e6a6384f588e1c7bef0ed7356f9de8"
+    }
+  ],
+  "pending": [
+    "Approved6-card24-mode review",
+    "Earlier209 cumulative-reference render scope",
+    "Finalmain/latest-headCI/live"
+  ]
+}

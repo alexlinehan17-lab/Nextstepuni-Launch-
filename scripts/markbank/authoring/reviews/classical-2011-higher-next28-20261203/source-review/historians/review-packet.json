@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T17:44:43.759788+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 6,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "4b74a2adccbfdd6e3056bb55878700894a12f3d836a27261cb45496176e37b50",
+  "sourceRegionsSha256": "2909e3aa37adff121ed9686e76398652a06fbff29d9fe90d5a23ef1d4c38e4e1",
+  "authorBoundaryFreezeSha256": "ec034c4fc1abd0be3a171e3957d1726a3c8afd85dba796902eb955d210de5694",
+  "authorFilingFreezeSha256": "fc44d24ada36dd9a73b05a6bdaea1ca6cd86aced7abf27264be4e9b2b9d81ffd",
+  "allocationContractsSha256": "1d45a1722e5153d7797fecfbe1b51054f66fc5b9f7872ad49a3fb341059ce923",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Five-allocation, descriptor/punctuation and minimum-discussion-scope contracts need shared-owner review; original text must remain exact."
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "image": "own-native-questions.png",
+    "sha256": "d3241d4ef7665eacc461d3ca7689c21d136cc7eaa3e1a8c4223cb57f53dbf189",
+    "placements": [
+      {
+        "key": "t9ia-question",
+        "x": 8,
+        "y": 26,
+        "width": 1066,
+        "height": 29
+      },
+      {
+        "key": "t9ib-question",
+        "x": 8,
+        "y": 81,
+        "width": 1066,
+        "height": 26
+      },
+      {
+        "key": "t9ic-question",
+        "x": 8,
+        "y": 133,
+        "width": 1066,
+        "height": 26
+      },
+      {
+        "key": "t9ii-question",
+        "x": 8,
+        "y": 185,
+        "width": 1066,
+        "height": 30
+      },
+      {
+        "key": "t9iiia-question",
+        "x": 8,
+        "y": 241,
+        "width": 1066,
+        "height": 28
+      },
+      {
+        "key": "t9iiib-question",
+        "x": 8,
+        "y": 295,
+        "width": 1066,
+        "height": 26
+      },
+      {
+        "key": "t9iiic-question",
+        "x": 8,
+        "y": 347,
+        "width": 1066,
+        "height": 28
+      },
+      {
+        "key": "t9iva-question",
+        "x": 8,
+        "y": 401,
+        "width": 1066,
+        "height": 28
+      },
+      {
+        "key": "t9ivb-question",
+        "x": 8,
+        "y": 455,
+        "width": 1066,
+        "height": 28
+      },
+      {
+        "key": "shared-child-education-stem",
+        "x": 8,
+        "y": 509,
+        "width": 1066,
+        "height": 30
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+    "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+  },
+  {
+    "image": "own-native-scheme1.png",
+    "sha256": "74cda057201c914a967930a8501a79cd201523478f5bef22ff415735927e19d1",
+    "placements": [
+      {
+        "key": "t9ia-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 956,
+        "height": 214
+      },
+      {
+        "key": "t9ib-scheme",
+        "x": 8,
+        "y": 266,
+        "width": 956,
+        "height": 160
+      },
+      {
+        "key": "t9ic-scheme",
+        "x": 8,
+        "y": 452,
+        "width": 956,
+        "height": 136
+      },
+      {
+        "key": "t9ii-scheme",
+        "x": 8,
+        "y": 614,
+        "width": 956,
+        "height": 136
+      },
+      {
+        "key": "t9iiia-scheme",
+        "x": 8,
+        "y": 776,
+        "width": 956,
+        "height": 212
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+    "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+  },
+  {
+    "image": "own-native-scheme2.png",
+    "sha256": "8ff9aa2e2d4e6b713c95ba620e77526bd2acb2cc2c7f4770fad5bc2170c49a13",
+    "placements": [
+      {
+        "key": "t9iiib-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 956,
+        "height": 162
+      },
+      {
+        "key": "t9iiic-scheme",
+        "x": 8,
+        "y": 214,
+        "width": 956,
+        "height": 110
+      },
+      {
+        "key": "t9iva-scheme",
+        "x": 8,
+        "y": 350,
+        "width": 956,
+        "height": 214
+      },
+      {
+        "key": "t9ivb-scheme",
+        "x": 8,
+        "y": 590,
+        "width": 956,
+        "height": 108
+      },
+      {
+        "key": "general-other-valid-points",
+        "x": 8,
+        "y": 724,
+        "width": 956,
+        "height": 68
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+    "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+  }
+]

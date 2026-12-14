@@ -3,23 +3,21 @@ import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { liveModules } from './live-modules.mjs';
+import { discoverLiveChunks } from './live-assets.mjs';
 
 const base = 'https://nextstepuni-app.web.app/';
 const html = await (await fetch(base)).text();
 const main = html.match(/src="(\/assets\/main-[^"]+\.js)"/)?.[1];
 if (!main) throw new Error('Production entry not found');
 const live = liveModules(base);
-const mainText = (await live.source(main)).text;
-const curriculumAsset = mainText.match(/assets\/curriculum-[^"\s]+\.js/)?.[0];
-const innovationAsset = mainText.match(/assets\/InnovationZone-[^"\s]+\.js/)?.[0];
-if (!curriculumAsset || !innovationAsset) throw new Error('Production chunks not found');
-const innovationText = (await live.source(innovationAsset)).text;
-const atlasAsset = innovationText.match(/assets\/atlasModel-[^"\s]+\.js/)?.[0];
-if (!atlasAsset) throw new Error('Production Atlas module not found');
+// Prefetching can move a lazy import into another reachable chunk. Follow the
+// deployed graph instead of assuming the entry itself imports every tool.
+const discovery = await discoverLiveChunks(live.source, main, ['curriculum', 'atlasModel', 'studyQuizPlan']);
+const { curriculum: curriculumAsset, atlasModel: atlasAsset, studyQuizPlan: consumerAsset } = discovery.assets;
 const catalog = await live.load(curriculumAsset);
 const atlas = await live.load(atlasAsset);
 // Bindings are verified from the deployed consumers, not assumed across releases.
-const consumers = await live.source(innovationText.match(/assets\/studyQuizPlan-[^"\s]+\.js/)[0]);
+const consumers = await live.source(consumerAsset);
 const importGroup = (asset, text) => {
   const file = asset.split('/').pop();
   return text.match(new RegExp(`import\\{([^}]+)\\}from["']\\./${file.replaceAll('.', '\\.')}["']`))?.[1];
@@ -40,8 +38,14 @@ const subjects = role(catalog, 'subjects', value => Array.isArray(value)
   && value.some(s => s?.id === 'japanese') && value.every(s => typeof s.id === 'string' && typeof s.title === 'string' && Array.isArray(s.strands)));
 const sizes = role(catalog, 'sizes', value => value && typeof value === 'object'
   && typeof value.biology?.higher === 'number' && typeof value.japanese?.ordinary === 'number');
-const loadCards = role(catalog, 'loadCards', value => typeof value === 'function'
-  && value.toString().includes('.CARDS') && value.toString().includes('"biology"') && value.toString().includes('questionRef'));
+// The deployed module namespace names the public loader explicitly. Its
+// current implementation also adds picture cuts; the authored loader alone
+// is no longer the object the student receives. Bind that same function to
+// the minified export imported by the real Study consumer below.
+const deckModule = role(catalog, 'deckModule', value => value && typeof value === 'object'
+  && value.SUBJECTS === subjects && typeof value.loadCards === 'function'
+  && typeof value.deckSize === 'function' && typeof value.levelsFor === 'function');
+const loadCards = role(catalog, 'loadCards', value => typeof value === 'function' && value === deckModule.loadCards);
 const modelGroups = role(atlas, 'modelGroups', value => typeof value === 'function'
   && value.toString().includes('.groups.filter') && value.toString().includes('.topics.filter'));
 const ensureModelLoaded = role(atlas, 'ensureModelLoaded', value => typeof value === 'function'
@@ -55,7 +59,7 @@ assert.ok(imports(atlasAsset).has(bindings.cardTopics.key), 'consumer imports ac
 const canonical = value => Array.isArray(value) ? value.map(canonical)
   : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(k => [k, canonical(value[k])])) : value;
 const hash = value => createHash('sha256').update(JSON.stringify(canonical(value))).digest('hex');
-const report = { capturedAt: new Date().toISOString(), base, main, curriculumAsset, atlasAsset, bindings,
+const report = { capturedAt: new Date().toISOString(), base, main, curriculumAsset, atlasAsset, consumerAsset, discovery, bindings,
   method: 'Executed public production deck loaders and Atlas model in an isolated JS context. DOM bootstrap stubbed; no account or UI interaction. Actual UI and Listening Studio placement still require separate checks.',
   decks: [], subjectsWithoutDecks: [], failures: [], sources: [] };
 let previousSources = [];

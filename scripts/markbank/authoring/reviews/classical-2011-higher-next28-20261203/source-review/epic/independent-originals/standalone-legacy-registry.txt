@@ -1,0 +1,17 @@
+const CLASSICAL_STUDIES_LEGACY_GROUP: CanonicalCurriculumGroup = {
+  id: 'classical-studies-legacy',
+  code: 'To 2022',
+  title: 'Ten-topic syllabus, examined to 2022',
+  topics: [
+    { id: 'classical-studies-legacy-1', code: 'T1', title: 'Athens at War' },
+    { id: 'classical-studies-legacy-2', code: 'T2', title: 'Alexander the Great' },
+    { id: 'classical-studies-legacy-3', code: 'T3', title: 'Life and Thought in the Late Roman Republic' },
+    { id: 'classical-studies-legacy-4', code: 'T4', title: 'Roman Historians' },
+    { id: 'classical-studies-legacy-5', code: 'T5', title: 'Greek Drama' },
+    { id: 'classical-studies-legacy-6', code: 'T6', title: 'Ancient Epic' },
+    { id: 'classical-studies-legacy-7', code: 'T7', title: 'Writers of the Augustan Age' },
+    { id: 'classical-studies-legacy-8', code: 'T8', title: 'Art and Architecture in Greek Society' },
+    { id: 'classical-studies-legacy-9', code: 'T9', title: 'The Philosopher in Society: Socrates and Plato' },
+    { id: 'classical-studies-legacy-10', code: 'T10', title: 'Roman Art and Architecture' },
+  ],
+};

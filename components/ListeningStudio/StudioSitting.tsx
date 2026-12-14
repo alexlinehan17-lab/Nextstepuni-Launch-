@@ -13,15 +13,18 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
-import { ArrowUpRight, Pause, Play, X } from 'lucide-react';
+import { ArrowUpRight, Pause, Play } from 'lucide-react';
 import SessionScreen, {
   listeningQuestionGroups, reportableTotal, type EmbeddedAssessment, type SessionCardResult,
 } from '../MarkBank/SessionScreen';
 import FigureZoom from '../MarkBank/FigureZoom';
 import SourceMaterialReader from '../MarkBank/SourceMaterialReader';
 import { figureUrl } from '../../utils/figureUrl';
-import { useModal } from '../../hooks/useModal';
+import { OverScreen } from '../ui/OverScreen';
+import { PinnedFooter, TopBar } from '../ui/Bars';
+import { Button, TextButton } from '../ui/Button';
+import { Confirm } from '../ui/Sheet';
+import { ToolArtwork } from '../launchpad/ToolMasthead';
 import { useNativeStatusBarAppearance } from '../../hooks/useNativeStatusBarAppearance';
 import {
   isNoSchemeCard, isUnpricedSectionCard, type CardSourceMaterial, type SecCard,
@@ -37,12 +40,18 @@ export interface StudioSittingProps {
   /** "2025 Higher". */
   sittingLabel: string;
   section: StudioSection;
+  /** The front page's two panels side by side (from 1024px). In light the player then stands on the
+   *  white page and the answer sheet is charcoal, as the front page's sheet of years (Alex, 7 Dec 2026). */
+  beside?: boolean;
   /** The section that follows on the same paper, offered once this one is saved. */
   nextSectionTitle?: string;
   onNextSection?: () => void;
   /** Mark Bank's own recorder: one call per card, exactly as a review makes. */
   onGrade: (result: SessionCardResult) => string | void;
   onClose: () => void;
+  /** Journey Points (4 Dec 2026): the sitting's key and its number of sections. A section
+   *  played through and checked pays; every section of a sitting in one day pays more. */
+  journey?: { sittingKey: string; sections: number; send: (kind: 'listening-section', ref: string, data: Record<string, number>) => unknown };
 }
 
 const RING = 2 * Math.PI * 76;
@@ -129,10 +138,9 @@ const extractSources = (cards: SecCard[]) => {
 };
 
 const StudioSitting: React.FC<StudioSittingProps> = ({
-  subjectLabel, sittingLabel, section, nextSectionTitle, onNextSection, onGrade, onClose,
+  subjectLabel, sittingLabel, section, beside = false, nextSectionTitle, onNextSection, onGrade, onClose, journey,
 }) => {
-  useNativeStatusBarAppearance('dark');
-  const dialogRef = useRef<HTMLDivElement | null>(null);
+  useNativeStatusBarAppearance(beside ? null : 'dark');
   const sheetRef = useRef<HTMLElement | null>(null);
   const [mode, setMode] = useState<'sit' | 'mark' | 'saved'>('sit');
   const [index, setIndex] = useState(0);
@@ -146,6 +154,12 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const cards = section.cards;
   const audio = useStudioAudio(extract.audio);
   const currentAudioUrl = audioPlaybackUrl(extract.audio);
+  // When the section opened, and each recording's length: the server checks it played through.
+  const [openedAt] = useState(() => Date.now());
+  const durations = useRef(new Map<string, number>());
+  useEffect(() => {
+    if (audio.duration > 0) durations.current.set(currentAudioUrl, audio.duration);
+  }, [currentAudioUrl, audio.duration]);
   const [availability, setAvailability] = useState<Record<string, MediaAvailability>>({});
   useEffect(() => {
     setAvailability(previous => previous[currentAudioUrl] === audio.availability ? previous
@@ -164,7 +178,6 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const requestClose = useCallback(() => {
     if (unsavedWork) setConfirmLeave(true); else onClose();
   }, [unsavedWork, onClose]);
-  useModal(true, requestClose, dialogRef, { initialFocus: 'dialog' });
 
   const onAssessment = useCallback((next: EmbeddedAssessment) => {
     setAssessments(previous => {
@@ -202,6 +215,11 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
     }
     setSavedCount(recordable.length);
     setMode('saved');
+    if (journey) {
+      const audioSec = [...durations.current.values()].reduce((sum, seconds) => sum + seconds, 0);
+      // The section that completes the sitting today also pays the whole listening (on the server).
+      journey.send('listening-section', `${journey.sittingKey}#${section.key}`, { startedAt: openedAt, endedAt: Date.now(), audioSec: Math.round(audioSec), sections: journey.sections });
+    }
   };
 
   const claimed = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksClaimed ?? 0), 0);
@@ -215,123 +233,111 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const answerLabel = (card: SecCard) =>
     partNumber(card) ? `Your answer to part ${partNumber(card)}` : `Your answer: ${card.questionText.split('\n')[0].slice(0, 80)}`;
 
-  const recording = (
-    <section className="ls-rec" aria-label="Recording">
-      <header className="ls-rec-head">
-        <div className="ls-rec-title">
-          <strong>Listening Studio</strong>
-          <span>{subjectLabel} · {sittingLabel} · {section.title}</span>
-        </div>
-        <button type="button" className="ls-btn ls-btn-icon" aria-label="Leave this sitting" onClick={requestClose}>
-          <X aria-hidden="true" />
-        </button>
-      </header>
+  const player = (
+    <section className="ls7-player" aria-label="Recording">
+      <p className="t-meta ls7-player-what">{subjectLabel} · {sittingLabel} · {section.title}</p>
 
       {/* The one recording element. It stays mounted through marking, so a
           student who goes back to their answers finds it where they left it. */}
       <audio key={currentAudioUrl} {...audio.element} hidden />
 
       {mode === 'sit' ? (
-        <div className="ls-center">
-          {audio.playable && !audio.failed ? (
-            <>
-              <div className="ls-ring">
+        audio.playable && !audio.failed ? (
+          <>
+            <div className="ls7-deck">
+              <div className="ls7-ring">
                 <svg viewBox="0 0 168 168" aria-hidden="true">
                   <circle className="rt" cx="84" cy="84" r="76" />
                   <circle className="rp" cx="84" cy="84" r="76" strokeDasharray={RING} strokeDashoffset={RING * (1 - played)} />
                 </svg>
-                <button type="button" className="ls-play" onClick={audio.toggle}
+                <button type="button" className="ls7-play" onClick={audio.toggle}
                   aria-label={audio.playing ? 'Pause the recording' : 'Play the recording'}>
                   {audio.playing
                     ? <Pause aria-hidden="true" fill="currentColor" strokeWidth={0} />
                     : <Play aria-hidden="true" fill="currentColor" strokeWidth={0} />}
                 </button>
               </div>
-              <div className="ls-time" aria-label={`Position ${clock(audio.time)}`}>{clock(audio.time)}</div>
-              <p className="ls-now">{extract.audio.title}</p>
-              <div className="ls-seek">
-                <input
-                  type="range" min={0} max={Math.max(audio.duration, 1)} step={1} value={Math.min(audio.time, Math.max(audio.duration, 1))}
-                  onChange={event => audio.seek(Number(event.target.value))}
-                  aria-label="Position in the recording" aria-valuetext={`${clock(audio.time)} of ${clock(audio.duration)}`}
-                  style={{ '--ls-played': `${played * 100}%` } as React.CSSProperties}
-                />
-                <div className="ls-seek-ends"><span>{clock(audio.time)}</span><span>{audio.duration > 0 ? clock(audio.duration) : ''}</span></div>
+              <div className="ls7-clock">
+                <span className="ls7-time" aria-label={`Position ${clock(audio.time)}`}>{clock(audio.time)}</span>
+                <span className="t-meta">{audio.duration > 0 ? `of ${clock(audio.duration)}, the whole listening test` : 'the whole listening test'}</span>
               </div>
-              <p className="ls-now">This is the whole listening test. Move the bar to where this question starts.</p>
-            </>
-          ) : (
-            <div className="ls-norec">
-              <p className="ls-norec-t">
-                {audio.playable ? 'This recording could not be loaded.' : 'This recording is not in the app yet.'}
-              </p>
-              <p>Open it on the SEC site in a new tab, then answer here.</p>
-              <a className="ls-btn" href={extract.audio.canonicalUrl} target="_blank" rel="noreferrer">
-                Open the SEC recording <ArrowUpRight aria-hidden="true" />
-              </a>
             </div>
-          )}
-        </div>
+            <div className="ls7-seek">
+              <input
+                type="range" min={0} max={Math.max(audio.duration, 1)} step={1} value={Math.min(audio.time, Math.max(audio.duration, 1))}
+                onChange={event => audio.seek(Number(event.target.value))}
+                aria-label="Position in the recording" aria-valuetext={`${clock(audio.time)} of ${clock(audio.duration)}`}
+                style={{ '--ls-played': `${played * 100}%` } as React.CSSProperties}
+              />
+            </div>
+            <p className="t-meta ls7-wide-line">{extract.audio.title}</p>
+            <p className="t-meta ls7-wide-line">This is the whole listening test. Move the bar to where this question starts.</p>
+          </>
+        ) : (
+          <div className="ls7-norec">
+            <p className="ls7-norec-t">
+              {audio.playable ? 'This recording could not be loaded.' : 'This recording is not in the app yet.'}
+            </p>
+            <p className="t-sub">Open it on the SEC site in a new tab, then answer here.</p>
+            <a className="ui-part ui-btn ui-btn--sm frame-hit ls7-out" href={extract.audio.canonicalUrl} target="_blank" rel="noreferrer">
+              <span>Open the SEC recording</span><ArrowUpRight className="ui-icon" width={16} height={16} strokeWidth={2} aria-hidden="true" />
+            </a>
+          </div>
+        )
       ) : (
-        <div className="ls-big">
-          {readyCards.length > 0 && <span className="ls-num" aria-label={`${claimed} of ${available} marks`}>{claimed}<small>/ {available}</small></span>}
-          <p className="ls-cap">
+        <div className="ls7-total">
+          {readyCards.length > 0 && <span className="ls7-num" aria-label={`${claimed} of ${available} marks`}>{claimed}<small> / {available}</small></span>}
+          <p className="t-sub">
             {readyCards.length ? `Your marks for ${section.title}.` : 'Marking guidance · no attempt saved.'}
             {unscored > 0 && ` ${unscored} ${unscored === 1 ? 'part is' : 'parts are'} checked without marks and ${unscored === 1 ? 'is' : 'are'} not in this total.`}
           </p>
         </div>
       )}
 
-      <div className="ls-rec-foot">
-        {confirmLeave && (
-          <div className="ls-leave" role="alertdialog" aria-label="Leave this sitting?">
-            <p>Leave this sitting? Your answers here are not kept.</p>
-            <div>
-              <button type="button" className="ls-btn" onClick={() => setConfirmLeave(false)}>Stay</button>
-              <button type="button" className="ls-btn" onClick={onClose}>Leave</button>
-            </div>
-          </div>
-        )}
-        {mode === 'sit' && (
-          <>
-            {extracts.length > 1 && extracts.length <= 4 && (
-              <div className="ls-seg" role="group" aria-label="Extracts in this section">
-                {extracts.map((item, itemIndex) => (
-                  <button type="button" key={item.key} aria-pressed={itemIndex === index} onClick={() => goTo(itemIndex)}>{item.title}</button>
-                ))}
-              </div>
-            )}
-            {audio.playable && !audio.failed && (
-              <div className="ls-tools">
-                <button type="button" className="ls-btn" onClick={() => audio.skip(-10)}>Back 10s</button>
-                <button type="button" className="ls-btn" onClick={() => audio.skip(10)}>Forward 10s</button>
-              </div>
-            )}
-          </>
-        )}
-        {mode === 'mark' && (
-          <div className="ls-stack">
-            {pending > 0 && <p className="ls-note">{pending} {pending === 1 ? 'part has' : 'parts have'} an unfinished assessment and will not be saved.</p>}
-            <button type="button" className="ls-btn-primary" disabled={recordable.length === 0} onClick={save}>
-              {readyCards.length ? `Save ${claimed} of ${available} to Mark Bank` : 'Recording needed before saving'}
-            </button>
-            <button type="button" className="ls-btn" onClick={() => setMode('sit')}>Back to my answers</button>
-          </div>
-        )}
-        {mode === 'saved' && (
-          <div className="ls-stack">
-            <p className="ls-saved" role="status">
-              Saved to Mark Bank: {savedCount} {savedCount === 1 ? 'part' : 'parts'}.
-              {pending > 0 && ` ${pending} ${pending === 1 ? 'unfinished part was' : 'unfinished parts were'} not saved.`}
-            </p>
-            {onNextSection && nextSectionTitle && (
-              <button type="button" className="ls-btn-primary" onClick={onNextSection}>Next: {nextSectionTitle}</button>
-            )}
-            <button type="button" className="ls-btn" onClick={onClose}>Back to the Studio</button>
-          </div>
-        )}
-      </div>
+      {mode === 'sit' && extracts.length > 1 && extracts.length <= 4 && (
+        <div className="ls7-extracts" role="group" aria-label="Extracts in this section">
+          {extracts.map((item, itemIndex) => (
+            <Button size="sm" key={item.key} aria-pressed={itemIndex === index} onClick={() => goTo(itemIndex)}>{item.title}</Button>
+          ))}
+        </div>
+      )}
+      {mode === 'sit' && audio.playable && !audio.failed && (
+        <div className="ls7-skip">
+          <Button size="sm" onClick={() => audio.skip(-10)}>Back 10s</Button>
+          <Button size="sm" onClick={() => audio.skip(10)}>Forward 10s</Button>
+        </div>
+      )}
     </section>
+  );
+
+  const foot = (
+    <div className="ls7-sit-foot">
+      <PinnedFooter className="ls7-foot">
+        {mode === 'sit' && <>
+          {index < extracts.length - 1
+            ? <Button kind="main" size="lg" block arrow="forward" onClick={() => goTo(index + 1)}>Next: {extracts[index + 1].title}</Button>
+            : <Button kind="main" size="lg" block arrow="forward" onClick={startMarking}>Mark my answers</Button>}
+          {index > 0 && <TextButton tone="quiet" className="ls7-foot-back" onClick={() => goTo(index - 1)}>Back: {extracts[index - 1].title}</TextButton>}
+        </>}
+        {mode === 'mark' && <>
+          {pending > 0 && <p className="ls7-saved">{pending} {pending === 1 ? 'part has' : 'parts have'} an unfinished assessment and will not be saved.</p>}
+          <Button kind="main" size="lg" block onClick={save} {...(recordable.length === 0 ? { 'aria-disabled': true as const, onClickCapture: (event: React.MouseEvent) => { event.preventDefault(); event.stopPropagation(); } } : {})}>
+            {readyCards.length ? `Save ${claimed} of ${available} to Mark Bank` : 'Recording needed before saving'}
+          </Button>
+          <TextButton tone="quiet" className="ls7-foot-back" onClick={() => setMode('sit')}>Back to my answers</TextButton>
+        </>}
+        {mode === 'saved' && <>
+          <p className="ls7-saved" role="status">
+            Saved to Mark Bank: {savedCount} {savedCount === 1 ? 'part' : 'parts'}.
+            {pending > 0 && ` ${pending} ${pending === 1 ? 'unfinished part was' : 'unfinished parts were'} not saved.`}
+          </p>
+          {onNextSection && nextSectionTitle && (
+            <Button kind="main" size="lg" block arrow="forward" onClick={onNextSection}>Next: {nextSectionTitle}</Button>
+          )}
+          <TextButton tone="quiet" className="ls7-foot-back" onClick={onClose}>Back to the Studio</TextButton>
+        </>}
+      </PinnedFooter>
+    </div>
   );
 
   const sitting = (
@@ -383,14 +389,6 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
           </div>
         );
       })}
-      <div className="ls-nav">
-        {index > 0
-          ? <button type="button" className="ls-btn" onClick={() => goTo(index - 1)}>Back: {extracts[index - 1].title}</button>
-          : <span />}
-        {index < extracts.length - 1
-          ? <button type="button" className="ls-btn-primary" onClick={() => goTo(index + 1)}>Next: {extracts[index + 1].title}</button>
-          : <button type="button" className="ls-btn-primary" onClick={startMarking}>Mark my answers</button>}
-      </div>
     </>
   );
 
@@ -439,17 +437,25 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
     </>
   );
 
-  return createPortal(
-    <div
-      className="ls-root" role="dialog" aria-modal="true" tabIndex={-1} ref={dialogRef}
-      aria-label={`Listening Studio: ${subjectLabel} ${sittingLabel}, ${section.title}`}
-    >
-      {recording}
-      <section className="ls-sheet mark-bank-theme" aria-label="Questions" ref={sheetRef}>
-        <div className="ls-col">{mode === 'sit' ? sitting : marking}</div>
-      </section>
-    </div>,
-    document.body,
+  return (
+    <OverScreen label={`Listening Studio: ${subjectLabel} ${sittingLabel}, ${section.title}`} onEscape={requestClose} className="ls7-sit"
+      data-beside={beside ? '' : undefined}>
+      <div className="ls7-sit-top">
+        <TopBar tool leave={{ kind: 'back', onPress: requestClose, label: 'Leave this sitting' }} over="Sit a real listening" title="Listening Studio"
+          art={<ToolArtwork tool="listening-studio" />} className="ls7-bar" />
+        {player}
+      </div>
+      {/* Side by side, the answer sheet and its foot are the charcoal: they take the dark set (index.css .dark,
+          Mark Bank's .dark rules) in either theme, so they read exactly as dark mode draws them. */}
+      <div className={beside ? 'ls7-sheetside dark' : 'ls7-sheetside'}>
+        <section className="ls-sheet ls7-qsheet mark-bank-theme" aria-label="Questions" ref={sheetRef}>
+          <div className="ls-col">{mode === 'sit' ? sitting : marking}</div>
+        </section>
+        {foot}
+      </div>
+      <Confirm open={confirmLeave} sentence="Leave this sitting?" detail="Your answers here are not kept."
+        keepLabel="Stay" onKeep={() => setConfirmLeave(false)} dangerLabel="Leave" onDanger={onClose} />
+    </OverScreen>
   );
 };
 

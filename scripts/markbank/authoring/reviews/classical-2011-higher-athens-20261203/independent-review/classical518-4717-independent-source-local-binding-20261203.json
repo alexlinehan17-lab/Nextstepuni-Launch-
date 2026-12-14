@@ -1,0 +1,94 @@
+{
+  "at": "2026-12-03T17:04:51.036350+00:00",
+  "status": "PASS_SOURCE_RUNTIME_LOCAL_EVIDENCE_BINDING_PUBLIC_INPUTS_PREPARED",
+  "head": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "base": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "sourceArtifactsRehashed": 64,
+  "sourceProposalSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "sourceAcceptanceSha256": "22da3637d9ef10160b398f1e639a6bd3c071c7a4b5f525a3fb1c5ea0440c192f",
+  "cards": 2,
+  "priorWholeObjectsAndOrderPreserved": 81673,
+  "classicalPriorWholeObjectsAndFilingsPreserved": 731,
+  "totalCards": 81675,
+  "classicalCards": 733,
+  "ownerLocalReceiptSha256": "071c9cf3402ebfa60a2e69f7af114679b43e34a9423566376e133006ba5913a1",
+  "rawLogsRehashed": [
+    {
+      "file": "dependency-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "dependency-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "initial/union-atlas-presence.log",
+      "sha256": "340c6fe94b7c49dba2d5f8a3849529eb00bf14fd7d426f3f1f2bea1b9a5f6d60"
+    },
+    {
+      "file": "initial/union-atlas.log",
+      "sha256": "bcd74d5c3a0e545d3ee9f714f01048c4a9c8ec8ae26ce86e7ffd67bc857915cc"
+    },
+    {
+      "file": "initial/union-baseline.log",
+      "sha256": "b871f82ae675abe0bd91d5ae56b368c1c63b3635d8332ff8cb3af4b56c32a077"
+    },
+    {
+      "file": "initial/union-deck.log",
+      "sha256": "8632dfdac40efa38e039731e42da66f5d1d0d69e988c8fbfabe1c29034306b4b"
+    },
+    {
+      "file": "initial/union-full-object-proof.log",
+      "sha256": "15d1a13b7d6e119ffd525e68de6b114253021d08a0da3d0b0107b0011273f014"
+    },
+    {
+      "file": "initial/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "initial/union-tests.log",
+      "sha256": "12bea8e5395c60e8f222212caf06be7efa42d66b5c99f7f0b0c270c340ff7d49"
+    },
+    {
+      "file": "preservation-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "preservation-successor/union-full-object-proof.log",
+      "sha256": "62f1eb15709cc506d4edaeef0a8203787bb93580c713868f574b9c068bf0dbbb"
+    },
+    {
+      "file": "preservation-successor/union-test-types.log",
+      "sha256": "9b335b9fa97cbfab6f7d0afd7e793645479639c5e66bf26c05b1011182d05259"
+    },
+    {
+      "file": "preservation-successor/union-tests.log",
+      "sha256": "0c45c84e09fa5e23548f7bc02609b37fdd82f208e5e9e748cd9db58e4a01d2ca"
+    }
+  ],
+  "ownerChecksBound": {
+    "distinctPassed": 892,
+    "suites": 31,
+    "existingSkipped": 1,
+    "initialPassed": 889,
+    "initialFailed": 3,
+    "affectedSuccessorPassed": 138,
+    "atlasPresenceSeparatePassed": 1
+  },
+  "preservationTestOnlyExactTwoAdditionsAndHigherCountChanged": true,
+  "sharedControlsAndFrameByteIdentical": [
+    "components/MarkBank/SessionScreen.tsx",
+    "types/markBank.ts",
+    "utils/markBankPublishedAllocations.mjs",
+    "utils/markBankConditionalMarks.mjs",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "scripts/markbank/build-deck.mjs"
+  ],
+  "originalWhitespaceRetained": true,
+  "runtimeReceiptSha256": "8fe87eca9fbc758849d234e9f55c343badc2534a7910d14a45022c167946122a",
+  "sourceCaptureSha256": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+  "commitBindingSha256": "ab245e26a1667774c912550d91a5cde40b189afdd19c504126aae27a7e4fc3be",
+  "futurePublicInputsSha256": "e2ea33e58936de35619ba4e7ababaf851de088ca8e99ef56a63ff470fc3cefbe",
+  "scope": "Exact source and all-subject runtime independently verified; owner local logs read/rehashed. No new visual acceptance or live claim. Four published-allocation tasks remain absent.",
+  "remaining": "Full approved normal/Study phone/laptop/light/dark review, final-main union/latestCI and serialized owner/independent live proof."
+}

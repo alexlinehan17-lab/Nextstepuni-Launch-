@@ -1,0 +1,120 @@
+{
+  "reviewedAt": "2026-12-03T15:24:11.098129+00:00",
+  "status": "PASS_SOURCE_BOUND_APPROVED_WHOLE_VISUAL",
+  "sourceHead": "b651f0adff3e1c9d3afdcde4eee8c293159aab8d",
+  "qaHead": "7e57040f28f472667bffaa28d7d4fadbeee040d1",
+  "qaBaseline": "8adfaf4020d7148b86319a68f8212a381fd92e45",
+  "latestApprovedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "sourceSuccessor": "24bb766e6e51b1f13fd351abcc29dce851a21760",
+  "sourceSuccessorLimit": "Separate earlier-six repairs are not accepted by this receipt; the original b651 source snapshot is the exact full-deck binding for this batch.",
+  "workflow": 47070458135,
+  "artifactId": 15701229054,
+  "archiveSha256": "ba2ec6ba31bc0e7c678930bac52866d638a5535837bf8c336643d29189845ec5",
+  "imageManifest": "REVIEW/audit-business-7e57040f-20261203/business-allocation/image-manifest.json",
+  "imageManifestSha256": "11293d554b0fa9525bd3c9222651505f5eccc2a2977dfdec19b0f0b4444f6dff",
+  "reviewJsonSha256": "ccd91a05f8492167dc7693d9c79d9b4d4b6bc220d1257913078a92f74907471b",
+  "workflowStatusSha256": "a768f880a8876f306eb8d9966be676434699b7928ac046c93a7da0bfcbbf6ed2",
+  "workflowLogSha256": "cbc202f340423d9d60f51b725bd106cdd0aa6cc006597db85abe103a3d7b51b1",
+  "caseCount": 100,
+  "cardIds": [
+    "bus-2011-ol-s2-q6di",
+    "bus-2012-ol-s2-q1di",
+    "bus-2012-ol-s2-q8bii",
+    "bus-2015-hl-s3-q5b-i",
+    "bus-2016-hl-s3-q6c-ii",
+    "bus-2017-ol-s2-q8d",
+    "bus-2018-hl-s3-q6c-iv",
+    "bus-2019-hl-s1-q10iii",
+    "bus-2020-hl-s1-q3a",
+    "bus-2021-ol-s2-q6c",
+    "bus-2021-hl-s3-q7bi",
+    "bus-2021-hl-s3-q7bii",
+    "bus-2021-hl-s3-q7biii",
+    "bus-2022-hl-s2-abq-c-ii",
+    "bus-2023-hl-s3-q1bii",
+    "bus-2025-hl-s2-abq-b-ii",
+    "bus-2025-hl-s3-q6ciii",
+    "bus-2025-hl-s3-q8ciii",
+    "bus-2022-hl-deferred-s2-abq-b-i",
+    "bus-2022-hl-deferred-s3-q7ai",
+    "bus-2022-hl-deferred-s3-q7aii",
+    "bus-2022-hl-deferred-s3-q7aiii",
+    "bus-2022-hl-deferred-s3-q7aiv",
+    "bus-2022-ol-deferred-s2-q9ei",
+    "bus-2023-hl-deferred-s1-q7i"
+  ],
+  "nativeSheets": {
+    "390-card": 186,
+    "390-reader": 74,
+    "1280-card": 286,
+    "1280-reader": 84
+  },
+  "actuallyViewedSheets": 630,
+  "distinctActuallyViewed": 1777,
+  "exactDuplicateImages": 2261,
+  "rawImages": 4038,
+  "historicalReviewNotes": "Original review/reviewNotes/observation keys preserved. Earlier actual reviews without viewedAt retain their original metadata; no timestamps invented.",
+  "manifestMetadataNote": "Original image-manifest applicationHead 3d149 is an inherited QA reference, not the Business source head. Exact source b651 is bound by the immutable QA fixture manifest and full-object preservation record.",
+  "fixtureManifestSha256": "8d927c951ec2c041c4d758b9ac9032c6c52c8703b9ed88ad169ba0dc56e79707",
+  "sources": {
+    "components/MarkBank/cards/business/routes.mjs": "dd3f54d4553bbeba50cc6932f27064099d166fb6125df9f738c0822f36c092c5",
+    "components/MarkBank/cards/business/image-answers.json": "758cfb9b77294b34b8447e6af99ad2a761884c0e344365180405e314f675d2c5",
+    "components/MarkBank/cards/business/route-pools.json": "dfa7a59571eb172e05ff8ead912580e6ecefb4f422eb8806c07576ae6229d450",
+    "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+    "components/MarkBank/cards/business/rubric-authored.json": "b0323b401c3b25ff684a2112a2766b84c44fbb7257c79c5b8fbb44ae5b238f32",
+    "components/MarkBank/cards/business/deferred-authored.json": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+    "components/MarkBank/cards/business/rubric.ts": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+    "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+    "components/MarkBank/businessRubric.ts": "b8c47bbc1a817e94cbb0a4a365f02c3d2862d07fbbe0f215c64d2baf4b746454"
+  },
+  "boundedApplicationHashes": {
+    "components/MarkBank/BusinessRubricPanel.tsx": "55f4a96f20a74bbb8067b3bfae70acd191371bcdf6dff2bead74d86b10a81287",
+    "types/markBank.ts": "7de667cf60ee87d247443cd8ed161454fde1dc3dfb8fdee09a453920dd15df7a",
+    ".audit-markbank.tsx": "fa5d927d5b88a386f0d4c6b24497fe5b58d2e159aab3b316aa0a8b834a47ca37"
+  },
+  "approvedFrameHashes": {
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/practice-card.css": "b6119fd05baae39c4a340e9541e9120e330134e2748761a9ca93e4c7f678d0ad",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "index.css": "25d5f9b56164dd57a219bffc64cd1e4b1709163b774dd993eba6c4cb9078f4e4"
+  },
+  "runtimeDecks": {
+    "higher": {
+      "cards": 984,
+      "sha256": "867a4e434a0f5f345312cdfcce313e6ab7fb71aca9e643ae2c18616371df5c2a"
+    },
+    "ordinary": {
+      "cards": 1179,
+      "sha256": "49312e0b311e56bc658fade8d733402a25a404ff13f7308fdda2817bea712f14"
+    }
+  },
+  "preservationReceiptSha256": "5d53bf8d1b3f3821dc44b5bc81590752527c10d845c2651c88bb73888dd4da4d",
+  "sourceRepairsSha256": "53355aa9bdc01dc5a0fdd3e08267eec4eeeed62496c11c9bab5fa9b3817ec0ba",
+  "originalSourceReviewSha256": "7763e1b0c90079acf50f91f469c183c0a6a40f8ebe776f19310ef1b5bf624d56",
+  "originalPdfsRehashed": 32,
+  "sourceCropsRehashed": 110,
+  "sourceCropActualPriorViews": 96,
+  "sourceCropExactDuplicates": 14,
+  "localChecksSha256": "fd935bb0d5cf36226d1c6b6504b667d1dc17f5caeded51ba87318cf19f289372",
+  "rawLocalLogsRehashed": 10,
+  "verificationCorrection": "First verifier assumed all 110 source crops were direct actual views; it stopped before writing acceptance. Original source manifest correctly distinguishes 96 direct views and 14 byte-identical repeats. Final verifier rehashes all 110 and requires each repeat to resolve to a directly viewed equal-hash crop. No source or historical review metadata changed.",
+  "findings": [
+    "All 25 full cards, source readers, hidden and revealed states, published partial/full awards, and complete-response selections where applicable actually inspected at 390 and 1280 widths in light and dark. No confirmed visual defect.",
+    "All long case-study paragraphs, exam instructions, table inputs and final answer-pool sentences are reachable; reader sweeps retain complete own original pages and tariff rows, counters, close and original-source links.",
+    "Fifteen reference presentations preserve full diagrams, sequences, calculations or descriptions without awarding an entire answer for clicking an isolated fragment. Each own published manual award remains available.",
+    "Complete response pools retain five advertising functions, all CPA explanations and mileage example, seven and four break-even limitations, seven social implications, nine advertising media, three community organisations and twelve control recommendations, with other-answer routes where applicable.",
+    "Ben cash net 36742.91 receives two and only 41742.91 receives one. Dunmackey correct 32340 receives ten; incorrect good workings allow up to eight, with no nine-mark choice. Gemma PRSI 3000 receives two without own-figure credit.",
+    "McCann full financial and industry tables remain distinct from own 21.4%, 6.5%, 1.47:1 and 1.08:1 answers. Moon Moods break-even 20000, margin 10000 and profit100000 each retain four; P&G profit400000 retains four. Chart/calculation alternatives are credited once.",
+    "Approved Diatype frame, white light surface, neutral borders, ink selections and accessible reader controls retained. Two hundred source readers completed; zero browser errors and zero observed account-write requests."
+  ],
+  "errors": [],
+  "writes": [],
+  "limits": [
+    "Earlier-six Business batch remains open. No final-main integration, required release CI or live deployment acceptance is claimed.",
+    "No authenticated account persistence or native-device acceptance.",
+    "Strict whole-corpus Business classification remains open for unchanged Irish inventory; existing scoped English regeneration and limitations remain recorded.",
+    "QA branch is evidence only and must not merge. Design-system PR432 remains subject to Alex approval."
+  ]
+}

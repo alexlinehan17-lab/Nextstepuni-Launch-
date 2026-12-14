@@ -1,5 +1,6 @@
 import React, { useId } from "react";
-import { ArrowUpRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { SelectionMark } from "../ui/Choice";
 import "./appearance.css";
 
 export interface AppearanceChoiceProps {
@@ -30,10 +31,10 @@ export default function AppearanceChoice({ darkMode, onChange, disabled }: Appea
                 <small>YOUR NEXT STEP</small>
                 <strong>Make a little<br />room for study.</strong>
                 <div className="setup-appearance-mini-subjects"><span>Mathematics</span><i /><span>English</span><i /></div>
-                <div className="setup-appearance-mini-action">Start studying <ArrowUpRight size={12} /></div>
+                <div className="setup-appearance-mini-action">Start studying <ArrowRight size={12} /></div>
               </div>
             </div>
-            <span className="setup-appearance-name"><span>{option.label}</span><i aria-hidden="true">{darkMode === option.dark && <Check size={13} />}</i></span>
+            <span className="setup-appearance-name"><span>{option.label}</span><SelectionMark on={darkMode === option.dark} /></span>
           </label>
         ))}
       </div>

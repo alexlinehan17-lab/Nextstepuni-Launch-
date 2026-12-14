@@ -1,0 +1,69 @@
+{
+  "status": "EXACT_REVIEWED_CALCULATION_SUMMARIES_BOUND_TO_ORIGINAL_TABLE_CELLS",
+  "at": "2026-12-03T16:47:00Z",
+  "approvedObjectsHead": "9056fd6612b82689a29d0ed19ec1d7c4d30f71a3",
+  "sourceReviewSha256": "7763e1b0c90079acf50f91f469c183c0a6a40f8ebe776f19310ef1b5bf624d56",
+  "actualOriginalCropsReinspected": 3,
+  "scope": "Five exact existing calculation-summary strings on three reviewed cards. Original table layouts interrupt contiguous text and use x rather than ×. The app sentence describing the workings marks is an explanatory summary of the original 2/1/2/1/2 cells, not a verbatim quotation. Every other expected string retains its original provenance test.",
+  "records": [
+    {
+      "cardId": "bus-2021-hl-s3-q7biii",
+      "itemId": "e3",
+      "pieces": [
+        "Total Revenue 450,000",
+        "Total Costs 350,000"
+      ],
+      "schemeMarkdown": "examiner-reports/business/schemes/2021-hl.md",
+      "source": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf",
+      "page": 53,
+      "pdfSha256": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+      "sourceFragments": [
+        "Total Costs 200,000 300,000 350,000",
+        "Total Revenue (€15) 0 300,000 450,000",
+        "Answer: €100,000"
+      ],
+      "originalCropSha256": "a465d0b92312be12b52398d01540e22206ef011e3944748e18cfc6627e41490c",
+      "originalCrop": "bus-2021-hl-s3-q7biii-scheme-own-calculation.png"
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q6c",
+      "itemId": "e2",
+      "pieces": [
+        "Workings: €490 × 6 weeks × 11 years = €32,340",
+        "The working steps carry 2 + 1 + 2 + 1 + 2 marks."
+      ],
+      "schemeMarkdown": "examiner-reports/business/schemes/2021-ol.md",
+      "source": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+      "sourceFragments": [
+        "€490 x 6 weeks x 11 years = €32,340",
+        "2 1 2 1 2",
+        "(If incorrect,",
+        "allow up to",
+        "8 marks",
+        "for good",
+        "workings)"
+      ],
+      "originalCropSha256": "416c6eb4413f5a4003fe1f5811fdbb12127f60bb757984516399eccd9281e65d",
+      "originalCrop": "bus-2021-ol-s2-q6c-scheme-own-answer.png"
+    },
+    {
+      "cardId": "bus-2025-hl-s3-q6ciii",
+      "itemId": "e1",
+      "pieces": [
+        "0·04 × 75,000 = 3,000."
+      ],
+      "schemeMarkdown": "examiner-reports/business/schemes/2025-hl.md",
+      "source": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf",
+      "page": 45,
+      "pdfSha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "sourceFragments": [
+        "PRSI 0·04 x 75,000 3,000",
+        "(iii) The total amount of PRSI paid 3,000"
+      ],
+      "originalCropSha256": "beb2b6f760e073ae1361b9b92bde5027d08b0df11daff7131db3321f8cb51065",
+      "originalCrop": "bus-2025-hl-s3-q6ciii-scheme-own-answer.png"
+    }
+  ]
+}

@@ -303,6 +303,7 @@ export interface TopicSibling {
 const GEOGRAPHY_SHARED_BOOKLET = /^LC005[AG]LP000(EV|IV)\.pdf$/;
 const GEOGRAPHY_PART_ONE_OFFSET = 1000;
 const SMALL_LANGUAGE_PART_ROW = /^(II|III)(\d*)$/;
+const HEBREW_STUDIES_ROW = /^([A-D])([12])$/;
 const SMALL_LANGUAGES = new Set([
   'bulgarian', 'croatian', 'czech', 'danish', 'dutch', 'estonian', 'finnish', 'hungarian', 'latvian', 'maltese',
   'modern-greek', 'romanian', 'slovakian', 'slovenian', 'swedish', 'ukrainian',
@@ -329,6 +330,10 @@ export function questionLabel(
     if (!part[2]) return `Part ${part[1]}`;
     return short ? `Part ${part[1]} Q${part[2]}` : `Part ${part[1]} · Question ${part[2]}`;
   }
+  // Hebrew Studies restarts at Question 1 in each of its four sections, so its rows are named by section and
+  // number, "A1" to "D2" (scripts/atlas-model/cardAtlasAddress.ts), and printed the way the paper addresses them.
+  const hebrew = q.subjectId === 'hebrew-studies' ? HEBREW_STUDIES_ROW.exec(q.n) : null;
+  if (hebrew) return short ? `Section ${hebrew[1]} Q${hebrew[2]}` : `Section ${hebrew[1]} · Question ${hebrew[2]}`;
   return short ? `Q${q.n}` : `Question ${q.n}`;
 }
 

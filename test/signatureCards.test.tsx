@@ -61,7 +61,7 @@ describe('approved Signature cards', () => {
   test('shows an empty journal as a dismissible card', () => {
     const onClose = vi.fn();
     render(<StudyJournalModal isOpen onClose={onClose} reflections={[]} />);
-    expect(screen.getByRole('dialog',{ name: 'Study Journal' })).toHaveAttribute('aria-modal','true');
+    expect(screen.getByRole('dialog',{ name: 'Study journal' })).toHaveAttribute('aria-modal','true');
     expect(screen.getByText('0 reflections · 0 JP earned')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button',{ name: 'Back to study' }));
     expect(onClose).toHaveBeenCalledOnce();
@@ -82,25 +82,33 @@ describe('approved Signature cards', () => {
   test('retains setup grade constraints, date validation, rest-day validation and save payload', () => {
     const complete = vi.fn();
     render(<SubjectOnboarding user={{uid:'test-student'}} onClose={vi.fn()} onComplete={complete} />);
-    fireEvent.click(screen.getByRole('button',{ name:'Get Started' }));
-    expect(screen.getByRole('dialog',{ name:'Select Your Subjects' })).toHaveFocus();
-    expect(screen.getByRole('button',{ name:'Continue' })).toBeDisabled();
-    fireEvent.click(screen.getByRole('button',{ name:'English' }));
+    fireEvent.click(screen.getByRole('button',{ name:'Get started' }));
+    // The Sheet's flow (area 12): focus goes to the new step's question; a step that cannot go on yet says
+    // what is missing above Continue and stays (it was a disabled button).
+    expect(screen.getByRole('heading',{ name:'Select your subjects' })).toHaveFocus();
+    fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
+    expect(screen.getByText('Choose at least one subject.')).toBeInTheDocument();
+    expect(screen.getByRole('heading',{ name:'Select your subjects' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('checkbox',{ name:'English' }));
     fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
     fireEvent.click(within(screen.getByRole('group',{ name:'English level' })).getByRole('button',{ name:'Ordinary' }));
     expect(within(screen.getByRole('group',{ name:'English current grade' })).getByRole('button',{ name:'O4' })).toHaveAttribute('aria-pressed','true');
     expect(within(screen.getByRole('group',{ name:'English target grade' })).getByRole('button',{ name:'O8' })).toBeDisabled();
     fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
     fireEvent.change(screen.getByLabelText('Exam start date'),{target:{value:'2000-06-02'}});
-    expect(screen.getByRole('button',{ name:'Continue' })).toBeDisabled();
+    fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
+    expect(screen.getByText('Choose a date after today.')).toBeInTheDocument();
+    expect(screen.getByRole('heading',{ name:'When do exams start?' })).toBeInTheDocument();
     const exam = `${new Date().getFullYear()+1}-06-02`;
     fireEvent.change(screen.getByLabelText('Exam start date'),{target:{value:exam}});
     fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
     for(const day of ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'])fireEvent.click(screen.getByRole('button',{name:`${day}, study day`}));
-    expect(screen.getByRole('button',{ name:'Continue' })).toBeDisabled();
+    fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
+    expect(screen.getByText('Keep at least one study day.')).toBeInTheDocument();
+    expect(screen.getByRole('heading',{ name:'Rest days' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button',{name:'Sun, rest day'}));
     fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
-    fireEvent.click(screen.getByRole('button',{ name:'Save & Continue' }));
+    fireEvent.click(screen.getByRole('button',{ name:'Save & continue' }));
     expect(complete).toHaveBeenCalledOnce();
     expect(complete.mock.calls[0][0]).toMatchObject({ subjects:[{subjectName:'English',level:'ordinary',currentGrade:'O4',targetGrade:'O2'}],examStartDate:exam,restDays:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'] });
   });
@@ -112,7 +120,7 @@ describe('approved Signature cards', () => {
     render(<ChangeSubjectsModal isOpen onClose={vi.fn()} onSave={save} currentProfile={profile} />);
     fireEvent.click(screen.getByRole('button',{ name:'Continue' }));
     fireEvent.click(within(screen.getByRole('group',{ name:'English level' })).getByRole('button',{ name:'Ordinary' }));
-    fireEvent.click(screen.getByRole('button',{ name:'Save Changes' }));
+    fireEvent.click(screen.getByRole('button',{ name:'Save changes' }));
     expect(save.mock.calls[0][0]).toMatchObject({ ...profile,subjects:[{subjectName:'English',level:'ordinary',currentGrade:'O4',targetGrade:'O2'}],updatedAt:expect.any(String) });
   });
 

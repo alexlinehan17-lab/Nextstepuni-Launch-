@@ -316,15 +316,32 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       // rows 1-6 are Q1-Q6, rows 7-15 are Q7(أ)-(ج), Q8(أ)-(ج), Q9(أ)-(ج), rows 16-20 are the grammar Q10-Q14, and
       // row 21 is the composition Q15 (added with its cards, Arabic lane 29 Nov 2026). Reading the printed number
       // as the row filed every Q10-Q14 card on a literature row (210 live cards; coordinator ruling 29 Nov 2026).
-      // Papers before 2021 number Part 2 another way and have no cards yet: they keep the printed number.
+      // Papers before 2021 number Part 2 another way (answer-map labels, the same files): 2012-2019 list Q7 and Q8 as
+      // rows 7 and 8 and Q9(أ)-(د) as rows 9-12; 2020 Higher lists Q7, Q8 and Q9 two alternatives each, rows 7-12. In
+      // both the grammar Q10-Q14 are rows 13-17, and the composition Q15 is row 18 (added with its cards, 8 Dec 2026).
+      // 2010-2011 publish no answer map: they keep the printed number until a sitting there is carded.
       const m = /\bQ(\d+)(?:\(([a-e])\))?/.exec(ref); if (!m) return { fail: 'unreadable-ref', cls: 'inferred' };
       const q = Number(m[1]); const letter = m[2];
-      if (c.year < 2021) return { fileid: fid, cands: [String(q)], cls: 'inferred' };
+      if (c.year < 2012) return { fileid: fid, cands: [String(q)], cls: 'inferred' };
+      if (c.year < 2021) {
+        let row = q <= 6 ? q : q >= 10 && q <= 14 ? q + 3 : q === 15 ? 18 : 0;
+        if (q >= 7 && q <= 9) {
+          const k = letter ? (c.year === 2020 ? 'ab' : 'abcd').indexOf(letter) : -1;
+          row = c.year === 2020 ? (k >= 0 ? 7 + 2 * (q - 7) + k : 0) : q === 9 ? (k >= 0 ? 9 + k : 0) : (letter ? 0 : q);
+        }
+        return row ? { fileid: fid, cands: [String(row)], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
+      }
       if (q >= 7 && q <= 9) {
         const k = letter ? 'abc'.indexOf(letter) : -1;
         return k >= 0 ? { fileid: fid, cands: [String(7 + 3 * (q - 7) + k)], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
       }
       return { fileid: fid, cands: [String(q >= 10 && q <= 14 ? q + 6 : q === 15 ? 21 : q)], cls: 'inferred' };
+    }
+    case 'hebrew-studies': {
+      // Four sections, each restarting at Question 1: the Atlas lists a paper's eight passage questions as "A1" to
+      // "D2", one row per printed question, and a card goes to its own question's row ("2019 HL Section A Q1(a)").
+      const m = /\bSection ([A-D]) Q([12])\b/.exec(ref);
+      return m ? { fileid: fid, cands: [`${m[1]}${m[2]}`], cls: 'inferred' } : { fail: 'unreadable-ref', cls: 'inferred' };
     }
     case 'maths': {
       // An option question prints its letter after the number ("Q9A(a)", "Q6B"); the Atlas lists the options as their

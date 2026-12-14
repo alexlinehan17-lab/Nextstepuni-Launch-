@@ -1,0 +1,221 @@
+{
+  "at": "2026-12-03T18:03:49.635502+00:00",
+  "status": "PASS_SIX_SOURCE_PROPOSALS_CONTEXT_FILINGS_SHARED_CONTROL_EXTENSION_AND_RUNTIME_PENDING",
+  "pins": {
+    "cards-source-proposal.json": "4b74a2adccbfdd6e3056bb55878700894a12f3d836a27261cb45496176e37b50",
+    "assessment-contracts.json": "1d45a1722e5153d7797fecfbe1b51054f66fc5b9f7872ad49a3fb341059ce923",
+    "regions.json": "2909e3aa37adff121ed9686e76398652a06fbff29d9fe90d5a23ef1d4c38e4e1"
+  },
+  "boundaryFreezeSha256": "adfc4a9485eec2ba6b9d8db8b9f0cd9f5044269ad940ac8d60b694a8558bcb1b",
+  "filings25CategoryFreezeSha256": "e9ea13308d71ec8518cb2e74db0381cb7eda3fbf5045f232b3900d3219982b21",
+  "authorBoundarySha256": "ec034c4fc1abd0be3a171e3957d1726a3c8afd85dba796902eb955d210de5694",
+  "authorFilingsSha256": "fc44d24ada36dd9a73b05a6bdaea1ca6cd86aced7abf27264be4e9b2b9d81ffd",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "t4ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ia-question.png",
+      "sha256": "f106d9223fb6baa80b267a534f3b1e5331b6797a1ce80d6e673a613c90507531",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ib-question.png",
+      "sha256": "5d69483b5739220aa23d8f9c834b15aecd1d8329cb1a20dec39b142d55ba43ce",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4ii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ii-question.png",
+      "sha256": "9c9ba20203a8f581a17b64c3794e6359e23607887ad30b378f04fbf71fe3a3d9",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iiia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iiia-question.png",
+      "sha256": "2b69572a05fde32c752070979fdaa4b8dc5faf6b4db63a9f4793e2c240831703",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iiib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iiib-question.png",
+      "sha256": "04b216f0bcb8e5db6203a97d788cf64e64fe741eebb5f33b4c9938950c7202c4",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iv-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iv-question.png",
+      "sha256": "67d730b56f4b732ba24eb8c4ce4f308669f3e4968ca986902732e93ff7dfaac4",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4ia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ia-scheme.png",
+      "sha256": "cebd26dc82ba6dec76f84ceb5768b3558d3dbef280da28fdd3fca89cbb323ecc",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ib-scheme.png",
+      "sha256": "81843978d1d0f46992793befdc9df2b85b1cabf6aa4c04878418e77428fdef6f",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4ii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4ii-scheme.png",
+      "sha256": "2f1073f4f553e107e494fb5351c16f858f21f07f6cc3029cd3ad2fdc8b892c95",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iiia-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iiia-scheme-1.png",
+      "sha256": "e54c9e7de01c1fb0b8688152b7820fc56ae1d5858dc15ee131f2e899bf801064",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iiia-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iiia-scheme-2.png",
+      "sha256": "310fa4365300859fcc1b27955ebffa3ed8c15e9731c8aafaf80e250dd3c21613",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iiib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iiib-scheme.png",
+      "sha256": "b9010a741201386c1972b6fb2a16da216c2f146acacd4022059c5241e6b08b13",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t4iv-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iv-scheme.png",
+      "sha256": "b3ff73ca8e0a1c94734bc4c01e0c9c62e74174dcdb48ab1eaa596fe0a320dc26",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 19,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t4ia",
+      "totalMarks": 35,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        12,
+        12,
+        11
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "published flexible whole-response maxima with exact printed descriptor"
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "totalMarks": 15,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: The Emperor is Tiberius.",
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        8,
+        7
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "published flexible whole-response maxima with exact printed descriptor"
+    },
+    {
+      "id": "clas-2011-hl-t4ii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationCount": 5,
+      "assessmentSourceContract": "published flexible whole-response maxima with exact printed descriptor"
+    },
+    {
+      "id": "clas-2011-hl-t4iiia",
+      "totalMarks": 40,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "published flexible whole-response maxima with exact printed descriptor"
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "totalMarks": 10,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": null,
+      "allocationCount": 0,
+      "assessmentSourceContract": "whole10 unpriced reference guidance; no invented component prices"
+    },
+    {
+      "id": "clas-2011-hl-t4iv",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "published flexible whole-response maxima with exact printed descriptor"
+    }
+  ],
+  "contextReconciliation": "Sejanus(b) exact neutral Tiberius identity; no sibling35mark career command. All other tasks independently complete. Livia(a) full ordered PDF8/9 guidance retained.",
+  "all25Categories": "All25 source dispositions in e9ea applied. Exact developed-point descriptors, comparative both-emperors/atleastthreechosen-oneother, Livia at leastoneeach and generalvalidotherpoints preserved.",
+  "filingsDecision": "All six original asks canonicallegacy4 and discoveryPowerIdentity, each source-derived reason recorded. Incidental funeral reference does not change Augustus task filing.",
+  "sharedControlRequirements": [
+    "FIVE10 allocations with comparative qualifications, without invented3+2 split.",
+    "Three developed points before12,12,11; Four points,at leastone on each emperor beforefour10s; Four developed points before13,13,12,12. Literal original header text retained; no parser-driven rewrite.",
+    "Tacitus/Livia(b) whole10 opinionANDexplanation unpriced reference, no invented5+5, partialbands or automaticnumericcredit."
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts/control warnings and proposed filings were visible in STATUS summaries; no blindness claim. Original paper3 andscheme8 were incidentally actually viewed during Topic3 review; scheme9 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. Five allocation tasks need acceptedshared2011 extension; five-maxima and descriptor variants require further sharedowner proof. Reference task needs its own canonical/runtime/approved UI check. No runtime import, UI completion, native-device or live claim."
+}

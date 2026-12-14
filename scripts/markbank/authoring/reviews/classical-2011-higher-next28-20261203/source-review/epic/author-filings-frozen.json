@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-03T17:52:14.981725+00:00",
+  "status": "AUTHOR_TOPIC6_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "feae3f3272fd056094ecb974049243c765afd8fb1103d725bb05ea68f8d133b2",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "sourceExposureQualification": "Fourfulloriginalpages actual/inherited-byte-exact. AdjacentTopic5/7originalcontent visible. Priorcoarsecatalog2011Topic6WorldofHeroes exposuredisclosed; no currentauthored/runtime/per-questionfilingfile orpeer consulted.",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t6ia",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Odysseus Phaeacianepisode inHomer epic, nohistoricmilitarytask."
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Odysseus characterandPhaeacianwayoflife inOdyssey; narrativeheroicidentity notgenericphilosophy."
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Anchises literaryrole inAeneid, notfunerarytaskfromUnderworldreference."
+    },
+    {
+      "id": "clas-2011-hl-t6iib",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Fatherhoodrelationships inAeneid acrossfullheroicnarrative, nothistoricalfamily-politics."
+    },
+    {
+      "id": "clas-2011-hl-t6iii",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "ComparativeOdyssey/Aeneidheroicvoyages, fullbothtexts notgenericmythologyretelling."
+    },
+    {
+      "id": "clas-2011-hl-t6iv",
+      "topicId": "classical-studies-legacy-6",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "PrimaryoralepicfeaturescomparedbetweenTainandOdyssey, literaryepicformnotseparatewarfare/mythologytask."
+    }
+  ]
+}

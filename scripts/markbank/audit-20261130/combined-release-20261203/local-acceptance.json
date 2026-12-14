@@ -1,0 +1,373 @@
+{
+  "at": "2026-12-03T19:00:29.482813+00:00",
+  "status": "PASS_COMBINED_REVIEWED_SOURCE_CANONICAL_RUNTIME_COMPONENTS_AND_LOCAL_CHECKS",
+  "releasePr": 516,
+  "mainIntegratedOnce": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "mainIntegrationMethod": "Current main is an exact ancestor of reviewed Athens integration parent378947; merge of that parent brings current main into this carrier. No unrelated design branch. Remote main checked unchanged at finalization.",
+  "reviewedAthensParent": "37894721286229b67030d0c8714ca5fb57105e65",
+  "previousBusinessHead": "65979e789a1ac25ef560b84886d71999b5baf035",
+  "currentCarrierBeforeMergeCommit": "ff34882d459a182e768a0df529e29b8ba28cafd0",
+  "counts": {
+    "decks": 95,
+    "subjects": 55,
+    "cards": 81679,
+    "classical": 737,
+    "business": 2163,
+    "addedClassical": 6,
+    "changedBusiness": 31,
+    "unchangedPreviousFullObjects": 81642
+  },
+  "allPriorIdsRelativeOrderAndWholeObjectsExceptReviewedBusinessPreserved": true,
+  "tests": {
+    "vitest": 1327,
+    "suites": 28,
+    "nodeProvenanceTests": 19,
+    "appTypes": "PASS8GiB",
+    "testTypes": "PASS12GiB after restoring four exact-index sparse JSON fixtures",
+    "lint": "PASS"
+  },
+  "generated": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "e5116e909361e415dd1b05e33d0db4de1615c7ec5d09f08b284706858c37a015",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "components/MarkBank/cards/business/higher.ts",
+      "sha256": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "components/MarkBank/cards/business/ordinary.ts",
+      "sha256": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "sha256": "43b2f12997d65540233a25ac1d54455b8ee09b9d282506eb9d40f1badff2a903",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "sha256": "f88184b663b6de2da4475593dea0f7bc9170b2ef86d5ade7ab9d3dbf028c8882",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "8a5df6a23095643fbd490dfd88ad7dc9238e46685b40428f7672dfd9cc019ffc",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "data/atlasModel/business.json",
+      "sha256": "81ff08828ed9a687160f27ce55ad65ebe30319942c6bfbfdc96a01beb8620911",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "data/atlasModel/headings.json",
+      "sha256": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "sha256": "575fc679545d01c1574ded2c2b12d39cd1c8f6184f2223de8ca94809af844438",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "test/fixtures/studyclixModelTopicDifferences.json",
+      "sha256": "b67ac9ae7a22e0ed5d25de0652aa550393688882b76b93172e24390232dbf59c",
+      "canonicalRebuildExactReviewedAthens": true
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "sha256": "2a87ea051465e642630ad2d172be17a76b5a90f13e15edc64c0efd79ff773612",
+      "canonicalRebuildExactDisjointReviewedCoverageUnion": true
+    }
+  ],
+  "historicalFailures": "Initial sparse-source and figure missing builds rejected by zero-drop guard; source paper alias failure, transient low disk and sparse test fixture failure retained. No rejected compiler output committed.",
+  "approvedReviewInheritance": "Exact reviewed Business31, Music132 bindings,518 twoAthens/520fourAthens, published allocations314, guard517 and serving514 patches retained and independently bound.24 frame paths unchanged; no new visual claim.",
+  "remaining": [
+    "Independent immutable carrier acceptance",
+    "All required latest-head CI including approved serving browser review",
+    "Serialized production merge after515 owner+peer live",
+    "Owner and independent whole runtime/source live verification"
+  ],
+  "evidence": [
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/athens-acceptance.json",
+      "sha256": "d345a0961d5c811457ac8fb94f144e76ab1bac37fbc4a36f4af6d5b19ef49064"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/athens-canonical-to-approved-fixtures.json",
+      "sha256": "db58f4e2f38d30b6d262eaa89e8d25d7690c11e63aba2896686a9d63843510cf"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/borrowed-directory-detachment.json",
+      "sha256": "1a3409541f0bc53fba9b0b2ee78e6e1d5234c9cd3e5d22a7db5c4282e8742ff1"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/borrowed-figure-detachment.json",
+      "sha256": "6bf117b97247fa659556bb9dd4552224e32d67c25b24b3c9c7398de636e5a628"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/business516-65979-all-ci-complete-20261203.json",
+      "sha256": "73fcb68b69a33e9d59107121637dda6911bb2e46261909665275ad7411c1ec7f"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/atlas-presence.log",
+      "sha256": "f3afcfec059173bf5325d52fe0b329a0676aee77495ebb6e95ab84d8c334d865"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/atlas.log",
+      "sha256": "c5c499326b57e041bccdb546076aee988554ea384a3cb4104c349b766730afbc"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-baseline.log",
+      "sha256": "18b629fb0f606f7aedd1599370edc73311672a19daf82e75f360e13c1d61775e"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-deck.log",
+      "sha256": "9ded0de1ba77a092fd75e41e3585022433853d7629f2b0b01280d0040d694701"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-measurement.json",
+      "sha256": "30a9cc4a9e06b11db101a93fd5822e6125474751f497e37b0efad2ac35bc6c82"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-baseline.log",
+      "sha256": "c6d1496bdf777cdef1c65341faf9b27e1ba296397ebd8e2829937981b543abc5"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-deck.log",
+      "sha256": "48a32c7f8c524dbc1bb10828e9d4817335ea2201756e98e2fab057517d52a062"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-measurement.json",
+      "sha256": "f7f0e2874e1eb83f8843a47eb959a0ebaa98c48ce516acbbc59f9639ac3291cf"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/parity.log",
+      "sha256": "4914008ccf02eb17fecfa823b13bb409e471bd8b0c0c01bd8eee69c6df9161ff"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-checks.json",
+      "sha256": "f70b73aba9260eadecb520c87994115dfb5630fb3906a0be92b831d7ae795f9e"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-figures-second/classical-deck.log",
+      "sha256": "5ef982d9debecef3a7ed85f5eccfba1ae563243508a91326619380b4cb3443fb"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-figures-second.json",
+      "sha256": "c3ce3e05bca91a2ecc0ea0c2321a5857efe2c53bbfb451bf6f38c561ad07fc53"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-paper-third.json",
+      "sha256": "b97bd33785d37d639c9cbc9edef07fd4163a71f1571ddbbcb3058cc5a8980972"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-paper-third.log",
+      "sha256": "1e9af682c63cfa3dabcd918968723781f8efe5f77c6de536ed73b441edde4240"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-source-initial/classical-deck.log",
+      "sha256": "ff714dca676a15dbfda71244bf629897cd332fedc30bd6e6953b6d4913140826"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-source-initial.json",
+      "sha256": "2e7e9916af2f73dc95a7baf8168642640df249f2c7abb66ad173fbe3742841fc"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/classical520-3789-independent-approved-inheritance-20261203.json",
+      "sha256": "11032c3961c70ff7dae89691256e1df4223b4d228e75fc6be3a1e056dce5cbd8"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/combined516-canonical-20261203.py",
+      "sha256": "6c4c3e850ae42aa92a24c48fa6b6d2abcad700e87338e6b01c389fad0cde4e0c"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/combined516-canonical-successor-20261203.py",
+      "sha256": "06e285a07817955860eecf970de9b0293645a9eeb5987c45e24d2f20a7a9b1dc"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/combined516-local-checks-20261203.py",
+      "sha256": "be0ecb5ae0281af7dfc8149e94bbe0904d19272af9054cdc7410a954f484e9c4"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/combined516-restore-test-figures-20261203.py",
+      "sha256": "82143d41aa108b802707ad367c5d1a067fcdd8b441296f38039c2cf4b8aa1afb"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/compiler-figure-restoration.json",
+      "sha256": "ea2b71efda5633ac262bc0d93bb2a24ab91296c656f0a4b3e511574cee125449"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/component-provenance.json",
+      "sha256": "372d994a033bec15bd3742f5f3f404a4155623113a730b19506e468e5e7832d5"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/finalize-local.py",
+      "sha256": "3dd5f694eaaf387ccf8fa233b8e68eb7b9bc262af609826cbe166b771c1cc375"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/historical-log-location.json",
+      "sha256": "5871b82556981036183e0c91f6776e77d994ee2c55db6b39d50611c0bfb03422"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/business516-65979-independent-portable-successor-binding-20261203.json",
+      "sha256": "2d549ba7ea1d59ab95c6e19afa2d99fb1df69b9948db6153c7e2d337d2b6683e"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/classical518-1574-independent-final-main-binding-20261203.json",
+      "sha256": "04a4f5c5cb8de700226df05e8fb2aac98e82f816be1ef00e9090bf426dbb4480"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/classical518-806e-independent-owner-whole-binding-20261203.json",
+      "sha256": "c020814e1bf970e8baf9fbe18c512db0db595e9543bb12d626d67cdc1bb06960"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/classical520-3789-independent-commit-binding-20261203.json",
+      "sha256": "431b5711143cc9b0891eb73c521a462729dcb8dd9ea344cc95ada3450d2a3908"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/classical520-3789-independent-runtime-delta-20261203.json",
+      "sha256": "5af0712807c90278bd5324a4673d9d1020a888d06caf03569e12f2201370835b"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/crop517-0b3f-independent-review-20261203.json",
+      "sha256": "916f6ccec85291f2e23efea5da73f6b60bbc603233bab131160e71f0936260d3"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/music511-main4bc-independent-merge-diagnosis-20261203.json",
+      "sha256": "00888fbbce8733967c17fdcb6c10e567ed27a35da37e75fe0043c89c3e138ba4"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/published-allocations1fe1-independent-evidence-successor-20261203.json",
+      "sha256": "97a15412e8c55c50454c13ff8677dcdbc308d5c65989407b8a68f715b7ab9834"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/independent/published-allocationsd087-independent-owner-whole-binding-20261203.json",
+      "sha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/app-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/required-and-affected-tests.log",
+      "sha256": "ef6da1daa50f85146e14ca90c48c998ffcf881ec7930993d3d7940121b50e84f"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/serving-provenance.log",
+      "sha256": "62d1115097b50740768b26b6c4dab4c07dc916687c246e9b5d9432eaef6e7d67"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/test-types.log",
+      "sha256": "1cf3c212447d884a29510ad0cba7fdfad359ac66a8cb0689509fc2ae5281e4cc"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks.json",
+      "sha256": "48cd4e59f02ca9c48e082a5954374d26c5a3bd7785101e504256e605f4fa8e7e"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/merge-athens-after-detachment.log",
+      "sha256": "6eda2f88b9f008a0729c65cbfb2bb115eb3ba14ef88c2cf94f07622cbad46ca9"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/merge-athens-after-figure-detachment.log",
+      "sha256": "712308e5b5ed81a482215a0218cd73dccef92d0bc58883d37e55094be230f3c7"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/merge-athens.log",
+      "sha256": "ed6e7b95bc280cf03d9ae305073ff5916606969926cb09b313ce093f83330d0d"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/overlay514-ci-acceptance-20261203.json",
+      "sha256": "ab9540ad83f51afff098182af3e519487d99d8e98c66119b15a4b8d7ed19b40e"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/overlay514-exact-carrier-input-20261203.json",
+      "sha256": "19ee0235687930ee1f98ab54598918d6e248b6209f33cfd42f908a36dd2ec100"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/paper-inputs.json",
+      "sha256": "d9afe20a73de52db48d5be4baf09755ed493494684c793df17894fc3aad98f73"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/reviewed-inputs.json",
+      "sha256": "6d967c067df44208bff51be4cc0775e0a6bae8d7bb7ba88007dd223ce7d0df42"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-after.json",
+      "sha256": "f91247617c6f45e302ea87e012e8efe4b2676e4261998ced4e61577c78d297ae"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-before.json",
+      "sha256": "1661116de0f5d4dd0efb30762f0ce4263a53e376e2f19c423ca535a14a0c7e80"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-main-fc47/runtime-after.json",
+      "sha256": "f91247617c6f45e302ea87e012e8efe4b2676e4261998ced4e61577c78d297ae"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-main-fc47/runtime-before.json",
+      "sha256": "1f259698d544d3284d5497eb26744019a3476999dd04c31e08322725554b0a43"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-main-fc47/runtime-preservation.json",
+      "sha256": "9fc910c64ced49f93960b50254be9c31542507336af5ad312827fff6b8b1ee9a"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/runtime-preservation.json",
+      "sha256": "ce28d5a99d044dd8c1b000c33b70a6526934ea03aa9750d61f42da067aecbc8a"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/serving-source.json",
+      "sha256": "1b8386e74df8e0fc9944c3332e478c400d6042bd179200299ce5797173c9cdcc"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/source-text-restoration.json",
+      "sha256": "44f6ddbb56d548d004a0f48daa0b5aab30a1d0f6d709fafee7adc97d9afca4ca"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/temporary-source-alias-cleanup.json",
+      "sha256": "27a92a6dd114e44e170f07159534056487fe72b4c9d8fa83f6a3e11fd40496d8"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/test-figure-inputs.json",
+      "sha256": "64c501ba81f8b6466ac1ddb1d4ab669751f3d92c08bffbd43442f6ad7b1a155d"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/test-type-fixture-restoration.json",
+      "sha256": "bd5d8d86db998f7b47160856d66fabd01228577cfe5b557345fe9f6a6022cfe6"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/test-types-successor.json",
+      "sha256": "260230d81f9478baa1b71a84fb8e6ccfb275cfdd9b2840fb60c03d01090795f1"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/test-types-successor.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/verify-components.py",
+      "sha256": "f7e242fbe8be0343b07ec2d4489b402d8859907d2876e5cfd2ef0f9f04891d2b"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/combined-release-20261203/verify-runtime.mjs",
+      "sha256": "c8af9e5558c401744eed488724ab5144e002a8fbb46975e9177837e302ce25a6"
+    }
+  ]
+}

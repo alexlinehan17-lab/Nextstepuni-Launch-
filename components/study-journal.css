@@ -1,0 +1,15 @@
+/* The Study journal on the shared Sheet (area 12, 29 Nov 2026). Tokens only. */
+.sj-sheet .sj-over { margin: 0; color: var(--ink-muted); }
+.sj-sheet .sj-sum { margin: 0; }
+.sj-sheet .sj-private { margin: 0; text-align: center; }
+.sj-filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+/* The filters wrap in a row, as today: each as wide as its words. */
+.sj-filters > .ui-choice--compact { width: auto; padding: 0 var(--space-3); }
+.sj-empty { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) 0; }
+.sj-empty > * { margin: 0; }
+.sj-group { margin-top: var(--space-4); }
+.sj-group > .t-label { margin: 0 0 var(--space-2); color: var(--ink-muted); }
+.sj-entry { padding: var(--space-4) 0; border-top: 1px solid var(--hairline); }
+.sj-entry header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-2); }
+.sj-entry h3 { margin: 0; }
+.sj-entry > p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }

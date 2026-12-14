@@ -65,8 +65,11 @@ const PEAKS: PeakConfig[] = [
   { id: 'exam',   label: 'Exam',   baseLeft: 850, baseRight: 1080, summitX: 970, summitY: 160, snowColor: '#F5BFB0', flagColor: '#D85F47', seed: 197, silhouetteStroke: 1.9 },
 ];
 
-const SERIF: React.CSSProperties = { fontFamily: "'Source Serif 4', serif" };
-const SANS: React.CSSProperties = { fontFamily: "'DM Sans', system-ui, sans-serif" };
+/* The one typeface (area 15, 2 Dec 2026): the world names and the percentages were in the serif, the counts in DM Sans.
+   Numbers in the system's number style: regular weight, tabular digits. The drawing itself is unchanged. */
+const NAME: React.CSSProperties = { fontFamily: 'var(--font-ui)' };
+const NUMBER: React.CSSProperties = { fontFamily: 'var(--font-ui)', fontVariantNumeric: 'tabular-nums', letterSpacing: '-0.03em' };
+const SANS: React.CSSProperties = { fontFamily: 'var(--font-ui)', fontVariantNumeric: 'tabular-nums' };
 
 /** Seeded pseudo-random in [0, 1). Same seed → same value, every render. */
 function seededRand(seed: number, k: number): number {
@@ -319,9 +322,8 @@ export const MountainLandscape: React.FC<MountainLandscapeProps> = ({ progress, 
               y={poleTopY - 10}
               textAnchor="middle"
               fontSize="13"
-              fontWeight="500"
               fill="var(--mountain-ink)"
-              style={SERIF}
+              style={NAME}
             >
               {p.label}
             </text>
@@ -352,9 +354,8 @@ export const MountainLandscape: React.FC<MountainLandscapeProps> = ({ progress, 
               y={412}
               textAnchor="middle"
               fontSize="22"
-              fontWeight="500"
               fill="var(--mountain-ink)"
-              style={SERIF}
+              style={NUMBER}
             >
               {pct}%
             </text>

@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-03T16:55:32.340Z",
+  "status": "PASS",
+  "unchangedFullObjectsAndOrder": 700,
+  "added": [
+    "clas-2011-hl-t1ia",
+    "clas-2011-hl-t1ib",
+    "clas-2011-hl-t1iii",
+    "clas-2011-hl-t1iv"
+  ],
+  "runtime": 704,
+  "sourceFixtureSha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+  "helperSha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+  "checks": [
+    {
+      "label": "valid",
+      "expectedBuilt": 704,
+      "expectedDropped": 0,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/compiler-valid.log",
+      "logSha256": "208455cc69e71d1d230a6e5c9d766055f04c957b797a06e19a3932243794fa31"
+    },
+    {
+      "label": "allocation-order",
+      "expectedBuilt": 703,
+      "expectedDropped": 1,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/compiler-allocation-order.log",
+      "logSha256": "e5653887f3d8b70bee0446e2549c32baba7173b9c27a3a21883347820225d1a8"
+    },
+    {
+      "label": "source-header",
+      "expectedBuilt": 703,
+      "expectedDropped": 1,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/compiler-source-header.log",
+      "logSha256": "e5653887f3d8b70bee0446e2549c32baba7173b9c27a3a21883347820225d1a8"
+    },
+    {
+      "label": "one-allocation",
+      "expectedBuilt": 703,
+      "expectedDropped": 1,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/compiler-one-allocation.log",
+      "logSha256": "e5653887f3d8b70bee0446e2549c32baba7173b9c27a3a21883347820225d1a8"
+    },
+    {
+      "label": "restored-valid",
+      "expectedBuilt": 704,
+      "expectedDropped": 0,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/compiler-restored-valid.log",
+      "logSha256": "208455cc69e71d1d230a6e5c9d766055f04c957b797a06e19a3932243794fa31"
+    }
+  ],
+  "priorLabInputs": {
+    "scripts/markbank/authored/classical-studies.json": "3cf3f7042f6404c1c38f770b1b8d71b17f622fa7310af6fda6db0806729bfa8d",
+    "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+    "components/MarkBank/cards/classical-studies/higher.ts": "45ca036cf43f57cc960e2a37e337ed692f0e5e62e0fff3e26522fc47a93eef90",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "a8ec5854c1394b34b6ce83e77d1a2377130fca0927fd7bb78c012a7bb444e1d0",
+    "components/MarkBank/cards/sizes.json": "a74215e10c6fa4248b3f0b45ea6dc27ddc3f40598006ed1a53dd62a6d4af0581"
+  },
+  "scope": "Four isolated compiler fixtures and one unchanged 2010 control. Every previous full object preserved. All laboratory files restored byte-exact in finally; production authored files unchanged."
+}

@@ -7,7 +7,9 @@ export type QuestMetric =
   | 'module-start' | 'module-complete' | 'specific-module'
   | 'study-session' | 'debrief' | 'timetable-block'
   | 'topic-update' | 'mock-entry' | 'streak-hit'
-  | 'innovation-zone' | 'strategy-use' | 'subject-session';
+  | 'innovation-zone' | 'strategy-use' | 'subject-session'
+  // Journey Points (4 Dec 2026): the daily quest sends students into the practice tools.
+  | 'markbank-cards' | 'markbank-due' | 'atlas-question' | 'daily10';
 
 export interface QuestDefinition {
   id: string;
@@ -65,6 +67,11 @@ export const PERSONALIZED_TEMPLATES: PersonalizedQuestTemplate[] = [
   { id: 'p-session-long', titleTemplate: 'Study for 2 sessions', descTemplate: 'Two focused sessions build real momentum', metric: 'study-session', target: 2, rewardPoints: 35, condition: 'has-subjects' },
   { id: 'p-topic-review', titleTemplate: 'Review your weakest topics', descTemplate: 'Update your confidence in Syllabus X-Ray', metric: 'topic-update', target: 3, rewardPoints: 30, condition: 'has-shaky-topics' },
   { id: 'p-mock-log', titleTemplate: 'Log a mock result', descTemplate: 'Track your progress with a mock exam entry', metric: 'mock-entry', target: 1, rewardPoints: 30, condition: 'has-subjects' },
+  // The practice tools (Journey Points, 4 Dec 2026): the quest draws from every area that pays.
+  { id: 'p-mb-cards', titleTemplate: 'Try 10 Mark Bank cards', descTemplate: 'Ten real exam questions, marked against the scheme', metric: 'markbank-cards', target: 10, rewardPoints: 30, condition: 'has-subjects' },
+  { id: 'p-mb-due', titleTemplate: 'Clear your Mark Bank reviews', descTemplate: 'The cards due back today, before they pile up', metric: 'markbank-due', target: 1, rewardPoints: 25, condition: 'has-subjects' },
+  { id: 'p-atlas-weak', titleTemplate: 'One Topic Atlas question in {subject}', descTemplate: 'A past question from a shaky topic, done on paper and marked', metric: 'atlas-question', target: 1, rewardPoints: 30, condition: 'has-shaky-topics' },
+  { id: 'p-daily10', titleTemplate: 'Finish the Daily 10', descTemplate: 'Ten past questions from your weakest topics, in Paper Trail', metric: 'daily10', target: 1, rewardPoints: 25, condition: 'has-subjects' },
   // ── Junior Cycle personalised templates (mirrors senior 1:1 — JC voice) ───
   { id: 'p-jc-study-weak', titleTemplate: 'Hit {subject}', descTemplate: '{subject} has some shaky bits — give it a proper go', metric: 'subject-session', target: 1, rewardPoints: 30, condition: 'has-shaky-topics', curriculum: 'junior' },
   { id: 'p-jc-timetable-2', titleTemplate: 'Knock out 2 timetable blocks', descTemplate: 'Stick to the plan today — two blocks done', metric: 'timetable-block', target: 2, rewardPoints: 35, condition: 'has-subjects', curriculum: 'junior' },

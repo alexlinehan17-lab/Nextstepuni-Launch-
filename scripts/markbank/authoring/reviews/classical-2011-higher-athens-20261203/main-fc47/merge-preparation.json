@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T18:05:38.948272+00:00",
+  "head": "806e48af53ce8a71aa71f104e3754315b4eada25",
+  "incomingMain": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "mergeReturn": 1,
+  "conflicts": [
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/markBankCardPreservation.test.ts"
+  ]
+}

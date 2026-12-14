@@ -1,7 +1,20 @@
-/** Keep both pages painted until the bloom and its content have settled. */
+/**
+ * One screen of the study room replacing another: Pause, Back to study, the breathing guide opening and
+ * closing, the finish arriving when the clock runs out. The owner, 29 Nov 2026: "I miss the animation and
+ * woosh sound effect from before that happens when we switch between these screens." So the change is
+ * main's again: the new page grows in a circle from the pressed button over 850 ms while the old one dims,
+ * its pieces ([data-study-arrive]) rise in one after another, and the character travels between its two
+ * places (850 ms there, 620 ms back); with reduced motion, a 120 ms fade and no travel.
+ * What he asked to be rid of on 28 Nov ("you can see the previous screen pop up in the background", "a bit
+ * after the button is clicked also") stays fixed: the animations are cancelled by the caller's effect
+ * cleanup, in the same commit that hides or removes the old page, never before it (that put the old page
+ * back at full strength for a frame); each page is its own stacking context (study-motion.css); focus
+ * returns without the keyboard ring after a press (useModal's placeFocus, in the callers).
+ */
 export function animateStudyChange({ from, to, origin, reduced, returning = false, fadeOut = false, mascot, onFinish }: {
   from: HTMLElement;
   to: HTMLElement;
+  /** Where the change was pressed: the circle grows from here. */
   origin: { x: number; y: number };
   reduced: boolean;
   returning?: boolean;
@@ -58,9 +71,18 @@ export function animateStudyChange({ from, to, origin, reduced, returning = fals
       }
     }
   }
-  const clean = () => { window.clearTimeout(settleTimer); animations.forEach(animation => animation.cancel()); restoreMascot(); };
+  let lateClean = 0;
+  const clean = () => { window.clearTimeout(settleTimer); window.clearTimeout(lateClean); animations.forEach(animation => animation.cancel()); restoreMascot(); };
   if (!pending.length) { onFinish(); return () => {}; }
-  const finish = () => { if (!cancelled) { cancelled = true; clean(); onFinish(); } };
+  const finish = () => {
+    if (cancelled) return;
+    cancelled = true;
+    window.clearTimeout(settleTimer);
+    onFinish();
+    // The caller's cleanup cancels the held frames as the old page goes; this only catches a caller
+    // that never re-renders, and never while the old page is still shown (that would be the flash).
+    lateClean = window.setTimeout(() => { if (!from.isConnected || from.closest('[hidden]')) clean(); }, 500);
+  };
   // Some background browser windows suspend animation timelines. The real
   // clock and the next screen must not remain blocked waiting for a repaint.
   const settleTimer = window.setTimeout(finish, longest + 200);

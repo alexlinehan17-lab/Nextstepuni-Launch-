@@ -13,6 +13,7 @@ import { getWeeklyChallenge, type WeeklyChallengeDefinition } from '../weeklyCha
 import { type StudySessionRecord } from '../utils/strategyRegistry';
 import { normaliseWeeklyChallengeJP } from '../journeyEconomyConfig';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
+import { isLoggedSession } from '../utils/loggedSession';
 
 export interface WeeklyChallengeState {
   /** Null when no challenge is available for the user's curriculum level
@@ -85,7 +86,8 @@ export function useWeeklyChallenge(uid: string | undefined): WeeklyChallengeStat
       setIsClaimed(!!rewards[challenge.id]);
 
       // Filter sessions to current week
-      const weekSessions = sessions.filter(s => s.date >= weekStart);
+      // Logged sessions (Already studied? Log it) count in every total but not towards weekly challenges.
+      const weekSessions = sessions.filter(s => s.date >= weekStart && !isLoggedSession(s));
 
       // Compute progress based on metric
       let progress = 0;

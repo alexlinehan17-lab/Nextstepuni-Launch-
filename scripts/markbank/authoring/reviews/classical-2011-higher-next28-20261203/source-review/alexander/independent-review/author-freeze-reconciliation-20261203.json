@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T17:28:55.846849+00:00",
+  "status": "PASS_SOURCE_BOUNDARY_AND_FILING_FREEZE_AGREEMENT_PROPOSALS_PENDING",
+  "independentBoundarySha256": "ece30d27a505baa260df7f4c391a9ae5614cb921ca5ebfb43f2380416b65b96a",
+  "independentFilingCategorySha256": "60d7c8e4a7e75a3e1ae4501419aa6c2c4201947be548627d09b8fdc790e6cf2f",
+  "authorBoundarySha256": "8c2a807a41b9a9a7c16e05120cd0b3745f2e1b4cf628e2a674d6aa4acc72d9a9",
+  "authorFilingSha256": "29a3f1ce502628c2e2a5a179e96ca32ad232bfe1111cd4fd4407930572953daf",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "marks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "marks": 10,
+      "publishedAllocations": null,
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "marks": 40,
+      "publishedAllocations": [
+        14,
+        13,
+        13
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "scopeContextAndQualificationsAgree": true,
+      "canonicalAndDiscoveryAgree": true
+    }
+  ],
+  "qualifications": "Allseven agree onscope/marks/allocations, fullArrianquote, either-orDariusaccounts, Olympiasplusopenguidance, Aornos(b) neutralcontextwithout(a)command, fullanalyticalguidance andglobalvalidotherpoints. Printed600feet/three days retained as source, no historicalfactcorrection.",
+  "independence": "Servingoriginalboundaryandfilingfreezes predate this first reading ofauthorfreezes. Authorfiles declare independent original-first preparation. Their filingfile timestamp17:22 follows Servingpublication17:20 but authorstates noindependentcomparison/currentTopic2map; no claim about unseen authoractivity.",
+  "limits": "Only independentlyderivedsourceboundaries andfilings agree. No seven-card proposal, source-region binding, concreteassessmentcontrols, runtime,approvedUIorliverelease acceptance."
+}

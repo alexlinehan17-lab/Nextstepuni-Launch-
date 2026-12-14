@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-03T18:58:10.725490+00:00",
+  "reason": "Only four sparse-omitted tracked JSON imports; no code or test assertion changed. Original failure retained.",
+  "files": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/cards.json",
+      "sha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+      "exactIndex": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json",
+      "sha256": "d869a2abefdc558bdfd7996ffa43afb8d649da67e80d6b6b943dff83bab101ad",
+      "exactIndex": true
+    },
+    {
+      "path": "scripts/markbank/lithuanian-context-20261202/before-card.json",
+      "sha256": "0ff2e30da5ee1eccb25aaf6f425e709139ce4d9fb61722e039a3da71f4caecf0",
+      "exactIndex": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/maths-boundaries-20261201/review.json",
+      "sha256": "ee27d458bffcc7f3c792d0ee4e5677f8a366d47e30eb573357d6c062898405ad",
+      "exactIndex": true
+    }
+  ]
+}

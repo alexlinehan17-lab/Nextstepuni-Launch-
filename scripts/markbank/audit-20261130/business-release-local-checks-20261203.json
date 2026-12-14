@@ -1,0 +1,257 @@
+{
+  "at": "2026-12-03T16:08:41.639217+00:00",
+  "status": "PASS_BOUNDED_BUSINESS_LOCAL_RELEASE_CHECKS",
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "cards": 2163,
+  "reviewedFullObjectsChanged": 31,
+  "otherFullObjectsAndPresentationUnchanged": 2132,
+  "explicitReferenceCards": 18,
+  "broader209HeuristicIncluded": false,
+  "productFileHashes": {
+    "components/MarkBank/cards/business/rubric-authored.json": "34bfa93a0ac4ebd41447b6b856f4ddd9b0a06530a8fca8a31653f2b7b9e2e4c2",
+    "components/MarkBank/cards/business/deferred-authored.json": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+    "components/MarkBank/cards/business/rubric.ts": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+    "components/MarkBank/businessRubric.ts": "ad96f66a5b8b102476fc260e4ad04da299cc22916a892421dc4166b91b96ba77",
+    "components/MarkBank/BusinessRubricPanel.tsx": "c26129d044f022ef3c67d016c03e679e1dffd347a00cd11c2b48d4ace5fc6dc3",
+    "types/markBank.ts": "aaa1aed972bf23259c53dc9e3f51af77779d822aab6c90851be8e7beae4959dd"
+  },
+  "approvedReviewBindingSha256": "bbe26d6eba0d786dcbb699110ecbe736221c90f1c30723effbf92c899e3efdcb",
+  "independentReviewReceipts": {
+    "business25-7e570-independent-runtime-binding-20261203.json": "d28e2629f5abdc2812ecbe879586ae43cc8f3669a6a681dadeb91034e703fb5c",
+    "business25-426c-independent-owner-whole-binding-20261203.json": "c5e40ac8f500787b5b0746f1add9b1b95c892422f361cf518941bacd4fffb89d",
+    "business25-7e570-independent-bounded-visual-review-20261203.json": "c36844fb27766bafedf446533ae86eb50476d1bc18265b30505983dba42ac9f3",
+    "business-six-51c8-independent-runtime-binding-20261203.json": "f965007f41ba3b64228ad6000aab0b3479c82b5288ac9e10b3b1ca771f266f81",
+    "business-six-51c8-independent-owner-whole-binding-20261203.json": "03531f8b46e5b2251159366628112e5291d6f234bc97a0dfd2030715a02c0e44",
+    "business-six-51c8-independent-bounded-visual-review-20261203.json": "7d4c9e74e508cdcb6cff38b8229ea3ff8686859f592639f24c5281cac44c897e"
+  },
+  "checks": [
+    {
+      "check": "preservation",
+      "command": [
+        "node",
+        "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 4.49,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/preservation.log",
+      "sha256": "2f9e2919e23ba9938c9c9a97311f6b76ae8e9119ae217f2d01c41eb5cdd2b58f",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/preservation.log"
+    },
+    {
+      "check": "canonical",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/business.json",
+        "--allow-incomplete-business-review"
+      ],
+      "exitCode": 0,
+      "seconds": 5.08,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/canonical.log",
+      "sha256": "c54dcd56f9f385b874fe3ad2ad84c087786e7fb152bfaf9f8d0d8150d30481c5",
+      "generatedBefore": {
+        "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+        "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+        "components/MarkBank/cards/sizes.json": "eac7def6a66d2e9f8f6f7af21861a1537a7f7e69b30bb7722a5a78f4a7578148"
+      },
+      "generatedAfter": {
+        "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+        "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+        "components/MarkBank/cards/sizes.json": "eac7def6a66d2e9f8f6f7af21861a1537a7f7e69b30bb7722a5a78f4a7578148"
+      },
+      "generatedByteExact": true,
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/canonical.log"
+    },
+    {
+      "check": "tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/businessExpected.test.tsx",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/businessSourcePresentation.test.tsx",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "test/businessGlyphs.test.ts",
+        "test/businessExamTopics.test.ts",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "--maxWorkers=1",
+        "--reporter=dot"
+      ],
+      "exitCode": 1,
+      "seconds": 67.68,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/tests.log",
+      "sha256": "b0640fabfe0e8608139ea0a487163b6e9536626d3ba4b8d623b0dd651d0e2a8a",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/tests.log"
+    },
+    {
+      "check": "tests-successor",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "test/markBankDeck.test.ts",
+        "--maxWorkers=1",
+        "--reporter=dot"
+      ],
+      "exitCode": 0,
+      "seconds": 34.94,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/tests-successor.log",
+      "sha256": "7d06a7c55eb96d25a3e83b80582bc62877a70eab9c9ef01cc2baba4890fd8dc3",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/tests-successor.log"
+    },
+    {
+      "check": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.app.json"
+      ],
+      "exitCode": 1,
+      "seconds": 0.03,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/app-types.log",
+      "sha256": "0f53072ce0788f2beb4d0c9631a3234a592396848a4a767758f6f82e30b9ff01",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/app-types.log"
+    },
+    {
+      "check": "app-types-correct-config",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.json"
+      ],
+      "exitCode": 0,
+      "seconds": 39.04,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/app-types-correct-config.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/app-types-correct-config.log"
+    },
+    {
+      "check": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 2,
+      "seconds": 62.09,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/test-types.log",
+      "sha256": "dc6875c25b8490e7eabdad1f4f0e27f4d145a7ea8a20f67d340c35a7f959dc87",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/test-types.log"
+    },
+    {
+      "check": "test-types-restored-fixtures",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 61.61,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/test-types-restored-fixtures.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/test-types-restored-fixtures.log"
+    },
+    {
+      "check": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/BusinessRubricPanel.tsx",
+        "components/MarkBank/businessRubric.ts",
+        "components/MarkBank/cards/business/rubric.ts",
+        "types/markBank.ts",
+        "test/businessExpected.test.tsx",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/businessSourcePresentation.test.tsx",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 1,
+      "seconds": 0.76,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/lint.log",
+      "sha256": "91c765d041df35bdf75d04fc9f2c69b9cc7019759bde536cbecab6e8a2b56b47",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/lint.log"
+    },
+    {
+      "check": "lint-configured-files",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/BusinessRubricPanel.tsx",
+        "components/MarkBank/businessRubric.ts",
+        "components/MarkBank/cards/business/rubric.ts",
+        "types/markBank.ts",
+        "test/businessExpected.test.tsx",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/businessSourcePresentation.test.tsx",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.46,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/lint-configured-files.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/lint-configured-files.log"
+    },
+    {
+      "check": "verifier-syntax",
+      "command": [
+        "node",
+        "--check",
+        "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.02,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/local-checks/verifier-syntax.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/business-release-local-logs-20261203/verifier-syntax.log"
+    }
+  ],
+  "tests": {
+    "distinctPassed": 785,
+    "suites": 10,
+    "initialPassed": 781,
+    "initialFailed": 4,
+    "successorPassed": 539,
+    "successorSuites": 3,
+    "explanation": "The seven unaffected suites retained their passing results; the three affected suites passed after restoring exact main Classical assets and updating only the two source-specific expectations to the accepted card evidence. No claim of one clean combined run."
+  },
+  "checkCorrections": [
+    "Wrong tsconfig.app.json name retained in failed log; configured tsconfig.json application check passed.",
+    "Sixteen tracked HEAD JSON fixtures omitted by sparse checkout restored exactly; configured test type check passed.",
+    "The audit verifier is excluded by repository ESLint configuration. Nine configured TS/TSX files pass ESLint with zero warnings; verifier syntax and actual runtime execution pass separately. Initial ignored-file warning retained."
+  ],
+  "sparseFixtureRestorationSha256": "0b713e778bdf6900d6d0b395369895a9824517e87180d088792686f2d22c5589",
+  "canonicalQualification": "Business canonical generation used the already-authorized --allow-incomplete-business-review flag. Generated higher/ordinary/sizes bytes remained exact. Existing Irish directive and source-review gaps remain open; no whole-subject completeness claim.",
+  "remainingGates": [
+    "Independent bounded integration binding",
+    "Final main brought in once and latest-head required CI",
+    "Serialized merge and exact production whole-object/source readback"
+  ],
+  "design": "Approved 55f6 frame provided whole visual acceptance; no frame files altered or QA/design branch merged."
+}

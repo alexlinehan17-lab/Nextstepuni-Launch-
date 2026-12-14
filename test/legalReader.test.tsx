@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { describe, expect, test, vi } from 'vitest';
 import { LegalModal } from '../components/legal/LegalModal';
-import { PRIVACY_NOTICE, TERMS_OF_USE, PRIVACY_POLICY_VERSION, type LegalDoc } from '../components/legal/legalContent';
+import { PRIVACY_NOTICE, TERMS_OF_USE, PRIVACY_POLICY_VERSION, TERMS_VERSION, type LegalDoc } from '../components/legal/legalContent';
 import { renderLegalPage } from '../components/legal/legalPage';
 
 const documents = [
@@ -18,8 +18,23 @@ describe('Legal document readers', () => {
     const copy = (root: ParentNode) => Array.from(root.querySelectorAll('.legal-copy p, .legal-copy li')).map(line => line.textContent);
     expect(copy(screen.getByRole('dialog'))).toEqual(expectedCopy);
     expect(copy(publicDocument)).toEqual(expectedCopy);
-    expect(publicDocument.querySelector('.legal-meta')?.textContent).toContain(PRIVACY_POLICY_VERSION);
+    expect(publicDocument.querySelector('.legal-meta')?.textContent).toContain(doc === 'privacy' ? PRIVACY_POLICY_VERSION : TERMS_VERSION);
     unmount();
+  });
+
+  test('earlier published versions stay available, word for word, and the current notice links them', () => {
+    // Privacy Notice 2026-12-07 changed one sentence (web sign-in lasts until sign-out, Alex 7 December 2026); the
+    // version it replaced is published as it was.
+    const current = new DOMParser().parseFromString(renderLegalPage('privacy', ''), 'text/html');
+    const links = Array.from(current.querySelectorAll<HTMLAnchorElement>('.legal-footer a')).map(link => link.getAttribute('href'));
+    expect(links).toEqual(expect.arrayContaining(['/legal/2026-10-04/privacy.html', '/legal/2026-09-24/privacy.html']));
+    expect(current.body.textContent).toContain('You stay signed in on a browser or device until you sign out');
+    expect(current.body.textContent).not.toContain('Web authentication uses session persistence');
+    const previous = new DOMParser().parseFromString(renderLegalPage('privacy', '', '2026-10-04'), 'text/html');
+    expect(previous.querySelector('.legal-meta')?.textContent).toContain('2026-10-04');
+    expect(previous.body.textContent).toContain('Web authentication uses session persistence');
+    expect(previous.body.textContent).toContain('superseded on 7 December 2026');
+    expect(() => renderLegalPage('terms', '', '2026-10-04')).toThrow();
   });
 
   test('public contents links point to every section and official sources stay clickable', () => {

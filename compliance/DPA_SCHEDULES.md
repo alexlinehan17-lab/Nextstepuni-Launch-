@@ -137,7 +137,7 @@ Fields (schema 2, exhaustive):
 - `avatar` (string, avatar seed) — from `users/{uid}.avatar`
 - `school` (string) — from `users/{uid}.school`; query filter
 - `yearGroup` (string: 1st, 2nd, 3rd, TY, 5th, 6th, LCA1, LCA2) — from `users/{uid}.yearGroup`, falling back to `progress/{uid}.subjectProfile.yearGroup`; query filter
-- `tiles` (array, max 500, nearest the home tile first) — per tile only: grid position, tile kind, decorative ink-edge stamp, capybara appearance flag, Wonder id
+- `tiles` (array, max 500, nearest the home tile first) — per tile only: grid position, tile kind, decorative ink-edge stamp, animal appearance flag (which animal tile stands there: the capybara, the cow and so on), Wonder id
 - `tileCount` (number) — tiles on the island
 
 Not in this projection (and therefore not readable by classmates): `pointsData`, each tile's price and id, placement order, island credits, ranks, undo state, revision, kept stickers, visitors met or claimed, treasures opened, `northStar` (category and statement), any timestamp, and every study, mastery, mock, reflection, subject-profile and settings field. Schema 1 fields `category`, `placements`, `placementCount`, `score` and `updatedAt` are retired; the backfill replaces or deletes every schema 1 document.

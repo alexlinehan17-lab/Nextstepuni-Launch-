@@ -53,4 +53,12 @@ export interface StudySessionRecord {
   extensionBonus?: number;
   /** Stopwatch session: no planned end; plannedMinutes records the time studied. */
   openEnded?: boolean;
+  /** 'logged': saved afterwards with "Already studied? Log it", not timed. Missing means timed. */
+  source?: 'timer' | 'logged';
+  /** A logged session: the day studied (YYYY-MM-DD, the same as `date`), the start the student
+   *  gave (HH:MM), the minutes they gave, and when it was saved (the server's time). */
+  studiedOn?: string;
+  startTime?: string;
+  minutes?: number;
+  loggedAt?: unknown;
 }

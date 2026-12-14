@@ -1,0 +1,5 @@
+test/classicalSourceApprovedSixteen.test.tsx(8,23): error TS2307: Cannot find module '../scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/cards.json' or its corresponding type declarations.
+test/constructionQuestionBoundaries.test.tsx(11,20): error TS2307: Cannot find module '../scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json' or its corresponding type declarations.
+test/lithuanianSourceContext.test.ts(5,20): error TS2307: Cannot find module '../scripts/markbank/lithuanian-context-20261202/before-card.json' or its corresponding type declarations.
+test/markBankConstructionReviewedPapers.test.ts(17,35): error TS2307: Cannot find module '../scripts/markbank/authoring/reviews/construction-boundaries-20261201/review.json' or its corresponding type declarations.
+test/mathematicsQuestionBoundaries.test.tsx(11,20): error TS2307: Cannot find module '../scripts/markbank/authoring/reviews/maths-boundaries-20261201/review.json' or its corresponding type declarations.

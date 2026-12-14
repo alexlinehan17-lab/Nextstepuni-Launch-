@@ -1,0 +1,84 @@
+{
+  "at": "2026-12-03T17:42:43.765187+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC4_AUTHORING_FILINGS_OR_PEER",
+  "sourcePagesSha256": "d8ea485fff9fb2b69d3de865302a21023098837e3a76b733c9459187232c181b",
+  "sourceExposure": "Paper3, scheme8/general3 byte-exact inherited actual original views; scheme9 actually viewed now, including incidentalTopic5firsttask. Earlier metadata diagnostic exposedotherTopic2/3 mappings, no Topic4 current authored/runtime/per-question filing or peer seen.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t4ia",
+      "ref": "Topic 4(i) Q(a)",
+      "marks": 35,
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentBoundaryReason": "Three developed points; most answer focuses on Sejanus rise. Complete Praetorian Guard/Livilla/Drusus/Capri/Agrippina/Antonia/Tiberius denunciation guidance, no named-fact prices.",
+      "necessaryContext": "Own question namesSejanus/Tiberius."
+    },
+    {
+      "proposedId": "clas-2011-hl-t4ib",
+      "ref": "Topic 4(i) Q(b)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Opinion onSejanus influence; fullmarks require engagement withopinion, complete Tiberius character/context guidance.",
+      "necessaryContext": "Add neutralContext: The Emperor is Tiberius. fromsibling(a), without careercommand/35marks."
+    },
+    {
+      "proposedId": "clas-2011-hl-t4ii",
+      "ref": "Topic 4(ii)",
+      "marks": 50,
+      "publishedAllocations": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "One comparison/choice task with BOTH Tiberius andClaudius. Five published10 allocations; at leastTHREEreasons for chosenbetter emperor and at leastONEpoint onother. No separatecardperchosenruler or invented3/2allocation. Sharedcontrol must supportfiveallocations andretainqualification.",
+      "necessaryContext": "Complete question namesbothrulers andbothrequirement."
+    },
+    {
+      "proposedId": "clas-2011-hl-t4iiia",
+      "ref": "Topic 4(iii) Q(a)",
+      "marks": 40,
+      "publishedAllocations": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Fourpoints, at leastONEonEACH Augustus/Tiberius; fullLivia guidance continues schemePDF8to9. Namedexamples notfixedchecklist.",
+      "necessaryContext": "Own question namesbothrulers andLivia."
+    },
+    {
+      "proposedId": "clas-2011-hl-t4iiib",
+      "ref": "Topic 4(iii) Q(b)",
+      "marks": 10,
+      "publishedAllocations": [],
+      "assessmentBoundaryReason": "Whole10 opinion AND explanation basedonAnnals. CompleteTacituspraiseandcriticism guidance. No componentprices; proposequestionTotal/reference asAgis, no invented5+5/opinion-onlycredit.",
+      "necessaryContext": "Own question namesTacitus/Livia/TheAnnals; no40marksiblingcommand needed."
+    },
+    {
+      "proposedId": "clas-2011-hl-t4iv",
+      "ref": "Topic 4(iv)",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "assessmentBoundaryReason": "Fourdevelopedpoints. Analysis/engagement/assessmentofAugustus, fullSuetoniusandTacitusqualifications/cruelty/courage/politicalskill/propaganda/giftedassociates. No singletraitBooleanaward.",
+      "necessaryContext": "Ownquestioncomplete; funeralis incidentalnotfunerarytask."
+    }
+  ],
+  "selection": "Six separatepublishedtasks. Emperorcomparisonisonechoicecardwithsame50rubricandlegacytopic, fullbothnamedoptions. Do notexpandonecardperchoice.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "independentReview": "Independent original-first freeze required before reconciliation. Five-allocation and prefixed-descriptor contracts require sharedcontrolowner acceptance before runtime."
+}

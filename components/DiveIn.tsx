@@ -39,18 +39,20 @@ const DiveIn: React.FC<DiveInProps> = ({ onCreateAccount, onBackToLanding }) => 
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
       >
-        <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8D857E] dark:text-zinc-500">
+        {/* The sign-in standard (area 15, 2 Dec 2026): the one typeface at regular weight, ink, the charcoal main
+            action, an ink link; it was a bold serif headline and an orange button with a hard shadow. */}
+        <p className="t-label text-ink-muted">
           Setup finished · Nextstepuni
         </p>
-        <h1 className="mt-4 font-serif text-4xl font-bold leading-[1.02] tracking-tight text-[#1A1A1A] sm:text-5xl dark:text-white">
+        <h1 className="t-display mt-4 text-ink-primary">
           You&rsquo;re set up.<br />The doors open at launch.
         </h1>
-        <div className="mt-8 border-t border-[#1A1A1A]/15 pt-6 dark:border-white/15">
-          <p className="text-[17px] leading-relaxed text-[#1A1A1A] dark:text-zinc-100">
+        <div className="mt-8 border-t border-hairline pt-6">
+          <p className="t-body text-ink-primary">
             Accounts and payment open at launch, in <strong className="font-semibold">{LAUNCH_WINDOW}</strong>.
             Nothing you answered has been sent anywhere: your setup is kept in this browser tab only, and nothing was saved to a server.
           </p>
-          <p className="mt-4 text-[15px] leading-relaxed text-[#78716C] dark:text-zinc-400">
+          <p className="t-sub mt-4">
             Until then, there is nothing to pay and no card to add. If you would rather have an account ready, you can create one now.
           </p>
         </div>
@@ -59,7 +61,7 @@ const DiveIn: React.FC<DiveInProps> = ({ onCreateAccount, onBackToLanding }) => 
           <a
             href={CREATE_ACCOUNT_URL}
             onClick={onCreateAccount}
-            className="inline-flex min-h-12 items-center gap-2.5 rounded-2xl border-2 border-[#1A1A1A] bg-accent px-8 py-3 font-sans text-[15px] font-semibold text-white shadow-[4px_4px_0_0_#1A1A1A] transition-all duration-150 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_0_#1A1A1A] active:translate-x-1 active:translate-y-1 active:shadow-none"
+            className="ui-part ui-btn ui-btn--main ui-btn--lg divein-go"
           >
             Create your account
             <ArrowRight size={16} aria-hidden="true" />
@@ -67,7 +69,7 @@ const DiveIn: React.FC<DiveInProps> = ({ onCreateAccount, onBackToLanding }) => 
           <a
             href={LANDING_PAGE_URL}
             onClick={onBackToLanding}
-            className="inline-flex items-center gap-1.5 border-b-[1.5px] border-[#1A1A1A] pb-0.5 font-sans text-[15px] font-semibold text-[#1A1A1A] transition-colors hover:text-[#B84A0C] hover:border-[#B84A0C] dark:border-zinc-200 dark:text-zinc-100"
+            className="ui-part ui-link inline-flex min-h-11 items-center gap-1.5 text-ink-primary underline underline-offset-4"
           >
             <ArrowLeft size={15} aria-hidden="true" />
             Back to the landing page

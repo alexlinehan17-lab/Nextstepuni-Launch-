@@ -31,7 +31,8 @@ describe('Russian 2018 approved source-scoring integration', () => {
       onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
 
     expect(screen.queryByText(/^Confidence review/)).not.toBeInTheDocument();
-    expect(screen.getByText(/^30m$/)).toBeVisible();
+    // The approved maximum, as either look writes it: "30m" (the classic card) or "30 marks" (the paper card).
+    expect(screen.getByText(/^30 ?m(?:arks)?$/)).toBeVisible();
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
     await waitFor(() => expect(screen.getByText(UNPRINTED_ANSWER, { exact: false })).toBeVisible());
     expect(screen.getAllByText(/between 9 and 14 \(9-11; 12-14; 15-16\)/)[0]).toBeVisible();

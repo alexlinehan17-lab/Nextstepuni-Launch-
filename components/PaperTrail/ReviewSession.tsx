@@ -10,7 +10,8 @@
  */
 
 import { usePulse } from '../../hooks/usePulse';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import { ArrowLeft, ExternalLink, RotateCcw, Settings2, Trash2 } from 'lucide-react';
 import {
   addCard,
@@ -103,6 +104,16 @@ const ReviewSession: React.FC<Props> = ({ uid, now, subjectLabel, onOpenQuestion
     for (const { g } of GRADES) out[g] = projectInterval(card, g, now, uid);
     return out;
   }, [card, now, uid]);
+
+  // Journey Points (4 Dec 2026): the Daily 10 finished pays once a day; the server
+  // checks the cards took real time. The cards inside do not pay again on their own.
+  const sendJourneyEvent = useOptionalProgress()?.sendJourneyEvent;
+  const dailySent = useRef(false);
+  useEffect(() => {
+    if (card || done <= 0 || dailySent.current || !sendJourneyEvent) return;
+    dailySent.current = true;
+    sendJourneyEvent('daily10', 'daily10', { cards: done });
+  }, [card, done, sendJourneyEvent]);
 
   const rate = (g: ReviewGrade) => {
     if (!card) return;

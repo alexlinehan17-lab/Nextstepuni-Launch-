@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T16:59:42.091066+00:00",
+  "scope": "2011 Higher Topic2 Alexander original-only preparation. Original paper2 and general scheme3 were actually inspected during precedingAthens review and copied byte-exact. NoTopic2 authored/runtime/currentfiling read; originalpaper3 neighboringTopics3/4 incidentally source-read only.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "pdfPage": 2,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/paper-02.png",
+      "imageSha256": "8cbfc0f9ef4ed94de3c2164567fc0a842e40f5f38d3bd00402761b6afe4d74a5",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 5,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-05.png",
+      "imageSha256": "c59d514f0cb130e323c6b34ba4b6be3ba6e528875c8619c9e4a316d8d01f55f0",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": null,
+      "viewedAt": "2026-12-03T17:01:04.695203+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-06.png",
+      "imageSha256": "f283f802dcdc48c40676c8240f35b55269e3de2983d995730ce99f50aa123766",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": null,
+      "viewedAt": "2026-12-03T17:01:04.695203+00:00"
+    }
+  ]
+}

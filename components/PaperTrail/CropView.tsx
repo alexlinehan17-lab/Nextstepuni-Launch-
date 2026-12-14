@@ -132,6 +132,16 @@ const CropView: React.FC<{
             page.cleanup();
             return;
           }
+          // Parts of the crop left blank (print inside its box that belongs to another part): blank paper there.
+          const context = !trim && seg.h?.length ? canvas.getContext('2d') : null;
+          if (context) {
+            context.fillStyle = 'white';
+            for (const hole of seg.h ?? []) {
+              const [hx0, hy0, hx1, hy1] = rotatedCropRect(hole, seg.rotate);
+              context.fillRect((hx0 - r[0]) * base.width * scale, (hy0 - r[1]) * base.height * scale,
+                (hx1 - hx0) * base.width * scale, (hy1 - hy0) * base.height * scale);
+            }
+          }
           canvas.className = trim
             ? 'block w-full h-auto bg-white rounded-[3px] ring-1 ring-zinc-200 dark:ring-zinc-700 mb-2 last:mb-0'
             : 'block w-full h-auto rounded-md shadow-sm mb-2 bg-white';

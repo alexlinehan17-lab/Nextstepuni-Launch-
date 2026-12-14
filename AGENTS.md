@@ -92,7 +92,8 @@
 - Controls must look clickable before hover. Selected answers need strong
   orange, mint or coral faces with contrasting text in both themes. Keep locked
   answers readable and triage choice/progress dots visible on selected fills.
-- Keep compact citation bubbles and their animation. Definitions stay compact,
+- A citation is a small raised grey number, its source's place in the module's list (Alex, 3 Dec 2026:
+  "References – A"; it replaced the citation bubbles); keep its source card and the card's animation. Definitions stay compact,
   bounded by the viewport, and only one remains open at a time.
 - Preserve the bridge animation, Thought Reframer circular switches, Kobra OTP,
   flip interaction, flat orange activity ring, repeated-plan confirmation,

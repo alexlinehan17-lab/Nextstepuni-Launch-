@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-03T16:59:40.418508+00:00",
+  "status": "HOLD_NONPORTABLE_CI_SOURCE_PDF_DEPENDENCY",
+  "head": "ea878b9d4ea5c8bf5f02a6044721aebf0c28069b",
+  "missingCommittedFiles": [
+    "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf",
+    "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf",
+    "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf"
+  ],
+  "test": "test/markBankAnswerClarity.test.ts",
+  "trigger": "Unconditional readFileSync(resolve(__dirname, .., record.source)) inside provenance verification",
+  "workflow": ".github/workflows/ci.yml verifies normal checkout, npm ci and npm run test:all; no corpus materialization step",
+  "packageScripts": "No pretest/install/prepare corpus step; test:all is npm test && npm run test:rules",
+  "localFilesExistAndHashMatch": true,
+  "independentRuntimeReceiptSha256": "7125a62c5b58d0d74ba2fdaec9d7b85e8fd4d67ea2137310e0d65ce9a6d8fff5",
+  "suggestedBoundedRepair": "Keep original PDF identity in review proof. For CI bind the already committed exact source crops and own-page markdown/fragments plus exact card/item/string triples, or otherwise explicitly provide the three source artifacts. Do not silently skip missing files or broaden string exceptions.",
+  "sourceAndVisualReview": "Three actual original crops support the five strings; independent original-PDF pixel comparison finishing. No content rollback needed."
+}

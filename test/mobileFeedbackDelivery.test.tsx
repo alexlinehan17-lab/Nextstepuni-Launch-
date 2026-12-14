@@ -70,6 +70,9 @@ function PhoneHome() {
       onSelectCategory={noop} onGoToModules={noop} onGoToInnovationZone={noop} onGoToDashboard={noop}
       onGoToLearningPaths={noop} onGoToJourney={noop} onSelectModule={noop} onLogout={noop}
       onOpenSettings={noop} onOpenPassport={noop} onOpenFeedback={() => setOpen(true)} />
+    {/* Home on a phone has no Feedback line since area 15 (2 Dec 2026, the agreed board has none): Give feedback is the
+        account sheet's row, which this button stands for. */}
+    <button type="button" onClick={() => setOpen(true)}>Give feedback</button>
     <FeedbackModal open={open} onClose={() => setOpen(false)} context={{ surface: 'tree' }} />
   </>;
 }
@@ -88,7 +91,7 @@ test.each([
 ])('%s Home feedback is saved anonymously and appears in the admin New inbox', async (_device, userAgent, platform) => {
   vi.spyOn(navigator, 'userAgent', 'get').mockReturnValue(userAgent);
   const student = render(<PhoneHome />);
-  const trigger = screen.getByRole('button', { name: 'Feedback' });
+  const trigger = screen.getByRole('button', { name: 'Give feedback' });
   trigger.focus();
   fireEvent.click(trigger);
   expect(screen.getByRole('dialog', { name: 'Help us improve' })).toBeInTheDocument();
@@ -106,5 +109,6 @@ test.each([
   render(<AdminFeedbackInbox />);
   expect(await screen.findByText(message)).toBeInTheDocument();
   expect(screen.getByText(platform)).toBeInTheDocument();
-  expect(screen.getByRole('tab', { name: /^New\s*1$/ })).toHaveAttribute('aria-selected', 'true');
+  // The five status chips became one menu that says which status is showing and how many (area 8b).
+  expect(screen.getByRole('button', { name: /New · 1$/ })).toHaveTextContent('New · 1');
 });

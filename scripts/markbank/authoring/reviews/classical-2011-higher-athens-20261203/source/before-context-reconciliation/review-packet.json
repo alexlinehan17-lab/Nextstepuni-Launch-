@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T15:40:17.064316+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 6,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "a1335e7f1303d073624c01f879b21aa9937ed56461a7023a5b650b10182c8c0b",
+  "sourceRegionsSha256": "fae8c0f065086e6a21074b55ee0d348628b1e3465a1a1f475d60812668c1f8c7",
+  "authorFilingFreezeSha256": "5c5ab48dba49fcb1520e7eb9f6e0731cb756e32333c2d4e7b61d2c1d8556d6f8",
+  "allocationContractsSha256": "a40e1a70d68d01dfd348ed60e5b7f3d621e6f47b7c70f0dc6cf270c6962ec967",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "originalSourceExposureQualification": "Four original pages read first; accidental cross-year Atlas exposure before written boundary freeze disclosed. Independent original-first derivation required. No2011 old authored/runtime objects used."
+}

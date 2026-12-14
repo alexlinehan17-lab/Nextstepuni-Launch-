@@ -9,6 +9,7 @@
  * strength, ignores taps and names only the first gap at the foot of the page).
  */
 import { useRef, useState } from 'react';
+import { readFileSync } from 'node:fs';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, test, vi } from 'vitest';
 import { Button, IconButton, TextButton } from '@/components/ui/Button';
@@ -99,4 +100,32 @@ test('rank is shown by kind, not size: kinds and heights are separate classes; t
   expect(screen.getByRole('button', { name: 'Filter' })).toHaveClass('ui-btn--sm', 'frame-hit');
   expect(screen.getByRole('button', { name: 'Delete account' })).toHaveClass('ui-link--danger', 'frame-hit');
   expect(screen.getByRole('button', { name: 'Back' })).toHaveClass('ui-icon-btn');
+});
+
+// Alex, 3 Dec 2026: "The two buttons after you save a session – A – Both at the left" (s20-buttons, option A). He had
+// asked "How come text is pushed to the left on the top button and centred on the bottom one…". One rule in the
+// shared part: a full-width button starts its words at the left; a forward one keeps its arrow at the right, and a
+// lined menu button its chevron. Two side by side (`.ui-pair`) and a button that is not full width stay centred.
+test('a full-width button starts its words at the left; a trailing arrow sits at the right edge', () => {
+  render(<>
+    <Button kind="main" size="lg" block arrow="forward">Spend them on your island</Button>
+    <Button size="lg" block>Back to the study room</Button>
+    <Button size="lg" block arrow="menu">What’s in this module</Button>
+    <Button block arrow="leaves">Open the form</Button>
+    <Button arrow="forward">Set up subjects</Button>
+  </>);
+  expect(screen.getByRole('button', { name: 'Spend them on your island' })).toHaveClass('ui-btn--block', 'ui-btn--split');
+  expect(screen.getByRole('button', { name: 'Back to the study room' })).toHaveClass('ui-btn--block');
+  expect(screen.getByRole('button', { name: 'Back to the study room' })).not.toHaveClass('ui-btn--split');
+  expect(screen.getByRole('button', { name: 'What’s in this module' })).toHaveClass('ui-btn--block', 'ui-btn--split');
+  expect(screen.getByRole('button', { name: 'Open the form' })).not.toHaveClass('ui-btn--split');
+  expect(screen.getByRole('button', { name: 'Set up subjects' })).not.toHaveClass('ui-btn--block');
+  expect(screen.getByRole('button', { name: 'Set up subjects' })).not.toHaveClass('ui-btn--split');
+
+  const css = readFileSync('components/ui/parts.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, ' ');
+  const rule = (selector: string) => css.match(new RegExp(`(?:^|\\n)${selector.replace(/[.*+?^${}()|[\]\\>]/g, '\\$&')}\\s*\\{([^}]*)\\}`))?.[1] ?? '';
+  expect(rule('.ui-btn'), 'a button that is not full width centres its words').toMatch(/justify-content:\s*center/);
+  expect(rule('.ui-btn--block'), 'a full-width button starts its words at the left').toMatch(/justify-content:\s*flex-start/);
+  expect(rule('.ui-btn--split'), 'its arrow sits at the right edge').toMatch(/justify-content:\s*space-between/);
+  expect(rule('.ui-pair > .ui-btn:not(.ui-btn--split)'), 'two side by side keep their words centred').toMatch(/justify-content:\s*center/);
 });

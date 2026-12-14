@@ -1,0 +1,692 @@
+{
+  "status": "PASS_SOURCE_AND_FILINGS_RUNTIME_UI_LIVE_PENDING",
+  "at": "2026-12-03T19:49:26.321375+00:00",
+  "independence": "OriginalPDFs only. Author nine-task count/marks summary visible in STATUS beforehand, no blindness claim. No author packet or current per-question map opened.",
+  "scope": "Nine separately assessed tasks, four optional50markquestions,200practice coverage not wholepaper300.",
+  "sourceOriginals": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+  },
+  "actualViews": {
+    "fullOriginalPages": 4,
+    "ownCrops": 20,
+    "authorCrops": 20,
+    "ownNativeSheets": 3,
+    "authorNativeSheets": 3
+  },
+  "sourceRegionVerification": [
+    {
+      "key": "t9ia-question",
+      "imageSha256": "45875ec7beb9cf89b70149ecbfa302ce5c3022b822e18d5345323df144a26441",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ib-question",
+      "imageSha256": "b1d290d843ab5701a4b90c1c92fedd2cd8c7968efe3215d87971e037662a0422",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ic-question",
+      "imageSha256": "ff1c5bd71bae25921ba4da2aa774c7fd54e6dd61a90ae37a64dab54e8e3adb0b",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ii-question",
+      "imageSha256": "93a620601e08c20e3a5df0c9985931ed6607bc70308a0fb3f41b33deefbfa3ae",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiia-question",
+      "imageSha256": "3c1701de051fa49afba1de7c7e7fe700f4c397bd7a0dc89184674b1252731f89",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiib-question",
+      "imageSha256": "5076d429df688b686b0e6836e53e297ee20c25f885e088fc11d7ea102def49fa",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiic-question",
+      "imageSha256": "da0c67ede5d0889cb89d31050de610560ccda1ab2a701010ad13a9e6e7ef1366",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iva-question",
+      "imageSha256": "edf19c6f44b1e9e441aa8d2f3bb337f1b7ef0abaa81a4be38bb2890b728b92f5",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ivb-question",
+      "imageSha256": "6eff43afbba643fc81c064b68e9dc437a9712c7400aa5bbe26151b069b7bbab1",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "education-stem",
+      "imageSha256": "96e0c98e2d983ec148d3ae5c4a4a38adb36eb735fd0b9b72803e21ceb2c9a706",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ia-scheme",
+      "imageSha256": "768976d523588ce8dbd9068b3b4d20e7027a019ba1630fe7d92353e509863615",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ib-scheme",
+      "imageSha256": "59f57652255cff1667639e01cd92783ba8d7593a0b41d8197bb2e6a8a57dc10f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ic-scheme",
+      "imageSha256": "449cb7f80f2c6e99f765b815ed34643f81927a70c3a80b6a008d74cffbf46e1e",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ii-scheme",
+      "imageSha256": "02d9a46d0829c5f2469e98298efe2e3f0088d93ad771eb993fd848d8244376b4",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiia-scheme",
+      "imageSha256": "fddc00466a0931791105c840940b97cc699679a9b4ea9c0ec496cc6a30a7b691",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiib-scheme",
+      "imageSha256": "5bdc697d11055fc93a02621a60673324af5e28dd18e22db041be7198eb5c0e0f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iiic-scheme",
+      "imageSha256": "73625c2eaf2f16e3298407557aa2cad2b4c8711bb2a196889f6d541dd9abcdea",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9iva-scheme",
+      "imageSha256": "d2d96cfd7665bc11bf2e3d77338796ac664cedd75bcaa2d39d607e8b9cd00b3f",
+      "originalPixelsAndTextExact": true
+    },
+    {
+      "key": "t9ivb-scheme",
+      "imageSha256": "021ca454c0d6943a93616f4aa2bf59ff565f54213450a93d51855d9a3889a2c4",
+      "originalPixelsAndTextExact": true
+    }
+  ],
+  "actualAuthorNativeSheets": [
+    {
+      "image": "author-native-questions.png",
+      "sha256": "47423ef8b83b6528aafe786dba551b846c99192c0793b1b0592d43f9a2b0bdb1",
+      "placements": [
+        {
+          "key": "t9ia-question",
+          "x": 8,
+          "y": 26,
+          "width": 1155,
+          "height": 33,
+          "sourceImageSha256": "45875ec7beb9cf89b70149ecbfa302ce5c3022b822e18d5345323df144a26441"
+        },
+        {
+          "key": "t9ib-question",
+          "x": 8,
+          "y": 85,
+          "width": 1098,
+          "height": 29,
+          "sourceImageSha256": "b1d290d843ab5701a4b90c1c92fedd2cd8c7968efe3215d87971e037662a0422"
+        },
+        {
+          "key": "t9ic-question",
+          "x": 8,
+          "y": 140,
+          "width": 1098,
+          "height": 33,
+          "sourceImageSha256": "ff1c5bd71bae25921ba4da2aa774c7fd54e6dd61a90ae37a64dab54e8e3adb0b"
+        },
+        {
+          "key": "t9ii-question",
+          "x": 8,
+          "y": 199,
+          "width": 1155,
+          "height": 39,
+          "sourceImageSha256": "93a620601e08c20e3a5df0c9985931ed6607bc70308a0fb3f41b33deefbfa3ae"
+        },
+        {
+          "key": "t9iiia-question",
+          "x": 8,
+          "y": 264,
+          "width": 1098,
+          "height": 33,
+          "sourceImageSha256": "3c1701de051fa49afba1de7c7e7fe700f4c397bd7a0dc89184674b1252731f89"
+        },
+        {
+          "key": "t9iiib-question",
+          "x": 8,
+          "y": 323,
+          "width": 1098,
+          "height": 29,
+          "sourceImageSha256": "5076d429df688b686b0e6836e53e297ee20c25f885e088fc11d7ea102def49fa"
+        },
+        {
+          "key": "t9iiic-question",
+          "x": 8,
+          "y": 378,
+          "width": 1098,
+          "height": 33,
+          "sourceImageSha256": "da0c67ede5d0889cb89d31050de610560ccda1ab2a701010ad13a9e6e7ef1366"
+        },
+        {
+          "key": "t9iva-question",
+          "x": 8,
+          "y": 437,
+          "width": 1155,
+          "height": 34,
+          "sourceImageSha256": "edf19c6f44b1e9e441aa8d2f3bb337f1b7ef0abaa81a4be38bb2890b728b92f5"
+        },
+        {
+          "key": "t9ivb-question",
+          "x": 8,
+          "y": 497,
+          "width": 1098,
+          "height": 34,
+          "sourceImageSha256": "6eff43afbba643fc81c064b68e9dc437a9712c7400aa5bbe26151b069b7bbab1"
+        },
+        {
+          "key": "education-stem",
+          "x": 8,
+          "y": 557,
+          "width": 1155,
+          "height": 38,
+          "sourceImageSha256": "96e0c98e2d983ec148d3ae5c4a4a38adb36eb735fd0b9b72803e21ceb2c9a706"
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:49:26.311899+00:00",
+      "allNativeSourcePixelsPresent": true,
+      "finding": "All own commands, full guidance and explicit descriptors visible; no clipping or omitted adjacent-page continuation."
+    },
+    {
+      "image": "author-native-scheme1.png",
+      "sha256": "e3eda040b740b3fe39a9963cb4b50672768622e39a7cb4681c144d8165732396",
+      "placements": [
+        {
+          "key": "t9ia-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 907,
+          "height": 243,
+          "sourceImageSha256": "768976d523588ce8dbd9068b3b4d20e7027a019ba1630fe7d92353e509863615"
+        },
+        {
+          "key": "t9ib-scheme",
+          "x": 8,
+          "y": 295,
+          "width": 907,
+          "height": 186,
+          "sourceImageSha256": "59f57652255cff1667639e01cd92783ba8d7593a0b41d8197bb2e6a8a57dc10f"
+        },
+        {
+          "key": "t9ic-scheme",
+          "x": 8,
+          "y": 507,
+          "width": 907,
+          "height": 157,
+          "sourceImageSha256": "449cb7f80f2c6e99f765b815ed34643f81927a70c3a80b6a008d74cffbf46e1e"
+        },
+        {
+          "key": "t9ii-scheme",
+          "x": 8,
+          "y": 690,
+          "width": 907,
+          "height": 157,
+          "sourceImageSha256": "02d9a46d0829c5f2469e98298efe2e3f0088d93ad771eb993fd848d8244376b4"
+        },
+        {
+          "key": "t9iiia-scheme",
+          "x": 8,
+          "y": 873,
+          "width": 907,
+          "height": 241,
+          "sourceImageSha256": "fddc00466a0931791105c840940b97cc699679a9b4ea9c0ec496cc6a30a7b691"
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:49:26.317136+00:00",
+      "allNativeSourcePixelsPresent": true,
+      "finding": "All own commands, full guidance and explicit descriptors visible; no clipping or omitted adjacent-page continuation."
+    },
+    {
+      "image": "author-native-scheme2.png",
+      "sha256": "52b5d92d04717ba3e870a2c9e401053915b2d5691d849c5ffdaa3c7d03da8e77",
+      "placements": [
+        {
+          "key": "general-valid-points",
+          "x": 8,
+          "y": 26,
+          "width": 907,
+          "height": 82,
+          "sourceImageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e"
+        },
+        {
+          "key": "t9iiib-scheme",
+          "x": 8,
+          "y": 134,
+          "width": 907,
+          "height": 185,
+          "sourceImageSha256": "5bdc697d11055fc93a02621a60673324af5e28dd18e22db041be7198eb5c0e0f"
+        },
+        {
+          "key": "t9iiic-scheme",
+          "x": 8,
+          "y": 345,
+          "width": 907,
+          "height": 128,
+          "sourceImageSha256": "73625c2eaf2f16e3298407557aa2cad2b4c8711bb2a196889f6d541dd9abcdea"
+        },
+        {
+          "key": "t9iva-scheme",
+          "x": 8,
+          "y": 499,
+          "width": 907,
+          "height": 243,
+          "sourceImageSha256": "d2d96cfd7665bc11bf2e3d77338796ac664cedd75bcaa2d39d607e8b9cd00b3f"
+        },
+        {
+          "key": "t9ivb-scheme",
+          "x": 8,
+          "y": 768,
+          "width": 907,
+          "height": 128,
+          "sourceImageSha256": "021ca454c0d6943a93616f4aa2bf59ff565f54213450a93d51855d9a3889a2c4"
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:49:26.321096+00:00",
+      "allNativeSourcePixelsPresent": true,
+      "finding": "All own commands, full guidance and explicit descriptors visible; no clipping or omitted adjacent-page continuation."
+    }
+  ],
+  "taskReconciliation": [
+    {
+      "id": "clas-2011-hl-t9ia",
+      "marks": 25,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        9,
+        8,
+        8
+      ],
+      "sourceQualifications": "Full myth earth-mother and gold/silver/iron-bronze groups, qualities and reference Republic414–415; no named-detail prices.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9ia-question",
+        "t9ia-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "marks": 10,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        5,
+        5
+      ],
+      "sourceQualifications": "Full common-good, brotherhood, harmony and loyalty guidance. Neutral myth/ideal-state context if necessary.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9ib-question",
+        "t9ib-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [],
+      "sourceQualifications": "Whole15 Impression. Agree OR disagree supported from text and personal engagement; no invented subprices. Neutral magnificent-myth referent required.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9ic-question",
+        "t9ic-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ii",
+      "marks": 50,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        17,
+        17,
+        16
+      ],
+      "sourceQualifications": "Literal Three developed points. Plato character, Plutarch Life of Dion, each characteristic supported from events; no fixed named traits.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9ii-question",
+        "t9ii-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "sourceQualifications": "Exact shared Republic child-education banning stem. Complete crimes/evil/deceit/harm/death/laughter/bad rewards/Underworld pool; specific references required.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "education-stem",
+        "t9iiia-question",
+        "t9iiia-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "marks": 20,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Exact shared banning stem; full formative influence and good-of-state argument.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "education-stem",
+        "t9iiib-question",
+        "t9iiib-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "Own agreement plus reasons, agree OR disagree, at leastTWO reasons, full shared context. No stance credit invented.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "education-stem",
+        "t9iiic-question",
+        "t9iiic-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "marks": 35,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [
+        12,
+        12,
+        11
+      ],
+      "sourceQualifications": "Whole argument feasibility IdealState, painting analogy and complete quote about closest approximation. Original source grammar retained.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": false,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9iva-question",
+        "t9iva-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "marks": 15,
+      "exactQuestionAndWholeGuidance": true,
+      "sourceValues": [],
+      "sourceQualifications": "Whole15 with at leastONE good reason supported by text, agree OR disagree. Neutral context of Socrates IdealState feasibility, no sibling assessed command or invented reasons split.",
+      "sourceContractAccepted": true,
+      "wholeReferenceOnly": true,
+      "runtimeAssessmentAccepted": false,
+      "originalRegionReferences": [
+        "t9ivb-question",
+        "t9ivb-scheme",
+        "general-valid-points"
+      ],
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ]
+    }
+  ],
+  "regionReferences": 30,
+  "all25SourceCategoriesReconciled": true,
+  "categoryDispositions": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011HL mainquestion000 andscheme000 originals, no recording orPaperX dependency."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own questionPDF6/scheme16and17/general3, positive endpoint regions andfullhorizontaltext."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Nine originalquestions andsharedstem clearlylegible; approvedapp zoom/readability stillneeded."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Neutral magnificent-myth/IdealState referents; printed child-education banning stem stays withalliii. No siblingassessedcommands or schemeanswers incontext."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Nine separatelypricedtasks; three subparts ofi, wholeii,threeiii,twoiv; fouroptional50questions."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid; explicit vectors9/8/8,5/5,17/17/16,5/5/5,7/7/6,8/7,12/12/11 preserved."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Agree OR disagree supportedfromtext. iii(c)atleasttwo reasons,iv(b)atleastone. No all-examplemustscore rule."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full own guidance/answer pools; no prices for namedmetals,traits,stories oropinions."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exact commandandminimumreason text; originalImpression/Threedevelopedpoints labels. No authornotes."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Maxima25/10/15/50/15/20/15/35/15 sum200practice,notwholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No realdiagramdependency; Socratespainting isanalogy inanswer,notmissingillustration."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Alltasks publishedguidance; wholeic15Impression andivb15 criterionhave no allocatedchildprices,notunscored."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Full myth,common-good,personalengagement,Platocharacter,textbasedstorypool,feasibilityquote retained."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "All ownschemeparagraphs completeincluding specificreferences,alternativesandgeneralother-valid-points."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Complete longguidance/controls mustbe reachablephone/laptop; no truncationacceptedfromPDFonly."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Originalquotes/apostrophes,Republic/LifeofDion names andsentencewording preserved."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccountingcontent."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Actualoriginalcropreadability checked; apprevealedanswer pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No appadded decorativeunderlining; original meaningful emphasisretained."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own totals only; wholeii50 explicit,othersnotinheritedparent50."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No inventedstance/reason prices. iii(c)8/7two-reasonallocationliteral;iv(b)one goodreasonwithinwhole15."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Sevenliteralallocationvectors; two whole15criteria notinferredallocation. Three developedpointsdescriptorneedsownsharedcontrolproof."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Own zero/partial/full numeric/permittedcontrols stillrequiredinapproved normal/Study allfourviewports/modes."
+    }
+  ],
+  "remaining": [
+    "Seven exact flexible allocations require own component and approved normal/Study phone/laptop light/dark tests; Three developed points descriptor is not blanket approved by four-Athens314.",
+    "Two whole15 reference presentations must retain15publishedmarks and fullImpression/minimumreason guidance without childprices, falseunscoredlabel, binary15onefact or fabricated numeric bands. Actual completion/pending flow requires own review.",
+    "Exact runtime whole-object membership and Atlas routes, source links, current approved UI, latest CI and owner/independent live proof."
+  ],
+  "pins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-philosophy-independent-20261203/original-boundaries-frozen.json",
+      "sha256": "0e7f452a278b8645ec14e9df0f7219e2615f34d675ef8a7a1c687eab17905922"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-philosophy-independent-20261203/independent-filings-categories-frozen.json",
+      "sha256": "60149f561006374e506b377e6b528d24174f9c6a31449d1e0ce5c756db701741"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-philosophy-independent-20261203/verify-source-reconciliation.py",
+      "sha256": "3f1f863ac8d7d1ac396cf1e5225d3eec3c9cdd9bf2a9f172d6ac11adc18325ab"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-philosophy-independent-20261203/own-native-sheets-actual-review.json",
+      "sha256": "cc0a3bd4ed24ee2f6f8cb4ae0ab508d853c5dcc998cdb3f0bfd6cd7068e40d93"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-philosophy-independent-20261203/author-native-sheets.json",
+      "sha256": "7b0f05dc723c1901b69cd35de283ac377c577946cf6e3f89f19182abd1592c39"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/cards-source-proposal.json",
+      "sha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/assessment-contracts.json",
+      "sha256": "5e3f0ff173f2701429511fd7b37c816f0aad9a74a5eb4d9d05ac6a320c02c599"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/regions.json",
+      "sha256": "bbcc0b8878467b400a486a9895814c2303df4c27a7f302d9a895a501bba5e904"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/author-filings-frozen.json",
+      "sha256": "94bf66b4533852dad6464ddde9f23b66c4e7577a7763fd93436d05954cdfaa05"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/audit-25-source-checks.json",
+      "sha256": "7a07682c6eea95da02b50ddd4ac5c02ad39b827db2a1291df65268708bfbc22c"
+    }
+  ]
+}

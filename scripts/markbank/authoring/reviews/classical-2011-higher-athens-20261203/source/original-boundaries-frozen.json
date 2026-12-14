@@ -1,0 +1,141 @@
+{
+  "at": "2026-12-03T15:42:21.009373+00:00",
+  "status": "FROZEN_ORIGINAL_FIRST_BOUNDARIES_BEFORE_OWNER_PROPOSAL_OR_LEGACY_FILINGS",
+  "sourceManifestSha256": "769065039244951bfd007454febd6c664813460c93faadae63190de19a1486a8",
+  "actualPagesViewed": [
+    {
+      "page": 1,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-athens-independent-20261203/exampapers-pdf-page-1.png",
+      "sha256": "002d2dfaaaece6e32fc1e9143518950e2c2dbc474934d93779a8d2f0a7b04adb",
+      "dimensions": [
+        595.219970703125,
+        842.0
+      ]
+    },
+    {
+      "page": 2,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-athens-independent-20261203/exampapers-pdf-page-2.png",
+      "sha256": "e8f34982cfe1055e7df9ca0b53188446f0853f9a42771d87751672de179151bc",
+      "dimensions": [
+        595.219970703125,
+        842.0
+      ]
+    },
+    {
+      "page": 3,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-athens-independent-20261203/markingschemes-pdf-page-3.png",
+      "sha256": "64ea3d123c3155aebedf20f7e7eab8cbeea15f888d9cdd8451b7a96211711529",
+      "dimensions": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 4,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-athens-independent-20261203/markingschemes-pdf-page-4.png",
+      "sha256": "fb4906c6acddb696a5d1d1ab5f535724ff60b536cf837403cc8e918a13b58787",
+      "dimensions": [
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "scope": "2011 Higher Topic1 Athens at War only. Paper general50 per numberedquestion does not override separately published subpart marks. No subject completion or runtime/visual acceptance.",
+  "tasks": [
+    {
+      "ref": "Topic1(i)(a)",
+      "marks": 35,
+      "question": "Describe how the Great Plague of 430 BC affected the people of Athens.",
+      "context": "Carry complete shared Thucydides suffering quotation and attribution.",
+      "schemePages": [
+        3
+      ],
+      "allocation": [
+        12,
+        12,
+        11
+      ],
+      "treatment": "One response with three flexible contribution slots; whole source paragraph retained as guidance, not a closed checklist of symptoms. Physical, social and moral effects remain available; valid other points explicitly allowed."
+    },
+    {
+      "ref": "Topic1(i)(b)",
+      "marks": 15,
+      "question": "How does Thucydides’ account of the Plague show his qualities as an historian?",
+      "context": "Carry shared quotation/attribution, and identify the Great Plague of430BC in Athens from sibling stem as neutral context, without adding sibling assessed ask.",
+      "schemePages": [
+        3
+      ],
+      "allocation": [
+        8,
+        7
+      ],
+      "treatment": "One historiographical appraisal with two flexible contribution slots and complete own guidance; explicit specific references to him as historian requirement preserved."
+    },
+    {
+      "ref": "Topic1(ii)(a)",
+      "marks": 40,
+      "question": "Give an account of the Spartan victory at the Battle of Mantinea.",
+      "context": "No additional image or sibling ask required.",
+      "schemePages": [
+        3,
+        4
+      ],
+      "allocation": {
+        "Line-up": 10,
+        "Progress": 20,
+        "Conclusion": 10
+      },
+      "treatment": "One complete battle account. Three published criteria are rows, not independent practice cards. Preserve paragraph continued across both scheme pages including right-wing overlap, refused orders, tactics and courage."
+    },
+    {
+      "ref": "Topic1(ii)(b)",
+      "marks": 10,
+      "question": "Why was the Spartan victory at Mantinea particularly important for King Agis?",
+      "context": "Question is self-contained.",
+      "schemePages": [
+        4
+      ],
+      "allocation": [
+        10
+      ],
+      "treatment": "One holistic ten-mark reason response; full own scheme paragraph. Do not invent ten named criteria or point counts absent from source."
+    },
+    {
+      "ref": "Topic1(iii)",
+      "marks": 50,
+      "question": "Discuss this view that the disastrous outcome of the Sicilian Expedition was due to Nicias’ failures as its leader.",
+      "context": "Full Bury and Meiggs quotation preceding question is essential; do not strip the nothing-in-enterprise clause or attribution.",
+      "schemePages": [
+        4
+      ],
+      "allocation": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "treatment": "One evaluative response with four flexible contributions; preserve full scheme requirement for discussion not narrative, engagement with nothing in enterprise itself and whether all Nicias fault. Agreement or disagreement both allowed. No numeric condition/cap invented."
+    },
+    {
+      "ref": "Topic1(iv)",
+      "marks": 50,
+      "question": "Discuss the significance of the role of the Persians in the final phases of the Peloponnesian War.",
+      "context": "Question self-contained; historical source guidance preserved exactly.",
+      "schemePages": [
+        4
+      ],
+      "allocation": [
+        17,
+        17,
+        16
+      ],
+      "treatment": "One significance discussion with three flexible contributions; preserve complete own paragraph and requirement to discuss significance rather than just facts. Printed Persian fleet final phrase and other apparent source mistakes must not be silently corrected."
+    }
+  ],
+  "taskCount": 6,
+  "sumOfIndividualPracticeTariffs": 200,
+  "selectionAnalysis": "Paper-level six questions/fourtopics rule is examination navigation, not a finite choice inside any single task. None of these six tasks requires finite alternative expansion. Optional examples and differing opinions remain open within response.",
+  "globalSourceDirection": "N.B Candidates may make valid points other than those listed in these notes",
+  "numericRule": "Published allocations are maxima/structured criteria, not invented all-or-nothing steps. Preserve own-year marked allocations and complete guidance; no2023to2026conditional contract imported.",
+  "unresolvedBeforeCanonicalFreeze": "Canonical and discovery labels to be selected by each actual ask from standalone registry/catalog only, before reading2011 mappings/owner decisions. In particular historian appraisal must not be automatically filed under warfare by parent Topic1."
+}

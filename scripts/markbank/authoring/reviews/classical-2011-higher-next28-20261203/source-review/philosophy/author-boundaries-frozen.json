@@ -1,0 +1,111 @@
+{
+  "at": "2026-12-03T18:23:42.065077+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC9_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "aecfa38d65f90ff22ecfee36e3c71a833f49cac41f7680689a0d3f9cea998fa0",
+  "sourceExposure": "Four full original pages actual/inherited. Scheme16 firstseen adjacentGreekArt source; paper6/scheme17 expose adjacentTopic10 originalonly. NoTopic9 authored/runtime/per-questionfilings orpeer consulted.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t9ia",
+      "ref": "Topic 9(i) Q(a)",
+      "marks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Full magnificent-myth account: earth/mother, metals/classifications andchildrenqualities; no named-factprices.",
+      "necessaryContext": "Ownquestioncomplete."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9ib",
+      "ref": "Topic 9(i) Q(b)",
+      "marks": 10,
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Full common-good/brotherhood/harmony/loyalty guidance, two allocations notfixednamedclauses.",
+      "necessaryContext": "Context: The magnificent myth concerns the citizens of Socrates’ ideal state."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9ic",
+      "ref": "Topic 9(i) Q(c)",
+      "marks": 15,
+      "publishedAllocations": null,
+      "assessmentBoundaryReason": "Impression15: opinion/text-backedjustification, agreeordisagree; wholeunpricedguidance, no invented7+8/5+10 ornumericpartialbands.",
+      "necessaryContext": "Context: The magnificent myth concerns the citizens of Socrates’ ideal state."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9ii",
+      "ref": "Topic 9(ii)",
+      "marks": 50,
+      "publishedAllocations": [
+        17,
+        17,
+        16
+      ],
+      "assessmentBoundaryReason": "Three developed points.17/17/16 exactpunctuation; assessmentofPlatocharacterbasedLifeofDion events, opinionnotnarrativealone.",
+      "necessaryContext": "Ownquestioncomplete."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9iiia",
+      "ref": "Topic 9(iii) Q(a)",
+      "marks": 15,
+      "publishedAllocations": [
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Full banned-story pool, gods/heroes/deception/harm/fear/death/laughter/Underworld, specifics required; nofixednamedthreecheckboxes.",
+      "necessaryContext": "FullsharedPlatoRepublic/banningcertainstoriesineducationofchildrenstem."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9iiib",
+      "ref": "Topic 9(iii) Q(b)",
+      "marks": 20,
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Full formative-influence/education/common-good justification, no arbitraryspecificstoryprices.",
+      "necessaryContext": "FullsharedPlatoRepublic/banningcertainstoriesineducationofchildrenstem."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9iiic",
+      "ref": "Topic 9(iii) Q(c)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Personaltext-backedopinion, agreeordisagree withatleastTWOreasons.",
+      "necessaryContext": "FullsharedPlatoRepublic/banningcertainstoriesineducationofchildrenstem."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9iva",
+      "ref": "Topic 9(iv) Q(a)",
+      "marks": 35,
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentBoundaryReason": "Full ideal-statefeasibility/paintinganalogy/practiceversustheoryargument, sourcequotationretained.",
+      "necessaryContext": "Ownquestioncomplete."
+    },
+    {
+      "proposedId": "clas-2011-hl-t9ivb",
+      "ref": "Topic 9(iv) Q(b)",
+      "marks": 15,
+      "publishedAllocations": null,
+      "assessmentBoundaryReason": "Whole15agreeordisagreewithatleastonegoodtext-supportedreason; no publishedallocationorpartialbands, no inventedopinion/reasonsplit.",
+      "necessaryContext": "Context: In Plato’s Republic, Socrates argues that his Ideal State is possible."
+    }
+  ],
+  "selection": "Nine separatelypricedtasks; no poem/story/factcombinationcards; whole impression/referencequestions remainwhole withallpublishedguidance.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "additionalControlCases": "Two whole15reference tasks, andliteral Three developed points.17/17/16 descriptor; allshared/ownUI gates required."
+}

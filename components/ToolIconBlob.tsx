@@ -15,7 +15,7 @@
  *   - IZ active-tool ToolHeader: size=108
  */
 import React from 'react';
-import { type LucideIcon, Headphones, Mic, Stamp, ListChecks, SpellCheck } from 'lucide-react';
+import { type LucideIcon, Mic, Stamp, ListChecks, SpellCheck } from 'lucide-react';
 import { COLORS } from '../design/tokens';
 
 export type ToolIconKey =
@@ -91,10 +91,9 @@ const TOOLS: Record<ToolIconKey, ToolIconConfig> = {
     iconScale: 1.0,
   },
   'listening-studio': {
-    // No drawn art yet: a charcoal headphone mark on a pale neutral ground.
+    // Its own drawing since 4 Dec 2026: the cassette (Alex's pick).
     blob: '#E4E4E7',
-    icon: Headphones,
-    iconColor: '#1A1A1A',
+    iconPath: '/assets/tools/listening-studio.png',
     blobPath: 'M 7 23 Q 0 48 8 77 Q 23 97 51 95 Q 84 93 95 67 Q 101 39 87 15 Q 66 -2 37 4 Q 15 10 7 23 Z',
     iconScale: 1.0,
   },
@@ -102,7 +101,8 @@ const TOOLS: Record<ToolIconKey, ToolIconConfig> = {
     // Soft cartographic apricot — the atlas is the archive's map layer, so it
     // sits near Paper Trail's family while reading warmer and more inviting.
     blob: '#F3C9A5',
-    iconPath: '/assets/tools/paper-trail.png',
+    // Its own drawing since 4 Dec 2026: the desk globe (Alex's pick); it used to borrow Paper Trail's.
+    iconPath: '/assets/tools/topic-atlas.png',
     blobPath: 'M 9 24 Q 1 50 9 76 Q 24 97 53 95 Q 86 91 95 62 Q 100 32 83 11 Q 58 -3 31 6 Q 13 13 9 24 Z',
     iconScale: 1.0,
   },

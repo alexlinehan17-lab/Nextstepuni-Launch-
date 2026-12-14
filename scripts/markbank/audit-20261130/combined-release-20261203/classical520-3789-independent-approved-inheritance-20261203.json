@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-03T18:52:51.384670+00:00",
+  "status": "PASS_EXACT_FOUR_IMPORTED_CARDS_CONTROLS_FRAME_AND_INHERITED_WHOLE_APPROVAL_NOT_LIVE",
+  "head": "37894721286229b67030d0c8714ca5fb57105e65",
+  "base": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "sharedImplementation": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "approvedQa": "d087747320e45c020759a496e2ad38faa4116b2d",
+  "sourceSha256": "7e7a5f139bc616c4dbbf074ebde9ffeb5359c7c9a6943c423a7e73efbaa5c731",
+  "counts": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81679,
+    "classical": 737,
+    "higher": 339,
+    "ordinary": 398
+  },
+  "all81675PreviousWholeRecordsAndOrderExact": true,
+  "all733AuthoredAndFilingsPreserved": true,
+  "allFiveRuntimeFixturesExactApprovedQA": true,
+  "sessionHelperFixtureExact314": true,
+  "typesOnlyThreeReviewedCommentReplacementsOnCurrentBase": true,
+  "approvedFrameFiles": 24,
+  "productionFrameUnchanged": true,
+  "approvedOverlayHunks": 6,
+  "rawLogsBound": 11,
+  "ownerTests": {
+    "passed": 1221,
+    "suites": 56,
+    "skipped": 0
+  },
+  "ownerLocalAcceptanceSha256": "d345a0961d5c811457ac8fb94f144e76ab1bac37fbc4a36f4af6d5b19ef49064",
+  "ownerFixtureBindingSha256": "db58f4e2f38d30b6d262eaa89e8d25d7690c11e63aba2896686a9d63843510cf",
+  "committedIndependentEvidenceCopies": [
+    "native-image-manifest.json",
+    "owner-whole-acceptance.json",
+    "published-allocations1fe1-independent-evidence-successor-20261203.json",
+    "published-allocations314-independent-implementation-review-20261203.json",
+    "published-allocations872-independent-harness-successor-review-20261203.json",
+    "published-allocationsd087-independent-artifact-binding-20261203.json",
+    "published-allocationsd087-independent-harness-successor-review-20261203.json",
+    "published-allocationsd087-independent-owner-whole-binding-20261203.json",
+    "published-allocationsd087-peer-actual-visual-20261203.json",
+    "published-allocationsd087-qa47163242970-official-artifacts.json",
+    "results.json"
+  ],
+  "dependencies": {
+    "classical520-3789-independent-runtime-delta-20261203.json": "5af0712807c90278bd5324a4673d9d1020a888d06caf03569e12f2201370835b",
+    "classical520-3789-independent-commit-binding-20261203.json": "431b5711143cc9b0891eb73c521a462729dcb8dd9ea344cc95ada3450d2a3908",
+    "published-allocationsd087-independent-owner-whole-binding-20261203.json": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+    "published-allocations1fe1-independent-evidence-successor-20261203.json": "97a15412e8c55c50454c13ff8677dcdbc308d5c65989407b8a68f715b7ab9834"
+  },
+  "wholeEvidence": {
+    "ownerSha256": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7",
+    "independentSha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+    "ownerActualNativeSheets": 190,
+    "ownerDistinct": 540,
+    "rawCaptures": 1434,
+    "peerPriorActualViews": 32,
+    "reuse": "Exact previously reviewed evidence inherited; no new screenshot or new actual visual inspection claimed."
+  },
+  "remaining": "Audit may carry exact three commits93cd3f7/da8029/378947 into combined516. Final carrier must rebuild generated outputs, preserve all reviewed deltas, pass latestmain/CI/approved integration checks and serialized production plus owner/peer live. No QA/design branch merge; later descriptors/five allocations/voyages excluded."
+}

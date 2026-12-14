@@ -5,7 +5,7 @@ import type { UserProgress } from '../types';
 import type { StreakData } from '../hooks/useStreak';
 
 vi.mock('../firebase', () => ({ db: {} }));
-vi.mock('../contexts/ProgressContext', () => ({ useProgress: () => ({
+vi.mock('../contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({
   studySessions: [], studyDebriefs: [], topicMasteryV2: { topics: {} }, unifiedMockResults: [],
   questRewards: {}, progressLoaded: true, reloadProgress: vi.fn(), updateDemoProgress: vi.fn(),
 }) }));

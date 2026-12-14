@@ -1,0 +1,157 @@
+{
+  "at": "2026-12-03T16:07:39.315811+00:00",
+  "status": "FIVE_SOURCE_TASKS_ACCEPTED_ONE_CONTEXT_RECONCILIATION_REQUIRED_NOT_RUNTIME_OR_VISUAL",
+  "pins": {
+    "cards-source-proposal.json": "a1335e7f1303d073624c01f879b21aa9937ed56461a7023a5b650b10182c8c0b",
+    "regions.json": "fae8c0f065086e6a21074b55ee0d348628b1e3465a1a1f475d60812668c1f8c7",
+    "author-filings-frozen.json": "5c5ab48dba49fcb1520e7eb9f6e0731cb756e32333c2d4e7b61d2c1d8556d6f8",
+    "assessment-contracts.json": "a40e1a70d68d01dfd348ed60e5b7f3d621e6f47b7c70f0dc6cf270c6962ec967"
+  },
+  "independentOriginalFirstBoundaryFreeze": "cee5d2d7efb116ad4f06f77fbf48a69db6dcf120d587925a4402834069a6698a",
+  "independentFilingAnd25CategoriesFreeze": "62b76b397071e8ed6b24653853b56efc8285874d5586311f311f64cd63177d8d",
+  "sourcePdfsRehashed": 2,
+  "actualSourceCropsViewed": [
+    {
+      "key": "plague-quotation",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/plague-quotation.png",
+      "sha256": "440ed9c4a132afda58c39305f744f449500a0e436c4d8eca5024eef0bc6f8923",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ia-question.png",
+      "sha256": "372e89ada2ac7f4f70b823087795b7c394d19c40d7e1f1d2d35c46372033b392",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ib-question.png",
+      "sha256": "15cc393956524051df74019ba2cc8ae55743bff36bb772d3f9f3bae2a7728a56",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-question.png",
+      "sha256": "d9f683ab94297e54f93c09c1cd45e92dc2a19dc8a9dbc735cc3476663e2118cb",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iib-question.png",
+      "sha256": "ba4cdf93b8b11c1214ca734b87e09e641619f6e3df7c942d421d8979e6a915cb",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iii-question.png",
+      "sha256": "84fabf58e8275d08b8abc1bd6651dd7c292eca573b9bfb8271ab388bb39c067a",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iv-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iv-question.png",
+      "sha256": "814a1a5b9009d916a29af665500385252d0267f3aefc4fa59c92d04c689c7169",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1ia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ia-scheme.png",
+      "sha256": "6f2a8371fa8544fc33b6897795571e8f30feaf6b66f20239c2aba53b637bb53e",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ib-scheme.png",
+      "sha256": "f866783e202640ece7153ba9199bf0171fbc57001df2a7d42904ef387b8229d3",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iia-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-scheme-1.png",
+      "sha256": "9c2e5f6ab49d276e30c5a011dfd0918d6acf6680081df34c105ff44865d9870c",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iia-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-scheme-2.png",
+      "sha256": "603930170cc836c98b1861a9d4631e411207af791cb0d794406f5562e66393f1",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iib-scheme.png",
+      "sha256": "912197d51d1d144d2c8bc12f05be7a7960eebe179a2ed2ac7b524237cb69ba40",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iii-scheme.png",
+      "sha256": "dc8e5493840ca9f3ce0ba567a43fc3beef2b83817ea692661a6e2b0d9343f098",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t1iv-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iv-scheme.png",
+      "sha256": "c7147de0b43a67ee8f131b585de07c0c0e33d9284bd95139b9018cb5aa463f5b",
+      "actuallyViewedByServing": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "cropReferencesCompared": 21,
+  "maximumEndpointErrorPoints": 3.800000001774606e-06,
+  "acceptedSourceTasks": [
+    "clas-2011-hl-t1ia",
+    "clas-2011-hl-t1iia",
+    "clas-2011-hl-t1iib",
+    "clas-2011-hl-t1iii",
+    "clas-2011-hl-t1iv"
+  ],
+  "heldTask": {
+    "id": "clas-2011-hl-t1ib",
+    "category": "S4 required context",
+    "difference": "Independent original-first freeze requires the neutral Great Plague of430BC inAthens context from sibling(a). Proposal carries sharedquotation and its own exact(b) ask but omits this date/place identification entirely.",
+    "requiredRepair": "Add clearly separated neutral context identifying the Great Plague of430BC inAthens, preserving exact(b) wording, fullquotation/attribution, own15mark scope and full8+7guidance. Do not copy sibling(a) assessed command or35mark award. Provide successor proposal hash."
+  },
+  "filingDecision": {
+    "canonical": "classical-studies-legacy-1",
+    "discovery": [
+      "classical-studies-higher-power-and-identity"
+    ],
+    "agreedForAllSix": true,
+    "qualification": "Use independent per-task reasons from62b76b39. In particular(i)(b) is historian/source appraisal; broad discovery catalog has no historiography heading. This is not military narrative or automatic parent inheritance."
+  },
+  "assessmentReconciliation": [
+    "Published flexible contributions12/12/11,8/7,13/13/12/12,17/17/16 are maxima; manual integer practice placements are acceptable only as user judgement, not fabricated printed SEC bands or fixed prices for named facts. No any-N model-answer checklist.",
+    "Mantinea40 remains one task with published Line-up10/Progress20/Conclusion10 and complete guidance across PDF3/4.",
+    "KingAgis10 is whole reference/no invented point allocations.",
+    "Nicias discussion, possible disagreement, nothing-in-enterprise clause and full guidance preserved; no invented numeric penalty.",
+    "Persian significance discussion and apparent printed Persianfleet error retained exactly; no silent historical correction.",
+    "General valid-other-points direction preserved in allsix."
+  ],
+  "limits": [
+    "Source reconciliation only; no runtime import or UI acceptance. Original paper300 versus200optional task practice not confused.",
+    "All25source-category decisions remain frozen and later applicable UI/navigation/scoring/source-link checks must still run.",
+    "Full approved laptop/phone/light/dark review, runtime preservation, tests, finalmain/latestCI and serialized live gates remain.",
+    "Owner accidental crossyearfiling exposure retained in original packet; independent freezes completed before ownerproposal or current2011mapping exposure."
+  ]
+}

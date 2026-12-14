@@ -1,0 +1,111 @@
+{
+  "at": "2026-12-03T17:38:33.273690+00:00",
+  "status": "AUTHOR_CANONICAL_AND_SIX_DISCOVERY_FILINGS_FROZEN_ONE_DISCOVERY_UNRESOLVED",
+  "boundaryFreezeSha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "sourceExposureQualification": "After original boundary freeze, attempted metadata-only catalog inspection accidentally included officialQuestionHeadings arrays because denylist omitted that key. Saw2011Topic3(iv) underPowerIdentity and other-year references. No current authored/runtime or Atlasmodel/per-question filing file read. Therefore author discovery freeze is not fully original-first independent; separate independent reviewer source-first freeze remains required. Topic3(ii) has no own catalog placement in the shown arrays. Subsequent metadata extraction uses explicit id/label allowlist.",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t3ia",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Character and ambitions of historical Catiline, political identity and leadership in the Late Republic.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Cicero state power, senatorial action and suppression of the Catilinarian conspiracy.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    },
+    {
+      "id": "clas-2011-hl-t3ii",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [],
+      "reason": "Canonical legacy Topic3 is certain. The actual task is literary discussion of love and loss across Catullus poems. None of the eight discovery labels directly describes lyric poetry; incidental brother grave does not make this funerary practice, and no philosophical argument or epic hero is requested. Do not silently force a misleading heading. Independent taxonomy reconciliation needed before runtime import.",
+      "discoveryStatus": "UNRESOLVED_SOURCE_TAXONOMY_RECONCILIATION_REQUIRED"
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Political, military and economic threat posed to Rome by piracy.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Pompey military strategy and use of force/leniency in suppressing the pirate threat.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Pompey leadership qualities shown in his historical anti-piracy campaign.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "topicId": "classical-studies-legacy-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Institutional, social and military power factors in collapse of the Roman Republic.",
+      "discoveryStatus": "AUTHOR_PROPOSED"
+    }
+  ]
+}

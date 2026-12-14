@@ -19,7 +19,7 @@ const mocks = vi.hoisted(() => ({
   updateDoc: vi.fn(),
 }));
 
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({
     reloadProgress: mocks.reloadProgress,
     rawProgressDoc: mocks.progressDoc,

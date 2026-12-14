@@ -22,6 +22,57 @@ const byId = (id: string) => {
 };
 
 describe('the responses a Business scheme prints', () => {
+  test('all five 2013 True/False answers retain the unequal cumulative sequence', () => {
+    const card = byId('bus-2013-hl-s1-q4');
+    expect(card.rubric.expected!.items.map(item => item.id)).toEqual(['e2', 'e3', 'e4', 'e5', 'e6']);
+    expect(card.rubric.expected!.items.map(item => item.text.split(' — ')[1])).toEqual(['False', 'False', 'True', 'False', 'True']);
+    expect(card.rubric.expected!.items[4].text).toBe('When a company’s equity capital is greater than its debt capital it has low gearing. — True');
+    render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    for (const marks of [0, 3, 6, 8, 9, 10]) {
+      fireEvent.click(screen.getByRole('button', { name: `Set Correct answers Total from the published 3 + 3 + 2 + 1 + 1 sequence to ${marks} marks` }));
+      expect(screen.getByText(`${marks} / 10`)).toBeInTheDocument();
+    }
+  });
+
+  test('keeps entrepreneurship examples separate from the published cumulative allocation', () => {
+    const card = byId('bus-2013-ol-s1-q3');
+    expect(businessExpectedLayout(card.rubric)?.kind).toBe('reference');
+    expect(card.rubric.expected!.items.map(item => item.id)).toEqual(['e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10']);
+    expect(card.rubric.expected!.items).toHaveLength(7);
+    expect(JSON.stringify(card.rubric.expected)).not.toMatch(/Social Needs|Security\/Safety|Physiological/);
+    render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    expect(screen.queryByRole('region', { name: 'Scheme responses, page 9' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const answers = screen.getByRole('region', { name: 'Scheme responses, page 9' });
+    expect(within(answers).getAllByRole('listitem')).toHaveLength(7);
+    expect(within(answers).queryByRole('button')).not.toBeInTheDocument();
+    for (const marks of [4, 7, 10, 0]) {
+      fireEvent.click(screen.getByRole('button', { name: `Set Correct answers Total from the published sequence to ${marks} marks` }));
+      expect(screen.getByText(`${marks} / 10`)).toBeInTheDocument();
+    }
+    expect(businessMarks(card, { [businessExpectedId('e1')]: 1, [businessExpectedId('e4')]: 1 })).toBe(0);
+  });
+
+  test('break-even workings cannot claim chart-construction marks or display examiner annotation keys', () => {
+    const card = byId('bus-2023-hl-s3-q8c');
+    expect(businessExpectedLayout(card.rubric)?.kind).toBe('reference');
+    expect(card.rubric.expected!.items.map(item => item.id)).toEqual(['e2', 'e4', 'e5']);
+    expect(JSON.stringify(card.rubric.expected)).not.toMatch(/Annotation|EVAL|Page seen|Marks awarded elsewhere/);
+    expect(card.rubric.schemePages).toEqual([60, 15]);
+    render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const answers = screen.getByRole('region', { name: 'Scheme responses, page 60' });
+    expect(within(answers).queryByRole('button')).not.toBeInTheDocument();
+    expect(within(answers).getByText('= 40,000/10 = 4,000 units')).toBeInTheDocument();
+    for (const label of ['Break-even point', 'Margin of safety', 'Profit at forecast output']) {
+      fireEvent.click(screen.getByRole('button', { name: `Set Indicators ${label} to 4 marks` }));
+    }
+    expect(screen.getByText('12 / 25')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Set Chart construction X axis: output in units to 1 marks' })).toHaveAttribute('aria-pressed', 'false');
+    expect(businessMarks(card, { [businessExpectedId('e9')]: 1 })).toBe(0);
+  });
+
   test('a pool: three challenges drawn from the seven the scheme lists, each claim worth one response', () => {
     const card = byId('bus-2010-ol-s2-q2d');
     const layout = businessExpectedLayout(card.rubric);

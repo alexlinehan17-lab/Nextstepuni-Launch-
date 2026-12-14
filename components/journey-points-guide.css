@@ -27,7 +27,7 @@
 .jp-guide-rate dt span { display: block; margin-top: 3px; color: var(--jp-muted); font-size: 12px; font-weight: 400; line-height: 1.45; }
 .jp-guide-rate dd { display: flex; align-items: baseline; justify-content: flex-end; gap: 7px; margin: 0; color: var(--jp-ink); font: 600 29px/1 'Source Serif 4', Georgia, serif; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 .jp-guide-rate dd span { min-width: 17px; color: var(--jp-muted); font: 500 11px/1.4 'DM Sans', sans-serif; }
-.jp-guide-rate[data-featured] dd { color: var(--jp-orange); }
+.jp-guide-rate[data-featured] dd { color: var(--jp-ink); } /* no points figure is orange (29 Nov 2026) */
 .jp-guide-rate .jp-guide-variable { font-size: 21px; font-weight: 500; }
 .jp-guide-spend { padding-top: 26px; }
 .jp-guide .jp-guide-shop-title { margin: 10px 0 6px; color: var(--jp-ink); font: 600 24px/1.2 'Source Serif 4', Georgia, serif; letter-spacing: -.02em; }

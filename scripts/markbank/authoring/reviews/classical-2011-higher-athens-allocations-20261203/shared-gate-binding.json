@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-03T18:34:26.523980+00:00",
+  "sourceImplementation": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "evidenceSuccessor": "1fe1b59fadc2aa676b77132a1ac99d547dbd4afd",
+  "independentReceiptsRead": [
+    "published-allocationsd087-independent-owner-whole-binding-20261203.json",
+    "published-allocations1fe1-independent-evidence-successor-20261203.json"
+  ],
+  "ownerCommittedEvidencePins": 8,
+  "rehashed": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-independent-owner-whole-binding-20261203.json",
+      "sha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocations1fe1-independent-evidence-successor-20261203.json",
+      "sha256": "97a15412e8c55c50454c13ff8677dcdbc308d5c65989407b8a68f715b7ab9834"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/owner-whole-acceptance.json",
+      "sha256": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocations314-independent-implementation-review-20261203.json",
+      "sha256": "b657effbd3e1c428783552cfdd6629ce23bf700da2a9efb2277c512e4ea767c1"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocations872-independent-harness-successor-review-20261203.json",
+      "sha256": "1e27e4c052a8369b35e9290040dcd11ac767924670d37bb83c385fc2e69d4a32"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-independent-harness-successor-review-20261203.json",
+      "sha256": "0c40e546e477190258772e6d04ec97fb50f470dd4d09de1eb2347aec4bb80c01"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-independent-artifact-binding-20261203.json",
+      "sha256": "a313b75f4dd7c28cef78657ece0c22d23f377c551f4ebd188c3821831f4dce9c"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-peer-actual-visual-20261203.json",
+      "sha256": "2e4b39a009b67457a6bc9c69a9432dfb74c235e2b3dca9fc4d2a45c31eeaaf26"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/native-image-manifest.json",
+      "sha256": "250f3384db69aa815a7dc860692d00353b608c5848ef1e98923f4a031dd42654"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/official-job.log",
+      "sha256": "64fb4e4c2940b1215905941860fe828489477d2103fed6df9eb193b330bf0d75"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/results.json",
+      "sha256": "e1e382a39b9cd2dbf1739bb1923fd411601bc5ccd99f2887351215a59449e19e"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-qa47163242970-success.log",
+      "sha256": "03dc99d9ea3f154a83d083421c1da23b667fcaf1541c61d782a0c208fcfd40f8"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/published-allocationsd087-qa47163242970-official-artifacts.json",
+      "sha256": "f2e726b016c8bc57c718d6232b1b437012b643318c8cd463a53b19ea9752118d"
+    }
+  ],
+  "scope": "Four exact Athens allocation fixtures only; own integration/runtime/approved-design/latest CI and serialized production owner+peer live remain.",
+  "ownerActualNativeSheetsRehashed": 190,
+  "ownerUniqueScreenshotsRehashed": 540,
+  "duplicateScreenshotsRehashed": 894,
+  "peerActuallyViewedImagesRehashed": 32,
+  "newOwnVisualClaim": false
+}

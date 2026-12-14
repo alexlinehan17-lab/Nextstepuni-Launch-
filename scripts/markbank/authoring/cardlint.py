@@ -82,7 +82,7 @@ SUBJECTS = ['agricultural-science', 'ancient-greek', 'applied-maths',
             'classical-studies', 'computer-science', 'construction-studies',
             'croatian', 'czech', 'danish', 'dcg', 'dutch', 'economics',
             'engineering', 'english', 'estonian', 'finnish', 'french',
-            'geography', 'german', 'history', 'home-economics', 'hungarian',
+            'geography', 'german', 'hebrew-studies', 'history', 'home-economics', 'hungarian',
             'irish', 'italian', 'japanese', 'latin', 'latvian', 'lcvp',
             'lithuanian', 'mandarin-chinese', 'maths', 'music', 'modern-greek',
             'physical-education', 'physics', 'polish', 'portuguese',
@@ -136,6 +136,12 @@ FIG_REF = re.compile(r'\bshown\b|' + _FIG_REF_CORE, re.I)
 # page 6"), rather than weakening the rule for every deck.
 FIG_REF_BY_SUBJECT = {
     'english': re.compile(
+        r'\bshown (?:below|above|opposite|overleaf|on (?:the )?(?:page|right|left))\b|'
+        + _FIG_REF_CORE, re.I),
+    # Hebrew Studies the same way: over its 288 cards "shown" occurs on two,
+    # both the 2018 essay on "the distinctive philosophy of life shown by the
+    # author in the Book of Ecclesiastes", the verb, pointing at nothing.
+    'hebrew-studies': re.compile(
         r'\bshown (?:below|above|opposite|overleaf|on (?:the )?(?:page|right|left))\b|'
         + _FIG_REF_CORE, re.I),
 }

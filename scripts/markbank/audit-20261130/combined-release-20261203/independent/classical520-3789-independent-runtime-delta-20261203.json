@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-03T18:51:18.845Z",
+  "status": "PASS_EXACT_FOUR_APPROVED_FIXTURES_ALL_PRECEDING_COMPLETE_RECORDS_AND_ORDER",
+  "head": "37894721286229b67030d0c8714ca5fb57105e65",
+  "base": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81679,
+  "classicalCards": 737,
+  "unchangedFullRecordsAndOrder": 81675,
+  "additions": [
+    {
+      "id": "clas-2011-hl-t1ia",
+      "conceptId": "2011-higher-athens-t1ia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "922b3441f1216dede37fd62b4a15cff2d8424d8bbfeefc4c323e3f95faadfea2"
+    },
+    {
+      "id": "clas-2011-hl-t1ib",
+      "conceptId": "2011-higher-athens-t1ib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "db3279ae0e1eaa81a44602cbb354a8e2d5f50af9f7fce81b795e300167254f46"
+    },
+    {
+      "id": "clas-2011-hl-t1iii",
+      "conceptId": "2011-higher-athens-t1iii",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "265ea0f5e50949ed9a015f4c4ed6abd47bae3eba0395b7b9e37bdd19cfcf29da"
+    },
+    {
+      "id": "clas-2011-hl-t1iv",
+      "conceptId": "2011-higher-athens-t1iv",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "50a3860caf7998b990b0c6540938fba7f0931127ae0d7716696df4a98e3c8ee2"
+    }
+  ],
+  "allFourAuthoredFieldsExact": true,
+  "allFiveCanonicalFixturesExactApprovedQA": true,
+  "compilerNormalization": "Existing authoring-only coversAsks is omitted; all other source fields match exactly.",
+  "existingClassicalFilingsExact": 733,
+  "allNewFilingsOwnReviewedIds": true,
+  "sourceSha256": "7e7a5f139bc616c4dbbf074ebde9ffeb5359c7c9a6943c423a7e73efbaa5c731",
+  "baselineSha256": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+  "remaining": "Independent inherited approved controls/frame/whole evidence binding, final carrier latestmain/CI and serialized production/live proof."
+}

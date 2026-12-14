@@ -89,7 +89,9 @@ export function useSettings(uid?: string, userAvatar?: string, onAvatarChange?: 
         const settingsDoc = await getDoc(doc(db, 'settings', uid));
         if (cancelled) return;
         if (settingsDoc.exists()) {
-          const firestoreSettings = settingsDoc.data() as Partial<UserSettings>;
+          // `saved` (saved questions and papers, utils/accountSaved.ts) is written item by item by its own
+          // stores; carrying it here would write an old copy back over them with the next setting change.
+          const { saved: _accountSaved, ...firestoreSettings } = settingsDoc.data() as Partial<UserSettings> & { saved?: unknown };
           const merged = {
             ...current.current.settings,
             ...firestoreSettings,

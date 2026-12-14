@@ -33,6 +33,7 @@ import { levelsFor } from "../components/MarkBank/deck";
 import { connectStudyPlan } from "../services/studyPlanSync";
 import { DEMO_STUDENT_UID } from "../data/devStudent";
 import { resolveSubjectId } from "../curriculumRegistry";
+import type { StudySessionRecord } from "../utils/strategyRegistry";
 
 /** Read-only bridge: the Mark Bank scheduler retains ownership of every card date. */
 export function currentCardNeeds(uid: string, profile: StudentSubjectProfile) {
@@ -80,6 +81,16 @@ export function currentCardNeeds(uid: string, profile: StudentSubjectProfile) {
   }
   return result;
 }
+/** Stable empties, so a missing value does not look like a new one on every render. */
+const NO_COMPLETIONS: Record<string, string[]> = {};
+const NO_SESSIONS: StudySessionRecord[] = [];
+
+/** The remote decks are re-read at most once in ten minutes for a student and subject list:
+ *  every screen that shows the plan mounts this hook, and each mount and each window focus
+ *  used to fetch every subject's deck from Firestore and rebuild the plan. */
+const DECK_REFRESH_MS = 10 * 60 * 1000;
+const decksRefreshedAt = new Map<string, number>();
+
 /** Every screen reads the same account-scoped plan; changes also sync to Firestore. */
 export function useDatedStudyPlan(
   profile?: StudentSubjectProfile | null,
@@ -89,13 +100,19 @@ export function useDatedStudyPlan(
   const progress = useOptionalProgress();
   const { user } = useAuth();
   const base = progress?.studentProfile ?? profile;
-  const effective = base
-    ? {
-        ...base,
-        yearGroup: base.yearGroup ?? user?.yearGroup,
-        curriculumLevel: base.curriculumLevel ?? user?.curriculumLevel,
-      }
-    : base;
+  const userYearGroup = user?.yearGroup;
+  const userCurriculumLevel = user?.curriculumLevel;
+  const effective = useMemo(
+    () =>
+      base
+        ? {
+            ...base,
+            yearGroup: base.yearGroup ?? userYearGroup,
+            curriculumLevel: base.curriculumLevel ?? userCurriculumLevel,
+          }
+        : base,
+    [base, userYearGroup, userCurriculumLevel],
+  );
   const scope = uid ?? progress?.progressDataUid ?? "guest";
   const saved = useSyncExternalStore(
     subscribeStudyPlan,
@@ -121,7 +138,8 @@ export function useDatedStudyPlan(
       return;
     return connectStudyPlan(scope);
   }, [scope, enabled, user?.uid]);
-  const profileKey = JSON.stringify(effective);
+  // The keys are serialised only when their objects change, not on every render.
+  const profileKey = useMemo(() => JSON.stringify(effective), [effective]);
   useEffect(() => {
     if (
       !effective ||
@@ -133,7 +151,10 @@ export function useDatedStudyPlan(
     )
       return;
     let cancelled = false;
+    const refreshKey = `${scope}|${profileKey}`;
     const refresh = () => {
+      const last = decksRefreshedAt.get(refreshKey);
+      if (last !== undefined && Date.now() - last < DECK_REFRESH_MS) return;
       void Promise.all(
         effective.subjects.map(async (subject) => {
           const id = resolveSubjectId(subject.subjectName);
@@ -156,7 +177,11 @@ export function useDatedStudyPlan(
           );
         }),
       ).then(() => {
-        if (!cancelled) setCardRevision((n) => n + 1);
+        if (cancelled) return;
+        // Recorded only when the merge completed here, so a screen left mid-read
+        // does not stop the next one from reading the decks.
+        decksRefreshedAt.set(refreshKey, Date.now());
+        setCardRevision((n) => n + 1);
       });
     };
     refresh();
@@ -167,12 +192,13 @@ export function useDatedStudyPlan(
     };
   }, [scope, profileKey, user?.uid]);
   const mastery = progress?.topicMasteryV2;
-  const masteryKey = JSON.stringify(mastery);
-  const completions = progress?.timetableCompletions ?? {};
-  const completionKey = JSON.stringify(completions);
-  const sessions = progress?.studySessions ?? [];
-  const sessionKey = JSON.stringify(
-    sessions.map((s) => [s.subject, s.date, s.actualSeconds]),
+  const masteryKey = useMemo(() => JSON.stringify(mastery), [mastery]);
+  const completions = progress?.timetableCompletions ?? NO_COMPLETIONS;
+  const completionKey = useMemo(() => JSON.stringify(completions), [completions]);
+  const sessions = progress?.studySessions ?? NO_SESSIONS;
+  const sessionKey = useMemo(
+    () => JSON.stringify(sessions.map((s) => [s.subject, s.date, s.actualSeconds])),
+    [sessions],
   );
   useEffect(() => {
     if (!effective || !enabled) return;

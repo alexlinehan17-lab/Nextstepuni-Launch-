@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-03T16:28:47.254643+00:00",
+  "status": "SOURCE_CONTEXT_SUCCESSOR_REQUIRES_INDEPENDENT_ACCEPTANCE",
+  "predecessorProposalSha256": "a1335e7f1303d073624c01f879b21aa9937ed56461a7023a5b650b10182c8c0b",
+  "successorProposalSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "peerReconciliationSha256": "6269bb5381b22d786f0464711f320fbc5839437bf43bf728436ef32e97cdc0e6",
+  "changes": [
+    {
+      "id": "clas-2011-hl-t1ib",
+      "field": "stem",
+      "addedNeutralContext": "Context: The passage concerns the Great Plague of 430 BC in Athens."
+    }
+  ],
+  "exactAssessedQuestionQuotationAttributionScoringAndGuidance": true,
+  "allOtherFiveCompleteProposalsExact": true,
+  "assessmentContractUnchanged": true,
+  "sourceEvidence": {
+    "regionKey": "t1ia-question",
+    "originalPrintedContext": "the Great Plague of 430 BC affected the people of Athens",
+    "purpose": "Identify date/place without copying sibling assessed command or35mark scope."
+  },
+  "filings": "Allsix legacy1/PowerIdentity agreed for independent per-task reasons; historian appraisal is a qualified broad historical-source fit, not military-parent inheritance.",
+  "runtimeImported": false
+}

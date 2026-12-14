@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { collection, doc, getDocs, setDoc } from 'firebase/firestore';
 import { db } from '../firebase';
 import { useProgress } from '../contexts/ProgressContext';
@@ -47,6 +47,9 @@ export function useStrategyMastery(
   const isDemo = uid === DEMO_STUDENT_UID;
   const [masteryMap, setMasteryMap] = useState<StrategyMasteryMap>({});
   const [isLoaded, setIsLoaded] = useState(false);
+  // The last map this hook published and saved, so a recompute that changes nothing
+  // (any progress change re-runs it) neither re-renders the consumers nor writes again.
+  const lastComputed = useRef<{ uid: string | undefined; key: string } | null>(null);
 
   // Shared computation: build mastery map from sessions array, persist to Firestore
   const computeAndPersist = useCallback(async (sessions: StudySessionRecord[]) => {
@@ -108,6 +111,12 @@ export function useStrategyMastery(
       });
     }
 
+    const key = JSON.stringify(map);
+    if (lastComputed.current?.uid === uid && lastComputed.current.key === key) {
+      setIsLoaded(true);
+      return;
+    }
+    lastComputed.current = { uid, key };
     setMasteryMap(map);
     setIsLoaded(true);
 
@@ -125,7 +134,7 @@ export function useStrategyMastery(
 
   // Initial load from context (no Firestore read)
   useEffect(() => {
-    if (!uid) { setMasteryMap({}); setIsLoaded(true); return; }
+    if (!uid) { lastComputed.current = null; setMasteryMap({}); setIsLoaded(true); return; }
     if (!progressLoaded) return;
     computeAndPersist(studySessions);
   }, [uid, progressLoaded, studySessions, computeAndPersist]);

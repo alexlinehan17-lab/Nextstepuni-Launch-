@@ -14,7 +14,9 @@ import type { SchoolEvent } from './gc/GCKeyEvents';
 import CrewEmptyState from './CrewEmptyState';
 import PlannerExplanation from './launchpad/PlannerExplanation';
 import PlannerWorkbench from './launchpad/PlannerWorkbench';
-import { Button } from './approved-ui-runtime';
+import { TextButton } from './ui/Button';
+import LogSessionSheet from './study/LogSessionSheet';
+import type { PlannerEntry } from './launchpad/PlannerWorkbench';
 import { useDatedStudyPlan } from '../hooks/useDatedStudyPlan';
 import { retainPlannedTask, setTaskStatus } from '../services/studyPlanStore';
 import { studyPlanPriorities, type PlanTask } from '../services/studyPlanEngine';
@@ -62,6 +64,8 @@ const SpacedRepetitionTimetable: React.FC<SpacedRepetitionTimetableProps> = ({ p
   const isPreExamJunior = isJunior && (yearGroup === '1st' || yearGroup === '2nd');
   const [weekOffset, setWeekOffset] = useState(0);
   const [showExplainer, setShowExplainer] = useState(false);
+  const [logBlock, setLogBlock] = useState<PlannerEntry | null>(null);
+  const [logMounted, setLogMounted] = useState(false);
   const restDaysArray = useMemo(() => profile.restDays ?? [], [profile.restDays]);
   // A plan only places blocks from today on, so on a Sunday that is a rest day "this week" has nothing
   // left in it: a student who opened the Planner that day (set-up is often at the weekend) saw an empty
@@ -138,16 +142,25 @@ const SpacedRepetitionTimetable: React.FC<SpacedRepetitionTimetableProps> = ({ p
 
 
   if (!profile.subjects.length) return <CrewEmptyState title="A little room for a plan." action="Choose your subjects" onAction={onOpenSettings}>Start with your subjects. We’ll help you shape a week with time to study, revisit and rest.</CrewEmptyState>;
-  return <PlannerWorkbench uid={uid ?? 'guest'} timetable={timetable} subjects={profile.subjects.map(subject => subject.subjectName)} weekStart={weekStart} weekOffset={weekOffset} onWeekChange={setWeekOffset} restDays={restDaysArray} duration={blockDuration} onSettings={onOpenSettings}
+  // "Already studied" logs the block's session (Already studied? Log it, Alex 4 Dec 2026): the sheet opens
+  // filled in from the block, and the block is marked done once the log is written. Undo un-marks it.
+  const complete = (entry: PlannerEntry, done: boolean) => {
+    if (dated.enabled) { retainPlannedTask(dated.scope, entry.block as PlanTask); setTaskStatus(dated.scope, entry.id, done ? 'completed' : 'planned'); }
+    onToggleCompletion?.(entry.dateKey, entry.id, done);
+  };
+  return <><PlannerWorkbench uid={uid ?? 'guest'} timetable={timetable} subjects={profile.subjects.map(subject => subject.subjectName)} weekStart={weekStart} weekOffset={weekOffset} onWeekChange={setWeekOffset} restDays={restDaysArray} duration={blockDuration} onSettings={onOpenSettings}
     onPlanSettingsChange={(days, minutes) => { if (onPlanSettingsChange) onPlanSettingsChange(days, minutes); else { onRestDaysChange?.(days); onBlockDurationChange?.('', '', minutes); } }}
     isComplete={entry => (completions[entry.dateKey]?.includes(entry.id) ?? false) || dated.saved?.plan.tasks.some(task => task.id === entry.id && task.status === 'completed') === true}
     isSkipped={entry => skippedSessions.includes(entry.key) || deferredBlocks.includes(entry.key)}
     isDeferred={entry => deferredBlocks.includes(entry.key)}
-    onComplete={onToggleCompletion ? (entry, done) => { if (dated.enabled) { retainPlannedTask(dated.scope, entry.block as PlanTask); setTaskStatus(dated.scope, entry.id, done ? 'completed' : 'planned'); } onToggleCompletion(entry.dateKey, entry.id, done); } : undefined}
+    onComplete={onToggleCompletion ? (entry, done) => { if (done) { setLogMounted(true); setLogBlock(entry); } else complete(entry, false); } : undefined}
     onSkip={onSkipBlock ? (entry, skipped) => onSkipBlock(entry.dateKey, entry.id, skipped) : undefined}
     onStudy={onStudyNow ? entry => { if (dated.enabled) retainPlannedTask(dated.scope, entry.block as PlanTask); onStudyNow({ subject: entry.block.subjectName, sessionType: entry.block.sessionType, durationMinutes: entry.block.durationMinutes, dateKey: entry.dateKey, blockId: entry.id }); } : undefined}
     schoolEvents={schoolEvents} hints={strategyHints} cues={planCues} onCueSave={setPlanCue}
-    explanation={<><p>{weeklyTarget.explanation}</p><p>Work is spread across your available days, with repeat sessions spaced apart and room for rest.</p><p>{isJunior ? 'Target bands, due reviews and recent subject contact guide the allocation. Topics are checked before assuming they need more practice.' : 'Targets, due reviews and recent subject contact guide the allocation. Confidence alone does not prove recall; a completed session does not postpone a review.'}</p>{!isJunior && <><Button variant="ghost" onClick={() => setShowExplainer(true)}>See the allocation in detail</Button><PlannerExplanation open={showExplainer} onClose={() => setShowExplainer(false)} priorities={priorities} allocations={allocations} totalSessions={totalSessions} totalMinutes={totalMinutes} workloadExplanation={weeklyTarget.explanation} /></>}</>}
-  />;
+    explanation={<><p>{weeklyTarget.explanation}</p><p>Work is spread across your available days, with repeat sessions spaced apart and room for rest.</p><p>{isJunior ? 'Target bands, due reviews and recent subject contact guide the allocation. Topics are checked before assuming they need more practice.' : 'Targets, due reviews and recent subject contact guide the allocation. Confidence alone does not prove recall; a completed session does not postpone a review.'}</p>{!isJunior && <><TextButton arrow="forward" onClick={() => setShowExplainer(true)}>See the allocation in detail</TextButton><PlannerExplanation open={showExplainer} onClose={() => setShowExplainer(false)} priorities={priorities} allocations={allocations} totalSessions={totalSessions} totalMinutes={totalMinutes} workloadExplanation={weeklyTarget.explanation} /></>}</>}
+  />
+  {logMounted && <LogSessionSheet open={logBlock !== null} onClose={() => setLogBlock(null)} from="plan" subjects={profile.subjects.map(subject => subject.subjectName)}
+    prefill={logBlock ? { subject: logBlock.block.subjectName, sessionType: logBlock.block.sessionType, minutes: logBlock.block.durationMinutes, dateKey: logBlock.dateKey } : undefined}
+    onLogged={() => { if (logBlock) complete(logBlock, true); }} />}</>;
 };
 export default SpacedRepetitionTimetable;

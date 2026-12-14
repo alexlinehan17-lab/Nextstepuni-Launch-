@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-03T15:53:43.960974+00:00",
+  "status": "PASS_SOURCE_RUNTIME_ARTIFACT_AND_OWNER_WHOLE_REVIEW_BINDING_NOT_PEER_VISUAL_OR_RELEASE",
+  "source": "b651f0adff3e1c9d3afdcde4eee8c293159aab8d",
+  "qa": "7e57040f28f472667bffaa28d7d4fadbeee040d1",
+  "successor": "426c327cd20f45b90be8f32204eaad3b2dbeb51f",
+  "ownerReceiptSha256": "bf1df03d3f969122f3a29993046c8d220f4c087ef095c437331ddd517f0d9a32",
+  "manifestSha256": "11293d554b0fa9525bd3c9222651505f5eccc2a2977dfdec19b0f0b4444f6dff",
+  "archiveSha256": "ba2ec6ba31bc0e7c678930bac52866d638a5535837bf8c336643d29189845ec5",
+  "imageRecordsVerified": 4038,
+  "distinctImages": 1777,
+  "ownerNativeSheetsRehashed": 630,
+  "cases": 100,
+  "errors": 0,
+  "writes": 0,
+  "sourcePdfsRehashed": 32,
+  "sourceCropsRehashedAndOriginalTextReextracted": 110,
+  "sourceCropDirectOwnerViews": 96,
+  "sourceCropExactDuplicates": 14,
+  "maximumCropEndpointErrorPoints": 4.179999905318255e-06,
+  "sourceAndFrameBindings": {
+    "sourceFiles": 9,
+    "frameFiles": 6,
+    "boundedApplicationFiles": 3,
+    "changedPaths": [
+      ".audit-markbank.tsx",
+      "components/MarkBank/BusinessRubricPanel.tsx",
+      "components/MarkBank/cards/business/deferred-authored.json",
+      "components/MarkBank/cards/business/image-answers.json",
+      "components/MarkBank/cards/business/rubric-authored.json",
+      "components/MarkBank/cards/business/rubric.ts",
+      "types/markBank.ts"
+    ]
+  },
+  "independentRuntimeSha256": "d28e2629f5abdc2812ecbe879586ae43cc8f3669a6a681dadeb91034e703fb5c",
+  "ownerLocalTestsBound": {
+    "distinctPassed": 773,
+    "suites": 10,
+    "focused": 64,
+    "initialBroaderPassed": 708,
+    "initialBroaderFailed": 1,
+    "completionSuccessorPassed": 430,
+    "explanation": "The original broader failure asserted removed prefilled tax answers and an unrelated summary page. The successor checks the complete original input table, absence of supplied computed answers and own PDF page56; all430 tests in that suite passed. No claim of one clean combined run."
+  },
+  "rawLocalLogsRehashed": 10,
+  "rawLocalLogDirectory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/logs",
+  "verifierLocationCorrection": "business25-owner-log-location-correction-20261203.json",
+  "limits": "Owner whole actual review bound by complete image membership/hash and original markers. No new actual peer screenshot viewing claimed here. Earlier-six supplemental review, finalmain/latestCI and serialized live release remain open. Irish corpus classification limits unchanged."
+}

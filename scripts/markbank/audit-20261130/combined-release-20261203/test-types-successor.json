@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T19:00:28.858179+00:00",
+  "command": [
+    "node",
+    "--max-old-space-size=12288",
+    "node_modules/typescript/bin/tsc",
+    "--noEmit",
+    "-p",
+    "tsconfig.test.json"
+  ],
+  "exitCode": 0,
+  "session": 7274,
+  "log": "scripts/markbank/audit-20261130/combined-release-20261203/test-types-successor.log",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "restoredExactIndexFixtures": 4
+}

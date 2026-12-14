@@ -12,7 +12,7 @@ import React from 'react';
 import { createPortal } from 'react-dom';
 import { Maximize2, Pause, Play } from 'lucide-react';
 import { useSharedStudySession } from '../../contexts/StudySessionContext';
-import { formatTime } from './StudySessionTimer';
+import { ClockFigures, formatTime } from './StudySessionTimer';
 import './study-mini-timer.css';
 
 export default function StudyMiniTimer({ onOpen, view }: { onOpen: () => void; view: string }) {
@@ -29,9 +29,8 @@ export default function StudyMiniTimer({ onOpen, view }: { onOpen: () => void; v
   return createPortal(
     <aside className="study-mini frame-float" data-state={done ? 'done' : paused ? 'paused' : 'running'} data-view={view} aria-label="Study timer">
       <button type="button" className="study-mini-open" onClick={onOpen} aria-label={`Open the study timer: ${session.subject}, ${spoken}`}>
-        <i className="study-mini-dot" aria-hidden="true" />
         <span className="study-mini-label"><strong>{session.subject}</strong><small>{status}</small></span>
-        {!done && <span className="study-mini-digits" aria-hidden="true">{formatTime(shown)}</span>}
+        {!done && <span className="study-mini-digits t-clock" aria-hidden="true"><ClockFigures time={formatTime(shown)} /></span>}
         <Maximize2 className="study-mini-expand" size={15} aria-hidden="true" />
       </button>
       {!done && (

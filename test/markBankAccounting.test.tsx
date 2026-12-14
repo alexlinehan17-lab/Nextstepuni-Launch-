@@ -10,7 +10,7 @@ import reviewed2025 from '../scripts/markbank/accounting/reviewed/2025-higher.js
 import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen';
 import { accountingMark } from '../components/MarkBank/AccountingAssessment';
 import { accountingCardsForLevel } from '../components/MarkBank/cards/accounting/factory';
-import { deckSize, loadCards } from '../components/MarkBank/deck';
+import { deckSize, loadAuthoredCards } from '../components/MarkBank/deck';
 import { questionsForTopics } from '../components/PaperTrail/topics';
 import { examTopicIdsForQuestion } from '../data/examTopics/registry';
 import { paperRegionFor, schemeRegionFor } from '../components/PaperTrail/paperRegion';
@@ -114,7 +114,8 @@ describe('reviewed 2025 Higher Accounting tasks (not a full-corpus completion cl
   it('loads the registered deck and retains every reviewed task', async () => {
     expect(current).toHaveLength(41);
     expect(new Set(current.map(card => card.id)).size).toBe(41);
-    expect(await loadCards('accounting', 'higher')).toEqual(CARDS);
+    // The deck as authored; the printed pictures drawn on its cards are checked in markBankPicturesOnCard.test.ts.
+    expect(await loadAuthoredCards('accounting', 'higher')).toEqual(CARDS);
     expect(deckSize('accounting', 'higher')).toBe(CARDS.length);
     expect(current.every(tariffReconciles)).toBe(true);
     expect(current.every(card => card.specVersion === 'accounting:outgoing')).toBe(true);
@@ -497,7 +498,7 @@ describe('Accounting paper-specific allocations', () => {
   });
 
   it('registers the ordinary deck and preserves old answer-map fields in every reviewed paper', async () => {
-    expect(await loadCards('accounting', 'ordinary')).toEqual(ORDINARY);
+    expect(await loadAuthoredCards('accounting', 'ordinary')).toEqual(ORDINARY);
     expect(deckSize('accounting', 'ordinary')).toBe(ORDINARY.length);
     // A deferred edition has no audited answer map before its review (build.py): June's only.
     const papers = new Set(JUNE.map(card => `${card.year}/${card.paperFileid}.json`));

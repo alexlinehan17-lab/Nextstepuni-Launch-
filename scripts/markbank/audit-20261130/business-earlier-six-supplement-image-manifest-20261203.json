@@ -1,0 +1,697 @@
+{
+  "workflow": 47142065650,
+  "qaHead": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+  "sourceHead": "24bb766e6e51b1f13fd351abcc29dce851a21760",
+  "artifactId": 15745705433,
+  "archiveSha256": "b829ff7d188279c2e4e53405c1a9c5dbf44c3d14451c4da5db949ea99ab751ac",
+  "cases": 12,
+  "raw": 110,
+  "uniqueNew": [
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "323b7190dccc41d3b527bf969eaa94adf022f049c99b9be91b4f21f7f271a9b8",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-workspace-1.png",
+      "sha256": "7386159510fa166cd2a9b1a826771f3a5dd2e7e34f6fb185e9881726c8b4a668",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+      "sha256": "cb59e02133acd3b0159eb974fdee17633ced3b8b99a4ab1faa8499d73713201c",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-workspace-1.png",
+      "sha256": "f5fa75b12efb30f29722aa0bff0d4349702c6256c5a5420926bf7d549272135f",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-workspace-1.png",
+      "sha256": "8e79a661cbe86fa0bbadf9360a72a7f488b50e44f94045739e867e9f3b770631",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-workspace-2.png",
+      "sha256": "b3541a5bc82a5f7cdedc845bd90feb44ab49bff60f951997cdf492e23455226d",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-workspace-1.png",
+      "sha256": "1db38ca6a2c581c364b48b1cff362b82b703710696f6ce152683b704fd22c65e",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-workspace-2.png",
+      "sha256": "ea6ffbf4c7b48c9e3f2f1c480d21fba363d53b93ea75581ce38306911887e3f5",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+      "sha256": "ecc84eff28805a684cfc42059b9cf99755047aa3a17bb8dce3c1f3d857ea8836",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-1.png",
+      "sha256": "c665f4ac2e4cdf8d8ab804d2735c5546ab25c4956c3b899aa1e6004a1280255d",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-2.png",
+      "sha256": "02c2021738408335bdfa406551e8de797a0d0ea0f761330a35d8b26bc8cd01d5",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png",
+      "sha256": "4e68461b5c3556af6cc95bb5df394a4e3e5e01d4fb28b036e5fce5d4b7c82d25",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-1.png",
+      "sha256": "9b9e1509191497f3ea3a9cf963f4e5df5316654535712831dda9216b0f118132",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-2.png",
+      "sha256": "f1a1fb3b9aa23740ea1a97bbbca8cd62729bd25e2340edb00363625563919385",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+      "sha256": "4d72f37da8f2bf0255a97d23f0e2434e1d559a7ed349ef0625000286144b6360",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-1.png",
+      "sha256": "b8804e9ad71fd323d267521b0d785d5a72b1ffaf3cba79dfef991b502a2a0e0d",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-2.png",
+      "sha256": "0f3d15ddf18cc93c68a4d3a7a1d8f9a6d0090def98dadf720df17102344a9edc",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-3.png",
+      "sha256": "c7a9bda85a407941e7e8d9e2c2129df39228d889127c6f04621f45c307aae8fb",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-4.png",
+      "sha256": "728aceaf79bf2c92e44d7dd220bdce967759810f1eb1398db991b24e184aac49",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+      "sha256": "8bf2a82fd19779874a5d13e6973fcd5605f8e6e94a7dc0887dc95059c74d5b76",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-1.png",
+      "sha256": "b3b8d5b3d34f2600ffc30a90a7bceecc9da3d8b76bb2c9aedc1c68863b088147",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-2.png",
+      "sha256": "b089eed2269e16a30468b5c2cf45496765989d2dccd81305e832e8c0986dbe8c",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-3.png",
+      "sha256": "672d47283bc2cec70d8e1066b8381f62fa118113eb114550995cfeafc14c9ab4",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-4.png",
+      "sha256": "8cf2386d17b50f016c99d40d2d31e9cdd3cd0e9775635e46f2b6eaa17a8e7f22",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "exactDuplicates": [
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-workspace-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-workspace-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-0.png",
+      "sha256": "890f91742e6d07670e8f2b5cbf49953a455e49104e47d6e13ffe73633fea8f4c"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-0.png",
+      "sha256": "890f91742e6d07670e8f2b5cbf49953a455e49104e47d6e13ffe73633fea8f4c"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-0.png",
+      "sha256": "890f91742e6d07670e8f2b5cbf49953a455e49104e47d6e13ffe73633fea8f4c"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-0.png",
+      "sha256": "890f91742e6d07670e8f2b5cbf49953a455e49104e47d6e13ffe73633fea8f4c"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-0.png",
+      "sha256": "9fc113198d336b440f727176847906ba18e83f7be43511efe037a571d73c470a"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-0.png",
+      "sha256": "9fc113198d336b440f727176847906ba18e83f7be43511efe037a571d73c470a"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-0.png",
+      "sha256": "9fc113198d336b440f727176847906ba18e83f7be43511efe037a571d73c470a"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-0.png",
+      "sha256": "9fc113198d336b440f727176847906ba18e83f7be43511efe037a571d73c470a"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "323b7190dccc41d3b527bf969eaa94adf022f049c99b9be91b4f21f7f271a9b8"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "323b7190dccc41d3b527bf969eaa94adf022f049c99b9be91b4f21f7f271a9b8"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "323b7190dccc41d3b527bf969eaa94adf022f049c99b9be91b4f21f7f271a9b8"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "323b7190dccc41d3b527bf969eaa94adf022f049c99b9be91b4f21f7f271a9b8"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-workspace-2.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-workspace-1.png",
+      "sha256": "7386159510fa166cd2a9b1a826771f3a5dd2e7e34f6fb185e9881726c8b4a668"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+      "sha256": "cb59e02133acd3b0159eb974fdee17633ced3b8b99a4ab1faa8499d73713201c"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+      "sha256": "cb59e02133acd3b0159eb974fdee17633ced3b8b99a4ab1faa8499d73713201c"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+      "sha256": "cb59e02133acd3b0159eb974fdee17633ced3b8b99a4ab1faa8499d73713201c"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+      "sha256": "cb59e02133acd3b0159eb974fdee17633ced3b8b99a4ab1faa8499d73713201c"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-workspace-2.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-workspace-1.png",
+      "sha256": "f5fa75b12efb30f29722aa0bff0d4349702c6256c5a5420926bf7d549272135f"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-0.png",
+      "sha256": "bc7759984d4da18aab1462aef6ac9cfd14df19b3a081423e25024117d3acb42a"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-0.png",
+      "sha256": "bc7759984d4da18aab1462aef6ac9cfd14df19b3a081423e25024117d3acb42a"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-0.png",
+      "sha256": "bc7759984d4da18aab1462aef6ac9cfd14df19b3a081423e25024117d3acb42a"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-0.png",
+      "sha256": "bc7759984d4da18aab1462aef6ac9cfd14df19b3a081423e25024117d3acb42a"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-0.png",
+      "sha256": "2c62ea3b28560c615427ba772deeb1c46aacb10f8f409098f4e3a9d279fe739d"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-0.png",
+      "sha256": "2c62ea3b28560c615427ba772deeb1c46aacb10f8f409098f4e3a9d279fe739d"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-0.png",
+      "sha256": "2c62ea3b28560c615427ba772deeb1c46aacb10f8f409098f4e3a9d279fe739d"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-0.png",
+      "sha256": "2c62ea3b28560c615427ba772deeb1c46aacb10f8f409098f4e3a9d279fe739d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+      "sha256": "ecc84eff28805a684cfc42059b9cf99755047aa3a17bb8dce3c1f3d857ea8836"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+      "sha256": "ecc84eff28805a684cfc42059b9cf99755047aa3a17bb8dce3c1f3d857ea8836"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+      "sha256": "ecc84eff28805a684cfc42059b9cf99755047aa3a17bb8dce3c1f3d857ea8836"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+      "sha256": "ecc84eff28805a684cfc42059b9cf99755047aa3a17bb8dce3c1f3d857ea8836"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-3.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-2.png",
+      "sha256": "02c2021738408335bdfa406551e8de797a0d0ea0f761330a35d8b26bc8cd01d5"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-workspace-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png",
+      "sha256": "4e68461b5c3556af6cc95bb5df394a4e3e5e01d4fb28b036e5fce5d4b7c82d25"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png",
+      "sha256": "4e68461b5c3556af6cc95bb5df394a4e3e5e01d4fb28b036e5fce5d4b7c82d25"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png",
+      "sha256": "4e68461b5c3556af6cc95bb5df394a4e3e5e01d4fb28b036e5fce5d4b7c82d25"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png",
+      "sha256": "4e68461b5c3556af6cc95bb5df394a4e3e5e01d4fb28b036e5fce5d4b7c82d25"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-3.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-2.png",
+      "sha256": "f1a1fb3b9aa23740ea1a97bbbca8cd62729bd25e2340edb00363625563919385"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-workspace-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+      "sha256": "4d72f37da8f2bf0255a97d23f0e2434e1d559a7ed349ef0625000286144b6360"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+      "sha256": "4d72f37da8f2bf0255a97d23f0e2434e1d559a7ed349ef0625000286144b6360"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+      "sha256": "4d72f37da8f2bf0255a97d23f0e2434e1d559a7ed349ef0625000286144b6360"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+      "sha256": "4d72f37da8f2bf0255a97d23f0e2434e1d559a7ed349ef0625000286144b6360"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-0.png",
+      "sha256": "009160e336075fb9ff8a79a301810deb86e36d51d3969cf21c7a9d57378672fd"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-0.png",
+      "sha256": "009160e336075fb9ff8a79a301810deb86e36d51d3969cf21c7a9d57378672fd"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-0.png",
+      "sha256": "009160e336075fb9ff8a79a301810deb86e36d51d3969cf21c7a9d57378672fd"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-0.png",
+      "sha256": "009160e336075fb9ff8a79a301810deb86e36d51d3969cf21c7a9d57378672fd"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+      "sha256": "8bf2a82fd19779874a5d13e6973fcd5605f8e6e94a7dc0887dc95059c74d5b76"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+      "sha256": "8bf2a82fd19779874a5d13e6973fcd5605f8e6e94a7dc0887dc95059c74d5b76"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+      "sha256": "8bf2a82fd19779874a5d13e6973fcd5605f8e6e94a7dc0887dc95059c74d5b76"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+      "sha256": "8bf2a82fd19779874a5d13e6973fcd5605f8e6e94a7dc0887dc95059c74d5b76"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-0.png",
+      "sha256": "59726adc7161582e845ae0b2333d51371b6cd063df4a2c9ac92902422761d156"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-question-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-0.png",
+      "sha256": "59726adc7161582e845ae0b2333d51371b6cd063df4a2c9ac92902422761d156"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-question-1.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-0.png",
+      "sha256": "59726adc7161582e845ae0b2333d51371b6cd063df4a2c9ac92902422761d156"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-workspace-0.png",
+      "identicalTo": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-0.png",
+      "sha256": "59726adc7161582e845ae0b2333d51371b6cd063df4a2c9ac92902422761d156"
+    }
+  ],
+  "identicalToActuallyViewedCaptures": [
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "c969412c211a2aea27a49fa0a9e59166a0cdb12828ce4d848e80249a8839218e",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-1280-dark-question-answer-0.png"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-1280-light-hidden-settled-answer-0.png",
+      "sha256": "04ca9e83d0e34dbd8ca0ff4fe32c83e5e321ec468faa3c2f32d4964828e59d02",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-1280-light-question-answer-0.png"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-answer-0.png",
+      "sha256": "890f91742e6d07670e8f2b5cbf49953a455e49104e47d6e13ffe73633fea8f4c",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-390-dark-question-answer-0.png"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-dark-hidden-settled-workspace-1.png",
+      "sha256": "1e0a540936ac55592b1c0b0ea6c05557136824516bc38443d52ae33a2b015f6b",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-390-dark-question-workspace-1.png"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-answer-0.png",
+      "sha256": "9fc113198d336b440f727176847906ba18e83f7be43511efe037a571d73c470a",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-390-light-question-answer-0.png"
+    },
+    {
+      "file": "bus-2010-ol-s2-q3ai-390-light-hidden-settled-workspace-1.png",
+      "sha256": "6a280eca4999e91a43a178109e581e3875bd9359386b2735938553a427f10036",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2010-ol-s2-q3ai-390-light-question-workspace-1.png"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-answer-0.png",
+      "sha256": "bc7759984d4da18aab1462aef6ac9cfd14df19b3a081423e25024117d3acb42a",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2012-hl-s1-q10ii-390-dark-question-answer-0.png"
+    },
+    {
+      "file": "bus-2012-hl-s1-q10ii-390-light-hidden-settled-answer-0.png",
+      "sha256": "2c62ea3b28560c615427ba772deeb1c46aacb10f8f409098f4e3a9d279fe739d",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2012-hl-s1-q10ii-390-light-question-answer-0.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-dark-hidden-settled-answer-0.png",
+      "sha256": "b2fd6ec443a8025fc0cd95320c9d896478b13e92d59208d60a6f4429c7c08f7d",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-1280-dark-question-answer-0.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-1280-light-hidden-settled-answer-0.png",
+      "sha256": "43997824fea90fe45d425a8a1fa3191b45b0711b2d44f4ca593b7cb579042595",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-1280-light-question-answer-0.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-answer-0.png",
+      "sha256": "009160e336075fb9ff8a79a301810deb86e36d51d3969cf21c7a9d57378672fd",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-390-dark-question-answer-0.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-dark-hidden-settled-workspace-1.png",
+      "sha256": "215cfeb64205d8ef6f0a69de51f1991cf6b816a02eac254e36977efab43f641b",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-390-dark-question-workspace-1.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-answer-0.png",
+      "sha256": "59726adc7161582e845ae0b2333d51371b6cd063df4a2c9ac92902422761d156",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-390-light-question-answer-0.png"
+    },
+    {
+      "file": "bus-2023-hl-s3-q8c-390-light-hidden-settled-workspace-1.png",
+      "sha256": "5b3dcaa5d27e4c1c37f398c370365e54e9e5dabf95fe80fc35b56265b866292a",
+      "priorActuallyViewed": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-fa0b1fff-20261203/business-earlier-six/bus-2023-hl-s3-q8c-390-light-question-workspace-1.png"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/390-card-01.png",
+      "images": [
+        "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-workspace-1.png",
+        "bus-2012-hl-s1-q10ii-390-dark-hidden-settled-workspace-2.png",
+        "bus-2012-hl-s1-q10ii-390-light-hidden-settled-workspace-1.png",
+        "bus-2012-hl-s1-q10ii-390-light-hidden-settled-workspace-2.png"
+      ],
+      "sha256": "e0a51c260b6ee45b1a42c8ae24ae7ca237986bfdd6570db5ace82b478d6b2f55",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:42.270148+00:00",
+      "observation": "Actually inspected native phone captures in both themes: complete hidden 2012 lower instruction, own15000-unit profit ask and blank euro answer box, attribution and answer area. MJ Sports all six chart-construction allocations explicitly zero, each of three indicators four, displayed12/25 with Shaky suggestion; full calculations and max12/no-double-credit guidance, complete notes/attribution, question inputs and tasks remain reachable. No confirmed visual defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/390-card-02.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-answer-0.png",
+        "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-1.png",
+        "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-2.png",
+        "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-3.png"
+      ],
+      "sha256": "b70cf34c224ca3393348acddda75f49a1542897b0c62b200086dde83341e5dce",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:42.270343+00:00",
+      "observation": "Actually inspected native phone captures in both themes: complete hidden 2012 lower instruction, own15000-unit profit ask and blank euro answer box, attribution and answer area. MJ Sports all six chart-construction allocations explicitly zero, each of three indicators four, displayed12/25 with Shaky suggestion; full calculations and max12/no-double-credit guidance, complete notes/attribution, question inputs and tasks remain reachable. No confirmed visual defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/390-card-03.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-390-dark-calculations-only-12-workspace-4.png",
+        "bus-2023-hl-s3-q8c-390-light-calculations-only-12-answer-0.png",
+        "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-1.png",
+        "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-2.png"
+      ],
+      "sha256": "37fab1cdc6c5fba0de8042c44fe86a27d35e1f66171aa8ae728bbfb9ba3d6b13",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:42.270447+00:00",
+      "observation": "Actually inspected native phone captures in both themes: complete hidden 2012 lower instruction, own15000-unit profit ask and blank euro answer box, attribution and answer area. MJ Sports all six chart-construction allocations explicitly zero, each of three indicators four, displayed12/25 with Shaky suggestion; full calculations and max12/no-double-credit guidance, complete notes/attribution, question inputs and tasks remain reachable. No confirmed visual defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/390-card-04.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-3.png",
+        "bus-2023-hl-s3-q8c-390-light-calculations-only-12-workspace-4.png"
+      ],
+      "sha256": "d468e9d5c5293003d9f31547a99e1182fb8cc4cadd48c1976563d231232cadba",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:42.270501+00:00",
+      "observation": "Actually inspected native phone captures in both themes: complete hidden 2012 lower instruction, own15000-unit profit ask and blank euro answer box, attribution and answer area. MJ Sports all six chart-construction allocations explicitly zero, each of three indicators four, displayed12/25 with Shaky suggestion; full calculations and max12/no-double-credit guidance, complete notes/attribution, question inputs and tasks remain reachable. No confirmed visual defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/1280-card-01.png",
+      "images": [
+        "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-answer-0.png",
+        "bus-2012-hl-s1-q10ii-1280-dark-hidden-settled-workspace-1.png"
+      ],
+      "sha256": "dcfa1b8d4d802d865385a710ed3b7f7f4c8126b5cad13e735e0be827ba54102c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:56.008454+00:00",
+      "observation": "Actually inspected native laptop dark/light hidden2012 graph with all TR TC FC lines, units, axes and full lower15000-unit task/blank eurobox before reveal. The missing lower capture is now present with stable content, source links and footer. MJ Sports dark all six chart construction zeros/three indicator fours and complete12/25 state; light full question/inputs and top marking guidance. No confirmed visual defect; earlier2012 issue was capture timing/coverage."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/1280-card-02.png",
+      "images": [
+        "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-answer-0.png",
+        "bus-2012-hl-s1-q10ii-1280-light-hidden-settled-workspace-1.png"
+      ],
+      "sha256": "1de20398aa367b7ffd5d0615d4f469525a2c0746ec6c9df32567627f35c84767",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:56.008643+00:00",
+      "observation": "Actually inspected native laptop dark/light hidden2012 graph with all TR TC FC lines, units, axes and full lower15000-unit task/blank eurobox before reveal. The missing lower capture is now present with stable content, source links and footer. MJ Sports dark all six chart construction zeros/three indicator fours and complete12/25 state; light full question/inputs and top marking guidance. No confirmed visual defect; earlier2012 issue was capture timing/coverage."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/1280-card-03.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-answer-0.png",
+        "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-1.png"
+      ],
+      "sha256": "ec92744d9b36bfd0544797c33270ccad5ff52d6a944550777006a31dc92af1dc",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:56.008769+00:00",
+      "observation": "Actually inspected native laptop dark/light hidden2012 graph with all TR TC FC lines, units, axes and full lower15000-unit task/blank eurobox before reveal. The missing lower capture is now present with stable content, source links and footer. MJ Sports dark all six chart construction zeros/three indicator fours and complete12/25 state; light full question/inputs and top marking guidance. No confirmed visual defect; earlier2012 issue was capture timing/coverage."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/1280-card-04.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-1280-dark-calculations-only-12-workspace-2.png",
+        "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-answer-0.png"
+      ],
+      "sha256": "4885f0eef20b53302068b62b8bd6eaec0cc85bd853943a8076244afdf75f1a0a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:49:56.008885+00:00",
+      "observation": "Actually inspected native laptop dark/light hidden2012 graph with all TR TC FC lines, units, axes and full lower15000-unit task/blank eurobox before reveal. The missing lower capture is now present with stable content, source links and footer. MJ Sports dark all six chart construction zeros/three indicator fours and complete12/25 state; light full question/inputs and top marking guidance. No confirmed visual defect; earlier2012 issue was capture timing/coverage."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-six-bb8d877e-supplement-20261203/business-six-supplement/sheets/1280-card-05.png",
+      "images": [
+        "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-1.png",
+        "bus-2023-hl-s3-q8c-1280-light-calculations-only-12-workspace-2.png"
+      ],
+      "sha256": "9eef27a25cbc8cba6a78567ef16a3f438d3d2e66b68340e280682100f0036cfe",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:51:08.755354+00:00",
+      "observation": "Actually inspected final native light laptop MJ Sports calculation-only state: full formulas, no-chart zero-construction/no-double-credit guidance, all six chart construction allocations at0, three indicators4 each and displayed12/25 with Shaky suggestion. Notes/attribution and whole question remain visible across overlapping scrolls; no confirmed visual defect."
+    }
+  ],
+  "acceptance": "PASS: all9 new native sheets actually inspected covering24 distinct new images;14 distinct images inherited only by exact hash from prior actually viewed evidence;72 exact duplicates. All12 settled cases and calculation-only12/25 confirmed."
+}

@@ -25,7 +25,7 @@ vi.mock('firebase/firestore', () => ({
   setDoc: mocks.setDoc,
 }));
 
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({
     studySessions: mocks.studySessions,
     progressLoaded: true,

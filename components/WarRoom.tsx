@@ -38,7 +38,8 @@ import CoveragePanel from './war-room/CoveragePanel';
 import SubjectBoardPanel from './war-room/SubjectBoardPanel';
 import LearningLedgerPanel from './war-room/LearningLedgerPanel';
 import LearningRecordCard from './war-room/LearningRecordCard';
-import SignatureCard from './ui/SignatureCard';
+import { Sheet } from './ui/Sheet';
+import { Button as SheetButton } from './ui/Button';
 import KobraScope, { Button, Tabs, TabsContent, TabsList, TabsTrigger } from './approved-ui-runtime';
 import './war-room/war-room.css';
 import TrajectoryPanel from './war-room/TrajectoryPanel';
@@ -345,8 +346,8 @@ const WarRoomWorkspace: React.FC<WarRoomProps> = ({
       <footer className="wr-product-footer"><span>A beginning, built around you.</span>{activePanel !== 'today' && <Button variant="ghost" size="sm" onClick={() => setPanel('today')}>Daily brief</Button>}</footer>
     </section>
     {detail && <LearningRecordCard key={`${detail.subject}:${profile.examStartDate}:${detail.nodeId}`} uid={uid} subject={detail.subject} nodeId={detail.nodeId} level={subjects.find(item => sameStudySubject(item.subjectName, detail.subject))?.level} examDate={profile.examStartDate} sessions={studySessions} mastery={topicMastery} onStudyTopic={onStudyTopic} onPracticeTopic={onPracticeTopic} onClose={() => setDetail(undefined)} />}
-    {coverageProfile && <SignatureCard open wide onClose={() => setCoverageSubject(undefined)} title="Your topics." eyebrow={`${coverageProfile.subjectName} / Your subject board`} footer={<KobraScope sound={false}><Button variant="outline" onClick={() => setCoverageSubject(undefined)}>Back to subjects</Button></KobraScope>}><CoveragePanel uid={uid} studySessions={studySessions} onStudyTopic={onStudyTopic} onPracticeTopic={onPracticeTopic} subjects={[coverageProfile]} topicMastery={topicMastery} debriefs={debriefs} examDate={profile.examStartDate} /></SignatureCard>}
-    {resultsOpen && hasGradeData && <SignatureCard open wide onClose={() => setResultsOpen(false)} title="Your results." eyebrow="Your grades / On record" footer={<KobraScope sound={false}><Button variant="outline" onClick={() => setResultsOpen(false)}>Back to learning record</Button></KobraScope>}><TrajectoryPanel subjects={subjects} mockResults={derivedMockResults} mockResultsHook={mockResultsHook} daysUntilExam={daysUntilExam ?? 0} /></SignatureCard>}
+    {coverageProfile && <Sheet open onClose={() => setCoverageSubject(undefined)} title="Your topics." footer={<SheetButton size="lg" block onClick={() => setCoverageSubject(undefined)}>Back to subjects</SheetButton>}><p className="t-label">{`${coverageProfile.subjectName} / Your subject board`}</p><CoveragePanel uid={uid} studySessions={studySessions} onStudyTopic={onStudyTopic} onPracticeTopic={onPracticeTopic} subjects={[coverageProfile]} topicMastery={topicMastery} debriefs={debriefs} examDate={profile.examStartDate} /></Sheet>}
+    {resultsOpen && hasGradeData && <Sheet open onClose={() => setResultsOpen(false)} title="Your results." footer={<SheetButton size="lg" block onClick={() => setResultsOpen(false)}>Back to learning record</SheetButton>}><p className="t-label">Your grades / On record</p><TrajectoryPanel subjects={subjects} mockResults={derivedMockResults} mockResultsHook={mockResultsHook} daysUntilExam={daysUntilExam ?? 0} /></Sheet>}
   </KobraScope>;
 };
 

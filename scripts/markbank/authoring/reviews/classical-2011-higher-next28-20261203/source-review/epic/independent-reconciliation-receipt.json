@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-03T18:38:04.228931+00:00",
+  "sourceAcceptanceSha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a",
+  "authorCropsRehashed": 13,
+  "peerOwnCropsRehashed": 12,
+  "all25SourceDispositionsRead": true,
+  "remaining": "Source-only. No runtime import or UI/live acceptance; voyages assessment remains explicitly held. The other five still need shared implementation/wholeQA, own canonical/runtime/approvedUI/latestmainCI/live."
+}

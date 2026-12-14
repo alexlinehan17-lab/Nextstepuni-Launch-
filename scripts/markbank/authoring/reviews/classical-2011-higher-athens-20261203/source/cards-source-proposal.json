@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "clas-2011-hl-t1ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1ia",
+    "questionRef": "2011 HL Topic 1(i) Q(a)",
+    "questionText": "(a) Describe how the Great Plague of 430 BC affected the people of Athens.",
+    "totalMarks": 35,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "35 marks 12, 12, 11.\n\nThucydides’ description of the Plague is in Book 2 (pp.151-156). He says that the Plague was more virulent in Athens than anywhere else; that the doctors could not cope with the numbers of sick and they had the highest mortality rates of all; there was complete ignorance of how to treat the illness. Initially the people tried sacrifices, oracles etc but gave up, overcome by suffering, when they did no good. At first they thought the Spartans had poisoned their reservoirs. People in perfect health suddenly had burning feelings in their heads, eyes went red, bleeding from the throat and tongue, bad breath, hoarseness and sneezing, chest pain and vomiting, pain and spasms, red skin with ulcers, feeling of burning so people wanted to plunge into cold water, thirst, insomnia and restlessness. Death usually on 7th or 8th day, but if not, violent diarrhoea, sometimes blindness, loss of limbs, loss of memory occurred. Dead lay unburied (untouched by birds who disappeared). Other illnesses disappeared. Strong and weak wee equally hit. The worst aspect was the hopelessness and despair of sufferers “dying like sheep”. Often people died untended. Those who tried to do the right thing lost their own lives. Even lamentations for the dead were abandoned. Survivors didn’t catch the disease again or if they did, it wasn’t fatal. They felt immortal. Worst affected were those who had fled from the country into the city. They “died like flies”. Bodies piled up, half dead people staggered about. “Men became indifferent to every rule of religion or law”. Some people threw bodies onto the pyres of others’. “Unprecedented lawlessness”. Some people began to spend all their money on pleasure as if there was no tomorrow. Honour abandoned, only honour was “the pleasure of the moment”. No fear of the gods at all as good and evil died indiscriminately. Justice system collapsed (everyone had a death sentence hanging over them). Many recalled an old oracle which said there would be war with the Dorians “and death at the same time”. The Athenians became demoralised and put pressure on Pericles, blaming him for all their misfortunes.",
+        "marks": 35,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "11",
+            "marks": 11,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "“...and as for the sufferings of individuals, they seemed almost beyond the capacity of human nature to endure.” (Thucydides, History of the Peloponnesian War)",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.1152019,
+            1.0,
+            0.152019
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.15914489,
+            0.9492289,
+            0.18289786
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.19823232,
+              0.83986928,
+              0.64646465
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t1ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(i)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1ib",
+    "questionRef": "2011 HL Topic 1(i) Q(b)",
+    "questionText": "(b) How does Thucydides’ account of the Plague show his qualities as an historian?",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8,7.\n\nThucydides shows a facility for vivid description. He says he suffered from the illness himself and his shock at the events is obvious. He sums up the sights and above all the mood of a city in despair with his shocking descriptions. His detailed account of the symptoms is still very graphic and horrible. His account of the moral and spiritual collapse of the people is very realistic. He shows his historian’s eye for truth in his account of people’s interpretation of the oracle to suit the events that happened. Specific references to him as a historian is required by the question.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "stem": "Context: The passage concerns the Great Plague of 430 BC in Athens.\n\n“...and as for the sufferings of individuals, they seemed almost beyond the capacity of human nature to endure.” (Thucydides, History of the Peloponnesian War)",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.1152019,
+            1.0,
+            0.152019
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.10248312,
+            0.1888361,
+            0.9492289,
+            0.21258907
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.68686869,
+              0.83986928,
+              0.84217172
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t1iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(ii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1iia",
+    "questionRef": "2011 HL Topic 1(ii) Q(a)",
+    "questionText": "(a) Give an account of the Spartan victory at the Battle of Mantinea.",
+    "totalMarks": 40,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "line-up",
+        "kind": "criterion",
+        "verbatim": "Line-up",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "40 marks Line-up 10, Progress 20, Conclusion 10.\n\nSee Thucydides pp. 390-395. A clear account of the line-up on both sides and the progress of the battle from beginning to end is required. It is essential to emphasise the\n\n“right wing...unduly extended and each side overlaps the enemy’s left with its own right”. The refusal of Aristocles and Hipponoidas to follow Agis’ orders caused a difficulty for the Spartans. The tactics of the Spartans and their courage are more important here.\n\nN.B Candidates may make valid points other than those listed in these notes"
+      },
+      {
+        "id": "progress",
+        "kind": "criterion",
+        "verbatim": "Progress",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      },
+      {
+        "id": "conclusion",
+        "kind": "criterion",
+        "verbatim": "Conclusion",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.23634204,
+            0.9492289,
+            0.26128266
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.86616162,
+              0.83986928,
+              0.93686869
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.16414141
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t1iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(ii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1iib",
+    "questionRef": "2011 HL Topic 1(ii) Q(b)",
+    "questionText": "(b) Why was the Spartan victory at Mantinea particularly important for King Agis?",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "10 marks.\n\nKing Agis redeemed his reputation at Mantinea. The Spartans had been furious with him for the capture of Orchomenus and wanted to pull down his house and fine him 10,000 drachmae.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "N.B Candidates may make valid points other than those listed in these notes",
+        "marks": null
+      }
+    ],
+    "answerPresentation": "reference",
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.10248312,
+            0.2672209,
+            0.9492289,
+            0.29097387
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.16666667,
+              0.18686869,
+              0.83986928,
+              0.27777778
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t1iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(iii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1iii",
+    "questionRef": "2011 HL Topic 1(iii)",
+    "questionText": "“The failure was due to nothing in the enterprise itself, but entirely in the initial mistake in the appointment of Nicias.” (Bury and Meiggs)\n\nDiscuss this view that the disastrous outcome of the Sicilian Expedition was due to Nicias’ failures as its leader.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 13,13,12,12.\n\nExaminers will expect a discussion of this view and not just a presentation of facts for high marks.\n\nIt is hard to disagree with this assessment of the Sicilian Expedition, but it is possible; candidates would need to refer to “nothing in the enterprise itself” and to say whether they agree that everything was Nicias’ fault for full marks. Nicias was against the expedition anyway. His main characteristic was caution which was not what was needed in this case. From his arrival, he sailed about but tried not to take any risks. He fortified a position on Syracusan territory and then abandoned it; he made a disastrous mistake of not completing the northern side of the wall above Epyolae, allowing Gylippus to enter. When the only hope was escape by sea, Nicias did not move for fear of his reputation in Athens and then when escape by land was possible he allowed a lunar eclipse to delay departure. Circumstances did not help – he was made sole commander after the removal of Alcibiades and the death of Lamachus. He fell ill and asked to be recalled. He was timid, hated making decisions and was too easily influenced by omens. He signally failed to boost his men’s confidence and they became demoralised.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "13",
+            "marks": 13,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "12",
+            "marks": 12,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.3087886,
+            0.9492289,
+            0.39192399
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.16666667,
+              0.30050505,
+              0.83986928,
+              0.60479798
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t1iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "2011-higher-athens-t1iv",
+    "questionRef": "2011 HL Topic 1(iv)",
+    "questionText": "Discuss the significance of the role of the Persians in the final phases of the Peloponnesian War.",
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "50 marks 17, 17, 16.\n\nExaminers will expect a discussion of the significance of the role and not just a presentation of facts for high marks.\n\n(Refer to Thucydides, Book Eight, Beginning of the Persian Intervention.) The main factor here is the Persian navy. Without it, the Spartans could not defeat the Athenians at sea. Persia wanted to regain the Greek cities on the coast of Asia Minor. They signed a treaty with Sparta to this effect. Alcibiades tried to get the Persians to go over to the Athenian side, but to no effect. The Persians provided the money to equip Lysander’s naval force leading to the Spartan victory at Aegospotami 405 BC which destroyed the Persian fleet.",
+        "marks": 50,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "17",
+            "marks": 17,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "17",
+            "marks": 17,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "16",
+            "marks": 16,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.05880179,
+            0.42042755,
+            0.9492289,
+            0.44418052
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          4,
+          3
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.16666667,
+              0.62752525,
+              0.83986928,
+              0.83207071
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

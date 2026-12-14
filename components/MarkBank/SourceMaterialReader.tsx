@@ -1,4 +1,5 @@
 import './mathematics.css';
+import './source-reader-7.css';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -24,6 +25,7 @@ import { createPortal } from 'react-dom';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import type { CardSourceMaterial } from '../../types/markBank';
 import CropView from '../PaperTrail/CropView';
+import { figureUrl } from '../../utils/figureUrl';
 import { extractQuestionText } from '../PaperTrail/questionText';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
@@ -123,6 +125,52 @@ function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNo
   return parts;
 }
 
+/**
+ * A page of a picture sheet drawn from its light picture: whole, or cut to the card's own regions. The box takes
+ * its shape from the picture's known size, so the card does not jump when the picture arrives.
+ */
+// An SEC paper page is A4: its width in points, portrait or landscape, for the same size cap the paper drawing uses.
+const A4_POINTS = { portrait: 595.28, landscape: 841.89 };
+// A piece's box clips its page and can never be scrolled, not even by a script, by find-in-page or by VoiceOver moving
+// focus to the picture: with overflow hidden, any of these could slide the page inside the box (seen in the iPhone
+// simulator, 5 December 2026, when a script scrolled a picture into view). Where clip is not known, hidden as before.
+const PIECE_OVERFLOW = typeof CSS !== 'undefined' && CSS.supports?.('overflow', 'clip') ? 'clip' : 'hidden';
+
+const PreviewCuts: React.FC<{
+  preview: { src: string; w: number; h: number };
+  regions: Array<{ p: number; r?: [number, number, number, number]; h?: Array<[number, number, number, number]> }>;
+  alt: string;
+  /** As CropView's maxScale: no piece is drawn wider than its printed width times this, so a narrow piece (a
+   *  picture set beside the words, one word) is not blown up to the card's width. */
+  maxScale?: number;
+}> = ({ preview, regions, alt, maxScale }) => (
+  <>
+    {regions.map((region, index) => {
+      const [x0, y0, x1, y1] = region.r ?? [0, 0, 1, 1];
+      const width = Math.max(x1 - x0, 0.01);
+      const height = Math.max(y1 - y0, 0.01);
+      const pagePoints = preview.w > preview.h ? A4_POINTS.landscape : A4_POINTS.portrait;
+      const maxWidth = maxScale ? `${Math.round(width * pagePoints * maxScale)}px` : undefined;
+      return (
+        <div key={index} className="mb-printed-source-preview"
+          style={{ position: 'relative', overflow: PIECE_OVERFLOW, width: '100%', maxWidth, aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
+          {/* Loaded at once, at its full size from the start. Lazy loading left a piece low on its page blank in
+              Safari and the iPhone app (5 December 2026): before it loads the picture has no height, its empty box
+              sits above the clip, and WebKit never counts it as visible, so it never fetches it. */}
+          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} decoding="async" draggable={false}
+            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: `${100 / height}%`, left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
+          {/* A part of the cut left blank: the print there belongs to another part. Blank paper, as on the page. */}
+          {region.h?.map(([hx0, hy0, hx1, hy1], hole) => (
+            <span key={hole} aria-hidden="true" className="bg-white"
+              style={{ position: 'absolute', left: `${((hx0 - x0) / width) * 100}%`, top: `${((hy0 - y0) / height) * 100}%`,
+                width: `${((hx1 - hx0) / width) * 100}%`, height: `${((hy1 - hy0) / height) * 100}%` }} />
+          ))}
+        </div>
+      );
+    })}
+  </>
+);
+
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
@@ -177,7 +225,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
       const crop = source.regions?.[index];
       if (!source.regions?.length) return [{ p: page }];
       if (Array.isArray(source.regions[0])) return [{ p: page, r: Array.isArray(crop) ? crop : undefined }];
-      return source.regions.filter((region): region is { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 } => !Array.isArray(region) && region.p === page);
+      return source.regions.filter((region): region is { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270; h?: Array<[number, number, number, number]> } => !Array.isArray(region) && region.p === page);
     }),
     [source.pages, source.regions],
   );
@@ -202,7 +250,12 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setOpen(true);
   }, [failed]);
 
-  const needsPdf = open || embedded;
+  // A heavy picture sheet is drawn on the card from its light picture; the file itself is fetched on Enlarge.
+  const previews = embedded ? source.previewImages : undefined;
+  const allPreviewed = Boolean(previews) && source.pages.every(page => previews?.[page]);
+  // A measured cut is drawn no larger than 1.75 times its printed size, from the paper or from its light picture alike.
+  const pieceMaxScale = source.regions?.length && !source.measurementRequired ? 1.75 : undefined;
+  const needsPdf = open || (embedded && !allPreviewed);
   useEffect(() => {
     if (!needsPdf || isImage || isSupplementary || isLinked) return;
     let cancelled = false;
@@ -365,6 +418,10 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
         onKeyDown={trapDialogKeys}
       >
         <header className={`mb-source-reader-header${isLinked ? ' mb-source-reader-header-linked' : ''}`}>
+          {/* The one leave control, top left (area 7b: navigation.md, "Close ... top-left of a sheet's header"). */}
+          <button ref={closeRef} type="button" className="mb-source-reader-close" onClick={close} aria-label={`Close ${materialLabel}`}>
+            <CloseIcon />
+          </button>
           <div className="mb-source-reader-heading">
             <span>{headingNamesMaterial ? source.label : `${source.label} · ${materialLabel}`}</span>
             <h2 id="mb-source-reader-title">{source.title}</h2>
@@ -400,9 +457,6 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
               <span aria-hidden="true">+</span>
             </button>
           </div>}
-          <button ref={closeRef} type="button" className="mb-source-reader-close" onClick={close} aria-label={`Close ${materialLabel}`}>
-            <CloseIcon />
-          </button>
         </header>
 
         {isLinked ? (
@@ -576,11 +630,12 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
           {source.pages.map((page, index) => (
             <div key={page} className="mb-printed-source-page">
               {source.pages.length > 1 && <p>PDF page {page} · {index + 1} of {source.pages.length}</p>}
-              {failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
+              {previews?.[page] ? <PreviewCuts preview={previews[page]} regions={regions[index]} alt={pageAriaLabel(page)} maxScale={pieceMaxScale} />
+                : failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
                 : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
                 : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
                     ariaLabel={pageAriaLabel} responsive maxWidth={1200}
-                    maxScale={source.regions?.length && !source.measurementRequired ? 1.75 : undefined}
+                    maxScale={pieceMaxScale}
                     failText="This page could not be rendered. Use Enlarge printed pages to retry." />
                 : <p role="status">Loading printed page…</p>}
               {pageTexts[index] && <details className="mb-printed-source-transcript" open={source.transcriptInitiallyOpen}>

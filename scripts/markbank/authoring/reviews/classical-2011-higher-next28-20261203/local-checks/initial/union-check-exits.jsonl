@@ -1,0 +1,8 @@
+{"at": "2026-12-03T20:20:16.962415+00:00", "step": "deck", "exitCode": 0}
+{"at": "2026-12-03T20:20:18.850959+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-03T20:20:19.877248+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-03T20:20:21.233209+00:00", "step": "full-object-proof", "exitCode": 0}
+{"at": "2026-12-03T20:20:21.974480+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-03T20:20:45.201593+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-03T20:20:47.693125+00:00", "step": "parity-regenerate", "exitCode": 0}
+{"at": "2026-12-03T20:23:12.820035+00:00", "step": "tests", "exitCode": 1}

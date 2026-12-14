@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-03T17:45:51.845067+00:00",
+  "scope": "Original-only2011 Higher Topic5 Greek Drama. Scheme9/general3 byte-exact inherited actual original views. No Topic5 current authored/runtime/per-question filings or peer proposals read. Prior catalog metadata diagnostic included coarse2011Topic5 GreekDrama heading; disclosed filing exposure.",
+  "pages": [
+    {
+      "document": "markingschemes",
+      "pdfPage": 9,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-09.png",
+      "imageSha256": "a134c969056299b7033526d392424e43fcb519c8f54222570fd61ab6d98a177e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:42:43.765187+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/scheme-09.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-03.png"
+    },
+    {
+      "document": "exampapers",
+      "pdfPage": 4,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/paper-04.png",
+      "imageSha256": "6a9db8c22b5644ed9bf2f6e84fdfd1ecaae9b255fb071e3498e5c2691dae0aa3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:46:49.528014+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 10,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-10.png",
+      "imageSha256": "21c5a83054d979602c415e38a627f70dc683ebd2d5d451552dd79a7222b9f95d",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:46:49.528014+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-11.png",
+      "imageSha256": "f51dd73e24b31abb0a92782909d6102346c6b95b4c88b88a71d036772b380aaf",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:46:49.528014+00:00"
+    }
+  ]
+}

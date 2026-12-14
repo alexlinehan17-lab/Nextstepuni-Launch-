@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-03T17:41:46.752745+00:00",
+  "scope": "Original-only2011 Higher Topic4 Roman Historians. Paper3 and scheme8/general3 byte-exact inherited actual original views. No Topic4 current authored/runtime/per-question filings or peer proposals read.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/paper-03.png",
+      "imageSha256": "9809650b0a6a4ba2b5c029fa2644c4b53d864c420bf73971bfe9ec56a9cf03f2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:37:16.502508+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/paper-03.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 8,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/scheme-08.png",
+      "imageSha256": "c968f414ee81771611a5e31fc4efe1ca488d741f8f4e3618f6e4a778bfafbdad",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:37:16.502508+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/scheme-08.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-03.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 9,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/scheme-09.png",
+      "imageSha256": "a134c969056299b7033526d392424e43fcb519c8f54222570fd61ab6d98a177e",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:42:43.765187+00:00"
+    }
+  ]
+}

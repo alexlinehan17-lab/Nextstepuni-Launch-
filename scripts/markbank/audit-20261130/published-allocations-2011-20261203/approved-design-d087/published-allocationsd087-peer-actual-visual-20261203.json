@@ -1,0 +1,175 @@
+{
+  "at": "2026-12-03T17:55:01.765802+00:00",
+  "status": "PASS_BOUNDED_ACTUAL32_IMAGES_NOT_OWNER_WHOLE_REVIEW",
+  "qa": "d087747320e45c020759a496e2ad38faa4116b2d",
+  "artifactBindingSha256": "a313b75f4dd7c28cef78657ece0c22d23f377c551f4ebd188c3821831f4dce9c",
+  "actualImages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2010-hl-t1iia-390-light-normal-full-control-2.png",
+      "sha256": "b6fd427b853e2d2c3e3e7ff30c2c94f6842ed83c83a3c7f85ebe340cbfa6070e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-390-light-normal-full-control-2.png",
+      "sha256": "1793b9c32be796d0158cd275bbaefe5ae7b1055e0a7f1201cefde2b6366a985c",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-390-light-normal-full-control-1.png",
+      "sha256": "73d3069891baf61f22d3dbaa3a5b4bee5dbfac1f4bf339b61430f992cf3e5ed5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-390-light-normal-full-control-3.png",
+      "sha256": "838783ef855e0e148009002972fccb83520d4290485c134aff443b4503cd18d4",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-390-light-normal-full-control-2.png",
+      "sha256": "829a0ae4afa2388abb721ab2179174367cafe00b3024098250f3b5b39f1dd896",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2010-hl-t1iia-390-dark-study-full-control-2.png",
+      "sha256": "c42453271224e8e0b72088fb1c1e910f1e7df790fc7bbf8009489475fa9dd6d0",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-390-dark-study-full-control-2.png",
+      "sha256": "b31e09d337b7989cf2d5e09c478884a45760a8ee996252433a2c32d5f538ac7e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-390-dark-study-full-control-1.png",
+      "sha256": "ff0804eb61880332ac91fac5cfff5a4f68ae27d745ee0240e8ca081152647738",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-390-dark-study-full-control-3.png",
+      "sha256": "f6158e494ba9c115ba9943a598151ed886f767c151caf64b20dc47e97848e675",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-390-dark-study-full-control-2.png",
+      "sha256": "175b7b6184039f1241e5b2bed21f2ddd0be93f1676c4a49847aa849c877b377f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2010-hl-t1iia-1280-dark-normal-full-control-2.png",
+      "sha256": "1c4fefc603b90ed995ccc5587ede71cd595c8161dfea5b80244b68104b0219ea",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-1280-dark-normal-full-control-2.png",
+      "sha256": "be495d3aafc2ece7e2914a7c8730a6c5795ec988871ee2e2f6a351ec0720031d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-1280-dark-normal-full-control-1.png",
+      "sha256": "1557891adfd485da9ae63f19338768692d285a9ff564066e7a63fe43a9f53506",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-1280-dark-normal-full-control-3.png",
+      "sha256": "cf1998bd2333edfc8dc6a15286038c6330a32ebdfe464741bcf2f6bad920505f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-1280-dark-normal-full-control-2.png",
+      "sha256": "e7ed57f3eaf9e93221b7b8415e11f7abcbd4c41d740d528e6646cc3b10352d24",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2010-hl-t1iia-1280-light-study-full-control-2.png",
+      "sha256": "adc8c18957970ef2858833971080b21f52da59a169853c7fc60e1a7ce06e066c",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-1280-light-study-full-control-2.png",
+      "sha256": "f19e4583444ee57cd5a47175d59c179f8bdae0dc2f42f237ec85d3e6842b576a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-1280-light-study-full-control-1.png",
+      "sha256": "1014db5441fc8a3942bca354172c418d60b87ff6e08c34d45d022089ecdbd60d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-1280-light-study-full-control-3.png",
+      "sha256": "f64eb4693e897d93c39a6db223f1ca9dd5018b3195ac1977b6cbbd07ce80236a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-1280-light-study-full-control-2.png",
+      "sha256": "87e34fe83ee3eaf03d257c73cc76756075e35507db43b78e75fcdc12caa17ff0",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-390-light-study-last-allocation-pending-control-1.png",
+      "sha256": "d53388b91468f6088775f515b95ac25f551deb7d2ba784ae05b5aa8b2f059ab4",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-1280-dark-normal-explicit-zero-control-1.png",
+      "sha256": "04ec188cd6f29795e01c6560c3af1c63c29474eac893f05de6d9eb46f07ef424",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-390-dark-normal-partial-control-3.png",
+      "sha256": "91930bd8392e4de2e0557d961595195271bf7b60b16431939dd2714168a89503",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-1280-light-study-last-allocation-pending-control-2.png",
+      "sha256": "8e74cb749fb236b33561ce43fc483f0a3c5387f178a8802a1e5d708342e3950d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-1280-light-normal-scheme-untouched-answer-0.png",
+      "sha256": "cc6a7d17f714be23909d45ef22f7a4be7ef4bec94d77b5bc4ae9c6819281ddfb",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-390-light-study-scheme-untouched-workspace-0.png",
+      "sha256": "760782eabe6d9485d153a5ada0c1fc52568562f98fd222357b551268a651337e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ia-390-dark-study-explicit-zero-control-2.png",
+      "sha256": "dce6d2baadf2432a74d5bb867de624440c51e65fda82567720aabd5be7f53cfe",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-1280-dark-study-partial-control-2.png",
+      "sha256": "53ee6afef8d1a15a2a90ad6cb605b309423f0a82e58e91bb78da27d240098288",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1ib-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "7316d365d2ccb227eab4b6b760e8b13effbafb3912175bf1987ddf8702ddaf38",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "0c944cbf06ab51a1cc8cccb3aa2994a2bcc2ccdbe510675c7b8af8e00deab56a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iv-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "fb5f2865f0989aaed15a23cdf714ce543d077a000c6a646cc522017dc3cde87d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/published-allocations-2011-20261203/success-d087/artifact/clas-2011-hl-t1iii-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "9e70fd402948a769db514fd7d3af510bc443f1bc881656eaff8b44d791598f15",
+      "actuallyViewed": true
+    }
+  ],
+  "coverage": "Twenty full-allocation views: allfivecards each phone/light/normal,phone/dark/Study,laptop/dark/normal,laptop/light/Study. Eight additional untouched,last-pending,zero,partial states acrossnormal/Study andbothsizes/themes. Four originalreader views: phonefit,laptopfit,phone200percentleft/right.",
+  "findings": [
+    "All assessed controls readable and unobscured, clear ink selection, correct15/35/50 totals. Existing2010 guidance preserved;2011 neutral full-response instruction avoids prices for individual examples.",
+    "Untouched andlast-allocation-pending remain unfinished, explicitzero reportszero, partial24/50 correct andfullstates sumcorrectly. Grade/continuation buttons visible.",
+    "Long guidance continues throughscroll; printedreader correctownquestion/scheme andpage, fit and200percentpan evidence. No decorative side rails or stale frame observed."
+  ],
+  "limits": "Bounded actual viewing only. Full1434hashes/540distinct and40automatedcases bound separately; owner whole actual inspection stillrequired. No native device/authenticated persistence claim."
+}

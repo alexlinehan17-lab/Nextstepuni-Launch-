@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-03T09:02:02.209Z",
+  "status": "PASS_SCOPED_SOURCE_RUNTIME_PRESERVATION",
+  "baseline": "b651f0adff3e1c9d3afdcde4eee8c293159aab8d",
+  "sourceDecisionSha256": "e44e8f39050b9d06b9ef739161873d55d3b35f21ee0e485383e56e96bd1837fe",
+  "cards": 2163,
+  "changed": 5,
+  "unrelatedFullObjectsUnchanged": 2158,
+  "everyIdAndOrderPreserved": true,
+  "everyPublishedAllocationPreserved": true,
+  "decks": [
+    {
+      "name": "higher",
+      "cards": 984,
+      "sha256": "14646c7d512313c17e758c9a71559cc022553adde18a6ad803026dd9a789ba62"
+    },
+    {
+      "name": "ordinary",
+      "cards": 1179,
+      "sha256": "5c86142ce931757d39d336caa0bc6a5b464c3357904a8e398ce2f8b80134a947"
+    }
+  ],
+  "changes": [
+    {
+      "id": "bus-2012-hl-s1-q10ii",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "aa603205a6d59e90e3043611da810e35712e5446890881573cf8173fb37efea4",
+      "afterSha256": "e8b77a6749f2944933aa79cb26297db2e69da48bbdecfb29ff325a3ee96f0664"
+    },
+    {
+      "id": "bus-2013-hl-s1-q4",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "8902c2e34463e611572b1b690113adb1033826e4ad9173cb292765acc5530c28",
+      "afterSha256": "2192c447514bcb8da2a2cfec0117b310a214e520d49fe9bfb96d697a04c8bdb4"
+    },
+    {
+      "id": "bus-2015-hl-s1-q7a",
+      "fields": [
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "cc3dd42015b51cc59bc926c80c780e1ce754df203f3083ebd5cbda603d321094",
+      "afterSha256": "1721a535d2abf6e40a4eda6357809d066e2ec7ddcd77d9373b30fb78dcd3fbed"
+    },
+    {
+      "id": "bus-2023-hl-s3-q8c",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "241977b8c65c421a945664a72785dfd3828b7a9dda14d1bcbc16bf1df2e4665e",
+      "afterSha256": "04d23533fcec737feada5f26a3c2c39c0bcdfb80b4301f71c0b43bbee1c3f092"
+    },
+    {
+      "id": "bus-2013-ol-s1-q3",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "2cd0b7f96689773bd6a142cb0969f6d85631066d5a4bbc87948f0cb855e10c8c",
+      "afterSha256": "5d979930cd86a3d6e178123c617efa1cf20e0c9630f6ee7c83701849afacae2e"
+    }
+  ],
+  "limitation": "Approved-design browser, final release integration and live acceptance are separate gates."
+}

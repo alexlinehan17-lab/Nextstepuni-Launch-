@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-03T17:45:31.058720+00:00",
+  "status": "ORIGINALS_RENDERED_NOT_YET_VISUALLY_REVIEWED",
+  "inputs": [
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "pdfPage": 3,
+      "pageSize": [
+        0.0,
+        0.0,
+        595.219970703125,
+        842.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/question-original-pdf-page-3.png",
+      "renderSha256": "bbf909dd28822fafac727fa503b91e7cc7a04342bc02f0d40882a15c886c8434",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/question-original-pdf-page-3.txt",
+      "textSha256": "034c7f3eb73ec65ef829d4042122d3a4026b462eb0b30f232dc8b554e0e3b905"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 7,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-7.png",
+      "renderSha256": "a1ee58253cb3bd4ca651ad6ccdd914baa0dd4235f3ccf95725d93635a9e24828",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-7.txt",
+      "textSha256": "2d200f0bf45df9bc667da2c2a688d76312aac2506de34570f904a7e320112d81"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 6,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-6.png",
+      "renderSha256": "347d3c8c69f5e47664447d2d95a1da9d6bdfa5d3167761b1472bb7fea077fd9b",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-6.txt",
+      "textSha256": "fb06499b0544bae013395cfaa1fccb3ba7b361579f41b32befce7c2141125c34"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 8,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-8.png",
+      "renderSha256": "80a78851389a5d859fe0254fbbc6fec1ca31c4abde927eacd2e5d88094bfde9b",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/scheme-original-pdf-page-8.txt",
+      "textSha256": "e38e8901cb366e536e2f5d4522f2dc843295ea0d0faa5b2d3bbfaa4f6db31212"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 3,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/general-original-pdf-page-3.png",
+      "renderSha256": "64ea3d123c3155aebedf20f7e7eab8cbeea15f888d9cdd8451b7a96211711529",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-republic-independent-20261203/general-original-pdf-page-3.txt",
+      "textSha256": "df596179195eef0aff9351f0e60a3e14d30468ef1b0e856734f0445d592003d5"
+    }
+  ],
+  "independence": "Original PDFs only. Author STATUS summaries of candidate task counts/context/filings, including unresolved Catullus discovery, were visible before this review; no author freeze/proposal/per-question maps read. Derive and record original evidence before comparison, without claiming blindness to STATUS."
+}

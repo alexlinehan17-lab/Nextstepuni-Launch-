@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-03T18:47:10.811504+00:00",
+  "path": "examiner-reports",
+  "originalSymlinkTarget": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/examiner-reports",
+  "targetStillExists": true,
+  "action": "Unlinked only the owned worktree symlink, marked excluded tracked paths skip-worktree. No borrowed content altered. Restore symlink after integration if needed.",
+  "trackedPaths": 1772
+}

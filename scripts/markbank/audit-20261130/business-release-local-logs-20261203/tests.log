@@ -1,0 +1,120 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203
+
+··································x·x·········································································································································x·································································································································································································································································································································································································································································································································································································································x
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankBusinessCompletion.test.tsx > Business corpus completion in progress > counts the 2018 shared tax setup once and retains exact net-pay partial credit
+AssertionError: expected [ 56 ] to deeply equal [ 12, 56 ]
+
+- Expected
++ Received
+
+  [
+-   12,
+    56,
+  ]
+
+ ❯ test/markBankBusinessCompletion.test.tsx:353:39
+    351|       expect(card.sourceMaterial?.pages).toEqual([11]);
+    352|       if (card.rubric.system !== 'business') throw new Error('Wrong ru…
+    353|       expect(card.rubric.schemePages).toEqual([12, 56]);
+       |                                       ^
+    354|     }
+    355|     if (taxes[0].rubric.system !== 'business') throw new Error('Wrong …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  test/markBankBusinessImageAnswers.test.ts > reviewed Business image answers > leaves all other Business reader regions and page order unchanged
+AssertionError: bus-2011-ol-s2-q6di: expected [ …(2) ] to be undefined
+
+- Expected:
+undefined
+
++ Received:
+[
+  {
+    "p": 19,
+    "r": [
+      0.08067227,
+      0.48931116,
+      0.92436975,
+      0.59976247,
+    ],
+  },
+  {
+    "p": 7,
+    "r": [
+      0.09915966,
+      0.71615202,
+      0.78991597,
+      0.74228029,
+    ],
+  },
+]
+
+ ❯ test/markBankBusinessImageAnswers.test.ts:58:50
+     56|       if (card.kind !== 'rubric' || card.rubric.system !== 'business')…
+     57|       expect(card.rubric.schemePages, card.id).toEqual(original.rubric…
+     58|       expect(card.rubric.schemeRegions, card.id).toBeUndefined();
+       |                                                  ^
+     59|       expect(card.sourceMaterial?.regions, card.id).toBeUndefined();
+     60|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  test/markBankDeck.test.ts > figures are real crops from the paper > every figure file exists
+AssertionError: 2 offender(s):
+/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png
+/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png: expected [ …(2) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
++   "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
++ ]
+
+ ❯ test/markBankDeck.test.ts:528:28
+    526|       .filter(f => !existsSync(resolve(ROOT, 'public', f.src.replace(/…
+    527|       .map(f => f.src);
+    528|     expect(bad, show(bad)).toEqual([]);
+       |                            ^
+    529|   });
+    530|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  test/markBankDeck.test.ts > figures are real crops from the paper > every recorded hash matches the file actually on disk
+AssertionError: 2 offender(s):
+/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png
+/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png: expected [ …(2) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
++   "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
++ ]
+
+ ❯ test/markBankDeck.test.ts:544:28
+    542|       return createHash('md5').update(readFileSync(abs)).digest('hex')…
+    543|     }).map(f => f.src);
+    544|     expect(bad, show(bad)).toEqual([]);
+       |                            ^
+    545|   });
+    546|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  3 failed | 7 passed (10)
+      Tests  4 failed | 781 passed (785)
+   Start at  15:57:02
+   Duration  67.20s (transform 20.08s, setup 213ms, import 15.12s, tests 49.00s, environment 2.31s)
+

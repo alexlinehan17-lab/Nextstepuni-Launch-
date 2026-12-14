@@ -56,7 +56,7 @@ export function useGamification({
   northStar,
   curriculumLevel = 'senior',
 }: UseGamificationOptions): UseGamificationReturn {
-  const { rawProgressDoc, progressLoaded, updateDemoProgress } = useProgress();
+  const { rawProgressDoc, progressLoaded, updateDemoProgress, journeyView } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
   const [gamificationData, setGamificationData] = useState<GamificationFirestoreData>({ ...DEFAULT_GAMIFICATION_DATA });
   const [isLoaded, setIsLoaded] = useState(false);
@@ -178,9 +178,13 @@ export function useGamification({
     const nextRank = getNextRank(currentRank);
     const rankProgress = getRankProgress(totalPointsEarned, currentRank, nextRank);
 
-    // Compute streak shields: earn 1 at 7-day streak, another at 14-day (max 2)
+    // Streak shields: the one streak's own (earned at every 7 days kept, or bought;
+    // Journey Points, 4 Dec 2026). Before a student's first event, the old rule
+    // stands: 1 at a 7-day streak, another at 14 (max 2).
     let streakShields = gamificationData.streakShields;
-    if (streak.longestStreak >= 14 && streakShields < 2) {
+    if (journeyView) {
+      streakShields = journeyView.shields;
+    } else if (streak.longestStreak >= 14 && streakShields < 2) {
       streakShields = 2;
     } else if (streak.longestStreak >= 7 && streakShields < 1) {
       streakShields = 1;
@@ -218,6 +222,7 @@ export function useGamification({
     gamificationData,
     weeklyGoalProgress,
     currentWeekStart,
+    journeyView,
   ]);
 
   // Save gamification data to Firestore

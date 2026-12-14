@@ -21,6 +21,9 @@ import {
 } from '../questData';
 import { normaliseDailyQuestJP } from '../journeyEconomyConfig';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
+import { irishDay } from '../functions/src/journeyRules';
+// A session logged afterwards counts in every total but not towards quests (Already studied? Log it, 4 Dec 2026).
+import { isLoggedSession } from '../utils/loggedSession';
 
 // ── Types ──────────────────────────────────────────────────
 
@@ -83,13 +86,15 @@ export function useQuests(
     progressLoaded,
     reloadProgress,
     updateDemoProgress,
+    journey,
   } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
   const isMountedRef = useRef(true);
   useEffect(() => () => { isMountedRef.current = false; }, []);
 
   const [localClaimedIds, setLocalClaimedIds] = useState<Record<string, string>>({});
-  const questRewards = { ...firestoreRewards, ...localClaimedIds };
+  // Memoised: a new object here every render made questState (and claimReward) new every render.
+  const questRewards = useMemo(() => ({ ...firestoreRewards, ...localClaimedIds }), [firestoreRewards, localClaimedIds]);
   const isLoaded = progressLoaded;
 
   const reload = useCallback(() => {
@@ -111,6 +116,7 @@ export function useQuests(
 
     const dayNumber = getDayNumber(studentProfile?.createdAt);
     const todayKey = toDateKey(new Date());
+    const journeyToday = journey?.days[irishDay(Date.now())];
     const isOnboarding = dayNumber >= 1 && dayNumber <= 7;
 
     // Pick quest definition
@@ -134,8 +140,12 @@ export function useQuests(
       const streakActive = streak.currentStreak > 0;
 
       // Filter eligible templates (also gated by curriculum — Phase 5).
+      // The practice-tool quests count from the server's tally of today, so only a student
+      // whose points the server keeps gets them (never the sample account, which earns nothing).
+      const PRACTICE_METRICS = ['markbank-cards', 'markbank-due', 'atlas-question', 'daily10'];
       const eligible = PERSONALIZED_TEMPLATES.filter(t => {
         if (!passesCurriculum(t.curriculum)) return false;
+        if (!journey && PRACTICE_METRICS.includes(t.metric)) return false;
         switch (t.condition) {
           case 'has-shaky-topics': return hasShaky;
           case 'has-in-progress-module': return !!inProgressModule;
@@ -180,17 +190,24 @@ export function useQuests(
     let current = 0;
     switch (quest.metric) {
       case 'study-session': {
-        current = sessions.filter(s => s.date === todayKey).length;
+        current = sessions.filter(s => s.date === todayKey && !isLoggedSession(s)).length;
         break;
       }
       case 'subject-session': {
-        current = sessions.filter(s => s.date === todayKey && s.subject === quest.subjectName).length;
+        current = sessions.filter(s => s.date === todayKey && s.subject === quest.subjectName && !isLoggedSession(s)).length;
         break;
       }
       case 'debrief': {
-        current = debriefs.filter(d => d.date === todayKey).length;
+        // A debrief is now written on the study finish screen (the session records it).
+        current = debriefs.filter(d => d.date === todayKey).length
+          + sessions.filter(s => s.date === todayKey && s.hadReflection).length;
         break;
       }
+      // The practice tools, from the server's count of today (Journey Points).
+      case 'markbank-cards': current = journeyToday?.cd ?? 0; break;
+      case 'markbank-due': current = journeyToday?.dc ?? 0; break;
+      case 'atlas-question': current = journeyToday?.at ?? 0; break;
+      case 'daily10': current = journeyToday?.d10 ?? 0; break;
       case 'timetable-block': {
         current = timetableCompletions?.[todayKey]?.length ?? 0;
         break;
@@ -245,7 +262,7 @@ export function useQuests(
     };
 
     return { quest: liveQuest, current, isCompleted, isClaimed, dayNumber, isOnboarding };
-  }, [isLoaded, uid, studentProfile, topicMasteryV2, courses, userProgress, sessions, debriefs, streak, timetableCompletions, questRewards, mockResults]);
+  }, [isLoaded, uid, studentProfile, topicMasteryV2, courses, userProgress, sessions, debriefs, streak, timetableCompletions, questRewards, mockResults, journey]);
 
   // Claim reward — set questRewards IMMEDIATELY (before the write) to prevent
   // the button from being clickable during the Firestore round-trip

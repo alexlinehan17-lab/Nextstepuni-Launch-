@@ -17,6 +17,7 @@ import {
   type FeedbackCategory,
 } from '../utils/anonymousFeedback';
 import ModalFrame from './ui/ModalFrame';
+import { ChoiceTile } from './ui/Choice';
 import './feedback-listening-room.css';
 
 interface Props {
@@ -120,6 +121,7 @@ const FeedbackModal: React.FC<Props> = ({ open, onClose, context = { surface: 'h
       open={open}
       onClose={close}
       title="Help us improve"
+      eyebrow="A better app, together."
       width="xl"
       labelledBy="anonymous-feedback-title"
       variant="listening-room"
@@ -132,7 +134,7 @@ const FeedbackModal: React.FC<Props> = ({ open, onClose, context = { surface: 'h
           <h3>Thanks for<br />having your say.</h3>
           <p>Ideas, frustrations and small fixes — they all help us decide what to improve next.</p>
           <p className="feedback-sent-note">Sent without account details.</p>
-          <button type="button" onClick={close} className="feedback-primary">
+          <button type="button" onClick={close} className="ui-part ui-btn ui-btn--main ui-btn--lg ui-btn--block feedback-primary">
             Close
           </button>
         </div>
@@ -150,21 +152,11 @@ const FeedbackModal: React.FC<Props> = ({ open, onClose, context = { surface: 'h
             <p className="feedback-form-intro">A good idea can start with one small thing.</p>
             <fieldset className="feedback-categories" disabled={isSubmitting}>
               <legend>What’s on your mind?</legend>
-              <div className="feedback-category-grid">
+              {/* The shared choice (area 15): chosen is the ink outline and the round tick, not an orange fill. */}
+              <div className="feedback-category-grid" role="radiogroup" aria-label="What’s on your mind?">
                 {CATEGORY_ORDER.map(option => (
-                  <label className="feedback-category" key={option}>
-                    <input
-                      type="radio"
-                      name="feedback-category"
-                      value={option}
-                      checked={category === option}
-                      onChange={() => setCategory(option)}
-                    />
-                    <span>
-                      {CATEGORY_COPY[option].label}
-                      <i aria-hidden="true">{category === option ? '●' : '+'}</i>
-                    </span>
-                  </label>
+                  <ChoiceTile key={option} kind="one" chosen={category === option} label={CATEGORY_COPY[option].label}
+                    onClick={() => setCategory(option)} />
                 ))}
               </div>
             </fieldset>
@@ -193,9 +185,10 @@ const FeedbackModal: React.FC<Props> = ({ open, onClose, context = { surface: 'h
               Your name, email, school and account ID aren’t attached. Your words are shared as written, so leave personal details out.
             </p>
             {error && <p id="feedback-error" className="feedback-error" role="alert">{error}</p>}
-            <button type="submit" disabled={message.trim().length < MIN_MESSAGE_LENGTH || isSubmitting} className="feedback-primary">
+            {/* The charcoal main button (area 15); it waits for ten characters as before. */}
+            <button type="submit" disabled={message.trim().length < MIN_MESSAGE_LENGTH || isSubmitting} className="ui-part ui-btn ui-btn--main ui-btn--lg ui-btn--block feedback-primary">
               <span>{isSubmitting ? 'Sending…' : 'Send anonymously'}</span>
-              {isSubmitting ? <LoaderCircle size={19} className="animate-spin" aria-hidden="true" /> : <span aria-hidden="true">↗</span>}
+              {isSubmitting ? <LoaderCircle size={19} className="animate-spin" aria-hidden="true" /> : null}
             </button>
           </form>
         </div>

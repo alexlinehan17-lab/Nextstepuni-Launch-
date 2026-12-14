@@ -54,6 +54,27 @@ export const STUDY_SESSION_POINTS = {
   EXTENSION_COMPLETED: 10,
 } as const;
 
+/**
+ * A session the student logs afterwards ("Already studied? Log it": study done
+ * away from the timer, in a free class or on the bus home). Alex, 4 Dec 2026:
+ * half the timer's rate, the last 7 days, the way in under Study's opening
+ * words. Agreed with the Journey Points build, which re-points
+ * services/awardLoggedSession.ts to the server: keep these the one source.
+ */
+export const LOGGED_SESSION = {
+  /** Half the timer's PER_10_MINUTES, for each full 10 minutes. */
+  PER_10_MINUTES: 5,
+  /** Only the first hour of one log earns (so 30 JP at most a log). */
+  MAX_EARNING_MINUTES_PER_LOG: 60,
+  /** Logs earn at most this much for any one day studied. */
+  MAX_JP_PER_DAY: 60,
+  MIN_MINUTES: 5,
+  /** A longer stretch is logged as two sessions. */
+  MAX_MINUTES: 120,
+  /** Today and the six days before it. */
+  DAYS_BACK: 7,
+} as const;
+
 /** "Keep going" choices offered when a countdown ends. */
 export const SESSION_EXTENSION_MINUTES = [5, 10, 15] as const;
 

@@ -1,0 +1,186 @@
+{
+  "at": "2026-12-03T16:51:08.933345+00:00",
+  "status": "PASS_LOCAL_CI_EXPECTATIONS_RECONCILED_WITH_APPROVED_SOURCE",
+  "predecessor": "9056fd6612b82689a29d0ed19ec1d7c4d30f71a3",
+  "failedCi": {
+    "run": 47147309995,
+    "job": 144398791426,
+    "rawLog": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/business516-9056-ci-47147309995-failed-verify-web.log",
+    "sha256": "bd677741b749edfd2e5baf036eaaf3086476edb8e552911bebf7dd686eef8693",
+    "passed": 13299,
+    "failed": 2,
+    "skipped": 139
+  },
+  "sourceExtractionTransition": {
+    "id": "bus-2013-hl-s1-q4",
+    "before": "text layer",
+    "after": "reviewed slice",
+    "originalSchemePage": 12,
+    "sourceDataUnchanged": true
+  },
+  "layoutCounts": {
+    "perResponse": 267,
+    "pool": 1866,
+    "explicitReferences": 18
+  },
+  "sourceProvenance": {
+    "exactSummaryStrings": 5,
+    "originalCropsActuallyReinspected": 3,
+    "binding": "scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json",
+    "sha256": "45bfdf5660cf02453693a45ebc1baa6f580883bb3ddd6da889824a43b1e2dfa7",
+    "allOtherStringsRetainSourceChecks": true
+  },
+  "coverage": {
+    "before": "5d7825b237a0ffd9",
+    "after": "11ee3d403ff419d2",
+    "cards": 2163,
+    "leaves": 2366,
+    "covered": 2366,
+    "open": 0,
+    "orphans": 0,
+    "allOtherMetadataAndSubjectsUnchanged": true
+  },
+  "productFiles": {
+    "components/MarkBank/cards/business/rubric-authored.json": "34bfa93a0ac4ebd41447b6b856f4ddd9b0a06530a8fca8a31653f2b7b9e2e4c2",
+    "components/MarkBank/cards/business/deferred-authored.json": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+    "components/MarkBank/cards/business/rubric.ts": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+    "components/MarkBank/businessRubric.ts": "ad96f66a5b8b102476fc260e4ad04da299cc22916a892421dc4166b91b96ba77",
+    "components/MarkBank/BusinessRubricPanel.tsx": "c26129d044f022ef3c67d016c03e679e1dffd347a00cd11c2b48d4ace5fc6dc3",
+    "types/markBank.ts": "aaa1aed972bf23259c53dc9e3f51af77779d822aab6c90851be8e7beae4959dd"
+  },
+  "wholeObjects": {
+    "reviewed": 31,
+    "otherUnchanged": 2132,
+    "total": 2163
+  },
+  "checks": [
+    {
+      "check": "coverage-remeasure",
+      "command": [
+        "python3",
+        "scripts/markbank/authoring/reconcile.py",
+        "business",
+        "--baseline",
+        "write",
+        "--json",
+        "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation/business-coverage.json"
+      ],
+      "exitCode": 0,
+      "seconds": 2.34,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/coverage-remeasure.log",
+      "sha256": "50d4a72206a26897351c5beb83ab7ecb7631683f79dcd0db5e96b252c3442fb6"
+    },
+    {
+      "check": "whole-object-preservation",
+      "command": [
+        "node",
+        "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.17,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/whole-object-preservation.log",
+      "sha256": "2f9e2919e23ba9938c9c9a97311f6b76ae8e9119ae217f2d01c41eb5cdd2b58f"
+    },
+    {
+      "check": "affected-and-required-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankAnswerClarity.test.ts",
+        "test/markBankCoverage.test.ts",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 1,
+      "seconds": 59.0,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/affected-and-required-tests.log",
+      "sha256": "3e2e94071a24e22fb3d5636683acd9ba33520eee5977f54e50e8953be9ab19f1"
+    },
+    {
+      "check": "coverage-remeasure",
+      "command": [
+        "python3",
+        "scripts/markbank/authoring/reconcile.py",
+        "business",
+        "--baseline",
+        "write",
+        "--json",
+        "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/business-coverage.json"
+      ],
+      "exitCode": 0,
+      "seconds": 2.36,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/coverage-remeasure.log",
+      "sha256": "2f2142d970a40eb33c10349633b39074cd05b78e55672adc6e650e4991918892"
+    },
+    {
+      "check": "whole-object-preservation",
+      "command": [
+        "node",
+        "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 3.19,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/whole-object-preservation.log",
+      "sha256": "2f9e2919e23ba9938c9c9a97311f6b76ae8e9119ae217f2d01c41eb5cdd2b58f"
+    },
+    {
+      "check": "affected-and-required-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankAnswerClarity.test.ts",
+        "test/markBankCoverage.test.ts",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 58.97,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/affected-and-required-tests.log",
+      "sha256": "f1be6d006fc989e62f08e28fcbff9600114afdcefdfcf284d3448dc0b90aacb7"
+    },
+    {
+      "check": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 61.8,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "changed-test-lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "test/markBankAnswerClarity.test.ts",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.52,
+      "log": "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/changed-test-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "finalLocalTests": {
+    "passed": 443,
+    "suites": 5
+  },
+  "typecheck": "PASS",
+  "lint": "PASS_ZERO_WARNINGS",
+  "limits": "Latest-head full PR CI, final-main integration and serialized live verification remain required. No product, frame, card, score, or wider cumulative-heuristic change."
+}

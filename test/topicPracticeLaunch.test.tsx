@@ -1,5 +1,5 @@
 import React from 'react';
-import { fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { loadAllAtlasModels } from '../components/PaperTrail/atlasModel';
 import ReviseByTopic from '../components/PaperTrail/ReviseByTopic';
@@ -24,18 +24,24 @@ beforeEach(() => { boot.params = {}; __resetVaultDeepLinkForTest(); localStorage
 beforeAll(() => loadAllAtlasModels());
 
 describe('topic practice launch', () => {
-  it.each([false, true])('keeps a linked year through effect replay and later user selection, strict=%s', strict => {
+  // The design's year filter is the shared menu button ("Year: 2024"), not a native select (main's test read a
+  // combobox). The behaviour under test is main's: the linked year survives a replayed effect, and so does the
+  // year the student then picks.
+  it.each([false, true])('keeps a linked year through effect replay and later user selection, strict=%s', async strict => {
     const c = parentNavigation.cases[0];
     boot.params = { subject: c.atlasId, topic: c.topicId, year: String(c.year), level: c.level, q: c.n, fileid: c.fileid };
     const props = { subjects: [{ id: c.atlasId, label: 'Accounting' }], mineIds: [], subjectLabel: () => 'Accounting', onOpenQuestion: vi.fn(), onBack: vi.fn() };
     const wrap = () => strict ? <React.StrictMode><ReviseByTopic {...props} /></React.StrictMode> : <ReviseByTopic {...props} />;
     const view = render(wrap());
-    expect(screen.getByRole('combobox', { name: 'Year' })).toHaveValue('2024');
+    const yearMenu = () => screen.getByRole('button', { name: /^Year\b/ });
+    expect(yearMenu()).toHaveAccessibleName(/Year:\s*2024/);
     expect(screen.getAllByRole('button', { name: /^Open \d/ }).every(button => button.textContent?.startsWith('Open 2024 higher '))).toBe(true);
     expect(screen.getAllByRole('button', { name: /^Open \d/ })[0]).toHaveTextContent('Open 2024 higher 1');
-    fireEvent.change(screen.getByRole('combobox', { name: 'Year' }), { target: { value: '2026' } });
+    fireEvent.click(yearMenu());
+    fireEvent.click(await screen.findByRole('menuitemradio', { name: '2026' }));
+    await act(async () => { await new Promise(resolve => setTimeout(resolve, 0)); });
     view.rerender(wrap());
-    expect(screen.getByRole('combobox', { name: 'Year' })).toHaveValue('2026');
+    expect(yearMenu()).toHaveAccessibleName(/Year:\s*2026/);
     expect(screen.getAllByRole('button', { name: /^Open \d/ }).every(button => button.textContent?.startsWith('Open 2026 higher '))).toBe(true);
   });
 

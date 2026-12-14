@@ -30,7 +30,10 @@ export const LoadingSpinner: React.FC<LoadingSpinnerProps> = ({
       className={[
         'theme-compat crew-loading',
         placement === 'viewport'
-          ? `fixed inset-0 flex min-h-[100dvh] w-full items-center justify-center bg-[var(--surface-canvas)] px-6 text-center ${overlay ? 'z-[200]' : 'z-[80]'}`
+          // An in-app load (compact, quiet) waits under the frame's bars: drawn over them at the sidebar's own
+          // z-index it blanked the whole window, sidebar and tab bar included, when a place changed (area 9
+          // Part 2, kind f). The first-boot loader (full) still covers everything.
+          ? `fixed inset-0 flex min-h-[100dvh] w-full items-center justify-center bg-[var(--surface-canvas)] px-6 text-center ${overlay ? 'z-[200]' : variant === 'full' ? 'z-[80]' : 'z-[70]'}`
           : 'crew-loading-panel',
       ].join(' ')}>
       <div className={`crew-loading-content crew-loading-${variant}${calm ? ' crew-loading-calm' : ''}`}>

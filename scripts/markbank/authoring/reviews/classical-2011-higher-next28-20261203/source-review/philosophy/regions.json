@@ -1,0 +1,642 @@
+[
+  {
+    "key": "t9ia-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      58.0,
+      560.0,
+      72.5
+    ],
+    "region": [
+      0.05880179,
+      0.06888361,
+      0.94082865,
+      0.08610451
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ia-question.png",
+    "imageSha256": "45875ec7beb9cf89b70149ecbfa302ce5c3022b822e18d5345323df144a26441",
+    "text": "(i) \n(a) Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe. \n(25) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225571+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ib-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      72.6,
+      560.0,
+      85.2
+    ],
+    "region": [
+      0.10248312,
+      0.08622328,
+      0.94082865,
+      0.10118765
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ib-question.png",
+    "imageSha256": "b1d290d843ab5701a4b90c1c92fedd2cd8c7968efe3215d87971e037662a0422",
+    "text": "(b) According to Socrates, why is the “magnificent myth” needed? \n \n(10) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225712+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ic-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      85.3,
+      560.0,
+      100.0
+    ],
+    "region": [
+      0.10248312,
+      0.10130641,
+      0.94082865,
+      0.11876485
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ic-question.png",
+    "imageSha256": "ff1c5bd71bae25921ba4da2aa774c7fd54e6dd61a90ae37a64dab54e8e3adb0b",
+    "text": "(c) Do you think that Socrates is justified in deceiving the citizens by the use of this myth? \n(15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225749+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ii-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      114.0,
+      560.0,
+      131.0
+    ],
+    "region": [
+      0.05880179,
+      0.13539192,
+      0.94082865,
+      0.15558195
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ii-question.png",
+    "imageSha256": "93a620601e08c20e3a5df0c9985931ed6607bc70308a0fb3f41b33deefbfa3ae",
+    "text": " \n(ii) \nWhat opinion of Plato’s character did you form from your reading of Plutarch’s Life of Dion?                    (50) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225781+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiia-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      166.0,
+      560.0,
+      180.5
+    ],
+    "region": [
+      0.10248312,
+      0.19714964,
+      0.94082865,
+      0.21437055
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiia-question.png",
+    "imageSha256": "3c1701de051fa49afba1de7c7e7fe700f4c397bd7a0dc89184674b1252731f89",
+    "text": "(a) Which stories did Plato wish to ban? \n \n(15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225809+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiib-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      180.6,
+      560.0,
+      193.2
+    ],
+    "region": [
+      0.10248312,
+      0.21448931,
+      0.94082865,
+      0.22945368
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiib-question.png",
+    "imageSha256": "5076d429df688b686b0e6836e53e297ee20c25f885e088fc11d7ea102def49fa",
+    "text": "(b) How does Plato justify banning these stories? \n \n(20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225836+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiic-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      193.3,
+      560.0,
+      208.0
+    ],
+    "region": [
+      0.10248312,
+      0.22957245,
+      0.94082865,
+      0.24703088
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiic-question.png",
+    "imageSha256": "da0c67ede5d0889cb89d31050de610560ccda1ab2a701010ad13a9e6e7ef1366",
+    "text": "(c) Do you agree with Plato?  Give reasons for your answer. \n \n(15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225863+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iva-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      222.0,
+      560.0,
+      236.9
+    ],
+    "region": [
+      0.05880179,
+      0.26365796,
+      0.94082865,
+      0.28135392
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iva-question.png",
+    "imageSha256": "edf19c6f44b1e9e441aa8d2f3bb337f1b7ef0abaa81a4be38bb2890b728b92f5",
+    "text": " \n(iv) \n(a) In Plato’s Republic, how does Socrates argue that his Ideal State is possible?  \n(35) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225890+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ivb-question",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      237.0,
+      560.0,
+      252.0
+    ],
+    "region": [
+      0.10248312,
+      0.28147268,
+      0.94082865,
+      0.29928741
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ivb-question.png",
+    "imageSha256": "6eff43afbba643fc81c064b68e9dc437a9712c7400aa5bbe26151b069b7bbab1",
+    "text": "(b) Do you agree with Socrates?  Explain your answer. \n \n(15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225918+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "education-stem",
+    "kind": "paper",
+    "pdfPage": 6,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      145.0,
+      560.0,
+      162.0
+    ],
+    "region": [
+      0.05880179,
+      0.17220903,
+      0.94082865,
+      0.19239905
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/education-stem.png",
+    "imageSha256": "96e0c98e2d983ec148d3ae5c4a4a38adb36eb735fd0b9b72803e21ceb2c9a706",
+    "text": " \n(iii) \nIn his Republic, Plato proposed the banning of certain stories in the education of children. \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225946+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "general-valid-points",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      108.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.13636364
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/general-valid-points.png",
+    "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.225973+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ia-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      187.0,
+      514.0,
+      297.0
+    ],
+    "region": [
+      0.16666667,
+      0.23611111,
+      0.83986928,
+      0.375
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ia-scheme.png",
+    "imageSha256": "768976d523588ce8dbd9068b3b4d20e7027a019ba1630fe7d92353e509863615",
+    "text": " \n(i) \n(a)   \n25 marks \n9, 8, 8 \n \n(See Plato’s Republic paragraphs 414-415). The magnificent myth begins with the \nfashioning and rearing of people in the depths of the earth (their mother). He goes on to \nexplain that the addition of gold would make up the Rulers, silver to another \n(Auxiliaries) and iron and bronze to a third (Farmers and Workers). It is essential to put \nchildren into the correct group for their qualities as each must do the thing that they are \nmost fitted to do.                    \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226015+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ib-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      303.0,
+      514.0,
+      387.0
+    ],
+    "region": [
+      0.16666667,
+      0.38257576,
+      0.83986928,
+      0.48863636
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ib-scheme.png",
+    "imageSha256": "59f57652255cff1667639e01cd92783ba8d7593a0b41d8197bb2e6a8a57dc10f",
+    "text": " \n \n(b)  \n10 marks \n5, 5  \n \nIt is essential for the common good that each person be doing what they are best at and \nwhat is good for all. Common brotherhood means that each works for the good of the \nwhole state. Belief in the Myth will ensure harmony between classes in Ideal State, and \nmake them loyal to the State. \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226050+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ic-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      407.0,
+      514.0,
+      478.0
+    ],
+    "region": [
+      0.16666667,
+      0.51388889,
+      0.83986928,
+      0.60353535
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ic-scheme.png",
+    "imageSha256": "449cb7f80f2c6e99f765b815ed34643f81927a70c3a80b6a008d74cffbf46e1e",
+    "text": " \n \n \n \n(c)  \n15 marks  \nImpression \n \nThis question calls for the personal engagement of the candidate for high marks.  \nCandidates may agree or disagree as long as they back up their opinion with reference to \nthe text.      \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226080+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ii-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      510.0,
+      514.0,
+      581.0
+    ],
+    "region": [
+      0.16666667,
+      0.64393939,
+      0.83986928,
+      0.73358586
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ii-scheme.png",
+    "imageSha256": "02d9a46d0829c5f2469e98298efe2e3f0088d93ad771eb993fd848d8244376b4",
+    "text": " \n(ii) \n50 marks \n Three developed points. 17,17,16. \n \nThis question calls for an opinion of character.  Candidates will be expected to engage \nwith that aspect of the question.  Answers should assess Plato’s character based on \nPlutarch’s Life of Dion, giving support to each characteristic based on events in the text.     \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226115+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiia-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      588.0,
+      514.0,
+      697.0
+    ],
+    "region": [
+      0.16666667,
+      0.74242424,
+      0.83986928,
+      0.88005051
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiia-scheme.png",
+    "imageSha256": "fddc00466a0931791105c840940b97cc699679a9b4ea9c0ec496cc6a30a7b691",
+    "text": "(iii) \n(a)  \n15 marks \n5,5,5 \n \nAll stories should be banned that show the gods committing crimes or evil acts. They \nshould not be depicted cheating or lying or doing harm. Nor should any hero be seen \nfearing death or behaving in an unseemly way (no immoderate laughter!). There should \nbe no stories which reward bad deeds. Stories which give children a fear of death \nthrough gloomy or frightening pictures of the Underworld should not be allowed either.    \nExaminers will expect specific references.        \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226158+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiib-scheme",
+    "kind": "scheme",
+    "pdfPage": 17,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      155.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.19570707
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiib-scheme.png",
+    "imageSha256": "5bdc697d11055fc93a02621a60673324af5e28dd18e22db041be7198eb5c0e0f",
+    "text": " \n(b)  \n20 marks \n7, 7, 6  \n \nExaminers will expect clear expositions of Plato’s reasons for banning certain types of \nstories as expanded in The Republic. Stories should be in the service of shaping \nchildren’s minds with only one purpose – the good of the state. Children are very \nimpressionable so it is essential that stories have the right formative influence on them.       \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226195+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iiic-scheme",
+    "kind": "scheme",
+    "pdfPage": 17,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      161.0,
+      514.0,
+      219.0
+    ],
+    "region": [
+      0.16666667,
+      0.20328283,
+      0.83986928,
+      0.27651515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iiic-scheme.png",
+    "imageSha256": "73625c2eaf2f16e3298407557aa2cad2b4c8711bb2a196889f6d541dd9abcdea",
+    "text": " \n \n(c)  \n15 marks \n8, 7 \n \nA personal response based on knowledge of the text is required here. Candidates may \nagree or disagree giving at least two reasons for their argument.                           \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226225+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9iva-scheme",
+    "kind": "scheme",
+    "pdfPage": 17,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      226.0,
+      514.0,
+      336.0
+    ],
+    "region": [
+      0.16666667,
+      0.28535354,
+      0.83986928,
+      0.42424242
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9iva-scheme.png",
+    "imageSha256": "d2d96cfd7665bc11bf2e3d77338796ac664cedd75bcaa2d39d607e8b9cd00b3f",
+    "text": " \n(iv) \n(a)  \n35 marks \n12, 12, 11  \n \nA clear exposition of Socrates’ arguments is required showing the feasibility of the Ideal \nState. Socrates argument is based on a painting. He says that a painting of a beautiful \nman should not be rejected because the painter cannot show that such a man could really \nexist. He points out that practice does not usually square with theory, so that one should \ntry to “find the conditions under which a state can most closely approximate to it” (i.e. \nthe ideal state).            \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226266+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  },
+  {
+    "key": "t9ivb-scheme",
+    "kind": "scheme",
+    "pdfPage": 17,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      342.0,
+      514.0,
+      400.0
+    ],
+    "region": [
+      0.16666667,
+      0.43181818,
+      0.83986928,
+      0.50505051
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/t9ivb-scheme.png",
+    "imageSha256": "021ca454c0d6943a93616f4aa2bf59ff565f54213450a93d51855d9a3889a2c4",
+    "text": " \n              (b)  15 marks  \n \nCandidates may agree or disagree but should give at least one good reason for their view \nsupported by reference to the text.                               \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T18:25:37.226294+00:00",
+    "finding": "Complete native original crop actually inspected; tightly spaced question lines remain separate and unclipped. Full own guidance/marks/descriptors and general allowance readable."
+  }
+]

@@ -11,7 +11,7 @@
  * first name and an avatar, and nothing a classmate could use to infer study
  * activity:
  *
- *   kept:     tile position, kind, ink-edge stamp, capybara appearance, Wonder id
+ *   kept:     tile position, kind, ink-edge stamp, animal appearance, Wonder id
  *   dropped:  Journey Points (balance, earned, spent), each tile's cost and id,
  *             placement order, credits, ranks, undo, request ids, revision,
  *             kept stickers, met/claimed visitors, treasures opened, the North
@@ -27,7 +27,7 @@
  * all share these definitions.
  */
 
-import { tileById, type TileKind } from "./paperCatalogue";
+import { isAnimalKind, tileBase, tileById, type AnimalKind, type TileKind } from "./paperCatalogue";
 import { axialDistance } from "./paperGeometry";
 import { PAPER_EDGES, PAPER_ISLAND_VERSION } from "./paperIslandModel";
 import { isPaperVisitorId, type PaperVisitorId } from "./paperVisitors";
@@ -60,7 +60,7 @@ export interface YearIslandTile {
   r: number;
   kind: TileKind;
   edge?: { variant: (typeof PAPER_EDGES)[number]; seed: number };
-  appearance?: "capybara";
+  appearance?: AnimalKind;
   wonderId?: PaperVisitorId;
 }
 
@@ -141,7 +141,7 @@ export function publicTiles(rawTiles: unknown): { tiles: YearIslandTile[]; tileC
     ) {
       projected.edge = { variant: edge.variant as (typeof PAPER_EDGES)[number], seed: edge.seed as number };
     }
-    if (tile.kind === "water" && tile.appearance === "capybara") projected.appearance = "capybara";
+    if (isAnimalKind(tile.appearance) && tileBase(tile.appearance) === tile.kind) projected.appearance = tile.appearance;
     if (isPaperVisitorId(tile.wonderId)) projected.wonderId = tile.wonderId;
     tiles.push(projected);
   }

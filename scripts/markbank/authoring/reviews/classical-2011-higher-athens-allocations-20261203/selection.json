@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T18:36:15.563012+00:00",
+  "base": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "previousCount": 733,
+  "expectedCount": 737,
+  "addedCardIds": [
+    "clas-2011-hl-t1ia",
+    "clas-2011-hl-t1ib",
+    "clas-2011-hl-t1iii",
+    "clas-2011-hl-t1iv"
+  ],
+  "repairedCardIds": [],
+  "cardsSha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+  "filingsSha256": "1a67f6a1169abd5e67231e2a606a9080007720fd7ddf65ad7785e95151988b81",
+  "sourceReview": "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203",
+  "sourceProposalSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "sourceAcceptanceSha256": "22da3637d9ef10160b398f1e639a6bd3c071c7a4b5f525a3fb1c5ea0440c192f",
+  "sharedImplementation": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "sharedEvidenceSuccessor": "1fe1b59fadc2aa676b77132a1ac99d547dbd4afd",
+  "ownerWholeAcceptance": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7",
+  "independentWholeAcceptance": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+  "scope": "Four exact source-approved Athens fixtures using accepted two-to-four allocation implementation. No later descriptor/five-allocation tasks. All733 previous complete objects/order/filings must remain unchanged."
+}

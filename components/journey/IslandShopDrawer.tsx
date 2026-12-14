@@ -118,7 +118,7 @@ const IslandShopDrawer: React.FC<IslandShopDrawerProps> = ({
                 key={reward.id}
                 className={`flex items-center gap-3 p-3 rounded-xl border transition-all ${
                   status === 'claimable'
-                    ? 'border-amber-400 dark:border-amber-500 bg-amber-50/50 dark:bg-amber-950/20 animate-pulse-subtle'
+                    ? 'border-amber-400 dark:border-amber-500 bg-amber-50/50 dark:bg-amber-950/20'
                     : status === 'claimed'
                     ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50/30 dark:bg-emerald-950/10'
                     : 'border-zinc-200 dark:border-hairline bg-zinc-50/50 dark:bg-zinc-900/50 opacity-60'
@@ -250,11 +250,6 @@ const IslandShopDrawer: React.FC<IslandShopDrawerProps> = ({
       </div>
 
       <style>{`
-        @keyframes pulse-subtle {
-          0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.3); }
-          50% { box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.1); }
-        }
-        .animate-pulse-subtle { animation: pulse-subtle 2s ease-in-out infinite; }
         .shop-tabs-scroll::-webkit-scrollbar { display: none; }
       `}</style>
     </>

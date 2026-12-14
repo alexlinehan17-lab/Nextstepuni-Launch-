@@ -204,6 +204,23 @@ service cloud.firestore {
                   && gcUid == request.auth.uid;
     }
 
+    // A session logged afterwards ("Already studied? Log it", Alex 4 Dec 2026), written by
+    // services/awardLoggedSession.ts: studied within the last 7 days (8 here, for time zones),
+    // 5 to 120 minutes, not ending after now, at most 30 JP (the first hour at 5 JP per
+    // 10 minutes), no debrief, and stamped with the server's time of saving. A timed session
+    // (no source) is not checked here. The daily ceiling and the overlap check are the app's.
+    function validLoggedSession() {
+      let s = request.resource.data;
+      return !('source' in s) || s.source != 'logged' || (
+        s.actualSeconds is int && s.actualSeconds >= 300 && s.actualSeconds <= 7200
+        && s.pointsEarned is int && s.pointsEarned >= 0 && s.pointsEarned <= 30
+        && s.startedAt is number && s.startedAt >= request.time.toMillis() - 8 * 86400000
+        && s.completedAt is number && s.completedAt <= request.time.toMillis() + 300000
+        && s.loggedAt == request.time
+        && s.hadReflection == false
+      );
+    }
+
     // Progress collection: self read + validated writes
     match /progress/{userId} {
       // Self-read
@@ -224,13 +241,15 @@ service cloud.firestore {
       allow create: if request.auth != null && request.auth.uid == userId
                    && hasActiveSession()
                    && validInitialPoints()
-                   && !('paperIsland' in request.resource.data);
+                   && !('paperIsland' in request.resource.data)
+                   // The streak copy is server-written (functions/src/journeyLedger.ts).
+                   && !('journey' in request.resource.data);
 
       // Update: self + field validation on critical gamification fields
       allow update: if request.auth != null && request.auth.uid == userId
         && hasActiveSession()
         && validPointsMutation()
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paperIsland'])
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paperIsland', 'journey'])
         // Achievements can only be appended, never removed
         && (!('gamification' in resource.data)
             || !('unlockedAchievements' in resource.data.gamification)
@@ -251,9 +270,12 @@ service cloud.firestore {
       // silently breaking the streak/mastery/insights/quests pipeline.
       // (Audit 2026-06-01, blocker B3.)
       match /sessions/{sessionId} {
-        // Self read + write
-        allow read, write: if request.auth != null && request.auth.uid == userId
+        // Self read + delete; a write must pass validLoggedSession (true for a timed session).
+        allow read, delete: if request.auth != null && request.auth.uid == userId
                            && hasActiveSession();
+        allow create, update: if request.auth != null && request.auth.uid == userId
+                           && hasActiveSession()
+                           && validLoggedSession();
         // Admin read (AdminDashboard)
         allow read: if isAdmin();
         // GC of the same school can read (mirrors the parent /progress read above)
@@ -283,6 +305,46 @@ service cloud.firestore {
         allow read: if request.auth != null
                     && isSchoolStaff()
                     && get(/databases/$(database)/documents/users/$(userId)).data.school == callerSchool();
+      }
+
+      // Journey Points (Alex, 4 Dec 2026). The app says what happened; the
+      // onJourneyEvent function (functions/src/journeyLedger.ts) applies the
+      // rules and adds the points. A student may add an event of a known kind
+      // and a bounded shape, and nothing else: no update, no delete, and no
+      // points figure. Declared explicitly (rules are non-hierarchical).
+      match /journeyEvents/{eventId} {
+        allow create: if request.auth != null && request.auth.uid == userId
+          && hasActiveSession()
+          && request.resource.data.keys().hasOnly(['kind', 'ref', 'data', 'createdAt', 'v'])
+          && request.resource.data.v == 1
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.kind in [
+               'start', 'session-start', 'session', 'logged', 'card', 'due-cleared',
+               'daily10', 'atlas', 'atlas-topic', 'paper', 'paper-section',
+               'paper-debrief', 'listening', 'listening-section', 'reflex',
+               'setup', 'shield-buy']
+          && request.resource.data.ref is string
+          && request.resource.data.ref.size() <= 200
+          && request.resource.data.data is map
+          && request.resource.data.data.size() <= 16;
+      }
+
+      // Server-written only: the ledger ("Where your points came from"), the
+      // streak state, and what has paid once.
+      match /journeyLedger/{lineId} {
+        allow read: if request.auth != null && request.auth.uid == userId
+                    && hasActiveSession();
+        allow read: if isAdmin();
+      }
+      match /journey/{docId} {
+        allow read: if request.auth != null && request.auth.uid == userId
+                    && hasActiveSession();
+        allow read: if isAdmin();
+      }
+      match /journeyPaid/{bucket} {
+        allow read: if request.auth != null && request.auth.uid == userId
+                    && hasActiveSession();
+        allow read: if isAdmin();
       }
     }
 

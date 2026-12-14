@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { useProgress } from '../contexts/ProgressContext';
 import { type StudyConfidenceLabel, type UserProgress } from '../types';
 import { type CourseData } from '../components/Library';
@@ -74,7 +74,7 @@ export function useStudySession(
   userProgress: UserProgress,
   allCourses: CourseData[],
 ) {
-  const { studySessions, progressLoaded, updateDemoProgress, addStudySession, reloadProgress } = useProgress();
+  const { studySessions, progressLoaded, updateDemoProgress, addStudySession, reloadProgress, sendJourneyEvent, previewJourneyEvent } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
 
   // A session survives the page reloading underneath it (iPad Safari reloads
@@ -96,6 +96,8 @@ export function useStudySession(
   const intervalRef = useRef<number | null>(null);
   const extensionPendingRef = useRef(false);
   const startTimeRef = useRef<number>(restored?.startedAt ?? 0);
+  /** The session's own id from its first second, so the server can see how long it really ran. */
+  const sessionKeyRef = useRef<string>(restored?.sessionKey ?? '');
   const expectedEndRef = useRef<number>(0);
   const promptQueueRef = useRef<StrategyPrompt[]>([]);
   const promptIndexRef = useRef<number>(0);
@@ -209,6 +211,9 @@ export function useStudySession(
 
     const now = Date.now();
     startTimeRef.current = now;
+    sessionKeyRef.current = `ss_${now}`;
+    // Journey Points: the server notes the start, so a session can't claim more time than it ran.
+    if (uid && !isDemo) sendJourneyEvent?.('session-start', sessionKeyRef.current);
     const length = sessionLengthSeconds(minutes, 0, stopwatch);
     expectedEndRef.current = now + length * 1000;
     setPhase('active');
@@ -219,7 +224,7 @@ export function useStudySession(
     // Show first prompt immediately
     showNextPrompt();
     startTicking(length);
-  }, [buildPromptQueue, showNextPrompt, startTicking, uid, isDemo]);
+  }, [buildPromptQueue, showNextPrompt, startTicking, uid, isDemo, sendJourneyEvent]);
 
   // ── Pause ──
 
@@ -292,6 +297,7 @@ export function useStudySession(
     promptQueueRef.current = [];
     completedPromptsRef.current = new Set();
     startTimeRef.current = 0;
+    sessionKeyRef.current = '';
     expectedEndRef.current = 0;
     setElapsedSeconds(0);
     setExtendedMinutes(0);
@@ -347,6 +353,7 @@ export function useStudySession(
     writeActiveStudySession(uid, phase === 'idle' ? null : {
       subject, sessionType, plannedMinutes, topicSelection,
       startedAt: startTimeRef.current,
+      ...(sessionKeyRef.current ? { sessionKey: sessionKeyRef.current } : {}),
       phase,
       elapsedSeconds,
       completedPrompts: [...completedPromptsRef.current],
@@ -381,10 +388,40 @@ export function useStudySession(
 
   // ── Points calculation ──
 
-  const basePointsEarned = Math.floor(elapsedSeconds / 600) * STUDY_SESSION_POINTS.PER_10_MINUTES;
+  /** Ended by the clock (a countdown run to its end), not by Stop. */
+  const byClock = !openEnded && elapsedSeconds >= totalDuration;
+  /** What the session tells the server (Journey Points, 4 Dec 2026). The server
+   *  pays from it; the app never sends a figure. */
+  const journeySession = useCallback((debrief: number) => ({
+    startedAt: startTimeRef.current,
+    endedAt: startTimeRef.current + elapsedSeconds * 1000,
+    minutes: Math.floor(elapsedSeconds / 60),
+    planned: openEnded ? 0 : plannedMinutes,
+    openEnded,
+    byClock,
+    extended: extendedMinutes > 0,
+    debrief,
+  }), [elapsedSeconds, openEnded, plannedMinutes, byClock, extendedMinutes]);
+  // The same rules the server applies, run here to show the student what saving pays.
+  const preview = useMemo(
+    () => (phase === 'complete' && sessionKeyRef.current ? previewJourneyEvent?.('session', sessionKeyRef.current, journeySession(0)) ?? null : null),
+    [phase, previewJourneyEvent, journeySession],
+  );
+  const previewLine = (prefix: string) => preview?.lines.find(line => line.label.startsWith(prefix))?.jp ?? 0;
+  const basePointsEarned = preview
+    ? previewLine('Study room')
+    : Math.floor(elapsedSeconds / 600) * STUDY_SESSION_POINTS.PER_10_MINUTES;
   /** Earned by finishing the time added with "Keep going"; ending it early forfeits it. */
-  const extensionBonus = !openEnded && extendedMinutes > 0 && elapsedSeconds >= totalDuration
-    ? STUDY_SESSION_POINTS.EXTENSION_COMPLETED
+  const extensionBonus = preview
+    ? previewLine('Keep going')
+    : !openEnded && extendedMinutes > 0 && elapsedSeconds >= totalDuration
+      ? STUDY_SESSION_POINTS.EXTENSION_COMPLETED
+      : 0;
+  /** Finished as planned: a countdown of 25 minutes or more, ended by the clock. */
+  const finishBonus = preview ? previewLine('Finished as planned') : 0;
+  /** The streak's own lines if saving keeps today (day bonus, a milestone, the week). */
+  const streakBonus = preview
+    ? preview.lines.filter(line => /^Streak day|days in a row|this week|Mix it up/.test(line.label)).reduce((sum, line) => sum + line.jp, 0)
     : 0;
 
   // ── Save session to Firestore ──
@@ -416,7 +453,7 @@ export function useStudySession(
       actualSeconds: elapsedSeconds,
       startedAt: startTimeRef.current,
       completedAt: now,
-      pointsEarned: basePointsEarned + reflectionPoints + extensionBonus,
+      pointsEarned: basePointsEarned + reflectionPoints + extensionBonus + finishBonus,
       hadReflection: reflectionPoints > 0,
       ...(shownModuleIds.length > 0 ? { strategiesShown: shownModuleIds } : {}),
       ...(reflectionMetadata ?? {}),
@@ -425,7 +462,7 @@ export function useStudySession(
       ...(openEnded ? { openEnded: true } : {}),
     };
 
-    const totalPoints = basePointsEarned + reflectionPoints + extensionBonus;
+    const totalPoints = basePointsEarned + reflectionPoints + extensionBonus + finishBonus;
 
     if (!isDemo) {
       trackProgrammeEvent('study_session_completed', {
@@ -459,12 +496,16 @@ export function useStudySession(
     // completion screen. The Firestore cache is memory-only, so the record
     // waits in this tab's outbox until the write is acknowledged; a reload
     // before then retries it (ProgressContext) instead of losing it.
-    addStudySession(record);
-    void recordStudySession(uid, { record, points: totalPoints }).then(saved => {
+    // Journey Points: the server pays for the session from what it was (time,
+    // finished as planned, Keep going, the debrief). The record carries no award.
+    const outcome = sendJourneyEvent?.('session', sessionKeyRef.current || record.id, journeySession(reflectionPoints >= 20 ? 2 : reflectionPoints > 0 ? 1 : 0));
+    const saved = outcome ? { ...record, pointsEarned: outcome.earned } : record;
+    addStudySession(saved);
+    void recordStudySession(uid, { record: saved, points: outcome ? 0 : totalPoints }).then(saved => {
       if (saved) reloadProgress();
     });
     return true;
-  }, [uid, subject, sessionType, plannedMinutes, elapsedSeconds, basePointsEarned, extensionBonus, extendedMinutes, openEnded, isDemo, updateDemoProgress, topicSelection, addStudySession, reloadProgress]);
+  }, [uid, subject, sessionType, plannedMinutes, elapsedSeconds, basePointsEarned, extensionBonus, finishBonus, extendedMinutes, openEnded, isDemo, updateDemoProgress, topicSelection, addStudySession, reloadProgress, sendJourneyEvent, journeySession]);
 
   // ── Reset to idle ──
 
@@ -477,6 +518,7 @@ export function useStudySession(
     setCurrentPrompt(null);
     setPromptShownAt(0);
     startTimeRef.current = 0;
+    sessionKeyRef.current = '';
     expectedEndRef.current = 0;
     if (autoDismissRef.current) {
       clearTimeout(autoDismissRef.current);
@@ -513,6 +555,8 @@ export function useStudySession(
     endsAt,
     extendedMinutes,
     extensionBonus,
+    finishBonus,
+    streakBonus,
     openEnded,
     currentPrompt,
     promptShownAt,

@@ -106,6 +106,10 @@ import { CARDS as DANISH_HIGHER } from '../components/MarkBank/cards/danish/high
 import { CARDS as SLOVENIAN_HIGHER } from '../components/MarkBank/cards/slovenian/higher';
 import { CARDS as ARABIC_HIGHER } from '../components/MarkBank/cards/arabic/higher';
 import { CARDS as ARABIC_ORDINARY } from '../components/MarkBank/cards/arabic/ordinary';
+import { CARDS as HEBREW_STUDIES_HIGHER } from '../components/MarkBank/cards/hebrew-studies/higher';
+import { CARDS as HEBREW_STUDIES_ORDINARY } from '../components/MarkBank/cards/hebrew-studies/ordinary';
+import { CARDS as PC_HIGHER } from '../components/MarkBank/cards/physics-and-chemistry/higher';
+import { CARDS as PC_ORDINARY } from '../components/MarkBank/cards/physics-and-chemistry/ordinary';
 import { CARDS as AM_HIGHER } from '../components/MarkBank/cards/applied-maths/higher';
 import { CARDS as AM_ORDINARY } from '../components/MarkBank/cards/applied-maths/ordinary';
 import { CARDS as CLAS_HIGHER } from '../components/MarkBank/cards/classical-studies/higher';
@@ -158,6 +162,8 @@ const SAMPLE_CARDS = [
   ...LATIN_HIGHER, ...LATIN_ORDINARY,
   ...MUSIC_HIGHER, ...MUSIC_ORDINARY,
   ...ARABIC_HIGHER, ...ARABIC_ORDINARY,
+  ...HEBREW_STUDIES_HIGHER, ...HEBREW_STUDIES_ORDINARY,
+  ...PC_HIGHER, ...PC_ORDINARY,
   ...AGREEK_HIGHER, ...AGREEK_ORDINARY,
   // Higher only: Modern Greek is examined at ONE level and there is no
   // Ordinary paper in any year of the corpus.
@@ -775,6 +781,10 @@ describe('the size manifest matches the decks it describes', () => {
     ['slovenian', 'higher', SLOVENIAN_HIGHER],
     ['arabic', 'higher', ARABIC_HIGHER],
     ['arabic', 'ordinary', ARABIC_ORDINARY],
+    ['hebrew-studies', 'higher', HEBREW_STUDIES_HIGHER],
+    ['hebrew-studies', 'ordinary', HEBREW_STUDIES_ORDINARY],
+    ['physics-and-chemistry', 'higher', PC_HIGHER],
+    ['physics-and-chemistry', 'ordinary', PC_ORDINARY],
     ['applied-maths', 'higher', AM_HIGHER],
     ['applied-maths', 'ordinary', AM_ORDINARY],
   ] as const)('%s %s', async (subjectId, level, cards) => {
@@ -912,6 +922,10 @@ describe('the taxonomy is the redeveloped specification', () => {
       latin: 'latin-',
       // Arabic files its cards under the published Arabic taxonomy itself.
       arabic: 'arabic-',
+      // Hebrew Studies files its cards under the published syllabus itself:
+      // its four sections, their eight topics and each topic's prescribed
+      // Old Testament and Mishnah texts.
+      'hebrew-studies': 'hebrew-studies-',
       // Ancient Greek files its cards under the published Ancient Greek
       // taxonomy itself, as Latin does. Its cards tag against one strand of
       // it — 'ancient-greek-4-*', the legacy written paper's task types —

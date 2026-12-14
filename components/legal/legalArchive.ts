@@ -1,5 +1,6 @@
 /** Historical wording; do not edit an agreement's published contents. */
 import type { Section } from './legalContent';
+export type { Section };
 const PRIVACY_POLICY_VERSION = '2026-09-24';
 const LEGAL_LAST_UPDATED = '24 September 2026';
 const SUPPORT_EMAIL = 'nextstepuniinfo@gmail.com';

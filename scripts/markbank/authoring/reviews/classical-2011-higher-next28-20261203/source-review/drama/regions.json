@@ -1,0 +1,418 @@
+[
+  {
+    "key": "oedipus-quotation",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      85.0,
+      568.0,
+      106.0
+    ],
+    "region": [
+      0.05880179,
+      0.10095012,
+      0.95426906,
+      0.12589074
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/oedipus-quotation.png",
+    "imageSha256": "b9b0f86ff7e230554fae72c220302dae900538a8d5e9a4d5a5512939be39afa1",
+    "text": " \n(i) \n“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King). \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720412+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ia-question",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      111.0,
+      568.0,
+      131.0
+    ],
+    "region": [
+      0.10248312,
+      0.13182898,
+      0.95426906,
+      0.15558195
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ia-question.png",
+    "imageSha256": "ce1c1e70f30d930181c142935cd3d81afa7387c099ce6f073a98382bc9e773e5",
+    "text": "(a) Why do the Thebans have such a high opinion of Oedipus?                                                                      (20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720548+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ib-question",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      136.0,
+      595.219970703125,
+      169.0
+    ],
+    "region": [
+      0.10248312,
+      0.16152019,
+      1.0,
+      0.20071259
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ib-question.png",
+    "imageSha256": "140e7d74014a967b02aff4c50d229768aa76672710b3dcaf766c804c7e1b5faf",
+    "text": " \n(b) Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with \n \nreference to the play.                                                                                                                                   (30)              \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720585+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ii-question",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      187.0,
+      595.219970703125,
+      220.0
+    ],
+    "region": [
+      0.05880179,
+      0.22209026,
+      1.0,
+      0.26128266
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ii-question.png",
+    "imageSha256": "cdf5df46df8553237918458e306e9fae16ae4abb4ad7b17994cb02cf922a571b",
+    "text": " \n(ii) \n The play Frogs was written and performed when Athens was at war with Sparta.  What advice on the war did \nAristophanes give to the Athenians through the characters and chorus in the play?                                         (50)               \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720621+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5iii-question",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      237.0,
+      568.0,
+      270.0
+    ],
+    "region": [
+      0.05880179,
+      0.28147268,
+      0.95426906,
+      0.32066508
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iii-question.png",
+    "imageSha256": "49d923c3cd909c187f21fe898beff7c32d476fcce6b81e71e9dc3675a58e794d",
+    "text": " \n(iii)     From your reading of the encounters between Jason and Medea in Euripides’ play, Medea, analyse the \n \naspects of Jason’s character that contribute to his downfall.  \n               \n \n            (50) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720654+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5iv-question",
+    "kind": "paper",
+    "pdfPage": 4,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      288.0,
+      568.0,
+      321.0
+    ],
+    "region": [
+      0.05880179,
+      0.34204276,
+      0.95426906,
+      0.38123515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-question.png",
+    "imageSha256": "fffebdd5bc77fc7b53be552eab8e0c0ddfb09f6270113bb926799ab83aa76168",
+    "text": "   \n(iv) \n“... man whose life is but a day.” (Aeschylus, Prometheus Bound).  \n \nDiscuss the views of the human race revealed by the characters in Aeschylus’s play.                                     (50)   \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720686+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "general-valid-points",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      108.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.13636364
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/general-valid-points.png",
+    "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720715+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ia-scheme",
+    "kind": "scheme",
+    "pdfPage": 9,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      600.0,
+      514.0,
+      711.0
+    ],
+    "region": [
+      0.16666667,
+      0.75757576,
+      0.83986928,
+      0.89772727
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ia-scheme.png",
+    "imageSha256": "e383e48aba871e5454f54ad0f9656c653ef296e60cbef0d5c87e2cd065a51d68",
+    "text": " \n(i) \n(a)  \n20 marks \n10, 10 Two developed points \n \nCandidates should explain how the Thebans put their trust in Oedipus because of past \nevents involving the Sphinx. They might mention his leadership qualities, his \npromptness in tackling the problem of the plague and his devotion to and sympathy for \nhis people. The citizens are confident that the man of experience can rid the city of the \nplague. Candidates should show knowledge of this story and be able to back it up with \nreferences or quotations.  \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720761+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ib-scheme",
+    "kind": "scheme",
+    "pdfPage": 10,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      182.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.22979798
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ib-scheme.png",
+    "imageSha256": "17ce89b75c8be92f09f3660c79824facf492ee1ec817390363dfb20987f7ea3c",
+    "text": "              (b)  30 marks \n10, 10, 10 \n \nThis question calls for the agreement or disagreement of the candidate – or a mixture of \nboth. Candidates may find it easier to agree with this suggestion. Qualities which should \nbe mentioned (and backed up with references/quotations) are his intelligence; his \npersistence; his self-confidence; his desire to help his people. If a candidate argued very \nwell that, in fact, the sole cause of Oedipus’ downfall was a malevolent fate, regardless \nof his character, that would be accepted as a valid view.                 \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720804+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5ii-scheme",
+    "kind": "scheme",
+    "pdfPage": 10,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      187.0,
+      514.0,
+      363.0
+    ],
+    "region": [
+      0.16666667,
+      0.23611111,
+      0.83986928,
+      0.45833333
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ii-scheme.png",
+    "imageSha256": "aa55469c39981b5b5cf3b81e1857078a67f3af2703db5d3c23505e65620959ee",
+    "text": " \n(ii) \n50 marks. \nThree developed points 18, 17, 15   \n \nThe question refers to both characters and chorus.  Candidates will be expected to \naddress both of these elements. \n \nAristophanes makes a number of references to the war between Athens and Sparta. \nAthens is doing very badly and is under very strong pressure. The debate is raging about \na peace offer from Sparta with the extreme democrats rejecting it. The playwright, \ntowards the end of Act 1 makes a strong plea for the restoration of citizenship to those \nmen who had participated in the Council of 400. They had erred, but Athens now needs \ntheir talents to weather the storm. He also urges (through the character of Aeschylus) \nthat Alcibiades be invited back to Athens. In the final choral piece, Aristophanes makes \nhis most explicit demand for the acceptance of the peace offer.      \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720857+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5iii-scheme",
+    "kind": "scheme",
+    "pdfPage": 10,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      394.0,
+      514.0,
+      544.0
+    ],
+    "region": [
+      0.16666667,
+      0.49747475,
+      0.83986928,
+      0.68686869
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iii-scheme.png",
+    "imageSha256": "6768cf6c8fc4a6ece3421800f9633332e8ad2f3ecc308c34be614421b552d2b0",
+    "text": " \n \n(iii) \n50 marks     13,13,12,12. \n \n \nThis question calls for analysis.  Candidates will be required to engage with that aspect \nof the question and not just present a narrative of the story.  Application of their \nknowledge of the story to analyse will be expected for high marks.   \n \nAspects of his character, at least four of which should be included, are: his arrogance; \nhis disloyalty; his self-regard; his disregard of the oath he has taken; his social climbing; \nhis ignorance of his first wife’s character and capabilities; his  gullibility; his lack of care \nfor his children. Characteristics must be supported with specific examples from the \nencounters between Jason and Medea.              \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720907+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  },
+  {
+    "key": "t5iv-scheme-1",
+    "kind": "scheme",
+    "pdfPage": 10,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      574.0,
+      514.0,
+      737.0
+    ],
+    "region": [
+      0.16666667,
+      0.72474747,
+      0.83986928,
+      0.93055556
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-scheme-1.png",
+    "imageSha256": "7551b59292875ee82477e18805af1f804c2b39a06652cc80e86ae9e1315516f9",
+    "text": " \n(iii) \n50 marks  Three developed points 17, 17, 16 \n \n \n \nThis question calls for a discussion and for reference to the views of the characters.  For \nhigh marks, candidates will be expected to engage with the full range of this question. \n \nEssentially candidates need to show the views of the majority of the characters in the \nplay as shown in the quotation. Zeus wanted to wipe out the race; Hermes despises \nhumans; even the characters in the play who are on Prometheus’s side regard humans as \na waste of time and are horrified that he gave them fire. In contrast, Prometheus himself \nnever regrets what he has done for humans. His opinion of them is very different and he \nis proud of the help he gave them. In fact, of course, he created them and so perhaps they \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720958+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11. Original duplicated(iii) is visible; own paper(iv), content and17/17/16 boundary establish correct Prometheus association."
+  },
+  {
+    "key": "t5iv-scheme-2",
+    "kind": "scheme",
+    "pdfPage": 11,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      131.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.16540404
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-scheme-2.png",
+    "imageSha256": "1c8099ca18ad8b1f92c43231a81f33ee6be759ab28520b2c364cf9afa9c12b94",
+    "text": "are an extension of his ego. Very important here is the one feature of humans which \nmakes them useless for most of the characters i.e. their mortality. References/ quotations \nto the text should be used to back up ideas. Mention might be made of Io as the only \nhuman in the play.  \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T17:48:39.720994+00:00",
+    "finding": "Complete own original excerpt actually viewed at native rendered size; legible text/marks and no clipping or adjoining assessed task. Complete Prometheus continuation retained across scheme10/11."
+  }
+]

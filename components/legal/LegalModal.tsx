@@ -11,7 +11,8 @@ import {
   type LegalDoc,
   LEGAL_TITLES,
   PRIVACY_POLICY_VERSION,
-  LEGAL_LAST_UPDATED,
+  PRIVACY_LAST_UPDATED,
+  TERMS_LAST_UPDATED,
   LEGAL_URL_RE,
   SUPPORT_EMAIL, TERMS_VERSION, COMPANY_NAME, COMPANY_NUMBER, COMPANY_ADDRESS,
 } from './legalContent';
@@ -19,7 +20,7 @@ import { LEGAL_DOCUMENT_NOTE, legalBlocks, legalSections, legalSectionId, legalS
 import './legal-document.css';
 
 // Keep existing registration/settings import paths and consent version stable.
-export { PRIVACY_POLICY_VERSION, LEGAL_LAST_UPDATED, SUPPORT_EMAIL, TERMS_VERSION, COMPANY_NAME, COMPANY_NUMBER, COMPANY_ADDRESS } from './legalContent';
+export { PRIVACY_POLICY_VERSION, PRIVACY_LAST_UPDATED, TERMS_LAST_UPDATED, SUPPORT_EMAIL, TERMS_VERSION, COMPANY_NAME, COMPANY_NUMBER, COMPANY_ADDRESS } from './legalContent';
 export type { LegalDoc } from './legalContent';
 
 interface LegalModalProps {
@@ -93,7 +94,7 @@ function LegalReader({ doc, titleId, onDocumentChange }: {
         )}
         <h2 className="legal-title" id={titleId}>{LEGAL_TITLES[doc]}<span aria-hidden="true">.</span></h2>
         <dl className="legal-meta">
-          <div><dt className="legal-label">Last updated</dt><dd>{LEGAL_LAST_UPDATED}</dd></div>
+          <div><dt className="legal-label">Last updated</dt><dd>{doc === 'privacy' ? PRIVACY_LAST_UPDATED : TERMS_LAST_UPDATED}</dd></div>
           <div><dt className="legal-label">Version</dt><dd>{doc === 'privacy' ? PRIVACY_POLICY_VERSION : TERMS_VERSION}</dd></div>
         </dl>
         <p className="legal-draft">{LEGAL_DOCUMENT_NOTE}</p>

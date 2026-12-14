@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-03T18:45:35.230028+00:00",
+  "status": "PREPARATION_EXACT_REVIEWED_PATCHES_NO_FINAL_MAIN_OR_RELEASE_CLAIM",
+  "businessReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035",
+  "currentHead": "ff34882d459a182e768a0df529e29b8ba28cafd0",
+  "exactPatchApplications": [
+    {
+      "original": "8caf5f6b0104aac414e985fb748b0cac5ac87565",
+      "carrier": "535b6fdf571719faa4d35fefb72c42db32cf8b61",
+      "patchSha256": "df16f0b229f48991dbde3981e87cff1560e46f207a119d44ba0dddad318a2794",
+      "completePatchExact": true
+    },
+    {
+      "original": "48945b9794f4eeb7e01d81238649b7b372efd665",
+      "carrier": "1e4ddf64520cff5969cad3cf71a4c1e78f0a509c",
+      "patchSha256": "d6f56dcea1592ec41fe449a1d6e70209950e6a1797f4ccc7b6ce2480ffd777da",
+      "completePatchExact": true
+    },
+    {
+      "original": "0b3f27654f4041ab89508e761b7686ebab6798ac",
+      "carrier": "fef1f6a34834aa8eadab7ccb638ac66ab4504ad2",
+      "patchSha256": "f49fc228bdd4a5685cfb317653de2395785ac67ad36c4f41e72e9f50f4589e32",
+      "completePatchExact": true
+    },
+    {
+      "original": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a",
+      "carrier": "ff34882d459a182e768a0df529e29b8ba28cafd0",
+      "patchSha256": "2183580d076b6a1cfa61512dd3aa8ae79d6f2ae71c816f4997a163d23f6caf4d",
+      "completePatchExact": true
+    }
+  ],
+  "independentInputs": {
+    "overlay514-exact-carrier-input-20261203.json": "19ee0235687930ee1f98ab54598918d6e248b6209f33cfd42f908a36dd2ec100",
+    "overlay514-ci-acceptance-20261203.json": "ab9540ad83f51afff098182af3e519487d99d8e98c66119b15a4b8d7ed19b40e",
+    "business516-65979-all-ci-complete-20261203.json": "73fcb68b69a33e9d59107121637dda6911bb2e46261909665275ad7411c1ec7f"
+  },
+  "remaining": "Athens review if included; final518 main integration once; canonical/runtime/all required checks; independent carrier; serialized production/live."
+}

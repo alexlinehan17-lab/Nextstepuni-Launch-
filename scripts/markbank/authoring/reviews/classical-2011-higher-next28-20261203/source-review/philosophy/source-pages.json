@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-03T18:22:35.975408+00:00",
+  "scope": "Original-only2011 Higher Topic9. Scheme16 firstseen adjacentTopic8 originals. NoTopic9 authored/runtime/per-questionfilings orpeer consulted.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/paper-06.png",
+      "imageSha256": "361ef849eded59c4b32f65d85bedd442f48b01754cd88039b0266f8480302733",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:23:42.065077+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 16,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/scheme-16.png",
+      "imageSha256": "046c5a52096f8cd5bbda6e2f28474d4afd9bbd4dbbde311cdba99ea6414a4a13",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:17:01.231054+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/scheme-16.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/scheme-17.png",
+      "imageSha256": "de64be45ac7b2a28c55fb22cbe59249a1278576f79aaa0f82737468805dcf9e2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:23:42.065077+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/scheme-03.png",
+      "viewedAt": "2026-12-03T18:17:01.231054+00:00"
+    }
+  ]
+}

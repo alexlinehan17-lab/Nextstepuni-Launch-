@@ -22,5 +22,92 @@
     "page": 6,
     "sha256": "9c10aaf4b2217e6a9364937624d914a92b99b828b91aede67131c55fa7f52191",
     "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
+  },
+  "ara-2023-hl-q7-a": {
+    "before": "• عدم الاشراك با� تعالى وإطاعة الوالدين.",
+    "after": "• عدم الاشراك بالله تعالى وإطاعة الوالدين.",
+    "pdf": "examiner-reports/arabic/schemes/2023-hl.pdf",
+    "page": 6,
+    "sha256": "447589b424e1a1ab298b313a9b8c9193c592d8dbb51c3b9a9ed84c36ce316cdc",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature, as in the three entries above); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-hl-q7-b": {
+    "before": "• أهمية الجهاد في سبيل الله. أوجه الجهاد في سبيل الله ووعد الله تعالى في كتبه السماوية ل�ين يجاهدون من أجله و مكافأته لهم في الآخرة.",
+    "after": "• أهمية الجهاد في سبيل الله. أوجه الجهاد في سبيل الله ووعد الله تعالى في كتبه السماوية للذين يجاهدون من أجله و مكافأته لهم في الآخرة.",
+    "pdf": "examiner-reports/arabic/schemes/2022-hl.pdf",
+    "page": 7,
+    "sha256": "bb1442e850d4b52b3c2e1f4e502f7ee4c0fd5de8ac9211e2690acf755934dc4e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the lam-dhal ligature: the page prints \"للذين يجاهدون\"); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-ol-q9-c": {
+    "before": "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا با�.\"",
+    "after": "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا بالله.\"",
+    "pdf": "examiner-reports/arabic/schemes/2022-ol.pdf",
+    "page": 14,
+    "sha256": "6a66abee0fccac988d88de031c42a67a7269e6434f8da0b7cd2fad701d6720c7",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (the Allah ligature: the page prints \"إلا بالله.\"); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-ol-q6": {
+    "field": "questionText",
+    "before": "يعرف بي�ته معرفة",
+    "after": "يعرف بيئته معرفة",
+    "pdf": "examiner-reports/arabic/papers/2022-ol-paper.pdf",
+    "page": 5,
+    "sha256": "f6232fe8cfdb3fb91b9e37c3690a2262d2fb7360abb910c19078a5db1e706651",
+    "basis": "Original rendered paper page visually inspected on 8 December 2026 (the question prints \"يعرف بيئته معرفة تامة\", the hamza on its seat); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2023-hl-q7-c": {
+    "field": "questionText",
+    "before": "و\"ذا قر�\" في",
+    "after": "و\"ذا قربى\" في",
+    "pdf": "examiner-reports/arabic/papers/2023-hl-paper.pdf",
+    "page": 6,
+    "sha256": "88b667b2509e9b9d6730dd868b7960104dfb664b6df35e0421a19b266ac1bb39",
+    "basis": "Original rendered paper page visually inspected on 8 December 2026 (the unvocalised question prints \"ذا قربى\", the ba-alif maqsura ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2022-hl-q10-d": {
+    "field": "rows",
+    "before": "د�كين",
+    "after": "دكاكين",
+    "pdf": "examiner-reports/arabic/schemes/2022-hl.pdf",
+    "page": 15,
+    "sha256": "bb1442e850d4b52b3c2e1f4e502f7ee4c0fd5de8ac9211e2690acf755934dc4e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Ten (d) prints \"دكاكين\", the kaf-alif ligature); a LIVE answer row with wrong text, repaired under the standing ruling of 20 Nov 2026; replace only the missing glyph."
+  },
+  "ara-2020-hl-q11-a": {
+    "field": "rows",
+    "before": "موظفا: مستثنى منصوب بتنوين الفتح",
+    "after": "موظفاً: مستثنى منصوب بتنوين الفتح",
+    "pdf": "examiner-reports/arabic/schemes/2020-hl.pdf",
+    "page": 11,
+    "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
+    "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Eleven (a) prints \"موظفاً\", the tanween on the final alif; the text layer carries the mark (U+064B) at the START of the word's span, where the reader drops it); restore only the dropped mark, after the alif as the same page encodes \"فقيراً\"."
+  },
+  "ara-2017-hl-q10-b": {
+    "field": "rows",
+    "before": "سمُع",
+    "after": "سُمع",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 10,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ب) prints \"سُمع\"); a NEW 2017 answer row whose mark the text layer paints before the one glyph \"سم\" and the reader wrote after it, on the meem; the vowel is the answer the ask names (a verb built for the passive); the damma moved back to the seen, nothing else changed."
+  },
+  "ara-2017-hl-q10-d": {
+    "field": "rows",
+    "before": "تلك",
+    "after": "تلكَ",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 10,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (د) prints \"تلكَ\"); a NEW 2017 answer row whose mark the text layer paints in a span of its own, where the reader drops it; the vowel is the answer the ask names (a demonstrative built on the fatha); restore only the fatha on the kaf."
+  },
+  "ara-2017-ol-q10-b": {
+    "field": "rows",
+    "before": "الحافلة",
+    "after": "الحافلةَ",
+    "pdf": "examiner-reports/arabic/schemes/2017-ol.pdf",
+    "page": 8,
+    "sha256": "9081e473c78b9f8e02dccf845339e42d7c252fbef6738685f685df6ee3f48c63",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ب) prints \"الحافلةَ\"); a NEW 2017 answer row whose fatha the text layer loses (the kasra beside it belongs to the label \"بِ-\"); the ending is the answer the ask names (the noun after إنّ, accusative); restore only the fatha."
   }
 }

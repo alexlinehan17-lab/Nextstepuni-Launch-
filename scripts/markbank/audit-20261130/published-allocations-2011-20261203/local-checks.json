@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-03T16:58:59.175368+00:00",
+  "status": "PASS_LOCAL_PUBLISHED_ALLOCATION_EXTENSION",
+  "baseline": "ef2ad0c5ceda9ce9d5dbd705173991dd55f9b66e",
+  "sourceFiles": {
+    "components/MarkBank/SessionScreen.tsx": "0202f76bc2f581aae8ad6e10ab63fab32c67b8eeed7fed01fc07571804391ce4",
+    "types/markBank.ts": "5ad3d184dccbfa533c73fafd5e3f00b45347f9b68c0b5f957cc254b961c78e34",
+    "utils/markBankPublishedAllocations.mjs": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2"
+  },
+  "sourceFixtureSha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+  "compilerReceiptSha256": "dddf63d005380179f7e6c1f66b80fe380017ec13197467678bdd069b45a84132",
+  "checks": [
+    {
+      "check": "allocation-and-required-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankPublishedAllocations2011.test.tsx",
+        "test/markBankPublishedAllocations.test.tsx",
+        "test/numericAssessmentCompleteness.test.tsx",
+        "test/classicalNumericAssessmentCompleteness.test.tsx",
+        "test/conditionalUnitCountYears.test.tsx",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 1,
+      "seconds": 61.37,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks/allocation-and-required-tests.log",
+      "sha256": "2dd97538182897b224c1c20d840a7a9e8b9a03a1b8fcee5b07be86b3565ad31a"
+    },
+    {
+      "check": "allocation-and-required-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankPublishedAllocations2011.test.tsx",
+        "test/markBankPublishedAllocations.test.tsx",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 5.74,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks-study-copy/allocation-and-required-tests.log",
+      "sha256": "bfc9e74ff061fa57b2183e35f9f0908d10be26fca405bc43b4864a3dba9a75c4"
+    },
+    {
+      "check": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.json"
+      ],
+      "exitCode": 0,
+      "seconds": 38.21,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks-study-copy/app-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 59.23,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks-study-copy/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/SessionScreen.tsx",
+        "types/markBank.ts",
+        "test/markBankPublishedAllocations.test.tsx",
+        "test/markBankPublishedAllocations2011.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.63,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks-study-copy/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "helper-syntax",
+      "command": [
+        "node",
+        "--check",
+        "utils/markBankPublishedAllocations.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.02,
+      "log": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/local-checks-study-copy/helper-syntax.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "distinctPassingTests": 355,
+  "suites": 8,
+  "retainedFailure": "Four first-run Study assertions incorrectly expected normal-session score wording. Corrected only the selector to the existing Study self-assessed marks wording; all new scoring/control behavior and old 2010 tests passed. Seven initial suites plus corrected two-suite run cover eight unique suites.",
+  "productionAuthoredAndGeneratedFilesUnchanged": true,
+  "limits": "Approved-design full actual visual review and independent acceptance remain required before source import; no production card or release claim."
+}

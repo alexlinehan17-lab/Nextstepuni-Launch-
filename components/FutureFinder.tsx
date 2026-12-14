@@ -1,3 +1,4 @@
+import { useBackStep } from '../contexts/NavigationContext';
 import { ArrowRight } from 'lucide-react';
 /**
  * @license
@@ -30,6 +31,7 @@ import {
   type AssessmentQuestion,
 } from './futureFinderAlgorithm';
 import { useAuth } from '../contexts/AuthContext';
+import { useOptionalProgress } from '../contexts/ProgressContext';
 import { runSubjectExplorerMatch, type ClusterMatchResult } from './subjectExplorerData';
 import { reportSaveError } from '../utils/logError';
 import { LoadingState, StatePanel } from './ui/SystemState';
@@ -123,6 +125,7 @@ function getMatchLabel(pct: number): string {
 // ─── Component ──────────────────────────────────────────────────────────────
 
 const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerPaths }) => {
+  const progress = useOptionalProgress();
   // ─── Curriculum flag (Phase 2 JC support) ──────────────────────────────
   // For JC users this tool is rebranded as "Subject Explorer" — same 10-q
   // intent quiz (Q1-Q7 only; Q8-Q10 about study duration / region are CAO-
@@ -158,6 +161,9 @@ const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerP
   const [sortMode, setSortMode] = useState<SortMode>('match');
   const [regionFilter, setRegionFilter] = useState<string>('');
   const [savedData, setSavedData] = useState<FutureFinderData | null>(null);
+  // The bar's one Back returns from a course or the comparison to the results (area 7b: the in-page
+  // "Back to results" links go).
+  useBackStep(phase === 'detail' || phase === 'compare', () => setPhase('results'));
 
   // Auto-compute estimated points from profile subjects
   const autoPoints = useMemo(() => computeCurrentPoints(profile), [profile]);
@@ -219,6 +225,8 @@ const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerP
   // Finder). Both paths land in the same 'results' phase, but the render
   // branches on isJunior.
   const handleAssessmentComplete = useCallback(() => {
+    // Journey Points: finishing the questions is this tool's set-up (+15, once ever).
+    if (uid) progress?.sendJourneyEvent?.('setup', 'future-finder');
     if (isJunior) {
       const clusters = runSubjectExplorerMatch(answers);
       setClusterResults(clusters);
@@ -248,7 +256,7 @@ const FutureFinder: React.FC<FutureFinderProps> = ({ uid, profile, onOpenCareerP
       savedComparisons: [],
     };
     saveToFirestore(data);
-  }, [isJunior, answers, profile, autoPoints, saveToFirestore]);
+  }, [isJunior, answers, profile, autoPoints, saveToFirestore, uid, progress]);
 
   // Toggle a saved pick
   const toggleSavedPick = useCallback((code: string) => {
@@ -882,7 +890,7 @@ function ResultCard({
 
 /** Phase 4: Detail View */
 function DetailPhase({
-  result, answers: _answers, autoPoints, isSaved, isCompared, onToggleSave, onToggleCompare, onBack,
+  result, answers: _answers, autoPoints, isSaved, isCompared, onToggleSave, onToggleCompare, onBack: _onBack,
 }: {
   result: RecommendationResult;
   answers: FutureFinderAnswers;
@@ -900,9 +908,6 @@ function DetailPhase({
 
   return (
     <MotionDiv initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }}>
-      <button onClick={onBack} className="flex items-center gap-1.5 text-sm font-semibold text-zinc-500 dark:text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300 mb-4 transition-colors">
-        <ChevronLeft size={16} /> Back to results
-      </button>
 
       <div className="bg-white dark:bg-surface-paper overflow-hidden" style={{ border: '0.5px solid rgba(0,0,0,0.07)', borderRadius: '12px' }}>
         {/* Header */}
@@ -1098,7 +1103,7 @@ function InfoTile({ icon: Icon, label, value }: { icon: LucideIcon; label: strin
 
 /** Phase 5: Compare View */
 function ComparePhase({
-  courses, answers: _answers, onBack, onRemove,
+  courses, answers: _answers, onBack: _onBack, onRemove,
 }: {
   courses: RecommendationResult[];
   answers: FutureFinderAnswers;
@@ -1119,9 +1124,6 @@ function ComparePhase({
 
   return (
     <MotionDiv initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }}>
-      <button onClick={onBack} className="flex items-center gap-1.5 text-sm font-semibold text-zinc-500 dark:text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300 mb-4 transition-colors">
-        <ChevronLeft size={16} /> Back to results
-      </button>
 
       <div className="flex items-start justify-between gap-4 mb-6">
         <h2 className="font-serif text-2xl font-semibold text-zinc-900 dark:text-white">Compare Courses</h2>

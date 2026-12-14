@@ -1,0 +1,57 @@
+/* Study profile and Change subjects on the shared Sheet's flow (area 12, 29 Nov 2026), drawn from the
+   approved page study-profile-steps (option A). Tokens only. A subject is a ChoiceTile (parts.css); the
+   grade cards, the levels and the rest days are today's controls in the system's look: a box with a line,
+   chosen in the ink outline, no ink fill and no orange. */
+.sp-sheet .sp-question { margin: 0; }
+.sp-sheet .sp-sub { margin: var(--space-2) 0 0; }
+.sp-sheet .sp-body { margin-top: var(--space-6); }
+.sp-sheet .sp-lead { margin: 0 0 var(--space-4); }
+.sp-sheet .sp-back { align-self: center; }
+@media (max-width: 639px) { .sp-sheet .sp-question { font-size: 27px; line-height: 31px; } }
+
+.sp-rows { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hairline); }
+.sp-rows > li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); padding: 14px 0; border-bottom: 1px solid var(--hairline); font-size: 17px; line-height: 22px; letter-spacing: -0.015em; }
+.sp-rows small { display: block; color: var(--ink-muted); font-size: 13px; line-height: 18px; letter-spacing: 0; }
+.sp-rows .sp-value { color: var(--ink-secondary); text-align: right; }
+.sp-rows .sp-n { margin-right: var(--space-4); color: var(--ink-muted); }
+
+.sp-count { display: flex; align-items: baseline; gap: var(--space-3); margin: 20px 0 0; padding-top: 20px; border-top: 1px solid var(--hairline); }
+.sp-count strong { font-weight: 400; font-size: 38px; line-height: 42px; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.sp-count span { color: var(--ink-secondary); font-size: 15px; }
+
+.sp-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.sp-day { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-2); min-height: 72px; padding: var(--space-2) 0; border: 0; border-radius: var(--r-sm); background: var(--surface-paper); box-shadow: inset 0 0 0 1px var(--outline-soft); color: var(--ink-primary); font: 400 13px/18px var(--font-ui); cursor: pointer; }
+.sp-day[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--outline-strong); }
+.sp-day .ui-icon { color: var(--ink-muted); }
+.sp-meta { margin: var(--space-4) 0 0; }
+
+.sp-gain { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); margin: 20px 0 0; }
+.sp-gain span { color: var(--ink-secondary); font-size: 15px; }
+.sp-gain strong { font-weight: 400; font-size: 29px; line-height: 33px; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+
+/* the subject picker */
+.sp-group + .sp-group { margin-top: var(--space-6); }
+.sp-group-label { margin: 0 0 var(--space-2); color: var(--ink-muted); }
+.sp-subjects { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
+/* Two in a row where a tile with its character still has room (the board draws two; a phone keeps today's one). */
+@media (min-width: 640px) { .sp-subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* the grade cards: on the page under a hairline, not boxed */
+.sp-grade-card { padding: var(--space-3) 0 var(--space-4); border-bottom: 1px solid var(--hairline); }
+.sp-grade-card:first-child { border-top: 1px solid var(--hairline); }
+.sp-grade-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-3); }
+.sp-grade-header h3 { margin: 0; font-weight: 400; font-size: 17px; line-height: 22px; letter-spacing: -0.015em; }
+.sp-levels { display: flex; flex-wrap: wrap; gap: 6px; }
+.sp-level, .sp-grade { min-height: 44px; border: 0; border-radius: var(--r-sm); background: var(--surface-paper); box-shadow: inset 0 0 0 1px var(--outline-soft); color: var(--ink-primary); font: 400 15px/1 var(--font-ui); cursor: pointer; }
+.sp-level { padding: 0 var(--space-3); }
+.sp-grade { padding: 0; font-variant-numeric: tabular-nums; }
+.sp-level[aria-pressed='true'], .sp-grade[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--outline-strong); }
+.sp-grade:disabled { opacity: 0.35; cursor: not-allowed; }
+.sp-grade-label { margin: var(--space-3) 0 var(--space-2); }
+.sp-grade-options { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+.sp-grade-result { display: flex; justify-content: space-between; gap: var(--space-4); margin: var(--space-3) 0 0; }
+.sp-note { margin: var(--space-2) 0 0; }
+@media (hover: hover) and (pointer: fine) {
+  :is(.sp-day, .sp-level, .sp-grade):not(:disabled):hover { background-image: linear-gradient(var(--hover-tint), var(--hover-tint)); }
+}
+@media (max-width: 400px) { .sp-grade-options { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

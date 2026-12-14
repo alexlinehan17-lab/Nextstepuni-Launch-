@@ -187,7 +187,7 @@ describe('the Topic Atlas question card on a question alias', () => {
     expect(screen.queryByRole('button', { name: 'Show the whole printed question' })).toBeNull();
   });
 
-  it('a normal question with every part on one heading keeps its print and practices only those cards', () => {
+  it('a normal question with every part on one heading keeps its print and practices only those cards', async () => {
     const { sibling } = row('classical-studies', 2026, 'higher', 'LC008ALP000EV.pdf', '1');
     const expected = ['clas-2026-hl-q1a', 'clas-2026-hl-q1b'];
     const asks = asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n);
@@ -195,14 +195,25 @@ describe('the Topic Atlas question card on a question alias', () => {
     expect(asks.every(ask => ask.topics.some(topic => topic.id === 'classical-studies-higher-temples'))).toBe(true);
     expect(isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n)).toBe(false);
     const openPaper = vi.fn();
-    render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={openPaper} topicId="classical-studies-higher-temples" />);
-    expect(screen.queryByTestId('atlas-parts-on-topic')).toBeNull();
-    expect(screen.queryByRole('button', { name: 'Show the whole printed question' })).toBeNull();
-    const practice = screen.getAllByRole('link', { name: /Practise these 2 parts in the Mark Bank/ });
-    expect(practice).toHaveLength(1);
-    expect(practice[0]).toHaveAttribute('href', markBankLinkForCards(expected));
-    fireEvent.click(screen.getByRole('button', { name: 'Full paper' }));
-    expect(openPaper).toHaveBeenCalledOnce();
+    // The design's card offers the full paper once it knows whether the print can be drawn: a "Full paper" button
+    // beside the print, or the whole row when it cannot be drawn. Here no paper file can be fetched, so it is the row.
+    vi.stubGlobal('IntersectionObserver', undefined);
+    delete (window as unknown as Record<string, unknown>).IntersectionObserver; // an absent observer shows the card at once
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, json: async () => null })));
+    try {
+      render(<VaultQuestionCard sibling={sibling} saved={false} onToggleReview={() => {}} onOpenInPaper={openPaper} topicId="classical-studies-higher-temples" />);
+      expect(screen.queryByTestId('atlas-parts-on-topic')).toBeNull();
+      expect(screen.queryByRole('button', { name: 'Show the whole printed question' })).toBeNull();
+      const practice = screen.getAllByRole('link', { name: /Practise these 2 parts in the Mark Bank/ });
+      expect(practice).toHaveLength(1);
+      expect(practice[0]).toHaveAttribute('href', markBankLinkForCards(expected));
+      fireEvent.click(await screen.findByRole('button', { name: /Full paper|open it in the full paper/ }));
+      expect(openPaper).toHaveBeenCalledOnce();
+      // The link into exactly its own practice stays whichever way the print is shown.
+      expect(screen.getAllByRole('link', { name: /Practise these 2 parts in the Mark Bank/ })).toHaveLength(1);
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('does not offer cards from another heading when the current topic has none', () => {

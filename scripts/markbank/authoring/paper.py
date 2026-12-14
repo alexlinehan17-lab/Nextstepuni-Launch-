@@ -152,6 +152,12 @@ LETTER = re.compile(r'[a-hj-m]')
 # read identically either way in all eleven.
 LETTER_RUNS = {('engineering', y, 'hl'): re.compile(r'[a-hj-r]')
                for y in range(2010, 2021)}
+# Physics and Chemistry sets Question 1 (Physics) and Question 7 (Chemistry) as
+# short items "(a)" to "(o)" (2010-2015) or "(r)" (2016-2026), "answer eleven"
+# of them, in every sitting at both levels. Read with the default class the
+# census stopped at "(m)" and filed "(n)" onward under it.
+LETTER_RUNS.update({('physics-and-chemistry', y, lv): re.compile(r'[a-hj-r]')
+                    for y in range(2010, 2027) for lv in ('hl', 'ol')})
 # The marker patterns below stop at (l) or (m) for the same reason; a sitting in
 # LETTER_RUNS reads them to (r) as well (see _wide_marker).
 _WIDE_LETTERS = 'a-hj-r'
@@ -177,6 +183,17 @@ CROSSREF = re.compile(
 # where "(b)" belongs inside Question 15, which filed Q15(b) under a fake Q16
 # and merged the real Q16 into it.
 MISPRINTS = {
+    # 2011 OL Hebrew Studies repeats a part letter twice (read on the page,
+    # 8 Dec 2026). Section B Q1 prints (a), (b), (b): the second (b) is the
+    # 50-mark essay. Section C Q2 prints (a), (a), (b): the second (a) is the
+    # 25-mark comment on a quoted line and the (b) the 50-mark essay. Every
+    # other sitting prints (a) 25, (b) 25, (c) 50, and so does every other
+    # question of this one. Read by heb_paper.py, which matches line starts.
+    ('hebrew-studies', 2011, 'ol'): [
+        ('(b) Write a short essay discussing the stance taken', lambda t: '(c)' + t[3:]),
+        ('(a) In your opinion, why does the author', lambda t: '(b)' + t[3:]),
+        ('(b) Write a short essay outlining the most important religious symbols', lambda t: '(c)' + t[3:]),
+    ],
     ('biology', 2023, 'hl'): [
         ('16. (i) Draw a large diagram', lambda t: '(b) ' + t[4:]),
     ],
@@ -230,6 +247,15 @@ MISPRINTS = {
     # backwards and were lost. The "(c)" of the head's own list is not a part.
     ('biology', 2011, 'ol'): [
         ('(c) (30, 30)', lambda t: t[len('(c) '):]),
+    ],
+    # 2022 HL Physics and Chemistry page 4 (rendered and looked at, 10 Dec 2026) prints Question 4's second part
+    # "Under a microscope it was observed that tiny pollen grains ..." with the head "5." where "(b)" belongs (the
+    # scheme, p13, numbers it 4(b)), and the text layer sets the head of Question 4 as "4. a ( )", its marker's
+    # brackets after the letter. Read as printed, (a)'s romans filed under Q3(c), the pollen grains opened a
+    # letterless Q5 that took Q4(c) too, and the real Q5's (b) and (c) were read into Q5(a).
+    ('physics-and-chemistry', 2022, 'hl'): [
+        ('4. a ( )', lambda t: '4. (a)' + t[len('4. a ( )'):]),
+        ('5. Under a microscope it was observed', lambda t: '(b)' + t[2:]),
     ],
 }
 # A question head the text layer welds onto the END of the block before it,
@@ -317,12 +343,37 @@ WELDED_HEADS = {
     # Q1(m)(i) 'and', Q1(m)(ii) holding the page footer). Split off after the
     # ask, the labels stand as a block FIGURE_BLOCKS takes out.
     ('engineering', 2014, 'ol'): ['(m) Name the two drive systems shown at (i) and (ii).'],
+    # 2018 OL Physics and Chemistry page 3 (rendered and looked at, 11 Dec 2026) sets Question 2's last lines, its
+    # bracketed data "[acceleration due to gravity, g = 9.8 m s–2]", and the head "3. State Snell's law of refraction
+    # of light. (6)" as one block: the data ends on "]", not a full stop, so the "3." was never split off and all of
+    # Question 3 filed as the tail of Q2(ii) (the census held no leaf of Question 3).
+    ('physics-and-chemistry', 2018, 'ol'): ['[acceleration due to gravity, g = 9.8 m s–2]'],
 }
 # Subjects where a letter going BACKWARDS inside a question is never a new
 # part. Biology prints genotypes in brackets: 2020 OL Q11(c) sets the dogs'
 # gametes as "(B), (b) X (b)", and the "(b)" opening a line re-opened part
 # (b) and filed all six of (c)'s romans under it.
 BACKWARD_LETTER_IS_TEXT = {'biology'}
+# Subjects whose papers print a run of SUB-letters inside a roman: 2024 Physics
+# and Chemistry sets "(i) State two assumptions of the kinetic theory that are
+# obeyed" over "(a) by all gases," and "(b) by only some gases." (Higher paper
+# p5; letter column x 85, roman x 113, sub-letter x 142). Read as letters, the
+# "(b)" opened Q4(b) and Q4(a)'s romans (ii)-(v) filed under it (census Q4(b)(v)
+# for (a)(v)); 2024 OL Q12(b)(iii)(c) opened a Q12(c) that took (b)(iv). Inside
+# an open roman, an "(a)" whose words open in lower case, and the letters that
+# follow it in order the same way, are that roman's own words. Every one of
+# these subjects' sub-letters (34, all in 2024) follows a roman whose sentence
+# is unfinished ("Calculate how many") or opens in lower case; a letter of
+# theirs never does either.
+SUB_LETTER_SUBJECTS = {'physics-and-chemistry'}
+# The older Physics and Chemistry papers (2010-2022) set each sentence of a part as a block of its own and print the
+# part's mark "(21)" only after its last ask: once the part's first sentence closes, the blocks after it were filed
+# as the letter's stem, and the part's text stopped there (2022 Ordinary Q6(c) "Consider the descriptions in the
+# table about electromagnetic induction." without its matching ask, its demonstration ask or its "(21)" and "(12)";
+# 2021 Higher Q6(a)(iii) without "How much energy was converted ...? (21)"). Blocks after a sealed part that end, before
+# any new marker, in a block holding a mark are that part's words (they stay in the stem too; no part is added or
+# lost, only a part's text grows). Through the year named; the 2023 paper on is carded as read.
+TRAILING_MARK_SUBJECTS = {'physics-and-chemistry': 2022}
 # Subjects whose answer tables set several bare part markers in one block:
 # 2020 OL Biology Q5 labels the boxes under its cell drawings "(a)", "(b) (c)",
 # "(d)", "(e)", "(f) (g)", and a block reading "(b) (c)" was taken as one
@@ -465,6 +516,35 @@ INLINE_SENTENCE_MARKERS[('physics', 2018, 'hl')] = [
     '(ii) name a pair of complementary colours of light.',
     '(iii) a long straight current‐carrying wire,',
     '(iv) a current‐carrying solenoid.']
+# 2016 HL Physics and Chemistry, paper pp4/8 and scheme pp17/26 (rendered and looked at, 12 Dec 2026): Q6(c) prints
+# "... calculate the current flowing through (iii) a 100 W filament bulb," inside the paragraph after (ii), then
+# "(iv) a 25 W CFL." on a line of its own; Q10(d) prints "... calculate (vii) the current I, (viii) the mass of oxygen
+# gas released. (33)" after (vi). The scheme prices each roman on its own ("6", "3"; "6", "9"); the census read
+# Q6(c) without (iii) and Q10(d) without (vii) and (viii), their words in (ii)'s and (vi)'s.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2016, 'hl')] = [
+    '(iii) a 100 W filament bulb,', '(vii) the current I,', '(viii) the mass of oxygen gas released.']
+# 2014 and 2015 Physics and Chemistry (census audit, 12 Dec 2026, each page rendered and looked at; the scheme prices
+# every one of these romans on its own). Repaired where a letter's romans open lines of their own (2014 HL Q2(c),
+# Q2(d), Q6(a); 2015 HL Q5(d), Q6(d), Q12(c)) or where the census reads some of a run and misses the rest (2014 OL
+# Q2: (i), (ii), (v) read; 2015 OL Q2: (v) only). Romans printed inside one sentence of a letter the census holds
+# whole ("Define (i) work, (ii) power.") stay one leaf, as in every other sitting of the subject; their cards are
+# filed per roman by the ledger. 2015 OL Q9(a) is split as well: "The following reaction occurs:" is read as page
+# furniture, and the asks after it fell out of the leaf's text.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2014, 'hl')] = [
+    '(i) one precaution taken', '(ii) how the applied force was measured,', '(iii) how the timing system',
+    '(i) the acceleration of the object,', '(ii) the force applied to the object,', '(iii) the work done,',
+    '(iv) the power developed.', '(v) the distance travelled,', '(vi) the force acting on the object?',
+    '(i) the mass of sphere A', '(ii) the gravitational force between']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2014, 'ol')] = [
+    '(iii) the weight of the bale of hay,', '(iv) the potential energy lost by the bale of hay in its fall,']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'hl')] = [
+    '(i) the current drawn from a 2.8 V battery', '(ii) the electrical energy that would be used',
+    '(i) advantageous to the environment,', '(ii) harmful to the environment.',
+    '(i) the number of moles contained', '(ii) the number of moles of sulfuric acid', '(iii) the volume of oxygen,',
+    '(iv) the number of moles of calcium carbonate', '(v) the mass of calcium sulfate formed.']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2015, 'ol')] = [
+    '(i) mass,', '(ii) acceleration.', '(iii) the acceleration of the toy car',
+    '(iv) the net force produced by the toy car', '(i) oxidised,', '(ii) reduced.']
 PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
     '(iii) the value of d,', '(iv) the value of',
     '(i) displacement,', '(ii) velocity.',
@@ -1077,6 +1157,13 @@ def _i_is_letter(blocks, index, letters=None):
     to technology? (i) Steve Jobs (ii) John Logie Baird (iii) John P. Holland."
     and the old test, meeting the (ii), filed Q1(i)-(r) under (h).
     """
+    # The same test inside the block the "(i)" opens: Physics and Chemistry
+    # 2026 Higher Q7(i) reads "(i) Identify from the following list (i) a basic
+    # oxide and" / "(ii) a covalent hydride." -- the second "(i)" is the first
+    # roman, so the first was the letter, and (j) to (r) follow. Wide-run
+    # sittings only (LETTER_RUNS), like the rule below.
+    if letters is not None and index < len(blocks) and re.search(r'\S\s*\(i\)\s', blocks[index].strip()[3:]):
+        return True
     for text in blocks[index + 1:index + 10]:
         t = text.strip()
         if letters is not None and re.match(r'^\(i\)', t):
@@ -1193,6 +1280,7 @@ class Paper:
         # from the branch that asked it. It changes no part's text.
         self.after_or = set()
         q = letter = roman = None
+        sub_run = None           # the last sub-letter read inside the open roman (SUB_LETTER_SUBJECTS)
         open_key = None          # the part a continuation block may extend
         or_pending = False       # a standalone OR announces a choice variant
         or_part = False          # ... of a PART, and of everything under it
@@ -1255,6 +1343,9 @@ class Paper:
                 false_heads.add(a)
 
         or_next = False          # a TRAILING OR, taking effect after its block
+        # (TRAILING_MARK_SITTINGS) the blocks printed after a sealed part, held until a mark closes them.
+        held = None
+        trailing_mark = subject in TRAILING_MARK_SUBJECTS and year <= TRAILING_MARK_SUBJECTS[subject]
         for index, text in enumerate(blocks):
             if or_next:
                 or_pending = or_part = True
@@ -1488,6 +1579,20 @@ class Paper:
                 # their (b) for the electronics option on the next page.
                 self.parts[open_key].append(text)
                 continue
+            if self.subject in SUB_LETTER_SUBJECTS and found_letter and not found_roman \
+                    and roman is not None and (q, letter, roman) in self.parts \
+                    and found_letter == (chr(ord(sub_run) + 1) if sub_run else 'a') \
+                    and (re.match(r'[a-z]', rest or (blocks[index + 1] if index + 1 < len(blocks) else ''))
+                         or re.search(r'\b[A-Za-z]{2,}$', ' '.join(self.parts[(q, letter, roman)]).strip())):
+                # (See SUB_LETTER_SUBJECTS: "(a) by all gases," inside 2024 HL Q4(a)(i); and where the
+                # sub-letter's word is a capitalised unit, the roman's own sentence, unfinished on a word,
+                # says it: "(iv) Calculate how many" over "(a) Faradays of electricity are transferred,",
+                # Q10(c). A roman ending in a figure's labels or a page number is not unfinished: the
+                # garbled 2011 Higher paper, its Question 8 head unread, ends Q7(h)(ii) "page 6 of 12 2".)
+                sub_run = found_letter
+                open_key = (q, letter, roman)
+                self.parts[open_key].append(text)
+                continue
             if found_roman == 'i' and not found_letter and letter == 'h' \
                     and _i_is_letter(blocks, index, letters):
                 # Not gated on (h) being roman-free: Physics 2025 HL Q6 sets
@@ -1550,6 +1655,7 @@ class Paper:
                         f'({found_letter}) {rest}')
                 continue
             if found_letter or found_roman:
+                sub_run = None
                 if qkind.get(q) is None:
                     qkind[q] = 'letter' if found_letter else 'roman'
                 if qkind.get(q) == 'roman' and found_letter and not found_roman:
@@ -1617,6 +1723,21 @@ class Paper:
                 self.parts[open_key].append(text)      # continuation
                 continue
 
+            if trailing_mark:
+                # See TRAILING_MARK_SUBJECTS: the blocks after a sealed part are held (and filed as stems, as
+                # before); a block holding the group's mark "(21)" before any new marker gives them all to the part.
+                if open_key:
+                    held = (open_key, q, letter, [])
+                if held is not None and held[1:3] == (q, letter):
+                    held[3].append(text)
+                    # (A mark stands apart: "Section 53(5)" in the closing copyright notice is not one.) The part may
+                    # print a second group after its first mark ("... (18)" then "Figure 14 shows ... State the net
+                    # charge on sphere Y after it was earthed. (15)", 2022 Ordinary Q6(d)): it is held on.
+                    if re.search(r'(?:^|(?<=[\s.?!:]))\(\s*\d{1,3}\s*\)', text):
+                        self.parts[held[0]].extend(held[3])
+                        held = (held[0], q, letter, [])
+                else:
+                    held = None
             if letter is None:
                 self.stems.setdefault((q, None), []).append(text)
             else:

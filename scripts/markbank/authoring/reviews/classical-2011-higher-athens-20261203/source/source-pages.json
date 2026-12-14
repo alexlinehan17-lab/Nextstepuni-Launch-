@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-03T15:07:18.640637+00:00",
+  "scope": "2011 Higher Athens source-first preparation. No new-year legacy authored questions or per-question filings read in this preparation. Prior corpus work exists, so no whole-corpus-blind claim.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "pdfPage": 1,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/paper-01.png",
+      "imageSha256": "c30a0c1d1fc3119336d0bed9b11adbbd6667067cc9bae99bf790a63a4e8a8fa7",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:08:11.464700+00:00"
+    },
+    {
+      "document": "exampapers",
+      "pdfPage": 2,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/paper-02.png",
+      "imageSha256": "8cbfc0f9ef4ed94de3c2164567fc0a842e40f5f38d3bd00402761b6afe4d74a5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:08:11.464700+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:08:11.464700+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 4,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/scheme-04.png",
+      "imageSha256": "48bb8f167b42a318517b7cbda2f245496b0f915d6012bbf5b5ea0b4ce56e8deb",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T15:08:11.464700+00:00"
+    }
+  ]
+}

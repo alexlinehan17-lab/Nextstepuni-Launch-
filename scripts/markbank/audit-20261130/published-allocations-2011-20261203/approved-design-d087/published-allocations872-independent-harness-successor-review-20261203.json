@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-03T17:27:25.221Z",
+  "status": "PASS_BOUNDED_HARNESS_CORRECTION_ONLY_FRESH40CASE_WHOLE_REVIEW_PENDING",
+  "head": "872fbb23fae988980bf42b5a874233984992c894",
+  "predecessor": "6c1ef90a95176618534a530615acada0d52b22c7",
+  "changedPaths": [
+    "conditional-review-inputs/assert-pane-geometry.mjs",
+    "conditional-review-inputs/geometry-successor-20261203/bottom.png",
+    "conditional-review-inputs/geometry-successor-20261203/clas-2010-hl-t1iia-1280-light-normal-scheme-untouched-workspace-0.png",
+    "conditional-review-inputs/geometry-successor-20261203/clas-2010-hl-t1iia-1280-light-normal-scheme-untouched-workspace-1.png",
+    "conditional-review-inputs/geometry-successor-20261203/corrected-check-and-negative-control.json",
+    "conditional-review-inputs/geometry-successor-20261203/failure.png",
+    "conditional-review-inputs/geometry-successor-20261203/geometry.json",
+    "conditional-review-inputs/geometry-successor-20261203/lint-globals-corrected.log",
+    "conditional-review-inputs/geometry-successor-20261203/lint.log",
+    "conditional-review-inputs/geometry-successor-20261203/markbank-published-overflow-diagnostic-20261203.mjs",
+    "conditional-review-inputs/geometry-successor-20261203/published-allocations314-independent-implementation-review-20261203.json",
+    "conditional-review-inputs/geometry-successor-20261203/published-allocations314-qa47158083667-failure.log",
+    "conditional-review-inputs/geometry-successor-20261203/receipt.json",
+    "conditional-review-inputs/geometry-successor-20261203/syntax.log",
+    "conditional-review-inputs/geometry-successor-20261203/verify-syntax.log",
+    "conditional-review-inputs/verify.mjs"
+  ],
+  "ownerReceiptSha256": "fffc3151a53f6ab8018794579fce83ba562d34ba2a7adfa2aa2527945fc9d625",
+  "helperSha256": "9bd5a06423b359125905e8b04adc46666c8ef25c0e3b866ba9b157e5469462f0",
+  "ownerEvidenceRehashed": 9,
+  "ownerRawLocalLogsRehashed": 4,
+  "independentActualScreensViewed": [
+    {
+      "file": "conditional-review-inputs/geometry-successor-20261203/bottom.png",
+      "sha256": "cc988abf123664a7292d798213b362ada1b7f062f835024ad13e161ccb22a061",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/geometry-successor-20261203/failure.png",
+      "sha256": "d66c4e2f2570e93b44c416d38268243bb576691044ef8a62274108e884836975",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/geometry-successor-20261203/clas-2010-hl-t1iia-1280-light-normal-scheme-untouched-workspace-0.png",
+      "sha256": "ecbd31a7590c98dbd49724219eff6002589efbd01c5fec8fcfeb5c8229572a99",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/geometry-successor-20261203/clas-2010-hl-t1iia-1280-light-normal-scheme-untouched-workspace-1.png",
+      "sha256": "b67ac00de4088f0470793f42370428281880aacd9b131f62e614661c6bcd9674",
+      "actuallyViewed": true
+    }
+  ],
+  "actualFinding": "Failure/top/mid/bottom captures show all visible text/buttons within approved laptop columns. No page horizontal overflow visible. Bottom image confirms final controls reachable; diagnostic3px transparent hit target is not ink.",
+  "independentExactGeometryCasesPassed": 3,
+  "independentInvalidGeometryCasesRejected": 9,
+  "sourceAndProductAndFrameUnchanged": true,
+  "limits": "Independent code/assertion execution and4actualcaptures; no new local browsergeometry measurement. Ownerbrowser geometry and widened-control failure bound. Fresh40case approved artifact and wholevisual acceptance required before implementation import."
+}

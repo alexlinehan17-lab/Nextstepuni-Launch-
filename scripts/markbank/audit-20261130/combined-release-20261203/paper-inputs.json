@@ -1,0 +1,474 @@
+{
+  "at": "2026-12-03T18:52:19.010390+00:00",
+  "sourceAliases": [
+    {
+      "local": "examiner-reports/classical-studies/papers",
+      "target": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201/examiner-reports/classical-studies/papers",
+      "files": [
+        {
+          "name": "2010-hl-000-paper.pdf",
+          "sha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26"
+        },
+        {
+          "name": "2010-hl-004-paper.pdf",
+          "sha256": "c2c8456f819cff3b0d50cc1979d175bbf51c60f53e25f051ea2768310462749e"
+        },
+        {
+          "name": "2010-ol-000-paper.pdf",
+          "sha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506"
+        },
+        {
+          "name": "2010-ol-004-paper.pdf",
+          "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94"
+        },
+        {
+          "name": "2011-hl-000-paper.pdf",
+          "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "name": "2011-hl-004-paper.pdf",
+          "sha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+        },
+        {
+          "name": "2011-ol-000-paper.pdf",
+          "sha256": "21b4253741ef812cc20bffd445e5bf224047dd377d293e932b163f9bc6c206b3"
+        },
+        {
+          "name": "2011-ol-004-paper.pdf",
+          "sha256": "c88f64f6f56d2e3f620895e1f01f738abbaf4487aa500554a8f3dd941c9716fd"
+        },
+        {
+          "name": "2012-hl-000-paper.pdf",
+          "sha256": "e46a9384a817c928f4ed7ab6b5beb1ab49da937a5632d5dcd129980716335b55"
+        },
+        {
+          "name": "2012-hl-004-paper.pdf",
+          "sha256": "944b829e90ec6fc66aecd546b3ecba9c93ee5491b54ed5b234c17b3fd899e33b"
+        },
+        {
+          "name": "2012-ol-000-paper.pdf",
+          "sha256": "259ba704998431fb09e453a43c23774e06c816f9ef61d58c1b34f2df24c37531"
+        },
+        {
+          "name": "2012-ol-004-paper.pdf",
+          "sha256": "8d3fbdb58539f5bac1a4fdcaaac91ee1c0c053811016476191f804464486e702"
+        },
+        {
+          "name": "2013-hl-000-paper.pdf",
+          "sha256": "162d5644a41f762f7c01ea466258bce66f366e4a0d1433aa7961e950162429fd"
+        },
+        {
+          "name": "2013-hl-004-paper.pdf",
+          "sha256": "799a7f284f58880c0a04815da400042296500179a49d981eac6ff3b0e4e8c5de"
+        },
+        {
+          "name": "2013-ol-000-paper.pdf",
+          "sha256": "ea707ed96711b68dae04d371eed30d81f000018224a7bf1a9d68ea6f02168e0f"
+        },
+        {
+          "name": "2013-ol-004-paper.pdf",
+          "sha256": "58467fae3e486d299d4c7aa1e757098b0fd356875a422de28dca6c98ba703dba"
+        },
+        {
+          "name": "2014-hl-000-paper.pdf",
+          "sha256": "b4f034d193a9a7f2724c9cf611be00046baeb8aa876f7f82826d1a6a5620a518"
+        },
+        {
+          "name": "2014-hl-004-paper.pdf",
+          "sha256": "047615021454220073d13091e3c05b85b7a23eee66c1e25f077caa84502b6f15"
+        },
+        {
+          "name": "2014-ol-000-paper.pdf",
+          "sha256": "ab29a314a53731329ed98457ef2e5922546f2316e213b74eada01f31716156b2"
+        },
+        {
+          "name": "2014-ol-004-paper.pdf",
+          "sha256": "269990af722d02005081e925f7756e76fb775ecd78de3392db3e89960230677c"
+        },
+        {
+          "name": "2015-hl-000-paper.pdf",
+          "sha256": "923643dddbd39395b580ac9d5654e4350f04c087ff1de4a45a47a5b9e745d31d"
+        },
+        {
+          "name": "2015-hl-004-paper.pdf",
+          "sha256": "58266d8969f3dd1f9db89cdb5a2e361706b6bbc08aabc4888e39a2e7c8be59c5"
+        },
+        {
+          "name": "2015-ol-000-paper.pdf",
+          "sha256": "e8e81bc67224f0297f00ce8c87f5e1f54b4604f245ec28f4f4da73029eff6d0f"
+        },
+        {
+          "name": "2015-ol-004-paper.pdf",
+          "sha256": "af9ab647da3e66d17396d7390176e5350d8453278c48d2a2041f3252337d562b"
+        },
+        {
+          "name": "2016-hl-000-paper.pdf",
+          "sha256": "8eafa05a9758233df3ac9bbc09ded5a2e6a9de708bb1500281dd8d66692520f7"
+        },
+        {
+          "name": "2016-hl-004-paper.pdf",
+          "sha256": "d0f943c2a9985981bf3831b829a5cf685b7413d41291e21c476b2737894bf4c4"
+        },
+        {
+          "name": "2016-ol-000-paper.pdf",
+          "sha256": "646ab03626a96322d7b4a30b9fb0f6957e520f16e7928366d6c01027ef0b7e2a"
+        },
+        {
+          "name": "2016-ol-004-paper.pdf",
+          "sha256": "3f5e399bde730d57955606bcee1c1a4edfb4585711feb3ccc0b75320956b91f8"
+        },
+        {
+          "name": "2017-hl-000-paper.pdf",
+          "sha256": "7a4741f540162db9ea3dda6129960c9351e96d4c085ca49b81ed018b32d43cf3"
+        },
+        {
+          "name": "2017-hl-004-paper.pdf",
+          "sha256": "14520348ce1f19fb95ede8ba0b6714abbdb2a39f6dc34e12586f56d057e6385c"
+        },
+        {
+          "name": "2017-ol-000-paper.pdf",
+          "sha256": "af555eb812ccc426b9341ee7db1cc0057737b6db5c2c2a5f50e3f313857510e1"
+        },
+        {
+          "name": "2017-ol-004-paper.pdf",
+          "sha256": "4fce21de6e5eecfb64d43fa03bd586c8a52b7fb493580948c374e2b81ae29bae"
+        },
+        {
+          "name": "2018-hl-000-paper.pdf",
+          "sha256": "c29f9913d73a34eb4170b1c4884ff2a0ece2fc56b16224f8b7f963d25e1cc153"
+        },
+        {
+          "name": "2018-hl-004-paper.pdf",
+          "sha256": "c4cad77faa8cf59c1702331a7652d725f3c2079982bcc140a382a2288f75f7be"
+        },
+        {
+          "name": "2018-ol-000-paper.pdf",
+          "sha256": "dc002c260143f1bf946cf87c6bd2ce39793c00aecbb6b1db4fdd7e51535fec89"
+        },
+        {
+          "name": "2018-ol-004-paper.pdf",
+          "sha256": "d13f1df5615849a441b7317d999c7840d5e259b9af99e83fcbd98933136e4715"
+        },
+        {
+          "name": "2019-hl-000-paper.pdf",
+          "sha256": "ac253ef6d9e60cb607449d6970970b1547750257ceeb455f3aa18aedb19a5428"
+        },
+        {
+          "name": "2019-hl-004-paper.pdf",
+          "sha256": "6f188c765201b3825366c119eb3b1693a1a30a68fe3038489281e746f903ff47"
+        },
+        {
+          "name": "2019-ol-000-paper.pdf",
+          "sha256": "d4ed980980b6259768200df6afc7df894346d31cd0bda343928e2310f83eaacf"
+        },
+        {
+          "name": "2019-ol-004-paper.pdf",
+          "sha256": "ad6ec906c1d397701f9f33618833cec40b7594bb3127d9233d6399cb88377efb"
+        },
+        {
+          "name": "2020-hl-000-paper.pdf",
+          "sha256": "b2b472a90d9290126dac71592e618659d44f89571e6fd2c68bf1ffbdd5f712ac"
+        },
+        {
+          "name": "2020-hl-004-paper.pdf",
+          "sha256": "7598e49b2f0c2f899639da9615dfc7925dcad0022dfff1e080bcc1bd355f5f34"
+        },
+        {
+          "name": "2021-hl-000-paper.pdf",
+          "sha256": "175c2fd9572cc875466e4e5ef1ac62423044a82abdc908c98fc975443b1f7e33"
+        },
+        {
+          "name": "2021-hl-004-paper.pdf",
+          "sha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad"
+        },
+        {
+          "name": "2021-ol-000-paper.pdf",
+          "sha256": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b"
+        },
+        {
+          "name": "2021-ol-004-paper.pdf",
+          "sha256": "cd6fedcce84bd3518d3d7df82ab58b0788caaec707234d017be87678dcb53eb7"
+        },
+        {
+          "name": "2022-hl-000-paper.pdf",
+          "sha256": "62ddb981e1dbb023535f86043257496451cc10fb43d3e9595bce60e7e5709361"
+        },
+        {
+          "name": "2022-hl-004-paper.pdf",
+          "sha256": "a721a5614f12bac8c9e0279adc317e78df13247315bafe7c3f2f5efa6ea3ab7e"
+        },
+        {
+          "name": "2022-ol-000-paper.pdf",
+          "sha256": "464a4c4dc109b3b738581b9d4ee68b041f89d8f96d09b578dac4d0fadce5db55"
+        },
+        {
+          "name": "2022-ol-004-paper.pdf",
+          "sha256": "32dfc52952d4792d5c8b66486e956f02b6ff3e42e298b13d710e524ed1fea4be"
+        },
+        {
+          "name": "2023-hl-000-paper.pdf",
+          "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410"
+        },
+        {
+          "name": "2023-hl-004-paper.pdf",
+          "sha256": "07a8205d589b082191f76cb34e2a50a16b9ad5f8d3f6509044fc503c43a88ab6"
+        },
+        {
+          "name": "2023-ol-000-paper.pdf",
+          "sha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c"
+        },
+        {
+          "name": "2023-ol-004-paper.pdf",
+          "sha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f"
+        },
+        {
+          "name": "2024-hl-000-paper.pdf",
+          "sha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9"
+        },
+        {
+          "name": "2024-hl-004-paper.pdf",
+          "sha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa"
+        },
+        {
+          "name": "2024-ol-000-paper.pdf",
+          "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d"
+        },
+        {
+          "name": "2024-ol-004-paper.pdf",
+          "sha256": "4e637e588acf4e45f7a6116722492b5dc09265fedd76f59104bba37b2c8622ab"
+        },
+        {
+          "name": "2025-hl-000-paper.pdf",
+          "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a"
+        },
+        {
+          "name": "2025-hl-004-paper.pdf",
+          "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa"
+        },
+        {
+          "name": "2025-ol-000-paper.pdf",
+          "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b"
+        },
+        {
+          "name": "2025-ol-004-paper.pdf",
+          "sha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306"
+        },
+        {
+          "name": "2026-hl-000-paper.pdf",
+          "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618"
+        },
+        {
+          "name": "2026-hl-004-paper.pdf",
+          "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb"
+        },
+        {
+          "name": "2026-ol-000-paper.pdf",
+          "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+        },
+        {
+          "name": "2026-ol-004-paper.pdf",
+          "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e"
+        }
+      ]
+    },
+    {
+      "local": "examiner-reports/business/papers",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/examiner-reports/business/papers",
+      "files": [
+        {
+          "name": "2010-hl-paper.pdf",
+          "sha256": "8149ad0f5a79be60e979681415f72c46a749240740fabd3eff93c63218533b86"
+        },
+        {
+          "name": "2010-ol-paper.pdf",
+          "sha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31"
+        },
+        {
+          "name": "2011-hl-paper.pdf",
+          "sha256": "6fe12df97af50b3a8b8bb9f25fb52ebf04395a9b2f76d734eefd0e20dcbd8861"
+        },
+        {
+          "name": "2011-ol-paper.pdf",
+          "sha256": "f3a1adcb65f63625300f6a08df2774d18cb97eac5118231fa00acb7be05cc003"
+        },
+        {
+          "name": "2012-hl-paper.pdf",
+          "sha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a"
+        },
+        {
+          "name": "2012-ol-paper.pdf",
+          "sha256": "86505ced52bd711b3de1ce1538cd1c771ed0fcfdec2819d5536eb6e0f40b70e3"
+        },
+        {
+          "name": "2013-hl-paper.pdf",
+          "sha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835"
+        },
+        {
+          "name": "2013-ol-paper.pdf",
+          "sha256": "77c8eee1def2344fffb3aeb805eec413e4be992de17c55e7f7e8719537240fdc"
+        },
+        {
+          "name": "2014-hl-paper.pdf",
+          "sha256": "8cc035ee46199beeec48cc47b76e1d86f2ab432e497922f9860ee965874caf9d"
+        },
+        {
+          "name": "2014-ol-paper.pdf",
+          "sha256": "018b965feadb2117ae1259bc2fdce3d17547acbeee3eea0b4263e348c23d8355"
+        },
+        {
+          "name": "2015-hl-paper.pdf",
+          "sha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0"
+        },
+        {
+          "name": "2015-ol-paper.pdf",
+          "sha256": "1d347ab4b13c2accda6f2ce657a3eb0ec3625dcb696ef2eca6bc8d694ccf1b74"
+        },
+        {
+          "name": "2016-hl-paper.pdf",
+          "sha256": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270"
+        },
+        {
+          "name": "2016-ol-paper.pdf",
+          "sha256": "7341a466b49001b599abc80527889d90f99cdf56ab74468a874bfa31dbf83e25"
+        },
+        {
+          "name": "2017-hl-paper.pdf",
+          "sha256": "058698f0db55d837b12c9c14f8c6de58b18377ff6a62dc20fab4fbcb112581c2"
+        },
+        {
+          "name": "2017-ol-paper.pdf",
+          "sha256": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9"
+        },
+        {
+          "name": "2018-hl-paper.pdf",
+          "sha256": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487"
+        },
+        {
+          "name": "2018-ol-paper.pdf",
+          "sha256": "622ceb8eb9ba4880ad536521be21ed4efd282a964fc0576d3e1023580e581329"
+        },
+        {
+          "name": "2019-hl-paper.pdf",
+          "sha256": "77ea5f7baffbe766913b638e36ed6cefdb4d29a6d7cbe5f8faeccf8cd925e339"
+        },
+        {
+          "name": "2019-ol-paper.pdf",
+          "sha256": "fc7a2fe29cbbd80e7ae05e92af0d0fa07161bc51e6be01fe5b4ad4ae2cbf3009"
+        },
+        {
+          "name": "2020-hl-032-paper.pdf",
+          "sha256": "556bd650fc7664a543160318a9e0c2bcb45b593050903c23786f795f105d83d3"
+        },
+        {
+          "name": "2020-hl-041-paper.pdf",
+          "sha256": "ba941e068c4937174077152ad22a6b357facdf3898345718f9e49ad613bf1a94"
+        },
+        {
+          "name": "2020-ol-032-paper.pdf",
+          "sha256": "0e823897ef8bdd805408ce9bc30d0f48f95baba00f457900f9be85ce984de009"
+        },
+        {
+          "name": "2020-ol-033-paper.pdf",
+          "sha256": "509449bb0b8fe404df90d1a947a9cba34ebb183c6a94ba90b926b35071c55f1f"
+        },
+        {
+          "name": "2021-hl-032-paper.pdf",
+          "sha256": "d22a8f82f555b232e97af0f7062c97140eb8825900a62249ee5455bfacfa3a0c"
+        },
+        {
+          "name": "2021-hl-041-paper.pdf",
+          "sha256": "c1183a37141d3442870e31242135cbb58ca7e385e13f802699c1ab8eb9b8ca05"
+        },
+        {
+          "name": "2021-ol-032-paper.pdf",
+          "sha256": "9ed4e34b49ae75e4bbaf1b8631f6550a916f8f83e1bdfaa8c8ca48c9407b48e9"
+        },
+        {
+          "name": "2021-ol-033-paper.pdf",
+          "sha256": "2c5488b8bcd19369006e99ad205419ebd0b0b23c2611babdd51ef4b709b1f76b"
+        },
+        {
+          "name": "2022-hl-032-paper.pdf",
+          "sha256": "aad8d4da6fb37cc2868078c1c4198c0505197e2e995422bb2a2ae2f8518ecd87"
+        },
+        {
+          "name": "2022-hl-041-paper.pdf",
+          "sha256": "594e5467f80f452a5fbba90fac330c207007ddf2baa94d9e0fe2cdd85aafe443"
+        },
+        {
+          "name": "2022-ol-032-paper.pdf",
+          "sha256": "1f128b36e18c313f5f4c41b3a4e1c37b09f97e1c15b6dd277fbb2c9f1ff3c866"
+        },
+        {
+          "name": "2022-ol-033-paper.pdf",
+          "sha256": "9b91b72b400d356cbadad2f5ba0781b48f9adab8e05735a5ba542ae16703a96f"
+        },
+        {
+          "name": "2023-hl-032-paper.pdf",
+          "sha256": "5d5ccbc30e8a6f759e76051de1828c13776f4d2a1d0dafb23adaa4299a466e5d"
+        },
+        {
+          "name": "2023-hl-041-paper.pdf",
+          "sha256": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a"
+        },
+        {
+          "name": "2023-ol-032-paper.pdf",
+          "sha256": "d3851f97ff7726adfd3ea3f54481e436bf2f50e8bbf9027821a38b098ca9120d"
+        },
+        {
+          "name": "2023-ol-033-paper.pdf",
+          "sha256": "e18688940a24c8d7f3ac0ad83dc6730031f23b54013529ade2b689e501cb4b62"
+        },
+        {
+          "name": "2024-hl-032-paper.pdf",
+          "sha256": "6da87362f0ac2fa3012e7391d68f0d9bf0c24cf44e4b88dcab9f235477312e67"
+        },
+        {
+          "name": "2024-hl-041-paper.pdf",
+          "sha256": "8a0e025cf358f62bf9b2fc7556c61c11a415b9a3309aee29c59883d492acc6e2"
+        },
+        {
+          "name": "2024-ol-032-paper.pdf",
+          "sha256": "d129e7ec816eb58270bd1a982f58fbb2619136aeb904987646d9541ba54faf38"
+        },
+        {
+          "name": "2024-ol-033-paper.pdf",
+          "sha256": "b41d087a161178a0f82cebf71d3d7a08edde913419af84119ce7513ca7188ea3"
+        },
+        {
+          "name": "2025-hl-032-paper.pdf",
+          "sha256": "8173521819ba5d7b9af6d135b0af2d3f90b349730216cb2b6b6f0e992a127e7a"
+        },
+        {
+          "name": "2025-hl-041-paper.pdf",
+          "sha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42"
+        },
+        {
+          "name": "2025-ol-032-paper.pdf",
+          "sha256": "e20cc0484d4618c0ebbf33022885b869427a6856cbd1ad13aa5a6d3b82636676"
+        },
+        {
+          "name": "2025-ol-033-paper.pdf",
+          "sha256": "dd7dc32e2d3462e3bc6de56576993b461ad99bdce5ed0108b78d87ad44c531a1"
+        },
+        {
+          "name": "2026-hl-032-paper.pdf",
+          "sha256": "eac5b0df6e55e6c7725f43e722d55a39acb41bae2f6ee6ee19fe55bdc83f6115"
+        },
+        {
+          "name": "2026-hl-041-paper.pdf",
+          "sha256": "e5c1c56f6cde1eee3e26f35c3dd366d6380c70f915f28441363bf4bd9f903692"
+        },
+        {
+          "name": "2026-ol-032-paper.pdf",
+          "sha256": "4cc29d7db75d26320677973881f4be0579b78536675119f58638fe2b831956f7"
+        },
+        {
+          "name": "2026-ol-033-paper.pdf",
+          "sha256": "f44120330248befe42137e821af262a5121c9693a4cc7778f6c93d83dfe24c8e"
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only paper inputs for canonical census; remove own aliases before final-main merge. Original source targets unchanged."
+}

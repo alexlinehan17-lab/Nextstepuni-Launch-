@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T16:57:01.207086+00:00",
+  "status": "APPLICATION_AND_AUTHORED_DIFF_CLEAN_ORIGINAL_TEXT_BYTES_RETAINED",
+  "originalTextDiagnosticCount": 414,
+  "diagnosticKinds": [
+    "new blank line at EOF.",
+    "trailing whitespace."
+  ],
+  "rawCheckSha256": "ac8da9d23bca6a2a0e29aeba1d8ee56f90d1ff09773d7a3b854b81b5f7f766d2",
+  "reason": "Only original PDF-extracted text has trailing whitespace/blank lines; retain exact source and source-manifest hashes. Raw check retained; non-source code/data diff passes. No source cleanup performed."
+}

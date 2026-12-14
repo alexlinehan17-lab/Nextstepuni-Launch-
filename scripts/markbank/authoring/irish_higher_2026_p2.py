@@ -195,7 +195,7 @@ def build():
                 sorted({p for _, _, c in parts for p in c['schemePages']}), crits,
                 ['Léigh an sliocht oifigiúil a ghabhann leis an gceist.', 'Freagair gach fochuid agus cloígh leis an alt a luaitear.', 'Bain úsáid as do chuid focal féin nuair a iarrtar ort é.'],
                 'Retained complete printed question. Score each published part separately using these SEC allocations. Two-answer grammar is one 0/2/3 placement; opinion and point conditions remain inside their response awards.',
-                ['irish-3-3'] if q == '6' else None, source)
+                None, source)  # whole Ceist 6: Reading only; its 6(a) card alone is under Grammar (11 Dec 2026)
             assert cards[-1]['totalMarks'] == (15 if q == '6' else 7), (letter, q)
 
     # ---- Ceisteanna 2–4: An Litríocht -------------------------------------------------------

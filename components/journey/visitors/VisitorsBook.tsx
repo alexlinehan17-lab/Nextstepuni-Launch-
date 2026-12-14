@@ -1,6 +1,6 @@
 import { Button } from '../../approved-ui-runtime';
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Check } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import type { PaperIsland } from '../../../functions/src/paperIslandModel';
 import { crewById, journeyCrew, visitorHasAnchor, visitorWishFulfilled, type CrewId } from './catalogue';
 import { JourneyCrewArt, WonderTileArt } from './VisitorArt';
@@ -33,7 +33,7 @@ export function VisitorsBook({island,onVisit}:{island:PaperIsland;onVisit:(id:Cr
         <JourneyCrewArt id={crew.id} lazy/>
         <span className="visitor-card-name">{crew.name}<span>.</span></span><span className="visitor-card-role">{crew.role}</span>
         <span className="visitor-card-status">{earned?<><Check size={13}/>Wish fulfilled</>:ready?'Their Wonder is ready':heard?'A wish to make together':arrived?'Visiting your island':`Follows ${crewById[crew.id].anchorLabel.toLowerCase()}`}</span>
-        <ArrowUpRight className="visitor-card-arrow" size={17}/>
+        <ArrowRight className="visitor-card-arrow" size={17}/>
       </button>;
     })}</div>
     <p className="visitors-book-foot">Each fulfilled wish brings one permanent Wonder Tile and a Crew sticker for your fieldbook.</p>
@@ -48,7 +48,7 @@ export function WondersBook({island,onWonder}:{island:PaperIsland;onWonder:(id:C
       const earned=claimed.includes(crew.id),placed=island.tiles.some(tile=>tile.wonderId===crew.id);
       return <button className="visitor-collection-card wonder-collection-card" key={crew.id} onClick={()=>onWonder(crew.id)} aria-label={`Explore ${crew.wonder}`}>
         <WonderCardArt id={crew.id}/><span className="visitor-card-role">A GIFT FROM {crew.name.toUpperCase()}</span><span className="visitor-card-name">{crew.wonder}</span>
-        <span className="visitor-card-status">{placed?<><Check size={13}/>On your island</>:earned?'Earned · ready to place':`Earn from ${crew.name}`}</span><ArrowUpRight className="visitor-card-arrow" size={17}/>
+        <span className="visitor-card-status">{placed?<><Check size={13}/>On your island</>:earned?'Earned · ready to place':`Earn from ${crew.name}`}</span><ArrowRight className="visitor-card-arrow" size={17}/>
       </button>;
     })}</div>
   </section>;

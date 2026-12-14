@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T17:06:23.649285+00:00",
+  "status": "PASS_LOCAL_PORTABLE_SOURCE_PROVENANCE_SUCCESSOR_LATEST_CI_PENDING",
+  "predecessor": "ea878b9d4ea5c8bf5f02a6044721aebf0c28069b",
+  "peerFindings": {
+    "business516-ea878-ci-portability-hold-20261203.json": "702c5373422ab364386808a20f68544e02ac2c1f7b0bd3e9c548fc8d131df293",
+    "business516-ea878-independent-ci-successor-binding-20261203.json": "4e89ef08046194bd143b3741204cf22a922a92d0e3bf4129f219c4bd41b9526a"
+  },
+  "correction": "Replace unconditional localPDFread withhashofcommittedsourcecrop andexactbindingtoreviewedpage/pdfhash/imagehash; retainpage-specificmarkdownfragmentsandfiveexactstrings. OriginalPDFhashremainsintheoriginalsourceproofandindependentpixel-for-pixelcropbinding. No skip-on-missing or broad exception.",
+  "allTestDependenciesTracked": true,
+  "trackedDependencies": {
+    "examiner-reports/business/schemes/2021-hl.md": "e192244e3aaab3b6388deb14d7e5ebbd9a34f8c7c316eec708818bb3871102f4",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2025-hl-s3-q6ciii-scheme-own-answer.png": "beb2b6f760e073ae1361b9b92bde5027d08b0df11daff7131db3321f8cb51065",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2021-hl-s3-q7biii-scheme-own-calculation.png": "a465d0b92312be12b52398d01540e22206ef011e3944748e18cfc6627e41490c",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2021-ol-s2-q6c-scheme-own-answer.png": "416c6eb4413f5a4003fe1f5811fdbb12127f60bb757984516399eccd9281e65d",
+    "examiner-reports/business/schemes/2025-hl.md": "f3db3523824ad9c893128c8cc330c301c0deeeafd3a3262dca563dc67ec6cab2",
+    "scripts/markbank/audit-20261130/business-allocation-25-repairs-20261203.json": "53355aa9bdc01dc5a0fdd3e08267eec4eeeed62496c11c9bab5fa9b3817ec0ba",
+    "examiner-reports/business/schemes/2021-ol.md": "fa1fb066c290fad07e0e05e960fcd567d32898be8933c0276a3f972568c0675b",
+    "scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json": "45bfdf5660cf02453693a45ebc1baa6f580883bb3ddd6da889824a43b1e2dfa7"
+  },
+  "guard": {
+    "path": "scripts/markbank/audit-20261130/business-ci-portability-20261203/forbid-local-pdf-corpus.cjs",
+    "sha256": "5bec65b13a2fb694de4e671474c9761857182ff65c17bee9d3ca0e2d9e96f2f7",
+    "testEnvironment": {
+      "NODE_OPTIONS": "--require=/tmp/markbank-forbid-local-pdf-corpus-20261203.cjs"
+    },
+    "negativeControlLog": "scripts/markbank/audit-20261130/business-ci-portability-20261203/guard-negative-control.log",
+    "negativeControlSha256": "75b00e200ea27a76def126654c0fe34ba8af41275662929f8ba67bc0e41d75e8"
+  },
+  "checks": [
+    {
+      "check": "clarity-coverage-forbid-local-pdfs",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankAnswerClarity.test.ts",
+        "test/markBankCoverage.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 13.56,
+      "log": "scripts/markbank/audit-20261130/business-ci-portability-20261203/clarity-coverage-forbid-local-pdfs.log",
+      "sha256": "9f85a3ab3f38cef70330974dd6a9209b2f517928d7bdd9fbd1ebae9694f7646e"
+    },
+    {
+      "check": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 60.01,
+      "log": "scripts/markbank/audit-20261130/business-ci-portability-20261203/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "test/markBankAnswerClarity.test.ts",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.53,
+      "log": "scripts/markbank/audit-20261130/business-ci-portability-20261203/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "productFiles": {
+    "components/MarkBank/cards/business/rubric-authored.json": "34bfa93a0ac4ebd41447b6b856f4ddd9b0a06530a8fca8a31653f2b7b9e2e4c2",
+    "components/MarkBank/cards/business/deferred-authored.json": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+    "components/MarkBank/cards/business/rubric.ts": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+    "components/MarkBank/businessRubric.ts": "ad96f66a5b8b102476fc260e4ad04da299cc22916a892421dc4166b91b96ba77",
+    "components/MarkBank/BusinessRubricPanel.tsx": "c26129d044f022ef3c67d016c03e679e1dffd347a00cd11c2b48d4ace5fc6dc3",
+    "types/markBank.ts": "aaa1aed972bf23259c53dc9e3f51af77779d822aab6c90851be8e7beae4959dd"
+  },
+  "limits": "No product/object/scoring/framechange. Latest-headfullCI,finalmainintegration,independentsuccessoracceptanceandserializedlive remainrequired."
+}

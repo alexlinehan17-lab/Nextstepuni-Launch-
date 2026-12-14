@@ -1,0 +1,267 @@
+{
+  "at": "2026-12-03T18:20:21.584315+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "082590ea2b41bfb51b3217d19227bfaa58130b189bc0921f30381d960e24e44e",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t6ia",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Account of Odysseus episode in Homeric epic: World of Heroes; not a historical Phaeacian society question."
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Interpretation of Odysseus character and suitability to Phaeacian life in the Odyssey: World of Heroes, not general philosophy."
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Anchises role in Aeneas epic narrative and destiny: World of Heroes, not funerary practice merely because Underworld appears."
+    },
+    {
+      "id": "clas-2011-hl-t6iib",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Fatherhood as a theme across Aeneid heroic relationships: World of Heroes, not a freestanding historical identity topic."
+    },
+    {
+      "id": "clas-2011-hl-t6iii",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Comparison and differences between two heroes epic voyages: World of Heroes, not mythology merely because gods intervene."
+    },
+    {
+      "id": "clas-2011-hl-t6iv",
+      "canonicalTopicId": "classical-studies-legacy-6",
+      "canonicalReason": "Printed2011 Topic6 Ancient Epic under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Comparison of oral epic features using Tain and Odyssey: World of Heroes as epic form/text analysis, not generic poetry or drama."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher original PDFs verified; no recording/video. Later public-route checks required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "QuestionPDF4, schemePDF11/12, generalPDF3. Twelve own original crops actually viewed; all six guidance regions complete."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions legible; approved phone/laptop app proof remains required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "All own commands retain work/author identity. Phaeacian refusal sentence retained; Odyssey context can be neutrally supplied without sibling command. No invented stimulus."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six separately assessed30/20/25/25/50/50 tasks; no splitting unpriced supporting examples or parenthetical notation into extra questions."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid. Literal allocation descriptors and(4+3/4+3) notation preserved; never rewritten to satisfy a parser."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Phaeacian account THREE of listed episodes; opinion required in(b). Voyages both similarity/difference and accumulated minor points valid. Oral epic examples from BOTH texts. All general valid-other-points directions retained."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete whole-response guidance, no named example checkboxes or fact prices. Voyages cannot be reduced to only four mandatory major examples."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exact evaluative and comparative commands, authors, titles and book range. No maintenance explanation in student question."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact30/20/25/25/50/50; vectors10+10+10,10+10,9+8+8,9+8+8,12+12+12+14,13+13+12+12.200practice total not wholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No drawing dependency; textual scheme revealed after attempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All six have published marks and guidance; no automatic keyword credit. Shared control contract needed for descriptors and minor-point qualification."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Opinion and discussion requirements retained. Paper Books2 to6 remains; scheme emphasis Books2,3,6 does not rewrite it. All fathers examples through Iarbas/Jupiter retained."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Each correct own scheme complete. No neighbouring Prometheus or Propertius content. General valid-other-points retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long fathers/voyages guidance requires complete approved scrolling and readable control layout in all required modes."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no Maths-specific diagram issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original apostrophes, accented Tain and titles visible; no invented or corrected scheme wording."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All12 own source crops actually legible; final answer/control UI pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful underlining omitted or decorative underline added."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own30/20 and25/25 totals, not parent50. Separate50-mark questions preserve published maxima."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No unprinted opinion/reason split or separate marks per named father/feature. Parenthetical(4+3/4+3) retained without invented assessed units."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Published whole-response allocations with all qualifications; accumulated minor points must still merit marks. Shared owner must show faithful manual scoring, otherwise whole-total unpriced reference fallback; no unsupported parser expansion."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full and integer ranges, full descriptor/qualification visibility need actual approved normal/Study phone/laptop light/dark proof after shared control acceptance."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t6ia-question-page4-own-original.png",
+      "sha256": "830bc44c65f705c98a2eca9dcacccbf9b2764c15dc480e1ddf2cab1f14057d05",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6ia-scheme-page11-own-original.png",
+      "sha256": "d1fb0217d4e50c1bf0396b6e6e52b9db174a1d1c0b2bcd231b006c16629ef0ca",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6ib-question-page4-own-original.png",
+      "sha256": "98f05a895ba2284c9c82989a41a62e26edeba5bbae2bb59668503e40e43ceda2",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6ib-scheme-page11-own-original.png",
+      "sha256": "d2df76b7d96f552850cf5bb3691518920f3f1e2ab7623a8e00a12f182e91943b",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iia-question-page4-own-original.png",
+      "sha256": "952d9908eacdb905c31e1b5721512e49f9fd5e943f28c682d5edbff30ef7c92c",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iia-scheme-page11-own-original.png",
+      "sha256": "2cb826767a4d2366215ab1f37174735c9b1aa3f4967001927b2513c6012e2317",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iib-question-page4-own-original.png",
+      "sha256": "4ca153e4badaf9d1c885803cd8241b646d76670f3c0b9d0f500c2df1287dd070",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iib-scheme-page11-own-original.png",
+      "sha256": "40d62d3d64d0d05d85a7e37e5a0c64e8fae25b7f94db896022b1c0b0cbe61981",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iii-question-page4-own-original.png",
+      "sha256": "b0954baaf6666351758842447d527da2a17ad74dcd42d7c8409f4af9af7b4120",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iii-scheme-page12-own-original.png",
+      "sha256": "45a3a9bf9b824880d449f30db727defd40869deb74f7700d40538d92dee4af6c",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iv-question-page4-own-original.png",
+      "sha256": "059f106a02314b6f6a82444331c6b36fcaa9a7a2e65d35eb418e10a194801ea4",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    },
+    {
+      "image": "t6iv-scheme-page12-own-original.png",
+      "sha256": "140fd6e5e2734f7c12850f1d151194208599790c9e3f47a8a54b67ff98d114c8",
+      "actuallyViewed": true,
+      "finding": "Own original text and marks complete and legible, with no neighbouring assessed task. Literal descriptors, parenthetical notation and minor-point qualification preserved."
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, unusual4+3/4+3 notation and proposed filings were visible in STATUS summaries; no blindness claim. Paper4/scheme11/general3 were already actually viewed in Topic5 source review; scheme12 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No author packet/current per-question map read. Descriptor and unusual notation control review, concrete runtime/approvedvisual/finalmainCI/live still required."
+}

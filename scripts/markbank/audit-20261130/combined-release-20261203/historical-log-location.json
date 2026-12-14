@@ -1,0 +1,6 @@
+{
+  "originalLog": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-baseline.log",
+  "preservedLog": "scripts/markbank/audit-20261130/combined-release-20261203/canonical-missing-paper-third.log",
+  "sha256": "1e9af682c63cfa3dabcd918968723781f8efe5f77c6de536ed73b441edde4240",
+  "explanation": "Successor reused the output filename. Restored the exact original stderr from the tool transcript and verified against its previously captured hash."
+}

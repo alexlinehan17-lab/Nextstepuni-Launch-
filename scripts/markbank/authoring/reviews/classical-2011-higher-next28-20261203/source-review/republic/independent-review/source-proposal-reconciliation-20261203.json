@@ -1,0 +1,254 @@
+{
+  "at": "2026-12-03T17:59:10.132988+00:00",
+  "status": "PASS_SEVEN_SOURCE_PROPOSALS_SIX_DISCOVERY_FILINGS_CATULLUS_TAXONOMY_AND_RUNTIME_PENDING",
+  "pins": {
+    "cards-source-proposal.json": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb",
+    "assessment-contracts.json": "cb095c6141cf90fe07eacf5de253af42f359f3163d5587b3a9a16faecc469204",
+    "regions.json": "e2cf7245db239c4f42796a5e5572a46514e06e93ab88e129612b0f88bbb7b948"
+  },
+  "boundaryFreezeSha256": "7c8d8ceda0eea9b4ab0d20de1c92c611304843551dbe26e257143d07396d5732",
+  "filings25CategoryFreezeSha256": "ec260a616b82a75ee335542dea6122d498c55394264e671400ce96a83e57cea6",
+  "authorBoundarySha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033",
+  "authorFilingsSha256": "3113b7a020adc8c981be6aba35951bd051f359e2ce4d7ad8ea387c2c7e1c7f5e",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "t3ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ia-question.png",
+      "sha256": "2a1ed4b0a55a14e4407b31e37934da35c957a8efa0342869ef27e7778e5ca007",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ib-question.png",
+      "sha256": "784791b6846e06592ac06e77d6ce28fc7adba6cd9305d7172a9432feaef53b85",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ii-question.png",
+      "sha256": "332edec5be0c97bd2ea134f850f4b034a132d0d59ce973baa874852241838051",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiia-question.png",
+      "sha256": "e63be1b3b6ec7d61c6f6416922d66e4f77b854ebb6bbdd588ec41af9290c1570",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiib-question.png",
+      "sha256": "17909dd4e5426fc0730b01b3d31e4a07e82faf96f9d4934a619f3995916777ae",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiic-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiic-question.png",
+      "sha256": "246942240a2319f31d0607c8b1f60ede4811d228a1be7a58b3efe8f24efe77c3",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iv-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iv-question.png",
+      "sha256": "eec5917d91514b58c90e50c157864e9aa64b135595715b1314029d688c30ac3a",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ia-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ia-scheme-1.png",
+      "sha256": "3cda1051cad90d40102621503f12e2503afb10ec3929991dac37a7b13879e6c8",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ia-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ia-scheme-2.png",
+      "sha256": "27528a0409ff79d301d41bd56fcd82e74a238be1fb04d4862223408eba7f4f18",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ib-scheme.png",
+      "sha256": "fac959b073f3226ae6c1e112d90c2e3fa1e507ef75e68c2e9c00c06d20a40b94",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3ii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3ii-scheme.png",
+      "sha256": "999830f1d1d37b7a4189a83f3d64552c81ce5b33fa9ea6144e331aac3dcff5d5",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiia-scheme.png",
+      "sha256": "2cd8093a8522e8b8049e6c33638cce0c729f7c76eda6dc2ec4201a4e6d542a2d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiib-scheme.png",
+      "sha256": "1f6cb1183ba209874948ad5120250f3d1e7c14e273ebd40563066f290f8d8d94",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iiic-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iiic-scheme.png",
+      "sha256": "168346ff8573db07d4360c85e56a734d39c1fd215329db43d19f3e87e69c0b6d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iv-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iv-scheme-1.png",
+      "sha256": "1707d90a0b61ea013054fedf3540f04af01036b3e12a2ceb0b2f5bcef82cba9e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t3iv-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/t3iv-scheme-2.png",
+      "sha256": "6048951ac6bad882c459d3d7fd7e5aa560b04b3d87ccf4c9081ce8c419ac038f",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 23,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t3ia",
+      "totalMarks": 30,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "totalMarks": 20,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        7,
+        7,
+        6
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3ii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "UNRESOLVED_TAXONOMY_GAP",
+      "publishedAllocationMaxima": [
+        15,
+        15,
+        10,
+        10
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "totalMarks": 15,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        8,
+        7
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "totalMarks": 25,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: The threat is piracy against Rome during the Late Republic.",
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        9,
+        8,
+        8
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "totalMarks": 10,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: This episode is Pompey’s elimination of the pirate threat to Rome.",
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        5,
+        5
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    }
+  ],
+  "contextReconciliation": "Pompey(b) explicitly identifies pirates/Rome/LateRepublic. Pompey(c) identifies the specific Pompey campaign and its elimination of the pirate threat. The independent suggested sentence additionally named the period, but the author sentence already uniquely resolves this episode; repeating the period adds no necessary assessed information. Neither includes sibling commands or totals.",
+  "all25Categories": "All25 source dispositions in ec260 applied; no concrete source proposal contradicts them. Complete split-page Catiline/Republic, both Catullus themes/atleastfourpoems, two Pompeyqualities and anythree/four Republicfactors remain explicit.",
+  "discoveryDecision": "Six political/military asks: Power and Identity, canonicallegacy3. Catullus love/loss: canonicallegacy3 certain, no suitable discoverylabel among eight; sharedtaxonomy resolution needed. Do not silently force Funerary/Philosophy/Power or drop the card.",
+  "independence": "Original PDFs only. Author STATUS summaries of candidate task counts/context/filings, including unresolved Catullus discovery, were visible before this review; no author freeze/proposal/per-question maps read. Derive and record original evidence before comparison, without claiming blindness to STATUS. Eight standalone discovery labels were also read before this freeze; no current per-question mappings or author packet consulted. Actual original pages establish every boundary, word, allocation and qualification. Own crops rendered, not yet claimed actually viewed.",
+  "limits": "Source-only. All seven allocation tasks await shared2011 wholeapprovedQA and own concrete runtime/browser checks; Catullus also awaits taxonomy resolution. No runtime import, UI completion, native-device or live claim."
+}

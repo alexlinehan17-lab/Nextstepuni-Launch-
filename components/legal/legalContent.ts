@@ -6,8 +6,8 @@
 // The in-app reader and public pages use the same versioned copy.
 // School arrangements and company details confirmed by the owner on 4 October 2026.
 // This publication does not represent solicitor certification of the documents.
-import { PRIVACY_POLICY_VERSION, TERMS_VERSION, LEGAL_LAST_UPDATED } from '../../functions/src/legalAgreementPolicy';
-export { PRIVACY_POLICY_VERSION, TERMS_VERSION, LEGAL_LAST_UPDATED };
+import { PRIVACY_POLICY_VERSION, TERMS_VERSION, PRIVACY_LAST_UPDATED, TERMS_LAST_UPDATED } from '../../functions/src/legalAgreementPolicy';
+export { PRIVACY_POLICY_VERSION, TERMS_VERSION, PRIVACY_LAST_UPDATED, TERMS_LAST_UPDATED };
 export const SUPPORT_EMAIL = 'nextstepuniinfo@gmail.com';
 export const COMPANY_NAME = 'NextStepUni Limited';
 export const COMPANY_NUMBER = '818010';
@@ -37,7 +37,7 @@ export const PRIVACY_NOTICE: Section[] = [
     heading: 'About this notice',
     body: [
       'This notice explains how NextStepUni handles personal information when students and authorised school staff use the Learning Lab, how the school programme works, and how to exercise your rights. It also covers enquiries and feedback sent directly to us.',
-      `Published ${LEGAL_LAST_UPDATED}. Privacy Notice version ${PRIVACY_POLICY_VERSION}. Reading this notice is different from consenting to the use of your information.`,
+      `Published ${PRIVACY_LAST_UPDATED}. Privacy Notice version ${PRIVACY_POLICY_VERSION}. Reading this notice is different from consenting to the use of your information.`,
     ],
   },
   {
@@ -114,7 +114,7 @@ export const PRIVACY_NOTICE: Section[] = [
   {
     heading: 'Cookies, storage & recommendations',
     body: [
-      'The app uses browser or device storage for sign-in, settings, local drafts and offline learning assets. Web authentication uses session persistence; native apps can retain sign-in in their app sandbox. External sign-in or security providers may use necessary storage under their own terms. We do not use advertising cookies, Google Analytics, cross-site behavioural tracking, session replay or advertising identifiers.',
+      'The app uses browser or device storage for sign-in, settings, local drafts and offline learning assets. You stay signed in on a browser or device until you sign out, so sign out when you finish on a shared computer. External sign-in or security providers may use necessary storage under their own terms. We do not use advertising cookies, Google Analytics, cross-site behavioural tracking, session replay or advertising identifiers.',
       'The app uses your chosen subjects, dates and learning activity to suggest study work, revision timing and relevant content. These recommendations and confidence/mastery indicators support learning; they do not determine school admission, official grades, grant eligibility or disciplinary outcomes. We do not make decisions with legal or similarly significant effects on you solely by automated processing.',
       'We do not send your typed answers, reflections or feedback to an artificial-intelligence service. School staff remain responsible for educational and support decisions.',
     ],
@@ -144,6 +144,7 @@ export const PRIVACY_NOTICE: Section[] = [
     heading: 'Changes & contact',
     body: [
       'We publish the version and date of this notice and make earlier published versions available. We highlight material changes in the app before a new purpose starts. A privacy acknowledgement records that information was provided; it does not replace any consent required by law.',
+      'Version 2026-12-07 changes one thing: on the web you now stay signed in until you sign out, as in the apps; before, signing in on the web lasted only until the browser session ended. Agreements to version 2026-10-04 still apply. Earlier versions are linked at the foot of this notice.',
       `Privacy questions: ${SUPPORT_EMAIL}. Postal contact: ${COMPANY_NAME}, ${COMPANY_ADDRESS}. Company registration number: ${COMPANY_NUMBER}.`,
     ],
   },
@@ -154,7 +155,7 @@ export const TERMS_OF_USE: Section[] = [
     heading: 'About these terms',
     body: [
       `NextStepUni is operated by ${COMPANY_NAME}, registered in Ireland under company number ${COMPANY_NUMBER}, with a contact address at ${COMPANY_ADDRESS}. Contact us at ${SUPPORT_EMAIL}.`,
-      `These Terms govern your permitted use of the Learning Lab. Version ${TERMS_VERSION}, published ${LEGAL_LAST_UPDATED}. We ask you to review them and actively agree before using an account. You can open, save or print them at any time at https://www.nextstepuni.com/terms.html`,
+      `These Terms govern your permitted use of the Learning Lab. Version ${TERMS_VERSION}, published ${TERMS_LAST_UPDATED}. We ask you to review them and actively agree before using an account. You can open, save or print them at any time at https://www.nextstepuni.com/terms.html`,
       'The Privacy Notice explains personal-data handling separately. Agreeing to these Terms is not blanket consent to data processing and does not waive your privacy or consumer rights.',
     ],
   },

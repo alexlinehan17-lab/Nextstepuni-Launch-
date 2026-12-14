@@ -47,7 +47,10 @@ GRID_ROWS = ('Communication and Content',
              'Knowledge and Application of Language',
              'Accuracy of Language')
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
-QWORD = re.compile(r'\*?\b(' + '|'.join(WORDS) + r')\b')
+# The label column's question word. 2019 and 2020 set Q8 in lower case ("eight") and Q9(ج) with no
+# space before its letter ("Nineج"): an Arabic letter is a word character, so a closing \b missed
+# it and the next question's grid ran on into this one's block.
+QWORD = re.compile(r'\*?\b(' + '|'.join(WORDS) + r')(?![A-Za-z])', re.IGNORECASE)
 LETTER_CELL = re.compile(r'(?:^|\s)(أ|ا|ب|ج|د|هـ|ه)(?:\s|$)')
 MARKS_LINE = re.compile(r'^(\d{1,3})\s*[Mm]arks?(\s+Total)?$')
 RULE_MIN = 60.0          # a cell edge, not an underline under "5 marks"
@@ -194,7 +197,14 @@ class Block:
         lines = [t for _, t in self.marks if not MARKS_LINE.match(t)] + \
             [t for _, t in self.answer
              if t not in GRID_ROWS and not any(ara_text.is_arabic(c) for c in t)]
+        # 2018 draws the rule over the total as underscores in the text layer ("________"):
+        # a rule, not a note, so a run of them at either end of a line is dropped.
+        lines = [re.sub(r'^_{3,}\s*|\s*_{3,}$', '', t) for t in lines]
         for t in lines:
+            # 2017 Higher prints a lone ":" in Q6's marks cell: punctuation with no
+            # word is not a note.
+            if not re.search(r'[A-Za-z0-9]', t):
+                continue
             if out and not re.search(r'[.:)]$', out[-1]):
                 out[-1] = f'{out[-1]} {t}'
             else:
@@ -222,7 +232,7 @@ class AraGrid:
                     label = ' '.join(l['text'] for l in cell[ncols - 1])
                     qm = QWORD.search(label)
                     if qm:
-                        q = WORD_NO[qm.group(1)]
+                        q = WORD_NO[qm.group(1).capitalize()]
                         lm = LETTER_CELL.search(QWORD.sub(' ', label))
                         current = Block(q, lm.group(1) if lm else None, pno)
                         self.blocks.append(current)
@@ -234,7 +244,15 @@ class AraGrid:
                     current.spans[pno] = (min(a, y0), max(b, y1))
                     # columns, display left to right: answer ... marks, label
                     for l in cell[ncols - 2]:
-                        current.marks.append((pno, l['text']))
+                        t = l['text']
+                        # 2021 sets the total's word on its own line under its
+                        # figure ("30 marks" / "Total"); 2022-2026 print "30
+                        # marks Total" on one line. One printed total either way.
+                        last = MARKS_LINE.match(current.marks[-1][1]) if current.marks else None
+                        if t.strip() == 'Total' and last and not last.group(2):
+                            current.marks[-1] = (current.marks[-1][0], f'{current.marks[-1][1]} Total')
+                            continue
+                        current.marks.append((pno, t))
                     for i in range(ncols - 2):
                         for l in cell[i]:
                             current.answer.append((pno, l['text']))

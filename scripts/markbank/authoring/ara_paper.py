@@ -450,6 +450,15 @@ class AraPaper:
                     current.text = (current.text + ' ' + t).strip()
                     _older_marks(current, t)
                 continue
+            if part == 2 and (re.match(r'^القسم\s+(الأول|الثاني|الثالث)', t)
+                              or re.search(r'أجب عن سؤالي\s+القسم', t)):
+                # As in the current paper: a literature section's head, and the printed choice
+                # ("Answer Q9 (a) and Q9 (b) of Section 2, or ...") before it, close the ask
+                # before them. Without this, 2019 Higher's Q8 ran on through the choice and the
+                # whole of Zuhair's poem, which is Q9's (8 Dec 2026). 2019 Ordinary prints the choice
+                # after a "٩.", so it is found anywhere on its line.
+                current = None
+                continue
             qm = OLDER_QHEAD.match(t)
             if qm:
                 n = _any_int(qm.group(1))
@@ -556,8 +565,11 @@ class AraPaper:
     def _is_furniture(text):
         # 2024 Higher's original text layer spells its running footer
         # "Leaving Certificat Examination". It is not part of the last ask.
+        # The sittings to 2017 set the page number as "Page 3 of 12", which
+        # a question running over the page took in as its own last words.
         return bool(re.match(r'^\s*(Leaving Certificat(?:e)?(?:\s|$)|Arabic\s*[-–]|Source:)',
-                             text)) or re.fullmatch(r'\s*\d{1,2}\s*', text)
+                             text)) or re.fullmatch(r'\s*\d{1,2}\s*', text) \
+            or re.fullmatch(r'\s*Page\s+\d{1,2}\s+of\s+\d{1,2}\s*', text)
 
     def _open(self, question, arabic_letter, text, page, part):
         letter = LETTERS.get(arabic_letter) if arabic_letter else None

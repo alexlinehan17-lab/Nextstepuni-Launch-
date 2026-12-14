@@ -1,0 +1,282 @@
+{
+  "at": "2026-12-03T18:53:00.919527+00:00",
+  "directories": [
+    {
+      "path": "public/exam-figures/agricultural-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/agricultural-economics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1
+    },
+    {
+      "path": "public/exam-figures/agricultural-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/agricultural-science",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 448
+    },
+    {
+      "path": "public/exam-figures/ancient-greek",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/ancient-greek",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1
+    },
+    {
+      "path": "public/exam-figures/applied-mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/applied-mathematics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1
+    },
+    {
+      "path": "public/exam-figures/applied-maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/applied-maths",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 68
+    },
+    {
+      "path": "public/exam-figures/arabic",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/arabic",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 60
+    },
+    {
+      "path": "public/exam-figures/art",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/art",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 17
+    },
+    {
+      "path": "public/exam-figures/biology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/biology",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1029
+    },
+    {
+      "path": "public/exam-figures/chemistry",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/chemistry",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1355
+    },
+    {
+      "path": "public/exam-figures/computer-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/computer-science",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 380
+    },
+    {
+      "path": "public/exam-figures/construction-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/construction-studies",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1261
+    },
+    {
+      "path": "public/exam-figures/dcg",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/dcg",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 420
+    },
+    {
+      "path": "public/exam-figures/design-and-communication-graphics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/design-and-communication-graphics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 185
+    },
+    {
+      "path": "public/exam-figures/economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/economics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 683
+    },
+    {
+      "path": "public/exam-figures/engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/engineering",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1069
+    },
+    {
+      "path": "public/exam-figures/geography",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/geography",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 355
+    },
+    {
+      "path": "public/exam-figures/german",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/german",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1
+    },
+    {
+      "path": "public/exam-figures/history",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/history",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 4
+    },
+    {
+      "path": "public/exam-figures/home-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/home-economics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 232
+    },
+    {
+      "path": "public/exam-figures/home-economics-s-and-s",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/home-economics-s-and-s",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 15
+    },
+    {
+      "path": "public/exam-figures/japanese",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/japanese",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 326
+    },
+    {
+      "path": "public/exam-figures/jc-applied-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-applied-technology",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 68
+    },
+    {
+      "path": "public/exam-figures/jc-business-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-business-studies",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 8
+    },
+    {
+      "path": "public/exam-figures/jc-engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-engineering",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 28
+    },
+    {
+      "path": "public/exam-figures/jc-geography",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-geography",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 55
+    },
+    {
+      "path": "public/exam-figures/jc-history",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-history",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 4
+    },
+    {
+      "path": "public/exam-figures/jc-home-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-home-economics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 10
+    },
+    {
+      "path": "public/exam-figures/jc-irish",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-irish",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 7
+    },
+    {
+      "path": "public/exam-figures/jc-mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-mathematics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 49
+    },
+    {
+      "path": "public/exam-figures/jc-maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-maths",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 5
+    },
+    {
+      "path": "public/exam-figures/jc-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-science",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 69
+    },
+    {
+      "path": "public/exam-figures/jc-wood-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-wood-technology",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 60
+    },
+    {
+      "path": "public/exam-figures/lca-agriculture-horticulture",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-agriculture-horticulture",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 13
+    },
+    {
+      "path": "public/exam-figures/lca-engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-engineering",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 132
+    },
+    {
+      "path": "public/exam-figures/lca-graphics-and-construction-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-graphics-and-construction-studies",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 62
+    },
+    {
+      "path": "public/exam-figures/lca-information-and-communication-tech",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-information-and-communication-tech",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 10
+    },
+    {
+      "path": "public/exam-figures/lca-mathematical-applications",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-mathematical-applications",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 29
+    },
+    {
+      "path": "public/exam-figures/lca-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-technology",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 133
+    },
+    {
+      "path": "public/exam-figures/mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/mathematics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 184
+    },
+    {
+      "path": "public/exam-figures/maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/maths",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 8276
+    },
+    {
+      "path": "public/exam-figures/music",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/music",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1210
+    },
+    {
+      "path": "public/exam-figures/physical-education",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physical-education",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 4
+    },
+    {
+      "path": "public/exam-figures/physics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physics",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1280
+    },
+    {
+      "path": "public/exam-figures/physics-and-chemistry",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physics-and-chemistry",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 185
+    },
+    {
+      "path": "public/exam-figures/politics-and-society",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/politics-and-society",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 33
+    },
+    {
+      "path": "public/exam-figures/technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/technology",
+      "action": "temporary read-only alias, every tracked original blob verified",
+      "files": 1335
+    }
+  ],
+  "removeAliasesBeforeFinalMainMerge": true
+}

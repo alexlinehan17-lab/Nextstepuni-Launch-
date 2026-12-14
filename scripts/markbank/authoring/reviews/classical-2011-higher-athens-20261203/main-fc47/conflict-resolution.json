@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-03T18:06:05.231478+00:00",
+  "conflicts": [
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "records": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "6097ee6714fcced725d344e50f1e26de0bf37a2c84db5ed57511afd465d7b0ba",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "3116aea529268ad5776dc53b27b9e77c1718975152b64e14bed5737239395965",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "source": "806e48af53ce8a71aa71f104e3754315b4eada25",
+      "sha256": "b8ea80ec0f427c7692b276c91ddc5c849d0dd07d747ef6514ff09d28a64c2a50",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "source": "806e48af53ce8a71aa71f104e3754315b4eada25",
+      "sha256": "2ebeb5412cbc02ab94e37dbf0568c660d822d25061407fe750d228cd071876ad",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "6d1f4a45b0d9b156b5aa1a2047497a016ff6cfee7d659c40cb49fc7f5d9b7617",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "88f3ca8e530573d069d14e65bd92baeef1c02cc8b6d4a0aa4c907bca244061db",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "5433cc86bad6853d7512d2b42425c89e54fdbb64e665e9456f3d352526b514a9",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "a67ba9a79fc896c077d3d776fd6b351e082489906669cfa9d217656da5e2d337",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "67e29c3865010af15eb9940db59023ac44ef0064339399b6e1d6195174fdb380",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "d5f71ded7c9f22b157b49db590694f65024a7433169938844b6b841280137241",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "70872ae936d91559f2724b1e54f56985f339aca7caa9e7b27d8ea12a5662a2b5",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "source": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+      "sha256": "103e2f2f088fe6cb7adbf988ea0e52ae45b4dfcb3f0ba155934517264f29b381",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "source": "806e48af53ce8a71aa71f104e3754315b4eada25",
+      "sha256": "1960f6ef0b53c3b69d948835db989f52db2c479c00c765a3343331326261bd47",
+      "generatedSeedOnly": false
+    }
+  ]
+}

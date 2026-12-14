@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-03T17:02:10.822Z",
+  "status": "PASS_EXACT_TWO_ADDITIONS_ALL_PRECEDING_COMPLETE_RECORDS_AND_ORDER",
+  "head": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "base": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81675,
+  "classicalCards": 733,
+  "unchangedFullRecordsAndOrder": 81673,
+  "additions": [
+    {
+      "id": "clas-2011-hl-t1iia",
+      "conceptId": "2011-higher-athens-t1iia",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "d4295da3f6eaed225841c7943df6c07eb7c6ad5e94431ffc46ee657d64bf98c4"
+    },
+    {
+      "id": "clas-2011-hl-t1iib",
+      "conceptId": "2011-higher-athens-t1iib",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2011,
+      "topicId": "classical-studies-legacy-1",
+      "audio": false,
+      "hash": "cc71a9efc1d9845e6e2c6de197ab68939157169891ea3161bacc961dd50b7c59"
+    }
+  ],
+  "allTwoAuthoredFieldsExact": true,
+  "compilerNormalization": "Existing authoring-only coversAsks is omitted; all other source fields match exactly.",
+  "existingClassicalFilingsExact": 731,
+  "allNewFilingsOwnReviewedIds": true,
+  "sourceSha256": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+  "baselineSha256": "32cb6501857477416e21e0beaa911772d0a6c360f786aef8a167dee9a613ed40",
+  "remaining": "Own approved visual, latest-main integration/requiredCI, and serialized production/live proof. Four unimplemented 2011 published-allocation tasks excluded."
+}

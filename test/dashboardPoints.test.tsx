@@ -2,16 +2,19 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  *
- * The Progress page's "Journey points / earned to date" stat.
+ * The Progress page's Journey points.
  *
- * It was wired to `pointsData.balance` — earned MINUS spent — so it fell every
- * time a student bought something, and once spending overtook current earnings
- * it rendered "−23 earned to date": the page told a student they had earned a
- * negative number of points for having used the shop.
+ * The Overview used to carry a "Journey points / earned to date" stat. It was wired to
+ * `pointsData.balance` — earned MINUS spent — so it fell every time a student bought
+ * something, and once spending overtook current earnings it rendered "−23 earned to
+ * date": the page told a student they had earned a negative number of points for having
+ * used the shop. That wiring was fixed and is still pinned below, at the call site.
  *
- * These tests pin the distinction the caption makes. Lifetime earnings only
- * ever increment, so the stat can never go backwards; the spendable balance is
- * a different number shown elsewhere.
+ * On 2 December 2026 Alex took the stat off the Overview ("We don't need the journey
+ * points here, it just sticks out a bit like a sore thumb."). Points earned and what is
+ * left to spend are on Milestones and My Island. So the first test now says the block is
+ * not there, whatever the numbers; the router test still guards which number the page
+ * is handed, for the day the block returns (OVERVIEW_JOURNEY_POINTS in DashboardView).
  */
 import { describe, test, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
@@ -42,31 +45,14 @@ const renderDashboard = (pointsEarned: number) =>
     />,
   );
 
-/** The stat value sits in the same cell as its "earned to date" caption. */
-const earnedStat = () => {
-  const caption = screen.getByText('earned to date');
-  const cell = caption.parentElement;
-  if (!cell) throw new Error('stat cell not found');
-  return cell.querySelector('strong')?.textContent ?? '';
-};
-
 describe('Progress page — journey points', () => {
-  test('shows lifetime points earned', () => {
-    renderDashboard(485);
-    expect(earnedStat()).toBe('485');
-  });
-
-  test('a student who has spent more than they currently hold still sees what they earned', () => {
-    // The reported case: balance was −23, lifetime earnings were not.
-    renderDashboard(120);
-    expect(earnedStat()).toBe('120');
-    expect(screen.queryByText('-23')).not.toBeInTheDocument();
+  test.each([485, 120, 0])('the Overview carries no Journey points block (%i earned)', earned => {
+    const { unmount } = renderDashboard(earned);
+    expect(document.querySelector('.mp-jp')).toBeNull();
+    expect(screen.queryByText('earned to date')).not.toBeInTheDocument();
+    expect(screen.queryByText('Journey points')).not.toBeInTheDocument();
     expect(screen.queryByText(/^-\d/)).not.toBeInTheDocument();
-  });
-
-  test('a brand-new student sees zero, not a negative', () => {
-    renderDashboard(0);
-    expect(earnedStat()).toBe('0');
+    unmount();
   });
 
   /**

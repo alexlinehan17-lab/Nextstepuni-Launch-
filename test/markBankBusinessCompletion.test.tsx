@@ -350,14 +350,17 @@ describe('Business corpus completion in progress', () => {
     for (const card of taxes) {
       expect(card.sourceMaterial?.pages).toEqual([11]);
       if (card.rubric.system !== 'business') throw new Error('Wrong rubric');
-      expect(card.rubric.schemePages).toEqual([12, 56]);
+      expect(card.rubric.schemePages).toEqual(card.id === taxes[3].id ? [56] : [12, 56]);
     }
     if (taxes[0].rubric.system !== 'business') throw new Error('Wrong rubric');
     expect(taxes[0].rubric.responses.map(response => response.allocations.map(a => a.maxMarks)))
       .toEqual([[2], [3, 1, 1, 1, 1, 1]]);
     expect(taxes[1].questionText).toContain('€60,000');
     expect(taxes[2].questionText).toContain('€60,000');
-    expect(taxes[3].questionText).toContain('PAYE €13,720, USC €2,137.09 and PRSI €2,400');
+    expect(taxes[3].questionText).toContain('20% on the first €34,550');
+    expect(taxes[3].questionText).toContain('Dependent Relative Tax Credit €70');
+    expect(taxes[3].questionText).toContain('Ben pays employee PRSI at 4% of his gross income');
+    expect(taxes[3].questionText).not.toMatch(/13,720|2,137\.09|2,400/);
     const net = taxes[3];
     if (net.rubric.system !== 'business') throw new Error('Wrong rubric');
     expect(net.rubric.responses[0].allocations[0].permittedMarks).toEqual([0, 1, 2]);

@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-03T17:25:28.445133+00:00",
+  "status": "PASS_OWNER_WHOLE_PLUS_INDEPENDENT_SOURCE_ARTIFACT_AND_BOUNDED_ACTUAL_VISUAL",
+  "head": "806e48af53ce8a71aa71f104e3754315b4eada25",
+  "sourceHead": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "qaHead": "de32e1621492f23e57984eda695ec60dfb8d2fa1",
+  "changedEvidencePaths": [
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/approved-whole-visual-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/failed-failed-job.log",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/failed-results.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/finalize-whole.py",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/full-job.log",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/higher-results.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/higher-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/prepare-sheets.py",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/approved-visual/untouched-copy-harness-correction.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/independent-review/classical518-4717-independent-commit-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/independent-review/classical518-4717-independent-runtime-delta-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/independent-review/classical518-4717-independent-source-local-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/independent-review/classical518-4717-public-links-inputs-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/independent-review/classical518-4717-source-20261203.json"
+  ],
+  "qaHarnessOnlySuccessorPaths": [
+    "classical-athens2011-review-inputs/untouched-copy-harness-correction.json",
+    "classical-athens2011-review-inputs/verify.mjs"
+  ],
+  "ownerWholeSha256": "fc22ae951e02e98df0054521de374414d9a5814692d69b2599f66568a31f289f",
+  "manifestSha256": "8268dfd938e2cf136c340aa36df484c500d62db9175ad1344bd58c3f34f5c032",
+  "officialArchiveSha256": "02579cb52ce4d73965dc4334ea0b7b456034e2ee0e22f07edc8d75c80ffea10a",
+  "ownerNativeSheetsRehashed": 55,
+  "ownerDistinctActuallyViewed": 159,
+  "rawCaptureHashesVerified": 276,
+  "duplicatesBound": 117,
+  "peerActualViews": 28,
+  "peerVisualSha256": "cf97e1c85f2c90e539c30bb7c8b5c7be14cf51be484c0fd8260a43c0b0132dbe",
+  "peerEvidence": {
+    "classical518-4717-source-20261203.json": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+    "classical518-4717-independent-source-local-binding-20261203.json": "17daad407813690b03ec2d19621e2765f4c86bbf191f26c51426390455d398d1",
+    "classical518-de32-independent-artifact-binding-20261203.json": "aac4ce6a637aa9872129fbc399825266b67a64f0ef0f4d8729df8c35de3924fa"
+  },
+  "limits": "Finalmain integration/immutablegeneratedbinding/latestCI and serializedowner+peerlive required. No designQAmerge; remainingfour2011allocationtasks absent."
+}

@@ -1,0 +1,4513 @@
+{
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "sourceHead": "51c8c31276c773ea615ba745e4e256d522b705f5",
+  "sourceDataHead": "24bb766e6e51b1f13fd351abcc29dce851a21760",
+  "reviewQaHeads": [
+    "7e57040f28f472667bffaa28d7d4fadbeee040d1",
+    "fa0b1fff4d61d429577ea376ba3046b68694cb70",
+    "bb8d877ef417919c3df6e5ab04ef98e21f34b12c"
+  ],
+  "latestApprovedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "scope": [
+    "bus-2011-ol-s2-q6di",
+    "bus-2012-ol-s2-q1di",
+    "bus-2012-ol-s2-q8bii",
+    "bus-2015-hl-s3-q5b-i",
+    "bus-2016-hl-s3-q6c-ii",
+    "bus-2017-ol-s2-q8d",
+    "bus-2018-hl-s3-q6c-iv",
+    "bus-2019-hl-s1-q10iii",
+    "bus-2020-hl-s1-q3a",
+    "bus-2021-ol-s2-q6c",
+    "bus-2021-hl-s3-q7bi",
+    "bus-2021-hl-s3-q7bii",
+    "bus-2021-hl-s3-q7biii",
+    "bus-2022-hl-s2-abq-c-ii",
+    "bus-2023-hl-s3-q1bii",
+    "bus-2025-hl-s2-abq-b-ii",
+    "bus-2025-hl-s3-q6ciii",
+    "bus-2025-hl-s3-q8ciii",
+    "bus-2022-hl-deferred-s2-abq-b-i",
+    "bus-2022-hl-deferred-s3-q7ai",
+    "bus-2022-hl-deferred-s3-q7aii",
+    "bus-2022-hl-deferred-s3-q7aiii",
+    "bus-2022-hl-deferred-s3-q7aiv",
+    "bus-2022-ol-deferred-s2-q9ei",
+    "bus-2023-hl-deferred-s1-q7i",
+    "bus-2010-ol-s2-q3ai",
+    "bus-2012-hl-s1-q10ii",
+    "bus-2013-hl-s1-q4",
+    "bus-2013-ol-s1-q3",
+    "bus-2015-hl-s1-q7a",
+    "bus-2023-hl-s3-q8c"
+  ],
+  "explicitReferenceIds": [
+    "bus-2012-ol-s2-q8bii",
+    "bus-2015-hl-s3-q5b-i",
+    "bus-2017-ol-s2-q8d",
+    "bus-2018-hl-s3-q6c-iv",
+    "bus-2020-hl-s1-q3a",
+    "bus-2021-ol-s2-q6c",
+    "bus-2021-hl-s3-q7bi",
+    "bus-2021-hl-s3-q7bii",
+    "bus-2021-hl-s3-q7biii",
+    "bus-2023-hl-s3-q1bii",
+    "bus-2025-hl-s3-q8ciii",
+    "bus-2022-hl-deferred-s3-q7ai",
+    "bus-2022-hl-deferred-s3-q7aii",
+    "bus-2022-hl-deferred-s3-q7aiii",
+    "bus-2022-hl-deferred-s3-q7aiv",
+    "bus-2013-hl-s1-q4",
+    "bus-2013-ol-s1-q3",
+    "bus-2023-hl-s3-q8c"
+  ],
+  "cards": [
+    {
+      "id": "bus-2011-ol-s2-q6di",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2011,
+      "level": "ordinary",
+      "topicId": "business-4-17",
+      "conceptId": "advertising-function-2011",
+      "section": "2",
+      "questionRef": "2011 OL Section 2 Q6(D)(i)",
+      "questionText": "Maria’s Design Knitwear Ltd\nMaria has always loved designing and knitting clothes for family and friends. Over the past two years she supplied local boutiques with some of her products and they are proving to be a great success. Maria now wants to turn her hobby into a business. She has received advice from local business consultant Dermot Jones. He advised her to set up a limited company which would give her the advantage of limited liability. He also advised her to conduct market research, to decide on her advertising media, to decide on her target market and to think about a brand name.\n\n(D) (i) Explain one function of advertising.",
+      "totalMarks": 5,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2011 Business · Section 2 Question 6",
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.08736266,
+              0.13539192,
+              0.9492289,
+              0.40855107
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.08400256,
+              0.57007126,
+              0.93746855,
+              0.59501188
+            ]
+          }
+        ],
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Business 2011 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2011 Ordinary Level marking scheme, PDF pp. 19, 7 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "One function: 5 marks."
+        ],
+        "guidance": [
+          "Scheme functions: To inform / give information to consumers about product/service; To persuade consumer to purchase products; To remind consumers of continued existence of products/services."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Function of advertising",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Component 1",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          19,
+          7
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 19,
+          "items": [
+            {
+              "id": "e1",
+              "text": "To inform / give information to consumers about product/service"
+            },
+            {
+              "id": "e2",
+              "text": "To persuade consumer to purchase products"
+            },
+            {
+              "id": "e3",
+              "text": "To remind consumers of continued existence of products/services"
+            },
+            {
+              "id": "e4",
+              "text": "To compete with other products/services"
+            },
+            {
+              "id": "e5",
+              "text": "To reinforce the purchasing decision of the consumer."
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 19,
+            "r": [
+              0.08067227,
+              0.48931116,
+              0.92436975,
+              0.59976247
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.09915966,
+              0.71615202,
+              0.78991597,
+              0.74228029
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2012-ol-s2-q1di",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2012,
+      "level": "ordinary",
+      "topicId": "business-0-13",
+      "conceptId": "murrays-garage-breach",
+      "section": "2",
+      "questionRef": "2012 OL Section 2 Q1(D)(i)",
+      "questionText": "Joe saw an advertisement in the local newspaper for a second-hand car which was for sale in Murray’s Garage. The advertisement stated that the car was four years old and had only 32,000 kilometres on the clock. He went to view the car, spoke to the garage owner Michael and took the car for a test drive. They agreed the price of € 9,000 and signed all the relevant documentation.\n(Advertisement: Murray’s Garage 4 YEAR OLD CAR FOR SALE 32,000 Kilometres ONLY €9,000)\nJoe’s brother Oliver, a qualified mechanic, returned to Ireland on holidays from the USA three weeks later. He checked out Joe’s car and discovered that the reading on the clock was incorrect and that the car had actually travelled 62,000 kilometres. Joe went back to Murray’s Garage to complain about the incorrect clock reading, but did not receive any satisfaction. He decided to contact the National Consumer Agency.\n\n(D) (i) Explain how Murray’s Garage broke the terms of the Consumer Protection Act, 2007.",
+      "totalMarks": 10,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2012 Business · Section 2 Question 1",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.08568261,
+              0.29809976,
+              0.68714092,
+              0.43705463
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.69386113,
+              0.28147268,
+              0.95930921,
+              0.45249406
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.09240281,
+              0.62232779,
+              0.92906829,
+              0.76365796
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.08904271,
+              0.76603325,
+              0.91730793,
+              0.81353919
+            ]
+          }
+        ],
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Business 2012 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2012 Ordinary Level marking scheme, PDF pp. 13, 5 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Explanation or reference to the text: 10 marks."
+        ],
+        "guidance": [
+          "Scheme: Under the Act, it is illegal for an advertiser or business to make false or misleading claims about goods, services or prices. e.g. The car was advertised as having 32,000 km on the clock but it had actually travelled 62,000 km."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Breach explained",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Explanation or reference to the text",
+                "maxMarks": 10,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          13,
+          5
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 13,
+          "items": [
+            {
+              "id": "e2",
+              "text": "protects the consumer from false advertising/information"
+            },
+            {
+              "id": "e3",
+              "text": "requires that the information in advertisements is fair and accurate"
+            },
+            {
+              "id": "e4",
+              "text": "Under the Act, it is illegal for an advertiser or business to make false or misleading claims about goods, services or prices.",
+              "detail": [
+                "e.g. The car was advertised as having 32,000 km on the clock but it had",
+                "actually travelled 62,000 km."
+              ]
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 13,
+            "r": [
+              0.11423273,
+              0.11878036,
+              0.89874277,
+              0.28744847
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1192724,
+              0.47037023,
+              0.85842533,
+              0.49056289
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2012-ol-s2-q8bii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2012,
+      "level": "ordinary",
+      "topicId": "business-4-17",
+      "conceptId": "sweetdreams-channel-diagram",
+      "section": "2",
+      "questionRef": "2012 OL Section 2 Q8(B)(ii)",
+      "questionText": "Sweetdreams Ltd\nSweetdreams Ltd, based in Dublin since 1997, is a large manufacturer of chocolate and confectionary. The company is continuously researching the market to ensure it maintains its market position for its brand.\n\n(B) (ii) Illustrate, using a diagram, a suitable channel of distribution for Sweetdreams Ltd.",
+      "totalMarks": 7,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2012 Business · Section 2 Question 8",
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.0722422,
+              0.13895487,
+              0.95090895,
+              0.26247031
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.13272404,
+              0.32779097,
+              0.90050742,
+              0.35035629
+            ]
+          }
+        ],
+        "pages": [
+          11
+        ],
+        "attribution": "SEC Business 2012 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2012 Ordinary Level marking scheme, PDF pp. 25, 8 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Diagram: 7 marks."
+        ],
+        "guidance": [
+          "Scheme (page 25): PRODUCER / MANUFACTURER ↓ WHOLESALER ↓ RETAILER ↓ CONSUMER."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Channel diagram",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Component 1",
+                "maxMarks": 7,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          25,
+          8
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 25,
+          "items": [
+            {
+              "id": "e1",
+              "text": "PRODUCER / MANUFACTURER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e2",
+              "text": "WHOLESALER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e3",
+              "text": "RETAILER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e4",
+              "text": "CONSUMER"
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 25,
+            "r": [
+              0.20326706,
+              0.50125312,
+              0.70387518,
+              0.68655049
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.21502631,
+              0.74118945,
+              0.75427197,
+              0.75900651
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2015-hl-s3-q5b-i",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2015,
+      "level": "higher",
+      "topicId": "business-4-15",
+      "conceptId": "product-development-sequence",
+      "section": "3",
+      "questionRef": "2015 HL Section 3 Q5(B)(i)",
+      "questionText": "(B) Feasibility Study, Test Marketing, Product Screening and Prototype Development are stages in the new Product Development Process.\n\n(i) List the four stages above in the correct order.",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2015 Business · Section 3 Question 5",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08400256,
+              0.70071259,
+              0.93242839,
+              0.7672209
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2015 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2015 Higher Level marking scheme, PDF pp. 39, 10 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "The ordered list carries 5 marks; the summary does not publish separate per-stage marks."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Correct sequence",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Product Screening → Feasibility Study → Prototype Development → Test Marketing",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          39,
+          10
+        ],
+        "markingGuideNote": "Use the official four-stage sequence. The five-mark total is not divided into invented per-stage allowances.",
+        "expected": {
+          "page": 39,
+          "items": [
+            {
+              "id": "e1",
+              "text": "1. Product Screening"
+            },
+            {
+              "id": "e2",
+              "text": "2. Feasibility Study"
+            },
+            {
+              "id": "e3",
+              "text": "3. Prototype Development"
+            },
+            {
+              "id": "e4",
+              "text": "4. Test Marketing"
+            }
+          ],
+          "lifted": "geometry",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 39,
+            "r": [
+              0.1209523,
+              0.51194336,
+              0.82146769,
+              0.6901139
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.15119037,
+              0.33258501,
+              0.82314758,
+              0.36584351
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2016-hl-s3-q6c-ii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2016,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-limitation",
+      "section": "3",
+      "questionRef": "2016 HL Section 3 Q6(C)(ii)",
+      "questionText": "Outline one limitation of a breakeven analysis when making business decisions.",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2016 Business · Section 3 Question 6",
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.11760358,
+              0.6567696,
+              0.82994527,
+              0.68052257
+            ]
+          }
+        ],
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Business 2016 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2016 Higher Level marking scheme, PDF pp. 42, 11 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Outline one limitation for 5 marks."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Limitation",
+            "allocations": [
+              {
+                "id": "limitation",
+                "label": "Relevant limitation explained",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          42,
+          11
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 42,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Break-even analysis assumes Fixed Costs are constant – FCs can vary as output changes."
+            },
+            {
+              "id": "e3",
+              "text": "It assumes that the business knows all its costs and can break them down into fixed and variable."
+            },
+            {
+              "id": "e4",
+              "text": "Variable costs may increase/decrease as output increases – business may be able to purchase larger amounts of raw materials at lower prices (economies of scale from bulk buying)."
+            },
+            {
+              "id": "e5",
+              "text": "Assumes that firm sells all its output – in times of low demand a firm may have difficulty in selling all its products."
+            },
+            {
+              "id": "e6",
+              "text": "Assumes a firm sells all its output at a single price -firms may offer discounts for bulk purchases/ may produce more than it can sell and may have to sell the surplus at a discounted price."
+            },
+            {
+              "id": "e7",
+              "text": "Ignores the effect that a change of price may have on sales-price increase fall in demand for the product and vice versa."
+            },
+            {
+              "id": "e8",
+              "text": "Most businesses sell more than one product, so break-even becomes harder to calculate"
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 42,
+            "r": [
+              0.22844856,
+              0.33376093,
+              0.8247665,
+              0.71978337
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.19821272,
+              0.65208097,
+              0.80124974,
+              0.71028128
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2017-ol-s2-q8d",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2017,
+      "level": "ordinary",
+      "topicId": "business-4-17",
+      "conceptId": "coffee-channel-of-distribution",
+      "section": "2",
+      "questionRef": "2017 OL Section 2 Q8(D)",
+      "questionText": "Billy and Bobby’s Boutique Coffee\nBilly and Bobby recognised the popularity of coffee in Ireland. They decided to develop an Irish brand that roasts and distributes speciality coffee for a niche market. They set up Billy and Bobby’s Coffee as a partnership. Their premium coffee beans are supplied by farmers throughout the world and then roasted/produced in batches at their “roastery” in Ireland. Costs are high but the partners believe consumers are willing to pay a premium price for superior quality coffee. Billy and Bobby’s Boutique Coffee is currently sold in over 100 cafes nationwide, at markets, festivals and online direct to their consumers.\n\n(D) Illustrate, using a diagram, one channel of distribution used by Billy and Bobby’s Boutique Coffee.",
+      "totalMarks": 10,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2017 Business · Section 2 Question 8",
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.0789624,
+              0.21615202,
+              0.95426906,
+              0.49168646
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.0789624,
+              0.67102138,
+              0.95594911,
+              0.71496437
+            ]
+          }
+        ],
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Business 2017 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2017 Ordinary Level marking scheme, PDF pp. 28, 7 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Draw one channel: 10 marks, either 5 @ 2 (manufacturer, arrow, retailer, arrow, consumer) or 4 + 2 + 4 (manufacturer, arrow, consumer)."
+        ],
+        "guidance": [
+          "The scheme (page 28) prints two channels: CAFES: MANUFACTURER RETAILER CONSUMER ONLINE: MANUFACTURER CONSUMER. Through cafes: each stage and each arrow 2. Online: manufacturer 4, the arrow 2, consumer 4.",
+          "The allocation summary prints “Illustration: 10 marks (5 @ 2m) or (4m + 2m +4m)”. Whichever channel you draw, record the marks in steps of 2."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Channel diagram",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Diagram marked on the scheme’s template",
+                "maxMarks": 10,
+                "permittedMarks": [
+                  0,
+                  2,
+                  4,
+                  6,
+                  8,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          28,
+          7
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 28,
+          "items": [
+            {
+              "id": "e1",
+              "text": "CAFES: MANUFACTURER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e2",
+              "text": "RETAILER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e3",
+              "text": "CONSUMER"
+            },
+            {
+              "id": "e4",
+              "text": "ONLINE:"
+            },
+            {
+              "id": "e5",
+              "text": "MANUFACTURER",
+              "detail": [
+                "↓"
+              ]
+            },
+            {
+              "id": "e6",
+              "text": "CONSUMER"
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 28,
+            "r": [
+              0.11422428,
+              0.07126568,
+              0.93731101,
+              0.39196124
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.16629712,
+              0.75185292,
+              0.90707518,
+              0.77442039
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2018-hl-s3-q6c-iv",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2018,
+      "level": "higher",
+      "topicId": "business-3-18",
+      "conceptId": "net-annual-cash-pay",
+      "section": "3",
+      "questionRef": "2018 HL Section 3 Q6(C)(iv)",
+      "questionText": "Ben Caffrey is a manager at Fun‐Go Holidays Ltd and earns a gross annual salary of €55,000. His employer provides him with a holiday voucher worth €5,000. This is treated as income for tax purposes and is taxed accordingly.\n\nBen’s tax information is shown in the following table.\n\nPAYE\n20% on the first €34,550\n40% on the balance of his gross income.\nTax Credits\nSingle Person Tax Credit €1,650\nPAYE Tax Credit €1,650\nDependent Relative Tax Credit €70\nUSC\n0.5% on the first €12,012\n2% on the next €7,360\n4.75% on the balance of his gross income\nPRSI\nBen pays employee PRSI at 4% of his gross income\n\nCalculate each of the following (show your workings):\n(iv) Ben’s net annual take‐home pay.",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2018 Business · Section 3 Question 6",
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.08736266,
+              0.46674584,
+              0.91730793,
+              0.74465558
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.08736266,
+              0.75534442,
+              0.54937673,
+              0.77434679
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.51073555,
+              0.79216152,
+              0.84506573,
+              0.80997625
+            ]
+          }
+        ],
+        "pages": [
+          11
+        ],
+        "attribution": "SEC Business 2018 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2018 Higher Level marking scheme, PDF pp. 56 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Award 2 marks for €36,742.91. The only other accepted figure, €41,742.91, earns 1 mark."
+        ],
+        "guidance": [
+          "€55,000 − (€13,720 + €2,137.09 + €2,400) = €36,742.91. Do not add the non-cash voucher to cash take-home pay.",
+          "The official scheme specifies €41,742.91 as the only other accepted figure, for 1 mark; other incorrect answers earn 0."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Net annual take-home pay",
+            "allocations": [
+              {
+                "id": "answer",
+                "label": "Net cash pay",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          56
+        ],
+        "markingGuideNote": "Use the scheme’s exact 0/1/2 result awards. The shared taxable-income setup marks are not repeated here.",
+        "expected": {
+          "page": 56,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Gross Pay 55,000"
+            },
+            {
+              "id": "e2",
+              "text": "PAYE 13,720"
+            },
+            {
+              "id": "e3",
+              "text": "USC 2137.09"
+            },
+            {
+              "id": "e4",
+              "text": "PRSI 2,400 (18257.09)"
+            },
+            {
+              "id": "e5",
+              "text": "Net Annual Take home Pay 36,742.91"
+            },
+            {
+              "id": "e6",
+              "text": "NOTE: 41,742.91 only other figure accepted",
+              "detail": [
+                "1 mark."
+              ]
+            }
+          ],
+          "lifted": "geometry",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 56,
+            "r": [
+              0.10750521,
+              0.70790575,
+              0.9541087,
+              0.86706577
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2019-hl-s1-q10iii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2019,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-analysis-limitation",
+      "section": "1",
+      "questionRef": "2019 HL Section 1 Q10(iii)",
+      "questionText": "Outline one limitation of break-even analysis.",
+      "totalMarks": 3,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2019 Business · Section 1 Question 10",
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.71377672,
+              0.92066803,
+              0.84204276
+            ]
+          }
+        ],
+        "pages": [
+          5
+        ],
+        "attribution": "SEC Business 2019 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2019 Higher Level marking scheme, PDF pp. 17 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Outline one limitation for 3 marks."
+        ],
+        "guidance": [
+          "Part (iii) carries 3 marks in the Section 1 allocation summary (PDF page 5). The attached support-note excerpt contains only this part."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Limitation",
+            "allocations": [
+              {
+                "id": "explain",
+                "label": "Limitation outlined",
+                "maxMarks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          17
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 17,
+          "items": [
+            {
+              "id": "e2",
+              "text": "The selling price is assumed to be constant regardless of output."
+            },
+            {
+              "id": "e3",
+              "text": "Breakeven analysis assumes that all stock is sold."
+            },
+            {
+              "id": "e4",
+              "text": "Fixed Costs will only remain constant over a small range of output and assumed constant on chart."
+            },
+            {
+              "id": "e5",
+              "text": "Profits are a function of not only output, but also of other factors like technological change, improvement in management, etc., which are overlooked in this analysis."
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 17,
+            "r": [
+              0.16629712,
+              0.24111555,
+              0.79453066,
+              0.4608514
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2020-hl-s1-q3a",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2020,
+      "level": "higher",
+      "topicId": "business-5-13",
+      "conceptId": "tertiary-sector",
+      "section": "1",
+      "questionRef": "2020 HL Section 1 Q3(a)",
+      "questionText": "Eight of the top ten aviation leasing companies in the world are based in Ireland. The aviation industry is part of the tertiary sector.\n\n(a) Explain the term tertiary sector.",
+      "totalMarks": 4,
+      "paperFileid": "LC033ALP032EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2020 Business · Section 1 Question 3",
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.08736266,
+              0.06888361,
+              0.91730793,
+              0.29453682
+            ]
+          }
+        ],
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Business 2020 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2020 Higher Level marking scheme, PDF pp. 15 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Explain the term for 4 marks."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Tertiary sector",
+            "allocations": [
+              {
+                "id": "explain",
+                "label": "Explanation",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          15
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 15,
+          "items": [
+            {
+              "id": "e1",
+              "text": "The tertiary sector refers to the services industry. The services sector is the largest sector in Ireland. The aim of the sector is to provide a range of services to businesses and consumers.",
+              "detail": [
+                "E.g. financial services, medical services, transport services,",
+                "leisure services."
+              ]
+            },
+            {
+              "id": "e2",
+              "text": "Tourism is one of the most significant service sectors. It is labour intensive and a major source of employment."
+            },
+            {
+              "id": "e3",
+              "text": "The IFSC was built to attract and support companies who engage in internationally traded services such as finance, insurance, consulting and communications."
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 15,
+            "r": [
+              0.26204394,
+              0.15916002,
+              0.91379425,
+              0.36226721
+            ]
+          },
+          {
+            "p": 15,
+            "r": [
+              0.18813411,
+              0.13421703,
+              0.82644627,
+              0.15916002
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2021-ol-s2-q6c",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2021,
+      "level": "ordinary",
+      "topicId": "business-3-20",
+      "conceptId": "redundancy-package-calculation",
+      "section": "2",
+      "questionRef": "2021 OL Section 2 Q6(C)",
+      "questionText": "Dunmackey House Hotel\nDunmackey House Hotel has struggled to remain open over the past year. Aideen McNally, the Human Resource Manager, had to make seven staff redundant during this time. Aideen did not like this aspect of manpower planning and hopes they will be able to re-hire staff in the future. All staff were paid redundancy based on six weeks’ pay per year of service.\n\nTom Delaney earned €490 per week in the Hotel and worked there for 11 years. He decided to use his redundancy package to purchase a van and provide a delivery service for the local retailers in Dunmackey who were relying on online/phone in sales for survival. He needed to purchase motor insurance for business use on the van and was hoping his premium would not be too high.\n\n(C) Calculate Tom’s redundancy package from Dunmackey House Hotel.",
+      "totalMarks": 10,
+      "paperFileid": "LC033GLP033EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2021 Business · Section 2 Question 6",
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.08736266,
+              0.13301663,
+              0.91730793,
+              0.25534442
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.08736266,
+              0.35510689,
+              0.91730793,
+              0.63657957
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.08736266,
+              0.652019,
+              0.91730793,
+              0.67695962
+            ]
+          }
+        ],
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Business 2021 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2021 Ordinary Level marking scheme, PDF pp. 19 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "The correct package earns 10; if it is incorrect, good workings earn up to 8."
+        ],
+        "guidance": [
+          "Scheme: Tom will get a redundancy payment of €32,340; workings €490 × 6 weeks × 11 years = €32,340, marked 2 + 1 + 2 + 1 + 2; (If incorrect, allow up to 8 marks for good workings)."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Redundancy package",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Package calculated",
+                "maxMarks": 10,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          19
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 19,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Answer: Tom will get a redundancy payment of €32,340"
+            },
+            {
+              "id": "e2",
+              "text": "Workings: €490 × 6 weeks × 11 years = €32,340",
+              "detail": [
+                "The working steps carry 2 + 1 + 2 + 1 + 2 marks.",
+                "If incorrect, allow up to 8 marks for good workings."
+              ]
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 19,
+            "r": [
+              0.12262313,
+              0.07126568,
+              0.90875494,
+              0.25061764
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2021-hl-s3-q7bi",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2021,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-break-even-point",
+      "section": "3",
+      "questionRef": "2021 HL Section 3 Q7(B)(i)",
+      "questionText": "The entrepreneurs behind Moon Moods set up a business that produces soft, comfortable and beautiful bedding for children and babies.\n\nMoon Moods has provided the following information for their new product line:\nForecast Output (Sales) 30,000 units\nSelling Price per unit €15\nFixed Costs €200,000\nVariable Costs per unit €5\n\nIllustrate the following by means of a breakeven chart:\n(i) Breakeven point",
+      "totalMarks": 4,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2021 Business · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13657957,
+              0.93074834,
+              0.21971496
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.31353919,
+              0.81986496,
+              0.42755344
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.43705463,
+              0.60649847,
+              0.45605701
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.45486936,
+              0.34273044,
+              0.47268409
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2021 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2021 Higher Level marking scheme, PDF pp. 52, 53, 12 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Show the break-even point on a break-even chart or by calculation for 4 marks; the scheme accepts either route once. Practise the complete 25-mark chart on the Q7(B) card."
+        ],
+        "guidance": [
+          "Calculation route: 200,000 ÷ (15 − 5) = 20,000 units."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Break-even point",
+            "allocations": [
+              {
+                "id": "indicator",
+                "label": "Break-even point",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          52,
+          53,
+          12
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 53,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Break-even Point = F.C. / (S.P – V.C)"
+            },
+            {
+              "id": "e3",
+              "text": "= 200,000 / (15 – 5)"
+            },
+            {
+              "id": "e5",
+              "text": "= 20,000 units"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 52,
+            "r": [
+              0.22508902,
+              0.36464273,
+              0.83652488,
+              0.77798367
+            ]
+          },
+          {
+            "p": 53,
+            "r": [
+              0.17973527,
+              0.11758837,
+              0.61647517,
+              0.22092361
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.63159309,
+              0.40621438,
+              0.8197272,
+              0.42759408
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2021-hl-s3-q7bii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2021,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-margin-of-safety",
+      "section": "3",
+      "questionRef": "2021 HL Section 3 Q7(B)(ii)",
+      "questionText": "The entrepreneurs behind Moon Moods set up a business that produces soft, comfortable and beautiful bedding for children and babies.\n\nMoon Moods has provided the following information for their new product line:\nForecast Output (Sales) 30,000 units\nSelling Price per unit €15\nFixed Costs €200,000\nVariable Costs per unit €5\n\nIllustrate the following by means of a breakeven chart:\n(ii) Margin of safety at the forecast output",
+      "totalMarks": 4,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2021 Business · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13657957,
+              0.93074834,
+              0.21971496
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.31353919,
+              0.81986496,
+              0.42755344
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.43705463,
+              0.60649847,
+              0.45605701
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.47268409,
+              0.52249591,
+              0.49168646
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2021 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2021 Higher Level marking scheme, PDF pp. 52, 53, 12 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Show the margin of safety on a break-even chart or by calculation for 4 marks; the scheme accepts either route once. Practise the complete 25-mark chart on the Q7(B) card."
+        ],
+        "guidance": [
+          "Calculation route: 30,000 − 20,000 = 10,000 units."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Margin of safety",
+            "allocations": [
+              {
+                "id": "indicator",
+                "label": "Margin of safety",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          52,
+          53,
+          12
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 53,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Margin of Safety = Volume of Sales – BEP"
+            },
+            {
+              "id": "e2",
+              "text": "= 30,000 – 20,000 = 10,000 units"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 52,
+            "r": [
+              0.22508902,
+              0.36464273,
+              0.83652488,
+              0.77798367
+            ]
+          },
+          {
+            "p": 53,
+            "r": [
+              0.17973527,
+              0.2304257,
+              0.70382315,
+              0.27912391
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.63159309,
+              0.42640632,
+              0.8197272,
+              0.4454105
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2021-hl-s3-q7biii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2021,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-profit-at-forecast-output",
+      "section": "3",
+      "questionRef": "2021 HL Section 3 Q7(B)(iii)",
+      "questionText": "The entrepreneurs behind Moon Moods set up a business that produces soft, comfortable and beautiful bedding for children and babies.\n\nMoon Moods has provided the following information for their new product line:\nForecast Output (Sales) 30,000 units\nSelling Price per unit €15\nFixed Costs €200,000\nVariable Costs per unit €5\n\nIllustrate the following by means of a breakeven chart:\n(iii) Profit at forecast output.",
+      "totalMarks": 4,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2021 Business · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13657957,
+              0.93074834,
+              0.21971496
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.31353919,
+              0.81986496,
+              0.42755344
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.43705463,
+              0.60649847,
+              0.45605701
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.49049881,
+              0.41161253,
+              0.51068884
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2021 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2021 Higher Level marking scheme, PDF pp. 52, 53, 12 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Show the profit at forecast output on a break-even chart or by calculation for 4 marks; the scheme accepts either route once. Practise the complete 25-mark chart on the Q7(B) card."
+        ],
+        "guidance": [
+          "Calculation route: €450,000 − €350,000 = €100,000."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Profit at forecast output",
+            "allocations": [
+              {
+                "id": "indicator",
+                "label": "Profit at forecast output",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          52,
+          53,
+          12
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 53,
+          "items": [
+            {
+              "id": "e3",
+              "text": "Profit at Forecast Output:",
+              "detail": [
+                "Total Revenue 450,000",
+                "Total Costs 350,000",
+                "Answer: €100,000"
+              ]
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 52,
+            "r": [
+              0.22508902,
+              0.36464273,
+              0.83652488,
+              0.77798367
+            ]
+          },
+          {
+            "p": 53,
+            "r": [
+              0.17973527,
+              0.32307108,
+              0.84324396,
+              0.69365262
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.63159309,
+              0.4454105,
+              0.8197272,
+              0.48460662
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-s2-abq-c-ii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-5-17",
+      "conceptId": "implications-of-social-responsibility",
+      "section": "2",
+      "questionRef": "2022 HL Section 2 ABQ(C)(ii)",
+      "questionText": "Mike’s Pizza\nMike Ryan was a carpenter who retrained as a chef. In 2012 he followed his passion for pizza and established ‘Mike’s Pizza’ selling Neapolitan Wood Fire Pizza. Mike grew his business organically and has expanded by opening new restaurants in Cork and Waterford. In 2020 the business was forced to close as part of the Covid 19 restrictions. When the business was allowed to re‐open, they had to change their service model. Mike invested in an online ordering system that allowed consumers to order and make reservations via smartphones. Employees were given training in the new systems, contact tracing and new health and safety guidelines. Initially, the employees were apprehensive and weary of the new changes. Management then turned to their employees to help shape the changes. At a meeting, the employees recommended reducing the menu and also suggested creating new take‐away hatches at the business premises. A chef at the Waterford restaurant also suggested that they should source a food truck for local markets. A small team was established to work on this project.\n\nThe food truck was a huge success, the take‐away business model allowed for excellent profit margins. As a street food and casual dining culture gained popularity in Ireland, Mike decided to further grow the business and brand through franchising. He conducted a strict vetting process. He chose two franchisees to open new restaurants in Galway and Kildare under a franchise business model. Legal advice was sought to ensure his franchise agreement clarified procedures, regulations, fees and profits.\n\nIt is very important for Mike to maintain the values of ‘Mike’s Pizza’ whilst managing the growth of the business. He believes in treating people fairly. Whilst many competitors in the industry experienced staff shortages, ‘Mike’s Pizza’ has attracted and retained a loyal, enthusiastic team of staff. Mike also insisted on sourcing high quality organic raw materials. He always endeavours to source his ingredients from sustainable producers. Building relationships has been vital to funding expansion. Mike maintains open and regular communications with his investors. Mike also runs competitions on social media to reward his customers who like and share his content.\n\n(ii) Analyse one implication for Mike of the business meeting its social responsibilities.",
+      "totalMarks": 3,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "CASE STUDY",
+        "title": "Mike’s Pizza",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.08736266,
+              0.1567696,
+              0.91562788,
+              0.70902613
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.13440409,
+              0.85985748,
+              0.90218747,
+              0.88004751
+            ]
+          }
+        ],
+        "pages": [
+          2
+        ],
+        "attribution": "SEC Business 2022 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the case study and return to the question when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 27, 5 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "case-study-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "The scheme awards 3 marks for analysis of one implication."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Implication",
+            "allocations": [
+              {
+                "id": "analyse",
+                "label": "Analysis",
+                "maxMarks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          27,
+          5
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 27,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Higher production costs",
+              "detail": [
+                "Businesses that produce sustainable products could face higher costs due",
+                "to employees are paid fairly and a fair price for materials is paid etc."
+              ]
+            },
+            {
+              "id": "e2",
+              "text": "Training must be provided",
+              "detail": [
+                "Regular staff training must be provided to ensure that employees",
+                "understand their social responsibilities in the business. This training",
+                "reduces productivity as the employees are not working during this time."
+              ]
+            },
+            {
+              "id": "e3",
+              "text": "Easier to attract investment",
+              "detail": [
+                "Some investors will now only invest in businesses who meet their ethical,",
+                "social and environmental responsibilities. More and more investment firms",
+                "are conscious of reputation damage and want to avoid scandal."
+              ]
+            },
+            {
+              "id": "e4",
+              "text": "Recruitment and retention",
+              "detail": [
+                "Firms who treat employees fairly and behave in an ethical manner benefit",
+                "from low staff turnover. This reduces costs of recruitment and training.",
+                "Employees tend to remain in ethical firms and it can be easier to attract",
+                "new employees also."
+              ]
+            },
+            {
+              "id": "e5",
+              "text": "Customer Loyalty",
+              "detail": [
+                "Consumers are now much more aware of the impact of their purchasing",
+                "decisions. More and more companies are seeing customers demand better",
+                "standards and see the benefits of being more socially responsible.",
+                "Socially responsible firms have extremely loyal customers."
+              ]
+            },
+            {
+              "id": "e6",
+              "text": "Increased Profits",
+              "detail": [
+                "As a result of the business meeting their social responsibility they may",
+                "generate positive public relations, which can promote the business,",
+                "resulting in increased sales. This increase in sales revenue will generate",
+                "higher profits for the business."
+              ]
+            },
+            {
+              "id": "e7",
+              "text": "Legislative requirements",
+              "detail": [
+                "In meeting certain social responsibilities, legislative requirements will also",
+                "be met, for example minimum wage. As the business is compliant with laws",
+                "they avoid investigation and penalties."
+              ]
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 27,
+            "r": [
+              0.08734798,
+              0.09502091,
+              0.94235032,
+              0.80055114
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1511792,
+              0.47629229,
+              0.81468789,
+              0.52380275
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2023-hl-s3-q1bii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2023,
+      "level": "higher",
+      "topicId": "business-0-13",
+      "conceptId": "right-to-cancel",
+      "section": "3",
+      "questionRef": "2023 HL Section 3 Q1(B)(ii)",
+      "questionText": "The Consumer Rights Directive and EU regulations enhanced consumer rights in Ireland.\nEU regulations now clarify ‘Your right to cancel’. Adapted from commission.europa.eu\n\n(ii) Explain the ‘right to cancel’ (cooling off period) for consumers in Ireland.",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2023 Business · Section 3 Question 1",
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.53206651,
+              0.91562788,
+              0.59738717
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.13608414,
+              0.64251781,
+              0.7980243,
+              0.66508314
+            ]
+          }
+        ],
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Business 2023 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2023 Higher Level marking scheme, PDF pp. 33, 8 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Explain the right for 2 marks."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Right to cancel",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Explanation",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          33,
+          8
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 33,
+          "items": [
+            {
+              "id": "e1",
+              "text": "You have the right to a cooling-off period of 14 days if you buy something from a distance, for example:"
+            },
+            {
+              "id": "e2",
+              "text": "Online (web shop or online selling platform)"
+            },
+            {
+              "id": "e3",
+              "text": "Telephone"
+            },
+            {
+              "id": "e4",
+              "text": "Door-to-door selling with a value of €50 or more"
+            },
+            {
+              "id": "e5",
+              "text": "Street trade with a value of €50 or more"
+            },
+            {
+              "id": "e6",
+              "text": "A sales party or a sales demonstration with a value of €50 or more"
+            },
+            {
+              "id": "e8",
+              "text": "The cooling off period ends 14 days after you receive the goods or service. For doorstep sales, you have 30 days from when the contract was agreed to cancel."
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 33,
+            "r": [
+              0.09408286,
+              0.44536817,
+              0.90890768,
+              0.74584323
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.1512046,
+              0.51662708,
+              0.83666548,
+              0.55819477
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2025-hl-s2-abq-b-ii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2025,
+      "level": "higher",
+      "topicId": "business-2-13",
+      "conceptId": "improving-management-control",
+      "section": "2",
+      "questionRef": "2025 HL Section 2 ABQ(B)(ii)",
+      "questionText": "Inis Bia\nInis Bia was founded by Trisha Owens in 2020. Trisha was a chef in a restaurant and noticed a change in consumer tastes. Trisha made the decision to set up her own business after she was made redundant. She opted to convert her shed into a mini factory to start producing healthy readymade meals. Inis Bia’s products became popular. Trisha decided to move to a commercial premises as her products were now being sold nationwide.\n\nAs Inis Bia grew, the business was faced with challenges. There was an issue as a large customer went into liquidation and failed to pay their outstanding invoices. The consistency of the meals was also a problem as Inis Bia had to change vegetable suppliers to meet with the increased demand. The variation in the consistency of the product caused Inis Bia to miss out on a major contract with a UK multiple. The business was trying to ensure production kept up with large orders from Irish supermarkets. Trisha was struggling to keep accurate records and was worried the business was overspending. She knew she would need to expand the product range offered by Inis Bia in order to stay ahead of competitors. Trisha knew she needed to recruit more staff.\n\nTo facilitate the expansion, Trisha appointed Michael Walsh as Human Resources manager. Michael was responsible for ensuring Inis Bia sourced the correct numbers of talented employees to achieve the expansion plans. They advertised positions on recruitment websites and in national and local newspapers. He introduced a ‘buddy system’ where each new member of staff were partnered with an existing employee to learn more about the different aspects of the business. Employees also now meet with the Human Resources manager on a regular basis. Incentives have also been introduced such as a loyalty payment for employees who remain at the business for more than three years. Employees were also educated on the fundamentals of teamwork at a recent workshop. An employee was recently appointed as project leader to expand, improve and develop the vegan range of products Inis Bia offer.\n\n(ii) Recommend how one type of control could be improved at Inis Bia.",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "CASE STUDY",
+        "title": "Inis Bia",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.08736266,
+              0.16627078,
+              0.91562788,
+              0.69239905
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.13440409,
+              0.79334917,
+              0.75266292,
+              0.81828979
+            ]
+          }
+        ],
+        "pages": [
+          2
+        ],
+        "attribution": "SEC Business 2025 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the case study and return to the question when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2025 Higher Level marking scheme, PDF pp. 22, 6 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "case-study-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "The scheme awards 2 marks for one recommendation."
+        ],
+        "guidance": [
+          "The printed recommendations are grouped under Credit Control, Quality Control, Stock Control and Finance Control. A heading alone is not a recommendation."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Recommendation",
+            "allocations": [
+              {
+                "id": "recommend",
+                "label": "Recommendation",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          22,
+          6
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 22,
+          "items": [
+            {
+              "id": "e2",
+              "text": "Interest payments or discounts"
+            },
+            {
+              "id": "e3",
+              "text": "Check Creditworthiness"
+            },
+            {
+              "id": "e4",
+              "text": "Limits on credit sales"
+            },
+            {
+              "id": "e6",
+              "text": "Quality Circles"
+            },
+            {
+              "id": "e7",
+              "text": "TQM"
+            },
+            {
+              "id": "e8",
+              "text": "Zero defect approach"
+            },
+            {
+              "id": "e9",
+              "text": "Quality Assurance"
+            },
+            {
+              "id": "e11",
+              "text": "Buffer Stock"
+            },
+            {
+              "id": "e12",
+              "text": "Just in time"
+            },
+            {
+              "id": "e13",
+              "text": "Electronic Data Interchange"
+            },
+            {
+              "id": "e15",
+              "text": "Budgets"
+            },
+            {
+              "id": "e16",
+              "text": "Cash Flow Forecast"
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 22,
+            "r": [
+              0.08400256,
+              0.08313539,
+              0.94418875,
+              0.49406176
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.16464501,
+              0.30522565,
+              0.82154502,
+              0.34204276
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2025-hl-s3-q6ciii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2025,
+      "level": "higher",
+      "topicId": "business-3-18",
+      "conceptId": "prsi-calculation",
+      "section": "3",
+      "questionRef": "2025 HL Section 3 Q6(C)(iii)",
+      "questionText": "Gemma is a manager at The Royal Oak Hotel and earns a gross annual salary of €55,000. Her employer provides her with a Benefit in Kind worth €20,000. This is treated as income for tax purposes and is taxed accordingly.\n\nPAYE\n20% on the first €44,000\n40% on the balance of her gross income.\nTax Credits\nSingle person Tax Credit €1,875 Employee Tax Credit €2,000\nUSC\n0.5% on the first €12,012\n2% on the next €9,281\n3% on the balance\nPRSI\n4% of her gross income\n\nCalculate each of the following for Gemma. (show your workings)\n(iii) The total amount of PRSI paid",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2025 Business · Section 3 Question 6",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.38954869,
+              0.91562788,
+              0.75059382
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.76009501,
+              0.64849975,
+              0.78266033
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.83016627,
+              0.47041432,
+              0.85273159
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2025 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2025 Higher Level marking scheme, PDF pp. 45, 10 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Award the two published PRSI marks."
+        ],
+        "guidance": [
+          "The published PRSI answer is €3,000 for 2 marks. This figure is not shaded for own-figure credit."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "PRSI",
+            "allocations": [
+              {
+                "id": "answer",
+                "label": "Total PRSI paid: 0·04 x 75,000 = 3,000",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          45,
+          10
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 45,
+          "items": [
+            {
+              "id": "e1",
+              "text": "The total amount of PRSI paid: 3,000",
+              "detail": [
+                "0·04 × 75,000 = 3,000."
+              ]
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 45,
+            "r": [
+              0.12264373,
+              0.65083135,
+              0.95090895,
+              0.72921615
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.11760358,
+              0.28859857,
+              0.86522635,
+              0.30760095
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2025-hl-s3-q8ciii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2025,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-profit-at-forecast-output",
+      "section": "3",
+      "questionRef": "2025 HL Section 3 Q8(C)(iii)",
+      "questionText": "Proctor and Gamble’s (P&G) brands include Pampers, Ariel, Gillette and Head & Shoulders.\n\nP&G have provided the following information for their new product line.\nForecast Output (Sales) 200,000 units\nSelling Price per unit €10\nFixed Costs €600,000\nVariable Costs per unit €5\n\nIllustrate the following by means of a breakeven chart:\n(iii) Profit at forecast output.",
+      "totalMarks": 4,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2025 Business · Section 3 Question 8",
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.10926366,
+              0.91562788,
+              0.33729216
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.49643705,
+              0.91730793,
+              0.66270784
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.66864608,
+              0.56281714,
+              0.6912114
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.77078385,
+              0.4368133,
+              0.79334917
+            ]
+          }
+        ],
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Business 2025 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2025 Higher Level marking scheme, PDF pp. 51, 11 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Show the profit at forecast output on a break-even chart or by calculation for 4 marks; the scheme accepts either route once."
+        ],
+        "guidance": [
+          "Calculation route: Profit at forecast output = 2,000,000 - (600,000 + 1,000,000) = €400,000."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Profit at forecast output",
+            "allocations": [
+              {
+                "id": "indicator",
+                "label": "Profit at forecast output",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          51,
+          11
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 51,
+          "items": [
+            {
+              "id": "e5",
+              "text": "Profit at forecast output = 2,000,000 - (600,000 + 1,000,000)",
+              "detail": [
+                "= €400,000"
+              ]
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 51,
+            "r": [
+              0.18984578,
+              0.22565321,
+              0.80810461,
+              0.50475059
+            ]
+          },
+          {
+            "p": 51,
+            "r": [
+              0.1444844,
+              0.68289786,
+              0.70898159,
+              0.74584323
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.72410205,
+              0.49643705,
+              0.87194655,
+              0.51543943
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-deferred-s2-abq-b-i",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-4-17",
+      "conceptId": "public-relations-term",
+      "section": "2",
+      "questionRef": "2022 HL Section 2 ABQ(B)(i) — Deferred sitting",
+      "questionText": "West Shore Adventure Centre\nWest Shore Adventure Centre in Kilshee is an outdoor activity centre, run by Thomas and Martha Farrell, two surfers who turned their hobby into a business ten years ago. The centre provides a range of outdoor activities, including stand up paddle boarding, surfing, kayaking and hill walking. It caters for a wide range of clients including companies, clubs, students and tourists. The business has grown over the years and now has seven full time employees. Additional part time students are employed for the summer months from the surrounding areas. The centre owns a building which has a restaurant and accommodation for fifty residential guests. Thomas and Martha invested heavily in purchasing the most modern and safe equipment for their customers. They own two jeeps that are used to transport the equipment to the various activity locations.\n\nThe policy of the centre is to provide value for money: the price of residential visits includes three meals a day and a supervised activity programme. They have established a good reputation as they source most of their food products from local producers. They have a contract with the local bus company to transport guests to and from the train station. The Adventure Centre works with the community in protecting nearby walkways from overuse. They have also helped to revive Kilshee by volunteering to help with community clean‐ups. Recently Emma Hughes, TV celebrity and West Shore Adventure Centre Ambassador with 130,000 Instagram followers, posted a photo asking people to get involved at the weekly community clean‐up. The business is renowned for sponsoring the local GAA teams.\n\nWest Shore Adventure Centre was affected by the COVID‐19 pandemic. As a result of national restrictions and high unemployment rates, bookings decreased. To survive the business had to avail of government supports during the pandemic. As the economy recovered and COVID‐19 restrictions were eased, sales and bookings have increased. The level of growth in the economy surpassed Thomas and Martha’s expectations. This, coupled with availability of low‐cost credit from financial institutions has encouraged them to expand the business. However, surging costs has highlighted the need to raise prices in order to reach their profit forecasts.\n\n(B) (i) Explain the term Public Relations (PR).",
+      "totalMarks": 6,
+      "paperFileid": "LC033ALP041EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "CASE STUDY",
+        "title": "West Shore Adventure Centre",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.08736266,
+              0.15558195,
+              0.91730793,
+              0.70546318
+            ]
+          },
+          {
+            "p": 2,
+            "r": [
+              0.08736266,
+              0.75890736,
+              0.51913581,
+              0.77909739
+            ]
+          }
+        ],
+        "pages": [
+          2
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the case study and return to the question when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 12, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "case-study-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Explain the term for 6 marks."
+        ],
+        "guidance": [
+          "The scheme prints the part at “6 marks” with no split.",
+          "Link: “volunteering to help with local community clean ups”"
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Public Relations (PR)",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Explanation",
+                "maxMarks": 6,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          12
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 12,
+          "items": [
+            {
+              "id": "e1",
+              "text": "A marketing technique used to create a positive public image",
+              "detail": [
+                "for a business and the products or services it sells. It aims to generate positive publicity for the firm with stakeholders such as consumers and the local community. It includes defending the business against any criticism it faces and building a favourable reputation in the long run."
+              ]
+            },
+            {
+              "id": "e2",
+              "text": "It refers to all activities",
+              "detail": [
+                "e.g. press conferences/sponsorship related to creating a good public image for the product or service amongst its stakeholders. It aims to achieve favourable publicity and build a good corporate image for the business in the public eye in the long run. The activity may be carried out by the company’s own Public Relations Officer (PRO) or by a specialist PR agency."
+              ]
+            }
+          ],
+          "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 12,
+            "r": [
+              0.09744297,
+              0.06294537,
+              0.90890768,
+              0.37292162
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7ai",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "net-profit-margin-calculation",
+      "section": "3",
+      "questionRef": "2022 HL Section 3 Q7(A)(i) — Deferred sitting",
+      "questionText": "McCann Ltd is in the services industry, they provided the following financial information in 2021.\nSales €155,000\nCurrent Assets (includes closing stock €21,360) €79,920\nCurrent Liabilities €54,200\nLong Term Loan €180,000\nGross Profit €68,200\nNet Profit €33,150\nOrdinary Share Capital €300,000\nRetained Earnings €30,000\n\nService Industry Average 2021\nNet Profit Margin: 22%\nReturn on Investment: 10.1%\nCurrent Ratio: 1.8:1\nAcid Test Ratio: 1.2:1\n\nCalculate the following for McCann Ltd:\n(i) Net Profit Margin",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP041EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2022 Business deferred · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13182898,
+              0.91562788,
+              0.39548694
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.40142518,
+              0.48385473,
+              0.42042755
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.42042755,
+              0.34777059,
+              0.43705463
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 35, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Calculate the ratio for 5 marks."
+        ],
+        "guidance": [
+          "The scheme prints “5 marks” beside each of the four ratios, with no split."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Net Profit Margin",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Ratio",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          35
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 35,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Net Profit / Sales × 100 / 1"
+            },
+            {
+              "id": "e3",
+              "text": "33,150 / 155,000 × 100 / 1"
+            },
+            {
+              "id": "e2",
+              "text": "= 21.4%"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13440409,
+              0.18764846,
+              0.76442328,
+              0.30047506
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "return-on-investment-calculation",
+      "section": "3",
+      "questionRef": "2022 HL Section 3 Q7(A)(ii) — Deferred sitting",
+      "questionText": "McCann Ltd is in the services industry, they provided the following financial information in 2021.\nSales €155,000\nCurrent Assets (includes closing stock €21,360) €79,920\nCurrent Liabilities €54,200\nLong Term Loan €180,000\nGross Profit €68,200\nNet Profit €33,150\nOrdinary Share Capital €300,000\nRetained Earnings €30,000\n\nService Industry Average 2021\nNet Profit Margin: 22%\nReturn on Investment: 10.1%\nCurrent Ratio: 1.8:1\nAcid Test Ratio: 1.2:1\n\nCalculate the following for McCann Ltd:\n(ii) Return on Investment",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP041EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2022 Business deferred · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13182898,
+              0.91562788,
+              0.39548694
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.40142518,
+              0.48385473,
+              0.42042755
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.43824228,
+              0.38137161,
+              0.45486936
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 35, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Calculate the ratio for 5 marks."
+        ],
+        "guidance": [
+          "The scheme prints “5 marks” beside each of the four ratios, with no split."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Return on Investment",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Ratio",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          35
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 35,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Net Profit / Capital Employed × 100 / 1"
+            },
+            {
+              "id": "e2",
+              "text": "33,150 / (300,000 + 30,000 + 180,000) × 100 / 1 = 6.5%"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13104399,
+              0.32660333,
+              0.75938312,
+              0.43942993
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aiii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "current-ratio-calculation",
+      "section": "3",
+      "questionRef": "2022 HL Section 3 Q7(A)(iii) — Deferred sitting",
+      "questionText": "McCann Ltd is in the services industry, they provided the following financial information in 2021.\nSales €155,000\nCurrent Assets (includes closing stock €21,360) €79,920\nCurrent Liabilities €54,200\nLong Term Loan €180,000\nGross Profit €68,200\nNet Profit €33,150\nOrdinary Share Capital €300,000\nRetained Earnings €30,000\n\nService Industry Average 2021\nNet Profit Margin: 22%\nReturn on Investment: 10.1%\nCurrent Ratio: 1.8:1\nAcid Test Ratio: 1.2:1\n\nCalculate the following for McCann Ltd:\n(iii) Current Ratio",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP041EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2022 Business deferred · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13182898,
+              0.91562788,
+              0.39548694
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.40142518,
+              0.48385473,
+              0.42042755
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.45605701,
+              0.31416957,
+              0.47268409
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 35, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Calculate the ratio for 5 marks."
+        ],
+        "guidance": [
+          "The scheme prints “5 marks” beside each of the four ratios, with no split."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Current Ratio",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Ratio",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          35
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 35,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Current Assets: Current Liabilities"
+            },
+            {
+              "id": "e2",
+              "text": "79,920: 54,200"
+            },
+            {
+              "id": "e3",
+              "text": "= 1.47:1"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13776419,
+              0.46555819,
+              0.76106317,
+              0.56175772
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aiv",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "acid-test-ratio-calculation",
+      "section": "3",
+      "questionRef": "2022 HL Section 3 Q7(A)(iv) — Deferred sitting",
+      "questionText": "McCann Ltd is in the services industry, they provided the following financial information in 2021.\nSales €155,000\nCurrent Assets (includes closing stock €21,360) €79,920\nCurrent Liabilities €54,200\nLong Term Loan €180,000\nGross Profit €68,200\nNet Profit €33,150\nOrdinary Share Capital €300,000\nRetained Earnings €30,000\n\nService Industry Average 2021\nNet Profit Margin: 22%\nReturn on Investment: 10.1%\nCurrent Ratio: 1.8:1\nAcid Test Ratio: 1.2:1\n\nCalculate the following for McCann Ltd:\n(iv) Acid Test Ratio",
+      "totalMarks": 5,
+      "paperFileid": "LC033ALP041EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2022 Business deferred · Section 3 Question 7",
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.13182898,
+              0.91562788,
+              0.39548694
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.08736266,
+              0.40142518,
+              0.48385473,
+              0.42042755
+            ]
+          },
+          {
+            "p": 8,
+            "r": [
+              0.13608414,
+              0.47387173,
+              0.32256982,
+              0.49049881
+            ]
+          }
+        ],
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Higher Level marking scheme, PDF pp. 35, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Calculate the ratio for 5 marks."
+        ],
+        "guidance": [
+          "The scheme prints “5 marks” beside each of the four ratios, with no split."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Acid Test Ratio",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Ratio",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          35
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 35,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Current Assets – Closing Stock: Current Liabilities"
+            },
+            {
+              "id": "e2",
+              "text": "79,920 – 21,360: 54,200"
+            },
+            {
+              "id": "e3",
+              "text": "58,560: 54,200"
+            },
+            {
+              "id": "e4",
+              "text": "= 1.08:1"
+            }
+          ],
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13776419,
+              0.57007126,
+              0.75770307,
+              0.70071259
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2022-ol-deferred-s2-q9ei",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2022,
+      "level": "ordinary",
+      "topicId": "business-4-17",
+      "conceptId": "advertising-medium-choice",
+      "section": "2",
+      "questionRef": "2022 OL Section 2 Q9(E)(i) — Deferred sitting",
+      "questionText": "Patches Ltd manufactures children’s clothing which is sold under a brand name. Up until 2019 it operated as a partnership, but then changed to a private company limited by shares (Ltd). As well as selling children’s clothing, the company is now diversifying into other products. After doing some market research, it has just produced a new baby car seat.\n\n(i) Choose one suitable advertising medium to bring the new baby car seat to the attention of consumers.",
+      "totalMarks": 5,
+      "paperFileid": "LC033GLP033EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2022 Business deferred · Section 2 Question 9",
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.13539192,
+              0.75770307,
+              0.25415677
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.76274322,
+              0.11638955,
+              0.91394783,
+              0.25296912
+            ]
+          },
+          {
+            "p": 10,
+            "r": [
+              0.08736266,
+              0.44774347,
+              0.85178594,
+              0.48931116
+            ]
+          }
+        ],
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Business 2022 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2022 Ordinary Level marking scheme, PDF pp. 30, 7, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "One medium: 5 marks."
+        ],
+        "guidance": [
+          "Accept any appropriate answer such as those in part (ii).",
+          "The additional media named in the support notes include local newspapers, Internet/social media, radio, cinema, posters and billboards, and direct mail/flyers. This part asks for the medium only."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Medium",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Medium",
+                "maxMarks": 5,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV-deferred",
+        "schemePages": [
+          30,
+          7
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 30,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Television"
+            },
+            {
+              "id": "e3",
+              "text": "newspapers"
+            },
+            {
+              "id": "e4",
+              "text": "magazines"
+            },
+            {
+              "id": "e5",
+              "text": "Local newspapers"
+            },
+            {
+              "id": "e6",
+              "text": "Internet/Social media"
+            },
+            {
+              "id": "e7",
+              "text": "Radio"
+            },
+            {
+              "id": "e8",
+              "text": "Cinema"
+            },
+            {
+              "id": "e9",
+              "text": "Posters and billboards"
+            },
+            {
+              "id": "e10",
+              "text": "Direct mail/flyers"
+            }
+          ],
+          "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 30,
+            "r": [
+              0.2234468,
+              0.09738717,
+              0.89210716,
+              0.1543943
+            ]
+          },
+          {
+            "p": 30,
+            "r": [
+              0.08400256,
+              0.04869359,
+              0.79970435,
+              0.08669834
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.10080307,
+              0.86698337,
+              0.77450358,
+              0.88836105
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2023-hl-deferred-s1-q7i",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2023,
+      "level": "higher",
+      "topicId": "business-5-16",
+      "conceptId": "community-development-organisation",
+      "section": "1",
+      "questionRef": "2023 HL Section 1 Q7(i) — Deferred sitting",
+      "questionText": "(i) Identify one example of a community development organisation.",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP032EV-deferred",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2023 Business deferred · Section 1 Question 7",
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.08736266,
+              0.06413302,
+              0.91562788,
+              0.17814727
+            ]
+          }
+        ],
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Business 2023 examination paper, deferred examination — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2023 Higher Level marking scheme, PDF pp. 11, 4, deferred examination — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-11-19"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Identify one organisation: 2 marks."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Organisation",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Organisation",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV-deferred",
+        "schemePages": [
+          11,
+          4
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 11,
+          "items": [
+            {
+              "id": "e1",
+              "text": "• Area Partnership Companies (APCs)"
+            },
+            {
+              "id": "e2",
+              "text": "• LEADER"
+            },
+            {
+              "id": "e3",
+              "text": "• Local Enterprise Office (LEOs)"
+            }
+          ],
+          "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 11,
+            "r": [
+              0.22512685,
+              0.10451306,
+              0.91730793,
+              0.18052257
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.15456471,
+              0.54038005,
+              0.75602302,
+              0.55819477
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2010-ol-s2-q3ai",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2010,
+      "level": "ordinary",
+      "topicId": "business-5-15",
+      "conceptId": "live-register-bar-chart",
+      "additionalTopicIds": [
+        "business-2-12"
+      ],
+      "section": "2",
+      "questionRef": "2010 OL Section 2 Q3(A)(i)",
+      "questionText": "The following table shows Unemployment Rates from November 2007 to May 2009.\n| November 2007 | May 2008 | November 2008 | May 2009\nTotal persons on the Live Register | 150,000 | 200,000 | 250,000 | 400,000\n\n(A) (i) Draw a bar chart to represent the above information.",
+      "practiceFocus": "2010 OL Section 2 Q3(A)(i) only.",
+      "totalMarks": 10,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "QUESTION PAPER",
+        "title": "2010 Business · Section 2 Question 3",
+        "displayInline": true,
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.08,
+              0.54,
+              0.94,
+              0.704
+            ]
+          }
+        ],
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Business 2010 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2010 Ordinary Level marking scheme, PDF pp. 5, 14 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Title 2 and each of the four bars 2."
+        ],
+        "guidance": [
+          "The allocation summary prints “Bar Chart: Title 2 marks 4 bars @ 2 marks each”. The scheme’s chart (page 14) is titled “Unemployment Rates Nov 07 - May 09”."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Bar chart",
+            "allocations": [
+              {
+                "id": "entry-1",
+                "label": "Title",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "entry-2",
+                "label": "Bar: November 2007",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "entry-3",
+                "label": "Bar: May 2008",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "entry-4",
+                "label": "Bar: November 2008",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "entry-5",
+                "label": "Bar: May 2009",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          14,
+          5
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "schemeRegions": [
+          {
+            "p": 14,
+            "r": [
+              0.205,
+              0.12,
+              0.79,
+              0.31
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.08,
+              0.135,
+              0.88,
+              0.186
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2012-hl-s1-q10ii",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2012,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "profit-at-forecast-2012",
+      "section": "1",
+      "questionRef": "2012 HL Section 1 Q10(ii)",
+      "questionText": "Break-even chart\n\nAnswer the following questions in the Answer Box below.\n\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+      "practiceFocus": "2012 HL Section 1 Q10(ii) only.",
+      "totalMarks": 2,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "QUESTION PAPER",
+        "title": "2012 Business · Section 1 Question 10",
+        "displayInline": true,
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04536138,
+              0.43824228,
+              0.58633785,
+              0.84679335
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.60985857,
+              0.45605701,
+              0.90218747,
+              0.49287411
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.60985857,
+              0.54750594,
+              0.88706701,
+              0.58313539
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.58633785,
+              0.68527316,
+              0.96266931,
+              0.74821853
+            ]
+          }
+        ],
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Business 2012 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2012 Higher Level marking scheme, PDF pp. 16, 5 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Profit: 2 marks."
+        ],
+        "guidance": [
+          "Scheme answer box (page 16): Profit at Forecast €125,000. The published allocation for Q10(ii) is 2 marks."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Profit at forecast sales",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Component 1",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          16,
+          5
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 16,
+          "items": [
+            {
+              "id": "e1",
+              "text": "Profit at Forecast € 125,000"
+            }
+          ],
+          "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 16,
+            "r": [
+              0.04535711,
+              0.31595576,
+              0.59132234,
+              0.74475286
+            ]
+          },
+          {
+            "p": 16,
+            "r": [
+              0.61988052,
+              0.57964816,
+              0.93570041,
+              0.64022615
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.3846955,
+              0.67704806,
+              0.50060812,
+              0.69248951
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2013-hl-s1-q4",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2013,
+      "level": "higher",
+      "topicId": "business-3-16",
+      "conceptId": "business-true-false",
+      "additionalTopicIds": [
+        "business-4-15",
+        "business-5-14",
+        "business-3-19"
+      ],
+      "section": "1",
+      "questionRef": "2013 HL Section 1 Q4",
+      "questionText": "Write True or False after each of these statements.\n1. Batch Production is used when making a single, one off, unique product.\n2. In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from limited liability.\n5. When a company’s equity capital is greater than its debt capital it has low gearing.",
+      "totalMarks": 10,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2013 Business · Section 1 Question 4",
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.09240281,
+              0.06532067,
+              0.86186624,
+              0.29453682
+            ]
+          }
+        ],
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Business 2013 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2013 Higher Level marking scheme, PDF pp. 12, 5 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Answer all five statements. Apply the published 3 + 3 + 2 + 1 + 1 sequence across correct answers."
+        ],
+        "guidance": [
+          "Answers in printed order: False; False; True; False; True.",
+          "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks respectively. The shared sequence is not a fixed mark value assigned to each statement."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Correct answers",
+            "allocations": [
+              {
+                "id": "correct",
+                "label": "Total from the published 3 + 3 + 2 + 1 + 1 sequence",
+                "maxMarks": 10,
+                "permittedMarks": [
+                  0,
+                  3,
+                  6,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          12,
+          5
+        ],
+        "markingGuideNote": "Use the published answer key and the cumulative mark sequence above. Each correct statement or match counts once.",
+        "expected": {
+          "page": 12,
+          "lifted": "slice",
+          "presentation": "reference",
+          "items": [
+            {
+              "id": "e2",
+              "text": "Batch Production is used when making a single, one off, unique product. — False"
+            },
+            {
+              "id": "e3",
+              "text": "In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first instalment is made. — False"
+            },
+            {
+              "id": "e4",
+              "text": "A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors. — True"
+            },
+            {
+              "id": "e5",
+              "text": "A sole trader is an ownership structure that benefits from limited liability. — False"
+            },
+            {
+              "id": "e6",
+              "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 12,
+            "r": [
+              0.11591262,
+              0.29219969,
+              0.88362373,
+              0.51075555
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.14111101,
+              0.52144579,
+              0.86010523,
+              0.57370914
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2013-ol-s1-q3",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2013,
+      "level": "ordinary",
+      "topicId": "business-1-5",
+      "conceptId": "reasons-to-become-entrepreneur",
+      "section": "1",
+      "questionRef": "2013 OL Section 1 Q3",
+      "questionText": "Outline three reasons why a person would consider becoming an entrepreneur:",
+      "totalMarks": 10,
+      "paperFileid": "LC033GLP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2013 Business · Section 1 Question 3",
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09240281,
+              0.66864608,
+              0.95762916,
+              0.78978622
+            ]
+          }
+        ],
+        "pages": [
+          2
+        ],
+        "attribution": "SEC Business 2013 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2013 Ordinary Level marking scheme, PDF pp. 9, 4 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Outline three reasons. The published sequence is 4 + 3 + 3."
+        ],
+        "guidance": [
+          "Scheme examples (page 9): Own boss / self-employed / independent / own decisions; To make money/profit; To be successful/have power.",
+          "For 0, 1, 2 or 3 correct reasons, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Correct answers",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Total from the published sequence",
+                "maxMarks": 10,
+                "permittedMarks": [
+                  0,
+                  4,
+                  7,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033GLP000EV",
+        "schemePages": [
+          9,
+          4
+        ],
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
+        "expected": {
+          "page": 9,
+          "items": [
+            {
+              "id": "e4",
+              "text": "Own boss / self‐employed / independent / own decisions"
+            },
+            {
+              "id": "e5",
+              "text": "To make money/profit"
+            },
+            {
+              "id": "e6",
+              "text": "To be successful/have power"
+            },
+            {
+              "id": "e7",
+              "text": "To challenge themselves and get the satisfaction of succeeding"
+            },
+            {
+              "id": "e8",
+              "text": "The satisfaction of taking a risk"
+            },
+            {
+              "id": "e9",
+              "text": "To create employment"
+            },
+            {
+              "id": "e10",
+              "text": "To continue family tradition."
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 9,
+            "r": [
+              0.10919305,
+              0.34683865,
+              0.88530362,
+              0.51075555
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.10919305,
+              0.3610923,
+              0.87186448,
+              0.40385323
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2015-hl-s1-q7a",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2015,
+      "level": "higher",
+      "topicId": "business-5-15",
+      "conceptId": "exchange-rate",
+      "section": "1",
+      "questionRef": "2015 HL Section 1 Q7(a)",
+      "questionText": "Explain the term exchange rate.",
+      "totalMarks": 6,
+      "paperFileid": "LC033ALP000EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2015 Business · Section 1 Question 7",
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.71615202,
+              0.94754885,
+              0.74346793
+            ]
+          }
+        ],
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Business 2015 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2015 Higher Level marking scheme, PDF pp. 13, 5 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Explain the term for 6 marks (3 + 3)."
+        ],
+        "guidance": [],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Exchange rate",
+            "allocations": [
+              {
+                "id": "component-1",
+                "label": "Component 1",
+                "maxMarks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "component-2",
+                "label": "Component 2",
+                "maxMarks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          13,
+          5
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 13,
+          "items": [
+            {
+              "id": "e1",
+              "text": "This is the price of one currency expressed in terms of another currency."
+            }
+          ]
+        },
+        "schemeRegions": [
+          {
+            "p": 13,
+            "r": [
+              0.1931877,
+              0.64854077,
+              0.81978779,
+              0.72099679
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.05879626,
+              0.60696765,
+              0.32253946,
+              0.6235969
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-2023-hl-s3-q8c",
+      "subjectId": "business",
+      "source": "sec",
+      "kind": "rubric",
+      "year": 2023,
+      "level": "higher",
+      "topicId": "business-3-19",
+      "conceptId": "breakeven-chart-complete",
+      "section": "3",
+      "questionRef": "2023 HL Section 3 Q8(C)",
+      "questionText": "MJ Sports produce products aimed at Hurling and Camogie players. MJ Sports have provided the following information for their new product line:\nForecast Output (Sales) 8,000 units\nSelling Price per unit €20\nFixed Costs €40,000\nVariable Costs per unit €10\n\nIllustrate the following by means of a breakeven chart:\n(i) Breakeven point\n(ii) Margin of safety at the forecast output\n(iii) Profit at forecast output.",
+      "totalMarks": 25,
+      "paperFileid": "LC033ALP041EV",
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "QUESTION PAPER",
+        "title": "2023 Business · Section 3 Question 8",
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.09072276,
+              0.58788599,
+              0.91394783,
+              0.87054632
+            ]
+          }
+        ],
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Business 2023 examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the original question and return when you are ready to answer."
+      },
+      "schemeCitation": "SEC Business 2023 Higher Level marking scheme, PDF pp. 60, 15 — © State Examinations Commission.",
+      "specVersion": "business:legacy-current",
+      "qa": {
+        "gates": [
+          "paper-prompt",
+          "published-mark-boundaries",
+          "question-paper-source",
+          "scheme-page-review"
+        ],
+        "humanReviewedBy": "agent-paper-and-scheme-review",
+        "humanReviewedAt": "2026-10-07"
+      },
+      "rubric": {
+        "system": "business",
+        "taskRequirements": [
+          "Draw one labelled break-even chart: X axis 1, Y axis 1, title 1, FC line 2, TC and TR lines 4 each, and BEP, margin of safety and profit at forecast output 4 each.",
+          "Calculations without a chart earn at most 12 (break-even point 4, profit 4, margin of safety 4)."
+        ],
+        "guidance": [
+          "Calculations only: break-even point 40,000/10 = 4,000 units; margin of safety 8,000 − 4,000 = 4,000 units; profit at forecast output €160,000 − €120,000 = €40,000.",
+          "If there is no chart, leave every chart-construction allocation at zero. Do not award an indicator twice for illustrating and calculating it."
+        ],
+        "responses": [
+          {
+            "id": "response-1",
+            "label": "Chart construction",
+            "allocations": [
+              {
+                "id": "x-axis",
+                "label": "X axis: output in units",
+                "maxMarks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "y-axis",
+                "label": "Y axis: revenue/costs/sales €",
+                "maxMarks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "title",
+                "label": "Title of chart",
+                "maxMarks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "id": "fc",
+                "label": "Fixed costs line",
+                "maxMarks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "tc",
+                "label": "Total costs line",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "id": "tr",
+                "label": "Total revenue line",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "id": "response-2",
+            "label": "Indicators",
+            "allocations": [
+              {
+                "id": "bep",
+                "label": "Break-even point",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "id": "mos",
+                "label": "Margin of safety",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "id": "profit",
+                "label": "Profit at forecast output",
+                "maxMarks": 4,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeFileid": "LC033ALP000EV",
+        "schemePages": [
+          60,
+          15
+        ],
+        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "expected": {
+          "page": 60,
+          "items": [
+            {
+              "id": "e2",
+              "text": "Break Even Point = Fixed Costs/Contribution per unit",
+              "detail": [
+                "= 40,000/10 = 4,000 units"
+              ]
+            },
+            {
+              "id": "e4",
+              "text": "Margin of Safety = Forecast output in units – BEP in units = 8,000 - 4,000 = 4,000 units"
+            },
+            {
+              "id": "e5",
+              "text": "Profit at forecast output = TR-TC",
+              "detail": [
+                "= €160,000 – €120,000 = €40,000"
+              ]
+            }
+          ],
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 60,
+            "r": [
+              0.0789624,
+              0.04631829,
+              0.90554757,
+              0.88361045
+            ]
+          },
+          {
+            "p": 15,
+            "r": [
+              0.0756023,
+              0.35391924,
+              0.92402814,
+              0.75534442
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "limitation": "Only explicit reviewed reference presentations; broader209-card cumulative heuristic remains separate."
+}

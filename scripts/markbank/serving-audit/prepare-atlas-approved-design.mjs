@@ -14,17 +14,22 @@ const designCommit = '901ec6850a14a0dfa882ef6b58613720b5a9186f';
 const subjects = ['accounting', 'agricultural-science', 'french', 'irish', 'maths'];
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8' }).trim();
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+const sourceHead = git(source, 'rev-parse', 'HEAD');
 assert.equal(git(approved, 'rev-parse', 'HEAD'), designCommit);
 assert.equal(git(approved, 'status', '--porcelain'), '');
 
-// Each selected subject's entire authored runtime tree is unchanged in the
-// approved frame. A separate loader capture checks complete computed objects.
-const cardTrees = {};
+// Freeze the design, not its historical card data. Reviewed repairs can change
+// complete objects without changing the deck's count (Agricultural Science506).
+// Copy the selected current runtime modules with their models below; the next
+// loader capture must still prove complete object/order/route parity.
+const cardTrees = {}, approvedCardTrees = {};
 for (const subject of subjects) {
   const path = `components/MarkBank/cards/${subject}`;
-  cardTrees[subject] = git(source, 'rev-parse', `HEAD:${path}`);
-  assert.equal(git(approved, 'rev-parse', `HEAD:${path}`), cardTrees[subject], path);
+  cardTrees[subject] = git(source, 'rev-parse', `${sourceHead}:${path}`);
+  approvedCardTrees[subject] = git(approved, 'rev-parse', `HEAD:${path}`);
 }
+const selectedCardFiles = git(source, 'ls-tree', '-r', '--name-only', sourceHead, '--',
+  ...subjects.map(subject => `components/MarkBank/cards/${subject}`)).split('\n').filter(Boolean);
 const modelPath = 'components/PaperTrail/atlasModel.ts';
 assert.deepEqual(await readFile(resolve(source, modelPath)), await readFile(resolve(approved, modelPath)));
 
@@ -43,13 +48,13 @@ assertClassicalHeadingScope(
   JSON.parse(await readFile(resolve(approved, headingsPath), 'utf8')),
   JSON.parse(await readFile(resolve(source, headingsPath), 'utf8')),
 );
-const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json',
+const additionalData = [...selectedCardFiles, ...classicalFiles, 'data/atlasModel/classical-studies.json',
   'components/MarkBank/cards/sizes.json', registryPath, headingsPath];
 const trackedData = new Set(git(approved, 'ls-tree', '-r', '--name-only', 'HEAD', '--', ...additionalData).split('\n'));
 const expectedDataChanges = additionalData.filter(path => trackedData.has(path)
   && git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`));
-const copied = {};
-for (const path of [
+const copied = {}, copiedGitBlobs = {};
+const copyPaths = [
   ...additionalData,
   ...subjects.map(subject => `data/atlasModel/${subject}.json`),
   'test/fixtures/atlasCoveredParentRows.json',
@@ -57,10 +62,18 @@ for (const path of [
   'scripts/markbank/serving-audit/verify-atlas-parents-browser.mjs',
   'scripts/markbank/serving-audit/verify-own-question-practice-browser.mjs',
   'test/fixtures/atlasOwnQuestionPractice.json',
-]) {
+];
+// Reject a dirty generated module instead of attaching a commit's provenance
+// to uncommitted bytes. Check the whole input set before altering the overlay.
+for (const path of copyPaths) {
+  copiedGitBlobs[path] = git(source, 'rev-parse', `${sourceHead}:${path}`);
+  assert.equal(git(source, 'hash-object', path), copiedGitBlobs[path], `Source file must match its committed bytes: ${path}`);
+}
+for (const path of copyPaths) {
   const target = resolve(approved, path);
   await mkdir(dirname(target), { recursive: true });
   await copyFile(resolve(source, path), target);
+  assert.equal(git(approved, 'hash-object', path), copiedGitBlobs[path], `Copied file must match the source commit: ${path}`);
   copied[path] = hash(await readFile(target));
 }
 
@@ -103,9 +116,10 @@ await writeFile(resolve(approved, focusPath), focus);
 const changedTracked = git(approved, 'diff', '--name-only').split('\n').filter(Boolean).sort();
 const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), ...expectedDataChanges, componentPath, cssPath, focusPath].sort();
 assert.deepEqual(changedTracked, expectedTracked, 'Only exact reviewed data, the bounded Practice/row adaptation and identical focus repair change tracked files');
+assert.equal(git(source, 'rev-parse', 'HEAD'), sourceHead, 'Source commit must stay fixed throughout preparation');
 const report = {
-  at: new Date().toISOString(), sourceHead: git(source, 'rev-parse', 'HEAD'), approvedDesign: designCommit,
-  cardTrees, copied, exactCurrentClassicalTree: git(source, 'rev-parse', 'HEAD:components/MarkBank/cards/classical-studies'), unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
+  at: new Date().toISOString(), sourceHead, approvedDesign: designCommit,
+  cardTrees, approvedCardTrees, copied, copiedGitBlobs, exactCurrentClassicalTree: git(source, 'rev-parse', `${sourceHead}:components/MarkBank/cards/classical-studies`), unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
   changedTracked, componentBefore: hash(beforeComponent), componentAfter: hash(component),
   cssBefore: hash(beforeCss), cssAfter: hash(css), focusBefore: hash(beforeFocus), focusAfter: hash(focus),
   adaptation: 'One test selector, equivalent responsive grid and identical idempotent topic filter setup and exact own-card Practice action; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',

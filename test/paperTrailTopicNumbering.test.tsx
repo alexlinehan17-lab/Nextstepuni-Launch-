@@ -42,9 +42,13 @@ describe('full-paper reading parts retain their containing Atlas question', () =
       topics={topics} answersUrl="/answers.json" focusQuestion={n} onClose={() => {}} />);
     const explore = await screen.findByRole('button', { name: /^Explore .* across years$/ });
     fireEvent.click(explore);
-    const sheet = await screen.findByRole('dialog', { name: /across the years$/ });
-    const current = within(sheet).getByRole('button', { name: new RegExp(`2025\\s*HL · Gaeilge · Question ${expected}\\s*you’re here`) });
-    expect(current).toBeDisabled();
-    expect(within(sheet).getAllByText('you’re here')).toHaveLength(1);
+    // The design system's viewer opens the topic in its sheet: the sittings are a list named "... across the
+    // years", and the sitting you are on is a row that cannot be pressed, marked "you're here".
+    const sittings = await screen.findByRole('list', { name: /across the years$/ });
+    const here = within(sittings).getAllByText('you’re here');
+    expect(here).toHaveLength(1);
+    const current = here[0].closest('li')!;
+    expect(current).toHaveTextContent(new RegExp(`2025\\s*HL · Gaeilge · Question ${expected}\\s*you’re here`));
+    expect(within(current).queryByRole('button')).toBeNull();
   });
 });

@@ -1,0 +1,1823 @@
+{
+  "status": "SOURCE_REVIEWED_NOT_DESIGN_OR_LIVE",
+  "baseline": "b651f0adff3e1c9d3afdcde4eee8c293159aab8d",
+  "scope": [
+    "bus-2012-hl-s1-q10ii",
+    "bus-2013-hl-s1-q4",
+    "bus-2013-ol-s1-q3",
+    "bus-2015-hl-s1-q7a",
+    "bus-2023-hl-s3-q8c"
+  ],
+  "reviewedSix": [
+    {
+      "id": "bus-2010-ol-s2-q3ai",
+      "decision": "Existing live image-answer question/answer/award bindings already contain only Q3(A)(i), all four inputs, complete chart and exact2+4x2. Preserve all three bindings and the original source colours without another change.",
+      "changed": false
+    },
+    {
+      "id": "bus-2012-hl-s1-q10ii",
+      "decision": "Separate complete original graph, shared answer-box instruction, own(ii) ask and own blank answer row. Remove neighbouring(i)/(iii) and BEP answer/guidance; keep exact125,000 and own2marks. Original graph labels/units/line geometry unchanged.",
+      "changed": true
+    },
+    {
+      "id": "bus-2013-hl-s1-q4",
+      "decision": "Show complete five-row paper and answer tables, with only own3+3+2+1+1 allocation. Restore exact opening instruction after each of these statements; preserve all five meanings, answer order and saved allocation IDs.",
+      "changed": true
+    },
+    {
+      "id": "bus-2013-ol-s1-q3",
+      "decision": "Keep only entrepreneurship ask/three response lines, all seven valid sample reasons and own4+3+3. Replace misleading complete every row instruction with the paper requirement to outline three reasons.",
+      "changed": true
+    },
+    {
+      "id": "bus-2015-hl-s1-q7a",
+      "decision": "Retain own paper instruction and complete currency definition, exclude risks part(b) and shared10mark label; own(a)6marks(3+3) is shown from the allocation summary.",
+      "changed": true
+    },
+    {
+      "id": "bus-2023-hl-s3-q8c",
+      "decision": "Keep the complete MJ Sports inputs and whole combined chart task. Show full original calculations/chart and exact own25mark allocation including12mark calculations-only alternative, excluding neighbouringA/B and whole-question60total.",
+      "changed": true
+    }
+  ],
+  "sourceCrops": [
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "paper-graph",
+      "source": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+      "page": 4,
+      "rect": [
+        27,
+        369,
+        349,
+        713
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.04536138,
+          0.43824228,
+          0.58633785,
+          0.84679335
+        ]
+      },
+      "text": " \n10. \n \n \n \nBreak-even chart \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTR \nTC \n€ ’000s \n700 \n \n \n600 \n \n \n500 \n \n \n400 \n \n \n300 \n \n \n200 \n \n \n100 \nCosts & Revenues \nFC\n  5                     10                   15      \nOutput in units   ’000s \n",
+      "imageSha256": "ec2b85243870ba6635a5e6b869c22faba1a3473e4c92b5e580626f05f6660417",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-paper-graph-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "paper-instruction",
+      "source": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+      "page": 4,
+      "rect": [
+        363,
+        384,
+        537,
+        415
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.60985857,
+          0.45605701,
+          0.90218747,
+          0.49287411
+        ]
+      },
+      "text": "Answer the following questions in \nthe Answer Box below. \n",
+      "imageSha256": "bb321dc5b6c5f4a94f313c779622199ea6b9e898ed92dfd2da62cb098950faa7",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-paper-instruction-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "paper-own-ask",
+      "source": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+      "page": 4,
+      "rect": [
+        363,
+        461,
+        528,
+        491
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.60985857,
+          0.54750594,
+          0.88706701,
+          0.58313539
+        ]
+      },
+      "text": "(ii) The Profit at Forecast Sales \n(15,000 units) in euros. \n",
+      "imageSha256": "5094cc069ed30f81b78403cd7a73c58b85f40ffde9c9a4f134a02ce883e8e1da",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-paper-own-ask-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "paper-own-answer-box",
+      "source": "paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+      "page": 4,
+      "rect": [
+        349,
+        577,
+        573,
+        630
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.58633785,
+          0.68527316,
+          0.96266931,
+          0.74821853
+        ]
+      },
+      "text": "Profit at Forecast \nSales in euros \n \n€ \n",
+      "imageSha256": "290f10ba942349b7539c987dc223163f743debaaa13a3cb56b0d4a4c5be66d7c",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-paper-own-answer-box-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "scheme-graph",
+      "source": "paper-trail-corpus/markingschemes/2012/LC033ALP000EV.pdf",
+      "page": 16,
+      "rect": [
+        27,
+        266,
+        352,
+        627
+      ],
+      "region": {
+        "p": 16,
+        "r": [
+          0.04535711,
+          0.31595576,
+          0.59132234,
+          0.74475286
+        ]
+      },
+      "text": "                                      Break-even chart \n \n \n \n \n   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n     \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTC\n€ ’000s \n700 \n600 \n500 \n400 \n300 \n200 \n100 \nCosts & Revenues\nFC\n  5                     10                   15           \nOutput in units   ’000s\nTR\n",
+      "imageSha256": "bee1f9518088f37ef0d57146b66fa76ed8281ef80dbc8b3fb7a8fb07095ff718",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-scheme-graph-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "scheme-own-answer",
+      "source": "paper-trail-corpus/markingschemes/2012/LC033ALP000EV.pdf",
+      "page": 16,
+      "rect": [
+        369,
+        488,
+        557,
+        539
+      ],
+      "region": {
+        "p": 16,
+        "r": [
+          0.61988052,
+          0.57964816,
+          0.93570041,
+          0.64022615
+        ]
+      },
+      "text": " \nProfit at Forecast           € 125,000 \n",
+      "imageSha256": "8de4ffc1a62c3f07bafd982a633bdc895b6c0e621ce2655b63af7cf381ad118c",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-scheme-own-answer-v1.png"
+    },
+    {
+      "cardId": "bus-2012-hl-s1-q10ii",
+      "kind": "scheme-own-award",
+      "source": "paper-trail-corpus/markingschemes/2012/LC033ALP000EV.pdf",
+      "page": 5,
+      "rect": [
+        229,
+        570,
+        298,
+        583
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.3846955,
+          0.67704806,
+          0.50060812,
+          0.69248951
+        ]
+      },
+      "text": "(ii) 2 marks \n",
+      "imageSha256": "50ea031a5017ac2446dfc08ef5ce209f5a6d2f2e2aec1506a044b23b15cfb019",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+      "artifact": "crop-drafts/bus-2012-hl-s1-q10ii-scheme-own-award-v1.png"
+    },
+    {
+      "cardId": "bus-2013-hl-s1-q4",
+      "kind": "paper-own-table",
+      "source": "paper-trail-corpus/exampapers/2013/LC033ALP000EV.pdf",
+      "page": 3,
+      "rect": [
+        55,
+        55,
+        513,
+        248
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.09240281,
+          0.06532067,
+          0.86186624,
+          0.29453682
+        ]
+      },
+      "text": " \n4. \nWrite True or False after each of these statements.   \n \nSentence \nTrue or False \n1. Batch Production is used when making a single, one off, \nunique product.\n2. In a Hire Purchase agreement legal ownership of the good \ntransfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a \nshorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from \nlimited liability. \n5. When a company’s equity capital is greater than its debt \ncapital it has low gearing. \n",
+      "imageSha256": "c51ed5450879ff3fac348d1725cd36a772a7580f8d38688a560552a7b16992dd",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835",
+      "artifact": "crop-drafts/bus-2013-hl-s1-q4-paper-own-table-v1.png"
+    },
+    {
+      "cardId": "bus-2013-hl-s1-q4",
+      "kind": "scheme-own-answer",
+      "source": "paper-trail-corpus/markingschemes/2013/LC033ALP000EV.pdf",
+      "page": 12,
+      "rect": [
+        69,
+        246,
+        526,
+        430
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.11591262,
+          0.29219969,
+          0.88362373,
+          0.51075555
+        ]
+      },
+      "text": "4. \nWrite True or False after each of these statements.  \n \nSentence \nTrue or False \n1. Batch Production is used when making a single, one off, \nunique product.  \nFalse \n2. In a Hire Purchase agreement legal ownership of the good \ntransfers to the buyer when the first instalment is made. \nFalse \n3. A Cash Flow deficit can be addressed by negotiating a \nshorter period of credit with debtors. \nTrue \n4. A sole trader is an ownership structure that benefits from \nlimited liability. \nFalse \n5. When a company’s equity capital is greater than its debt \ncapital it has low gearing.  \nTrue \n",
+      "imageSha256": "ebbe8a0760bfa6e30f01639aa91685a8c93a244bc7acaddaa979a1409ffeb147",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+      "artifact": "crop-drafts/bus-2013-hl-s1-q4-scheme-own-answer-v1.png"
+    },
+    {
+      "cardId": "bus-2013-hl-s1-q4",
+      "kind": "scheme-own-award",
+      "source": "paper-trail-corpus/markingschemes/2013/LC033ALP000EV.pdf",
+      "page": 5,
+      "rect": [
+        84,
+        439,
+        512,
+        483
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.14111101,
+          0.52144579,
+          0.86010523,
+          0.57370914
+        ]
+      },
+      "text": "4. \n \n \n(3+3+2+1+1) \n \n \n10 \n \n",
+      "imageSha256": "8ca643bedc0047000b6242b795b3255e6567b97f169a7ee945a045e53122b16e",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+      "artifact": "crop-drafts/bus-2013-hl-s1-q4-scheme-own-award-v1.png"
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q3",
+      "kind": "paper-own-ask",
+      "source": "paper-trail-corpus/exampapers/2013/LC033GLP000EV.pdf",
+      "page": 2,
+      "rect": [
+        55,
+        563,
+        570,
+        665
+      ],
+      "region": {
+        "p": 2,
+        "r": [
+          0.09240281,
+          0.66864608,
+          0.95762916,
+          0.78978622
+        ]
+      },
+      "text": "3.  \nOutline three reasons why a person would consider becoming an entrepreneur: \n \n \n(i) \n_________________________________________________________________________ \n \n(ii) \n_________________________________________________________________________ \n \n(iii) \n_________________________________________________________________________ \n",
+      "imageSha256": "800268a11c368afceb0c84bcfd70791fee03131d7134a64972d79594cafd1e95",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "77c8eee1def2344fffb3aeb805eec413e4be992de17c55e7f7e8719537240fdc",
+      "artifact": "crop-drafts/bus-2013-ol-s1-q3-paper-own-ask-v1.png"
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q3",
+      "kind": "scheme-own-answer",
+      "source": "paper-trail-corpus/markingschemes/2013/LC033GLP000EV.pdf",
+      "page": 9,
+      "rect": [
+        65,
+        292,
+        527,
+        430
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.10919305,
+          0.34683865,
+          0.88530362,
+          0.51075555
+        ]
+      },
+      "text": "3 \nThree reasons why a person would consider becoming an entrepreneur: \n Own boss / self‐employed / independent / own decisions \n To make money/profit \n To be successful/have power \n To challenge themselves and get the satisfaction of succeeding \n The satisfaction of taking a risk  \n To create employment \n To continue family tradition. \n \n10 \n",
+      "imageSha256": "744ceab5bb84bb4d8850a5285e9c8e405095653a8cd8456ce3712ded51d13455",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "aee01fa78e76672e1e8c466003e6a919d7706f398b24fc426b5f87647dcdd5a3",
+      "artifact": "crop-drafts/bus-2013-ol-s1-q3-scheme-own-answer-v1.png"
+    },
+    {
+      "cardId": "bus-2013-ol-s1-q3",
+      "kind": "scheme-own-award",
+      "source": "paper-trail-corpus/markingschemes/2013/LC033GLP000EV.pdf",
+      "page": 4,
+      "rect": [
+        65,
+        304,
+        519,
+        340
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.10919305,
+          0.3610923,
+          0.87186448,
+          0.40385323
+        ]
+      },
+      "text": "3 \nThree reasons:  \n4m + 3m + 3m \n \n10 \n",
+      "imageSha256": "0ae3e1e1720c4558ef26a97a200161e477af39a48300a82e242360ad07261156",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "aee01fa78e76672e1e8c466003e6a919d7706f398b24fc426b5f87647dcdd5a3",
+      "artifact": "crop-drafts/bus-2013-ol-s1-q3-scheme-own-award-v1.png"
+    },
+    {
+      "cardId": "bus-2015-hl-s1-q7a",
+      "kind": "paper-own-ask",
+      "source": "paper-trail-corpus/exampapers/2015/LC033ALP000EV.pdf",
+      "page": 3,
+      "rect": [
+        52,
+        603,
+        564,
+        626
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.08736266,
+          0.71615202,
+          0.94754885,
+          0.74346793
+        ]
+      },
+      "text": " \n7.       (a) Explain the term exchange rate. \n",
+      "imageSha256": "beb94d58a54c311cf3b15a2c0ddb1b077ed3208b0e0edb4298186ff1fdb882e9",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+      "artifact": "crop-drafts/bus-2015-hl-s1-q7a-paper-own-ask-v1.png"
+    },
+    {
+      "cardId": "bus-2015-hl-s1-q7a",
+      "kind": "scheme-own-answer",
+      "source": "paper-trail-corpus/markingschemes/2015/LC033ALP000EV.pdf",
+      "page": 13,
+      "rect": [
+        115,
+        546,
+        488,
+        607
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.1931877,
+          0.64854077,
+          0.81978779,
+          0.72099679
+        ]
+      },
+      "text": "(a) \n \n \n \nExplain the term Exchange Rate. \n \nThis is the price of one currency expressed in terms of another \ncurrency. \n",
+      "imageSha256": "0085536b32f66bc8f7305e35c155eaf55254dcb15ba46a9a12cec48b9e39ac57",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+      "artifact": "crop-drafts/bus-2015-hl-s1-q7a-scheme-own-answer-v1.png"
+    },
+    {
+      "cardId": "bus-2015-hl-s1-q7a",
+      "kind": "scheme-own-award",
+      "source": "paper-trail-corpus/markingschemes/2015/LC033ALP000EV.pdf",
+      "page": 5,
+      "rect": [
+        35,
+        511,
+        192,
+        525
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.05879626,
+          0.60696765,
+          0.32253946,
+          0.6235969
+        ]
+      },
+      "text": "7. \n(a)  6m (3+3) \n",
+      "imageSha256": "225f507181922a6c7b95bc4e85937735e131db52c600bfec5b6ff539729ee471",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+      "artifact": "crop-drafts/bus-2015-hl-s1-q7a-scheme-own-award-v1.png"
+    },
+    {
+      "cardId": "bus-2023-hl-s3-q8c",
+      "kind": "paper-own-task",
+      "source": "paper-trail-corpus/exampapers/2023/LC033ALP041EV.pdf",
+      "page": 10,
+      "rect": [
+        54,
+        495,
+        544,
+        733
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.09072276,
+          0.58788599,
+          0.91394783,
+          0.87054632
+        ]
+      },
+      "text": "(C)     MJ Sports produce products aimed at Hurling and Camogie players. MJ Sports have provided    \n \nthe following information for their new product line: \n \nForecast Output (Sales) \n8,000 units \nSelling Price per unit     \n€20 \nFixed Costs  \n \n \n€40,000 \nVariable Costs per unit       \n€10 \n \nIllustrate the following by means of a breakeven chart: \n(i)  \nBreakeven point \n(ii)   Margin of safety at the forecast output \n(iii)   Profit at forecast output. \n \n \n \n \n \n \n \n \n \n   (25) \n",
+      "imageSha256": "1cd06b3de835b446f91738464e2c873a2bfef09bec7514a418dd3d41e8735cea",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a",
+      "artifact": "crop-drafts/bus-2023-hl-s3-q8c-paper-own-task-v1.png"
+    },
+    {
+      "cardId": "bus-2023-hl-s3-q8c",
+      "kind": "scheme-whole-calculations-and-chart",
+      "source": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf",
+      "page": 60,
+      "rect": [
+        47,
+        39,
+        539,
+        744
+      ],
+      "region": {
+        "p": 60,
+        "r": [
+          0.0789624,
+          0.04631829,
+          0.90554757,
+          0.88361045
+        ]
+      },
+      "text": "Question \nPossible Responses \nMax. Mark \n8 \n(C) \n \n \n \n \n \n \n \n \n \n \n(i) \n(ii) \n(iii) \nMJ Sports produce products aimed at Hurling and Camogie \nplayers. MJ Sports have provided the following information for \ntheir new product line: \n \nForecast Output (Sales) \n8,000 units \nSelling Price per unit    \n€20 \nFixed Costs \n \n \n€40,000 \nVariable Costs per unit       \n€10 \n \nIllustrate the following by means of a breakeven chart: \nBreakeven point \nMargin of safety at the forecast output \nProfit at forecast output.                   \n \n25m \nCalculations: \n(i) \nBreak Even Point =  \nFixed Costs/Contribution per unit \n = 40,000/10 = 4,000 units \n \n \nCalculations \nonly: \n \n 12 marks \n(ii) \nMargin of Safety =  \nForecast output in units – BEP in units \n = 8,000 - 4,000 = 4,000 units \n(iii)  \nProfit at forecast output = TR-TC \n= €160,000 – €120,000 = €40,000 \nChart: \n \n \n \n \n \nChart: \n \n25 marks \n",
+      "imageSha256": "8258b8cc77a2959a59cf4e92267f6aa933ec9522528807bb1326b98acd6e21f9",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+      "artifact": "crop-drafts/bus-2023-hl-s3-q8c-scheme-whole-calculations-and-chart-v1.png"
+    },
+    {
+      "cardId": "bus-2023-hl-s3-q8c",
+      "kind": "scheme-own-awards-and-alternative",
+      "source": "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf",
+      "page": 15,
+      "rect": [
+        45,
+        298,
+        550,
+        636
+      ],
+      "region": {
+        "p": 15,
+        "r": [
+          0.0756023,
+          0.35391924,
+          0.92402814,
+          0.75534442
+        ]
+      },
+      "text": "(C) \n \n \nIllustrate the following by means of a breakeven \nchart: \n(i) Breakeven point \n(ii) Margin of safety at the forecast output \n(iii) Profit at forecast output.                                          \n \nBreak-even chart \nshowing: \n• X Axis: Output in \nunits ’000s 1m \n• Y Axis: \nRevenue/Costs/Sales \n€’000s 1m \n• Title of Chart 1m \n• FC line 2m \n• TC line 4m \n• TR line 4m \n• BEP 4m \n• MOS 4m \n• Profit at Forecast \noutput 4m  \nOR \nCalculations only: \n(Max. 12m) \nBreak Even Point 4m \nProfit at Forecast \noutput 4m \nMargin of Safety 4m \n25 \n",
+      "imageSha256": "4ddb5f2bc0bce50aec97f175806c3061ebfd7b3c6ac9cd99a87e31a3976f8929",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+      "artifact": "crop-drafts/bus-2023-hl-s3-q8c-scheme-own-awards-and-alternative-v1.png"
+    },
+    {
+      "cardId": "bus-2010-ol-s2-q3ai",
+      "kind": "paper-existing",
+      "source": "paper-trail-corpus/exampapers/2010/LC033GLP000EV.pdf",
+      "page": 7,
+      "rect": [
+        47.61759765625,
+        454.68,
+        559.5067724609374,
+        592.7679999999999
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.08,
+          0.54,
+          0.94,
+          0.704
+        ]
+      },
+      "text": "QUESTION 3 \nRead the information supplied and answer the questions which follow. \n \nThe following table shows Unemployment Rates from November 2007 to May 2009. \n \nNovember \n2007 \nMay \n2008 \nNovember \n2008 \nMay \n2009 \nTotal persons on the Live \nRegister \n150,000 \n200,000 \n250,000 \n400,000 \n \n (A) \n(i) \nDraw a bar chart to represent the above information. \n \n \n    (10 marks) \n",
+      "imageSha256": "cb04e3643e0ad200555ca3b7a1f7843876085120d9c368756fa26c768d953fb8",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31",
+      "artifact": "crop-drafts/bus-2010-ol-s2-q3ai-paper-existing-v1.png"
+    },
+    {
+      "cardId": "bus-2010-ol-s2-q3ai",
+      "kind": "scheme-existing-chart",
+      "source": "paper-trail-corpus/markingschemes/2010/LC033GLP000EV.pdf",
+      "page": 14,
+      "rect": [
+        122.02009399414062,
+        101.03999999999999,
+        470.22377685546877,
+        261.02
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.205,
+          0.12,
+          0.79,
+          0.31
+        ]
+      },
+      "text": "0\n100\n200\n300\n400\n000's\nNov-07\nMay-08\nNov-08\nMay-09\nUnemployment Rates  Nov 07 - May 09\nTotal Persons\n",
+      "imageSha256": "01d5fb7386cdc2b288d6ba889d02c207153d93b88e1c17c7d5e8283101ecfbb2",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+      "artifact": "crop-drafts/bus-2010-ol-s2-q3ai-scheme-existing-chart-v1.png"
+    },
+    {
+      "cardId": "bus-2010-ol-s2-q3ai",
+      "kind": "scheme-existing-award",
+      "source": "paper-trail-corpus/markingschemes/2010/LC033GLP000EV.pdf",
+      "page": 5,
+      "rect": [
+        47.61759765625,
+        113.67,
+        523.79357421875,
+        156.612
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.08,
+          0.135,
+          0.88,
+          0.186
+        ]
+      },
+      "text": "3 (A) \n(i)  Bar Chart:  \n \nTitle 2 marks  \n \n4 bars @ 2 marks each \n \n      2m \n4 x 2m \n \n \n10 \n",
+      "imageSha256": "7201c817771b9c3f407c0b2ff7613a5ecced5fdf1b9eb6ded26c56feb2cd1850",
+      "actuallyViewed": true,
+      "review": "PASS actually inspected: complete own task, required context, original graph/table and own published award; no neighbouring task.",
+      "pdfSha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+      "artifact": "crop-drafts/bus-2010-ol-s2-q3ai-scheme-existing-award-v1.png"
+    }
+  ],
+  "sourcePagesActuallyInspected": 18,
+  "repairs": [
+    {
+      "id": "bus-2012-hl-s1-q10ii",
+      "file": "components/MarkBank/cards/business/rubric-authored.json",
+      "before": {
+        "id": "bus-2012-hl-s1-q10ii",
+        "year": 2012,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          4
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2012 Business · Section 1 Question 10",
+        "questionRef": "2012 HL Section 1 Q10(ii)",
+        "questionText": "Break-even chart\n(Chart: TR TC € ’000s 700 600 500 400 300 200 100 Costs & Revenues FC 5 10 15 Output in units ’000s; the TR, TC and FC lines are drawn on the printed grid.)\nAnswer the following questions in the Answer Box below.\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+        "totalMarks": 2,
+        "topicId": "business-3-19",
+        "conceptId": "profit-at-forecast-2012",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Profit: 2 marks."
+          ],
+          "guidance": [
+            "Scheme answer box (page 16): BEP Units: 10,000 and € 450,000; Profit at Forecast € 125,000."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Profit at forecast sales",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            16
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 16,
+            "items": [
+              {
+                "id": "e1",
+                "text": "Profit at Forecast € 125,000"
+              }
+            ],
+            "lifted": "slice"
+          }
+        },
+        "sourceRegions": [
+          {
+            "p": 4,
+            "r": [
+              0.04200128,
+              0.43705463,
+              0.97106957,
+              0.85629454
+            ]
+          }
+        ],
+        "sourceDisplayInline": true,
+        "practiceFocus": "2012 HL Section 1 Q10(ii) only."
+      },
+      "after": {
+        "id": "bus-2012-hl-s1-q10ii",
+        "year": 2012,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          4
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2012 Business · Section 1 Question 10",
+        "questionRef": "2012 HL Section 1 Q10(ii)",
+        "questionText": "Break-even chart\n\nAnswer the following questions in the Answer Box below.\n\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+        "totalMarks": 2,
+        "topicId": "business-3-19",
+        "conceptId": "profit-at-forecast-2012",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Profit: 2 marks."
+          ],
+          "guidance": [
+            "Scheme answer box (page 16): Profit at Forecast €125,000. The published allocation for Q10(ii) is 2 marks."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Profit at forecast sales",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            16,
+            5
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 16,
+            "items": [
+              {
+                "id": "e1",
+                "text": "Profit at Forecast € 125,000"
+              }
+            ],
+            "lifted": "slice"
+          },
+          "schemeRegions": [
+            {
+              "p": 16,
+              "r": [
+                0.04535711,
+                0.31595576,
+                0.59132234,
+                0.74475286
+              ]
+            },
+            {
+              "p": 16,
+              "r": [
+                0.61988052,
+                0.57964816,
+                0.93570041,
+                0.64022615
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.3846955,
+                0.67704806,
+                0.50060812,
+                0.69248951
+              ]
+            }
+          ]
+        },
+        "sourceRegions": [
+          {
+            "p": 4,
+            "r": [
+              0.04536138,
+              0.43824228,
+              0.58633785,
+              0.84679335
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.60985857,
+              0.45605701,
+              0.90218747,
+              0.49287411
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.60985857,
+              0.54750594,
+              0.88706701,
+              0.58313539
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.58633785,
+              0.68527316,
+              0.96266931,
+              0.74821853
+            ]
+          }
+        ],
+        "sourceDisplayInline": true,
+        "practiceFocus": "2012 HL Section 1 Q10(ii) only."
+      },
+      "decision": "Separate complete original graph, shared answer-box instruction, own(ii) ask and own blank answer row. Remove neighbouring(i)/(iii) and BEP answer/guidance; keep exact125,000 and own2marks. Original graph labels/units/line geometry unchanged."
+    },
+    {
+      "id": "bus-2013-hl-s1-q4",
+      "file": "components/MarkBank/cards/business/rubric-authored.json",
+      "before": {
+        "id": "bus-2013-hl-s1-q4",
+        "year": 2013,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2013 Business · Section 1 Question 4",
+        "questionRef": "2013 HL Section 1 Q4",
+        "questionText": "Write True or False after each statement:\n1. Batch Production is used when making a single, one off, unique product.\n2. In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from limited liability.\n5. When a company’s equity capital is greater than its debt capital it has low gearing.",
+        "totalMarks": 10,
+        "topicId": "business-3-16",
+        "conceptId": "business-true-false",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Answer all five statements. Apply the published 3 + 3 + 2 + 1 + 1 sequence across correct answers."
+          ],
+          "guidance": [
+            "Answers in printed order: False; False; True; False; True.",
+            "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks respectively. The shared sequence is not a fixed mark value assigned to each statement."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Correct answers",
+              "allocations": [
+                {
+                  "id": "correct",
+                  "label": "Total from the published 3 + 3 + 2 + 1 + 1 sequence",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    3,
+                    6,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            12
+          ],
+          "markingGuideNote": "Use the published answer key and the cumulative mark sequence above. Each correct statement or match counts once.",
+          "expected": {
+            "page": 12,
+            "lifted": "slice",
+            "presentation": "reference",
+            "items": [
+              {
+                "id": "e2",
+                "text": "Batch Production is used when making a single, one off, unique product. — False"
+              },
+              {
+                "id": "e3",
+                "text": "In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first instalment is made. — False"
+              },
+              {
+                "id": "e4",
+                "text": "A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors. — True"
+              },
+              {
+                "id": "e5",
+                "text": "A sole trader is an ownership structure that benefits from limited liability. — False"
+              },
+              {
+                "id": "e6",
+                "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
+              }
+            ]
+          }
+        },
+        "additionalTopicIds": [
+          "business-4-15",
+          "business-5-14",
+          "business-3-19"
+        ]
+      },
+      "after": {
+        "id": "bus-2013-hl-s1-q4",
+        "year": 2013,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2013 Business · Section 1 Question 4",
+        "questionRef": "2013 HL Section 1 Q4",
+        "questionText": "Write True or False after each of these statements.\n1. Batch Production is used when making a single, one off, unique product.\n2. In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from limited liability.\n5. When a company’s equity capital is greater than its debt capital it has low gearing.",
+        "totalMarks": 10,
+        "topicId": "business-3-16",
+        "conceptId": "business-true-false",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Answer all five statements. Apply the published 3 + 3 + 2 + 1 + 1 sequence across correct answers."
+          ],
+          "guidance": [
+            "Answers in printed order: False; False; True; False; True.",
+            "For 0, 1, 2, 3, 4 or 5 correct answers, record 0, 3, 6, 8, 9 or 10 marks respectively. The shared sequence is not a fixed mark value assigned to each statement."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Correct answers",
+              "allocations": [
+                {
+                  "id": "correct",
+                  "label": "Total from the published 3 + 3 + 2 + 1 + 1 sequence",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    3,
+                    6,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            12,
+            5
+          ],
+          "markingGuideNote": "Use the published answer key and the cumulative mark sequence above. Each correct statement or match counts once.",
+          "expected": {
+            "page": 12,
+            "lifted": "slice",
+            "presentation": "reference",
+            "items": [
+              {
+                "id": "e2",
+                "text": "Batch Production is used when making a single, one off, unique product. — False"
+              },
+              {
+                "id": "e3",
+                "text": "In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first instalment is made. — False"
+              },
+              {
+                "id": "e4",
+                "text": "A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors. — True"
+              },
+              {
+                "id": "e5",
+                "text": "A sole trader is an ownership structure that benefits from limited liability. — False"
+              },
+              {
+                "id": "e6",
+                "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
+              }
+            ]
+          },
+          "schemeRegions": [
+            {
+              "p": 12,
+              "r": [
+                0.11591262,
+                0.29219969,
+                0.88362373,
+                0.51075555
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.14111101,
+                0.52144579,
+                0.86010523,
+                0.57370914
+              ]
+            }
+          ]
+        },
+        "additionalTopicIds": [
+          "business-4-15",
+          "business-5-14",
+          "business-3-19"
+        ],
+        "sourceRegions": [
+          {
+            "p": 3,
+            "r": [
+              0.09240281,
+              0.06532067,
+              0.86186624,
+              0.29453682
+            ]
+          }
+        ]
+      },
+      "decision": "Show complete five-row paper and answer tables, with only own3+3+2+1+1 allocation. Restore exact opening instruction after each of these statements; preserve all five meanings, answer order and saved allocation IDs."
+    },
+    {
+      "id": "bus-2013-ol-s1-q3",
+      "file": "components/MarkBank/cards/business/rubric-authored.json",
+      "before": {
+        "id": "bus-2013-ol-s1-q3",
+        "year": 2013,
+        "level": "ordinary",
+        "section": "1",
+        "paperFileid": "LC033GLP000EV",
+        "paperPages": [
+          2
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2013 Business · Section 1 Question 3",
+        "questionRef": "2013 OL Section 1 Q3",
+        "questionText": "Outline three reasons why a person would consider becoming an entrepreneur:",
+        "totalMarks": 10,
+        "topicId": "business-1-5",
+        "conceptId": "reasons-to-become-entrepreneur",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Complete every row. The published sequence is 4 + 3 + 3."
+          ],
+          "guidance": [
+            "Scheme examples (page 9): Own boss / self-employed / independent / own decisions; To make money/profit; To be successful/have power.",
+            "For 0, 1, 2 or 3 correct reasons, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Correct answers",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Total from the published sequence",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    4,
+                    7,
+                    10
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033GLP000EV",
+          "schemePages": [
+            4,
+            9
+          ],
+          "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
+          "expected": {
+            "page": 9,
+            "items": [
+              {
+                "id": "e4",
+                "text": "Own boss / self‐employed / independent / own decisions"
+              },
+              {
+                "id": "e5",
+                "text": "To make money/profit"
+              },
+              {
+                "id": "e6",
+                "text": "To be successful/have power"
+              },
+              {
+                "id": "e7",
+                "text": "To challenge themselves and get the satisfaction of succeeding"
+              },
+              {
+                "id": "e8",
+                "text": "The satisfaction of taking a risk"
+              },
+              {
+                "id": "e9",
+                "text": "To create employment"
+              },
+              {
+                "id": "e10",
+                "text": "To continue family tradition."
+              }
+            ],
+            "presentation": "reference"
+          }
+        }
+      },
+      "after": {
+        "id": "bus-2013-ol-s1-q3",
+        "year": 2013,
+        "level": "ordinary",
+        "section": "1",
+        "paperFileid": "LC033GLP000EV",
+        "paperPages": [
+          2
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2013 Business · Section 1 Question 3",
+        "questionRef": "2013 OL Section 1 Q3",
+        "questionText": "Outline three reasons why a person would consider becoming an entrepreneur:",
+        "totalMarks": 10,
+        "topicId": "business-1-5",
+        "conceptId": "reasons-to-become-entrepreneur",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Outline three reasons. The published sequence is 4 + 3 + 3."
+          ],
+          "guidance": [
+            "Scheme examples (page 9): Own boss / self-employed / independent / own decisions; To make money/profit; To be successful/have power.",
+            "For 0, 1, 2 or 3 correct reasons, record 0, 4, 7 or 10 marks. The larger allowances are not tied to particular printed rows."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Correct answers",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Total from the published sequence",
+                  "maxMarks": 10,
+                  "permittedMarks": [
+                    0,
+                    4,
+                    7,
+                    10
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033GLP000EV",
+          "schemePages": [
+            9,
+            4
+          ],
+          "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
+          "expected": {
+            "page": 9,
+            "items": [
+              {
+                "id": "e4",
+                "text": "Own boss / self‐employed / independent / own decisions"
+              },
+              {
+                "id": "e5",
+                "text": "To make money/profit"
+              },
+              {
+                "id": "e6",
+                "text": "To be successful/have power"
+              },
+              {
+                "id": "e7",
+                "text": "To challenge themselves and get the satisfaction of succeeding"
+              },
+              {
+                "id": "e8",
+                "text": "The satisfaction of taking a risk"
+              },
+              {
+                "id": "e9",
+                "text": "To create employment"
+              },
+              {
+                "id": "e10",
+                "text": "To continue family tradition."
+              }
+            ],
+            "presentation": "reference"
+          },
+          "schemeRegions": [
+            {
+              "p": 9,
+              "r": [
+                0.10919305,
+                0.34683865,
+                0.88530362,
+                0.51075555
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.10919305,
+                0.3610923,
+                0.87186448,
+                0.40385323
+              ]
+            }
+          ]
+        },
+        "sourceRegions": [
+          {
+            "p": 2,
+            "r": [
+              0.09240281,
+              0.66864608,
+              0.95762916,
+              0.78978622
+            ]
+          }
+        ]
+      },
+      "decision": "Keep only entrepreneurship ask/three response lines, all seven valid sample reasons and own4+3+3. Replace misleading complete every row instruction with the paper requirement to outline three reasons."
+    },
+    {
+      "id": "bus-2015-hl-s1-q7a",
+      "file": "components/MarkBank/cards/business/rubric-authored.json",
+      "before": {
+        "id": "bus-2015-hl-s1-q7a",
+        "year": 2015,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2015 Business · Section 1 Question 7",
+        "questionRef": "2015 HL Section 1 Q7(a)",
+        "questionText": "Explain the term exchange rate.",
+        "totalMarks": 6,
+        "topicId": "business-5-15",
+        "conceptId": "exchange-rate",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Explain the term for 6 marks (3 + 3)."
+          ],
+          "guidance": [],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Exchange rate",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "label": "Component 2",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            5,
+            13
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 13,
+            "items": [
+              {
+                "id": "e1",
+                "text": "This is the price of one currency expressed in terms of another currency."
+              }
+            ]
+          }
+        },
+        "sourceRegions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.71615202,
+              0.94754885,
+              0.74346793
+            ]
+          }
+        ]
+      },
+      "after": {
+        "id": "bus-2015-hl-s1-q7a",
+        "year": 2015,
+        "level": "higher",
+        "section": "1",
+        "paperFileid": "LC033ALP000EV",
+        "paperPages": [
+          3
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2015 Business · Section 1 Question 7",
+        "questionRef": "2015 HL Section 1 Q7(a)",
+        "questionText": "Explain the term exchange rate.",
+        "totalMarks": 6,
+        "topicId": "business-5-15",
+        "conceptId": "exchange-rate",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Explain the term for 6 marks (3 + 3)."
+          ],
+          "guidance": [],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Exchange rate",
+              "allocations": [
+                {
+                  "id": "component-1",
+                  "label": "Component 1",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "component-2",
+                  "label": "Component 2",
+                  "maxMarks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            13,
+            5
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 13,
+            "items": [
+              {
+                "id": "e1",
+                "text": "This is the price of one currency expressed in terms of another currency."
+              }
+            ]
+          },
+          "schemeRegions": [
+            {
+              "p": 13,
+              "r": [
+                0.1931877,
+                0.64854077,
+                0.81978779,
+                0.72099679
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.05879626,
+                0.60696765,
+                0.32253946,
+                0.6235969
+              ]
+            }
+          ]
+        },
+        "sourceRegions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.71615202,
+              0.94754885,
+              0.74346793
+            ]
+          }
+        ]
+      },
+      "decision": "Retain own paper instruction and complete currency definition, exclude risks part(b) and shared10mark label; own(a)6marks(3+3) is shown from the allocation summary."
+    },
+    {
+      "id": "bus-2023-hl-s3-q8c",
+      "file": "components/MarkBank/cards/business/rubric-authored.json",
+      "before": {
+        "id": "bus-2023-hl-s3-q8c",
+        "year": 2023,
+        "level": "higher",
+        "section": "3",
+        "paperFileid": "LC033ALP041EV",
+        "paperPages": [
+          10
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2023 Business · Section 3 Question 8",
+        "questionRef": "2023 HL Section 3 Q8(C)",
+        "questionText": "MJ Sports produce products aimed at Hurling and Camogie players. MJ Sports have provided the following information for their new product line:\nForecast Output (Sales) 8,000 units\nSelling Price per unit €20\nFixed Costs €40,000\nVariable Costs per unit €10\n\nIllustrate the following by means of a breakeven chart:\n(i) Breakeven point\n(ii) Margin of safety at the forecast output\n(iii) Profit at forecast output.",
+        "totalMarks": 25,
+        "topicId": "business-3-19",
+        "conceptId": "breakeven-chart-complete",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Draw one labelled break-even chart: X axis 1, Y axis 1, title 1, FC line 2, TC and TR lines 4 each, and BEP, margin of safety and profit at forecast output 4 each.",
+            "Calculations without a chart earn at most 12 (break-even point 4, profit 4, margin of safety 4)."
+          ],
+          "guidance": [
+            "Calculations only: break-even point 40,000/10 = 4,000 units; margin of safety 8,000 − 4,000 = 4,000 units; profit at forecast output €160,000 − €120,000 = €40,000.",
+            "If there is no chart, leave every chart-construction allocation at zero. Do not award an indicator twice for illustrating and calculating it."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Chart construction",
+              "allocations": [
+                {
+                  "id": "x-axis",
+                  "label": "X axis: output in units",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "y-axis",
+                  "label": "Y axis: revenue/costs/sales €",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "title",
+                  "label": "Title of chart",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "fc",
+                  "label": "Fixed costs line",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "tc",
+                  "label": "Total costs line",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "tr",
+                  "label": "Total revenue line",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "label": "Indicators",
+              "allocations": [
+                {
+                  "id": "bep",
+                  "label": "Break-even point",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "mos",
+                  "label": "Margin of safety",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "profit",
+                  "label": "Profit at forecast output",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            15,
+            60
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 60,
+            "items": [
+              {
+                "id": "e2",
+                "text": "Break Even Point = Fixed Costs/Contribution per unit",
+                "detail": [
+                  "= 40,000/10 = 4,000 units"
+                ]
+              },
+              {
+                "id": "e4",
+                "text": "Margin of Safety = Forecast output in units – BEP in units = 8,000 - 4,000 = 4,000 units"
+              },
+              {
+                "id": "e5",
+                "text": "Profit at forecast output = TR-TC",
+                "detail": [
+                  "= €160,000 – €120,000 = €40,000"
+                ]
+              }
+            ],
+            "presentation": "reference"
+          }
+        }
+      },
+      "after": {
+        "id": "bus-2023-hl-s3-q8c",
+        "year": 2023,
+        "level": "higher",
+        "section": "3",
+        "paperFileid": "LC033ALP041EV",
+        "paperPages": [
+          10
+        ],
+        "sourceLabel": "QUESTION PAPER",
+        "sourceTitle": "2023 Business · Section 3 Question 8",
+        "questionRef": "2023 HL Section 3 Q8(C)",
+        "questionText": "MJ Sports produce products aimed at Hurling and Camogie players. MJ Sports have provided the following information for their new product line:\nForecast Output (Sales) 8,000 units\nSelling Price per unit €20\nFixed Costs €40,000\nVariable Costs per unit €10\n\nIllustrate the following by means of a breakeven chart:\n(i) Breakeven point\n(ii) Margin of safety at the forecast output\n(iii) Profit at forecast output.",
+        "totalMarks": 25,
+        "topicId": "business-3-19",
+        "conceptId": "breakeven-chart-complete",
+        "rubric": {
+          "system": "business",
+          "taskRequirements": [
+            "Draw one labelled break-even chart: X axis 1, Y axis 1, title 1, FC line 2, TC and TR lines 4 each, and BEP, margin of safety and profit at forecast output 4 each.",
+            "Calculations without a chart earn at most 12 (break-even point 4, profit 4, margin of safety 4)."
+          ],
+          "guidance": [
+            "Calculations only: break-even point 40,000/10 = 4,000 units; margin of safety 8,000 − 4,000 = 4,000 units; profit at forecast output €160,000 − €120,000 = €40,000.",
+            "If there is no chart, leave every chart-construction allocation at zero. Do not award an indicator twice for illustrating and calculating it."
+          ],
+          "responses": [
+            {
+              "id": "response-1",
+              "label": "Chart construction",
+              "allocations": [
+                {
+                  "id": "x-axis",
+                  "label": "X axis: output in units",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "y-axis",
+                  "label": "Y axis: revenue/costs/sales €",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "title",
+                  "label": "Title of chart",
+                  "maxMarks": 1,
+                  "permittedMarks": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "id": "fc",
+                  "label": "Fixed costs line",
+                  "maxMarks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "tc",
+                  "label": "Total costs line",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "tr",
+                  "label": "Total revenue line",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "response-2",
+              "label": "Indicators",
+              "allocations": [
+                {
+                  "id": "bep",
+                  "label": "Break-even point",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "mos",
+                  "label": "Margin of safety",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "id": "profit",
+                  "label": "Profit at forecast output",
+                  "maxMarks": 4,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            }
+          ],
+          "schemeFileid": "LC033ALP000EV",
+          "schemePages": [
+            60,
+            15
+          ],
+          "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+          "expected": {
+            "page": 60,
+            "items": [
+              {
+                "id": "e2",
+                "text": "Break Even Point = Fixed Costs/Contribution per unit",
+                "detail": [
+                  "= 40,000/10 = 4,000 units"
+                ]
+              },
+              {
+                "id": "e4",
+                "text": "Margin of Safety = Forecast output in units – BEP in units = 8,000 - 4,000 = 4,000 units"
+              },
+              {
+                "id": "e5",
+                "text": "Profit at forecast output = TR-TC",
+                "detail": [
+                  "= €160,000 – €120,000 = €40,000"
+                ]
+              }
+            ],
+            "presentation": "reference"
+          },
+          "schemeRegions": [
+            {
+              "p": 60,
+              "r": [
+                0.0789624,
+                0.04631829,
+                0.90554757,
+                0.88361045
+              ]
+            },
+            {
+              "p": 15,
+              "r": [
+                0.0756023,
+                0.35391924,
+                0.92402814,
+                0.75534442
+              ]
+            }
+          ]
+        },
+        "sourceRegions": [
+          {
+            "p": 10,
+            "r": [
+              0.09072276,
+              0.58788599,
+              0.91394783,
+              0.87054632
+            ]
+          }
+        ]
+      },
+      "decision": "Keep the complete MJ Sports inputs and whole combined chart task. Show full original calculations/chart and exact own25mark allocation including12mark calculations-only alternative, excluding neighbouringA/B and whole-question60total."
+    }
+  ],
+  "preservedLiveImageAnswers": "All6 existing image-answer records and their exact runtime overrides remain unchanged;2010Q3(A)(i) was additionally inspected in its actual live three regions."
+}
