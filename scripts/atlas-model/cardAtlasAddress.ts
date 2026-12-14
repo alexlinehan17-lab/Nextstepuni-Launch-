@@ -15,6 +15,7 @@ import japaneseAtlas from '../markbank/authoring/japanese-atlas.json';
 import italianAtlas from '../markbank/authoring/italian-atlas.json';
 import irishSectionCredit from './irish-section-credit.json';
 import russianAliases from './question-aliases/russian.json';
+import mathsAliases from './question-aliases/maths.json';
 import coveredParents from './question-aliases/covered-parents.json';
 import physicalEducationTasks from '../../data/paperTrail/physicalEducationTasks.json';
 import accountingAuthored from '../../components/MarkBank/cards/accounting/authored.json';
@@ -72,6 +73,12 @@ const politicsByCard = new Map((politicsTasks as Json[]).map(t => [String(t.id),
 const russianAliasRows = new Map<string, Array<{ fileid: string; n: string }>>();
 for (const row of (russianAliases as { rows: Array<{ fileid: string; n: string; cards: string[] }> }).rows) {
   for (const id of row.cards) russianAliasRows.set(id, [...(russianAliasRows.get(id) ?? []), { fileid: row.fileid, n: row.n }]);
+}
+// Maths: an older numbered row that lists a printed option question again under a number the paper does not print
+// (2010 Higher Project Maths Paper 2 prints "Question 9B"; the Atlas also lists it as row 10), by card.
+const mathsAliasRows = new Map<string, Array<{ fileid: string; n: string }>>();
+for (const row of (mathsAliases as { rows: Array<{ fileid: string; n: string; cards: string[] }> }).rows) {
+  for (const id of row.cards) mathsAliasRows.set(id, [...(mathsAliasRows.get(id) ?? []), { fileid: row.fileid, n: row.n }]);
 }
 /** Nine Russian card ids kept from before their question was split: the suffix names the whole question ("c2", "l1")
  *  but the card is now its first printed part, whose Atlas row is named here (Codex's reviewed source manifest,
@@ -349,9 +356,15 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
       // whole question (coordinator, 21 Nov). Without a letter, the number alone.
       const q = qnum(ref); if (!q) return { fail: 'unreadable-ref', cls: 'inferred' };
       const option = /\bQ\s*(\d+)([AB])\b/.exec(ref);
-      return option
-        ? { fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred', ...parentRows(c, fid, [q]) }
-        : { fileid: fid, cands: [q], cls: 'inferred' };
+      if (!option) return { fileid: fid, cands: [q], cls: 'inferred' };
+      // The option's cards also show on an older row of their own booklet that lists the same printed option again
+      // (./question-aliases/maths.json).
+      const again = (mathsAliasRows.get(c.id) ?? []).filter(row => row.fileid === fid).map(row => row.n);
+      const parent = parentRows(c, fid, [q]);
+      return {
+        fileid: fid, cands: [`${option[1]}${option[2]}`, q], cls: 'inferred',
+        extraCredit: [...parent.extraCredit, ...again], aliases: [...parent.aliases, ...again],
+      };
     }
     default: {
       void atlas;
