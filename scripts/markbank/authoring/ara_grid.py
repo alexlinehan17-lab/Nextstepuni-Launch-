@@ -566,11 +566,17 @@ class AraGrid:
             note = re.sub(r'(?<![\w.])(\d)(?= )', r'\g<1>' + raised[0], note)
         lines = [(y, t, i, k) for i, (_w, ps) in enumerate(rows) for k, (y, t) in enumerate(ps)]
         head = lambda i, k, t: f'{rows[i][0]} {t}'.strip() if k == 0 else t
+        # Which row of the table (which word) each point belongs to, for a card that must
+        # group its points by word (ara_all.parsing_table: more than six points).
+        self.parsing_words = [w for w, _ps in rows]
+        self.parsing_point_rows = None
         if len(marks) == len(rows):
             points = [(f'{w} {" ".join(t for _y, t in ps)}'.strip(), m)
                       for (w, ps), (_y, m) in zip(rows, marks)]
+            self.parsing_point_rows = list(range(len(rows)))
         elif len(marks) == len(lines):
             points = [(head(i, k, t), m) for (_y, t, i, k), (_my, m) in zip(lines, marks)]
+            self.parsing_point_rows = [i for _y, _t, i, _k in lines]
         elif len(rows) < len(marks) < len(lines):
             # Each mark on the line it stands beside, in order: the placing with the least
             # total distance. A line left without a mark closes the point above it, so the
@@ -581,9 +587,11 @@ class AraGrid:
             if best[0] != 0:
                 return None
             points = []
+            self.parsing_point_rows = []
             for j, (_y, t, i, k) in enumerate(lines):
                 if j in best:
                     points.append([head(i, k, t), marks[best.index(j)][1]])
+                    self.parsing_point_rows.append(i)
                 else:
                     points[-1][0] = f'{points[-1][0]} {t}'
             points = [tuple(pt) for pt in points]

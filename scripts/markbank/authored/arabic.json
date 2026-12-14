@@ -5075,7 +5075,52 @@
     "contextNote": ""
    }
   ],
-  "notes": "The scheme splits this ask’s 20 marks over 8 marking points, at 2/3/3/2/2/2/3/3. The paper prints it on page 10 of the question booklet."
+  "notes": "The scheme splits this ask’s 20 marks over 8 marking points, at 2/3/3/2/2/2/3/3. The paper prints it on page 10 of the question booklet.",
+  "taskGroups": [
+   {
+    "sourceCardId": "ara-2018-hl-q14-w1",
+    "label": "إن",
+    "marks": 2,
+    "rowIds": [
+     "r-1"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-hl-q14-w2",
+    "label": "تحرصوا",
+    "marks": 6,
+    "rowIds": [
+     "r-2",
+     "r-3"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-hl-q14-w3",
+    "label": "على",
+    "marks": 2,
+    "rowIds": [
+     "r-4"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-hl-q14-w4",
+    "label": "عملكم",
+    "marks": 4,
+    "rowIds": [
+     "r-5",
+     "r-6"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-hl-q14-w5",
+    "label": "تنجحوا",
+    "marks": 6,
+    "rowIds": [
+     "r-7",
+     "r-8"
+    ]
+   }
+  ]
  },
  {
   "id": "ara-2018-hl-q15",
@@ -6819,7 +6864,51 @@
     "contextNote": ""
    }
   ],
-  "notes": "The scheme splits this ask’s 20 marks over 7 marking points, at 4/4/2/2/3/3/2. The paper prints it on page 9 of the question booklet."
+  "notes": "The scheme splits this ask’s 20 marks over 7 marking points, at 4/4/2/2/3/3/2. The paper prints it on page 9 of the question booklet.",
+  "taskGroups": [
+   {
+    "sourceCardId": "ara-2018-ol-q14-w1",
+    "label": "نحن",
+    "marks": 4,
+    "rowIds": [
+     "r-1"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-ol-q14-w2",
+    "label": "نسبح",
+    "marks": 8,
+    "rowIds": [
+     "r-2",
+     "r-3",
+     "r-4"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-ol-q14-w3",
+    "label": "في",
+    "marks": 3,
+    "rowIds": [
+     "r-5"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-ol-q14-w4",
+    "label": "النهرِ",
+    "marks": 3,
+    "rowIds": [
+     "r-6"
+    ]
+   },
+   {
+    "sourceCardId": "ara-2018-ol-q14-w5",
+    "label": "دائماً",
+    "marks": 2,
+    "rowIds": [
+     "r-7"
+    ]
+   }
+  ]
  },
  {
   "id": "ara-2018-ol-q15",
@@ -11120,10 +11209,11 @@
      "guidance": []
     }
    ],
-   "markingGuideNote": "The scheme prints a box in place of the last letter of “النا □” (page 8). The line is shown as the scheme prints it.",
+   "markingGuideNote": "",
    "practiceNotes": [
     "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
-    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+    "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own.",
+    "The scheme prints a box in place of the last letter of “النا □” (page 8). The line is shown as the scheme prints it."
    ]
   },
   "schemePages": [

@@ -237,7 +237,10 @@ def apply_reviewed_source_repairs(card):
             if field == 'rows':
                 hits[0]['contextNote'] = f"{hits[0].get('contextNote', '')} {repair['note']}".strip()
             elif field == 'taskRequirements':
-                card['rubric']['markingGuideNote'] = repair['note']
+                # The app's own words: build-deck traces markingGuideNote against the scheme,
+                # so a note about the print goes with the practice notes, which it does not.
+                card['rubric']['practiceNotes'] = [*(card['rubric'].get('practiceNotes') or []),
+                                                   repair['note']]
             else:
                 raise ValueError(f"{card['id']}: a note needs a scheme line or an answer row")
     boundary = _SOURCE_BOUNDARIES.get(card['id'])
@@ -634,6 +637,28 @@ class Author:
                         f'{year} {level.upper()} scheme: {rows!r}')
             return
         note = ANSWER_LANGUAGE + (f' The scheme states: "{english}"' if english else '')
+        # A card holds six required rows at most (types/markBank MAX_ROWS). A sentence the scheme
+        # marks at more points than that (2018 Higher p13: eight; 2018 Ordinary p9: seven) keeps
+        # every point, grouped under the word of the table row it is printed in.
+        groups = None
+        if len(points) > 6:
+            of = getattr(grid, 'parsing_point_rows', None)
+            words = getattr(grid, 'parsing_words', None)
+            if rows or not of or len(of) != len(points) or any(not words[i] for i in of):
+                self.refuse('a parsing table of more than six marking points whose points '
+                            'cannot be grouped by its words', ref,
+                            f'{year} {level.upper()} scheme: {points!r}')
+                return
+            groups = []
+            for n, i in enumerate(of, 1):
+                if not groups or groups[-1][0] != i:
+                    groups.append((i, []))
+                groups[-1][1].append(n)
+            if len(groups) < 2 or any(len(ns) > 5 for _i, ns in groups):
+                self.refuse('a parsing table of more than six marking points whose points '
+                            'cannot be grouped by its words', ref,
+                            f'{year} {level.upper()} scheme: {points!r}')
+                return
         self.cards.append({
             'id': card_id(year, level, 14),
             'subjectId': SUBJECT,
@@ -655,6 +680,13 @@ class Author:
                       f'{"/".join(str(m) for _t, m in points)}. The paper '
                       f'prints it on page {ask.page} of the question booklet.'),
         })
+        if groups:
+            self.cards[-1]['taskGroups'] = [
+                {'sourceCardId': f'{card_id(year, level, 14)}-w{g}',
+                 'label': words[i],
+                 'marks': sum(points[n - 1][1] for n in ns),
+                 'rowIds': [f'r-{n}' for n in ns]}
+                for g, (i, ns) in enumerate(groups, 1)]
         self.covered.add(ref)
 
     # ------------------------------------------------------ the grid asks
