@@ -2,16 +2,20 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  *
- * The Coach (F2) — composer unit tests. Seeds the underlying localStorage
- * stores directly and asserts the composed plan: ordering, capping, and the
+ * The Coach (F2) — composer unit tests. Seeds the underlying stores
+ * and asserts the composed plan: ordering, capping, and the
  * quiet empty state.
  */
 import { beforeEach, describe, expect, it } from 'vitest';
 import { composeCoach } from '../components/PaperTrail/coach';
+import { addCard } from '../components/PaperTrail/reviewStore';
 import { saveChair, loadChair, mergeMisses, type ChairState } from '../components/ExaminersChair/store';
 
 const UID = 'coach-test';
 const NOW = 1_750_000_000_000;
+const seedDueReview = () => addCard(UID, {
+  subjectId: 'business', year: 2022, level: 'higher', lang: 'ev', fileid: 'LC033ALP000EV.pdf', n: '1',
+}, 'business-0-1', NOW - 86_400_000);
 
 beforeEach(() => localStorage.clear());
 
@@ -21,10 +25,7 @@ describe('composeCoach', () => {
   });
 
   it('leads with due reviews when the deck has them', () => {
-    localStorage.setItem(
-      `pt:review:${UID}`,
-      JSON.stringify({ q1: { dueTs: NOW - 1000, addedTs: NOW - 86_400_000 } }),
-    );
+    seedDueReview();
     const plan = composeCoach(UID, NOW);
     expect(plan.length).toBeGreaterThan(0);
     expect(plan[0].id).toBe('review-due');
@@ -47,10 +48,7 @@ describe('composeCoach', () => {
   });
 
   it('caps the plan at three actions', () => {
-    localStorage.setItem(
-      `pt:review:${UID}`,
-      JSON.stringify({ q1: { dueTs: NOW - 1000, addedTs: NOW - 86_400_000 } }),
-    );
+    seedDueReview();
     const base: ChairState = loadChair(UID);
     saveChair(
       UID,

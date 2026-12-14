@@ -1,0 +1,831 @@
+{
+ "year": 2026,
+ "level": "ol",
+ "listeningRule": "Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.",
+ "listeningInstruction": "Questions to be answered in English, not necessarily in complete sentences.",
+ "cards": [
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a video call between Mark and his mother.",
+   "question": "What is Mark’s mother doing?",
+   "choices": [
+    "having breakfast",
+    "having lunch",
+    "having dinner"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "having breakfast",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a video call between Mark and his mother.",
+   "question": "What is the time in China now?",
+   "choices": [
+    "10 a.m.",
+    "6 p.m.",
+    "10 p.m."
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "6 p.m.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a video call between Mark and his mother.",
+   "question": "In which Chinese city is Mark now?",
+   "choices": [
+    "Shanghai",
+    "Beijing",
+    "Guangzhou"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Beijing",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a video call between Mark and his mother.",
+   "question": "Where did Mark go with his friend in the morning?",
+   "choices": [
+    "supermarket",
+    "café",
+    "bookstore"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "bookstore",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a video call between Mark and his mother.",
+   "question": "What is Mark’s mother going to do today?",
+   "choices": [
+    "go for a walk",
+    "go shopping",
+    "go for a sleep"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "go shopping",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear a conversaƟon between Ma Yan and the check-in staﬀ at Beijing airport.",
+   "question": "Why does Ma Yan need to buy a new ticket?",
+   "choices": [
+    "She missed the train.",
+    "She missed the shuttle bus.",
+    "She missed the flight."
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "She missed the flight.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear a conversaƟon between Ma Yan and the check-in staﬀ at Beijing airport.",
+   "question": "Which gate should Ma Yan go to?",
+   "choices": [
+    "Gate 77",
+    "Gate 17",
+    "Gate 70"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Gate 17",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 8,
+   "intro": "You will hear a conversaƟon between Ma Yan and the check-in staﬀ at Beijing airport.",
+   "question": "What country is Ma Yan going to?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Ireland",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 8,
+   "intro": "You will hear a conversaƟon between Ma Yan and the check-in staﬀ at Beijing airport.",
+   "question": "What is Ma Yan’s occupation?",
+   "choices": [
+    "teacher",
+    "doctor",
+    "student"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "student",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 8,
+   "intro": "You will hear a conversaƟon between Ma Yan and the check-in staﬀ at Beijing airport.",
+   "question": "For which time slot does Ma Yan want to buy a ticket?",
+   "choices": [
+    "morning",
+    "afternoon",
+    "midnight"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "afternoon",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    null,
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear Maria introducing herself.",
+   "question": "What does Maria study?",
+   "choices": [
+    "maths and Chinese",
+    "business and Chinese",
+    "business and maths"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "business and Chinese",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear Maria introducing herself.",
+   "question": "What is Maria’s nationality?",
+   "choices": [
+    "Irish",
+    "Italian",
+    "Spanish"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Spanish",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear Maria introducing herself.",
+   "question": "Maria mentions three activities she does with her friends to learn Chinese. Name one of them.",
+   "shape": "pick",
+   "pick": 1,
+   "per": 4,
+   "marks": 4,
+   "directive": "(Answer any one of the three)",
+   "rows": [
+    {
+     "answer": "chatting in Chinese"
+    },
+    {
+     "answer": "singing Chinese songs"
+    },
+    {
+     "answer": "watching Chinese films"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LC",
+     3,
+     null,
+     "i"
+    ],
+    [
+     "LC",
+     3,
+     null,
+     "ii"
+    ]
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear Maria introducing herself.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "Maria went to China for the first time in 2023."
+    },
+    {
+     "label": "(ii)",
+     "text": "Maria went to China with her friends in 2025."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 4
+    },
+    {
+     "answer": "False",
+     "marks": 4
+    }
+   ],
+   "marks": 8
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    null,
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a part-Ɵme job interview between ChrisƟan and a bubble tea shop manager.",
+   "question": "What beverages can Christian make?",
+   "choices": [
+    "bubble tea and coffee",
+    "coffee and fruit tea",
+    "fruit tea and bubble tea"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "fruit tea and bubble tea",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a part-Ɵme job interview between ChrisƟan and a bubble tea shop manager.",
+   "question": "Christian can speak three languages. Name one of them.",
+   "shape": "pick",
+   "pick": 1,
+   "per": 4,
+   "marks": 4,
+   "directive": "(Answer any one of the three)",
+   "rows": [
+    {
+     "answer": "Irish"
+    },
+    {
+     "answer": "English"
+    },
+    {
+     "answer": "Chinese"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 9,
+   "intro": "You will hear a part-Ɵme job interview between ChrisƟan and a bubble tea shop manager.",
+   "question": "Where is Christian going tomorrow?",
+   "choices": [
+    "to school",
+    "to a hospital",
+    "to a bank"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "to a hospital",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LD",
+     3,
+     null,
+     "i"
+    ],
+    [
+     "LD",
+     3,
+     null,
+     "ii"
+    ]
+   ],
+   "page": 7,
+   "schemePage": 9,
+   "intro": "You will hear a part-Ɵme job interview between ChrisƟan and a bubble tea shop manager.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "Christian can work at a bubble tea shop on both Saturdays and Sundays."
+    },
+    {
+     "label": "(ii)",
+     "text": "Christian can drive."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 4
+    },
+    {
+     "answer": "True",
+     "marks": 4
+    }
+   ],
+   "marks": 8
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a podcast from Finn.",
+   "question": "According to Finn, which season is it now?",
+   "choices": [
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "summer",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a podcast from Finn.",
+   "question": "What are many people doing by the sea now?",
+   "choices": [
+    "running",
+    "walking",
+    "swimming"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "swimming",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    null,
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a podcast from Finn.",
+   "question": "What means of transport does Finn prefer to use for travelling?",
+   "choices": [
+    "plane",
+    "train",
+    "car"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "train",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a podcast from Finn.",
+   "question": "According to Finn, what is the winter like in Ireland?",
+   "choices": [
+    "very windy",
+    "very wet",
+    "very cold"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "very cold",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a podcast from Finn.",
+   "question": "What does Finn do during Christmas?",
+   "choices": [
+    "travels",
+    "stays with family",
+    "goes shopping"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "stays with family",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear a conversaƟon between Emma and Wang Chen during lunch Ɵme.",
+   "question": "What does Wang Chen have for lunch?",
+   "choices": [
+    "rice and noodles",
+    "rice and chicken",
+    "rice and eggs"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "rice and eggs",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear a conversaƟon between Emma and Wang Chen during lunch Ɵme.",
+   "question": "Who cooked the lunch for Wang Chen?",
+   "choices": [
+    "Wang Chen’s mother",
+    "Wang Chen’s father",
+    "Wang Chen himself"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Wang Chen’s father",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear a conversaƟon between Emma and Wang Chen during lunch Ɵme.",
+   "question": "What fruit does Emma have for lunch?",
+   "choices": [
+    "banana",
+    "strawberry",
+    "apple"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "apple",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear a conversaƟon between Emma and Wang Chen during lunch Ɵme.",
+   "question": "What classes does Emma have this afternoon?",
+   "choices": [
+    "maths and Chinese",
+    "maths and P.E.",
+    "maths and chemistry"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "maths and P.E.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    null,
+    null
+   ],
+   "page": 9,
+   "schemePage": 10,
+   "intro": "You will hear a conversaƟon between Emma and Wang Chen during lunch Ɵme.",
+   "question": "What is Wang Chen going to do this afternoon?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "playing basketball",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "e",
+    null
+   ],
+   "page": 7,
+   "schemePage": 4,
+   "question": "Tick (✓) the correct category for each of the following characters.",
+   "shape": "ticks",
+   "marks": 10,
+   "items": [
+    {
+     "text": "月"
+    },
+    {
+     "text": "字"
+    },
+    {
+     "text": "班"
+    },
+    {
+     "text": "语"
+    },
+    {
+     "text": "学"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "Single structure",
+     "marks": 2
+    },
+    {
+     "answer": "Top-bottom structure",
+     "marks": 2
+    },
+    {
+     "answer": "Left-to-right structure",
+     "marks": 2
+    },
+    {
+     "answer": "Left-to-right structure",
+     "marks": 2
+    },
+    {
+     "answer": "Top-bottom structure",
+     "marks": 2
+    }
+   ]
+  }
+ ]
+}

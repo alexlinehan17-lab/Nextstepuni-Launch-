@@ -9,6 +9,7 @@
  * the component passes a clock-derived seed at build time.
  */
 
+import { isIndexedSubject } from './indexLookup';
 import { type TopicSibling } from './topics';
 
 export interface MockItem {
@@ -67,7 +68,9 @@ const blobKey = (uid?: string) => PREFIX + (uid || 'anon');
 export function loadSet(uid?: string): MockSet | null {
   try {
     const raw = localStorage.getItem(blobKey(uid));
-    return raw ? (JSON.parse(raw) as MockSet) : null;
+    const set = raw ? (JSON.parse(raw) as MockSet) : null;
+    // A set built on a subject the archive no longer lists cannot open any of its questions: start afresh.
+    return set && isIndexedSubject(set.subjectId) ? set : null;
   } catch {
     return null;
   }

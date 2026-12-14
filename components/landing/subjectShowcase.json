@@ -84,18 +84,6 @@
     "lastYear": 2026
   },
   {
-    "id": "agricultural-economics",
-    "name": "Agricultural Economics",
-    "artworkSubject": "agricultural-economics",
-    "cycle": "lc",
-    "markBankCards": 0,
-    "atlasQuestions": 200,
-    "atlasTopics": 9,
-    "paperCount": 88,
-    "firstYear": 1996,
-    "lastYear": 2019
-  },
-  {
     "id": "agricultural-science",
     "name": "Agricultural Science",
     "artworkSubject": "agricultural-science",
@@ -880,8 +868,8 @@
     "name": "Mandarin Chinese",
     "artworkSubject": "mandarin-chinese",
     "cycle": "lc",
-    "markBankCards": 201,
-    "atlasQuestions": 50,
+    "markBankCards": 245,
+    "atlasQuestions": 54,
     "atlasTopics": 57,
     "paperCount": 40,
     "firstYear": 2022,
@@ -1186,18 +1174,6 @@
     "paperCount": 21,
     "firstYear": 2005,
     "lastYear": 2026
-  },
-  {
-    "id": "technical-drawing",
-    "name": "Technical Drawing",
-    "artworkSubject": "technical-drawing",
-    "cycle": "lc",
-    "markBankCards": 0,
-    "atlasQuestions": 0,
-    "atlasTopics": 0,
-    "paperCount": 137,
-    "firstYear": 1996,
-    "lastYear": 2008
   },
   {
     "id": "technology",
