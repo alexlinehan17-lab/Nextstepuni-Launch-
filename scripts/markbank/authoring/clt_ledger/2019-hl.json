@@ -1,0 +1,110 @@
+{
+  "units": {
+    "Topic 8(ii) (c)": {
+      "rows": [
+        [
+          "Pentelic marble",
+          5
+        ],
+        [
+          "Parian marble",
+          5
+        ]
+      ],
+      "why": "The question asks for the materials; the scheme names two, Pentelic marble and Parian marble, and prints (5, 5.) for 10 marks: one mark for each material named."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "The figure standing is Hermes",
+          5
+        ],
+        [
+          "the infant is Dionysus",
+          5
+        ]
+      ],
+      "why": "Two things asked (the figure standing, the infant), two names stated, and the scheme prints (5, 5.) for 10 marks: one mark for each name."
+    },
+    "Topic 10(i) (b)": {
+      "rows": [
+        [
+          "It was founded by Augustus as a colonia for 3,000 discharged soldiers of the Praetorian Guard",
+          5
+        ],
+        [
+          "so they would be in a strategically important location to check the raids from Alpine tribes on the surrounding area",
+          5
+        ]
+      ],
+      "why": "The scheme prints Two points. (5, 5.) over one sentence that states exactly two reasons: a colonia for 3,000 discharged soldiers, and a strategically important location to check the raids from Alpine tribes. One mark for each stated reason; the two rows together are the whole sentence, cut at \"so\"."
+    },
+    "Topic 10(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "Earlier arches were usually located at a main gate or junction in a town, a very obvious place where as many people as possible would see it",
+          "later arches were situated in the forum"
+        ]
+      },
+      "why": "The question asks where; the scheme prints One point. (5.) and states two places, each in its own sentence: a main gate or junction in a town (earlier arches), the forum (later arches). Either place is the one point."
+    },
+    "Topic 2(i) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 2(ii) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 2(ii) (c)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 4(ii) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 5(iv) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 6(i) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 7(iii) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 7(iii) (c)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 9(i) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 9(ii) (b)": {
+      "contextParts": [
+        "a"
+      ]
+    },
+    "Topic 10(ii) (b)": {
+      "stemLead": "Photograph G on Paper X shows the Arch of Titus.",
+      "contextWhy": "This part asks about the Arch of Titus alone. Keep the printed introduction to G; H belongs to the comparison."
+    }
+  },
+  "questionContextReviewed": true,
+  "questionContextReview": "Every printed part reviewed against its shared introduction and earlier parts. Keep the shared introduction, plus only the listed earlier parts needed to identify the event, work, person or reference in this question. All other earlier parts are omitted. Source wording is retained exactly."
+}
