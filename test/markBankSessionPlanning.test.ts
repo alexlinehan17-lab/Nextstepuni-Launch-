@@ -129,6 +129,7 @@ describe('Spanish listening is scored one task at a time, as French is', () => {
     expect(rubricLanguage('spanish')).toBe('Spanish');
     expect(rubricLanguage('french')).toBe('French');
     expect(rubricLanguage('polish')).toBe('Polish');
+    expect(rubricLanguage('mandarin-chinese')).toBe('Mandarin Chinese');
   });
 
   test('a Polish listening card is its own exercise, as German\'s is', () => {

@@ -539,10 +539,12 @@ const SUBJECTS = {
      * booklets — the written paper (SEC component 000) and a Listening
      * Comprehension Test (A00) — and printed, unlike the six curricular
      * languages carded before it, as separate English and Irish editions
-     * rather than one bilingual booklet. Cards come from Section A, Reading,
-     * only. See MANDARIN_CHINESE_STRANDS in components/MarkBank/deck.ts. */
+     * rather than one bilingual booklet. Every printed part takes a card:
+     * Section A (Reading), Section B (Writing, on the scheme's marking grid)
+     * and the Listening Comprehension Test, whose cards play the SEC
+     * recording. See MANDARIN_CHINESE_STRANDS in components/MarkBank/deck.ts. */
     specVersion: 'lc-mandarin-chinese-specification',
-    specNote: 'Cards are tagged to the task types of the Leaving Certificate Mandarin Chinese\n * written paper. Only Section A, Reading, takes cards: Section B is written\n * production, which the scheme answers with a Communication and Language band\n * grid and no marking point, and the Listening Comprehension Test is answered\n * from a recording the SEC does not publish. Every card carries the material it\n * is about, bound to the pages of the question paper it was printed on, and\n * states which LANGUAGE the answer is wanted in — which this subject sets per\n * ask, not per paper — together with the paper\'s own rule that Chinese answers\n * must use simplified characters.',
+    specNote: 'Cards are tagged to the task types of the Leaving Certificate Mandarin Chinese\n * examination. Section A, Reading: every card carries the material it is about,\n * bound to the pages of the question paper it was printed on, and states which\n * LANGUAGE the answer is wanted in, which this subject sets per ask, not per\n * paper, together with the paper\'s own rule that Chinese answers must use\n * simplified characters. Section B, Writing: a task is marked on the scheme\'s\n * Communication and Language grid, shown band by band as printed; Ordinary\n * Question 5 prints its answers and is a point card. The Listening\n * Comprehension Test: each card plays the SEC recording and shows the booklet\n * page its question is printed on.',
     figureDir: 'public/exam-figures/mandarin-chinese',
     blocked: new Set(),
   },
@@ -838,7 +840,11 @@ function historyEssayFault(c, scheme) {
 // scheme's three printed rows (Communication and Content, Knowledge and
 // Application of Language, Accuracy of Language), under a list it heads
 // "تجدر الإشارة إلى:" ("it should be noted").
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies']);
+// Mandarin Chinese joins the same way (Mandarin Chinese lane, 14 Dec 2026): its
+// Section B tasks are marked on a Communication and Language grid of three
+// printed bands ("14 to 20 marks High level of achievement"), 20 + 20 for a
+// Higher task and 3 + 3 for an Ordinary Question 6 question.
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -859,7 +865,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic or Hebrew Studies marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies or Mandarin Chinese marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
