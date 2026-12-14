@@ -1,0 +1,144 @@
+{
+  "sitting": "2015 hl",
+  "reader": "Codex, full 80-part source text review",
+  "reviewedParts": 80,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "remainingTopics": [],
+  "units": {
+    "Topic 8(ii) (a)": {
+      "rows": [
+        [
+          "It is an oinochoe",
+          5
+        ],
+        [
+          "and it was used to contain wine",
+          5
+        ]
+      ],
+      "why": "Scheme physical page16 prices both factual answers at5. The final inline5 is currently separated into a guide run."
+    },
+    "Topic 8(iii) (a)": {
+      "rows": [
+        [
+          "This is a kore",
+          5
+        ],
+        [
+          "of the late archaic period 540-480 BC",
+          5
+        ]
+      ],
+      "why": "Scheme physical page16 prices both factual answers at5. The final inline5 is currently separated into a guide run."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "The Dying Gaul",
+          5
+        ],
+        [
+          "sculpted at Pergamon",
+          5
+        ]
+      ],
+      "why": "Scheme physical page16 prices both factual answers at5. The final inline5 is currently separated into a guide run."
+    },
+    "Topic 10(i) (a)": {
+      "rows": [
+        [
+          "a – temples",
+          3
+        ],
+        [
+          "d – a theatre",
+          3
+        ],
+        [
+          "e – amphitheatre",
+          3
+        ],
+        [
+          "ff- decumanus",
+          3
+        ],
+        [
+          "gg- cardo",
+          3
+        ]
+      ],
+      "why": "Scheme physical page19 prints a3-mark award for each of thefive labelled features, eachon its own line."
+    },
+    "Topic 10(i) (b)": {
+      "ordered": {
+        "notation": "8 + 7",
+        "rows": [
+          "This is a colonia or settlement, founded by Augustus in 25 BC for retired soldiers of the Praetorian Guard near the foot of Mt Blanc.",
+          "The reason for its location was that it was on the frontier where there were local security problems."
+        ]
+      },
+      "why": "Two asked things, two stated factual answers(type and reason for location), two collective marks8,7. No particular answer is assigned8."
+    }
+  },
+  "contextDependenciesSoFar": {
+    "1i": {
+      "b": "a"
+    },
+    "1ii": {
+      "b": "a"
+    },
+    "1iii": {
+      "b": "a"
+    },
+    "1iv": {
+      "b": "a"
+    },
+    "2ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "2iii": {
+      "b": "a",
+      "c": "a"
+    },
+    "3i": {
+      "b": "a"
+    },
+    "9iv": {
+      "b": "a"
+    },
+    "8iii": {
+      "b": "a"
+    },
+    "8iv": {
+      "c": "b"
+    }
+  },
+  "pending": [
+    "8(i)(a): actual printed conflict. Rendered schemephysical page15 (printed13), viewed codex-review/2015-hl-page15.png. Parthenon8, Acropolis2, Athens3 totals13, but paper and scheme total10. Do not invent5; use existing source-conflict reference treatment with visible note.",
+    "8(i)(c): Pentelic marble3 plus EITHER marble roof tiles2 OR limestone foundation2. Needs mixedfixed-plus-choice scoring, explicit phrase instead of the other2.",
+    "10(iii)(a): Battle of Issus5, Alexander5, King Darius5 with trailing of Persia after lastprice; allthree must be claimable, preserve trailing context.",
+    "10(iv)(c): paper asksone difference; scheme asks Two points5,5. Keep source and clarify instruction difference; do not silently make a two-difference question.",
+    "3(i)(a): opening parenthesis belongs to the Impression guide but reader leaves it at end of answer. Check raw font runs and move it with its guide.",
+    "Many2015 extracted apostrophes are U+201F; inspect actual glyphs before normalizing anything.",
+    "Source boundaries and contact sheet review remain; first filing complete."
+  ],
+  "visualSourceChecks": [
+    "Viewed 2015-hl-t3ia-p8.png: opening parenthesis belongs to Impression ex.20 marks guide. Fix font-boundary handling.",
+    "Viewed 2015-hl-quote-glyph.png. PDF physical page3 visually prints single right apostrophe in candidates’ answers; text extraction gives U+201F from font Times#20New#20Roman. Add a source/font-grounded glyph repair before writing 2015 Higher; verify all uses and first-batch output unchanged."
+  ],
+  "resolvedReaderFaults": [
+    "Opening-parenthesis font boundary repaired. The visually confirmed font-specific apostrophe is now correct. All first267 cards remain exactly unchanged."
+  ]
+}

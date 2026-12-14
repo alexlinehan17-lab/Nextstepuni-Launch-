@@ -1,0 +1,137 @@
+{
+  "sitting": "2016 hl",
+  "reader": "Codex, source text review",
+  "reviewedParts": 83,
+  "units": {
+    "Topic 8(i) (a)": {
+      "rows": [
+        [
+          "This is a Kylix",
+          5
+        ],
+        [
+          "and it was used as a drinking cup",
+          5
+        ]
+      ],
+      "why": "Scheme page 22 prints 5 after each of two factual answers. The last inline 5 is currently classified as a guide run by the reader; retain both exact stated answers as separately priced rows."
+    },
+    "Topic 8(ii) (b)": {
+      "rows": [
+        [
+          "It is located at Paestum",
+          5
+        ],
+        [
+          "and is of the Doric order",
+          5
+        ]
+      ],
+      "why": "Scheme page 22 prints 5 after each of two factual answers. The last inline 5 is currently classified as a guide run by the reader; retain both exact stated answers as separately priced rows."
+    },
+    "Topic 8(iii) (b)": {
+      "rows": [
+        [
+          "Early Archaic (660-580BC)",
+          5
+        ],
+        [
+          "and Late Archaic (540-480BC)",
+          5
+        ]
+      ],
+      "why": "Scheme page 23 prints 5 after each of two factual answers. The last inline 5 is currently classified as a guide run by the reader; retain both exact stated answers as separately priced rows."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "This is a relief sculpture of Nike",
+          5
+        ],
+        [
+          "from the Temple of Athene Nike on the Athenian Acropolis",
+          5
+        ]
+      ],
+      "why": "Scheme page 24 prints 5 after each of two factual answers. The last inline 5 is currently classified as a guide run by the reader; retain both exact stated answers as separately priced rows."
+    },
+    "Topic 10(ii) (a)": {
+      "rows": [
+        [
+          "The amphitheatre in H is the one at Pompeii",
+          5
+        ],
+        [
+          "the one in I is the Colosseum/Flavian amphitheatre in Rome",
+          5
+        ]
+      ],
+      "why": "Scheme page 28 prints 5 after each of two factual answers. The last inline 5 is currently classified as a guide run by the reader; retain both exact stated answers as separately priced rows."
+    },
+    "Topic 8(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "Temple of Hera at Paestum",
+          "Temple of Poseidon"
+        ]
+      },
+      "why": "Scheme page22 prints both accepted names for the same temple, one5-mark identification. Either exact name earns the single award."
+    },
+    "Topic 2(iv) (a)": {
+      "anyN": {
+        "claimMax": 4,
+        "perOption": 5,
+        "options": [
+          "his adoption of Persian dress",
+          "his attempt to introduce prostration (proskynesis) among the Macedonians",
+          "his excessive punishments (e.g. Bessus)",
+          "the extravagant Persian marriages at Susa",
+          "ever increasing luxury and extravagance",
+          "the appointment of local rulers",
+          "the integration of Persian troops into the command structures of the army (especially the appointment of the 30,000 epigonoi) to the detriment of the Macedonians who felt ignored"
+        ]
+      },
+      "why": "Scheme page8 explicitly says any four of the following oriental ways and prints4x5. Its seven semicolon-delimited ways are retained verbatim; this is a printed choice list."
+    }
+  },
+  "contextDependencies": {
+    "1ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "2ii": {
+      "b": "a"
+    },
+    "6i": {
+      "b": "a"
+    },
+    "7i": {
+      "b": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "9ii": {
+      "b": "a"
+    },
+    "9iii": {
+      "b": "a",
+      "c": "a"
+    },
+    "9iv": {
+      "c": "a"
+    }
+  },
+  "pending": [
+    "2016 HL8(ii)(d): era5 plus two factual reasons5,5 requires mixed scoring; inspect source before finalizing.",
+    "Inspect raw PDF page boundaries and draw/view every Paper X cut before acceptance.",
+    "Independent second Topic Atlas reading needed after first filing."
+  ],
+  "notes": [
+    "Read all83 own questions, shared leads, paper/scheme totals, guides, and full scheme bodies. All parts found in order, no missing answer or mark discrepancy.",
+    "Narrative/model answers retain reference presentation; do not allocate sentence prices.",
+    "Thebes . and Tiberius’son source spacing should be checked against raw spans before changing anything."
+  ]
+}

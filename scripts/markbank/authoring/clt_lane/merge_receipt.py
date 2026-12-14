@@ -10,11 +10,15 @@ old = json.loads(subprocess.run(['git', 'show', 'origin/main:scripts/markbank/pi
 out = dict(old)
 out['files'] = dict(old['files'])
 out['files'][S] = new['files'][S]
-for key in ('neighbours', 'missing', 'unreadable'):
+for key in ('neighbours', 'unreadable', 'furniture', 'lead_ins'):
     mine = {k: v for k, v in new.get(key, {}).items() if k.startswith('clas-')}
     old_mine = {k: v for k, v in old.get(key, {}).items() if k.startswith('clas-')}
     if mine != old_mine:
         sys.exit(f'{key} for {S} changed: {dict(list(mine.items())[:6])}')
+mine_missing = {k: v for k, v in new.get('attached', {}).get('missing', {}).items() if k.startswith('clas-')}
+old_missing = {k: v for k, v in old.get('attached', {}).get('missing', {}).items() if k.startswith('clas-')}
+if mine_missing != old_missing:
+    sys.exit(f'attached missing for {S} changed: {mine_missing}')
 for f, h in new['files'].items():
     if f != S and old['files'].get(f) != h:
         print(f'note: cut file {f} differs locally from main (kept main\'s entry): {h} vs {old["files"].get(f)}')

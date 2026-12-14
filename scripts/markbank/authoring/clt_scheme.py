@@ -105,6 +105,12 @@ class Line:
         spans = [list(s) for s in self.spans]
         for i in range(1, len(spans)):
             previous, current = spans[i - 1], spans[i]
+            if (previous[0].endswith('(') and previous[1] != current[1]
+                    and current[2] - previous[3] <= 1.2):
+                # The opening parenthesis belongs to the text it introduces,
+                # even when its glyph uses the preceding type weight.
+                previous[0] = previous[0][:-1]
+                current[0] = '(' + current[0]
             punctuation = re.match(r'^[.,;:)]+', current[0])
             if (punctuation and previous[0] and not previous[0].endswith(' ')
                     and current[2] - previous[3] <= 1.2):
@@ -138,12 +144,13 @@ def _join(pieces):
     return re.sub(r'\s+', ' ', out).strip()
 
 
-def page_lines(page, number):
+def page_lines(page, number, glyphs=None):
     """The printed lines of one page, top to bottom, the pieces of one line joined left to right."""
     raw = []
     for block in page.get_text('dict')['blocks']:
         for ln in block.get('lines', []):
-            spans = [(_clean(s['text']), _is_bold(s), s['bbox'][0], s['bbox'][2], s['size'], s['bbox'][1], s['bbox'][3])
+            spans = [(_clean(''.join((glyphs or {}).get((s['font'], ch), ch) for ch in s['text'])),
+                      _is_bold(s), s['bbox'][0], s['bbox'][2], s['size'], s['bbox'][1], s['bbox'][3])
                      for s in ln['spans']]
             spans = [s for s in spans if s[0]]
             if not any(s[0].strip() for s in spans):
@@ -170,6 +177,9 @@ def page_lines(page, number):
 
 FURNITURE = re.compile(r'^(?:\d{1,3}|Page \d+ of \d+|Leaving Certificate.*Marking Scheme.*|Marking Scheme)$', re.I)
 BLANK_PAGE = re.compile(r'^(?:Blank Page|BLANK PAGE|There is no examination material on this page\.?)$')
+# 2014 Ordinary, physical page 23: the displayed "Blank Page" has this broken
+# text layer. It is furniture, never an extension of the last answer.
+ENCODED_BLANK_PAGE = '%ODQN3DJH'
 
 
 MARKER = re.compile(r'^\s*\(\s*(?:i{1,3}|iv|v|[a-h])\s*\)\s*')
@@ -282,13 +292,17 @@ class CltScheme:
         doc = pymupdf.open(self.path)
         self.page_size = {i + 1: (p.rect.width, p.rect.height) for i, p in enumerate(doc)}
         lines = []
+        # Source/font-specific repair, checked against the rendered 2015 Higher
+        # scheme: this font maps the printed right apostrophe to U+201F.
+        glyphs = {('Times#20New#20Roman', '‟'): '’'} if (self.year, self.level) == (2015, 'hl') else {}
         for i, page in enumerate(doc):
             h = page.rect.height
-            for line in page_lines(page, i + 1):
+            for line in page_lines(page, i + 1, glyphs):
                 text = line.text
                 if FURNITURE.match(text) and (line.y0 > 0.86 * h or line.y1 < 0.09 * h):
                     continue
-                if re.fullmatch(r'\d{1,3}', text) or BLANK_PAGE.match(text):
+                if (re.fullmatch(r'\d{1,3}', text) or BLANK_PAGE.match(text)
+                        or ((self.year, self.level) == (2014, 'ol') and text == ENCODED_BLANK_PAGE)):
                     continue
                 lines.append(line)
         start = next((i for i, l in enumerate(lines) if TOPIC.match(l.text) and int(TOPIC.match(l.text).group(1)) == 1

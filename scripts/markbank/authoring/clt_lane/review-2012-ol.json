@@ -1,0 +1,301 @@
+{
+  "sitting": "2012 ol",
+  "reader": "Codex, full91-part source text review",
+  "reviewedParts": 91,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 1(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "stone statues of the god Hermes",
+          "stood at the entrance of temples and private houses",
+          "to ward off evil"
+        ]
+      },
+      "why": "The source explicitly permits any one point of its definition. Preserve the three stated factual aspects as alternatives."
+    },
+    "Topic 1(iii) (a)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 10,
+        "options": [
+          "Be realistic, face facts. Justice depends on power.",
+          "Your city and people will be destroyed if you insist on resistance.",
+          "If we leave you free, our allies will see it as a sign of weakness. We need to control islanders more than land dwellers.",
+          "You have not even the remotest chance of defeating us.",
+          "The Spartans will be of no use to you. They look out for themselves only.",
+          "The gods are just as much on our side as on yours."
+        ]
+      },
+      "why": "The source explicitly asks for any two arguments at10each and delimits each argument with a bullet; keep each complete argument together."
+    },
+    "Topic 1(iii) (b)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 10,
+        "options": [
+          "Melians appeal to justice and fair play.",
+          "Our neutrality is in your interests.",
+          "Think of the effect on other neutral states.",
+          "Our friends the Spartans will come to our aid.",
+          "The gods will support our just cause."
+        ]
+      },
+      "why": "The source explicitly asks for any two arguments at10each and delimits each argument with a bullet; keep each complete argument together."
+    },
+    "Topic 2(iv) (a)": {
+      "ordered": {
+        "notation": "8 + 7",
+        "rows": [
+          "Alexander’s decision to send them back to Greece",
+          "the enlisting of the epigonai"
+        ]
+      },
+      "why": "Two explicitly required causes, printed8+7; the source does not assign8 to a named cause."
+    },
+    "Topic 3(i) (a)": {
+      "rows": [
+        [
+          "Roman general who led the Spanish in revolt.",
+          10
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Keep source qualifications in the scheme guidance."
+    },
+    "Topic 3(i) (c)": {
+      "rows": [
+        [
+          "he was murdered by members of his own party",
+          10
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Keep source qualifications in the scheme guidance."
+    },
+    "Topic 4(ii) (b)": {
+      "rows": [
+        [
+          "After this set-back, Augustus abandoned this plan completely.",
+          10
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Keep source qualifications in the scheme guidance."
+    },
+    "Topic 6(i) (c)": {
+      "rows": [
+        [
+          "his death convinced them that they should bring the horse into Troy.",
+          10
+        ]
+      ],
+      "why": "One complete short factual answer, with the printed whole mark. Keep source qualifications in the scheme guidance."
+    },
+    "Topic 8(i) (c)": {
+      "rows": [
+        [
+          "pediment",
+          5
+        ],
+        [
+          "triglyph",
+          5
+        ],
+        [
+          "architrave",
+          5
+        ]
+      ],
+      "why": "The three labelled features are individually required, at5each. Preserve the printed a/b/c mapping in row labels or context on application."
+    },
+    "Topic 8(iii) (a)": {
+      "rows": [
+        [
+          "Hermes",
+          5
+        ],
+        [
+          "Dionysos",
+          5
+        ]
+      ],
+      "why": "The two gods are explicitly priced5+5. View the original unmatched parenthesis before applying a punctuation repair."
+    },
+    "Topic 10(iii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "Diomedes",
+          "Odysseus"
+        ],
+        "fixedRows": [
+          [
+            "Achilles",
+            5
+          ]
+        ]
+      },
+      "why": "Achilles is required at5; the scheme accepts either Diomedes or Odysseus for the other5."
+    },
+    "Topic 10(iv) (c)": {
+      "rows": [
+        [
+          "Candidates should know that a canvas awning could be drawn across the theatre. Corbels may also be mentioned for marks.",
+          10
+        ]
+      ],
+      "why": "One short factual answer about the canvas awning; retain the sentence permitting corbels without inventing a separate price."
+    },
+    "Topic 2(ii) (c)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 4(i) (b)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 6(ii) (a)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 6(iii) (b)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 7(ii) (c)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 8(iv) (c)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 9(ii) (a)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 9(ii) (b)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 9(iv) (a)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 10(i) (c)": {
+      "reference": true,
+      "why": "The short entry is an assessment instruction or an indicative response to an account/opinion, not a separately priced factual checkbox."
+    },
+    "Topic 8(ii) (b)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "Early Archaic.",
+          "Archaic."
+        ],
+        "optionMarks": [
+          10,
+          7
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "The source explicitly permits the named full and partial alternatives; the partial points to the full answer it credits."
+    },
+    "Topic 4(ii) (a)": {
+      "reference": true,
+      "schemeCombinedTotal": {
+        "marks": 50,
+        "parts": [
+          "a",
+          "b"
+        ],
+        "source": "50 marks for (a) and (b) combined."
+      },
+      "why": "Source states50combined; the paper explicitly prices(a)40 and(b)10. This is not a contradictory source total."
+    }
+  },
+  "contextDependencies": {
+    "2i": {
+      "c": "a"
+    },
+    "2ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "3iv": {
+      "b": "a"
+    },
+    "5ii": {
+      "b": "a"
+    },
+    "5iii": {
+      "b": "a"
+    },
+    "6i": {
+      "b": "a",
+      "c": "a"
+    },
+    "6ii": {
+      "c": "a"
+    },
+    "6iii": {
+      "b": "a"
+    },
+    "6iv": {
+      "b": "a"
+    },
+    "7ii": {
+      "c": "a"
+    },
+    "8ii": {
+      "c": "b"
+    },
+    "8iii": {
+      "d": "c"
+    },
+    "9ii": {
+      "b": "a"
+    },
+    "9iii": {
+      "b": "a"
+    },
+    "9iv": {
+      "b": "a"
+    },
+    "10i": {
+      "b": "a",
+      "c": "a"
+    },
+    "10ii": {
+      "b": "a",
+      "c": "a"
+    }
+  },
+  "pending": [
+    "4(ii)(a): scheme50 is explicitly for(a)+(b) combined. Paper40/10 and scheme(b)10 agree; this is a shared total, not a genuine paper/scheme conflict. Implement a source-reviewed combined-total ledger contract, retaining the original50 line and printed40/10 allocation.",
+    "8(ii)(b): Early Archaic earns10; Archaic earns7. Use the existing optionMarks/optionOf partial-alternative contract through the local reader; do not score both or discard the partial answer.",
+    "1(iv) and3(iii): one printed choose-two question, responses25each with13+12 inside each. Preserve both layers and the student choice.",
+    "7(i)(b),9(i)(b),2(iv)(b),2(i)(b),9(i)(a),9(iii)(a)/(b) have only generic assessment directions or allocation lines. Never invent missing answer examples. Check the existing source-only guidance route and content gate.",
+    "9(i)(b) prints15marks(5,5,5,) with a trailing comma. Preserve the exact source punctuation when determining a supported allocation route.",
+    "7(iii) contains a stray(a) under an undivided printed question; visually inspect before stripLead.",
+    "Preserve caps:10(ii)(c) maximum20 if the continuous style is not addressed;7(iii) and7(iv) maximum35 if either required element is omitted.",
+    "7(ii)(b) is a32-word narrative about Orpheus’s death; keep complete rather than treating separate sentences as separately priced answers.",
+    "All PaperX cuts viewed and accepted. Final cards still require current-design phone/laptop/light/dark review."
+  ]
+}

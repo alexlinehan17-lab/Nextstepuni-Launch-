@@ -1,0 +1,15 @@
+{
+  "reader": "Codex independent review agent",
+  "filing": {
+    "clas-2018-ol-t4ic": "roman-spectacle",
+    "clas-2018-ol-t10iia": "art-and-material-culture",
+    "clas-2018-ol-t10iib": "art-and-material-culture",
+    "clas-2018-ol-t10iic": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2018-ol-t4ic": "Specifically asks about the public entertainment Augustus provided.",
+    "clas-2018-ol-t10iia": "Identifies the garden wall painting; its subject is neither a myth nor a historical narrative.",
+    "clas-2018-ol-t10iib": "Requests description of the garden painting as an artwork.",
+    "clas-2018-ol-t10iic": "Asks for types and subjects of Roman wall paintings in general."
+  }
+}

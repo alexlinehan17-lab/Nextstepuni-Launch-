@@ -1,106 +1,137 @@
 {
- "relabel": {
-  "Topic 8(iv)": {
-   "c": "b",
-   "d": "c",
-   "e": "d"
+  "relabel": {
+    "Topic 8(iv)": {
+      "c": "b",
+      "d": "c",
+      "e": "d"
+    }
+  },
+  "relabelWhy": "The paper prints Topic 8(iv) with parts (a) to (d). The scheme letters its four answers (a), (c), (d), (e): its (c) answers the paper's (b) (the period of the statue), its (d) the paper's (c), its (e) the paper's (d). The marks agree part for part after the relabelling.",
+  "units": {
+    "Topic 8(i) (b)": {
+      "rows": [
+        [
+          "The Erechtheum",
+          5
+        ],
+        [
+          "on the Acropolis in Athens.",
+          5
+        ]
+      ],
+      "why": "The name and location are separate answers under (5, 5.) (10 marks), scheme page 22."
+    },
+    "Topic 8(i) (c)": {
+      "rows": [
+        [
+          "white Pentelic marble",
+          5
+        ],
+        [
+          "dark grey Eleusinian limestone.",
+          5
+        ]
+      ],
+      "why": "Two named materials under (5, 5.) (10 marks), scheme page 22."
+    },
+    "Topic 8(iii) (b)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "as a memorial to a man",
+          "as an offering to the gods."
+        ]
+      },
+      "why": "The scheme states two alternative uses and prints One point. (10 marks), page 23."
+    },
+    "Topic 10(i) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "mythology",
+          "landscape",
+          "fanciful architecture",
+          "still life",
+          "scenes from the amphitheatre",
+          "portraits"
+        ],
+        "openList": true
+      },
+      "why": "The scheme opens its list with could include and prints One point. (10 marks), page 26."
+    },
+    "Topic 10(ii) (b)": {
+      "rows": [
+        [
+          "High relief is when the scene stands out far from the background",
+          5
+        ],
+        [
+          "low relief is when it is barely cut from the background stone.",
+          5
+        ]
+      ],
+      "why": "The paper asks what high and low relief mean; the scheme states both definitions under Two points. (5, 5.) (10 marks), page 26. The general introduction and optional example direction remain in the scheme source."
+    },
+    "Topic 10(iii) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "their theatres were open to the sky where ours are not",
+          "we don’t have an orchestra in most theatres",
+          "our theatres are open all year where their performances were just as part of festivals",
+          "their actors wore masks",
+          "their stage buildings were much more elaborate than ours which use temporary scenery"
+        ],
+        "openList": true
+      },
+      "why": "The scheme states five differences and opens the list with many aspects including the following, then One difference. (10 marks), page 27."
+    },
+    "Topic 4(iii) (b)": {
+      "rows": [
+        [
+          "They were pursued by Octavian when eventually Anthony committed suicide in the mistaken belief that Cleopatra had already done so.",
+          5
+        ],
+        [
+          "Cleopatra then killed herself by means of the bite of an asp smuggled in by a maidservant.",
+          5
+        ]
+      ],
+      "why": "The paper asks how Antony and Cleopatra died; the scheme states the two deaths separately under Two points. (5, 5.) (10 marks), page 14."
+    },
+    "Topic 9(i) (a)": {
+      "anyN": {
+        "fixedRows": [
+          [
+            "Guardians",
+            5
+          ],
+          [
+            "Auxiliaries",
+            5
+          ],
+          [
+            "Producers",
+            5
+          ]
+        ],
+        "claimMax": 3,
+        "perOption": 9,
+        "perOptionSteps": [
+          9,
+          8,
+          8
+        ],
+        "options": [
+          "Guardians who love the truth and knowledge. They are naturally suited to be the rulers of the state.",
+          "Auxiliaries who love courage, honour and their homeland. Their role is to protect and defend the state.",
+          "Producers. They love security, the fruits of their labours and are attached to comfort and material and well-being. They provide the goods and services needed by the state."
+        ]
+      },
+      "why": "Paper asks the three classes and their roles. Scheme explicitly prices Names5,5,5 and Roles9,8,8 for40. Three factual names plus the three complete factual role statements, using the existing descending award so no particular role is arbitrarily assigned9."
+    }
   }
- },
- "relabelWhy": "The paper prints Topic 8(iv) with parts (a) to (d). The scheme letters its four answers (a), (c), (d), (e): its (c) answers the paper's (b) (the period of the statue), its (d) the paper's (c), its (e) the paper's (d). The marks agree part for part after the relabelling.",
- "units": {
-  "Topic 8(i) (b)": {
-   "rows": [
-    [
-     "The Erechtheum",
-     5
-    ],
-    [
-     "on the Acropolis in Athens.",
-     5
-    ]
-   ],
-   "why": "The name and location are separate answers under (5, 5.) (10 marks), scheme page 22."
-  },
-  "Topic 8(i) (c)": {
-   "rows": [
-    [
-     "white Pentelic marble",
-     5
-    ],
-    [
-     "dark grey Eleusinian limestone.",
-     5
-    ]
-   ],
-   "why": "Two named materials under (5, 5.) (10 marks), scheme page 22."
-  },
-  "Topic 8(iii) (b)": {
-   "anyN": {
-    "claimMax": 1,
-    "perOption": 10,
-    "options": [
-     "as a memorial to a man",
-     "as an offering to the gods."
-    ]
-   },
-   "why": "The scheme states two alternative uses and prints One point. (10 marks), page 23."
-  },
-  "Topic 10(i) (c)": {
-   "anyN": {
-    "claimMax": 1,
-    "perOption": 10,
-    "options": [
-     "mythology",
-     "landscape",
-     "fanciful architecture",
-     "still life",
-     "scenes from the amphitheatre",
-     "portraits"
-    ],
-    "openList": true
-   },
-   "why": "The scheme opens its list with could include and prints One point. (10 marks), page 26."
-  },
-  "Topic 10(ii) (b)": {
-   "rows": [
-    [
-     "High relief is when the scene stands out far from the background",
-     5
-    ],
-    [
-     "low relief is when it is barely cut from the background stone.",
-     5
-    ]
-   ],
-   "why": "The paper asks what high and low relief mean; the scheme states both definitions under Two points. (5, 5.) (10 marks), page 26. The general introduction and optional example direction remain in the scheme source."
-  },
-  "Topic 10(iii) (c)": {
-   "anyN": {
-    "claimMax": 1,
-    "perOption": 10,
-    "options": [
-     "their theatres were open to the sky where ours are not",
-     "we don’t have an orchestra in most theatres",
-     "our theatres are open all year where their performances were just as part of festivals",
-     "their actors wore masks",
-     "their stage buildings were much more elaborate than ours which use temporary scenery"
-    ],
-    "openList": true
-   },
-   "why": "The scheme states five differences and opens the list with many aspects including the following, then One difference. (10 marks), page 27."
-  },
-  "Topic 4(iii) (b)": {
-   "rows": [
-    [
-     "They were pursued by Octavian when eventually Anthony committed suicide in the mistaken belief that Cleopatra had already done so.",
-     5
-    ],
-    [
-     "Cleopatra then killed herself by means of the bite of an asp smuggled in by a maidservant.",
-     5
-    ]
-   ],
-   "why": "The paper asks how Antony and Cleopatra died; the scheme states the two deaths separately under Two points. (5, 5.) (10 marks), page 14."
-  }
- }
 }

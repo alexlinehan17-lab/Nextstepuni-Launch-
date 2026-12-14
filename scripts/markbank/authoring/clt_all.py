@@ -16,19 +16,20 @@ What a card is made of
 
 Which card
 ----------
-The ten-topic scheme marks a part in one of two ways, and the card follows the scheme's own way.
+The card follows the scheme's own way of awarding marks.
 
 1. It prints an answer with its marks: "Exekias (5)", "This is a Kylix (5) and it was used as a drinking cup. (5)".
    The card is `fixed`: every printed answer is a row with the marks printed beside it, and the rows add up to
    the paper's marks for the part.
-2. It prints what an answer may contain, and gives the marks to the candidate's own points or to the whole
-   answer: "Three points. (10, 10, 10.) (30 marks)", "50 marks. Impression.", "Engagement, 20; Development, 20;
-   Overall Evaluation, 10." No sentence of that text has a mark of its own, so none becomes a claimable row
-   (CARD-STANDARD 2, "gives marks to the whole question"; 10a, model answers). The card is `questionTotal` on the
-   paper's printed marks with `answerPresentation: 'reference'`: after the reveal the student reads the scheme's
-   whole entry, its requirement and its split of the marks included, exactly as printed.
+2. It gives marks to the candidate's developed points: "Three points. (10, 10, 10.) (30 marks)". A reviewed
+   `publishedAllocations` entry keeps the complete original guidance in one criterion and exposes those printed
+   allocations. Indicative examples never receive invented individual prices. Named criteria and choice questions
+   need their own supported source contract; unresolved formats remain drafts and cannot be released as unscored
+   substitutes for a printed split.
+3. It gives only an unsplit whole-answer mark, such as "50 marks. Impression." The card is `questionTotal` with
+   `answerPresentation: 'reference'`, retaining the complete original assessment guidance.
 
-Which of the two a part is, is read from the print: marks printed inside the answer, each after its own answer and
+The form is read from the print: marks printed inside the answer, each after its own answer and
 adding up to the part's marks, make rows. Where the split is printed but the answers are not delimited ("(5,5.) The
 vase shape is an amphora which was used as a container for wine"), a person reads the part and writes the rows into
 the sitting's ledger, each row an exact run of the scheme's own words; the build's provenance check then holds every
@@ -83,7 +84,7 @@ FOOT_TOTAL = re.compile(r'\s*\(\s*(\d{1,3})\s*marks?\s*\)\s*\.?\s*$', re.I)
 
 # A topic's last question runs into the page's own furniture in the paper reader: a rule, "Turn Over", the next
 # group's head. None of it is the question.
-FURNITURE_TAIL = re.compile(r'\s*(?:_{5,}.*|Page \d+ of \d+.*|\bTurn [Oo]ver\b.*|\bGROUP [IV]+: Topics.*)$', re.S)
+FURNITURE_TAIL = re.compile(r'\s*(?:_{5,}.*|Page \d+ of \d+.*|\bTurn [Oo]ver\b.*|\bGROUP [IV1-3]+: Topics.*)$', re.S)
 
 
 def clean_question(text):
@@ -335,16 +336,71 @@ class Sitting:
         entry = self.ledger.get('units', {}).get(label, {})
         total = ask.marks or (unit.marks if unit else None)
         d = dict(ask=ask, unit=unit, label=label, entry=entry, total=total, siblings=siblings, shape=None,
-                 rows=None, atoms=None, differs=False)
+                 rows=None, atoms=None, differs=False, groupContext=None)
+        scheme_total = unit.marks if unit else None
+        reviewed = entry.get('schemeTotal')
+        if reviewed:
+            source, marks = reviewed.get('source', ''), reviewed.get('marks')
+            if (unit is None or not source or not entry.get('why') or type(marks) is not int or marks <= 0
+                    or [int(n) for n in re.findall(r'\d+', source)] != [marks]
+                    or not any(source in line.text for line, _ in unit.lines)):
+                self.flag('ledger-total', label, 'the reviewed total must cite its exact printed marks line')
+                return d
+            scheme_total = marks
+            total = ask.marks or marks
+            d['total'] = total
+        group = self.ledger.get('paperTotalAllocations', {}).get(ask.key[0])
+        if group:
+            parts, sources = group.get('parts', {}), group.get('schemeMarkLines', {})
+            group_total = group.get('total')
+            valid = (unit is not None and group.get('why') and type(group_total) is int
+                     and set(parts) == {s.key[2] for s in siblings} == set(sources)
+                     and all(type(n) is int and n > 0 for n in parts.values())
+                     and sum(parts.values()) == group_total
+                     and [s.marks for s in siblings if s.marks is not None] == [group_total])
+            if valid:
+                for sibling in siblings:
+                    printed = sources[sibling.key[2]]
+                    sibling_unit = self.S.units.get(sibling.key)
+                    if (sibling_unit is None or not printed
+                            or [int(n) for n in re.findall(r'\d+', printed)] != [parts[sibling.key[2]]]
+                            or printed not in sibling_unit.guide_text):
+                        valid = False
+                        break
+            if not valid:
+                self.flag('ledger-total', label, 'shared paper marks need every printed part and its own scheme award')
+                return d
+            total = scheme_total = parts[ask.key[2]]
+            d['total'] = total
+            letters = ', '.join(f'({s.key[2]})' for s in siblings)
+            d['groupContext'] = (f'The paper gives {group_total} marks across parts {letters}. '
+                                 f'The marking scheme allocates {total} marks to this part.')
+        combined = entry.get('schemeCombinedTotal')
+        if combined:
+            names, source = combined.get('parts', []), combined.get('source', '')
+            selected = [s for s in siblings if s.key[2] in names]
+            if (unit is None or not source or source not in unit.guide_text or not entry.get('why')
+                    or ask.key[2] not in names or len(names) < 2
+                    or len(set(names)) != len(names) or len(selected) != len(names)
+                    or any(s.marks is None for s in selected)
+                    or sum(s.marks for s in selected) != combined.get('marks')
+                    or scheme_total != combined.get('marks') or 'combined' not in source.lower()):
+                self.flag('ledger-total', label, 'a combined scheme total must match the named paper parts')
+                return d
+            scheme_total = ask.marks
+            letters = ', '.join(f'({s.key[2]})' for s in selected)
+            d['groupContext'] = (f'The scheme’s total of {combined["marks"]} marks covers parts {letters} together. '
+                                 f'The paper gives {total} marks to this part.')
+        d['schemeTotal'] = scheme_total
         if not total:
             self.flag('no-marks', label, 'neither the paper nor the scheme prints marks for this part')
             return d
-        differs = bool(unit is not None and unit.marks and ask.marks and unit.marks != ask.marks)
-        if differs and ask.marks == 2 * unit.marks and re.search(r'\btwo\b', f'{ask.stem} {ask.text}', re.I):
+        differs = bool(unit is not None and scheme_total and scheme_total != total)
+        if differs and total == 2 * scheme_total and re.search(r'\btwo\b', f'{ask.stem} {ask.text}', re.I):
             differs = False            # "Write a note on two of the following": each note has the scheme's mark
         d['differs'] = differs
         if differs and not entry.get('marksDiffer'):
-            self.flag('marks-differ', label, f'paper {ask.marks}, scheme {unit.marks}: {unit.guide_text[:120]}')
+            self.flag('marks-differ', label, f'paper {total}, scheme {scheme_total}: {unit.guide_text[:120]}')
         if entry.get('unprinted'):
             d['shape'] = 'unprinted'
             return d
@@ -365,11 +421,44 @@ class Sitting:
         if entry.get('anyN'):
             g = entry['anyN']
             options = [str(o) for o in g['options']]
-            if int(g['claimMax']) * int(g['perOption']) != total or not 0 < int(g['claimMax']) <= len(options) <= 8:
+            fixed = [(str(t), int(n)) for t, n in g.get('fixedRows', [])]
+            steps = g.get('perOptionSteps')
+            if steps is not None and (not isinstance(steps, list) or not steps or len(steps) != int(g['claimMax'])
+                    or any(type(n) is not int or n <= 0 for n in steps)
+                    or steps != sorted(steps, reverse=True) or int(g['perOption']) != steps[0]):
+                self.flag('ledger-sum', label, 'an unequal award needs one descending positive step per claimed answer')
+                return d
+            worth = sum(steps) if steps is not None else int(g['claimMax']) * int(g['perOption'])
+            prices, parents = g.get('optionMarks'), g.get('optionOf')
+            if prices is not None:
+                if (not isinstance(prices, list) or len(prices) != len(options)
+                        or any(type(n) is not int or n <= 0 for n in prices)
+                        or max(prices) != int(g['perOption'])):
+                    self.flag('ledger-sum', label, 'partial answers need one positive printed price per option')
+                    return d
+                if parents is not None and (not isinstance(parents, list) or len(parents) != len(options)
+                        or any(parent is not None and (type(parent) is not int or not 0 <= parent < len(options)
+                               or parent == i or parents[parent] is not None or prices[parent] < prices[i])
+                               for i, parent in enumerate(parents))):
+                    self.flag('ledger-sum', label, 'a partial answer must point to its own full-credit answer')
+                    return d
+                full = sorted((n for i, n in enumerate(prices) if parents is None or parents[i] is None), reverse=True)
+                if int(g['claimMax']) > len(full):
+                    self.flag('ledger-sum', label, 'a partial answer cannot count as another independent answer')
+                    return d
+                worth = sum(min(n, steps[i]) if steps is not None else n
+                            for i, n in enumerate(full[:int(g['claimMax'])]))
+            elif parents is not None:
+                self.flag('ledger-sum', label, 'partial-answer links require printed option prices')
+                return d
+            # The shared builder's long-menu ceiling is 25. Preserve a longer
+            # printed answer list instead of silently cutting it to eight.
+            if (worth + sum(n for _, n in fixed) != total or any(n <= 0 for _, n in fixed)
+                    or not 0 < int(g['claimMax']) <= len(options) <= 25):
                 self.flag('ledger-sum', label, f'any {g["claimMax"]} at {g["perOption"]} of {len(options)} options '
                                                f'does not make the paper\'s {total}')
                 return d
-            d['shape'], d['rows'] = 'anyN', [(o, None) for o in options]
+            d['shape'], d['rows'] = 'anyN', fixed + [(o, None) for o in options]
             return d
         if entry.get('ordered'):
             g = entry['ordered']
@@ -387,7 +476,7 @@ class Sitting:
                 return d
             d['shape'], d['rows'] = 'fixed', rows
             return d
-        if not entry.get('reference') and ask.marks and unit.marks == ask.marks:
+        if not entry.get('reference') and scheme_total == total:
             rows = inline_rows(unit, total) or key_rows(unit, total) or short_answer(unit, total)
             if rows and len(rows) <= 6:
                 d['shape'], d['rows'] = 'fixed', rows
@@ -431,7 +520,7 @@ class Sitting:
         year, level = self.year, self.level
         if d['shape'] is None:
             return None
-        context = None
+        context = d['groupContext']
         if d['shape'] == 'unprinted':
             rows = [{'id': 'r-1', 'kind': 'criterion', 'verbatim': UNPRINTED_ANSWER, 'marks': total,
                      'unprinted': True}]
@@ -466,11 +555,20 @@ class Sitting:
                 self.flag('ledger-untraced', label, f'not in the scheme as printed: {bad[0][:80]!r}')
                 return None
             g = d['entry']['anyN']
-            options = [t for t, _ in d['rows']]
-            rows = [{'id': 'r-1', 'kind': 'anyN', 'verbatim': '; '.join(options), 'marks': None,
-                     'group': {'claimMax': int(g['claimMax']), 'perOption': int(g['perOption']), 'options': options}}]
+            count = len(g.get('fixedRows', []))
+            rows = [{'id': f'r-{i}', 'kind': 'point', 'verbatim': t, 'marks': n}
+                    for i, (t, n) in enumerate(d['rows'][:count], start=1)]
+            options = [t for t, _ in d['rows'][count:]]
+            group = {'claimMax': int(g['claimMax']), 'perOption': int(g['perOption']), 'options': options}
+            if g.get('perOptionSteps'):
+                group['perOptionSteps'] = list(g['perOptionSteps'])
+            for key in ('optionMarks', 'optionOf'):
+                if key in g:
+                    group[key] = list(g[key])
+            rows.append({'id': f'r-{count + 1}', 'kind': 'anyN', 'verbatim': '; '.join(options), 'marks': None,
+                         'group': group})
             if g.get('openList'):
-                rows[0]['openList'] = True
+                rows[-1]['openList'] = True
             tariff, presentation = {'kind': 'fixed'}, None
         elif d['shape'] == 'fixed':
             if d['entry'].get('rows'):
@@ -506,7 +604,7 @@ class Sitting:
         self.shapes[d['shape']] += 1
         if d['differs'] and d['entry'].get('marksDiffer'):
             # CARD-STANDARD 10f: where the paper and its scheme disagree, the card says what each prints.
-            context = f'The paper prints {ask.marks} marks for this part; the marking scheme prints {unit.marks}.'
+            context = f'The paper prints {total} marks for this part; the marking scheme prints {d["schemeTotal"]}.'
         if d['entry'].get('sourceConflict'):
             if d['shape'] != 'reference' or not d['entry']['sourceConflict'].startswith('Unscored practice:'):
                 self.flag('ledger-conflict', label, 'a source conflict needs the established unscored reference treatment')
@@ -568,6 +666,17 @@ class Sitting:
                 letters = image_letters(s.text)
                 if letters:
                     break
+        if 'photoLetters' in d['entry']:
+            chosen = d['entry']['photoLetters']
+            available = set(image_letters(text) + image_letters(clean_question(ask.stem)))
+            for s in earlier:
+                available.update(image_letters(s.text))
+            if (not isinstance(chosen, list) or any(not isinstance(x, str) for x in chosen)
+                    or len(chosen) != len(set(chosen)) or set(chosen) - available
+                    or not d['entry'].get('why')):
+                self.flag('picture-untraced', label, 'the reviewed photograph subset must be named by the paper')
+                return None
+            letters = chosen
         if letters:
             source = picture_source(year, level, letters, self.fig_pages)
             if source:
@@ -626,7 +735,7 @@ def main():
             print(f'   READER  {p}')
         for kind, label, text in sit.flags:
             print(f'   {kind.upper():14} {label:18} {text}')
-        bad += len(cards) != len(asks)
+        bad += bool(len(cards) != len(asks) or sit.flags or sit.S.problems)
         if args.show:
             for c in cards:
                 if c['section'] == args.show[0] and (len(args.show) < 2 or c['id'].endswith(args.show[1])):
@@ -635,7 +744,7 @@ def main():
         json.dump(every, open(args.json, 'w'), ensure_ascii=False, indent=1)
     if args.write:
         if bad:
-            raise SystemExit('not written: a sitting has a printed part without a card')
+            raise SystemExit('not written: a sitting has missing cards or unresolved source/ledger flags')
         if unreviewed_context:
             raise SystemExit('not written: question context needs review for ' + ', '.join(unreviewed_context))
         added, skipped = write(every, pairs)

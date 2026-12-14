@@ -1,0 +1,137 @@
+{
+  "sitting": "2013 hl",
+  "reader": "Codex, full86-part source text review",
+  "reviewedParts": 86,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 8(ii) (a)": {
+      "rows": [
+        [
+          "The building shown is the Erechtheion",
+          5
+        ],
+        [
+          "on the Acropolis",
+          5
+        ]
+      ],
+      "why": "Two asked factual identities; each has its own printed5. Preserve final in Athens in answer context if needed; question already names Athens."
+    },
+    "Topic 8(ii) (c)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "Pentelic marble",
+          "black limestone",
+          "Gilding",
+          "coloured glass beads"
+        ]
+      },
+      "why": "Explicit Any two5+5 with four named materials. Preserve Eleusinian limestone source qualifier in context."
+    },
+    "Topic 8(iii) (a)": {
+      "schemeTotal": {
+        "marks": 10,
+        "source": "One point. (10)"
+      },
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "In this sculpture, Aphrodite, who is born from the sea, is being helped out of the water by two nymphs or maidens.",
+          "A goddess"
+        ],
+        "optionMarks": [
+          10,
+          4
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "Viewed scheme page20: complete identification10, genericA goddess4. The last4ispartialcredit, nottheparttotal."
+    }
+  },
+  "contextDependencies": {
+    "1i": {
+      "c": "b"
+    },
+    "2i": {
+      "c": [
+        "a",
+        "b"
+      ]
+    },
+    "2iii": {
+      "c": "a"
+    },
+    "5iv": {
+      "c": "b"
+    },
+    "7iv": {
+      "b": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a",
+      "d": [
+        "a",
+        "c"
+      ]
+    },
+    "8iii": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "8iv": {
+      "b": "a",
+      "c": "a",
+      "d": [
+        "a",
+        "c"
+      ]
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9iii": {
+      "b": "a"
+    }
+  },
+  "pending": [
+    "1(iv)(a): paper40, each named character has its own10+10 and total20. Reader falsely reports20 as whole-card total. Preserve two complete responses with20 each, not marksDiffer or40 duplicated.",
+    "8(iii)(a): guide One point10 plus A goddess4 partial. Body exact Aphrodite/sea/two nymphs answer totals10. Reader falsely reports4. Need full factual answer10 with explicitly printed partial-credit answer A goddess4, source-gated existing partial choice contract; no source-conflict note.",
+    "10(ii)(b): whole hypocaust description10 with explicit name-only hypocaust3. Preserve full and partial answer contracts without turning the remainder into an invented7-mark row.",
+    "3(ii): opening parenthesis regular weight, following17+17+16 guide bold; same font-boundary fault as2015. Repair punctuation ownership from source, then retain50 split.",
+    "5(i): named funny30/serious20 criteria, two points on each, exact text. Do not invent15+15 or10+10; route named criteria through approved shared scoring contract.",
+    "2013 allocations mostly at head with bare total at foot, sometimes plus notation, with source caps inside guide. Need supported source form, never rearrange into a closing footer.",
+    "Preserve all published caps:2(i)(a)max17without Theban gates;2(iii)(a)max7without epigonoi;5(iii)max40Medeaonly;5(iv)(b)max17without prediction;6(iv)max45voyageonly;7(i)(a)max30without bleakness;10(iv)(a)max10without names.",
+    "10(iii)(b): question is Roman portraits generally and source explicitly allows Philip. Exclude Greek Pericles PhotographH; use only the second shared lead/PhotographI if keeping a picture.",
+    "Questions1(i)(b),1(ii),1(iv)(a) have unusually long complete scheme entries; verify no source truncation or irrelevant page material.",
+    "Inspect photo contact sheet and final card boundaries; no authored additions yet."
+  ],
+  "viewedSourcePages": [
+    6,
+    7,
+    11,
+    20
+  ],
+  "sourceViewResult": "Confirmed two20-mark character responses,4-mark goddess partial, and intact opening parenthesis on17+17+16.",
+  "resolvedReaderFaults": [
+    "The opening parenthesis belongs to the allocation heading and no longer forms a standalone answer row. All first267 cards remain exactly unchanged."
+  ]
+}

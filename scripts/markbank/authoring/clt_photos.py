@@ -108,9 +108,16 @@ def photographs(year, level):
             following = [other.y0 for name, other in labels if name != letter and other.y0 > lab.y1
                          and other.x1 >= u.x0 - pad and other.x0 <= u.x1 + pad]
             following += [other.y0 for other in pics if other is not r and other.y0 > lab.y1
-                          and other.x1 >= u.x0 - pad and other.x0 <= u.x1 + pad]
+                          and other.x1 > u.x0 and other.x0 < u.x1]
             bottom = min(u.y1 + pad, foot_top - 2, *(y - 2 for y in following))
-            box = [max(0, u.x0 - pad) / W, max(0, u.y0 - pad) / H, min(W, u.x1 + pad) / W, bottom / H]
+            # Side-by-side portraits may have only a few points between their
+            # labels and frames. Padding must not admit a strip of the neighbour,
+            # and a neighbour beside the label is not a photograph below it.
+            neighbours = [other for name, other in labels if name != letter] + [other for other in pics if other is not r]
+            beside = [other for other in neighbours if other.y1 > u.y0 and other.y0 < bottom]
+            left = max(0, u.x0 - pad, *(other.x1 + 2 for other in beside if other.x1 <= u.x0))
+            right = min(W, u.x1 + pad, *(other.x0 - 2 for other in beside if other.x0 >= u.x1))
+            box = [left / W, max(0, u.y0 - pad) / H, right / W, bottom / H]
             out[letter] = (number, [round(v, 4) for v in box])
     return out
 
