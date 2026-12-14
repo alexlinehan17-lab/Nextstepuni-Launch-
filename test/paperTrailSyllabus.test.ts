@@ -39,11 +39,15 @@ describe('Paper Trail syllabus history', () => {
       .toBe('Earlier syllabus. The current Biology syllabus was first examined in 2027.');
   });
 
-  it('explains Project Maths and a retired subject in their own words', () => {
+  it('explains Project Maths in its own words', () => {
     expect(earlierSyllabusNote('mathematics', 'Mathematics', 2009, 2026)).toMatch(/before Project Maths/);
     expect(earlierSyllabusNote('mathematics', 'Mathematics', 2010, 2026)).toBeNull();
-    expect(syllabusTag('technical-drawing')).toBe('No longer examined');
-    expect(syllabusGridNote('technical-drawing', 'Technical Drawing', 2008)).toMatch(/Design and Communication Graphics/);
+  });
+
+  it('holds no note for a subject taken out of the app', () => {
+    // Technical Drawing left Past Papers on 14 December 2026; a saved id still reads as an ordinary subject.
+    expect(syllabusTag('technical-drawing')).toBe('Earlier syllabus');
+    expect(syllabusGridNote('technical-drawing', 'Technical Drawing', 2008)).toBeNull();
   });
 
   it('tags grid years only before a change the archive straddles', () => {
