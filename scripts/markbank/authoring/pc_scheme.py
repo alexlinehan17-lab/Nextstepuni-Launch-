@@ -520,7 +520,18 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
     spans = []
     for blk in _page_dict(page, glyphs, clip=rect, glyph_baselines=single_line)['blocks']:
         for ln in blk.get('lines', []):
+            region_spans = []
             for sp in ln['spans']:
+                # Equation Editor can store both parentheses in one Symbol
+                # span around an italic letter from a different span (2012
+                # Ordinary p7, '(n)'). Read those glyphs at their own x positions.
+                if single_line and sp.get('font', '').startswith('Symbol') and len(sp.get('glyphs', [])) > 1:
+                    region_spans.extend(dict(sp, text=c, bbox=ch['bbox'], origin=ch['origin'])
+                                        for ch, c in sp.get('positioned', [])
+                                        if round(ch['origin'][1], 2) == round(sp['origin'][1], 2))
+                else:
+                    region_spans.append(sp)
+            for sp in region_spans:
                 t = ''.join(PRL._GLYPHMAP.get(c, c) for c in symbol_text(sp['text'], sp.get('font', '')))
                 if not t.strip() or ('Courier' in sp.get('font', '') and t.strip() == 'o'):
                     # (... and a word-processor bullet, _word_bullet.)
