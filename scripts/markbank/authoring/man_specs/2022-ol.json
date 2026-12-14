@@ -37,9 +37,14 @@
    "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
    "question": "What does Lili’s father do?",
-   "shape": "TODO",
+   "shape": "points",
    "marks": 4,
-   "rows": []
+   "rows": [
+    {
+     "answer": "teacher",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -53,28 +58,12 @@
    "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
    "question": "What does Lili’s mother do?",
-   "shape": "TODO",
-   "marks": 4,
-   "rows": []
-  },
-  {
-   "unit": "listening",
-   "key": [
-    "LA",
-    3,
-    null,
-    null
-   ],
-   "page": 4,
-   "schemePage": 10,
-   "intro": "You will hear Lili introduce herself.",
-   "question": "What hobbies do the family members have?",
    "shape": "points",
-   "marks": 3,
+   "marks": 4,
    "rows": [
     {
-     "answer": "jogging playing basketball",
-     "marks": 3
+     "answer": "nurse",
+     "marks": 4
     }
    ]
   },
@@ -147,9 +136,14 @@
     "18th January",
     "17th August"
    ],
-   "shape": "TODO",
+   "shape": "points",
    "marks": 4,
-   "rows": []
+   "rows": [
+    {
+     "answer": "18th July",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -168,25 +162,14 @@
     "Wang",
     "Ming"
    ],
-   "shape": "TODO",
+   "shape": "points",
    "marks": 4,
-   "rows": []
-  },
-  {
-   "unit": "listening",
-   "key": [
-    "LB",
-    3,
-    null,
-    null
-   ],
-   "page": 5,
-   "schemePage": null,
-   "intro": "You will hear a conversation between a lady and a travel agent.",
-   "question": "What is her mobile number?",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "rows": [
+    {
+     "answer": "Wang",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -271,7 +254,7 @@
    "page": 6,
    "schemePage": 11,
    "intro": "You will hear a conversation between Jason and Lisa.",
-   "question": "TODO",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
    "shape": "ticks",
    "items": [
     {
@@ -372,9 +355,14 @@
     "coffee and tea",
     "water and coffee"
    ],
-   "shape": "TODO",
+   "shape": "points",
    "marks": 4,
-   "rows": []
+   "rows": [
+    {
+     "answer": "water and coffee",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -388,9 +376,14 @@
    "schemePage": 12,
    "intro": "You will hear a conversation between a man and a customer.",
    "question": "What is the total cost?",
-   "shape": "TODO",
+   "shape": "points",
    "marks": 4,
-   "rows": []
+   "rows": [
+    {
+     "answer": "37/37Yuan/37 Kuai",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -401,12 +394,22 @@
     null
    ],
    "page": 9,
-   "schemePage": null,
+   "schemePage": 12,
    "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
    "question": "How long will it take to reach Beijing?",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "choices": [
+    "6.5 hours",
+    "2.5 hours",
+    "half an hour"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "2.5 hours",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -417,7 +420,7 @@
     null
    ],
    "page": 9,
-   "schemePage": null,
+   "schemePage": 12,
    "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
    "question": "What is the weather like in the evening in Beijing?",
    "choices": [
@@ -425,9 +428,14 @@
     "very hot",
     "very cold"
    ],
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "very cold",
+     "marks": 4
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -451,36 +459,97 @@
    ]
   },
   {
-   "unit": "listening",
+   "unit": "reading",
    "key": [
-    "LF",
-    4,
-    "a",
+    "A",
+    3,
+    "d",
     null
    ],
-   "page": 9,
-   "schemePage": null,
-   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
-   "question": "The conversation happens in the afternoon. Li Ming wants to have a rest before they arrive in",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "page": 6,
+   "schemePage": 5,
+   "question": "When the parents hear that 张秋 is coming home, how do they feel?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "They miss her.",
+     "marks": 2
+    }
+   ]
   },
   {
-   "unit": "listening",
+   "unit": "reading",
    "key": [
-    "LF",
-    4,
-    "b",
+    "A",
+    3,
+    "g",
     null
    ],
-   "page": 9,
-   "schemePage": null,
-   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
-   "question": "Beijing. copyright owner, and which may have been adapted, for the purpose of assessment, without the authors’ prior consent. This examination paper has been prepared in accordance with Section 53(5) of the Copyright and Related Rights Act, 2000. Any subsequent use for a purpose other than the intended purpose is not authorised. The Commission does not accept liability for any infringement of third-party rights arising from unauthorised distribution or use of this examination paper. Mandarin Chinese Monday 20 June Afternoon 12:10 – 12:50",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "covers": [
+    [
+     "A",
+     3,
+     "g",
+     "i"
+    ],
+    [
+     "A",
+     3,
+     "g",
+     "ii"
+    ]
+   ],
+   "page": 6,
+   "schemePage": 5,
+   "question": "Answer one of the following questions, (i) or (ii). (i) Do you know any other festival that shares similar traditions to 中秋节? What is the festival and its tradition? (ii) Do you know any other tradition of 中秋节？What is it?",
+   "shape": "unprinted",
+   "marks": 8,
+   "directive": "(Any reasonable explanation gets full marks.)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    "i"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "stem": "Translate the following sentences.",
+   "question": "我在爱尔兰吃了中国的面条。",
+   "shape": "points",
+   "marks": 1,
+   "rows": [
+    {
+     "answer": "I ate Chinese noodles in Ireland.",
+     "marks": 1
+    }
+   ],
+   "directive": "(Any correct translation = 1 mark)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    "ii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "stem": "Translate the following sentences.",
+   "question": "我明天去学校吃一吃面条。",
+   "shape": "points",
+   "marks": 1,
+   "rows": [
+    {
+     "answer": "Tomorrow I will go to school to eat noodles.",
+     "marks": 1
+    }
+   ],
+   "directive": "(Any correct translation = 1 mark)"
   }
  ]
 }

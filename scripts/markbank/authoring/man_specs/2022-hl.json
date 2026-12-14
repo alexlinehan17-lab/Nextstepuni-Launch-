@@ -13,12 +13,17 @@
     null
    ],
    "page": 4,
-   "schemePage": null,
+   "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
    "question": "How old is Lili?",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "15/fifteen (years old)",
+     "marks": 2
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -29,12 +34,23 @@
     null
    ],
    "page": 4,
-   "schemePage": null,
+   "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
    "question": "Lili’s father is a ______________. His hobby is _______________.",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "teacher",
+     "marks": 2,
+     "for": "Lili’s father is a"
+    },
+    {
+     "answer": "singing",
+     "marks": 2,
+     "for": "His hobby is"
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -45,12 +61,23 @@
     null
    ],
    "page": 4,
-   "schemePage": null,
+   "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
    "question": "Lili’s mother works at a ______________. Her hobby is ______________.",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "hospital",
+     "marks": 2,
+     "for": "Lili’s mother works at a"
+    },
+    {
+     "answer": "painting/drawing",
+     "marks": 2,
+     "for": "Her hobby is"
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -83,7 +110,7 @@
    "page": 4,
    "schemePage": 10,
    "intro": "You will hear Lili introduce herself.",
-   "question": "TODO",
+   "question": "Indicate whether the following sentences are true or false by ticking (✓) the boxes.",
    "shape": "ticks",
    "items": [
     {
@@ -99,6 +126,7 @@
      "text": "Lili likes jogging and playing basketball."
     }
    ],
+   "marks": 9,
    "rows": [
     {
      "answer": "True",
@@ -112,8 +140,7 @@
      "answer": "True",
      "marks": 3
     }
-   ],
-   "marks": 9
+   ]
   },
   {
    "unit": "listening",
@@ -170,11 +197,17 @@
    "intro": "You will hear a conversation between a lady and a travel agent.",
    "question": "When will she depart?",
    "shape": "points",
-   "marks": 2,
+   "marks": 4,
    "rows": [
     {
-     "answer": "Date: 18th Month: July/7",
-     "marks": 2
+     "answer": "18th",
+     "marks": 2,
+     "for": "Date:"
+    },
+    {
+     "answer": "July/7",
+     "marks": 2,
+     "for": "Month:"
     }
    ]
   },
@@ -191,11 +224,17 @@
    "intro": "You will hear a conversation between a lady and a travel agent.",
    "question": "What is the lady’s name?",
    "shape": "points",
-   "marks": 2,
+   "marks": 4,
    "rows": [
     {
-     "answer": "Surname: Wang First name: Ming",
-     "marks": 2
+     "answer": "Wang",
+     "marks": 2,
+     "for": "Surname:"
+    },
+    {
+     "answer": "Ming",
+     "marks": 2,
+     "for": "First name:"
     }
    ]
   },
@@ -215,7 +254,7 @@
    "marks": 4,
    "rows": [
     {
-     "answer": "18863456920.",
+     "answer": "18863456920",
      "marks": 4
     }
    ]
@@ -299,8 +338,9 @@
    "marks": 2,
    "rows": [
     {
-     "answer": "7:00 pm / 7 pm / 19:00 pm (7:00 =",
-     "marks": 2
+     "answer": "7:00 pm / 7 pm / 19:00 pm",
+     "marks": 2,
+     "note": "(7:00 = 1 mark)"
     }
    ]
   },
@@ -401,11 +441,17 @@
    "intro": "You will hear a conversation between a man and a customer.",
    "question": "The man proposes two items. What are they?",
    "shape": "points",
-   "marks": 2,
+   "marks": 4,
    "rows": [
     {
-     "answer": "Item 1: Chicken Item 2: Noodle",
-     "marks": 2
+     "answer": "Chicken",
+     "marks": 2,
+     "for": "Item 1:"
+    },
+    {
+     "answer": "Noodle",
+     "marks": 2,
+     "for": "Item 2:"
     }
    ]
   },
@@ -418,18 +464,39 @@
     null
    ],
    "page": 8,
-   "schemePage": null,
+   "schemePage": 12,
    "intro": "You will hear a conversation between a man and a customer.",
    "question": "What drinks does the customer order?",
-   "choices": [
-    "Drink 1:",
-    "Hot or cold:",
-    "Drink 2:",
-    "Hot or cold:"
-   ],
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Water",
+     "marks": 1,
+     "for": "Drink 1:"
+    },
+    {
+     "answer": "hot",
+     "marks": 1,
+     "for": [
+      "Drink 1:",
+      "Hot or cold:"
+     ]
+    },
+    {
+     "answer": "Coffee",
+     "marks": 1,
+     "for": "Drink 2:"
+    },
+    {
+     "answer": "cold",
+     "marks": 1,
+     "for": [
+      "Drink 2:",
+      "Hot or cold:"
+     ]
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -485,9 +552,14 @@
    "schemePage": 12,
    "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
    "question": "How much longer will it take to arrive at the destination?",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "2.5 hours",
+     "marks": 2
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -498,12 +570,17 @@
     null
    ],
    "page": 9,
-   "schemePage": null,
+   "schemePage": 12,
    "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
    "question": "What mode of transport are they using?",
-   "shape": "TODO",
-   "marks": null,
-   "rows": []
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Train",
+     "marks": 2
+    }
+   ]
   },
   {
    "unit": "listening",
@@ -578,7 +655,7 @@
    "page": 9,
    "schemePage": 12,
    "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
-   "question": "TODO",
+   "question": "Indicate whether the following sentences are true or false by ticking (✓) the boxes.",
    "shape": "ticks",
    "items": [
     {
@@ -594,21 +671,52 @@
      "text": "Li Ming will remind Zhang Qiu to prepare to get off at 18:30."
     }
    ],
+   "marks": 9,
    "rows": [
     {
      "answer": "False",
-     "marks": null
+     "marks": 3
     },
     {
      "answer": "False",
-     "marks": null
+     "marks": 3
     },
     {
      "answer": "True",
-     "marks": null
+     "marks": 3
     }
    ],
-   "marks": 0
+   "note": "(3 x 3 marks)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "e",
+    null
+   ],
+   "page": 11,
+   "schemePage": 7,
+   "question": "Name one similarity OR one difference between St. Patrick’s Day and a Chinese festival which you know.",
+   "shape": "unprinted",
+   "marks": 2,
+   "directive": "(Any reasonable answer)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
+    null
+   ],
+   "page": 12,
+   "schemePage": 7,
+   "question": "Fill in the blanks. You will find the characters for the first column in the above letter.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 12
   }
  ]
 }
