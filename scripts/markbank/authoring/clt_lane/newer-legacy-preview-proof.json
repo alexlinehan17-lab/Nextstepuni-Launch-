@@ -1,0 +1,24 @@
+{
+  "preparedCards": 5,
+  "sourceReports": [
+    {
+      "sitting": "2021-ol",
+      "parts": 2,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2022-hl",
+      "parts": 1,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2022-ol",
+      "parts": 2,
+      "sourceFlags": []
+    }
+  ],
+  "publishedAllocationAccepted": true,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

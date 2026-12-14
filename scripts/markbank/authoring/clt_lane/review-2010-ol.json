@@ -220,6 +220,23 @@
         "text": "She puts the curse on Aeneas that, if he reaches harbour, he will suffer terribly in war, be banished from his land, torn from his son, see his friends die and die himself without long enjoying his kingdom. Candidates should also be given credit for mentioning the enmity which Dido predicts will arise between Aeneas’ descendents and hers."
       },
       "why": "Source explicitly requires one point, names five consequences and additionally permits the foretold enmity. Retain the full conditional curse alongside the choices; do not require every consequence for the single10award."
+    },
+    "Topic 3(iv)": {
+      "schemeTotalComponents": [
+        {
+          "source": "As a lover: 25 marks",
+          "marks": 25
+        },
+        {
+          "source": "as a friend: 15 marks",
+          "marks": 15
+        },
+        {
+          "source": "as a brother: 10 marks.",
+          "marks": 10
+        }
+      ],
+      "why": "The scheme names three component awards25+15+10; their sum is the paper’s50. The first25 is not a contradictory total. Named-criterion scoring remains to be supported."
     }
   },
   "contextDependencies": {
@@ -252,5 +269,8 @@
   ],
   "visualSourceChecks": [
     "Viewed 2010-ol-cuts-reviewed-reader.png: all eight complete figures and own boundaries accepted; final app captures remain pending."
+  ],
+  "resolvedReaderFaults": [
+    "The three distinct named source awards25+15+10 now reconcile with the paper50."
   ]
 }

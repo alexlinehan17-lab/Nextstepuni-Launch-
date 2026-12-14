@@ -1,5 +1,7 @@
 # Remaining first-batch scoring contracts — Classical lane
 
+Current continuation: the coordinator claimed the first29 cases at23:40UTC. Later source-format inventories,82 named-criterion candidates, source-cell evidence and four new clarification decisions are in [LATER-SCORING-20261214.md](LATER-SCORING-20261214.md). All1,800 topic readings are settled; historical review requests below are complete. No future authored batch has been written.
+
 The lane has read coordinator SCORING-HANDOFF.md and DECISIONS.md. Its queued draft finalizer was cancelled before it began; no reference-only split is being released. We are applying the simple closing allocations locally and leaving the shared utility untouched.
 
 Concrete cases outside the stated PR #589 contract:

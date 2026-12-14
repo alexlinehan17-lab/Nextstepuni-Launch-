@@ -349,6 +349,34 @@ class Sitting:
             scheme_total = marks
             total = ask.marks or marks
             d['total'] = total
+        components = entry.get('schemeTotalComponents')
+        if components is not None:
+            # Some questions print each named component's total but no separate
+            # sum. Bind distinct original source passages to the paper's total;
+            # never treat the first component as the whole question's award.
+            printed = re.sub(r'\s+', ' ', ' '.join(t for _, t in unit.blocks)) if unit else ''
+            valid = (unit is not None and entry.get('why') and ask.marks
+                     and not reviewed and isinstance(components, list) and 2 <= len(components) <= 6)
+            spans, prices = [], []
+            if valid:
+                for component in components:
+                    source = re.sub(r'\s+', ' ', component.get('source', '')).strip()
+                    marks = component.get('marks')
+                    if (not source or type(marks) is not int or marks <= 0
+                            or printed.count(source) != 1
+                            or not re.search(rf'(?:\(\s*{marks}\s*(?:marks?)?\s*\)|\b{marks}\s+marks?)[.;]?$', source, re.I)):
+                        valid = False
+                        break
+                    start = printed.index(source)
+                    spans.append((start, start + len(source)))
+                    prices.append(marks)
+                spans.sort()
+                valid = (valid and sum(prices) == ask.marks
+                         and all(a[1] <= b[0] for a, b in zip(spans, spans[1:])))
+            if not valid:
+                self.flag('ledger-total', label, 'named totals need distinct printed passages whose awards sum to the paper total')
+                return d
+            scheme_total = sum(prices)
         group = self.ledger.get('paperTotalAllocations', {}).get(ask.key[0])
         if group:
             parts, sources = group.get('parts', {}), group.get('schemeMarkLines', {})
@@ -664,8 +692,8 @@ class Sitting:
         notes = [f'clt_all.py: {d["shape"]}.']
         if unit is not None and unit.guide_text:
             notes.append(f'The scheme prints {unit.guide_text[:300]!r} for this part.')
-        if unit is not None and unit.marks and ask.marks and unit.marks != ask.marks:
-            notes.append(f'The paper prints {ask.marks} marks and the scheme {unit.marks}; the card carries the paper\'s.')
+        if d['differs']:
+            notes.append(f'The paper prints {total} marks and the scheme {d["schemeTotal"]}; the card carries the paper\'s.')
         if d['entry'].get('why'):
             notes.append(f'Ledger: {d["entry"]["why"]}')
         card['notes'] = ' '.join(notes)[:900]

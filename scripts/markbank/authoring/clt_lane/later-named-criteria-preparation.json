@@ -1,0 +1,1073 @@
+{
+  "prepared": 82,
+  "authoredWritten": false,
+  "releaseReady": false,
+  "decisions": [
+    {
+      "id": "clas-2018-hl-t1iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t2iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t3i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t3ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t4i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t4iia",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t4iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t4iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t5ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t5iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t6ib",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t6ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t6iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t6iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t7i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t7ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t7iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2018-hl-t9ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": true
+    },
+    {
+      "id": "clas-2016-hl-t1iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t2i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t2iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t3ib",
+      "maxima": [
+        10,
+        10,
+        5
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t3ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t3iiia",
+      "maxima": [
+        12,
+        12,
+        6
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t3ivb",
+      "maxima": [
+        8,
+        8,
+        4
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t4ib",
+      "maxima": [
+        8,
+        8,
+        4
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t4iia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t4iiia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t4iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t5i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t5ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t5iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t5iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t6iia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t6iiib",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t6iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t7ia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t7iiib",
+      "maxima": [
+        12,
+        12,
+        6
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2016-hl-t7iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t1ia",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t1iia",
+      "maxima": [
+        12,
+        12,
+        6
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t2i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t2iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t3ib",
+      "maxima": [
+        12,
+        12,
+        6
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t3ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t4ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t4iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t5i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t5ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t5iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t5iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t6i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t6ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t6iiia",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t6iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t7ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t7iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t7ivb",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-hl-t9iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2014-hl-t2iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2014-hl-t4ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2014-hl-t5i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2014-hl-t6iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2014-hl-t7ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-ol-t3ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2015-ol-t9iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": false,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t1i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t2ia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t2iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t3iva",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t4iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t5iib",
+      "maxima": [
+        12,
+        12,
+        6
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t5iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t6i",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t6ii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t6iiia",
+      "maxima": [
+        16,
+        16,
+        8
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t6iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t7iia",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t7iii",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t7iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t9iiia",
+      "maxima": [
+        14,
+        14,
+        7
+      ],
+      "appendixDescriptionsIncluded": false,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    },
+    {
+      "id": "clas-2017-hl-t9iv",
+      "maxima": [
+        20,
+        20,
+        10
+      ],
+      "appendixDescriptionsIncluded": true,
+      "sourceGateAccepted": false,
+      "visualAccepted": false,
+      "printedAnchorTableReviewRequired": true,
+      "sourceTableTypoRetained": false
+    }
+  ]
+}

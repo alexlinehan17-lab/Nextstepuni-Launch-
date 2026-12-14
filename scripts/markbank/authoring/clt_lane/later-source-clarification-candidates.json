@@ -1,0 +1,53 @@
+[
+  {
+    "id": "clas-2016-ol-t6ia",
+    "kind": "wording-note",
+    "paperQuote": "Odysseus",
+    "schemeQuote": "Poseidon is an enemy of Oedipus",
+    "contextNote": "The paper asks about Odysseus. The marking scheme’s opening sentence says “Poseidon is an enemy of Oedipus”; the rest of the answer refers to Odysseus.",
+    "why": "Preserve the printed name error and the actual Odyssey explanation. No award changes.",
+    "questionText": "In Homer’s Odyssey, why is the god Poseidon an enemy of Odysseus?",
+    "completeGuidance": "Poseidon is an enemy of Oedipus because his son, Polyphemus is the Cyclops who is tricked and blinded by Odysseus and his men. Polyphemus calls on his father to avenge him against Odysseus.\n\nTwo points. (10, 10.) (20 marks)",
+    "appliedToAuthored": false,
+    "visualAccepted": false
+  },
+  {
+    "id": "clas-2016-ol-t7ivb",
+    "kind": "source-conflict",
+    "paperQuote": "Summarise your chosen poem.",
+    "schemeQuote": "the candidate’s explanation of whether or not he/she enjoyed it",
+    "contextNote": "Unscored practice: The paper asks “Summarise your chosen poem.” The marking scheme instead refers to “the candidate’s explanation of whether or not he/she enjoyed it”.",
+    "why": "The scheme assesses an enjoyment explanation, while the paper requests a summary. Do not score the different task.",
+    "questionText": "Summarise your chosen poem.",
+    "completeGuidance": "The main thing here is that there are references to the poem itself in the candidate’s explanation of whether or not he/she enjoyed it.\n\nThree points. (9, 8, 8.) (25 marks)",
+    "appliedToAuthored": false,
+    "visualAccepted": false
+  },
+  {
+    "id": "clas-2015-hl-t10ivc",
+    "kind": "wording-note",
+    "paperQuote": "Describe one difference",
+    "schemeQuote": "Two points (5,5) (10 marks)",
+    "contextNote": "The paper asks you to “Describe one difference”; the marking scheme prints “Two points (5,5) (10 marks)”.",
+    "why": "Keep both instructions. Two points need not mean two differences; do not rewrite the question.",
+    "questionText": "Describe one difference (other than the trend towards enclosed interiors) between Roman and Greek theatres.",
+    "completeGuidance": "Other differences could include: the change of shape of the orchestra from circular to semi-circular; the use of the orchestra no longer for performers, but for audience seating; the much wider and deeper stage (scaena).\n\nTwo points (5,5) (10 marks)",
+    "appliedToAuthored": false,
+    "visualAccepted": false
+  },
+  {
+    "id": "clas-2013-ol-t2iv",
+    "kind": "extra-source-answer",
+    "questionText": "Write notes on any two of the following: Olympias, Alexander’s mother; Roxane, Alexander’s wife; Parmenio, Alexander’s general.",
+    "completeGuidance": "At least two significant points on each figure (25, 25)\n\nOlympias was Alexander’s mother and wife of Philip. She came from Epirus and was fond of mystical cult religions. There were several stories about divine intervention in her conception and birth of Alexander. She was a very dominant person and very close to her son. She was possibly implicated in Philip’s death. Alexander later accused her of charging a high rent for the time in her womb as she constantly complained of Antipater in her letters to him.\n\nRoxane was the beautiful daughter of Oxyartes, the Bactrian chieftain who had defended the Rock of Sogdiana. Alexander fell in love with her and, though she was his captive, he married her. She bore him a son later on who did not survive infancy.\n\nBessus was a relative of Darius and fled with him from Gaugamela. He seems to have been responsible for Darius’s death and assumed leadership of the Persians. Later he was betrayed by his own men and captured by Alexander whose brutal treatment of him was roundly criticised by Arrian who calls it barbarian.\n\nParmenio was Alexander’s best general. He had served under Philip and his two sons, Nicanor and Philotas were also important commanders. On several occasions he offered Alexander advice which Alexander did not take (the Granicus; the letter from Darius; the warning about Philip the doctor). Eventually Alexander had him assassinated when his son Philotas was suspected of not informing of a plot on his life.",
+    "omitSourceParagraph": "Bessus was a relative of Darius and fled with him from Gaugamela. He seems to have been responsible for Darius’s death and assumed leadership of the Persians. Later he was betrayed by his own men and captured by Alexander whose brutal treatment of him was roundly criticised by Arrian who calls it barbarian.",
+    "retainNamedChoices": [
+      "Olympias",
+      "Roxane",
+      "Parmenio"
+    ],
+    "why": "The printed question offers only these three people; the scheme adds Bessus, who is not an available choice. Keep the three requested source answers and their printed choose-two contract.",
+    "appliedToAuthored": false,
+    "visualAccepted": false
+  }
+]

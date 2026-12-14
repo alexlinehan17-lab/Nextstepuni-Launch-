@@ -20,6 +20,35 @@ const hasSources = hasPyMuPDF && [
 ].every(path => existsSync(`examiner-reports/classical-studies/${path}`));
 
 describe('Classical Studies ten-topic reader', () => {
+  it.skipIf(!hasPyMuPDF || !['2010-ol', '2013-hl'].every(
+    sitting => existsSync(`examiner-reports/classical-studies/schemes/${sitting}.pdf`),
+  ))('reads distinct named source totals without counting one component twice', () => {
+    const result = execFileSync('python3', ['-c', String.raw`
+import sys
+sys.path.insert(0, 'scripts/markbank/authoring')
+from clt_all import Sitting
+for year,level,topic,part in [(2010,'ol','Topic 3(iv)',None),(2013,'hl','Topic 1(iv)','a')]:
+    s = Sitting(year,level)
+    ask = next(a for a in s.P.asks() if a.key == (topic,None,part,None))
+    unit = s.S.units[ask.key]
+    components = ([{'source': text, 'marks':20} for kind,text in unit.blocks if kind == 'para']
+                  if year == 2013 else [{'source':text, 'marks':marks} for text,marks in
+                    [('As a lover: 25 marks',25),('as a friend: 15 marks',15),('as a brother: 10 marks.',10)]])
+    label = topic + (' (a)' if part else '')
+    s.ledger.setdefault('units',{})[label] = {'schemeTotalComponents':components,
+        'why':'Distinct printed named totals sum to the paper award.'}
+    draft = s._draft(ask,[ask])
+    assert not s.flags and draft['schemeTotal'] == ask.marks
+    assert draft['total'] == (40 if year == 2013 else 50)
+    s.flags = []
+    s.ledger['units'][label]['schemeTotalComponents'] = [components[0],components[0]]
+    s._draft(ask,[ask])
+    assert any(flag[0] == 'ledger-total' for flag in s.flags), 'a duplicated component must never supply a whole-question total'
+print('named source totals passed')
+`], { encoding: 'utf8' });
+    expect(result.trim()).toBe('named source totals passed');
+  });
+
   it('keeps needed context without appending unrelated earlier questions', () => {
     const relief = ORDINARY.find(c => c.id === 'clas-2019-ol-t8iid');
     const shrine = HIGHER.find(c => c.id === 'clas-2020-hl-t2iib');

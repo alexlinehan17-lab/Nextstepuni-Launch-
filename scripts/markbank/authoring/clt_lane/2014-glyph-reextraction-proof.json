@@ -1,0 +1,34 @@
+[
+  {
+    "source": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+    "pdfSha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+    "beforeSha256": "f9e335ec99e7a59cc13249f4524dd0de42e6a927d7c7a3b7d44a7b2c93c49a54",
+    "candidateSha256": "3ec40a832dcc8656e1eb12263d9f89801663cb4c2de476106cf4547caa46660e",
+    "beforeControl3": 82,
+    "candidateControl3": 0,
+    "applied": false,
+    "wholeTextCompared": true,
+    "permittedDifferences": [
+      "U+0003 space glyphs",
+      "bullet glyphs",
+      "encoded Blank Page"
+    ],
+    "answerWordingChanged": false
+  },
+  {
+    "source": "examiner-reports/classical-studies/schemes/2014-ol.pdf",
+    "pdfSha256": "302699d9e0aea2de368ee3320d500879b9b81570afdbd5f57013108c1c5e8abe",
+    "beforeSha256": "d063bc4561c2711b2e8e41899e623eacf0203e8fce1a43e206a4227d73a730e2",
+    "candidateSha256": "aaf056d2fa57e2d8f38ed90d50374231c943c951825b19fe7dc13f78f69a6212",
+    "beforeControl3": 64,
+    "candidateControl3": 0,
+    "applied": false,
+    "wholeTextCompared": true,
+    "permittedDifferences": [
+      "U+0003 space glyphs",
+      "bullet glyphs",
+      "encoded Blank Page"
+    ],
+    "answerWordingChanged": false
+  }
+]
