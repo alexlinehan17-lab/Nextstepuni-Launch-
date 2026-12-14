@@ -1,0 +1,18 @@
+{
+  "note": "Maths question aliases (scripts/atlas-model/cardAtlasAddress.ts). Each row is an older numbered Topic Atlas row that lists, a second time and under a number the paper does not print, a printed option question whose cards are filed on the option's own row (9B). The row keeps its number (students' saved questions are keyed by it) and shows the cards listed here, under their own headings; each card keeps its one Atlas question. 2010 Higher Level Project Maths Paper 2 prints Questions 1 to 8, then \"Question 9A\" (page 14) and \"Question 9B\" (page 16), and no Question 10: the answer map numbered the two options 9 and 10, and its row 10 is labelled \"Question 9B · Geometry and Trigonometry\". Read on the printed pages, 14 Dec 2026.",
+  "rows": [
+    {
+      "year": 2010,
+      "level": "higher",
+      "fileid": "LC003ALP230EV.pdf",
+      "n": "10",
+      "label": "Question 9B · Geometry and Trigonometry",
+      "page": 16,
+      "cards": [
+        "maths-2010-hl-p2-project-q9b-a",
+        "maths-2010-hl-p2-project-q9b-b-i",
+        "maths-2010-hl-p2-project-q9b-b-ii"
+      ]
+    }
+  ]
+}
