@@ -662,10 +662,40 @@ class Scheme:
                             and s.text == '2×3.3×2']
                 assert len(repaired) == 1, '2010 HL Q12(d): expected the inspected dotted tariff'
                 repaired[0].text = '2×3, 3×2'
+            if (year, level, deferred) == (2010, 'ol', False):
+                # Inspected scheme pp8/11/16: these right-hand tariffs sit too
+                # close to the reprint for the generic whitespace rule.
+                for page, text in [(8, '5×3'), (11, '2×3'), (16, '5, 2×2, 3×1')]:
+                    found = [s for s in segs if s.page == page and s.bold and s.x0 > 430 and s.text == text]
+                    assert len(found) == 1, (page, text)
+                    found[0].cell = True
+                # Q6(b)'s question and its tariff are printed in regular type.
+                found = [s for s in segs if s.page == 11 and 429 < s.y0 < 432
+                         and s.text in ('Explain the underlined term.', '6')]
+                assert len(found) == 2, '2010 OL Q6(b): expected question and tariff'
+                for s in found:
+                    s.bold = True
+                # Q6(c)(i)'s three working lines and cells use bold type, but
+                # are answers. Preserve their words and the three printed 3s.
+                found = [s for s in segs if s.page == 12 and 179 < s.y0 < 207]
+                assert len(found) == 6, '2010 OL Q6(c)(i): expected three working lines and cells'
+                for s in found:
+                    s.bold = False
+                # Q8's table instruction is likewise a regular-type reprint.
+                found = [s for s in segs if s.page == 15 and s.text.startswith('Copy the following table')]
+                assert len(found) == 1, '2010 OL Q8: expected the inspected table instruction'
+                found[0].bold = True
             self.rows = []
             for pno in range(1, self.doc.page_count + 1):
                 self.rows += rows_of([s for s in segs if s.page == pno])
         self.units = self._units()
+        if (year, level, deferred) == (2010, 'ol', False):
+            # Q8(ii) prints no heading tariff; its two definition lines each
+            # carry …3. Expose that printed run to the ledger's ask splitter.
+            u = next(u for u in self.units if u.label == 'Q8(ii)')
+            first = [a for a in u.answers if not a.note][:2]
+            assert [a.cell for a in first] == ['…3', '…3']
+            u.tariffs.insert(0, f'{len(first)}×3')
 
     # ------------------------------------------------------------------ era --
     def _era(self):

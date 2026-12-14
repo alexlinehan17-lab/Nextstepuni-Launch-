@@ -152,7 +152,7 @@ def _piece(text, opts):
     return text
 
 
-def ledger_rows(u, spec, units=None):
+def ledger_rows(u, spec, units=None, scheme=None):
     """Rows for a unit from its ledger entry (see the module docstring). In a split card (Sitting._ledger_split) a
     row's opts may name another unit whose lines it reads, {'unit': 'Q12(b)(iii)'}: a roman printed inline in the
     part's sentence, its rows merged into the part (`units`: those units by label)."""
@@ -224,6 +224,24 @@ def ledger_rows(u, spec, units=None):
                 r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
                               [a for a in u.answers if a.note][opts['note']].text]
             rows.append(r)
+        elif kind == 'cells':
+            # A completed table: select its printed row/column headers and
+            # answer cell by PDF rectangles. Each cell remains a scored row;
+            # the ledger supplies coordinates, never replacement answer text.
+            page, boxes, marks = item[1:4]
+            if scheme is None or page not in u.pages:
+                raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
+            pg = scheme.doc[page - 1]
+            texts = []
+            for box in boxes:
+                rect = PCC.PS.fitz.Rect(box)
+                if rect.is_empty or not pg.rect.contains(rect):
+                    raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
+                text = PCC.PS.region_text(pg, box, inside=True, glyphs=scheme.glyphs).strip()
+                if not text:
+                    raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+                texts.append(text)
+            rows.append({'kind': 'point', 'text': ' — '.join(texts), 'marks': marks, 'joined': True})
         elif kind == 'rp':
             # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
             r = {'kind': 'point', 'text': _piece(u.reprint[item[1]][1], opts), 'marks': item[2]}
@@ -321,7 +339,7 @@ class Sitting:
                     d.in_joint[u.key] = None
                     continue
                 if 'rows' in spec:
-                    d.rows[u.key] = ledger_rows(u, spec)
+                    d.rows[u.key] = ledger_rows(u, spec, scheme=d.scheme)
         self.problems = []
         self.cards = []
         self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
@@ -1362,7 +1380,7 @@ class Sitting:
                 self.problems.append(f'{u.label}: split card {j + 1}\'s words hold a mark the paper prints inside them')
                 return []
             card_rows, total = self._rows(u, ledger_rows(u, g, {**{x.label: x for x in d.units if x.key[:2] == u.key[:2]},
-                                                                **merged}) if g.get('rows') else [])
+                                                                **merged}, scheme=d.scheme) if g.get('rows') else [])
             if card_rows is None:
                 return []
             acc, first = 0, ti
