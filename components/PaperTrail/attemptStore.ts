@@ -10,6 +10,8 @@
  * `allMarks()` parses every stored paper back to its identity + question.
  */
 
+import { isIndexedSubject } from './indexLookup';
+
 export type TriageRating = 'g' | 'a' | 'r';
 export type GapKind = 'content' | 'process' | 'careless' | 'timing';
 
@@ -89,7 +91,8 @@ export interface StoredMark extends SelfMark {
 }
 
 /** Every self-mark across every paper — for the weakness map. Filtered to the
- *  current uid when one is given. */
+ *  current uid when one is given. Marks on a subject the archive no longer lists
+ *  are left out (they stay in storage): nothing can open their paper. */
 export function allMarks(uid?: string): StoredMark[] {
   const out: StoredMark[] = [];
   let n: number;
@@ -104,7 +107,7 @@ export function allMarks(uid?: string): StoredMark[] {
     const ns = k.slice(PREFIX.length);
     const [u, subjectId, year, level, lang, fileid] = ns.split('|');
     if (uid && u !== uid) continue;
-    if (!subjectId || !fileid) continue;
+    if (!subjectId || !fileid || !isIndexedSubject(subjectId)) continue;
     let v: PaperAttempt;
     try {
       v = JSON.parse(localStorage.getItem(k) || '{}');

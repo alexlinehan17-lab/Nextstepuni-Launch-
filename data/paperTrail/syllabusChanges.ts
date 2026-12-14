@@ -80,12 +80,6 @@ export const PAPER_TRAIL_SYLLABUS_HISTORY: Record<string, SyllabusHistory> = {
     text: 'Earlier syllabus. Set before Project Maths, the current syllabus, which reached the Leaving Cert exam in stages from 2010.',
     gridText: 'Years marked “Earlier syllabus” were set before Project Maths.',
   },
-  'technical-drawing': {
-    changes: [2009],
-    text: 'No longer examined. Design and Communication Graphics replaced Technical Drawing from the 2009 exams.',
-    gridText: 'No longer examined. Design and Communication Graphics replaced Technical Drawing from the 2009 exams.',
-    tag: 'No longer examined',
-  },
   // Leaving Certificate Applied (SEC table)
   'lca-mathematical-applications': { changes: [2023] },
   'lca-information-and-communication-tech': { changes: [2023] },

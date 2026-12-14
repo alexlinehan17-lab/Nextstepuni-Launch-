@@ -189,7 +189,7 @@ function programmeForSubjectId(subjectId: string): CurriculumProgramme {
   if (subjectId.startsWith('lca-')) return 'leaving-certificate-applied';
   if (subjectId === 'lcvp-link-modules') return 'lcvp';
   if (RECOGNISED_NON_CURRICULAR_LANGUAGE_IDS.has(subjectId)) return 'recognised-non-curricular-language';
-  if (subjectId === 'agricultural-economics' || subjectId === 'history-early-modern') return 'retired';
+  if (subjectId === 'history-early-modern') return 'retired';
   return 'leaving-certificate-established';
 }
 
