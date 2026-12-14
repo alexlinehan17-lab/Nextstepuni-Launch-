@@ -146,7 +146,7 @@ export interface MarkRow {
    */
   parts?: MarkRowPart[];
   /** Reviewed complete-response split, without a price for each example in its
-   * guidance. Parts quote two to five printed maxima; their integer choices are
+   * guidance. Parts quote the source-validated printed maxima; their integer choices are
    * user self-assessments, not invented source-published bands. The complete
    * guidance stays in verbatim, unpriced and above all allocation controls. */
   publishedAllocations?: true;
