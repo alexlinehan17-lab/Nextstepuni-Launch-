@@ -54,7 +54,6 @@ import {
   Sprout,
   Store,
   TestTubes,
-  Tractor,
   UsersRound,
   Waypoints,
   Wheat,
@@ -98,7 +97,6 @@ const LANGUAGE_SUBJECTS = new Set([
 const SUBJECT_ICONS: Record<string, LucideIcon> = {
   accounting: Calculator,
   'active-leisure-studies': Dumbbell,
-  'agricultural-economics': Tractor,
   'agricultural-science': Wheat,
   'agriculture-horticulture': Sprout,
   'ancient-greek': Columns3,

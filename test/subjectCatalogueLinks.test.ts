@@ -25,7 +25,8 @@ const paperTrailMatch = (name: string, cycle: 'lc' | 'lca') =>
 const NO_PAPERS_YET = new Set(['Climate Action and Sustainable Development', 'Drama, Film and Theatre Studies']);
 
 // A Paper Trail subject with no sitting since 2022 is no longer a choice
-// (Agricultural Economics, Technical Drawing, archive-only course names).
+// (archive-only course names; Agricultural Economics and Technical Drawing
+// were such subjects until they left the app on 14 December 2026).
 const STILL_EXAMINED_FROM = 2022;
 const stillExamined = (id: string) =>
   (PAPER_TRAIL_INDEX[id] ?? []).some(entry => entry.year >= STILL_EXAMINED_FROM);

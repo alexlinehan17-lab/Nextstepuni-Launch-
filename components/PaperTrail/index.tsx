@@ -100,7 +100,6 @@ const SEARCH_ALIASES: Record<string, string[]> = {
   'politics-and-society': ['politics'],
   'construction-studies': ['construction'],
   'agricultural-science': ['ag science', 'ag sci'],
-  'agricultural-economics': ['ag econ'],
   'design-and-communication-graphics': ['dcg'],
   'home-economics': ['home ec'],
   'jc-mathematics': ['maths', 'math'],

@@ -23,6 +23,7 @@ import {
   type FsrsGrade,
   type FsrsReview,
 } from './fsrs';
+import { isIndexedSubject } from './indexLookup';
 
 export type ReviewGrade = 'again' | 'hard' | 'good' | 'easy';
 
@@ -130,9 +131,10 @@ const writeDeck = (uid: string | undefined, deck: Deck) => {
   }
 };
 
-/** The whole deck, newest-added first. */
+/** The whole deck, newest-added first. A card on a subject the archive no longer lists is left out (it stays
+ *  in storage, and every change above is made to the stored deck): its question cannot be opened. */
 export function loadDeck(uid?: string): ReviewCard[] {
-  return Object.values(readDeck(uid)).sort((a, b) => b.addedTs - a.addedTs);
+  return Object.values(readDeck(uid)).filter(card => isIndexedSubject(card.subjectId)).sort((a, b) => b.addedTs - a.addedTs);
 }
 
 export function hasCard(uid: string | undefined, id: ReviewCardId): boolean {

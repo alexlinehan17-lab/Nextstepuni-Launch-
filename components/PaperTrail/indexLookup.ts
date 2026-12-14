@@ -29,6 +29,14 @@ export function findIndexedItem(
   return null;
 }
 
+/**
+ * Whether the archive lists this subject. A saved record (a self-mark, a review card, a mock set) can name a
+ * subject that has since left the app, as Agricultural Economics and Technical Drawing did on 14 December 2026.
+ * Readers of saved records leave such a record out, so no screen draws a row that names a bare id and opens
+ * nothing. The record itself stays in storage.
+ */
+export const isIndexedSubject = (subjectId: string): boolean => Object.hasOwn(PAPER_TRAIL_INDEX, subjectId);
+
 const yearViews = new Map<string, PaperEntry>();
 
 /**
