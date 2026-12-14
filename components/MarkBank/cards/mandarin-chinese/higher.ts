@@ -5989,7 +5989,7 @@ export const CARDS: SecCard[] = [
     questionText: "The text mentioned three types of coffee shops in addition to an Italian coffee shop. Name two of them.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any two of the four)”.", group: {"claimMax":2,"perOption":2,"options":["Italian coffee shops","American coffee shops","British coffee shops","Chinese coffee shops"]} },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The question asks for coffee shops “in addition to an Italian coffee shop”. The scheme nevertheless includes “Italian coffee shops” among its four accepted options and prints “(Answer any two of the four)” and “(2 x 2 marks)”. The published scheme’s options and marks are retained.", group: {"claimMax":2,"perOption":2,"options":["Italian coffee shops","American coffee shops","British coffee shops","Chinese coffee shops"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",

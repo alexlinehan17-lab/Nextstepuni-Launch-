@@ -900,10 +900,15 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
             if src.get('note'):
                 bits.append(f'The scheme prints “{src["note"]}”')
             if n == 0:
-                for printed in ((e.get('note'), e.get('directive')) if shape == 'unprinted'
-                                else (e.get('directive'), e.get('note'))):
-                    if printed:
-                        bits.append(f'The scheme prints “{printed}”')
+                if e.get('sourceConflictNote'):
+                    # Reviewed editorial explanation of a printed contradiction
+                    # (CARD-STANDARD 10f), separate from verbatim scheme notes.
+                    bits.append(e['sourceConflictNote'])
+                else:
+                    for printed in ((e.get('note'), e.get('directive')) if shape == 'unprinted'
+                                    else (e.get('directive'), e.get('note'))):
+                        if printed:
+                            bits.append(f'The scheme prints “{printed}”')
                 if unit == 'listening' and rule:
                     bits.append(f'The scheme states: “{rule}”')
                 if e.get('answerIn') == 'chinese':

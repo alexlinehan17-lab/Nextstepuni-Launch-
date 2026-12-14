@@ -844,7 +844,8 @@
     }
    ],
    "directive": "(Answer any two of the four)",
-   "topicId": "mandarin-chinese-3-2"
+   "topicId": "mandarin-chinese-3-2",
+   "sourceConflictNote": "The question asks for coffee shops “in addition to an Italian coffee shop”. The scheme nevertheless includes “Italian coffee shops” among its four accepted options and prints “(Answer any two of the four)” and “(2 x 2 marks)”. The published scheme’s options and marks are retained."
   }
  ]
 }
