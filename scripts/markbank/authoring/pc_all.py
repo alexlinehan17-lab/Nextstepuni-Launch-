@@ -1545,7 +1545,17 @@ class Sitting:
         rel = f'/exam-figures/physics-and-chemistry/markbank/{key}.png'
         out = os.path.join(ROOT, 'public', rel.lstrip('/'))
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        doc[f['page'] - 1].get_pixmap(dpi=144, clip=fitz.Rect(*f['rect'])).save(out)
+        page = doc[f['page'] - 1]
+        rect = fitz.Rect(*f['rect'])
+        # A figure can sit beside a neighbouring ask's marks while its own label
+        # extends into the same margin (2010 HL Figure 16). Reviewed small holes
+        # remove only that intrusion, as the printed-question cutter does.
+        for bounds in f.get('holes', []):
+            hole = fitz.Rect(*bounds)
+            if not rect.contains(hole) or hole.is_empty or hole.width * hole.height >= rect.width * rect.height * 0.25:
+                raise ValueError(f'{key}: a crop hole must be inside the crop and below one quarter of it')
+            page.draw_rect(hole, color=None, fill=(1, 1, 1), overlay=True)
+        page.get_pixmap(dpi=144, clip=rect).save(out)
         md5 = hashlib.md5(open(out, 'rb').read()).hexdigest()
         level = PCC.LEVEL_WORD[self.level].title()
         self.figures[key] = {
