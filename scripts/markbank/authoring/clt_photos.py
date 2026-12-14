@@ -74,6 +74,7 @@ def photographs(year, level):
     for number, page in enumerate(pymupdf.open(path), start=1):
         W, H = page.rect.width, page.rect.height
         labels = []
+        image_rects = [pymupdf.Rect(info['bbox']) for info in page.get_image_info()]
         foot_top = H
         for block in page.get_text('dict')['blocks']:
             for ln in block.get('lines', []):
@@ -83,7 +84,12 @@ def photographs(year, level):
                 m = LETTER.match(text)
                 bold = any(s['flags'] & 16 or 'bold' in s['font'].lower() for s in ln['spans'] if s['text'].strip())
                 if m and (text.endswith('.') or bold) and ln['bbox'][1] < 0.93 * H:
-                    labels.append((m.group(1), pymupdf.Rect(ln['bbox'])))
+                    # A map can print bold keys A, B, ... over its bitmap. They
+                    # are part of that photograph, not later photograph labels.
+                    lab = pymupdf.Rect(ln['bbox'])
+                    if not text.endswith('.') and any(r.contains(lab) for r in image_rects):
+                        continue
+                    labels.append((m.group(1), lab))
         pics = _pictures(page)
         taken = []
         for letter, lab in sorted(labels, key=lambda x: (x[1].y0, x[1].x0)):

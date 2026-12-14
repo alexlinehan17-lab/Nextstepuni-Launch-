@@ -1,0 +1,16 @@
+{
+  "reader": "Codex independent review agent",
+  "checked": 4,
+  "filing": {
+    "clas-2010-hl-t8ia": "art-and-material-culture",
+    "clas-2010-hl-t8ib": "art-and-material-culture",
+    "clas-2010-hl-t8ic": "art-and-material-culture",
+    "clas-2010-hl-t8iia": "temples"
+  },
+  "reasons": {
+    "clas-2010-hl-t8ia": "Asks for the vessel’s shape, an amphora; this part does not ask about a myth or funerary practice.",
+    "clas-2010-hl-t8ib": "Asks about the practical prize function of a Panathenaic amphora; Greek athletic prizes are not Roman spectacle.",
+    "clas-2010-hl-t8ic": "Asks about the boxing scene and decorative treatment on the prize vase, without a mythic or funerary subject.",
+    "clas-2010-hl-t8iia": "Combines identification of the Aphrodite statue with attribution to its sculptor, making this a Greek sculpture identification question."
+  }
+}

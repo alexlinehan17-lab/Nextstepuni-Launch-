@@ -1,0 +1,87 @@
+{
+  "sitting": "2010 hl",
+  "reader": "Codex, source text review of all49 remaining printed parts",
+  "reviewedParts": 49,
+  "scope": "Only the49 still-open parts; all previously live records remain untouched.",
+  "reviewedTopics": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "units": {
+    "Topic 4(iii) (b)": {
+      "reference": true,
+      "why": "A short indicative comment on Claudius’s behaviour, not a separately priced factual checkbox."
+    },
+    "Topic 7(i) (b)": {
+      "schemeContext": {
+        "from": "Topic 7(i) (a)",
+        "text": "Examiners will be aware of the possibility that some candidates may conflate references to Propertius as a man and as a lover. While this is acceptable, the emphasis should be clearly on the one of the other in each case."
+      },
+      "why": "The source’s common introduction permits overlap between the man and lover responses while requiring each to retain its emphasis; it applies to both parts."
+    },
+    "Topic 8(i) (b)": {
+      "rows": [
+        [
+          "Wine jars. Candidates may also mention their use as prizes in the Panathenaic Festival.",
+          10
+        ]
+      ],
+      "why": "Complete short factual use answer with its printed10; retains the source’s additional permitted use."
+    },
+    "Topic 8(ii) (a)": {
+      "ordered": {
+        "notation": "8 + 7",
+        "rows": [
+          "Aphrodite (Venus) of Knidos",
+          "Praxiteles."
+        ]
+      },
+      "why": "Two asked facts and printed8+7, without a price tied to a named fact."
+    }
+  },
+  "paperTotalAllocations": {
+    "Topic 7(i)": {
+      "total": 50,
+      "parts": {
+        "a": 25,
+        "b": 25
+      },
+      "schemeMarkLines": {
+        "a": "25 marks.",
+        "b": "25 marks."
+      },
+      "why": "Viewed paper p5 explicitly prints(25,25) together after(b); ClPaper sums this and attaches50to(b). Scheme physicalp14 confirms25for each. Restore the actual printed allocations."
+    }
+  },
+  "contextDependencies": {
+    "3iii": {
+      "b": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "8ii": {
+      "c": "b"
+    },
+    "8iii": {
+      "d": "a"
+    }
+  },
+  "pending": [
+    "2(ii): named15preparations/25battle/10consequences. Use the supported whole-response published allocations with the full source; do not price its examples.",
+    "2(iv)(b)/(c),3(ii)(a),5(iii)(b),8(i)(c)/(d),8(ii)(c) have printed splits. Validate each original2010heading through the existing allocation predicate.",
+    "8(iii)(d): period5, genericClassical3, plus reasons8+7. Preserve the mixed full/partial identification and developed-response allocation; no invented flat20checkbox.",
+    "8(iv)(b): named description15/whyunusual10 with explicit overlap marked inclusively. Needs the supported named-criterion route with its full original guidance.",
+    "Keep caps:6(i)35maximumwithoutmaids;8(i)(c)deduct5ifappropriatenessofsceneomitted.",
+    "7(ii)(a) gives only generic narrative guidance; retain it as guidance, never invent a model story."
+  ],
+  "visualSourceChecks": [
+    "Viewed paper physicalp5 and scheme physicalp14:7(i)has two printed25allocations, not50on(b).",
+    "Viewed corrected2010-hl-cuts-internal-label-fixed.png: full planE now included. All other21-sitting cuts unchanged in metadata comparison."
+  ]
+}

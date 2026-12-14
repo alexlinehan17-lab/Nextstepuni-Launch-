@@ -1,0 +1,13 @@
+{
+  "reader": "Codex independent review agent atlas_batch2, third reading for2012–2014",
+  "filing": {
+    "clas-2014-hl-t7ivb": "power-and-identity",
+    "clas-2014-hl-t10ivc": "art-and-material-culture",
+    "clas-2014-hl-t10ivd": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2014-hl-t7ivb": "Asks for a broad appraisal of Horace’s poetic voice and appeal; it does not select his advice on living or death as its subject.",
+    "clas-2014-hl-t10ivc": "Asks how the painter produces a dramatic effect, rather than asking for the Trojan Horse myth depicted.",
+    "clas-2014-hl-t10ivd": "Asks generally for Greek subject matter adopted in Roman art, without requiring a particular myth or historical subject."
+  }
+}

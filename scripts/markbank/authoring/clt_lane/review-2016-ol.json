@@ -65,6 +65,27 @@
     "Topic 8(ii) (d)": {
       "stemLead": "Photograph B on Paper X shows the sculptures from the west pediment of the Temple of Zeus at Olympia.",
       "contextWhy": "This part asks about the whole pediment, shown by Photograph B; exclude the central-figure close-up C."
+    },
+    "Topic 10(iv) (a)": {
+      "rows": [
+        [
+          "Achilles,",
+          4
+        ],
+        [
+          "Diomedes",
+          3
+        ],
+        [
+          "Odysseus.",
+          3
+        ],
+        [
+          "Achilles is being revealed by the other two who have come to get him to fight in the Trojan War. He is disguised as a girl, but was caught as he immediately went for the weapons in the big box of treasure.",
+          10
+        ]
+      ],
+      "why": "The source prints4/3/3for the three names and one10-mark explanation. Its complete two-sentence factual explanation is retained as that one10-mark answer, with no arbitrary sentence prices."
     }
   },
   "contextDependencies": {
@@ -135,5 +156,8 @@
       },
       "why": "Viewed paper page3 prints50acrossa/b/c; scheme page9 pricesLover17/Friend17/Brother16."
     }
-  }
+  },
+  "resolvedReaderFaults": [
+    "Retained the complete explicitly priced Achilles explanation10beside the three printed name awards4/3/3; source proof and final visual clarity remain required."
+  ]
 }

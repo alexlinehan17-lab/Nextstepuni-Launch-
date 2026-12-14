@@ -89,6 +89,48 @@
         ]
       },
       "why": "Two asked things, two stated factual answers(type and reason for location), two collective marks8,7. No particular answer is assigned8."
+    },
+    "Topic 8(i) (a)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: this part is worth 10 marks, but the marking scheme prints 8 for Parthenon, 2 for Acropolis and 3 for Athens. Those allocations total 13. The original figures are preserved; they do not provide a reliable score.",
+      "why": "Viewed original scheme physical page15:allthree printed numbers are genuine, not an extraction fault."
+    },
+    "Topic 8(i) (c)": {
+      "anyN": {
+        "fixedRows": [
+          [
+            "Pentelic marble",
+            3
+          ]
+        ],
+        "claimMax": 1,
+        "perOption": 2,
+        "options": [
+          "(Parian) marble roof tiles.",
+          "The foundation was made of limestone."
+        ]
+      },
+      "schemeContext": {
+        "text": "(2) instead of the other 2 (5 marks)"
+      },
+      "why": "The source gives Pentelicmarble3 plus one of two explicitly alternative2-mark material points. Preserve the printed instead-of rule; no double credit for both alternatives."
+    },
+    "Topic 10(iii) (a)": {
+      "rows": [
+        [
+          "The Battle of Issus",
+          5
+        ],
+        [
+          "Alexander the Great",
+          5
+        ],
+        [
+          "King Darius (5) of Persia.",
+          5
+        ]
+      ],
+      "why": "Three named identifications, each printed5. Retain the source inline5within Darius’s complete phrase so that ofPersia is not dropped or reassembled into an untraced phrase."
     }
   },
   "contextDependenciesSoFar": {
@@ -139,6 +181,7 @@
     "Viewed 2015-hl-quote-glyph.png. PDF physical page3 visually prints single right apostrophe in candidates’ answers; text extraction gives U+201F from font Times#20New#20Roman. Add a source/font-grounded glyph repair before writing 2015 Higher; verify all uses and first-batch output unchanged."
   ],
   "resolvedReaderFaults": [
-    "Opening-parenthesis font boundary repaired. The visually confirmed font-specific apostrophe is now correct. All first267 cards remain exactly unchanged."
+    "Opening-parenthesis font boundary repaired. The visually confirmed font-specific apostrophe is now correct. All first267 cards remain exactly unchanged.",
+    "The already-supported fixedRows-plus-anyN route preserves the3+either2materials contract. The three Issus identifications now retain allsource words and three5-mark awards."
   ]
 }

@@ -1,0 +1,237 @@
+{
+  "sitting": "2011 hl",
+  "reader": "Codex, source text review of all50 remaining printed parts",
+  "reviewedParts": 50,
+  "scope": "Only the50 still-open parts; all34 previously covered printed parts and all old authored records are unchanged.",
+  "reviewedTopics": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "relabel": {
+    "Topic 5": {
+      "iii": "iv"
+    }
+  },
+  "units": {
+    "Topic 8(i) (a)": {
+      "anyN": {
+        "fixedRows": [
+          [
+            "Lekythos",
+            5
+          ]
+        ],
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "used for storing oil",
+          "a grave offering"
+        ]
+      },
+      "why": "The source prices the vase type5 and use5, explicitly permitting the grave-offering use too."
+    },
+    "Topic 8(ii) (b)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "Polykleitos the Younger.",
+          "Polykleitos"
+        ],
+        "optionMarks": [
+          5,
+          3
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "Viewed scheme p14: full architect name5, Polykleitos3; last3ispartialcredit, notthetotal.",
+      "schemeTotal": {
+        "marks": 5,
+        "source": "(5 marks)"
+      }
+    },
+    "Topic 8(ii) (c)": {
+      "rows": [
+        [
+          "Skene: stage building with podium and changing area",
+          5
+        ],
+        [
+          "orchestra: circular area in front of the skene",
+          5
+        ],
+        [
+          "parodos: two entrance passages with doorways through which the audience and chorus entered",
+          5
+        ],
+        [
+          "theatron: the viewing area in the theatre.",
+          5
+        ]
+      ],
+      "why": "Viewed source explicitly prices four required definitions4x5=20. Preserve each label and its complete definition."
+    },
+    "Topic 8(iii) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "The stele belongs to the Middle Archaic Period 580 – 535 BC.",
+          "archaic"
+        ],
+        "optionMarks": [
+          5,
+          2
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "Viewed source p15 prints full period5 and just archaic2."
+    },
+    "Topic 8(iv) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "The bronze charioteer (3) at Delphi.",
+          "The bronze charioteer",
+          "Charioteer"
+        ],
+        "optionMarks": [
+          5,
+          3,
+          2
+        ],
+        "optionOf": [
+          null,
+          0,
+          0
+        ]
+      },
+      "why": "Viewed source p15: complete identification at Delphi has the whole5, bronze charioteer3, charioteer2. Retain the printed inline(3)in the complete source phrase because removing it fails the unchanged provenance gate; the child alternatives carry their exact prices."
+    },
+    "Topic 8(iv) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "Early Classical period of Greek sculpture 480-450 BC.",
+          "classical"
+        ],
+        "optionMarks": [
+          5,
+          2
+        ],
+        "optionOf": [
+          null,
+          0
+        ]
+      },
+      "why": "Viewed source p15 prints full period5 and just classical2."
+    },
+    "Topic 10(i) (a)": {
+      "rows": [
+        [
+          "a = forum",
+          3
+        ],
+        [
+          "b = market",
+          3
+        ],
+        [
+          "c = Temple of the Lares",
+          3
+        ],
+        [
+          "d = basilica/town hall",
+          3
+        ],
+        [
+          "e = Temple of Apollo",
+          3
+        ]
+      ],
+      "why": "Five explicitly labelled features,3marks each."
+    },
+    "Topic 10(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 5,
+        "options": [
+          "The Scaenae frons.",
+          "stage",
+          "auditorium"
+        ],
+        "optionMarks": [
+          5,
+          2,
+          2
+        ],
+        "optionOf": [
+          null,
+          0,
+          0
+        ]
+      },
+      "why": "Viewed source p18 prints full identification5 and either generic reference2; the latter is partial credit, notthetotal.",
+      "schemeTotal": {
+        "marks": 5,
+        "source": "5 marks"
+      }
+    },
+    "Topic 10(ii) (d)": {
+      "ordered": {
+        "notation": "7 + 3",
+        "rows": [
+          "There are holes in front of some seats which appear to have been for fastening of ropes for awnings.",
+          "In some theatres (including Orange), there are masonry corbels at the top of the building which seem to have been for carrying masts for the awning."
+        ]
+      },
+      "why": "Two stated pieces of physical evidence, printed7+3without price tied to a named example; retain appear/seem qualifications."
+    },
+    "Topic 10(iv) (c)": {
+      "photoLetters": [],
+      "stemLead": "",
+      "why": "This asks about Roman painting as a whole; the scheme makes the pictured example optional. No photograph is required to understand this standalone question."
+    }
+  },
+  "contextDependencies": {
+    "7iii": {
+      "b": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a"
+    },
+    "8iv": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    }
+  },
+  "pending": [
+    "All developed-response allocations must use their exact2011heading, retaining full guidance and printed requirements.4(ii) has five10allocations at the head, outside the existing opening-heading2–4guard; ask shared owner for that exact supported form.",
+    "6(iii) gives12,12,12,14 plus(4+3/4+3)and permits accumulated minor points. Retained#519source proposal uses the four top-level allocations; explicitly settle the nested/alternative rule before release.",
+    "8(iii)(d) gives three5point assessments of period features; do not price every indicative feature separately.",
+    "9(ii) gives assessment guidance without model opinion examples. Retain the honest criterion and its17,17,16allocation; never invent an opinion of Plato.",
+    "Original#519retained evidence remains useful for exact question/scheme crops and source proposals; its closure preserved all files. Some current local source proposals are already available from the prior28-card release; the rest remain on branch952e182e7967.",
+    "8(iv)(a): inspect the current component with the original inline(3) retained in the full identification. It must remain clear that the complete answer is5 and the two partials are3and2; no source wording may be silently altered."
+  ],
+  "visualSourceChecks": [
+    "Viewed physical scheme page10: the second(iii)is actually printed where paper5(iv) is due. Relabel only this later occurrence; the original5(iii) stays intact.",
+    "Viewed scheme pages14,15,18: lekythos5+5, four theatre definitions4x5, explicit partial names/periods and charioteer3/2partials confirmed.",
+    "Viewed 2011-hl-cuts-reviewed-reader.png: all eight complete figures and own boundaries accepted; final app captures remain pending."
+  ]
+}

@@ -16,6 +16,7 @@ const hasSources = hasPyMuPDF && [
   'papers/2017-hl-000-paper.pdf', 'papers/2017-hl-004-paper.pdf',
   'papers/2017-ol-000-paper.pdf', 'schemes/2015-hl.pdf', 'schemes/2015-ol.pdf',
   'schemes/2014-ol.pdf', 'schemes/2013-hl.pdf',
+  'papers/2010-hl-004-paper.pdf', 'schemes/2011-hl.pdf',
 ].every(path => existsSync(`examiner-reports/classical-studies/${path}`));
 
 describe('Classical Studies ten-topic reader', () => {
@@ -104,6 +105,7 @@ assert CltScheme(2015,'ol').units['Topic 8(iii)',None,'c',None].paragraphs == ['
 assert CltScheme(2013,'hl').units['Topic 3(ii)',None,None,None].guide_text.startswith('(17+ 17+16)')
 last14 = CltScheme(2014,'ol').units['Topic 10(iv)',None,'b',None]
 assert last14.pages == [22] and '%ODQN' not in str(last14.blocks)
+assert CltScheme(2011,'hl').units['Topic 8(ii)',None,'c',None].marks == 20
 question = next(a for a in ClPaper(2017,'hl').asks() if a.key[0] == 'Topic 9(iv)')
 assert clean_question(question.text).endswith('character and philosophy?')
 question = next(a for a in ClPaper(2017,'ol').asks() if a.key[0] == 'Topic 9(iv)' and a.key[2] == 'b')
@@ -117,6 +119,15 @@ for letter in ['I','J','B','H']:
     assert re.sub(r'\s+', '', page.get_text(clip=rect)) == letter+'.', letter
     if letter == 'J':
         assert rect.height > 300, 'the neighbouring portrait must not clip J to its label'
+doc10 = pymupdf.open(booklet(2010,'hl'))
+number, box = photographs(2010,'hl')['E']
+assert number == 3 and box[3] > 0.94, 'bold map keys must not clip the plan'
+page = doc10[number-1]
+rect = pymupdf.Rect([v*(page.rect.width if i%2 == 0 else page.rect.height) for i,v in enumerate(box)])
+for info in page.get_image_info():
+    image = pymupdf.Rect(info['bbox'])
+    if image.y0 > 450:
+        assert rect.contains(image), 'both placed strips of the plan must be included'
 print('source regressions passed')
 `], { encoding: 'utf8' });
     expect(result.trim()).toBe('source regressions passed');

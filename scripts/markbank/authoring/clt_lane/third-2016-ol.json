@@ -1,0 +1,25 @@
+{
+  "reader": "Codex independent review agent atlas_batch4",
+  "filing": {
+    "clas-2016-ol-t1ia": "funerary-practices",
+    "clas-2016-ol-t1ib": "power-and-identity",
+    "clas-2016-ol-t3iiic": "funerary-practices",
+    "clas-2016-ol-t4ib": "power-and-identity",
+    "clas-2016-ol-t7ib": "funerary-practices",
+    "clas-2016-ol-t8iia": "temples",
+    "clas-2016-ol-t8iiib": "temples",
+    "clas-2016-ol-t8iva": "temples",
+    "clas-2016-ol-t10ivb": "mythology"
+  },
+  "reasons": {
+    "clas-2016-ol-t1ia": "Examines praise of Athens within Pericles' speech honouring the war dead.",
+    "clas-2016-ol-t1ib": "Asks specifically about women's civic role in Athens.",
+    "clas-2016-ol-t3iiic": "Catullus as a brother is evidenced by his mourning and tribute to his dead brother.",
+    "clas-2016-ol-t4ib": "Asks why Augustus valued entertainment as a ruler and public benefactor.",
+    "clas-2016-ol-t7ib": "The souls' predicament at the Styx concerns the consequences of lacking burial.",
+    "clas-2016-ol-t8iia": "Identifies the central Apollo figure of a temple pediment, without asking for the mythic action.",
+    "clas-2016-ol-t8iiib": "Identifies the seated gods within the Parthenon's architectural frieze.",
+    "clas-2016-ol-t8iva": "Identifies the Greek sculptural group of Peace and Wealth.",
+    "clas-2016-ol-t10ivb": "Evaluates the drama of the mythic discovery of Achilles on Scyros depicted in the painting."
+  }
+}

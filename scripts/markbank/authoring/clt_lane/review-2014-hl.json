@@ -128,7 +128,10 @@
           "at a crossroads"
         ]
       },
-      "why": "The scheme states three alternative locations using either/or, one 5-mark answer. Preserve its always-at-a-frequented-spot qualifier in an answer context note."
+      "why": "The scheme states three alternative locations using either/or, one 5-mark answer. Preserve its always-at-a-frequented-spot qualifier in an answer context note.",
+      "schemeContext": {
+        "text": "but always at a frequented spot."
+      }
     },
     "Topic 10(iv) (d)": {
       "anyN": {
@@ -143,6 +146,28 @@
         ]
       },
       "why": "Explicit Any one of, five examples, total 5."
+    },
+    "Topic 9(i) (a)": {
+      "schemeTotal": {
+        "marks": 25,
+        "source": "(25)"
+      },
+      "why": "Both original scheme pages viewed: the closing25is the complete total. Wealth13andpoverty12are its named parts; keep the printed maximum20without the potter."
+    },
+    "Topic 1(iv) (a)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: the paper and the scheme’s total give 35 marks, but the scheme’s three printed allocations are 10, 10 and 10. The conflicting figures are preserved; they do not provide a reliable score.",
+      "why": "Original physical scheme page5 viewed:10,10,10and35are both printed. Never replace the source allocations."
+    },
+    "Topic 1(iv) (b)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: the paper gives 15 marks, but the marking scheme prints two allocations of 10 marks. The conflicting figures are preserved; they do not provide a reliable score.",
+      "why": "Original physical scheme page5 viewed:10,10is genuinely printed for the15-mark part."
+    },
+    "Topic 7(i) (b)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: the scheme prints “Two points. (87.)” for this 15-mark part. The allocation is unclear in the original print and has not been silently changed to 8 and 7.",
+      "why": "Original scheme physical page19 viewed:87with no separating comma is genuinely printed."
     }
   },
   "contextDependencies": {
@@ -201,5 +226,8 @@
     "Viewed 2014-hl-t1iva-p5.png and t1ivb-p5.png: genuine printed 10,10,10 versus35 and 10,10 versus15 conflicts.",
     "Viewed 2014-hl-t7ib-p19.png: print genuinely says (87.), not a lost extraction comma. Preserve literal and explain ambiguous allocation; do not silently substitute8,7.",
     "Viewed 2014-hl-t9ia-p23.png and p24.png: Wealth13/Poverty12 with closing25, max20 without potter. Reader total12 is wrong."
+  ],
+  "resolvedReaderFaults": [
+    "Source-reviewed total25for9(i)(a) and visible unscored notes for the three confirmed printed allocation conflicts."
   ]
 }

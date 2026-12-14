@@ -1,0 +1,16 @@
+{
+  "reader": "Codex independent review agent",
+  "checked": 4,
+  "filing": {
+    "clas-2010-ol-t6iva": "world-of-heroes",
+    "clas-2010-ol-t8iva": "temples",
+    "clas-2010-ol-t8ivc": "mythology",
+    "clas-2010-ol-t10ivd": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2010-ol-t6iva": "Asks for Dido’s preparations within the Aeneid’s narrative; the pyre forms part of that epic episode.",
+    "clas-2010-ol-t8iva": "Asks for identification of the Nike of Samothrace as a famous work of Greek sculpture.",
+    "clas-2010-ol-t8ivc": "Asks what the Nike figure represents: the divine personification of victory.",
+    "clas-2010-ol-t10ivd": "Evaluates how the mosaic artist conveys tumult and terror, rather than asking about the battle’s history or the leaders’ identities."
+  }
+}

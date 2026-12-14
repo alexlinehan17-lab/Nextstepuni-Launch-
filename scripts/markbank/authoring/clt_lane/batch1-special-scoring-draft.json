@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "clas-2019-ol-t1iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2019,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-archidamus-spartan-king-pericles",
+    "questionRef": "2019 OL Topic 1(iv)",
+    "questionText": "Write notes on any two of the following: Archidamus, the Spartan King; Pericles, the Athenian politician; Cleon, the Athenian general and politician.",
+    "tariffModel": {
+      "kind": "bestNofParts",
+      "answer": 2,
+      "ofParts": 3,
+      "perPart": 25
+    },
+    "totalMarks": 50,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Cleon was an outspoken politician who sided with the poor and knew how to play on the emotions of the Athenian crowd. He was an opponent of Pericles. In 427 BC, he argued that the Mytilenians should be put to death and that Athens needed to show its strength and make an example of them so that everyone else would fear them. He criticised the generals about Pylos. He was given command and won a great success when he captured the Spartans on Sphacteria. However, he was responsible for the Athenian defeat at Amphipolis and was killed in the battle.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Pericles: Pericles was the Athenian leader under whom the Peloponnesian War began. He was nicknamed The Olympian because of his integrity. He ran an aggressive foreign policy based on no big land battles instead trusting in naval superiority. He was passionate in his patriotism, as exemplified in his funeral oration for the Athenian dead. His death from the plague was a huge loss. Thucydides admired him very much and felt that there was no one of equal stature to replace him.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Archidamus: He was king of Sparta at the time the Peloponnesian War began. The first stage of the war is named after him. He argued against rushing into war with the Athenians and said to the Spartans that they might regret being too hasty and allowing war to happen before they were prepared. He was over-ruled by the pro war party and then led several invasions of Attica. He besieged the city of Plataea, even though they claimed that Sparta had vowed never to do so. He died in 427 BC and was succeeded by his son, Agis.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "Any two of the above. (50 marks)"
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. DRAFT CONTRACT CANDIDATE ONLY: three complete source responses, take two at25 each. Existing bestNofParts rejects published-allocation rows until shared owner confirms support.",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2019-ol-t2i",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2019,
+    "section": "Topic 2(i)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-gordian-knot-burning-persepolis",
+    "questionRef": "2019 OL Topic 2(i)",
+    "questionText": "Write notes on any two of the following: the Gordian Knot; the burning of Persepolis; the Rock of Aornos.",
+    "tariffModel": {
+      "kind": "bestNofParts",
+      "answer": 2,
+      "ofParts": 3,
+      "perPart": 25
+    },
+    "totalMarks": 50,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "The Gordian Knot: Candidates need not go into the history of the knot. It was a knot made of cornel wood which fixed the yoke of a wagon. It was so cunningly tied that no one could see where it began or ended. The significance of it for Alexander was the prophecy that whoever untied it would be master of Asia. The two possible methods used by Alexander to “undo” the knot, were (a) that Alexander unhitched the yoke from the wagon and thus untangled the knot or (b) is that he simply sliced through the knot with his sword. The episode tells us that Alexander was superstitious and had a keen interest and belief in oracles and omens. His ambition to become ruler of Asia is clear here. The episode also shows that Alexander couldn’t resist a challenge. Above all, his sheer determination and willpower is shown in his methods of fulfilling the oracle.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Persepolis: This was the great palace of the Persian king in modern day Iran. Arrian’s account of the destruction of the palace by fire says that Alexander decided as a matter of strategy, to burn down the palace at Persepolis and that it was a matter of policy rather than a rash act of destruction. This was against the advice of Parmenio, who pointed out that he was, in fact, burning down his own property. The men were now hopeful that he would decide to return home.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Aornos: The Rock was regarded as impregnable and Heracles had failed to capture it therefore, the capture of it would demonstrate to others the utter futility of resistance to Alexander. It was the centre of Indian resistance. The challenges at Aornos were enormous and seemed insurmountable. Craterus stayed at Embolima while Ptolemy went ahead and guided by locals, took up a good (unobserved) position. Alexander managed to join him, despite attempts by natives to stop the two armies joining up. Alexander got each man to cut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 feet high and it took 3 days to cross. The natives were shocked into seeking terms but hoped to scatter. Alexander attacked them before they could disappear. (A sketch would be acceptable as part of the answer).\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "Any two of the above. (50 marks)"
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. DRAFT CONTRACT CANDIDATE ONLY: three complete source responses, take two at25 each. Existing bestNofParts rejects published-allocation rows until shared owner confirms support.",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2019-ol-t4ii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2019,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "write-notes-julia-augustus-daughter-sejanus",
+    "questionRef": "2019 OL Topic 4(ii)",
+    "questionText": "Write notes on any two of the following: Julia (Augustus’s daughter); Sejanus (Praetorian Prefect); Germanicus (nephew of Tiberius).",
+    "tariffModel": {
+      "kind": "bestNofParts",
+      "answer": 2,
+      "ofParts": 3,
+      "perPart": 25
+    },
+    "totalMarks": 50,
+    "rows": [
+      {
+        "id": "response-1",
+        "kind": "criterion",
+        "verbatim": "Julia was the daughter of Augustus and his first wife Scribonia. She was married off to Augustus’s general Marcus Agrippa, many years her senior after her first husband, Marcellus had died. She bore Agrippa five children. When Agrippa died, Julia was married to Livia’s son, Tiberius who was forced to divorce his wife. The marriage was not a success. Julia led a wild social life, with a lot of partying and lovers. She was seen drunk in public and among her lovers was Mark Anthony’s son by his first wife. In 2 BC the gossip was getting so out of hand that Augustus could not ignore it. He decided to make an example of her to all of the women of Rome. She was exiled. No men were ever allowed to visit her and she was under constant guard. She was never allowed to return to Rome. Augustus’s treatment of Julia is described as cruel and unnatural because her punishment was very harsh. However, she did very much go against his principles and he felt that his attempt to restore moral standards in the city would be weakened if he didn’t make an example of her.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-2",
+        "kind": "criterion",
+        "verbatim": "Sejanus was prefect of the Praetorian Guard. He was an ambitious manipulator of Tiberius and made himself indispensable to him. He seduced Livilla and arranged the death of Drusus and Agrippina and two of her sons by turning Tiberius against them. He saved Tiberius’ life and was trusted by him utterly till the truth came out about his plotting. Consequently Tiberius had Sejanus and his followers executed.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-3",
+        "kind": "criterion",
+        "verbatim": "Germanicus campaigned in Germany where he did not have great success and was recalled by Tiberius. He then became the man in charge of the Eastern Empire, conferred on him by Tiberius. He ill-advisedly visited Egypt (unauthorised). He clashed with Piso, governor of Syria; he ordered Piso out of Syria and shortly after he died in mysterious circumstances in Syria. He was married to Agrippina.\n\nThree points. (9, 8, 8.) (25 marks)",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "9",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "contextNote": "Any two of the above. (50 marks)"
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. DRAFT CONTRACT CANDIDATE ONLY: three complete source responses, take two at25 each. Existing bestNofParts rejects published-allocation rows until shared owner confirms support.",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2019-hl-t10iic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2019,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "using-correct-architectural-terms-full-description",
+    "questionRef": "2019 HL Topic 10(ii) Q(c)",
+    "questionText": "Using the correct architectural terms, give a full description of both arches, explaining how they differ.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 35,
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "criterion",
+        "verbatim": "The Arch of Titus is typical of a Roman arch in that it has a single opening. The arch is flanked by composite pillars, pilasters and carved spandrels. The attic storey has an architrave with an inscription to the senate and the emperor Vespasian above. There would have been a bronze quadriga on top, now gone. Two panels featuring relief sculpture of the victory procession are to found on the inner walls of the archway. The Arch of Constantine is later and much more elaborate. It contains the same elements as the Arch of Titus, but there are several differences: It has a central opening and two smaller side-arches. It includes a wide variety of ornate sculpted panels (many taken from older monuments). The contemporary reliefs on the Triple Arch of Constantine (on the pedestals and friezes) are of an inferior quality to the older reliefs e.g. from monuments to Trajan, Hadrian and Marcus Aurelius. Instead of a plain attic storey with an inscription, the attic storey has very ornate sculpted relief panels and four free-standing statues. It is a much grander and more lavish arch.\n\nA description of both arches. (5, 5, 4. and 5 ,5, 4. and 4, 3.) (35 marks)",
+        "marks": 35,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "4",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-5",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-6",
+            "verbatim": "4",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "allocation-7",
+            "verbatim": "4",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "allocation-8",
+            "verbatim": "3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'A description of both arches. (5, 5, 4. and 5 ,5, 4. and 4, 3.) (35 marks)' for this part. DRAFT CONTRACT CANDIDATE ONLY: the original footer groups eight allocations. This exceeds the current source predicate and ordinal labels.",
+    "stem": "Photograph G on Paper X shows the Arch of Titus. Photograph H on Paper X shows the Arch of Constantine.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph G, Photograph H",
+      "title": "Paper X — the printed images",
+      "pages": [
+        5
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs F, G, H, I and J are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.0869,
+            0.0653,
+            0.8032,
+            0.5536
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.0869,
+            0.5585,
+            0.8932,
+            0.9109
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1
+  }
+]

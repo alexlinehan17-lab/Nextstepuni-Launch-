@@ -610,6 +610,17 @@ class Sitting:
                 self.flag('ledger-conflict', label, 'a source conflict needs the established unscored reference treatment')
                 return None
             context = d['entry']['sourceConflict']
+        if d['entry'].get('schemeContext'):
+            shared = d['entry']['schemeContext']
+            origin = next((u for key, u in self.S.units.items()
+                           if unit_label(key) == shared.get('from', label) and key[0] == ask.key[0]), None)
+            text = shared.get('text', '')
+            printed = ' '.join(t for _, t in origin.blocks) if origin else ''
+            if (not text or not d['entry'].get('why')
+                    or re.sub(r'\s+', ' ', text) not in re.sub(r'\s+', ' ', printed)):
+                self.flag('context-untraced', label, 'answer context must quote this question’s original scheme guidance')
+                return None
+            context = '\n\n'.join(x for x in (context, text) if x)
         if context:
             rows[0]['contextNote'] = context
         nb = self.S.nb

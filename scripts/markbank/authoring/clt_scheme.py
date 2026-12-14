@@ -530,6 +530,11 @@ class CltScheme:
         m = re.search(r'\(\s*(\d{1,3})\s*(?:marks?)?\s*\)\s*\.?\s*$', g, re.I)
         if m:
             return int(m.group(1))
+        # A complete product-only guide, e.g. 2011 Higher theatre terms:
+        # "(4 x 5 marks)" is twenty, not the last five in the expression.
+        product = re.fullmatch(r'\(?\s*(\d{1,2})\s*[xX×]\s*(\d{1,2})\s*marks?\s*\)?\.?', g, re.I)
+        if product:
+            return int(product.group(1)) * int(product.group(2))
         m = re.search(r'\(\s*(\d{1,3})\s*marks?\s*\)', g, re.I) or re.search(r'\b(\d{1,3})\s*marks?\b', g, re.I)
         if m:
             return int(m.group(1))
