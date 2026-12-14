@@ -16,8 +16,8 @@
     "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
   },
   "ara-2024-ol-q7-a": {
-    "before": "• لا تشركوا با� شيئًا بالوالدين احساناً.",
-    "after": "• لا تشركوا بالله شيئًا بالوالدين احساناً.",
+    "before": "• لا تشركوا با� شيئًا بالوالدين احسانًا.",
+    "after": "• لا تشركوا بالله شيئًا بالوالدين احسانًا.",
     "pdf": "examiner-reports/arabic/schemes/2024-ol.pdf",
     "page": 6,
     "sha256": "9c10aaf4b2217e6a9364937624d914a92b99b828b91aede67131c55fa7f52191",
@@ -83,15 +83,6 @@
     "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
     "basis": "Original rendered scheme page visually inspected on 8 December 2026 (Question Eleven (a) prints \"موظفاً\", the tanween on the final alif; the text layer carries the mark (U+064B) at the START of the word's span, where the reader drops it); restore only the dropped mark, after the alif as the same page encodes \"فقيراً\"."
   },
-  "ara-2017-hl-q10-b": {
-    "field": "rows",
-    "before": "سمُع",
-    "after": "سُمع",
-    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
-    "page": 10,
-    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
-    "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ب) prints \"سُمع\"); a NEW 2017 answer row whose mark the text layer paints before the one glyph \"سم\" and the reader wrote after it, on the meem; the vowel is the answer the ask names (a verb built for the passive); the damma moved back to the seen, nothing else changed."
-  },
   "ara-2017-hl-q10-d": {
     "field": "rows",
     "before": "تلك",
@@ -109,5 +100,81 @@
     "page": 8,
     "sha256": "9081e473c78b9f8e02dccf845339e42d7c252fbef6738685f685df6ee3f48c63",
     "basis": "Original rendered scheme page visually inspected at 300 dpi on 8 December 2026 (Question Ten (ب) prints \"الحافلةَ\"); a NEW 2017 answer row whose fatha the text layer loses (the kasra beside it belongs to the label \"بِ-\"); the ending is the answer the ask names (the noun after إنّ, accusative); restore only the fatha."
+  },
+  "ara-2017-hl-q9-a": {
+    "before": "- أن انجرف الناس إلى عبادة الأوثان والشرك با� تعالى.",
+    "after": "- أن انجرف الناس إلى عبادة الأوثان والشرك بالله تعالى.",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 6,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Nine (أ) prints \"والشرك بالله تعالى\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2017-hl-q9-b": {
+    "before": "3. حمد الشاعر � الخالق في القسم الثالث وشكره على إرساله الرسول وعلى نِعمه وهدايته لعِباده.",
+    "after": "3. حمد الشاعر لله الخالق في القسم الثالث وشكره على إرساله الرسول وعلى نِعمه وهدايته لعِباده.",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 7,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Nine (ب) prints \"حمد الشاعر لله الخالق\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2017-hl-q9-d": {
+    "before": "• يقسم \"با� العظيم\" بأن يقوم بحفظ القرآن.",
+    "after": "• يقسم \"بالله العظيم\" بأن يقوم بحفظ القرآن.",
+    "pdf": "examiner-reports/arabic/schemes/2017-hl.pdf",
+    "page": 9,
+    "sha256": "66bc9f3db14c5d34b73c1a98702a2bd382f33883455d43a3e1349967dff40b69",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Nine (د) prints \"يقسم \"بالله العظيم\"\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2017-ol-q7": {
+    "before": "• عدم الشرك با� سبحانه وتعالى.",
+    "after": "• عدم الشرك بالله سبحانه وتعالى.",
+    "pdf": "examiner-reports/arabic/schemes/2017-ol.pdf",
+    "page": 5,
+    "sha256": "9081e473c78b9f8e02dccf845339e42d7c252fbef6738685f685df6ee3f48c63",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Seven prints \"عدم الشرك بالله سبحانه وتعالى\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2018-hl-q7": {
+    "before": "• عدم الاستجابة � ولرسوله بالطاعة تكون عاقبتها وخيمة يوم القيامة.",
+    "after": "• عدم الاستجابة لله ولرسوله بالطاعة تكون عاقبتها وخيمة يوم القيامة.",
+    "pdf": "examiner-reports/arabic/schemes/2018-hl.pdf",
+    "page": 6,
+    "sha256": "97a27817f4e9395014ef6b01a2d2ddc93c34fce16035357a6b2faefc479f49f0",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Seven prints \"عدم الاستجابة لله ولرسوله\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2018-hl-q8": {
+    "before": "• أنّ الإنسان قد يكون ضعيفاً أمام شهوات الحياة لكن إيمانه با� عز وتعالى يجعله أقوى من أي إغراءات في الحياة.",
+    "after": "• أنّ الإنسان قد يكون ضعيفاً أمام شهوات الحياة لكن إيمانه بالله عز وتعالى يجعله أقوى من أي إغراءات في الحياة.",
+    "pdf": "examiner-reports/arabic/schemes/2018-hl.pdf",
+    "page": 7,
+    "sha256": "97a27817f4e9395014ef6b01a2d2ddc93c34fce16035357a6b2faefc479f49f0",
+    "basis": "Original rendered scheme page visually inspected at 250-300 dpi on 14 December 2026 (Question Eight prints \"إيمانه بالله عز وتعالى\", the Allah ligature); replace only the missing glyph in the exact printed word."
+  },
+  "ara-2020-hl-q8-a": {
+    "before": "• الله الخالق الغير مفرّق بين النا �",
+    "after": "• الله الخالق الغير مفرّق بين النا □",
+    "pdf": "examiner-reports/arabic/schemes/2020-hl.pdf",
+    "page": 8,
+    "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
+    "note": "The scheme prints a box in place of the last letter of “النا □” (page 8). The line is shown as the scheme prints it.",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 14 December 2026: the page itself prints a box with a question mark after \"النا\" (a glyph the SEC's own file is missing), not a letter the reader failed to read. Nothing is supplied: the box is shown as a box and the card says so."
+  },
+  "ara-2020-hl-q13-e": {
+    "field": "rows",
+    "before": "كم عالم متواضع وكم جاهل يتعالى على النا �",
+    "after": "كم عالم متواضع وكم جاهل يتعالى على النا □",
+    "pdf": "examiner-reports/arabic/schemes/2020-hl.pdf",
+    "page": 12,
+    "sha256": "67bc6100766ba81f5674b36390aa815e842b9ba0bccb2f07123fd6d83be1d41e",
+    "note": "The scheme prints a box in place of the last letter of “النا □” (page 12). The answer is shown as the scheme prints it.",
+    "basis": "Original rendered scheme page visually inspected at 300 dpi on 14 December 2026: the page itself prints a box with a question mark after \"النا\" (a glyph the SEC's own file is missing), not a letter the reader failed to read. Nothing is supplied: the box is shown as a box and the card says so."
+  },
+  "ara-2021-ol-q15": {
+    "field": "questionText",
+    "before": "مساعدتك ل�كلب",
+    "after": "مساعدتك للكلب",
+    "pdf": "examiner-reports/arabic/papers/2021-ol-paper.pdf",
+    "page": 12,
+    "sha256": "4e974805e3ee8ab2435b3d84234da9ba573ce585fee301ebebb2d5a1cabb2815",
+    "basis": "Original rendered paper page visually inspected at 350 dpi on 14 December 2026 (Question Fifteen, title 3, prints \"عن مساعدتك للكلب.\"); the lam-lam ligature is one glyph the text layer names \"ل\" and a missing glyph; replace only the missing glyph in the exact printed word."
   }
 }

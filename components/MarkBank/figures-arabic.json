@@ -2,7 +2,7 @@
  "ara-2017-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2017-hl-q11-a-line.png",
   "md5": "e28c9c50cee9e972267f2e51e66f5450",
-  "alt": "The printed line of 2017 HL Q11(a), exactly as the examination set it: \"(أ) نهض الصياد لِيرَمي شبكته في الماء.\". The paper underlines \"لِيرَمي\".",
+  "alt": "The printed line of 2017 HL Q11(a), exactly as the examination set it: \"(أ) نهض الصياد لِيَرمي شبكته في الماء.\". The paper underlines \"لِيَرمي\".",
   "attribution": "SEC Leaving Certificate Arabic 2017 Higher Level examination paper — © State Examinations Commission"
  },
  "ara-2017-hl-q11-b-line": {
@@ -39,6 +39,36 @@
   "src": "/exam-figures/arabic/ara-2017-ol-q10-e-choices.png",
   "md5": "aa6719af659d3c61fc34e0ac80df6b8c",
   "alt": "The three choices of 2017 OL Q10(e), exactly as the examination printed them for the line \"(ه) تفتح ............. (…)\": the same word with three different final vowels.",
+  "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2017-ol-q12-a-line": {
+  "src": "/exam-figures/arabic/ara-2017-ol-q12-a-line.png",
+  "md5": "3e0b56c75047368ed76a2bfa3c7a9e93",
+  "alt": "The printed line of 2017 OL Q12(a), exactly as the examination set it: \"(أ) أريد من الخادم أن يحضر.\". The paper underlines \"يحضر\".",
+  "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2017-ol-q12-b-line": {
+  "src": "/exam-figures/arabic/ara-2017-ol-q12-b-line.png",
+  "md5": "0e2f1fec6f36ce8dc0de364cdcdce4f2",
+  "alt": "The printed line of 2017 OL Q12(b), exactly as the examination set it: \"(ب) صار العنب زبيبا.\". The paper underlines \"زبيبا\".",
+  "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2017-ol-q12-c-line": {
+  "src": "/exam-figures/arabic/ara-2017-ol-q12-c-line.png",
+  "md5": "2793852eb43bd48bc3e9a395411be216",
+  "alt": "The printed line of 2017 OL Q12(c), exactly as the examination set it: \"(ج) الرجل المُجِد محبوبٌ.\". The paper underlines \"المُجِد\".",
+  "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2017-ol-q12-d-line": {
+  "src": "/exam-figures/arabic/ara-2017-ol-q12-d-line.png",
+  "md5": "c94338120a3a528bc9b738ad4ec161c0",
+  "alt": "The printed line of 2017 OL Q12(d), exactly as the examination set it: \"(د) شُربنا الحساء ساخنا.\". The paper underlines \"الحساء\".",
+  "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2017-ol-q12-e-line": {
+  "src": "/exam-figures/arabic/ara-2017-ol-q12-e-line.png",
+  "md5": "abffe669de3e1a5d0b6a20c24f34ed37",
+  "alt": "The printed line of 2017 OL Q12(e), exactly as the examination set it: \"(ه) فضَّلت السيارة البيضاء.\". The paper underlines \"البيضاء\".",
   "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission"
  },
  "ara-2018-hl-q11-a-line": {
@@ -230,7 +260,7 @@
  "ara-2020-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2020-hl-q11-a-line.png",
   "md5": "6e3ecf2fd52c34d4709b85382f02bd0d",
-  "alt": "The printed line of 2020 HL Q11(a), exactly as the examination set it: \"(أ) لم يحضر إلاّ موظف واحد.\". The paper underlines \"موظف\".",
+  "alt": "The printed line of 2020 HL Q11(a), exactly as the examination set it: \"(أ) لم يحضر إلّا موظف واحد.\". The paper underlines \"موظف\".",
   "attribution": "SEC Leaving Certificate Arabic 2020 Higher Level examination paper — © State Examinations Commission"
  },
  "ara-2020-hl-q11-b-line": {
@@ -308,7 +338,7 @@
  "ara-2021-ol-q12-d-line": {
   "src": "/exam-figures/arabic/ara-2021-ol-q12-d-line.png",
   "md5": "5421d0e91566bc5cc302a5c9a20728b8",
-  "alt": "The printed line of 2021 OL Q12(d), exactly as the examination set it: \"(د) من جد وجد.\". The paper underlines \"وجد\".",
+  "alt": "The printed line of 2021 OL Q12(d), exactly as the examination set it: \"(د) من جدّ وجد.\". The paper underlines \"وجد\".",
   "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission"
  },
  "ara-2021-ol-q12-e-line": {
@@ -316,6 +346,20 @@
   "md5": "02adc9702cad979030c14fce238dfe70",
   "alt": "The printed line of 2021 OL Q12(e), exactly as the examination set it: \"(ه) لن يسافر أبي هذا الأسبوع.\". The paper underlines \"يسافر\".",
   "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission"
+ },
+ "ara-2021-ol-q7-b-scheme": {
+  "src": "/exam-figures/arabic/ara-2021-ol-q7-b-scheme.png",
+  "md5": "0df4a31342b80e1e94655b206610e17d",
+  "alt": "The marking scheme’s printed cell for 2021 OL Q7(b): its list in Arabic, headed \"تجدر الإشارة إلى:\", over the three rows it marks on, Communication and Content, Knowledge and Application of Language, Accuracy of Language, cropped from page 5 of the scheme as the State Examinations Commission set it.",
+  "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission",
+  "solution": true
+ },
+ "ara-2021-ol-q7-c-scheme": {
+  "src": "/exam-figures/arabic/ara-2021-ol-q7-c-scheme.png",
+  "md5": "3fa8f9f799255ecd9d75cc8fd2d89114",
+  "alt": "The marking scheme’s printed cell for 2021 OL Q7(c): its list in Arabic, headed \"تجدر الإشارة إلى:\", over the three rows it marks on, Communication and Content, Knowledge and Application of Language, Accuracy of Language, cropped from page 6 of the scheme as the State Examinations Commission set it.",
+  "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission",
+  "solution": true
  },
  "ara-2022-hl-q11-a-line": {
   "src": "/exam-figures/arabic/ara-2022-hl-q11-a-line.png",
@@ -458,7 +502,7 @@
  "ara-2024-hl-q11-b-line": {
   "src": "/exam-figures/arabic/ara-2024-hl-q11-b-line.png",
   "md5": "9d635bb59b0f10b05ab0a72ff5c4c18f",
-  "alt": "The printed line of 2024 HL Q11(b), exactly as the examination set it: \"(ب) لم يأتِ إلاّ زائر واحد.\". The paper underlines \"زائر\".",
+  "alt": "The printed line of 2024 HL Q11(b), exactly as the examination set it: \"(ب) لم يأتِ إلّا زائر واحد.\". The paper underlines \"زائر\".",
   "attribution": "SEC Leaving Certificate Arabic 2024 Higher Level examination paper — © State Examinations Commission"
  },
  "ara-2024-hl-q11-c-line": {
@@ -584,7 +628,7 @@
  "ara-2026-hl-q11-c-line": {
   "src": "/exam-figures/arabic/ara-2026-hl-q11-c-line.png",
   "md5": "70790a34b57b77d4007fabef4bf9b5c8",
-  "alt": "The printed line of 2026 HL Q11(c), exactly as the examination set it: \"(ج) درّب مدير المحلاّت الموظفين الجدد.\". The paper underlines \"المحلاّت\".",
+  "alt": "The printed line of 2026 HL Q11(c), exactly as the examination set it: \"(ج) درّب مدير المحلّات الموظفين الجدد.\". The paper underlines \"المحلّات\".",
   "attribution": "SEC Leaving Certificate Arabic 2026 Higher Level examination paper — © State Examinations Commission"
  },
  "ara-2026-hl-q11-d-line": {

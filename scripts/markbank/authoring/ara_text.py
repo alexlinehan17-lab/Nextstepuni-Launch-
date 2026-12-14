@@ -142,7 +142,7 @@ def _outline_hashes(doc):
     return _HASH_CACHE[key][1]      # (hashes, blanks)
 
 
-def _glyphs(span, hashes=None):
+def _glyphs(span, hashes=None, gids_out=None):
     """Split a texttrace span's characters into GLYPHS, in painting order.
 
     A character whose glyph id is -1 is the second (or third) character of the
@@ -246,7 +246,62 @@ def _glyphs(span, hashes=None):
             out[i] = (name, bbox, origin)
         elif name == text + 'ا' and text == 'ل':
             out[i] = (name, bbox, origin)
+    if gids_out is not None:
+        gids_out.extend(gids)
     return [g + (True,) if i in recovered else g for i, g in enumerate(out)]
+
+
+_INK_CACHE = {}
+
+
+def _ink_boxes(doc):
+    """Per-document {font: {gid: [(left, right) of the glyph's ink, in ems from its origin]}}.
+
+    A vowel mark is a zero-width glyph: its box in the text trace is a line at its origin, and
+    its ink is drawn to one side of that (Arabic Typesetting draws a fatha from the origin to
+    0.14 em right of it). Where a mark stands is where its ink is, which the glyph's own outline
+    header gives. Every subset of a typeface is read, as for the outline hashes, and the document
+    is held with its entry for the same reason as there.
+    """
+    key = id(doc)
+    hit = _INK_CACHE.get(key)
+    if hit is not None and hit[0] is doc:
+        return hit[1]
+    import struct
+    import ara_glyphs
+    per = collections.defaultdict(lambda: collections.defaultdict(list))
+    seen = set()
+    for pno in range(doc.page_count):
+        for info in doc[pno].get_fonts(full=True):
+            xref, base = info[0], info[3]
+            if xref in seen:
+                continue
+            seen.add(xref)
+            try:
+                buf = doc.extract_font(xref)[3]
+                t = ara_glyphs._tables(buf)
+                ho = t['head'][0]
+                upm = struct.unpack('>H', buf[ho + 18:ho + 20])[0]
+                fmt = struct.unpack('>h', buf[ho + 50:ho + 52])[0]
+                n = struct.unpack('>H', buf[t['maxp'][0] + 4:t['maxp'][0] + 6])[0]
+                lo, go = t['loca'][0], t['glyf'][0]
+                if fmt == 0:
+                    locs = [struct.unpack('>H', buf[lo + 2 * i:lo + 2 * i + 2])[0] * 2
+                            for i in range(n + 1)]
+                else:
+                    locs = [struct.unpack('>I', buf[lo + 4 * i:lo + 4 * i + 4])[0]
+                            for i in range(n + 1)]
+                for gid in range(n):
+                    a, b = locs[gid], locs[gid + 1]
+                    if b - a >= 10:
+                        x0, _y0, x1, _y1 = struct.unpack('>hhhh', buf[go + a + 2:go + a + 10])
+                        per[base.split('+')[-1]][gid].append((x0 / upm, x1 / upm))
+            except Exception:
+                continue
+    if len(_INK_CACHE) > 8:
+        _INK_CACHE.clear()
+    _INK_CACHE[key] = (doc, {name: dict(g) for name, g in per.items()})
+    return _INK_CACHE[key][1]
 
 
 def _unreverse_islands(text):
@@ -368,6 +423,9 @@ def span_text(span, hashes=None):
     return text
 
 
+SEAT_IN_LIGATURES = os.environ.get('ARABIC_SEAT_IN_LIGATURES', '1') != '0'
+
+
 def page_lines(page, clip=None):
     """Every line of a page, in logical order, with its display bbox.
 
@@ -393,6 +451,7 @@ def page_lines(page, clip=None):
     """
     mat = page.rotation_matrix
     hashes = _outline_hashes(page.parent)
+    inks = _ink_boxes(page.parent) if SEAT_IN_LIGATURES else {}
     rows = collections.defaultdict(list)
     orphans = []
     for span in page.get_texttrace():
@@ -401,7 +460,10 @@ def page_lines(page, clip=None):
         size = span.get('size', 0) or 0
         space = span.get('spacewidth') or size * 0.25
         placed, pending, recovered, pending_at = [], '', '', []
-        for glyph in _glyphs(span, hashes):
+        ink = inks.get(span['font']) or {}
+        run = pymupdf.Point(span.get('dir') or (1, 0)) * mat - pymupdf.Point(0, 0) * mat
+        gids, stands = [], []            # where each waiting mark's ink stands, or None
+        for glyph, gid in zip(_glyphs(span, hashes, gids), gids):
             text, bbox, origin = glyph[:3]
             if not text.strip():
                 continue
@@ -420,15 +482,22 @@ def page_lines(page, clip=None):
             if all(unicodedata.category(c) == 'Mn' for c in text):
                 pending += text
                 pending_at.append((text, pymupdf.Rect(bbox) * mat))
+                cands = ink.get(gid) or []
+                at = None
+                if cands and run.x > 0.9 and all(abs(a - cands[0][0]) < 0.05 and abs(b - cands[0][1]) < 0.05
+                                                 for a, b in cands):
+                    at = (pymupdf.Point(origin) * mat).x + (cands[0][0] + cands[0][1]) / 2 * size
+                stands.append((text, at))
                 continue
             r = pymupdf.Rect(bbox) * mat
             if clip is not None and not (clip[0] <= (r.x0 + r.x1) / 2 < clip[1]):
-                pending, recovered, pending_at = '', '', []   # its marks belong to it, outside too
+                pending, recovered, pending_at, stands = '', '', [], []   # its marks belong to it, outside too
                 continue
             base = pymupdf.Point(origin) * mat
-            placed.append({'text': text + pending + _on_letter(text, recovered), 'rect': r,
+            placed.append({'text': (_seat_in_ligature(text, r, stands) or text + pending)
+                           + _on_letter(text, recovered), 'rect': r,
                            'size': size, 'space': space, 'base': base.y})
-            pending, recovered, pending_at = '', '', []
+            pending, recovered, pending_at, stands = '', '', [], []
         if (pending or recovered) and placed:
             placed[-1]['text'] += pending + _on_letter(placed[-1]['text'], recovered)
         elif pending and SEAT_ORPHANS:
@@ -515,6 +584,38 @@ def page_lines(page, clip=None):
         lines.append({'text': text, 'bbox': (x0, y0, x1, y1), 'rtl': rtl,
                       'size': max(g['size'] for g in glyphs)})
     return lines
+
+
+def _seat_in_ligature(text, rect, marks):
+    """A ligature's marks, each on the letter of the ligature it stands at.
+
+    One glyph can hold two letters and each can carry a vowel: 2019 Higher's scheme (p13) sets
+    "هِيَ" as the single glyph U+FC54 with a kasra painted at the ه and a fatha at the ي. Written
+    after the whole glyph, both vowels land on the ي ("هيَِ"), and every "وبيّن السبب" of the
+    papers read "وبينّ", its shadda on the ن of the ين glyph: not what the page prints. The
+    letters of a ligature share its width in reading order from the right, so a mark is written
+    after the letter whose share the middle of its INK stands in (its origin is the ink's left
+    edge: of 516 such marks in 2017-2026, 40 fall in the neighbour's share by origin, and each
+    of the sixteen looked at, "للتعلّم", "إنّها", "جَميعهم", "إلَى", is on the letter the ink
+    says). Only where every mark is a short vowel, tanween, shadda or sukun whose ink is known,
+    and the glyph is letters alone; anything else keeps the order the run painted. `marks` is
+    [(mark, x of the middle of its ink or None)]. Returns the text, or None to leave it as it is.
+    """
+    if not SEAT_IN_LIGATURES or not marks:
+        return None
+    letters = unicodedata.normalize('NFKC', text)
+    if len(letters) < 2 or not all(is_arabic(c) and unicodedata.category(c) == 'Lo' for c in letters):
+        return None
+    if not all(at is not None and all('\u064b' <= c <= '\u0652' for c in m) for m, at in marks):
+        return None
+    share = rect.width / len(letters)
+    if share <= 0:
+        return None
+    seats = [''] * len(letters)
+    for m, at in marks:
+        i = int((rect.x1 - at) / share)
+        seats[min(max(i, 0), len(letters) - 1)] += m
+    return ''.join(c + seats[i] for i, c in enumerate(letters))
 
 
 def _on_letter(text, marks):

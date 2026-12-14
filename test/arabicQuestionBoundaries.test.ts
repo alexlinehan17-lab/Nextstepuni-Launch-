@@ -46,10 +46,27 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
     // ara_text seats a vowel the page paints in a run of its own (8 Dec 2026), which these four
     // had lost ("أنّ", "دوراً", "زرتُ"): each still equals its released object once vowel marks
     // are set aside, so nothing else on them changed.
-    const RESTORED_VOWELS = new Set(['ara-2024-hl-q7-c', 'ara-2025-hl-q7-c', 'ara-2026-hl-q5', 'ara-2024-hl-q14']);
+    const RESTORED_VOWELS = new Set(['ara-2024-hl-q7-c', 'ara-2025-hl-q7-c', 'ara-2026-hl-q5', 'ara-2024-hl-q14',
+      // ara_text writes a ligature's vowel after the letter of the ligature it stands at (14 Dec
+      // 2026: "وبينّ" had the shadda of the printed "وبيّن" on the wrong letter). Each still
+      // equals its released object once vowel marks are set aside.
+      'ara-2024-hl-q15', 'ara-2024-hl-q7-b', 'ara-2024-hl-q8-a', 'ara-2025-hl-q15', 'ara-2025-hl-q9-a', 'ara-2025-ol-q15', 'ara-2025-ol-q8-c', 'ara-2025-ol-q9-c', 'ara-2026-hl-q15', 'ara-2026-hl-q6', 'ara-2026-hl-q7-a', 'ara-2026-hl-q9-b', 'ara-2026-ol-q15',
+    ]);
     const withoutVowels = (value: unknown) => JSON.parse(JSON.stringify(value).replace(/[\u064B-\u0652]/g, ''));
+    // The scheme's "إجابة حرة" ("a free answer"), which the grid reader had split at the column edge
+    // into "جابة حرة" and "إ" (ara_grid reads a row by the rules that run down it, 14 Dec 2026).
+    const JOINED_LINE: Record<string, { before: string[]; after: string[] }> = {
+      'ara-2025-ol-q15': { before: ['جابة حرة', 'إ'], after: ['إجابة حرة'] },
+    };
     for (const change of proof.changes) {
-      if (RESTORED_VOWELS.has(change.id)) expect(withoutVowels(byId.get(change.id))).toEqual(withoutVowels(change.after));
+      const joined = JOINED_LINE[change.id];
+      if (joined) {
+        const now = byId.get(change.id) as { rubric: { taskRequirements: string[] } };
+        expect(change.after.rubric.taskRequirements).toEqual(joined.before);
+        expect(now.rubric.taskRequirements).toEqual(joined.after);
+        const rest = (card: { rubric: { taskRequirements: string[] } }) => withoutVowels({ ...card, rubric: { ...card.rubric, taskRequirements: [] } });
+        expect(rest(now)).toEqual(rest(change.after));
+      } else if (RESTORED_VOWELS.has(change.id)) expect(withoutVowels(byId.get(change.id))).toEqual(withoutVowels(change.after));
       else expect(byId.get(change.id)).toEqual(change.after);
       const { sourceMaterial: _oldSource, questionText: _oldText, rubric: _oldRubric, ...before } = change.before;
       const { sourceMaterial: _newSource, questionText: _newText, rubric: _newRubric, ...after } = change.after;
