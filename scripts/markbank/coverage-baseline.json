@@ -590,12 +590,12 @@
   "maths": {
     "cards": 5188,
     "contentHash": "54b5c022accfb137",
-    "coveragePct": 99.4,
-    "covered": 5601,
+    "coveragePct": 100.0,
+    "covered": 5702,
     "excluded": 0,
-    "leaves": 5636,
-    "open": 35,
-    "orphans": 108,
+    "leaves": 5702,
+    "open": 0,
+    "orphans": 0,
     "papers": {
       "count": 82,
       "hash": "85af10c8f0afdec2"

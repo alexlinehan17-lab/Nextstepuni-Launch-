@@ -20,6 +20,7 @@ import {
 import { browseTopicIdsForQuestion, questionsForTopics, topicsForPaper } from '../components/PaperTrail/topics';
 import VaultQuestionCard from '../components/PaperTrail/VaultQuestionCard';
 import russianAliases from '../scripts/atlas-model/question-aliases/russian.json';
+import mathsAliases from '../scripts/atlas-model/question-aliases/maths.json';
 import coveredParents from './fixtures/atlasCoveredParentRows.json';
 import { PAPER_TRAIL_INDEX } from '../paperTrailData';
 
@@ -120,6 +121,23 @@ describe('question aliases', () => {
       expect(isQuestionAlias('russian', r.year, r.level, r.fileid, r.n), `${r.year} ${r.level} ${r.n}`).toBe(true);
       expect(ids(asksForQuestion('russian', r.year, r.level, r.fileid, r.n)), `${r.year} ${r.level} ${r.n}`).toEqual([...r.cards].sort());
     }
+  });
+
+  it('Maths: an older row numbered past the printed questions shows the cards of the option it lists again', () => {
+    // 2010 Higher Project Maths Paper 2 prints Questions 1 to 8, then "Question 9A" (page 14) and "Question 9B"
+    // (page 16), and no Question 10: the Atlas's older row 10 is the printed Question 9B.
+    const rows = (mathsAliases as { rows: Array<{ year: number; level: string; fileid: string; n: string; cards: string[] }> }).rows;
+    expect(rows.map(r => [r.year, r.level, r.fileid, r.n].join(' '))).toEqual(['2010 higher LC003ALP230EV.pdf 10']);
+    for (const r of rows) {
+      expect(isQuestionAlias('mathematics', r.year, r.level, r.fileid, r.n)).toBe(true);
+      expect(ids(asksForQuestion('mathematics', r.year, r.level, r.fileid, r.n))).toEqual([...r.cards].sort());
+      // Each card keeps its own printed question and deep link.
+      for (const id of r.cards) {
+        expect(askRecord(id)!.n, id).toBe('9B');
+        expect(params(atlasLinkForCard(id)!.href).get('q'), id).toBe('9B');
+      }
+    }
+    expect(isQuestionAlias('mathematics', 2010, 'higher', 'LC003ALP230EV.pdf', '9B')).toBe(false);
   });
 
   it('Japanese: a part row inside a whole-section card shows that card, under the same heading as before', () => {
