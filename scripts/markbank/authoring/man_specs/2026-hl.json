@@ -723,7 +723,128 @@
    "question": "Fill in the blanks in the table below. You will find the characters for the first column in the previous text.",
    "shape": "grid",
    "gridHead": "Radical of the character (Answer in Chinese)",
-   "marks": 12
+   "marks": 12,
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 3,
+   "question": "The poster mentions two types of animals that need help. Name one of them.",
+   "conceptId": "man-animals-help-mentions",
+   "shape": "pick",
+   "pick": 1,
+   "per": 2,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "cat"
+    },
+    {
+     "answer": "dog"
+    }
+   ],
+   "directive": "(Answer any one of the two)",
+   "topicId": "mandarin-chinese-3-0"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "e",
+    null
+   ],
+   "page": 7,
+   "schemePage": 4,
+   "question": "There are four activities one can do at the graduation ceremony. Name two of them.",
+   "conceptId": "man-activities-ceremony-graduation",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "singing"
+    },
+    {
+     "answer": "dancing"
+    },
+    {
+     "answer": "chatting"
+    },
+    {
+     "answer": "playing games"
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "c",
+    null
+   ],
+   "page": 9,
+   "schemePage": 4,
+   "question": "Two activities are NOT allowed during the concert. Name one of them.",
+   "conceptId": "man-activities-allowed-concert",
+   "shape": "pick",
+   "pick": 1,
+   "per": 2,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "eating"
+    },
+    {
+     "answer": "taking photos"
+    }
+   ],
+   "directive": "(Answer any one of the two)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "c",
+    null
+   ],
+   "page": 11,
+   "schemePage": 5,
+   "question": "The text mentioned three types of coffee shops in addition to an Italian coffee shop. Name two of them.",
+   "conceptId": "man-addition-coffee-italian",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Italian coffee shops"
+    },
+    {
+     "answer": "American coffee shops"
+    },
+    {
+     "answer": "British coffee shops"
+    },
+    {
+     "answer": "Chinese coffee shops"
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
   }
  ]
 }

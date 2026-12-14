@@ -742,6 +742,34 @@
    "key": [
     "A",
     2,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 4,
+   "question": "On which day does the Group A summer camp begin?",
+   "shape": "points",
+   "rows": [
+    {
+     "answer": "July/7",
+     "marks": 3,
+     "for": "Month:"
+    },
+    {
+     "answer": "19/nineteen",
+     "marks": 3,
+     "for": "Date:"
+    }
+   ],
+   "marks": 6,
+   "conceptId": "man-begin-camp-day",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
     "d",
     null
    ],
@@ -907,6 +935,82 @@
    "unit": "reading",
    "key": [
     "A",
+    3,
+    "f",
+    null
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "Tick (✓) the correct category for the following characters.",
+   "shape": "ticks",
+   "items": [
+    {
+     "text": "医"
+    },
+    {
+     "text": "士"
+    },
+    {
+     "text": "防"
+    },
+    {
+     "text": "员"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "Half enclosed structure",
+     "marks": 1
+    },
+    {
+     "answer": "Single structure",
+     "marks": 1
+    },
+    {
+     "answer": "Left‐to‐right structure",
+     "marks": 1
+    },
+    {
+     "answer": "Top‐bottom structure",
+     "marks": 1
+    }
+   ],
+   "marks": 4,
+   "conceptId": "man-category-correct-tick",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
+    "ii"
+   ],
+   "page": 10,
+   "schemePage": 7,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(ii)",
+     "text": "Amy’s best friend likes sport."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "conceptId": "man-amy-best-box",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
     4,
     "g",
     "iii"
@@ -935,6 +1039,34 @@
     "A",
     4,
     "g",
+    "iv"
+   ],
+   "page": 10,
+   "schemePage": 7,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(iv)",
+     "text": "Amy’s best friend does not like computer games."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "conceptId": "man-amy-best-birthday",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
     "v"
    ],
    "page": 10,
@@ -954,6 +1086,65 @@
      "marks": 3
     }
    ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 4,
+   "question": "Match the following words and pictures by filling in the grid below.",
+   "shape": "points",
+   "marks": 8,
+   "rows": [
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "书店"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "花店"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "果汁"
+    },
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "牛奶"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "眼睛"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "耳朵"
+    },
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "体育"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "音乐"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-filling-grid-match",
+   "topicId": "mandarin-chinese-3-4"
   }
  ]
 }
