@@ -109,7 +109,8 @@ def recordings(year, deferred):
         # Names read from the SEC's deferred listing on 14 December 2026 and
         # verified against the uploaded recordings. File 1 starts Q1; file 2
         # starts Q5. Only confirmed sittings are admitted, never guessed URLs.
-        named = {2023: ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3')}
+        named = {2022: ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3'),
+                 2023: ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3')}
         if year not in named:
             return None
         return {n + 1: (f, f'https://www.examinations.ie/archive/deferredexams/{year}/{f}')

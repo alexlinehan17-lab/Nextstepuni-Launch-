@@ -39,6 +39,27 @@ describe('one paper becomes its questions, and a question its excerpts', () => {
     expect(new Set(files.map(set => [...set][0])).size).toBe(2);
   });
 
+  it.each([[2022, 48], [2023, 39]])('Music %i deferred keeps all %i listening parts with their own recording', (year, count) => {
+    // The verified deferred recordings introduce Q1 on Sound File 1 and Q5 on
+    // Sound File 2 (checked from the downloaded SEC audio, 14 December 2026).
+    const paper = sitting(music, year, true);
+    expect(paper).toBeDefined();
+    expect(paper.sections.map(section => section.title)).toEqual([
+      'Question 1', 'Question 2', 'Question 3', 'Question 4', 'Question 5', 'Question 6',
+    ]);
+    const cards = paper.sections.flatMap(section => section.cards);
+    expect(cards).toHaveLength(count);
+    expect(new Set(cards.map(card => card.id)).size).toBe(count);
+    for (const [index, section] of paper.sections.entries()) {
+      const fileid = index < 4 ? 'LC067ZLP045EV.mp3' : 'LC067ZLP046EV.mp3';
+      for (const card of section.cards) {
+        expect(card.id).toContain(`mus-${year}-hl-deferred-`);
+        expect(card.audioMaterial.secFileid).toBe(fileid);
+        expect(card.audioMaterial.canonicalUrl).toBe(`https://www.examinations.ie/archive/deferredexams/${year}/${fileid}`);
+      }
+    }
+  });
+
   it('Question 5 is three excerpts with their parts in printed order', () => {
     const question = sitting(music, 2025).sections[4];
     expect(question.marks).toBe(15);
