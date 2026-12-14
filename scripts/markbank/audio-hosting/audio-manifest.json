@@ -573,6 +573,80 @@
   ],
   "year": 2022
  },
+ "audio/2022/LC067ZLP045EV-deferred.mp3": {
+  "bitRate": 256000,
+  "bytes": 87993970,
+  "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2022/LC067ZLP045EV.mp3",
+  "durationSeconds": 2749.811563,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "ATBa+BQDVe8HOgOauOwyjg==",
+  "path": "audio/2022/LC067ZLP045EV-deferred.mp3",
+  "secFileid": "LC067ZLP045EV.mp3",
+  "sha256": "0f5c3163c5303b1b4b2c72d4c2d343071b9efe41a8ff999740f94aec9c2af335",
+  "sitting": "deferred",
+  "source": {
+   "contentLength": 87993970,
+   "contentType": "audio/mpeg",
+   "etag": "\"53eae72-5c226940d5200\"",
+   "fetchedAt": "2026-12-14T19:03:33.981Z",
+   "lastModified": "Wed, 12 May 2021 18:57:12 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "1sVckg==",
+   "generation": "1797275444448080",
+   "md5Hash": "ATBa+BQDVe8HOgOauOwyjg==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/LC067ZLP045EV-deferred.mp3",
+   "sha256Metadata": "0f5c3163c5303b1b4b2c72d4c2d343071b9efe41a8ff999740f94aec9c2af335",
+   "size": 87993970,
+   "uploadedAt": "2026-12-14T19:10:45+00:00"
+  },
+  "subjects": [
+   "music"
+  ],
+  "year": 2022
+ },
+ "audio/2022/LC067ZLP046EV-deferred.mp3": {
+  "bitRate": 256000,
+  "bytes": 75929055,
+  "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2022/LC067ZLP046EV.mp3",
+  "durationSeconds": 2372.782969,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "fX9drihAW0Z039r5DYr1BA==",
+  "path": "audio/2022/LC067ZLP046EV-deferred.mp3",
+  "secFileid": "LC067ZLP046EV.mp3",
+  "sha256": "b40cd9113d902b1291c2941dcb71011dc23f1257ccc3dc54c96961900f5291d6",
+  "sitting": "deferred",
+  "source": {
+   "contentLength": 75929055,
+   "contentType": "audio/mpeg",
+   "etag": "\"48695df-5c226a4623a80\"",
+   "fetchedAt": "2026-12-14T19:04:33.250Z",
+   "lastModified": "Wed, 12 May 2021 19:01:46 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "82j/1w==",
+   "generation": "1797275452657753",
+   "md5Hash": "fX9drihAW0Z039r5DYr1BA==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2022/LC067ZLP046EV-deferred.mp3",
+   "sha256Metadata": "b40cd9113d902b1291c2941dcb71011dc23f1257ccc3dc54c96961900f5291d6",
+   "size": 75929055,
+   "uploadedAt": "2026-12-14T19:10:53+00:00"
+  },
+  "subjects": [
+   "music"
+  ],
+  "year": 2022
+ },
  "audio/2023/LC010CLP017EV.mp3": {
   "bitRate": 256000,
   "bytes": 76646320,
@@ -605,6 +679,80 @@
   },
   "subjects": [
    "french"
+  ],
+  "year": 2023
+ },
+ "audio/2023/LC067ZLP045EV-deferred.mp3": {
+  "bitRate": 256000,
+  "bytes": 93475745,
+  "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+  "durationSeconds": 2921.117031,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "Yg2dVFPHQfBOA9KrVuey5g==",
+  "path": "audio/2023/LC067ZLP045EV-deferred.mp3",
+  "secFileid": "LC067ZLP045EV.mp3",
+  "sha256": "7aab8f10c87bcca47f946ba8180b6a1ddd6da1291a7fbbaed2836761b01e0818",
+  "sitting": "deferred",
+  "source": {
+   "contentLength": 93475745,
+   "contentType": "audio/mpeg",
+   "etag": "\"59253a1-5fcbe29deb400\"",
+   "fetchedAt": "2026-12-14T19:05:35.157Z",
+   "lastModified": "Sun, 28 May 2023 10:09:20 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "K1lMyA==",
+   "generation": "1797275462281712",
+   "md5Hash": "Yg2dVFPHQfBOA9KrVuey5g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/LC067ZLP045EV-deferred.mp3",
+   "sha256Metadata": "7aab8f10c87bcca47f946ba8180b6a1ddd6da1291a7fbbaed2836761b01e0818",
+   "size": 93475745,
+   "uploadedAt": "2026-12-14T19:11:02+00:00"
+  },
+  "subjects": [
+   "music"
+  ],
+  "year": 2023
+ },
+ "audio/2023/LC067ZLP046EV-deferred.mp3": {
+  "bitRate": 256000,
+  "bytes": 82963930,
+  "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+  "durationSeconds": 2592.622813,
+  "fileType": "MPG3",
+  "format": "2 ch,  44100 Hz, .mp3 (0x00000000) 0 bits/channel, 0 bytes/packet, 1152 frames/packet, 0 bytes/frame",
+  "md5": "H161MbnzB5YQUvKtxxiw1g==",
+  "path": "audio/2023/LC067ZLP046EV-deferred.mp3",
+  "secFileid": "LC067ZLP046EV.mp3",
+  "sha256": "3ac05d2d6b3c91b547544406a38b1946c52b7cbd74459c75e07ea5e5ec11e2df",
+  "sitting": "deferred",
+  "source": {
+   "contentLength": 82963930,
+   "contentType": "audio/mpeg",
+   "etag": "\"4f1edda-5fcbe44559b00\"",
+   "fetchedAt": "2026-12-14T19:06:34.628Z",
+   "lastModified": "Sun, 28 May 2023 10:16:44 GMT",
+   "status": 200,
+   "via": "Chrome tab on www.examinations.ie"
+  },
+  "storage": {
+   "cacheControl": "public, max-age=31536000, immutable",
+   "contentType": "audio/mpeg",
+   "crc32c": "XyIcAw==",
+   "generation": "1797275470929811",
+   "md5Hash": "H161MbnzB5YQUvKtxxiw1g==",
+   "object": "gs://nextstepuni-app.firebasestorage.app/audio/2023/LC067ZLP046EV-deferred.mp3",
+   "sha256Metadata": "3ac05d2d6b3c91b547544406a38b1946c52b7cbd74459c75e07ea5e5ec11e2df",
+   "size": 82963930,
+   "uploadedAt": "2026-12-14T19:11:11+00:00"
+  },
+  "subjects": [
+   "music"
   ],
   "year": 2023
  },
