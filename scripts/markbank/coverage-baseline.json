@@ -500,15 +500,15 @@
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",
-    "coveragePct": 100.0,
+    "coveragePct": 27.0,
     "covered": 241,
     "excluded": 87,
-    "leaves": 328,
-    "open": 0,
+    "leaves": 1213,
+    "open": 885,
     "orphans": 0,
     "papers": {
-      "count": 8,
-      "hash": "eca81927b9c1e198"
+      "count": 30,
+      "hash": "a0c2528352166fcb"
     },
     "refsHash": "1068c61a33369766"
   },
