@@ -29,30 +29,28 @@ Every comprehension answer depends on a text printed only in the question
 paper — a weather table, a nursery rhyme, an email, a flyer — so each card
 binds `sourceMaterial` to the pages its question's stimulus was printed on.
 
-THE REFUSALS, each attacked before it was accepted
---------------------------------------------------
-**Written production (Section B).** The scheme answers Questions 5 and 6 with a
-band grid and nothing else: "Marks for Question 5/6 are broken down as follows:
-Communication = 20 marks, Language = 20 marks", then three bands described by
-qualities — "Material easily comprehensible", "Mostly correct word order". Not
-one line of it states an answer, and there is no model composition to lift
-either. This is the refusal all eleven carded languages make of their writing
-tasks.
+WHAT THIS FILE DOES NOT PAIR, AND WHO DOES (14 Dec 2026)
+--------------------------------------------------------
+An exclusion is never an outcome: every printed part gets a card. The three
+kinds this file used to set aside are carded by man_more.py, and a part
+reaches the exclusions file only while its card is waiting on something named
+there.
 
-**The Listening Comprehension Test.** Its scheme prices and answers every ask,
-and the ask is still not one a card can put: "Where is the conversation taking
-place? — a (Chinese) restaurant" is answerable only by someone who has just
-heard the recording, which the SEC does not publish. The booklet is read and
-counted so the denominator is the paper; nothing in it is carded.
+**Written production (Section B).** A marking-grid card for each task: the
+task from the paper, the scheme's own Communication and Language grid read
+from its ruled table. Ordinary Question 5 prints its answers with their marks
+("(i) 好 (3 marks)") and is a point card for each lettered set.
 
-**A printed GRID.** Four sittings set a radical table and two set a
-character-structure table, and the SEC prints the answers in a four-column grid
-whose cells this reader can price but cannot re-associate: read by baseline the
-2024 Higher table hands back "家 宀 roof / shelter", "home", "fire", "黑 black
-灬" — the right cells in the wrong rows. The tariff is recovered (twelve blanks
-at one mark each, which closes the question's printed 22) but the CONTENT is
-not, and a card that pairs 灬 with the wrong meaning is exactly the corruption
-this pipeline exists to prevent. Refused with the cells named, not guessed at.
+**The Listening Comprehension Test.** The SEC publishes the recording (one
+"Sound File" a year, LC566ZLP017BV.mp3, in its archive listing). The cards
+come from the reviewed specs in man_specs/ and join the deck for a year once
+that year's recording is hosted in Storage (never pinned as waiting: a
+student is not given a listening card that cannot play; coordinator, 14 Dec
+2026); until then the part stays listed as waiting.
+
+**A printed grid, and the other Reading parts the pairing missed.** The
+scheme's ruled tables read whole with find_tables(); those parts come from
+the reviewed specs too, each checked against both documents.
 """
 import argparse
 import collections
@@ -70,6 +68,7 @@ from man_scheme import ManScheme, has_scheme                    # noqa: E402
 from man_topics import (topic_for, concept_for, answer_language,  # noqa: E402
                         language_note, SIMPLIFIED)
 from paper_census import key_label                              # noqa: E402
+import man_more                                                 # noqa: E402
 
 SUBJECT = 'mandarin-chinese'
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
@@ -88,14 +87,10 @@ GRID_EVIDENCE = (
     'to lift.')
 
 LISTENING_EVIDENCE = (
-    'the ask is the RECORDING. The scheme prices and answers it — "1. (a) '
-    'Where is the conversation taking place? (1 x 2 marks) a (Chinese) '
-    'restaurant" — but the question paper prints only the question, and the '
-    'audio the answer depends on is not published. A card would ask a student '
-    'to recall an answer to a conversation they cannot hear. The booklet is '
-    'censused so the denominator is the paper, and every ask in it is '
-    'excluded, which is the refusal all eleven carded languages make of their '
-    'listening tests.')
+    'the scheme gives marks and an answer for this question and the SEC '
+    'archive lists the sitting\'s recording (LC566ZLP017BV.mp3). Its card is '
+    'made from the sitting\'s reviewed spec (man_specs/), which is not '
+    'written yet.')
 
 TABLE_EVIDENCE = (
     'the scheme sets this answer in a four-column GRID and the text layer '
@@ -169,7 +164,12 @@ def build():
             pairs, groups = _pair(asks, S)
         grouped = {p.key: key for key, (_parent, rows) in groups.items()
                    for p in rows}
+        # Section B, the listening test and the Reading parts the pairing
+        # below cannot make: carded by man_more, never refused here.
+        more, held, waiting = man_more.sitting_cards(P, S, year, level)
         for key, (parent, paper_rows) in sorted(groups.items()):
+            if all(p.key in held for p in paper_rows):
+                continue
             ref = question_ref(year, level, (key[0], key[1], key[2], None))
             if parent.table and parent.wide:
                 refuse('the scheme sets this answer in a printed grid whose '
@@ -200,15 +200,20 @@ def build():
         for ask in asks:
             if ask.key in grouped:
                 continue      # carded once, at the level the scheme priced
+            if ask.key in held:
+                continue      # carded by man_more
             ref = question_ref(year, level, ask.key, ask.variant)
+            if ask.key in waiting:
+                refuse(waiting[ask.key][0], ref, waiting[ask.key][1])
+                continue
             if ask.kind == 'writing':
                 refuse('the scheme answers Section B with a band grid and '
                        'states no marking point', ref,
                        f'{stamp} scheme, WRITING: {GRID_EVIDENCE}')
                 continue
             if ask.kind == 'listening':
-                refuse('the ask is the recording, which the SEC does not '
-                       'publish', ref,
+                refuse('the listening card for this sitting is not written '
+                       'yet', ref,
                        f'{stamp} Listening Comprehension Test: '
                        f'{LISTENING_EVIDENCE}')
                 continue
@@ -256,6 +261,11 @@ def build():
                        f'no answer beneath it')
                 continue
             _card(P, S, ask, pair, year, level, cards)
+        live = {c['id'] for c in cards}
+        clash = [c['id'] for c in more if c['id'] in live]
+        if clash:
+            raise SystemExit(f'{stamp}: man_more would re-make live card(s) {clash}')
+        cards.extend(more)
     return cards, refused, examples, excluded
 
 

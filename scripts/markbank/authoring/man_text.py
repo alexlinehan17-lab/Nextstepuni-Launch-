@@ -47,7 +47,7 @@ REPAIR
 The two broken pages are keyed (year, level, page) like a misprint, never
 detected by a heuristic, and the repair is per FONT because the same code point
 means different things in two fonts on one page: U+0004 is "A" in the Calibri
-subset and U+000F is "，" in the SimSun subset.
+subset and U+000F is "," (the half-width comma) in the SimSun subset.
 
 * **SimSun-GBK-EUC-H.** Every ideograph is displaced by a CONSTANT: the printed
   character is the extracted one plus 0x49D0. 一 comes back as U+0430, 九 as
@@ -142,9 +142,15 @@ CALIBRI.update({0x03EC + d: str(d) for d in range(10)})
 # are the glyphs in those subsets that are not ideographs, and they differ
 # between the two files because the two files carry two different subsets.
 SIMSUN_PUNCT = {
-    (2024, 'hl'): {0x00FE: '“', 0x00FF: '”', 0x01C4: '。', 0x02C8: '，',
+    # 0x00FE / 0x00FF are the SINGLE marks round 老瓦 (the page drawn at 900 dpi
+    # shows one mark each side, the same glyph pictures as the ‘ ’ round 国宝 on
+    # the sound page 5); they were first read as double marks. 14 Dec 2026.
+    (2024, 'hl'): {0x00FE: '‘', 0x00FF: '’', 0x01C4: '。', 0x02C8: '，',
                    0x5658: '〇'},
-    (2024, 'ol'): {0x000F: '，', 0x02D6: '：'},
+    # 0x000F is the HALF-width comma of the Vocabulary lines: 6 points wide at
+    # 12 point, as the "," of the sound page 6 is; the full-width "，" is a
+    # different glyph (0x02C8), 12 points wide. First read as "，". 14 Dec 2026.
+    (2024, 'ol'): {0x000F: ',', 0x02D6: '：'},
 }
 CJK_OFFSET = 0x49D0
 
