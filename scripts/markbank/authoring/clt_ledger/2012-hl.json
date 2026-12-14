@@ -1,0 +1,5 @@
+{
+ "relabel": {"Topic 2": {"iii": "iv"}, "Topic 3": {"i": "iv"}, "Topic 10": {"iii": "iv"}},
+ "relabelWhy": "Scheme pages 7, 8 and 21 number three questions wrongly. Topic 2: \"(iii) 50 marks. Four developed points\" printed a second time after (iii)(a) to (c) is the paper's (iv) (the 50-mark question that says to refer to the texts). Topic 3: \"(i) 50 marks. Four developed points ... At least one point from each writer\" printed after (iii) is the paper's (iv) (Plutarch and Cicero's Letters). Topic 10: \"(iii) (a) 5 marks.\" printed a second time on page 21 is the paper's (iv) (a) to (c).",
+ "units": {}
+}

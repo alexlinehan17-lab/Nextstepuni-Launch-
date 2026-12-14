@@ -1,0 +1,5 @@
+{
+ "relabel": {"Topic 8(iv)": {"c": "b", "d": "c", "e": "d"}},
+ "relabelWhy": "The paper prints Topic 8(iv) with parts (a) to (d). The scheme letters its four answers (a), (c), (d), (e): its (c) answers the paper's (b) (the period of the statue), its (d) the paper's (c), its (e) the paper's (d). The marks agree part for part after the relabelling.",
+ "units": {}
+}

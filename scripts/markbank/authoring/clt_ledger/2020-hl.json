@@ -1,0 +1,69 @@
+{
+ "units": {
+  "Topic 10(iii) (c)": {
+   "marksDiffer": true,
+   "why": "The paper prints (a) 15, (b) 25, (c) 10, which make the question's 50. The scheme prints One point. (5.) (5) for (c), which would make 45.",
+   "anyN": {
+    "claimMax": 1,
+    "perOption": 10,
+    "options": [
+     "the wall painting of Achilles being revealed",
+     "the painting of the women offering gifts to Dionysus",
+     "relief panel of Dionysus and Icarus"
+    ]
+   }
+  },
+  "Topic 1(i) (c)": {
+   "rows": [
+    [
+     "The vote was taken and the two sides were nearly equal, but Diodotus’ motion was passed. A second ship was sent to Mytilene and it arrived just in time to prevent a massacre.",
+     10
+    ]
+   ],
+   "why": "One asked thing (the outcome), one stated answer of two sentences, one printed mark: One point. (10.) The entry is 33 words, so the automatic short-answer rule left it."
+  },
+  "Topic 8(i) (a)": {
+   "rows": [
+    [
+     "This is a krater",
+     5
+    ],
+    [
+     "it was used for a monument on a tomb; there was a hole in the bottom for pouring drink offerings to the dead",
+     5
+    ]
+   ],
+   "why": "Type and use: two asked things, two stated answers, Two points. (5, 5.)"
+  },
+  "Topic 8(ii) (a)": {
+   "rows": [
+    [
+     "The building shown is the Erechtheion (or Erechtheum)",
+     5
+    ],
+    [
+     "on the Acropolis in Athens",
+     5
+    ]
+   ],
+   "why": "The building and where it is: two asked things, two stated answers, Two points. (5, 5)"
+  },
+  "Topic 8(iii) (c)": {
+   "rows": [
+    [
+     "D (Europa and the Bull is Middle Archaic (580‐535 BC)",
+     5
+    ],
+    [
+     "E (Aesclepius) is 4th Century BC",
+     5
+    ]
+   ],
+   "why": "The era of D and the era of E: two asked things, two stated answers, Two points. (5, 5.) The unclosed bracket after D is the scheme's print."
+  },
+  "Topic 6(iv)": {
+   "stripLead": "(i)",
+   "why": "Scheme page 23 prints a stray label \"(i)\" under \"(iv)\"; the paper prints one undivided question (page 4). Found by the sitting's reviewer."
+  }
+ }
+}
