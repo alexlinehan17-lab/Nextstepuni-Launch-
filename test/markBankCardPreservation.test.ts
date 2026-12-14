@@ -3090,7 +3090,7 @@ const italianAdditions = {
   ordinary: [ITALIAN_ORDINARY, 858, '4a2020f09110a27759f86c3ed29234e369a879fb0411a57ff67bd7f98dfd46ea'],
 } as const;
 const arabicAdditions = {
-  higher: [ARABIC_HIGHER, 232, 'a90ff265dfdd2e3d15e90c077e1ccbe71cce185f17116fa5c07d7369e5c33346'],
+  higher: [ARABIC_HIGHER, 233, 'df0dc91965f8bad2691acad3f0f8bc92a4ff80a673c2c73503417c00e1d5fa6d'],
   ordinary: [ARABIC_ORDINARY, 199, 'b05ffbcce870f32e2706d406fc332edfb12f569de3655b3d7af62b4e2c220e27'],
 } as const;
 const dcgAdditions = {

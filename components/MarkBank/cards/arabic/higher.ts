@@ -1920,6 +1920,7 @@ export const CARDS: SecCard[] = [
     { id: "r-7", kind: "point", verbatim: "تنجحوا فعل مضارع جاء جوابا للشرط مجزوما وعلامة جزمه حذف النون", marks: 3 },
     { id: "r-8", kind: "point", verbatim: "والواو ضمير في محل رفع فاعل", marks: 3 },
     ],
+    taskGroups: [{"sourceCardId":"ara-2018-hl-q14-w1","label":"إن","marks":2,"rowIds":["r-1"]},{"sourceCardId":"ara-2018-hl-q14-w2","label":"تحرصوا","marks":6,"rowIds":["r-2","r-3"]},{"sourceCardId":"ara-2018-hl-q14-w3","label":"على","marks":2,"rowIds":["r-4"]},{"sourceCardId":"ara-2018-hl-q14-w4","label":"عملكم","marks":4,"rowIds":["r-5","r-6"]},{"sourceCardId":"ara-2018-hl-q14-w5","label":"تنجحوا","marks":6,"rowIds":["r-7","r-8"]}],
   } as SecCard,
   {
     ...base, kind: "rubric",
@@ -3290,6 +3291,70 @@ export const CARDS: SecCard[] = [
           "title": "Question 7 — answer in Arabic",
           "pages": [
                 6
+          ],
+          "attribution": "SEC Arabic 2020 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2020, level: "higher",
+    paperFileid: "LC059ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2020 Higher Level, p.8 — © State Examinations Commission.",
+    id: "ara-2020-hl-q8-a", topicId: "arabic-6-1", conceptId: "ara-literature-8-a",
+    section: "2", questionRef: "2020 HL Q8(a)",
+    stem: "اختر قسمين فقط من الأقسام الثلاثة التالية وأجب عن سؤاليهما.",
+    questionText: "ما هو تحليلك للأبيات من ٥ إلى ٩ من حيث المعنى والتعبير؟ اُكتب ما يُقارب ٨۰ كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى أنّ:",
+                "• الرسول نوراً وسراجاً منوراً",
+                "• منذراً بالنار ومبشراً بالجنة",
+                "• معلماً بالإسلام وبحمد الله",
+                "• الله الخالق الغير مفرّق بين النا □",
+                "• هو الوحيد الأعلى والأمجد",
+                "• له الأمر كله نستهدي به ونعبده",
+                "(Accept any 6)",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own.",
+                "The scheme prints a box in place of the last letter of “النا □” (page 8). The line is shown as the scheme prints it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                7
           ],
           "attribution": "SEC Arabic 2020 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."

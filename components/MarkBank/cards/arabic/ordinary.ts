@@ -1950,6 +1950,7 @@ export const CARDS: SecCard[] = [
     { id: "r-6", kind: "point", verbatim: "النهرِ اسم مجرور بحرف الجر وعلامة جره الكسرة الظاهرة على آخره", marks: 3 },
     { id: "r-7", kind: "point", verbatim: "دائماً ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة على آخره", marks: 2 },
     ],
+    taskGroups: [{"sourceCardId":"ara-2018-ol-q14-w1","label":"نحن","marks":4,"rowIds":["r-1"]},{"sourceCardId":"ara-2018-ol-q14-w2","label":"نسبح","marks":8,"rowIds":["r-2","r-3","r-4"]},{"sourceCardId":"ara-2018-ol-q14-w3","label":"في","marks":3,"rowIds":["r-5"]},{"sourceCardId":"ara-2018-ol-q14-w4","label":"النهرِ","marks":3,"rowIds":["r-6"]},{"sourceCardId":"ara-2018-ol-q14-w5","label":"دائماً","marks":2,"rowIds":["r-7"]}],
   } as SecCard,
   {
     ...base, kind: "rubric",
