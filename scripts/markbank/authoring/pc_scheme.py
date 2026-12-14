@@ -236,6 +236,7 @@ class Seg:
     math: bool = False
     cell: bool = False    # a tariff split off the end of its reprint line (older era, see GLUED)
     tail: tuple = None    # (x0, x1) of its last glyph (page_segments' `chunks`)
+    lead: bool = False    # its first glyph is a space: a word begins here (page_segments' `chunks`)
 
 
 @dataclass
@@ -340,7 +341,11 @@ def _join_chunks(segs):
     lift saw "Describe ho ow the liquid d level" and lost the ask. A segment on the same baseline whose first glyph
     stands where the one before it ends goes on in it: the same character at the same x once, or, on a page set in
     such chunks, a letter set against a letter with no gap (0.1 pt) with no space between (elsewhere a nuclide's
-    symbol may touch the next word, "⁶⁶₃₃Ga and", 2017 Ordinary paper)."""
+    symbol may touch the next word, "⁶⁶₃₃Ga and", 2017 Ordinary paper).
+    (Pass 9, 14 Dec 2026, 2011 Higher paper pp6-7.) In that no-gap rule a digit counts as a letter ("Figure 1" + "2,"
+    read "Figure 1 2,"), the chunks may overlap by a hair (0.13 pt: "chlor" + "ine"), a closing mark set against a
+    letter or digit goes on in it ("carbonate" + ", supplied"), and a chunk that OPENS on a space glyph begins a new
+    word and is never glued ("fill" + " the pipette" read "fillthe")."""
     def pairs(rows):
         for i in range(1, len(rows)):
             p, s = rows[i - 1], rows[i]
@@ -359,7 +364,8 @@ def _join_chunks(segs):
                 and p.text and s.text:
             if abs(s.x0 - p.tail[0]) < 0.6 and p.text[-1] == s.text[0] and s.text[0].strip():
                 join = p.text + s.text[1:]
-            elif abs(s.x0 - p.tail[1]) < 0.1 and p.text[-1].isalpha() and s.text[0].isalpha():
+            elif -0.2 < s.x0 - p.tail[1] < 0.1 and not s.lead and p.text[-1].isalnum() \
+                    and (s.text[0].isalnum() or s.text[0] in ',.;:?)'):
                 join = p.text + s.text
         if join is not None:
             out[-1] = Seg(**{**p.__dict__, 'x1': s.x1, 'y0': min(p.y0, s.y0), 'y1': max(p.y1, s.y1),
@@ -434,8 +440,10 @@ def page_segments(page, pno, glyphs=None, split_tariff=False, chunks=False):
                 ink = [c for sp in spans for c in sp.get('chars', [])
                        if c['c'].strip() and c['bbox'][2] - c['bbox'][0] > 0.05]
                 tail = (ink[-1]['bbox'][0], ink[-1]['bbox'][2]) if ink else None
+                first = next((c for sp in ln['spans'] for c in sp.get('chars', [])), None)
+                lead = bool(first and not first['c'].strip())
             segs.append(Seg(pno, x0, y0, x1, y1, main['origin'][1], text, _bold(spans), main['size'],
-                            math=nmath * 2 >= nall, tail=tail))
+                            math=nmath * 2 >= nall, tail=tail, lead=lead if chunks else False))
     return _join_chunks(segs) if chunks else segs
 
 
