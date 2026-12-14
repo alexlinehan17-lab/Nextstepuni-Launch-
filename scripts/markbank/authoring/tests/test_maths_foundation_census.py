@@ -138,7 +138,6 @@ class PrintedBookletsTest(unittest.TestCase):
         self.assertEqual(sum(len(n) for n in names), 1652)
         self.assertEqual(sum(1 for n in names for p in n if not any(o.startswith(p + '(') for o in n)), 1343)
 
-    @unittest.skipUnless(HAVE_FITZ, 'PyMuPDF is not installed')
     def test_the_cases_the_block_reader_mis_keyed(self):
         pinned = json.loads(FIXTURE.read_text(encoding='utf-8'))
         parts = {name: {p.split(' ')[0] for p in b['parts']} for name, b in pinned.items()}
