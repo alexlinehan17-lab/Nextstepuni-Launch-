@@ -59,7 +59,7 @@ describe('later schemes put the published split after their guidance', () => {
 
   it('still requires explicit review, separate allocation ids and complete permitted marks', () => {
     for (const patch of [
-      { publishedAllocations: false }, { kind: 'point' as const }, { marks: 49 },
+      { publishedAllocations: undefined }, { kind: 'point' as const }, { marks: 49 },
       { permittedMarks: [0, 50] },
       { parts: row.parts!.map(part => ({ ...part, id: 'same' })) },
       { parts: row.parts!.map(part => ({ ...part, permittedMarks: [0, 10] })) },
