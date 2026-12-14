@@ -1,0 +1,91 @@
+name: Shared fixes PR2 generation and verification
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/shared-fixes-pr2-remote-check-20261215]
+jobs:
+  generate-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      VITEST_MAX_WORKERS: 1
+      NODE_OPTIONS: --max-old-space-size=6144
+      BASE_SHA: 2625af090bc487c26e2624623e14916e8d90bdaa
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Write the shrinking fixture and regenerate landing data
+        run: |
+          mkdir -p "$RUNNER_TEMP/shared-fixes-proof"
+          if ATLAS_MISSES_WRITE=1 npx vitest run test/atlasModelChecks.test.ts > "$RUNNER_TEMP/shared-fixes-proof/fixture-write.log" 2>&1; then
+            echo 'Fixture writer passed'
+          else
+            echo 'Writer may report fixed entries from its pre-write fixture; the clean validation below must pass'
+          fi
+          node scripts/build-subject-showcase.mjs
+          node scripts/landing/ask-topics.mjs
+      - name: Validate Atlas, preservation, coverage and landing data
+        run: |
+          npx vitest run test/atlasModelChecks.test.ts test/atlasModelLink.test.ts test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/subjectShowcase.test.ts | tee "$RUNNER_TEMP/shared-fixes-proof/targeted-tests.log"
+      - name: Compare every loaded deck with the integrated main commit
+        run: |
+          cat > test/sharedFixesRemoteProof.test.ts <<'TEST'
+          import { expect, it } from 'vitest';
+          import { writeFileSync } from 'node:fs';
+          import { createHash } from 'node:crypto';
+          import { SUBJECTS, levelsFor, loadCards } from '../components/MarkBank/deck';
+          it('records each loaded deck without changing its order or metadata', async () => {
+            const rows: string[] = [];
+            for (const subject of SUBJECTS) {
+              for (const level of levelsFor(subject.id)) {
+                const cards = await loadCards(subject.id, level as never);
+                rows.push([subject.id, level, cards.length, createHash('sha256').update(JSON.stringify(cards)).digest('hex')].join('\t'));
+              }
+            }
+            writeFileSync(process.env.DECK_HASH_OUT!, rows.join('\n') + '\n');
+            expect(rows.length).toBeGreaterThan(90);
+          }, 900_000);
+          TEST
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/shared-fixes-base" "$BASE_SHA"
+          git -C "$RUNNER_TEMP/shared-fixes-base" sparse-checkout set --no-cone '/*' '!/public/' '!/examiner-reports/' '!/docs/' '!/design-references/' '!/output/'
+          git -C "$RUNNER_TEMP/shared-fixes-base" checkout "$BASE_SHA"
+          ln -s "$GITHUB_WORKSPACE/node_modules" "$RUNNER_TEMP/shared-fixes-base/node_modules"
+          cp test/sharedFixesRemoteProof.test.ts "$RUNNER_TEMP/shared-fixes-base/test/"
+          (cd "$RUNNER_TEMP/shared-fixes-base" && DECK_HASH_OUT="$RUNNER_TEMP/shared-fixes-proof/deck-before.tsv" npx vitest run test/sharedFixesRemoteProof.test.ts)
+          DECK_HASH_OUT="$RUNNER_TEMP/shared-fixes-proof/deck-after.tsv" npx vitest run test/sharedFixesRemoteProof.test.ts
+          diff -u "$RUNNER_TEMP/shared-fixes-proof/deck-before.tsv" "$RUNNER_TEMP/shared-fixes-proof/deck-after.tsv"
+      - name: Capture generated changes and verify scope
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/shared-fixes-proof"
+          git diff --binary > "$RUNNER_TEMP/shared-fixes-proof/generated.patch"
+          git diff --name-only > "$RUNNER_TEMP/shared-fixes-proof/changed-files.txt"
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          current = json.loads(pathlib.Path('test/fixtures/atlasModelKnownMisses.json').read_text())
+          before = json.loads(subprocess.check_output(['git', 'show', 'HEAD:test/fixtures/atlasModelKnownMisses.json']))
+          assert current['cards']['latin'] == current['cards']['ancient-greek'] == []
+          for kind in ('cards', 'questions'):
+              for subject, rows in current[kind].items():
+                  assert set(rows) <= set(before[kind].get(subject, [])), (kind, subject)
+                  if subject not in ('latin', 'ancient-greek'):
+                      assert rows == before[kind][subject], (kind, subject)
+          allowed = {'test/fixtures/atlasModelKnownMisses.json', 'components/landing/subjectShowcase.json', 'public/assets/landing/ask/topics.json'}
+          changed = set(subprocess.check_output(['git', 'diff', '--name-only'], text=True).splitlines())
+          assert changed <= allowed, changed
+          print('Latin and Greek card misses are empty; every other miss list is unchanged; generated changes stay in scope.')
+          PY
+      - name: Upload generated patch and proof
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: shared-fixes-pr2-proof
+          path: ${{ runner.temp }}/shared-fixes-proof
+          if-no-files-found: error
+          retention-days: 7
