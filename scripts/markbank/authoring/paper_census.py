@@ -5797,7 +5797,14 @@ def census_maths_reviewed_booklets():
                            review['paperFileid'].replace('-deferred.pdf', '.pdf'))
         label = maths_booklet_label(review)
         try:
-            parts, texts, _ = census_merged('maths', review['year'], level, component, files=[pdf])
+            if level == 'fl':
+                # A Foundation booklet is read by where its bold markers are
+                # printed, not by the order the text layer gives them in: the
+                # block reader mis-keyed 17 of the 29 (maths_foundation_census).
+                from maths_foundation_census import read_booklet
+                parts, texts, _ = read_booklet(pdf)
+            else:
+                parts, texts, _ = census_merged('maths', review['year'], level, component, files=[pdf])
         except Exception as e:                       # noqa: BLE001
             papers.append({'year': review['year'], 'level': level, 'paper': label,
                            'error': f'{type(e).__name__}: {e}'})
