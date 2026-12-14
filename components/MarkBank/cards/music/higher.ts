@@ -58810,7 +58810,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one feature of the melody in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Features of the melody", marks: null, contextNote: "The scheme reads: “Up to 2m for a description of one valid feature of the melody heard in this excerpt.” “For example, feature:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Movement by step","sliding","repetition"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for a description of one valid feature of the melody heard in this excerpt.\nFor example, feature:\nMovement by step\nsliding\nrepetition", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -59013,7 +59013,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one feature of the music played in the piano introduction of this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A feature of the piano introduction", marks: null, contextNote: "The scheme reads: “Up to 2m for naming one feature of the music played in the piano introduction in the excerpt” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["(2 bars of) block chords","crotchet chords","staccato chords","chords of A major"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for naming one feature of the music played in the piano introduction in the excerpt\nFor example:\n(2 bars of) block chords\ncrotchet chords\nstaccato chords\nchords of A major", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -59059,7 +59059,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one feature of the vocal music in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A feature of the vocal music", marks: null, contextNote: "The scheme reads: “Up to 2m for naming one feature of the vocal music in the excerpt” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Repeated notes","chromatic/semitone movement","solo answered by backing vocals","antiphonal dialogue/question & answer/call & response in vocals","falsetto singing"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for naming one feature of the vocal music in the excerpt\nFor example:\nRepeated notes\nchromatic/semitone movement\nsolo answered by backing vocals\nantiphonal dialogue/question & answer/call & response in vocals\nfalsetto singing", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -59381,7 +59381,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A reason for the choice of style", marks: null, contextNote: "The scheme reads: “Up to 2m for a reason for correct choice of style” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Folk‐like melody","simple chordal accompaniment/homophonic texture","piano broken chords"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for a reason for correct choice of style\nFor example:\nFolk‐like melody\nsimple chordal accompaniment/homophonic texture\npiano broken chords", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -59850,7 +59850,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one feature of the music played by the harp in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A feature of the harp music", marks: null, contextNote: "The scheme reads: “Up to 2m for a correct feature of the music played by the harp in the excerpt” “For example:” “Allow broken chords.” “Block chords = 1” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Rising/ascending arpeggios","Rising/Rolled/Spread chords","broken chords"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for a correct feature of the music played by the harp in the excerpt\nFor example:\nRising/ascending arpeggios; Rising/Rolled/Spread chords\nAllow broken chords.\nBlock chords = 1", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -60145,8 +60145,8 @@ export const CARDS: SecCard[] = [
     questionText: "This excerpt is based on the traditional Irish tune Lord Mayo’s Delight.\nName one similarity and one difference between the music of this excerpt and that of the opening section of the work. Refer to both sections in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A similarity", marks: null, contextNote: "The scheme reads: “Up to 2m for a valid similarity and up to 2m for a valid difference between the music in this excerpt and the music in the opening section of Piano Quartet No. 1.” “Answers must refer to both sections and the same point of similarity/difference for full marks.” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Based on an Irish tune","Canon used","Polyphonic Texture"]} },
-    { id: "r-2", kind: "anyN", verbatim: "A difference (This excerpt — The opening section)", marks: null, contextNote: "The scheme reads: “For example:” “Based on a different Irish tune = 1 (if tune correctly named = 2)”", openList: true, group: {"claimMax":1,"perOption":2,"options":["2/2 time (mostly) — 3/4 time (mostly)","Slower tempo — Faster tempo","Softer dynamics (mp) — Louder dynamics (first time f)","2 part canon initially, later 3 part — 4‐part canon throughout.","Canon at the unison. — Canonic entries are an 8ve apart","No violin in this excerpt. — Violin plays throughout.","Lower in pitch. — Higher in pitch."]} },
+    { id: "r-1", kind: "criterion", verbatim: "Similarity", marks: 2, contextNote: "The scheme reads: “Up to 2m for a valid similarity and up to 2m for a valid difference between the music in this excerpt and the music in the opening section of Piano Quartet No. 1.” “Answers must refer to both sections and the same point of similarity/difference for full marks.” “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
+    { id: "r-2", kind: "criterion", verbatim: "Difference", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1m” “Based on a different Irish tune = 1 (if tune correctly named = 2)”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -60180,6 +60180,15 @@ export const CARDS: SecCard[] = [
           "attribution": "© State Examinations Commission.",
           "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
     },
+    figure: {
+          "candId": "music-2023-HL-deferred-scheme-p11-l-q4-d",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-scheme-p11-l-q4-d.png",
+          "srcHash": "297389875033a146add26f1bdb8f174e",
+          "alt": "The marking scheme’s printed answer for Listening Q4(d): the complete similarity and difference guidance, paired comparison table and both two-mark allocations, including the one-mark partial rules, cropped from page 11 of the scheme.",
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme, deferred examination — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -60193,10 +60202,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Dance 1 Reel", marks: 1, contextNote: "The scheme reads: “Allow Polka” “1 + 0.5 + 0.5 + 1”" },
-    { id: "r-2", kind: "criterion", verbatim: "Any correct bar of reel rhythm", marks: 1, contextNote: "The scheme reads: “Any correct bar of polka rhythm” “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
+    { id: "r-2", kind: "criterion", verbatim: "Time signature — Any correct bar of reel rhythm", marks: 1, contextNote: "The scheme reads: “Any correct bar of polka rhythm” “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
     { id: "r-3", kind: "point", verbatim: "Accordion; concertina", marks: 1, contextNote: "The scheme reads: “(Allow fiddle)”" },
     { id: "r-4", kind: "point", verbatim: "Dance 2 Jig", marks: 1 },
-    { id: "r-5", kind: "criterion", verbatim: "Any correct bar of jig rhythm", marks: 1, contextNote: "The scheme reads: “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
+    { id: "r-5", kind: "criterion", verbatim: "Time signature — Any correct bar of jig rhythm", marks: 1, contextNote: "The scheme reads: “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
     { id: "r-6", kind: "point", verbatim: "Fiddle; Uilleann pipes", marks: 1 },
     ],
     sourceMaterial: {
@@ -60353,7 +60362,7 @@ export const CARDS: SecCard[] = [
     questionText: "This excerpt is a modern performance of a traditional Irish tune.\nDescribe two features of the music in the excerpt to support this statement.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Features of the modern performance", marks: null, contextNote: "The scheme reads: “Up to 2m for each of two features of the modern performance of the traditional Irish tune in the excerpt” “For example:” “Partially correct answer = 1m” “2 + 2”", openList: true, group: {"claimMax":2,"perOption":2,"options":["Group performance","use of harmony/homophonic texture","accompaniment to main instrument","arrangement of the tune (introduction)"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for each of two features of the modern performance of the traditional Irish tune in the excerpt\nFor example:\nGroup performance\nuse of harmony/homophonic texture\naccompaniment to main instrument\narrangement of the tune (introduction)", marks: 4, contextNote: "The scheme reads: “Partially correct answer = 1m” “2 + 2”", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -62689,7 +62698,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one feature of the accompaniment in lines 4–6.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A feature of the accompaniment", marks: null, contextNote: "The scheme reads: “Up to two marks for a valid description of one feature of the accompaniment in lines 4 – 6.” “Partially correct answer = 1”", group: {"claimMax":1,"perOption":2,"options":["Repeated note motif on violins","arpeggio figure on lower strings","sustained note in lower strings","correct reference to rhythm"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to two marks for a valid description of one feature of the accompaniment in lines 4 – 6.\nRepeated note motif on violins\narpeggio figure on lower strings\nsustained note in lower strings\ncorrect reference to rhythm", marks: 2, contextNote: "The scheme reads: “Partially correct answer = 1”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -63351,7 +63360,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two features of 20th Century Music as used by Raymond Deane in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Features of 20th century music", marks: null, contextNote: "The scheme reads: “Up to two marks each for a description of any two features of 20th century music as used by Raymond Deane in the excerpt:” “For example feature:” “Partially correct answer = 1” “2 + 2”", openList: true, group: {"claimMax":2,"perOption":2,"options":["Use of small melodic motifs","inversion","sul ponticello","changing time signatures"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to two marks each for a description of any two features of 20th century music as used by Raymond Deane in the excerpt:\nFor example feature:\nUse of small melodic motifs\ninversion\nsul ponticello\nchanging time signatures", marks: 4, contextNote: "The scheme reads: “Partially correct answer = 1” “2 + 2”", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -64350,7 +64359,7 @@ export const CARDS: SecCard[] = [
     questionText: "There is a sudden interruption in the music halfway through. Identify two features of the music at this point.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Features of the music at the interruption", marks: null, contextNote: "The scheme reads: “Up to 1.5 marks each for two valid features of the music at the point of sudden interruption.” “For example:” “Partially correct = 1” “1.5 + 1.5”", openList: true, group: {"claimMax":2,"perOption":1.5,"options":["Very loud dynamics","discordant / high pitched, on piccolos, saxaphone, trumpet & trombone over cymbals","Glissandos","Descending (semiquaver) (chromatic) scale"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 1.5 marks each for two valid features of the music at the point of sudden interruption.\nFor example:\nVery loud dynamics\ndiscordant / high pitched, on piccolos, saxaphone, trumpet & trombone over cymbals\nGlissandos\nDescending (semiquaver) (chromatic) scale", marks: 3, contextNote: "The scheme reads: “Partially correct = 1” “1.5 + 1.5”", permittedMarks: [0,1,1.5,2,2.5,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -64515,7 +64524,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two rhythmic features of the music.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Rhythmic features", marks: null, contextNote: "The scheme reads: “Up to 2 marks each for two valid features of the rhythm of the music.” “Partially correct = 1” “2 + 2”", group: {"claimMax":2,"perOption":2,"options":["Dotted rhythm","syncopation","crotchet / semiquaver passages in accompaniment"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2 marks each for two valid features of the rhythm of the music.\nDotted rhythm\nsyncopation\ncrotchet / semiquaver passages in accompaniment", marks: 4, contextNote: "The scheme reads: “Partially correct = 1” “2 + 2”", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -64570,7 +64579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify one feature of the opening melody.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A feature of the opening melody", marks: null, contextNote: "The scheme reads: “Up to two marks for an identification of one feature of the opening melody.” “For example:” “Partially correct = 1”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Descending / triadic movement","chromaticism"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to two marks for an identification of one feature of the opening melody.\nFor example:\nDescending / triadic movement\nchromaticism", marks: 2, contextNote: "The scheme reads: “Partially correct = 1”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -64625,7 +64634,7 @@ export const CARDS: SecCard[] = [
     questionText: "The compositional technique used in this excerpt is",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A compositional feature", marks: null, contextNote: "The scheme reads: “Up to two marks for an identification of one compositional feature in the excerpt.” “For example:” “Partially correct = 1”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Sequence","dialogue","imitation"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to two marks for an identification of one compositional feature in the excerpt.\nFor example:\nSequence\ndialogue\nimitation", marks: 2, contextNote: "The scheme reads: “Partially correct = 1”", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -64680,7 +64689,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways in which the composer achieves a sense of climax in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Ways of achieving a climax", marks: null, contextNote: "The scheme reads: “Up to two marks each for a way in which the composer achieves a sense of climax in the excerpt.” “For example:” “Partially correct = 1” “2 + 2”", openList: true, group: {"claimMax":2,"perOption":2,"options":["Increasingly louder dynamics","increasing instrumentation","increasingly shorter fragments of melody, split between the woodwind and French horn creating a dialogue or conversation","music gets faster","trumpet appears loudly at the final cadence"]} },
+    { id: "r-1", kind: "criterion", verbatim: "Up to two marks each for a way in which the composer achieves a sense of climax in the excerpt.\nFor example:\nIncreasingly louder dynamics\nincreasing instrumentation\nincreasingly shorter fragments of melody, split between the woodwind and French horn creating a dialogue or conversation\nmusic gets faster\ntrumpet appears loudly at the final cadence", marks: 4, contextNote: "The scheme reads: “Partially correct = 1” “2 + 2”", permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",

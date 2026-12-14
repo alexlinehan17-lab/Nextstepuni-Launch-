@@ -73,26 +73,28 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Features of the melody",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2m for a description of one valid feature of the melody heard in this excerpt.",
+      "For example, feature:",
       "Movement by step",
       "sliding",
       "repetition"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to 2m for a description of one valid feature of the melody heard in this excerpt.",
-      "For example, feature:",
       "Partially correct answer = 1m"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open: the scheme heads its list \"For example, feature:\". One feature for 2m; the partial 1m is quoted."
+   "notes": "Open: the scheme heads its list \"For example, feature:\". One feature for 2m; the partial 1m is quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -254,27 +256,29 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A feature of the piano introduction",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2m for naming one feature of the music played in the piano introduction in the excerpt",
+      "For example:",
       "(2 bars of) block chords",
       "crotchet chords",
       "staccato chords",
       "chords of A major"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to 2m for naming one feature of the music played in the piano introduction in the excerpt",
-      "For example:",
       "Partially correct answer = 1m"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); the scheme prints its examples on one line split by slashes, read as alternatives (as 2024 HL Q4(d)). One feature for 2m; partial 1m quoted."
+   "notes": "Open (\"For example:\"); the scheme prints its examples on one line split by slashes, read as alternatives (as 2024 HL Q4(d)). One feature for 2m; partial 1m quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -300,28 +304,30 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A feature of the vocal music",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2m for naming one feature of the vocal music in the excerpt",
+      "For example:",
       "Repeated notes",
       "chromatic/semitone movement",
       "solo answered by backing vocals",
       "antiphonal dialogue/question & answer/call & response in vocals",
       "falsetto singing"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to 2m for naming one feature of the vocal music in the excerpt",
-      "For example:",
       "Partially correct answer = 1m"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"), the scheme's semicolon list; slash groups kept whole (synonyms)."
+   "notes": "Open (\"For example:\"), the scheme's semicolon list; slash groups kept whole (synonyms). Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -584,26 +590,28 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A reason for the choice of style",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2m for a reason for correct choice of style",
+      "For example:",
       "Folk‐like melody",
       "simple chordal accompaniment/homophonic texture",
       "piano broken chords"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to 2m for a reason for correct choice of style",
-      "For example:",
       "Partially correct answer = 1m"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); one reason for 2m; partial 1m quoted."
+   "notes": "Open (\"For example:\"); one reason for 2m; partial 1m quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -1026,28 +1034,28 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A feature of the harp music",
-     "options": [
-      "Rising/ascending arpeggios",
-      "Rising/Rolled/Spread chords",
-      "broken chords"
-     ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
-     "quote": [
+     "type": "criterion",
+     "textLines": [
       "Up to 2m for a correct feature of the music played by the harp in the excerpt",
       "For example:",
+      "Rising/ascending arpeggios; Rising/Rolled/Spread chords",
       "Allow broken chords.",
-      "Block chords = 1",
+      "Block chords = 1"
+     ],
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "quote": [
       "Partially correct answer = 1m"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"). \"broken chords\" is printed as an allowance (\"Allow broken chords.\", quoted). \"Block chords = 1\" (a 1-mark answer) is quoted only."
+   "notes": "Open (\"For example:\"). \"broken chords\" is printed as an allowance (\"Allow broken chords.\", quoted). \"Block chords = 1\" (a 1-mark answer) is quoted only. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -1289,50 +1297,50 @@
    "topicId": "music-2-16",
    "marks": 4,
    "schemePage": 11,
-   "schemeCrop": null,
+   "schemeCrop": {
+    "page": 11,
+    "box": [
+     0.11,
+     0.512,
+     0.89,
+     0.841
+    ],
+    "what": "the complete similarity and difference guidance, paired comparison table and both two-mark allocations, including the one-mark partial rules"
+   },
    "rows": [
     {
-     "type": "menu",
-     "label": "A similarity",
-     "options": [
-      "Based on an Irish tune",
-      "Canon used",
-      "Polyphonic Texture"
+     "type": "criterion",
+     "text": "Similarity",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
      "quote": [
       "Up to 2m for a valid similarity and up to 2m for a valid difference between the music in this excerpt and the music in the opening section of Piano Quartet No. 1.",
       "Answers must refer to both sections and the same point of similarity/difference for full marks.",
-      "For example:",
       "Partially correct answer = 1m"
      ]
     },
     {
-     "type": "menu",
-     "label": "A difference (This excerpt — The opening section)",
-     "options": [
-      "2/2 time (mostly) — 3/4 time (mostly)",
-      "Slower tempo — Faster tempo",
-      "Softer dynamics (mp) — Louder dynamics (first time f)",
-      "2 part canon initially, later 3 part — 4‐part canon throughout.",
-      "Canon at the unison. — Canonic entries are an 8ve apart",
-      "No violin in this excerpt. — Violin plays throughout.",
-      "Lower in pitch. — Higher in pitch."
+     "type": "criterion",
+     "text": "Difference",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
      "quote": [
-      "For example:",
+      "Partially correct answer = 1m",
       "Based on a different Irish tune = 1 (if tune correctly named = 2)"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Two printed lines under (d) (the tune sentence, then the ask), joined with a line break. 2 + 2: two open menus from the scheme's \"For example\" table (similarity cells span both columns; difference rows are the two cells joined). \"Based on a different Irish tune = 1 (if tune correctly named = 2)\", printed under the table, is quoted on the difference row. \"mp\" and \"f\" are bold italic in the scheme. \"this\" and \"opening section\" are bold in the booklet. Partial 1m quoted."
+   "notes": "Two printed lines under (d) (the tune sentence, then the ask), joined with a line break. 2 + 2: two open menus from the scheme's \"For example\" table (similarity cells span both columns; difference rows are the two cells joined). \"Based on a different Irish tune = 1 (if tune correctly named = 2)\", printed under the table, is quoted on the difference row. \"mp\" and \"f\" are bold italic in the scheme. \"this\" and \"opening section\" are bold in the booklet. Partial 1m quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained. The complete printed comparison table is shown as the solution figure, retaining its paired columns. Separate Similarity and Difference controls each offer 0, 1 or 2, including the printed different-Irish-tune partial."
   },
   {
    "paper": "listening",
@@ -1386,7 +1394,6 @@
     },
     {
      "type": "criterion",
-     "text": "Any correct bar of reel rhythm",
      "marks": 1,
      "steps": [
       0,
@@ -1397,7 +1404,9 @@
      "quote": [
       "Any correct bar of polka rhythm",
       "Bars of rhythm must correspond with the correct dance and time signature"
-     ]
+     ],
+     "printedLabel": "Time signature",
+     "text": "Any correct bar of reel rhythm"
     },
     {
      "type": "point",
@@ -1414,7 +1423,6 @@
     },
     {
      "type": "criterion",
-     "text": "Any correct bar of jig rhythm",
      "marks": 1,
      "steps": [
       0,
@@ -1424,7 +1432,9 @@
      "printedAnswer": true,
      "quote": [
       "Bars of rhythm must correspond with the correct dance and time signature"
-     ]
+     ],
+     "printedLabel": "Time signature",
+     "text": "Any correct bar of jig rhythm"
     },
     {
      "type": "point",
@@ -1434,7 +1444,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "One ask: Dance 1 / Dance 2 are rows of its answer table (answer slots). The scheme prints per dance \"1 + 0.5 + 0.5 + 1\" (type 1, time signature 0.5, bar of rhythm 0.5, instrument 1) = 6. Eight natural rows break the six-row cap, so per the 2018 HL Q5 A Excerpt 3 ruling each dance's time signature and bar of rhythm share one criterion on 0-1 in half marks. The time signatures are printed stacked (reel 2/4, 4/4, 2/2; polka 2/4, 2/2; jig 6/8 on the render; the text layer carries the reel and polka digits as mathematical bold digits): scheme crop. No rhythm printed. Instruments: each dance's line is one row (\"Accordion; concertina\", \"(Allow fiddle)\" quoted)."
+   "notes": "One ask: Dance 1 / Dance 2 are rows of its answer table (answer slots). The scheme prints per dance \"1 + 0.5 + 0.5 + 1\" (type 1, time signature 0.5, bar of rhythm 0.5, instrument 1) = 6. Eight natural rows break the six-row cap, so per the 2018 HL Q5 A Excerpt 3 ruling each dance's time signature and bar of rhythm share one criterion on 0-1 in half marks. The time signatures are printed stacked (reel 2/4, 4/4, 2/2; polka 2/4, 2/2; jig 6/8 on the render; the text layer carries the reel and polka digits as mathematical bold digits): scheme crop. No rhythm printed. Instruments: each dance's line is one row (\"Accordion; concertina\", \"(Allow fiddle)\" quoted). Reviewed 14 Dec 2026: both shared criteria explicitly name the printed Time signature header as well as the rhythm requirement; the approved six-row grouping and half-mark choices remain."
   },
   {
    "paper": "listening",
@@ -1540,20 +1550,24 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Features of the modern performance",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2m for each of two features of the modern performance of the traditional Irish tune in the excerpt",
+      "For example:",
       "Group performance",
       "use of harmony/homophonic texture",
       "accompaniment to main instrument",
       "arrangement of the tune (introduction)"
      ],
-     "claim": 2,
-     "per": 2,
-     "open": true,
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
      "quote": [
-      "Up to 2m for each of two features of the modern performance of the traditional Irish tune in the excerpt",
-      "For example:",
       "Partially correct answer = 1m",
       "2 + 2"
      ]
@@ -1561,7 +1575,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Two printed lines under (d), joined with a line break. Open (\"For example:\"), 2 + 2; partial 1m quoted."
+   "notes": "Two printed lines under (d), joined with a line break. Open (\"For example:\"), 2 + 2; partial 1m quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",

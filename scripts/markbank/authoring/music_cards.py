@@ -315,7 +315,12 @@ def build_rows(s, a):
             # row names the ask in the paper's own words.
             row = {'id': rid, 'kind': 'point', 'verbatim': s.paper(a['paper'], spec['text']), 'marks': spec['marks'], 'ask': True}
         elif t == 'criterion':
-            row = {'id': rid, 'kind': 'criterion', 'verbatim': s.scheme(spec['text']), 'marks': spec['marks']}
+            # A reviewed list and its printed requirement remain complete when
+            # partial credit needs a mark control instead of binary checkboxes.
+            text = '\n'.join(s.scheme(line) for line in spec['textLines']) if spec.get('textLines') else s.scheme(spec['text'])
+            if spec.get('printedLabel'):
+                text = f"{s.scheme(spec['printedLabel'])} — {text}"
+            row = {'id': rid, 'kind': 'criterion', 'verbatim': text, 'marks': spec['marks']}
             if spec.get('steps'):
                 row['permittedMarks'] = spec['steps']
         elif t == 'rule':
