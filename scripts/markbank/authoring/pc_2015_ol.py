@@ -79,7 +79,7 @@ _F9 = {'page': 4, 'rect': (428, 640, 552, 772),
        'alt': 'Figure 9: a circuit drawn as a rectangle with a battery of two cells in its top wire and a parallel-plate '
               'capacitor, two upright plates marked C, in its bottom wire.',
        'labels': [('C', 'the parallel-plate capacitor in the bottom wire', True)]}
-_Q6B = {'page': 5, 'rect': (98, 455, 520, 474),
+_Q6B = {'page': 5, 'rect': (98, 455, 528, 474),
         'alt': 'The paper\'s sentence for Q6(b): Figure 11 shows a wavefront of monochromatic light approaching a single '
                'narrow slit. The word monochromatic is underlined.'}
 _F11 = {'page': 5, 'rect': (322, 488, 445, 630),

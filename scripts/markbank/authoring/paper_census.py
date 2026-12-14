@@ -1623,6 +1623,17 @@ def census_merged(subject, year, level, component=None, *, files=None):
             assert key not in parts
             parts.add(key)
             texts[key] = wording.strip()
+    if (subject, year, level) == ('physics-and-chemistry', 2011, 'hl') and files is None:
+        # Paper p3 (rendered and looked at, 14 Dec 2026): "(b) To verify Snell's law, a student measured the angle of
+        # incidence i and the corresponding angle of refraction r ... The following results were obtained:" and its
+        # table print no ask and no mark; the asks about the data are (c), (d) and (e), and the scheme (p8) reprints
+        # the sentence with no answer and no marks. A lead-in, not a part a student answers: it is not a leaf (its
+        # words are the stem of the cards of (c) to (e)). Wording assertions, so a changed source cannot pass.
+        lead = (3, 'b', None)
+        assert lead in parts and texts[lead].startswith('To verify Snell') and 'results were obtained' in texts[lead]
+        assert not re.search(r'\(\s*\d{1,3}\s*\)', texts[lead]) and '?' not in texts[lead]
+        parts = set(parts) - {lead}
+        texts.pop(lead)
     if subject == 'chemistry':
         # (A deferred sitting names its own booklet: census_chemistry_deferred.)
         parts, texts = chemistry_choice_parts(year, level, parts, texts, path=files[0] if files else None)

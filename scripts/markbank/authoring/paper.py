@@ -348,6 +348,10 @@ WELDED_HEADS = {
     # of light. (6)" as one block: the data ends on "]", not a full stop, so the "3." was never split off and all of
     # Question 3 filed as the tail of Q2(ii) (the census held no leaf of Question 3).
     ('physics-and-chemistry', 2018, 'ol'): ['[acceleration due to gravity, g = 9.8 m s–2]'],
+    # 2010 HL Physics and Chemistry page 8 the same way (rendered and looked at, 14 Dec 2026): Q10(e)(ii)'s data line
+    # "[Ag = 108; 1 faraday = 96 485 C]" and the head "11. Explain each of the following terms: ..." are one block, so
+    # all of Question 11 filed as the tail of Q10(e)(ii) and the census held no Question 11.
+    ('physics-and-chemistry', 2010, 'hl'): ['[Ag = 108; 1 faraday = 96 485 C]'],
 }
 # Subjects where a letter going BACKWARDS inside a question is never a new
 # part. Biology prints genotypes in brackets: 2020 OL Q11(c) sets the dogs'
@@ -558,6 +562,22 @@ INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2013, 'hl')] = [
     '(iii) the speed of light in the glass.', '(i) the change in momentum when a large raindrop']
 INLINE_NOT_MARKERS[('physics-and-chemistry', 2012, 'hl')] = ['(i) A,', '(ii) B?']
 INLINE_NOT_MARKERS[('physics-and-chemistry', 2013, 'hl')] = ['(ii) the conjugate base of HF.']
+# 2010 and 2011 Physics and Chemistry (census audits, 14 Dec 2026, every paper page rendered and looked at; the scheme
+# prices each of these romans on its own). Runs the census read only in part: 2010 HL Q2 ("Define (i) mass, (ii)
+# weight. (6)" before (iii)-(viii) on lines of their own), 2010 OL Q2 ((v)-(vii) read of seven) and Q11 ((v), (vi) read
+# of six), 2011 OL Q2 ((iii)-(vii) read of seven). Held whole, as the subject's other one-sentence items are: 2010 HL
+# Q7(c) "What type of bond holds the carbon atoms together: (i) within each layer, (ii) between adjacent layers?"
+# (the scheme prices it together, "5, 1"); 2011 OL Q6(b) "Name each of the regions labelled (i) A, (ii) B. (12)" (its
+# capitals had opened romans, as 2012 HL Q1(e)'s did) and Q4, whose two runs "(i) heat, (ii) temperature." and "(i)
+# Xθ, (ii) X100, represent? (12)" print the same romans twice (the census held one fragment, "(ii) 100 X , represent?",
+# the subscript read before its letter); their cards are filed by the ledger.
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2010, 'hl')] = ['(i) mass,', '(ii) weight.']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2010, 'ol')] = [
+    '(i) velocity,', '(ii) acceleration.', '(iii) the acceleration of the bumper car',
+    '(iv) the distance travelled by the bumper car', '(i) ethanol,', '(ii) ethene.', '(iii) ethanol,', '(iv) sodium.']
+INLINE_SENTENCE_MARKERS[('physics-and-chemistry', 2011, 'ol')] = ['(i) weight,', '(ii) work.']
+INLINE_NOT_MARKERS[('physics-and-chemistry', 2010, 'hl')] = ['(ii) between adjacent layers?']
+INLINE_NOT_MARKERS[('physics-and-chemistry', 2011, 'ol')] = ['(ii) 100 X , represent?', '(i) A,', '(ii) B. (12)']
 PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
     '(iii) the value of d,', '(iv) the value of',
     '(i) displacement,', '(ii) velocity.',
@@ -578,6 +598,15 @@ PHYSICS_DEFERRED_INLINE = {(2022, 'hl'): [
 # text is read as words of what is open (the ask, or else the lead-in), as CROSSREF's are.
 # Gated to the sitting: no other paper's reading may move because of it.
 PROSE_MARKER_BLOCKS = {('chemistry', 2010, 'ol'): ['(i) to identify the salts by means of flame tests,']}
+# 2011 HL Physics and Chemistry Q7(k) (paper page 6, a strip-set page where every printed line is its own block):
+# "(k) From the following list of hydrides, select (i) an acidic substance, / (ii) a substance that is gaseous at room
+# temperature." is one sentence of a short item (the scheme prices it together, "5, 1"); its second line opens on
+# "(ii)". Held whole, as the subject's other one-sentence items are.
+PROSE_MARKER_BLOCKS[('physics-and-chemistry', 2011, 'hl')] = ['(ii) a substance that is gaseous at room temperature.']
+# 2010 HL Physics and Chemistry Q7(c) (paper page 6): "What type of bond holds the carbon atoms together:" then, on a
+# line of its own, "(i) within each layer, (ii) between adjacent layers?" (INLINE_NOT_MARKERS joins the two romans;
+# the line is then words of (c), one leaf, as Q7(h) and Q7(j) beside it are).
+PROSE_MARKER_BLOCKS[('physics-and-chemistry', 2010, 'hl')] = ['(i) within each layer, (ii) between adjacent layers?']
 # Mathematics only. The SEC's maths font maps its italic letters onto Syriac
 # and Arabic Supplement code points (U+0700-U+077F: "f(x)" arrives as
 # "\u0742(\u0754)"), so a part that opens with a function -- 2017 HL Paper 1
@@ -861,6 +890,14 @@ FIGURE_BLOCKS[('engineering', 2026, 'ol')] = ['saddle seat frame', 'tyre', 'moun
 # thread rolled at (ii) shown below"); read as markers, the captions made a
 # Q1(m)(ii) holding the page footer and the Section B heading. One ask, no parts.
 FIGURE_BLOCKS[('engineering', 2011, 'hl')] = ['(i) (ii)']
+# 2011 HL Physics and Chemistry Q7(o) (paper page 6) labels its two ring drawings "(i)" and "(ii)", which the ask names
+# ("Name the two aromatic compounds (i) and (ii), shown in Figure 12 ..."; the scheme prices it as one item, "5, 1"):
+# read as markers the labels made Q7(o)(i) "and" and Q7(o)(ii) holding the figure's caption. One ask, no parts.
+FIGURE_BLOCKS[('physics-and-chemistry', 2011, 'hl')] = ['(i) (ii)']
+# 2010 HL Physics and Chemistry Q1(o) (paper page 2) prints the fusion equation "2 1 H + 2 1 H → 4 2 He + energy" as a
+# block of its own; once Question 2's inline "(i)" is a marker the block read as the head of Question 2 ("2 ..."),
+# and Q1(o) lost its ask "Explain why a large quantity of energy is produced in this reaction." into Q2's stem.
+FIGURE_BLOCKS[('physics-and-chemistry', 2010, 'hl')] = ['2 1 H + 2 1 H → 4 2 He + energy']
 # 2015 OL Engineering paper page 2. Q1(h) captions its two thread pictures
 # "(i)" and "(ii)" ("Name the thread forms suitable for each of the following:
 # (i) Engineering machine vice, (ii) Machine screw.", the names set on the same
@@ -1064,6 +1101,10 @@ STRIP_SET_PAGES = {
     # line they are (a)(i) and (a)(ii).
     ('engineering', 2010, 'ol'): {'2010-ol-paper.pdf': (3,)},
     ('physics', 2011, 'ol'): {'2011-ol-paper.pdf': (1, 4, 5, 10)},
+    # 2011 HL Physics and Chemistry pages 6 and 7 (Questions 7, 8 and 9; rendered and looked at, 14 Dec 2026): the
+    # pages print cleanly but the text arrives in vertical strips ("What t is an atomic c orbital? Expla Descr"), so
+    # the census read thirteen junk leaves for Question 7 and no Question 8 or 9.
+    ('physics-and-chemistry', 2011, 'hl'): {'2011-hl-paper.pdf': (6, 7)},
 }
 
 

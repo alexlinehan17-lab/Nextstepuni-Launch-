@@ -27992,7 +27992,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q6-b-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q6-b-paper.png",
-          "srcHash": "48ca0d4fafc097a969bbcbe2a633ae22",
+          "srcHash": "350c30de052cb79552beaf5f8af22be3",
           "alt": "The paper's sentence for Q6(b): Figure 11 shows a wavefront of monochromatic light approaching a single narrow slit. The word monochromatic is underlined.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission",
