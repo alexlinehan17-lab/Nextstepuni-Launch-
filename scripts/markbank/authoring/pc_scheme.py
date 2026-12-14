@@ -750,6 +750,19 @@ class Scheme:
             first = [a for a in u.answers if not a.note][:2]
             assert [a.cell for a in first] == ['…3', '…3']
             u.tariffs.insert(0, f'{len(first)}×3')
+        if (year, level, deferred) == (2011, 'ol', False):
+            # Q4 repeats (i)/(ii) for the two thermometer symbols after its
+            # earlier heat/temperature definitions. The second headings use
+            # regular maths type and were read as answer cells. Each prints
+            # its own 2×3, followed by two …3 answers (scheme p9).
+            for label, y in [('Q4(i)', 640), ('Q4(ii)', 697)]:
+                u = next(u for u in self.units if u.label == label)
+                heading = [a for a in u.answers if a.page == 9 and a.bbox
+                           and y < a.bbox[1] < y + 2 and a.cell == '2×3']
+                assert len(heading) == 1, (label, 'expected inspected symbol tariff')
+                assert [a.cell for a in u.answers if a.page == 9 and a.bbox
+                        and a.bbox[1] > y and a.cell == '…3'][-2:] == ['…3', '…3']
+                u.tariffs.append(heading[0].cell)
 
     # ------------------------------------------------------------------ era --
     def _era(self):
