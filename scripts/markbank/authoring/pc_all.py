@@ -152,7 +152,7 @@ def _piece(text, opts):
     return text
 
 
-def _table_cells(scheme, u, page, boxes, formula=False):
+def _table_cells(scheme, u, page, boxes, formula=False, glyphs=None):
     """Lift table cells with their printed headers; coordinates never supply answer text."""
     if scheme is None or page not in u.pages:
         raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
@@ -162,7 +162,7 @@ def _table_cells(scheme, u, page, boxes, formula=False):
         rect = PCC.PS.fitz.Rect(box)
         if rect.is_empty or not pg.rect.contains(rect):
             raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
-        text = PCC.PS.region_text(pg, box, inside=True, glyphs=scheme.glyphs, single_line=formula).strip()
+        text = PCC.PS.region_text(pg, box, inside=True, glyphs=glyphs or scheme.glyphs, single_line=formula).strip()
         if not text:
             raise ValueError(f'{u.label}: empty table cell rectangle {box}')
         texts.append(text)
@@ -208,6 +208,9 @@ def ledger_rows(u, spec, units=None, scheme=None):
             def one(x):
                 if isinstance(x, dict) and 'cells' in x:
                     return _table_cells(scheme, u, x['page'], x['cells'])
+                if isinstance(x, dict) and 'region' in x:
+                    source = units[x['unit']] if x.get('unit') else u
+                    return _table_cells(scheme, source, x['page'], x['region'], formula=True, glyphs=x.get('glyphs'))
                 # (F8) An option may be a line of another part of the same letter, {'unit': 'Q12(b)', 'line': 3}: one
                 # closing ("first correct…9, second correct…3") prices answers the scheme prints under two parts,
                 # "State (i) one physical property of CO₂," (a further ask of Q12(b)) and "(ii) one chemical property
@@ -223,7 +226,8 @@ def ledger_rows(u, spec, units=None, scheme=None):
             lines = [one(x) for x in sels]
             # (The scheme's margin closing glued to a line, "... tasteless, etc  any one" (S4), is no option's words.)
             lines = [re.sub(r'\s+any\s+(?:one|two|three|four)\s*$', '', t) for t in lines]
-            table_options = all(isinstance(x, dict) and 'cells' in x for x in sels)
+            table_options = (all(isinstance(x, dict) and 'cells' in x for x in sels)
+                             or any(isinstance(x, dict) and 'region' in x for x in sels))
             if table_options:
                 # Commas or alternatives inside a table cell stay in that option.
                 opt_list = lines
@@ -254,7 +258,7 @@ def ledger_rows(u, spec, units=None, scheme=None):
             # answer cell by PDF rectangles. Each cell remains a scored row;
             # the ledger supplies coordinates, never replacement answer text.
             page, boxes, marks = item[1:4]
-            r = {'kind': 'point', 'text': _table_cells(scheme, u, page, boxes, formula=kind == 'region'), 'marks': marks, 'joined': True}
+            r = {'kind': 'point', 'text': _table_cells(scheme, u, page, boxes, formula=kind == 'region', glyphs=opts.get('glyphs')), 'marks': marks, 'joined': True}
             if 'route' in opts:
                 r['route'] = opts['route']
             if 'note' in opts:

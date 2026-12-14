@@ -518,7 +518,7 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
                 bars.append(r)
     bars = sorted({(round(b.x0, 1), round(b.y0, 1), round(b.x1, 1)): b for b in bars}.values(), key=lambda b: b.width)
     spans = []
-    for blk in _page_dict(page, glyphs, clip=rect)['blocks']:
+    for blk in _page_dict(page, glyphs, clip=rect, glyph_baselines=single_line)['blocks']:
         for ln in blk.get('lines', []):
             for sp in ln['spans']:
                 t = ''.join(PRL._GLYPHMAP.get(c, c) for c in symbol_text(sp['text'], sp.get('font', '')))
@@ -588,7 +588,8 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
             continue
         # Only the nearest row above and below belongs to this bar.
         top = max(spans[i]['y1'] for i in num)
-        num = [i for i in num if spans[i]['y1'] >= top - 4]
+        if not single_line:
+            num = [i for i in num if spans[i]['y1'] >= top - 4]
         bot = min(spans[i]['y0'] for i in den)
         den = [i for i in den if spans[i]['y0'] <= bot + 4]
         n_text = line_of([spans[i] for i in num])
