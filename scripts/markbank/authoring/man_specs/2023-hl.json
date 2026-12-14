@@ -1,0 +1,856 @@
+{
+ "year": 2023,
+ "level": "hl",
+ "listeningRule": "When the answer should be English/Irish: award 50% of marks for using language other than English/Irish. When the answer should be Mandarin Chinese: award 50% of marks for using language other than Mandarin Chinese.",
+ "listeningInstruction": "Questions to be answered in English, not necessarily in complete sentences.",
+ "cards": [
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a shopkeeper and a customer.",
+   "question": "What is the price of the apple?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "2/two (kuai/yuan)",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a shopkeeper and a customer.",
+   "question": "How many apples does the customer want to buy?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "4/four",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a shopkeeper and a customer.",
+   "question": "Which orange flavour does the customer’s daughter like?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "sweet",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a shopkeeper and a customer.",
+   "question": "How many sour oranges does the customer buy?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "7/seven",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a shopkeeper and a customer.",
+   "question": "How much does the fruit cost in total?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "59/fifty-nine (kuai/yuan)",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "In which country is Wang Ming living now?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Ireland",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "In which country did Wang Ming previously live?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "China",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "How does Wang Ming go to school? How long does his journey to school take?",
+   "shape": "points",
+   "marks": 6,
+   "rows": [
+    {
+     "answer": "by foot/walk",
+     "marks": 3,
+     "for": "Travel method:"
+    },
+    {
+     "answer": "20 minutes",
+     "marks": 3,
+     "for": "Duration:"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "At what time will Wang Ming’s class finish tomorrow?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "3:20 pm/15:20/3:20 in the afternoon",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "Where will they meet?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "library",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    "c",
+    null
+   ],
+   "page": 5,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Lili and Wang Ming.",
+   "question": "On which side of the classroom is the Gymnasium?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Left",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "How does Chen Xing feel at the moment?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Very hot/very warm",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "What is the weather forecast for today?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "It will be very cold.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "According to Jean, when will it rain?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "This afternoon",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "Why did Chen Xing not bring a raincoat?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "It didn’t rain in the morning.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "How many raincoats does Jean have?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Two/2",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "What colour raincoat does Chen Xing want to wear?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Black",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "c",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Chen Xing and Jean.",
+   "question": "Why does Chen Xing pick that colour raincoat?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "The red raincoat is too small to wear.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the first announcement.",
+   "question": "What is the route number of the transport?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "41/forty-one",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 12,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the first announcement.",
+   "question": "The next stop connects two places. Name one of them.",
+   "shape": "pick",
+   "pick": 1,
+   "per": 2,
+   "marks": 2,
+   "directive": "(Answer any of the two)",
+   "rows": [
+    {
+     "answer": "Post office"
+    },
+    {
+     "answer": "shopping mall"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 12,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the second announcement.",
+   "question": "What is the mode of transport mentioned?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Plane/airplane/flight/aircraft",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 12,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the second announcement.",
+   "question": "What will be served after dinner?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Fruits",
+     "marks": 2
+    },
+    {
+     "answer": "Snacks/dessert",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 12,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the third announcement.",
+   "question": "What will be checked after 15 minutes?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "(Train) tickets",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 12,
+   "intro": "You will hear three public transport announcements.",
+   "stem": "Answer the questions about the third announcement.",
+   "question": "What is the destination of the train?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "Xi’an",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Lin Yi and her friend Mark.",
+   "question": "When did Mark go to Dublin?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Last month",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Lin Yi and her friend Mark.",
+   "question": "Who did Mark visit in Dublin?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Grandmother",
+     "marks": 2
+    },
+    {
+     "answer": "Older brother",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Lin Yi and her friend Mark.",
+   "question": "What does Mark’s older brother think about the movie?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "It is very good.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Lin Yi and her friend Mark.",
+   "question": "What does Mark think about his older brother’s university?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "It is pretty/beautiful.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LE",
+     3,
+     "a",
+     null
+    ],
+    [
+     "LE",
+     3,
+     "b",
+     null
+    ],
+    [
+     "LE",
+     3,
+     "c",
+     null
+    ]
+   ],
+   "page": 8,
+   "schemePage": 13,
+   "intro": "You will hear a conversation between Lin Yi and her friend Mark.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "Lin Yi has never been to Dublin before."
+    },
+    {
+     "label": "(b)",
+     "text": "Mark has never tried Chinese food before."
+    },
+    {
+     "label": "(c)",
+     "text": "Mark wants to go to Dublin with Lin Yi next time."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "marks": 9
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "In which year did Luke come to China?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "2019",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "Luke studies two subjects in Shanghai. What are they?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Chinese",
+     "marks": 2
+    },
+    {
+     "answer": "Maths",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "c",
+    null
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "Where did Luke work as a shop assistant?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "A book shop",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "When does Luke not have classes this year?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "June to August",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "According to Luke, why will some patients need his help?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "Many foreign patients cannot speak Chinese properly.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LF",
+     3,
+     "a",
+     null
+    ],
+    [
+     "LF",
+     3,
+     "b",
+     null
+    ],
+    [
+     "LF",
+     3,
+     "c",
+     null
+    ]
+   ],
+   "page": 9,
+   "schemePage": 13,
+   "intro": "You will hear Luke introduce himself. He is interviewing to be an interpreter.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "Luke teaches Chinese on Saturdays."
+    },
+    {
+     "label": "(b)",
+     "text": "Luke can work in the hospital on Fridays."
+    },
+    {
+     "label": "(c)",
+     "text": "Luke can work in the hospital from 1pm to 5pm."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ],
+   "marks": 9
+  }
+ ]
+}
