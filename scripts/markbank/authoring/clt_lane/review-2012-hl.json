@@ -184,5 +184,10 @@
     "Check possible printed typos visually before any glyph repair:1(iv)(a)lo9nger;2(iii)(b)the destruction the destruction;10(i)(b)rally splendid. Keep actual printed mistakes.",
     "Context/photo review:10(iii)(b) asks two OTHER portraits, so do not attach PhotographG as its required answer image. Use explicit emptyphotoLetters and stemLead if appropriate; the question stands alone.",
     "Photo cuts and final card boundaries still require visual acceptance."
+  ],
+  "visualSourceChecks": [
+    "Viewed physical scheme page5: lo9nger is genuinely printed; preserve it.",
+    "Viewed physical scheme page6: the destruction the destruction is genuinely repeated; preserve it.",
+    "Viewed physical page20; the rally splendid phrase is on page19 and still needs its separate visual check."
   ]
 }

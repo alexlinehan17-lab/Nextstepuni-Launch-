@@ -228,6 +228,10 @@
         "source": "50 marks for (a) and (b) combined."
       },
       "why": "Source states50combined; the paper explicitly prices(a)40 and(b)10. This is not a contradictory source total."
+    },
+    "Topic 7(iii)": {
+      "stripLead": "(a)",
+      "why": "Viewed physical scheme page10: a stray(a) precedes this undivided printed question. Remove only the orphan label, retaining all original50-mark guidance and maximum35condition."
     }
   },
   "contextDependencies": {
@@ -297,5 +301,8 @@
     "Preserve caps:10(ii)(c) maximum20 if the continuous style is not addressed;7(iii) and7(iv) maximum35 if either required element is omitted.",
     "7(ii)(b) is a32-word narrative about Orpheus’s death; keep complete rather than treating separate sentences as separately priced answers.",
     "All PaperX cuts viewed and accepted. Final cards still require current-design phone/laptop/light/dark review."
+  ],
+  "visualSourceChecks": [
+    "Viewed physical scheme page10: the unlettered7(iii) entry genuinely has a stray(a); source guidance and cap are preserved."
   ]
 }

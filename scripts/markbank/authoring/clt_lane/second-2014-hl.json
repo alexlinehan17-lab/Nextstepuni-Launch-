@@ -143,9 +143,29 @@
     "clas-2014-hl-t10iiib": "Locates commemorative arches within Roman civic space.",
     "clas-2014-hl-t10iiic": "Explains the political and commemorative purpose of triumphal arches.",
     "clas-2014-hl-t10iiid": "Describes the architecture of an imperial triumphal arch.",
-    "clas-2014-hl-t10iva": "Identifies the sacrifice of Iphigenia shown in the painting.",
-    "clas-2014-hl-t10ivb": "Describes the pictured mythic sacrifice and its participants.",
-    "clas-2014-hl-t10ivc": "Examines how the painting communicates the drama of Iphigenia's sacrifice.",
+    "clas-2014-hl-t10iva": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
+    "clas-2014-hl-t10ivb": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
+    "clas-2014-hl-t10ivc": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
     "clas-2014-hl-t10ivd": "Requests another Greek narrative subject like the myth in the pictured Roman painting."
-  }
+  },
+  "sourceCorrections": [
+    {
+      "id": "clas-2014-hl-t10iva",
+      "before": "Identifies the sacrifice of Iphigenia shown in the painting.",
+      "after": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
+      "headingUnchanged": "mythology"
+    },
+    {
+      "id": "clas-2014-hl-t10ivb",
+      "before": "Describes the pictured mythic sacrifice and its participants.",
+      "after": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
+      "headingUnchanged": "mythology"
+    },
+    {
+      "id": "clas-2014-hl-t10ivc",
+      "before": "Examines how the painting communicates the drama of Iphigenia's sacrifice.",
+      "after": "The painting shows the Trojan Horse being brought into Troy, so this part concerns the depiction of a myth. The original reviewer corrected the earlier Iphigenia identification after viewing the enlarged repeated source; the mythology heading is unchanged.",
+      "headingUnchanged": "mythology"
+    }
+  ]
 }

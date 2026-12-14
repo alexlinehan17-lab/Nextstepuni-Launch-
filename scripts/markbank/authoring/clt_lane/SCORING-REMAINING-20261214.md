@@ -28,17 +28,17 @@ Later source text reviews and first filings are complete through2013 both levels
 
 `batch1-special-scoring-draft.json` now makes the four exceptional contracts concrete outside authored data: three complete response rows at25, each9+8+8, under existing bestNofParts2of3; and the untouched arch-comparison guidance with its eight published allocations. These are candidates for the owner, not accepted schemas or release cards. The final choose-two source line remains visible as its exact context note.
 
-## Later source contracts and complete coverage inventory (21:57 UTC)
+## Later source contracts and complete coverage inventory
 
-Independent Topic Atlas readings are now settled for all1,530 parts from2012–2020 and the118 remaining2010 parts. The sole reviewer is reading2011; no further worker is requested.
+All 1,800 remaining parts now have settled Topic Atlas readings. No review agent remains active. The complete proof is `all-remaining-filing-check.json`; these are prepared filings, not live coverage.
 
-The full gap from799live to2,599 is1,800:1,530 in2012–2020,168 remaining2010/2011 Higher and2010 Ordinary,91 in2011 Ordinary, two2026 Ordinary parts, and nine excluded parts. `remaining-excluded-printed-parts.json` identifies all nine, including the six omitted by the original handoff’s final-year list. No exclusion is being counted as complete.
+The gap from 799 live to 2,599 is 1,800: 1,530 parts in 2012–2020, 168 remaining parts in 2010 and 2011 Higher, 91 in 2011 Ordinary, two 2026 Ordinary parts, and nine excluded parts. `remaining-excluded-printed-parts.json` identifies all nine, including the six omitted by the handoff’s final-year list. No exclusion is counted as complete.
 
-`review-newer-parts.json` now holds the exact questions and complete source guidance for the eleven newer gaps. Question and scheme pages were rendered and viewed. These add source conditions outside the current shared contract:
+`review-newer-parts.json` holds the exact questions and complete source guidance for the eleven newer gaps. Question and scheme pages were rendered and viewed. These add source conditions outside the current shared contract:
 
--2025 Higher7(a)/(b): three strategies7+7+6, with the original partial bands and a whole-answer maximum14 when either military or political strategy is absent. Existing conditionalMarks refuses rows with parts and has no cap across their sum.
--2025 Higher9(c):6/4/2 whole-response awards; maximum3 if Greek/Roman roles or practices are confused. This is one published condition. Existing conditionalMarks requires at least two requirements; inventing a second or requiring both cultures would change the question.
--2025 Ordinary3(c): two response bands,9/full4/partial plus3/full1/partial, in any order. Exact PDF-cell evidence and a concrete criterion-parts candidate are in `newer-criterion-parts-source-proof.json` and `newer-criterion-parts-draft.json`. This is not accepted yet: confirm the source’s unequal-answer ordering and feasible totals before releasing.
--2026 Ordinary5(a)/(b): two response allocations6+4, each allowing basic2 and full6or4, in any order. The complete guidance is in the review. No model answers are printed, and none have been supplied.
+- 2025 Higher 7(a)/(b): three strategies at 7+7+6, with the original partial bands and a whole-answer maximum of 14 when either military or political strategy is absent. Existing conditionalMarks refuses rows with parts and has no cap across their sum.
+- 2025 Higher 9(c): 6/4/2 whole-response awards; maximum 3 if Greek and Roman roles or practices are confused. This is one published condition. Existing conditionalMarks requires at least two requirements; inventing a second or requiring both cultures would change the question.
+- 2025 Ordinary 3(c): two response bands, 9/full and 4/partial plus 3/full and 1/partial, in any order. Exact PDF-cell evidence and a concrete criterion-parts candidate are in `newer-criterion-parts-source-proof.json` and `newer-criterion-parts-draft.json`. This is not accepted yet: confirm the source’s unequal-answer ordering and feasible totals before releasing.
+- 2026 Ordinary 5(a)/(b): two response allocations of 6+4, each allowing basic 2 and full 6 or 4, in any order. The complete guidance is in the review. No model answers are printed, and none have been supplied.
 
-These later cases do not replace the first29 held cases. No shared utility or component was changed. The2011 Ordinary scheme remains a coordinator retrieval dependency; no SEC request was made by this lane.
+These later cases do not replace the first 29 held cases. No shared utility or component was changed. The 2011 Ordinary scheme remains a coordinator retrieval dependency; this lane has made no SEC request.
