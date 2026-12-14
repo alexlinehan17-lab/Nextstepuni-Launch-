@@ -40,6 +40,41 @@ describe('Classical Studies ten-topic reader', () => {
     expect(relief.rows.map(row => row.marks)).toEqual([null, null]);
   });
 
+  it('lets students claim the printed material points and the factual definition', () => {
+    const materials = HIGHER.find(c => c.id === 'clas-2020-hl-t8iic');
+    const hermae = HIGHER.find(c => c.id === 'clas-2019-hl-t1iiia');
+    if (!materials || !hermae || !isPointCard(materials) || !isPointCard(hermae)) throw new Error('Missing factual cards');
+    expect(materials.tariffModel.kind).toBe('fixed');
+    expect(materials.rows[0].group).toMatchObject({ claimMax: 2, perOption: 5 });
+    expect(materials.rows[0].group?.options).toHaveLength(5);
+    expect(hermae.tariffModel.kind).toBe('fixed');
+    expect(hermae.rows.map(row => row.marks)).toEqual([10]);
+    expect(hermae.rows[0].verbatim).toContain('columns with a bust of the god Hermes');
+  });
+
+  it('assesses the complete response using its printed allocations without pricing examples', () => {
+    const comparison = HIGHER.find(c => c.id === 'clas-2020-hl-t1iii');
+    const account = ORDINARY.find(c => c.id === 'clas-2019-ol-t1iia');
+    if (!comparison || !account || !isPointCard(comparison) || !isPointCard(account)) throw new Error('Missing allocation cards');
+    expect(comparison.tariffModel.kind).toBe('fixed');
+    expect(comparison.rows).toHaveLength(1);
+    expect(comparison.rows[0].publishedAllocations).toBe(true);
+    expect(comparison.rows[0].parts?.map(part => part.marks)).toEqual([10, 10, 10, 10, 10]);
+    expect(comparison.rows[0].verbatim).toMatch(/A range of similarities and\/or differences\. \(10, 10, 10, 10, 10\.\) \(50\)$/);
+    expect(account.rows[0].parts?.map(part => part.marks)).toEqual([12, 12, 11]);
+    expect(account.rows[0].permittedMarks).toEqual(Array.from({ length: 36 }, (_, i) => i));
+  });
+
+  it('keeps printed scoring contradictions visible and unscored', () => {
+    for (const id of ['clas-2020-hl-t3iiia', 'clas-2019-hl-t9iib', 'clas-2019-hl-t9iiia', 'clas-2019-ol-t4iva', 'clas-2019-ol-t8iid']) {
+      const card = [...HIGHER, ...ORDINARY].find(c => c.id === id);
+      if (!card || !isPointCard(card)) throw new Error(`Missing source-conflict card ${id}`);
+      expect(card.tariffModel.kind).toBe('questionTotal');
+      expect(card.rows[0].contextNote).toMatch(/^Unscored practice:/);
+      expect(card.rows.every(row => row.marks === null && !row.publishedAllocations)).toBe(true);
+    }
+  });
+
   it.skipIf(!hasSources)('keeps source boundaries and the punctuation actually printed in the PDFs', () => {
     const result = execFileSync('python3', ['-c', String.raw`
 import re, sys, pymupdf

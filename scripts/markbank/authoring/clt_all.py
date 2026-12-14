@@ -351,6 +351,17 @@ class Sitting:
         if unit is None or not unit.blocks:
             self.flag('no-answer', label, 'the reader finds nothing for this part in the scheme')
             return d
+        if entry.get('publishedAllocations'):
+            steps = entry['publishedAllocations']
+            if (not isinstance(steps, list) or not 2 <= len(steps) <= 5
+                    or any(type(n) is not int or n <= 0 for n in steps)
+                    or sum(steps) != total or steps != unit.alloc or differs
+                    or any(entry.get(k) for k in ('rows', 'anyN', 'ordered', 'sourceConflict'))):
+                self.flag('ledger-sum', label, 'published allocations must match the complete printed response')
+                return d
+            d['shape'] = 'published'
+            d['atoms'] = self._atoms(unit, entry, label)
+            return d
         if entry.get('anyN'):
             g = entry['anyN']
             options = [str(o) for o in g['options']]
@@ -403,7 +414,7 @@ class Sitting:
         for d in drafts:
             if d['shape'] in ('fixed', 'anyN', 'ordered'):
                 units.append([t for t, _ in d['rows']])
-            elif d['shape'] == 'reference':
+            elif d['shape'] in ('reference', 'published'):
                 units.append([t for t, _, _ in d['atoms']])
             else:
                 units.append([])
@@ -424,6 +435,22 @@ class Sitting:
         if d['shape'] == 'unprinted':
             rows = [{'id': 'r-1', 'kind': 'criterion', 'verbatim': UNPRINTED_ANSWER, 'marks': total,
                      'unprinted': True}]
+            tariff, presentation = {'kind': 'fixed'}, None
+        elif d['shape'] == 'published':
+            atoms, runs = d['atoms'], d['runs']
+            if runs != [[0, len(atoms)]]:
+                self.flag('ledger-untraced', label, 'the complete allocation guidance must trace as one source passage')
+                return None
+            text = join_atoms(atoms)
+            steps = d['entry']['publishedAllocations']
+            # Keep the original complete response and closing allocation line.
+            # The integer choices assess the response, never the examples in it.
+            rows = [{'id': 'guidance', 'kind': 'criterion', 'verbatim': text,
+                     'marks': total, 'permittedMarks': list(range(total + 1)),
+                     'publishedAllocations': True,
+                     'parts': [{'id': f'allocation-{i}', 'verbatim': str(n), 'marks': n,
+                                'permittedMarks': list(range(n + 1))}
+                               for i, n in enumerate(steps, start=1)]}]
             tariff, presentation = {'kind': 'fixed'}, None
         elif d['shape'] == 'ordered':
             bad = [d['rows'][r[0]][0] for r in d['runs'] if len(r) == 3]
@@ -480,6 +507,11 @@ class Sitting:
         if d['differs'] and d['entry'].get('marksDiffer'):
             # CARD-STANDARD 10f: where the paper and its scheme disagree, the card says what each prints.
             context = f'The paper prints {ask.marks} marks for this part; the marking scheme prints {unit.marks}.'
+        if d['entry'].get('sourceConflict'):
+            if d['shape'] != 'reference' or not d['entry']['sourceConflict'].startswith('Unscored practice:'):
+                self.flag('ledger-conflict', label, 'a source conflict needs the established unscored reference treatment')
+                return None
+            context = d['entry']['sourceConflict']
         if context:
             rows[0]['contextNote'] = context
         nb = self.S.nb

@@ -68,18 +68,34 @@
     "Topic 2(ii) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 2(ii) (c)": {
       "contextParts": [
         "a",
         "b"
-      ]
+      ],
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 3(i) (c)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 4(i) (b)": {
       "contextParts": [
@@ -89,7 +105,12 @@
     "Topic 5(i) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 5(iii) (b)": {
       "contextParts": [
@@ -99,32 +120,63 @@
     "Topic 6(i) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 7(i) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 8(i) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 8(i) (c)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 9(i) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 9(iii) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 9(iii) (c)": {
       "contextParts": [
@@ -134,20 +186,396 @@
     "Topic 9(iv) (b)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 9(iv) (c)": {
       "contextParts": [
         "a"
-      ]
+      ],
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 10(iv) (b)": {
       "stemLead": "Photograph K on Paper X shows a relief from the Arch of Septimius Severus in Lepcis Magna. (200 AD)",
-      "contextWhy": "This part asks about the Arch of Septimius Severus alone. Retain its own printed introduction and photograph K; J belongs to the comparisons in (a) and (c)."
+      "contextWhy": "This part asks about the Arch of Septimius Severus alone. Retain its own printed introduction and photograph K; J belongs to the comparisons in (a) and (c).",
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
     },
     "Topic 8(iii) (b)": {
       "stemLead": "",
       "contextWhy": "The question itself identifies Photograph D. The shared lead names E as well, which this part does not ask about."
+    },
+    "Topic 8(ii) (c)": {
+      "anyN": {
+        "claimMax": 2,
+        "perOption": 5,
+        "options": [
+          "Pentelic marble",
+          "black marble",
+          "Eleusinian limestone",
+          "Gilding",
+          "coloured glass beads"
+        ]
+      },
+      "why": "The question asks for materials used in building and decoration. The scheme prints Two points (5, 5), and names five materials. Each exact material name is one factual answer; claim any two, without pricing explanatory prose."
+    },
+    "Topic 1(i) (a)": {
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(i) (b)": {
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(ii) (a)": {
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(ii) (b)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(iii)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(iv) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 1(iv) (b)": {
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(i) (a)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(i) (b)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(i) (c)": {
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(ii) (a)": {
+      "publishedAllocations": [
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(iii) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 2(iii) (c)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(i) (a)": {
+      "publishedAllocations": [
+        7,
+        6,
+        6,
+        6
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(i) (b)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(iii) (b)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(iv) (a)": {
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(iv) (b)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 4(i) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 4(ii) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 4(ii) (b)": {
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 4(iii) (a)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 4(iii) (b)": {
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 5(i) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 5(iii) (a)": {
+      "publishedAllocations": [
+        14,
+        13,
+        13
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 6(i) (a)": {
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 6(iii) (a)": {
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 6(iii) (b)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 7(i) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 7(iv) (a)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 7(iv) (b)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 8(ii) (b)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 8(iii) (d)": {
+      "publishedAllocations": [
+        7,
+        7,
+        6
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 8(iv) (c)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 8(iv) (d)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 9(i) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 9(iii) (a)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 9(iv) (a)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(i) (b)": {
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(ii) (b)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(iii) (a)": {
+      "publishedAllocations": [
+        5,
+        5,
+        5
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(iii) (b)": {
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(iv) (a)": {
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 10(iv) (c)": {
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "allocationReview": "Complete response and original closing allocation line reviewed against the scheme. No example or sentence is priced; use the existing published-allocation assessment control."
+    },
+    "Topic 3(iii) (a)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: The scheme prints “Three developed points. (7, 6, 6.)” and a total of 20 marks. The three allocations add to 19, so the printed scoring conflicts. The paper’s 20-mark total and the original guidance are retained.",
+      "conflictReview": "The source crop was rendered and visually reviewed on 14 December 2026. Preserve both printed figures; do not infer a corrected allocation."
     }
   },
   "questionContextReviewed": true,
