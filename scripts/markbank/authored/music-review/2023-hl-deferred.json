@@ -488,7 +488,8 @@
      0.95,
      0.535
     ],
-    "what": "The outline score of bars 1-5 with the lyrics (bar 3 left blank), the question and its three printed options for bar 3"
+    "what": "The outline score of bars 1-5 with the lyrics (bar 3 left blank), the question and its three printed options for bar 3",
+    "includesPrompt": true
    },
    "topicId": "music-2-14",
    "marks": 2,
@@ -689,8 +690,8 @@
    "crop": [
     0.08,
     0.342,
-    0.92,
-    0.415
+    0.95,
+    0.452
    ],
    "questionText": "Identify the cadence at Y.",
    "questionContext": "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.",
@@ -698,13 +699,22 @@
    "needsRecording": true,
    "figure": {
     "page": 8,
-    "box": [
-     0.08,
-     0.185,
-     0.95,
-     0.452
+    "what": "The shared outline score with Y marked and part (b) with its three printed choices; part (a) between them is omitted",
+    "boxes": [
+     [
+      0.08,
+      0.185,
+      0.95,
+      0.285
+     ],
+     [
+      0.08,
+      0.342,
+      0.95,
+      0.452
+     ]
     ],
-    "what": "The outline score with Y marked, down to the three printed options (plagal, perfect, imperfect)"
+    "includesPrompt": true
    },
    "topicId": "music-2-17",
    "marks": 1,
@@ -719,7 +729,27 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "The figure runs from the score to the options, so it also shows part (a)'s question between them."
+   "notes": "14 December 2026: the shared score and part (b) are separate reviewed regions. Part (a), printed between them, is omitted; all three cadence choices remain.",
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08,
+      0.185,
+      0.95,
+      0.285
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08,
+      0.342,
+      0.95,
+      0.452
+     ]
+    }
+   ]
   },
   {
    "paper": "listening",
@@ -1187,7 +1217,8 @@
      0.95,
      0.808
     ],
-    "what": "The outline score of bars 1-4 (alto clef, no time signature), the question and its three printed time-signature options (2/2, 3/4, 6/8)"
+    "what": "The outline score of bars 1-4 (alto clef, no time signature), the question and its three printed time-signature options (2/2, 3/4, 6/8)",
+    "includesPrompt": true
    },
    "topicId": "music-2-16",
    "marks": 1,

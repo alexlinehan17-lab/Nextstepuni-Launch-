@@ -58800,6 +58800,1595 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-a", topicId: "music-2-14", conceptId: "mus-describe-excerpt-feature-melody",
+    section: "L", questionRef: "2023 HL Listening Q1(a) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times. The lyrics are printed below. Line 1 Too late, my time has come. Line 2 Sends shivers down my spine, body’s aching all the time.",
+    questionText: "Describe one feature of the melody in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "Features of the melody", marks: null, contextNote: "The scheme reads: “Up to 2m for a description of one valid feature of the melody heard in this excerpt.” “For example, feature:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Movement by step","sliding","repetition"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08,
+                            0.275,
+                            0.92,
+                            0.415
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-b", topicId: "music-2-14", conceptId: "mus-above-chord-correct-insert",
+    section: "L", questionRef: "2023 HL Listening Q1(b) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 2, played three times. The lyrics are printed below. X B♭ Line 1 Goodbye everybody, I’ve got to go. Line 2 Gotta leave you all behind and face the truth. Line 3 Mama, ooh. I don’t want to die. I sometimes wish I’d never been born at all.",
+    questionText: "Insert the correct chord at X above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gm", marks: 1, contextNote: "The scheme reads: “1m for correct identification of the chord” “The chord heard at X in line 1 = Gm”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08,
+                            0.628,
+                            0.92,
+                            0.66
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-b-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-b-score.png",
+          "srcHash": "b241e613dfaef6d4c118539c1745ef4d",
+          "alt": "The printed lyrics (lines 1-3) with the boxed chord B♭ and the empty box X over line 1, printed with Listening Q1(b) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-c", topicId: "music-2-14", conceptId: "mus-bass-describe-feature-guitar",
+    section: "L", questionRef: "2023 HL Listening Q1(c) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 2, played three times. The lyrics are printed below. X B♭ Line 1 Goodbye everybody, I’ve got to go. Line 2 Gotta leave you all behind and face the truth. Line 3 Mama, ooh. I don’t want to die. I sometimes wish I’d never been born at all.",
+    questionText: "Describe one feature of the bass guitar part in lines 2 and 3.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for a description of the music played by the bass guitar in lines 2 – 3 in the excerpt", marks: 2, contextNote: "The scheme reads: “For example:” “Descending by step/chromatically/in semitones” “Partially correct description = 1m”", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08,
+                            0.663,
+                            0.92,
+                            0.8
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-d", topicId: "music-2-14", conceptId: "mus-choose-excerpt-feature-following",
+    section: "L", questionRef: "2023 HL Listening Q1(d) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 3, played three times.",
+    questionText: "Choose two of the following that feature in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Glissando", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "Overdubbed guitar", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.08,
+                            0.092,
+                            0.92,
+                            0.255
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-d-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-d-score.png",
+          "srcHash": "09082ba7314e58785d3e7528ac6860f8",
+          "alt": "The six printed options (glissando, ascending bass line, falsetto, overdubbed guitar, piano scales, countermelody), printed with Listening Q1(d) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-e", topicId: "music-2-14", conceptId: "mus-excerpt-feature-introduction-music",
+    section: "L", questionRef: "2023 HL Listening Q1(e) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 4, played three times.",
+    questionText: "Name one feature of the music played in the piano introduction of this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A feature of the piano introduction", marks: null, contextNote: "The scheme reads: “Up to 2m for naming one feature of the music played in the piano introduction in the excerpt” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["(2 bars of) block chords","crotchet chords","staccato chords","chords of A major"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.08,
+                            0.312,
+                            0.92,
+                            0.42
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-f", topicId: "music-2-14", conceptId: "mus-excerpt-feature-music-name",
+    section: "L", questionRef: "2023 HL Listening Q1(f) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 4, played three times.",
+    questionText: "Name one feature of the vocal music in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A feature of the vocal music", marks: null, contextNote: "The scheme reads: “Up to 2m for naming one feature of the vocal music in the excerpt” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Repeated notes","chromatic/semitone movement","solo answered by backing vocals","antiphonal dialogue/question & answer/call & response in vocals","falsetto singing"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.08,
+                            0.443,
+                            0.92,
+                            0.55
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-g", topicId: "music-2-14", conceptId: "mus-describe-excerpt-name-recording",
+    section: "L", questionRef: "2023 HL Listening Q1(g) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 4, played three times.",
+    questionText: "Name and describe one recording technique used in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A recording technique", marks: null, contextNote: "The scheme reads: “1m for identification of a recording technique used in the excerpt” “For example, recording technique:”", openList: true, group: {"claimMax":1,"perOption":1,"options":["Overdubbing/Multitracking","Panning"]} },
+    { id: "r-2", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “Up to 2m for a description of this recording technique with reference to the music in the excerpt” “Partially correct description = 1m”", permittedMarks: [0,1,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.08,
+                            0.573,
+                            0.92,
+                            0.77
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-h", topicId: "music-2-14", conceptId: "mus-above-features-following-heard",
+    section: "L", questionRef: "2023 HL Listening Q1(h) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 5, played three times. The lyrics are printed below. Line 1 So you think you can stone me and spit in my eye. Line 2 So you think you can love me and leave me to die. Line 3 Oh baby, can’t do this to me baby. Line 4 Just gotta get out, just gotta get right out of here.",
+    questionText: "Which of the following features is heard in lines 1 and 2 above?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Syncopated rhythm", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08,
+                            0.231,
+                            0.92,
+                            0.335
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 5",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-h-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-h-score.png",
+          "srcHash": "993a306b8bda3704129a6b6e2ec0e778",
+          "alt": "The three printed options (repeated notes on piano, close vocal harmony, syncopated rhythm), printed with Listening Q1(h) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-i", topicId: "music-2-14", conceptId: "mus-features-following-heard-line",
+    section: "L", questionRef: "2023 HL Listening Q1(i) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 5, played three times. The lyrics are printed below. Line 1 So you think you can stone me and spit in my eye. Line 2 So you think you can love me and leave me to die. Line 3 Oh baby, can’t do this to me baby. Line 4 Just gotta get out, just gotta get right out of here.",
+    questionText: "Which of the following features is heard in line 4?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Repeated notes", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08,
+                            0.353,
+                            0.92,
+                            0.455
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 5",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-i-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-i-score.png",
+          "srcHash": "b4d1c6021a7e8c9bc738fcf1e7146646",
+          "alt": "The three printed options (repeated notes, triadic melody, octave leap), printed with Listening Q1(i) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-j", topicId: "music-2-14", conceptId: "mus-melody-missing-notes",
+    section: "L", questionRef: "2023 HL Listening Q1(j) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 6, played three times. An outline score of bars 1–5 of the excerpt is printed below.",
+    questionText: "The missing melody notes in bar 3 are",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "1st figure", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08,
+                            0.297,
+                            0.92,
+                            0.515
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 6",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-j-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-j-score.png",
+          "srcHash": "2fbb1b48266f2960392c73d71a4a44a7",
+          "alt": "The outline score of bars 1-5 with the lyrics (bar 3 left blank), the question and its three printed options for bar 3, printed with Listening Q1(j) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": true
+    },
+    figure: {
+          "candId": "music-2023-HL-deferred-scheme-p8-l-q1-j",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-scheme-p8-l-q1-j.png",
+          "srcHash": "abb2ed4995c31ba363ad7f3754c13262",
+          "alt": "The marking scheme’s printed answer for Listening Q1(j): the option it accepts, printed on a treble stave, named \"1st figure\", cropped from page 8 of the scheme.",
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme, deferred examination — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-k-i", topicId: "music-2-14", conceptId: "mus-excerpt-music-style-this",
+    section: "L", questionRef: "2023 HL Listening Q1(k)(i) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 6, played three times. An outline score of bars 1–5 of the excerpt is printed below.",
+    questionText: "The style of the music in this excerpt is",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "pop ballad", marks: 1, contextNote: "The scheme reads: “1m for correct identification of pop ballad style”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08,
+                            0.571,
+                            0.92,
+                            0.665
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 6",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q1-k-i-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q1-k-i-score.png",
+          "srcHash": "0d5b4e8c9b051efa495b20b183430052",
+          "alt": "The three printed options (operatic, pop ballad, heavy rock), printed with Listening Q1(k)(i) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q1-k-ii", topicId: "music-2-14", conceptId: "mus-answer-give-reason-your",
+    section: "L", questionRef: "2023 HL Listening Q1(k)(ii) — Deferred sitting",
+    stem: "Six excerpts from Bohemian Rhapsody by Freddie Mercury.\n• Answer the questions on each excerpt.\nExcerpt 6, played three times. An outline score of bars 1–5 of the excerpt is printed below.",
+    questionText: "Give one reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A reason for the choice of style", marks: null, contextNote: "The scheme reads: “Up to 2m for a reason for correct choice of style” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Folk‐like melody","simple chordal accompaniment/homophonic texture","piano broken chords"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08,
+                            0.672,
+                            0.92,
+                            0.87
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 1 · Excerpt 6",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q2-a", topicId: "music-2-17", conceptId: "mus-above-four-insert-missing",
+    section: "L", questionRef: "2023 HL Listening Q2(a) — Deferred sitting",
+    stem: "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times. An outline score is printed below.",
+    questionText: "Insert the four missing notes at X on the score above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "Pitch 0.5 X 4.", marks: 2, contextNote: "The scheme reads: “Mark the first four notes from left to right.” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1,1.5,2] },
+    { id: "r-2", kind: "criterion", verbatim: "Rhythm 0.5 X 4.", marks: 2, contextNote: "The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1,1.5,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.303,
+                            0.92,
+                            0.338
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 2 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q2-a-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q2-a-score.png",
+          "srcHash": "5cce06e2927561b8ae2cb0a389ce2d7c",
+          "alt": "The outline score of bars 1-4, with X over bar 2 and Y over bar 4, printed with Listening Q2(a) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "music-2023-HL-deferred-scheme-p9-l-q2-a",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-scheme-p9-l-q2-a.png",
+          "srcHash": "a85ad99413b2547bf1a514d4b2831dc1",
+          "alt": "The marking scheme’s printed answer for Listening Q2(a): the four notes at X printed on a treble stave, with the pitch and rhythm rates, cropped from page 9 of the scheme.",
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme, deferred examination — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q2-b", topicId: "music-2-17", conceptId: "mus-cadence-identify",
+    section: "L", questionRef: "2023 HL Listening Q2(b) — Deferred sitting",
+    stem: "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times. An outline score is printed below.",
+    questionText: "Identify the cadence at Y.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Imperfect cadence", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.185,
+                            0.95,
+                            0.285
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.342,
+                            0.95,
+                            0.452
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 2 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q2-b-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q2-b-score.png",
+          "srcHash": "da3591753aa6e3b5bcf5986a316ae6d9",
+          "alt": "The shared outline score with Y marked and part (b) with its three printed choices; part (a) between them is omitted, printed with Listening Q2(b) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q2-c-i", topicId: "music-2-17", conceptId: "mus-movement-texture-this",
+    section: "L", questionRef: "2023 HL Listening Q2(c)(i) — Deferred sitting",
+    stem: "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.\nExcerpt 2, played twice.",
+    questionText: "The texture of this movement is",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "homophonic", marks: 1, contextNote: "The scheme reads: “1m for correct identification of homophonic texture”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.49,
+                            0.92,
+                            0.585
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 2 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q2-c-i-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q2-c-i-score.png",
+          "srcHash": "e40ecfe6539116bb3510abaae3683951",
+          "alt": "The three printed options (monophonic, polyphonic, homophonic), printed with Listening Q2(c)(i) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q2-c-ii", topicId: "music-2-17", conceptId: "mus-answer-excerpt-give-heard",
+    section: "L", questionRef: "2023 HL Listening Q2(c)(ii) — Deferred sitting",
+    stem: "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.\nExcerpt 2, played twice.",
+    questionText: "Give one reason to support your answer with reference to the music heard in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “Up to 2m for a reason for correct choice of texture” “Partially correct answer = 1m”", permittedMarks: [0,1,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.594,
+                            0.92,
+                            0.72
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 2 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q2-d", topicId: "music-2-17", conceptId: "mus-chord-described-excerpt-explain",
+    section: "L", questionRef: "2023 HL Listening Q2(d) — Deferred sitting",
+    stem: "Two excerpts from Cantata Jesu, der du meine Seele by J.S. Bach.\n• Answer the questions on each excerpt.\nExcerpt 2, played twice.",
+    questionText: "The final chord in this excerpt is described as a Tierce de Picardie. Explain Tierce de Picardie as used in this movement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The final chord of a piece in a minor setting is made major, the excerpt being in G minor, the final chord is G major", marks: 2, contextNote: "The scheme reads: “Uo to 2m for an explanation of Tierce de Picardie as used in this excerpt” “For example:” “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.08,
+                            0.73,
+                            0.92,
+                            0.885
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 2 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q3-a", topicId: "music-2-15", conceptId: "mus-excerpt-from-section-taken",
+    section: "L", questionRef: "2023 HL Listening Q3(a) — Deferred sitting",
+    stem: "An excerpt from Romeo and Juliet Fantasy Overture by Tchaikovsky will be played three times.\n• Answer the following questions.",
+    questionText: "From which section of the work is this excerpt taken?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Coda/Final section", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 3",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.08,
+                            0.16,
+                            0.92,
+                            0.26
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q3-b", topicId: "music-2-15", conceptId: "mus-excerpt-opening-texture-this",
+    section: "L", questionRef: "2023 HL Listening Q3(b) — Deferred sitting",
+    stem: "An excerpt from Romeo and Juliet Fantasy Overture by Tchaikovsky will be played three times.\n• Answer the following questions.",
+    questionText: "The texture at the opening of this excerpt is",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Homophonic texture", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 3",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.08,
+                            0.26,
+                            0.92,
+                            0.375
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q3-b-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q3-b-score.png",
+          "srcHash": "a6cdac6914fa594fda137a525c7b6f36",
+          "alt": "The three printed options (monophonic, polyphonic, homophonic), printed with Listening Q3(b) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q3-c", topicId: "music-2-15", conceptId: "mus-excerpt-heard-instruments-name",
+    section: "L", questionRef: "2023 HL Listening Q3(c) — Deferred sitting",
+    stem: "An excerpt from Romeo and Juliet Fantasy Overture by Tchaikovsky will be played three times.\n• Answer the following questions.",
+    questionText: "Name any two instruments heard in the opening section of this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "Instruments heard in the opening", marks: null, contextNote: "The scheme reads: “Identification of any two instruments heard playing in the opening of the excerpt” “1 + 1”", group: {"claimMax":2,"perOption":1,"options":["Flute","oboe","clarinet","cor anglais","bassoon","horn"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 3",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.08,
+                            0.376,
+                            0.92,
+                            0.505
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q3-d", topicId: "music-2-15", conceptId: "mus-excerpt-feature-harp-music",
+    section: "L", questionRef: "2023 HL Listening Q3(d) — Deferred sitting",
+    stem: "An excerpt from Romeo and Juliet Fantasy Overture by Tchaikovsky will be played three times.\n• Answer the following questions.",
+    questionText: "Name one feature of the music played by the harp in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A feature of the harp music", marks: null, contextNote: "The scheme reads: “Up to 2m for a correct feature of the music played by the harp in the excerpt” “For example:” “Allow broken chords.” “Block chords = 1” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Rising/ascending arpeggios","Rising/Rolled/Spread chords","broken chords"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 3",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.08,
+                            0.506,
+                            0.92,
+                            0.665
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q3-e", topicId: "music-2-15", conceptId: "mus-between-describe-difference-excerpt",
+    section: "L", questionRef: "2023 HL Listening Q3(e) — Deferred sitting",
+    stem: "An excerpt from Romeo and Juliet Fantasy Overture by Tchaikovsky will be played three times.\n• Answer the following questions.",
+    questionText: "Describe one difference between the Love theme as heard in this excerpt and the first time it is heard in Romeo and Juliet Fantasy Overture by Tchaikovsky.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 3, contextNote: "The scheme reads: “Up to 3m for one valid difference between the Love Theme in this excerpt and the first time it is heard in Romeo and Juliet Fantasy Overture” “Answers must refer to both excerpts and the same point of difference for full marks.” “Partially correct answer = 1m/2m”", permittedMarks: [0,1,2,3], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 3",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.08,
+                            0.667,
+                            0.92,
+                            0.88
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q4-a-i", topicId: "music-2-16", conceptId: "mus-compositional-excerpt-following-techniques",
+    section: "L", questionRef: "2023 HL Listening Q4(a)(i) — Deferred sitting",
+    stem: "Two excerpts from Piano Quartet No. 1 by Gerald Barry.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
+    questionText: "Which two of the following compositional techniques are used in this excerpt?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Canon", marks: 1, contextNote: "The scheme reads: “Canon + Telescoping” “1 + 1”" },
+    { id: "r-2", kind: "point", verbatim: "Telescoping", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 4",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08,
+                            0.194,
+                            0.92,
+                            0.31
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 4 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q4-a-i-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q4-a-i-score.png",
+          "srcHash": "ab757b5be2b75c6392515b0bddabbf1a",
+          "alt": "The four printed options (retrograde, canon, polymetry, telescoping), printed with Listening Q4(a)(i) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q4-a-ii", topicId: "music-2-16", conceptId: "mus-describe-excerpt-techniques-these",
+    section: "L", questionRef: "2023 HL Listening Q4(a)(ii) — Deferred sitting",
+    stem: "Two excerpts from Piano Quartet No. 1 by Gerald Barry.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
+    questionText: "Describe the use of one of these techniques in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "Up to 2m for a description of a correct compositional technique chosen (canon or Telescoping)", marks: 2, contextNote: "The scheme reads: “For example:” “Canon (Section C9)” “3‐part canon” “Violin – viola – cello” “Two x octave distance” “Crotchet distance” “Telescoping (Section G)” “Fragments/notes taken from (beginning & ending of) each of the previous sections of the work to construct this new section.” “Partially correct answer = 1m”", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 4",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08,
+                            0.311,
+                            0.92,
+                            0.56
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 4 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q4-b", topicId: "music-2-16", conceptId: "mus-above-excerpt-missing-select",
+    section: "L", questionRef: "2023 HL Listening Q4(b) — Deferred sitting",
+    stem: "Two excerpts from Piano Quartet No. 1 by Gerald Barry.\n• Answer the questions on each excerpt.\nExcerpt 2, played three times. An outline score of bars 1–4 is printed below.",
+    questionText: "Select the missing time signature for the above excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2/2 time signature", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 4",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.08,
+                            0.703,
+                            0.92,
+                            0.81
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 4 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q4-b-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q4-b-score.png",
+          "srcHash": "334e0f44c71ce95f423320152add26f8",
+          "alt": "The outline score of bars 1-4 (alto clef, no time signature), the question and its three printed time-signature options (2/2, 3/4, 6/8), printed with Listening Q4(b) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q4-c", topicId: "music-2-16", conceptId: "mus-excerpt-instrumental-name-technique",
+    section: "L", questionRef: "2023 HL Listening Q4(c) — Deferred sitting",
+    stem: "Two excerpts from Piano Quartet No. 1 by Gerald Barry.\n• Answer the questions on each excerpt.\nExcerpt 2, played three times. An outline score of bars 1–4 is printed below.",
+    questionText: "Name an instrumental technique used in the excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(molto) flautando", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 4",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.08,
+                            0.057,
+                            0.92,
+                            0.185
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 4 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q4-d", topicId: "music-2-16", conceptId: "mus-answer-based-between-both",
+    section: "L", questionRef: "2023 HL Listening Q4(d) — Deferred sitting",
+    stem: "Two excerpts from Piano Quartet No. 1 by Gerald Barry.\n• Answer the questions on each excerpt.\nExcerpt 2, played three times. An outline score of bars 1–4 is printed below.",
+    questionText: "This excerpt is based on the traditional Irish tune Lord Mayo’s Delight.\nName one similarity and one difference between the music of this excerpt and that of the opening section of the work. Refer to both sections in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "A similarity", marks: null, contextNote: "The scheme reads: “Up to 2m for a valid similarity and up to 2m for a valid difference between the music in this excerpt and the music in the opening section of Piano Quartet No. 1.” “Answers must refer to both sections and the same point of similarity/difference for full marks.” “For example:” “Partially correct answer = 1m”", openList: true, group: {"claimMax":1,"perOption":2,"options":["Based on an Irish tune","Canon used","Polyphonic Texture"]} },
+    { id: "r-2", kind: "anyN", verbatim: "A difference (This excerpt — The opening section)", marks: null, contextNote: "The scheme reads: “For example:” “Based on a different Irish tune = 1 (if tune correctly named = 2)”", openList: true, group: {"claimMax":1,"perOption":2,"options":["2/2 time (mostly) — 3/4 time (mostly)","Slower tempo — Faster tempo","Softer dynamics (mp) — Louder dynamics (first time f)","2 part canon initially, later 3 part — 4‐part canon throughout.","Canon at the unison. — Canonic entries are an 8ve apart","No violin in this excerpt. — Violin plays throughout.","Lower in pitch. — Higher in pitch."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 4",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.08,
+                            0.187,
+                            0.92,
+                            0.48
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 4 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "secFileid": "LC067ZLP045EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP045EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 1 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q5-a-a", topicId: "music-2-2", conceptId: "mus-associated-case-dance-each",
+    section: "L", questionRef: "2023 HL Listening Q5 A(a) — Deferred sitting",
+    stem: "Irish Music. Answer A and B. Note that B contains a choice of questions. A. You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 1. Two dance tunes.",
+    questionText: "In the case of each dance tune, identify the type of dance, give its time signature and one bar of rhythm associated with it. Name the instrument playing the tune.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dance 1 Reel", marks: 1, contextNote: "The scheme reads: “Allow Polka” “1 + 0.5 + 0.5 + 1”" },
+    { id: "r-2", kind: "criterion", verbatim: "Any correct bar of reel rhythm", marks: 1, contextNote: "The scheme reads: “Any correct bar of polka rhythm” “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
+    { id: "r-3", kind: "point", verbatim: "Accordion; concertina", marks: 1, contextNote: "The scheme reads: “(Allow fiddle)”" },
+    { id: "r-4", kind: "point", verbatim: "Dance 2 Jig", marks: 1 },
+    { id: "r-5", kind: "criterion", verbatim: "Any correct bar of jig rhythm", marks: 1, contextNote: "The scheme reads: “Bars of rhythm must correspond with the correct dance and time signature” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1] },
+    { id: "r-6", kind: "point", verbatim: "Fiddle; Uilleann pipes", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 5",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.08,
+                            0.228,
+                            0.92,
+                            0.49
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 5 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q5-a-a-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q5-a-a-score.png",
+          "srcHash": "6389e7923388f629e8b99fe3a22776cd",
+          "alt": "The printed answer table (Dance 1, Dance 2: type of dance, time signature, bar of rhythm, instrument playing the tune), printed with Listening Q5 A(a) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "music-2023-HL-deferred-scheme-p12-l-q5-a-a",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-scheme-p12-l-q5-a-a.png",
+          "srcHash": "5a00faa15f229a03eb64a9006453e474",
+          "alt": "The marking scheme’s printed answer for Listening Q5 A(a): the answer table for both dances: type, the time signatures accepted (stacked as in music), the rhythm rule and the instruments, with the marks \"1 + 0.5 + 0.5 + 1\" per dance, cropped from page 12 of the scheme.",
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme, deferred examination — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q5-a-b", topicId: "music-2-2", conceptId: "mus-features-heard-identify-performance",
+    section: "L", questionRef: "2023 HL Listening Q5 A(b) — Deferred sitting",
+    stem: "Irish Music. Answer A and B. Note that B contains a choice of questions. A. You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 2.",
+    questionText: "Identify three features of sean-nós singing as heard in this performance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "Features of sean nós singing", marks: null, contextNote: "The scheme reads: “Any three features of sean nós singing as heard in the excerpt.” “For example:” “Allow solo vocal performance” “1 + 1 + 1”", openList: true, group: {"claimMax":3,"perOption":1,"options":["Ornamentation","nasal tone","free rhythm","solo vocal performance"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 5",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.08,
+                            0.528,
+                            0.92,
+                            0.72
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 5 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q5-a-c", topicId: "music-2-2", conceptId: "mus-down-form-letters-song",
+    section: "L", questionRef: "2023 HL Listening Q5 A(c) — Deferred sitting",
+    stem: "Irish Music. Answer A and B. Note that B contains a choice of questions. A. You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 2.",
+    questionText: "Using letters, write down the form of this song.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "AABA", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 5",
+          "pages": [
+                14
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.08,
+                            0.725,
+                            0.92,
+                            0.8
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 5 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q5-a-d", topicId: "music-2-2", conceptId: "mus-describe-excerpt-features-irish",
+    section: "L", questionRef: "2023 HL Listening Q5 A(d) — Deferred sitting",
+    stem: "Irish Music. Answer A and B. Note that B contains a choice of questions. A. You will hear three excerpts, each played three times.\n• Answer the questions on each excerpt.\nExcerpt 3.",
+    questionText: "This excerpt is a modern performance of a traditional Irish tune.\nDescribe two features of the music in the excerpt to support this statement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "Features of the modern performance", marks: null, contextNote: "The scheme reads: “Up to 2m for each of two features of the modern performance of the traditional Irish tune in the excerpt” “For example:” “Partially correct answer = 1m” “2 + 2”", openList: true, group: {"claimMax":2,"perOption":2,"options":["Group performance","use of harmony/homophonic texture","accompaniment to main instrument","arrangement of the tune (introduction)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 5",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.08,
+                            0.091,
+                            0.92,
+                            0.42
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 5 · Excerpt 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
     ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC067ALP008EV-deferred",
@@ -59227,6 +60816,429 @@ export const CARDS: SecCard[] = [
                 }
           ],
           "sourceFileid": "LC067ALP008EV-deferred"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-a", topicId: "music-2-4", conceptId: "mus-excerpt-features-melody-played",
+    section: "L", questionRef: "2023 HL Listening Q6(a) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
+    questionText: "The melody played by strings at the start of this excerpt features",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Triadic movement", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                20
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.08,
+                            0.228,
+                            0.92,
+                            0.38
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q6-a-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q6-a-score.png",
+          "srcHash": "03531ee1765b52b4df098481f0813a3d",
+          "alt": "The three printed options (ascending scales, chromatic movement, triadic movement), printed with Listening Q6(a) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-b", topicId: "music-2-4", conceptId: "mus-conflict-convey-describe-excerpt",
+    section: "L", questionRef: "2023 HL Listening Q6(b) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 1, played three times.",
+    questionText: "The music in this excerpt portrays a mood of conflict and strife. Describe two musical features which help to convey this mood with reference to the music heard in the excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "The scheme reads: “Up to 2m for each of two musical features which convey the mood of conflict and strife in the excerpt.” “Partially correct answer = 1m” “2 + 2”", permittedMarks: [0,1,2,3,4], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                20
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.08,
+                            0.382,
+                            0.92,
+                            0.7
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 1",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-c", topicId: "music-2-3", conceptId: "mus-above-insert-missing-notes",
+    section: "L", questionRef: "2023 HL Listening Q6(c) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 2, played 3 times. An outline score of the first six bars of the excerpt is printed below.",
+    questionText: "Insert the three missing notes at X on the score above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "Pitch 0.5 X 3.", marks: 1.5, contextNote: "The scheme reads: “Mark the first three notes from left to right.” The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1,1.5] },
+    { id: "r-2", kind: "criterion", verbatim: "Rhythm 0.5 X 3.", marks: 1.5, contextNote: "The scheme prints its answer in music notation: its print is shown on this card.", permittedMarks: [0,0.5,1,1.5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                20
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.08,
+                            0.84,
+                            0.92,
+                            0.872
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 2",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q6-c-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q6-c-score.png",
+          "srcHash": "71d38f1cc279e1d3d10c3e990e4b84dc",
+          "alt": "The outline score of the first six bars, with X over bar 5, printed with Listening Q6(c) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "music-2023-HL-deferred-scheme-p14-l-q6-c",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-scheme-p14-l-q6-c.png",
+          "srcHash": "4b28e68bee49424d01cc632cc4d225fa",
+          "alt": "The marking scheme’s printed answer for Listening Q6(c): the three notes at X printed on a treble stave, with the pitch and rhythm rates, cropped from page 14 of the scheme.",
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level marking scheme, deferred examination — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-d", topicId: "music-2-4", conceptId: "mus-excerpt-instrument-melody-playing",
+    section: "L", questionRef: "2023 HL Listening Q6(d) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 3, played twice.",
+    questionText: "The instrument playing the melody at the start of the excerpt is the",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Flute", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.08,
+                            0.091,
+                            0.92,
+                            0.208
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q6-d-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q6-d-score.png",
+          "srcHash": "aa1be1222d2228857c7df3b2dcd1f6df",
+          "alt": "The three printed options (oboe, clarinet, flute), printed with Listening Q6(d) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-e", topicId: "music-2-4", conceptId: "mus-accompaniment-feature-identify",
+    section: "L", questionRef: "2023 HL Listening Q6(e) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 3, played twice.",
+    questionText: "Identify one feature of the accompaniment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme reads: “Up to 2m for a feature of the accompaniment” “Partially correct answer = 1m”", permittedMarks: [0,1,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.08,
+                            0.208,
+                            0.92,
+                            0.35
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 3",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-f", topicId: "music-2-4", conceptId: "mus-excerpt-features-following-heard",
+    section: "L", questionRef: "2023 HL Listening Q6(f) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 4, played twice.",
+    questionText: "Identify one of the following features heard in this excerpt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Unison singing", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.08,
+                            0.389,
+                            0.92,
+                            0.49
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q6-f-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q6-f-score.png",
+          "srcHash": "f6ffe58af07952150cb63a2b5b999a95",
+          "alt": "The three printed options (continuo, SATB choir, unison singing), printed with Listening Q6(f) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-g", topicId: "music-2-4", conceptId: "mus-accurately-describes-excerpt-following",
+    section: "L", questionRef: "2023 HL Listening Q6(g) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 4, played twice.",
+    questionText: "Which of the following most accurately describes the text setting in this excerpt?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "One and two notes per syllable", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                21
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.08,
+                            0.489,
+                            0.92,
+                            0.61
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
+    },
+    questionFigure: {
+          "candId": "music-2023-HL-deferred-l-q6-g-score",
+          "src": "/exam-figures/music/markbank/music-2023-HL-deferred-l-q6-g-score.png",
+          "srcHash": "6541de2976c738cb4517b410c8bc9cb0",
+          "alt": "The three printed options (one note per syllable, two notes per syllable, one and two notes per syllable), printed with Listening Q6(g) in the 2023 Higher Level deferred paper, as the SEC set it.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC067ALP008EV-deferred",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Music 2023 Higher Level, deferred examination — © State Examinations Commission.",
+    id: "mus-2023-hl-deferred-l-q6-h", topicId: "music-2-4", conceptId: "mus-answer-between-both-describe",
+    section: "L", questionRef: "2023 HL Listening Q6(h) — Deferred sitting",
+    stem: "Aural Skills This question is based on five excerpts of music.\n• Answer the questions on each excerpt.\nExcerpt 4, played once more and Excerpt 5, played three times.",
+    questionText: "Describe two differences between the music heard in Excerpt 4 and the music heard in Excerpt 5. You must refer to both excerpts in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "The scheme reads: “Up to 2m for each description of two valid differences between the music heard in this excerpt and the music heard in Excerpt 4” “Answers must refer to both excerpts and the same point of difference.” “2 + 2” “Partially correct answer = 1m”", permittedMarks: [0,1,2,3,4], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING (CORE)",
+          "title": "Listening — Question 6",
+          "pages": [
+                22
+          ],
+          "attribution": "SEC Leaving Certificate Music 2023 Higher Level deferred examination paper — © State Examinations Commission.",
+          "presentationNote": "The question as the listening booklet prints it. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.08,
+                            0.091,
+                            0.92,
+                            0.42
+                      ]
+                }
+          ],
+          "sourceFileid": "LC067ALP008EV-deferred"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Question 6 · Excerpt 4",
+          "title": "2023 Music · Deferred listening test (Higher)",
+          "playbackUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "secFileid": "LC067ZLP046EV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/deferredexams/2023/LC067ZLP046EV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "The SEC publishes this test as two sound files. This is Sound File 2 of 2. Use the player to move to the question and replay the excerpt."
     },
   } as SecCard,
   {

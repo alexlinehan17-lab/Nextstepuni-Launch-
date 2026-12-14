@@ -618,19 +618,19 @@
     "refsHash": "c4e15feb87677895"
   },
   "music": {
-    "cards": 1708,
-    "contentHash": "b74dff2456a3b903",
-    "coveragePct": 95.4,
-    "covered": 1786,
+    "cards": 1747,
+    "contentHash": "e15aa7b32f750f55",
+    "coveragePct": 97.4,
+    "covered": 1825,
     "excluded": 0,
     "leaves": 1873,
-    "open": 87,
+    "open": 48,
     "orphans": 0,
     "papers": {
       "count": 90,
       "hash": "19ae47d97a6c3bd4"
     },
-    "refsHash": "b7b0eca0a10423ac"
+    "refsHash": "149e8665e3a23901"
   },
   "physical-education": {
     "cards": 886,
