@@ -32972,7 +32972,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2015 Higher Level — © State Examinations Commission.",
     id: "pc-2015-hl-q3-d-i", topicId: "physics-and-chemistry-5-1", conceptId: "2015-hl-q3-d-i",
     section: "I", questionRef: "2015 HL Q3(d)(i)",
-    stem: "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+    stem: "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
     questionText: "Use the graph to find the image distance when the magnification is exactly 1.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -32996,7 +32996,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2015 Higher Level — © State Examinations Commission.",
     id: "pc-2015-hl-q3-d-ii", topicId: "physics-and-chemistry-5-1", conceptId: "2015-hl-q3-d-ii",
     section: "I", questionRef: "2015 HL Q3(d)(ii)",
-    stem: "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+    stem: "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
     questionText: "What is the object distance when the magnification is 1?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -33020,7 +33020,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2015 Higher Level — © State Examinations Commission.",
     id: "pc-2015-hl-q3-d-iii", topicId: "physics-and-chemistry-5-1", conceptId: "2015-hl-q3-d-iii",
     section: "I", questionRef: "2015 HL Q3(d)(iii)",
-    stem: "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+    stem: "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
     questionText: "Calculate the focal length of the mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -33045,7 +33045,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2015 Higher Level — © State Examinations Commission.",
     id: "pc-2015-hl-q3-d-iv", topicId: "physics-and-chemistry-5-1", conceptId: "2015-hl-q3-d-iv",
     section: "I", questionRef: "2015 HL Q3(d)(iv)",
-    stem: "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+    stem: "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
     questionText: "What is the magnification when the object is placed 18 cm from the mirror?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -36592,8 +36592,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2014-hl-q6-d-2-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-hl-q6-d-2-paper.png",
-          "srcHash": "2c39f2105c0ee6fb42fba36ac73c922e",
-          "alt": "Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling from 20 at 0 days through marked points at about 10, 5 and 2.5; the paper's mark \"(15)\" for the part beside it.",
+          "srcHash": "5c0effd9a4aebcbabc2904f179863501",
+          "alt": "Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling from 20 at 0 days through marked points at about 10, 5 and 2.5.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Higher Level examination paper — © State Examinations Commission",
           "includesPrompt": false

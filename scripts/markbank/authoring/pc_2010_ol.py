@@ -242,7 +242,7 @@ LEDGER = {
                  'answer for each effect side by side, "//" between them.',
          'topic': P + '6-12'},
         {'stem': [_TORCH], 'question': 'State one of the laws of electromagnetic induction.',
-         'rows': [('any', [11, 12], 2, [6, 3])],
+         'rows': [('any', [11, 12], 2, [6, 3], {'sep': '`'})],
          'note': 'The scheme prints an opening line, then the two laws side by side, "//" between them, and prices '
                  'the statement "1st correct …6, remainder…3".'},
         {'stem': [], 'question': 'Who discovered electromagnetic induction?', 'rows': [('pt', 'Faraday', 3)]},
@@ -650,4 +650,109 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                       '2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹',
                       'Calculate:'],
              'picture': False,
-             'topic': 'physics-and-chemistry-10-2'}})
+             'topic': 'physics-and-chemistry-10-2'},
+ 'Q10': {'question': 'Explain the underlined terms.',
+         'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide (NaOH).'],
+         'picture': False,
+         'qfigure': {'page': 9,
+                     'rect': (82, 53, 510, 73),
+                     'alt': 'The paper’s titration sentence, with standardise and solution underlined.'}},
+ 'Q10(i)': {'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
+                     '(NaOH).',
+                     'Figure 15 shows some equipment which the student used.'],
+            'picture': False,
+            'qfigure': {'page': 9,
+                        'rect': (421, 72, 551, 280),
+                        'alt': 'Figure 15: apparatus A is a graduated tube with a tap, B has a central bulb '
+                               'marked 20 cm³, and C is a conical vessel.'}},
+ 'Q10(ii)': {'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
+                      '(NaOH).',
+                      'Figure 15 shows some equipment which the student used.'],
+             'picture': False,
+             'qfigure': {'page': 9,
+                         'rect': (421, 72, 551, 280),
+                         'alt': 'Figure 15: apparatus A is a graduated tube with a tap, B has a central bulb '
+                                'marked 20 cm³, and C is a conical vessel.'}},
+ 'Q10(iii)': {'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
+                       '(NaOH).',
+                       'Figure 15 shows some equipment which the student used.'],
+              'rows': [('any', [[0, 1]], 2, [6, 3], {'sep': ','})],
+              'picture': False,
+              'qfigure': {'page': 9,
+                          'rect': (421, 72, 551, 280),
+                          'alt': 'Figure 15: apparatus A is a graduated tube with a tap, B has a central '
+                                 'bulb marked 20 cm³, and C is a conical vessel.'}},
+ 'Q10(vi)': {'question': 'Calculate the molarity of the sodium hydroxide solution.',
+             'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
+                      '(NaOH).',
+                      'The student recorded that 20 cm³ of sodium hydroxide (NaOH) solution was neutralised '
+                      'by 18.7 cm³ of 1.5 M hydrochloric acid (HCl) solution.',
+                      'The chemical equation for this titration is: HCl + NaOH → NaCl + H₂O'],
+             'rows': [('region', 17, [(56, 638, 190, 668)], 3),
+                      ('region', 17, [(56, 685, 190, 715)], 3),
+                      ('pt', 4, 3)],
+             'picture': False,
+             'solution': {'page': 17,
+                          'rect': (56, 638, 190, 731),
+                          'alt': 'The scheme’s three calculation lines: acid quantity, base quantity, and '
+                                 '28.05 ÷ 20 = 1.4(025).'}},
+ 'Q12(a)': {'split': [{'question': 'Define a mole of a substance.',
+                       'rows': [('pt', 0, 3), ('pt', 1, 3)],
+                       'stem': []},
+                      {'question': 'How could you make the hydrogen peroxide decompose faster?',
+                       'rows': [('any', [2], 1, [6], {'sep': ','})],
+                       'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: '
+                                '2H₂O₂ → 2H₂O + O₂']},
+                      {'question': 'Describe a test to confirm that the gas produced is oxygen.',
+                       'rows': [('pt', 4, 6), ('pt', 5, 3)],
+                       'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: '
+                                '2H₂O₂ → 2H₂O + O₂']}],
+            'picture': False,
+            'topic': 'physics-and-chemistry-9-4'},
+ 'Q12(a)(i)': {'question': 'the number of moles of hydrogen peroxide used',
+               'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → '
+                        '2H₂O + O₂',
+                        'If 17 g of hydrogen peroxide were used in this reaction, calculate:',
+                        '[H=1; O=16]'],
+               'picture': False,
+               'topic': 'physics-and-chemistry-9-4'},
+ 'Q12(a)(ii)': {'question': 'the mass of water produced.',
+                'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → '
+                         '2H₂O + O₂',
+                         'If 17 g of hydrogen peroxide were used in this reaction, calculate:',
+                         '[H=1; O=16]'],
+                'picture': False,
+                'topic': 'physics-and-chemistry-9-4'},
+ 'Q12(b)(ii)': {'question': 'What is the purpose of liquid C?',
+                'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.'],
+                'picture': False,
+                'qfigure': {'page': 10,
+                            'rect': (418, 346.5, 580, 531),
+                            'alt': 'Figure 16: a heated flask contains solid A and liquid B, with a thistle '
+                                   'funnel through its stopper; gas passes through liquid C and into an '
+                                   'upright gas jar.',
+                            'labels': [('A', 'the solid in the flask', False),
+                                       ('B', 'the liquid in the heated flask', False),
+                                       ('C', 'the liquid in the wash bottle', True)]}},
+ 'Q12(c)': {'split': [{'question': 'Define the underlined words in terms of electron transfer.',
+                       'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3), ('pt', 3, 3)],
+                       'stem': ['Oxidation and reduction reactions occur in a car battery.'],
+                       'qfigure': {'page': 10,
+                                   'rect': (110, 553, 391, 573),
+                                   'alt': 'The paper’s sentence about a car battery, with Oxidation and '
+                                          'reduction underlined.'}},
+                      {'question': 'Identify (i) the substance oxidised, (ii) the substance reduced, in the '
+                                   'following reaction:',
+                       'rows': [('pt', 4, 6), ('pt', 5, 3)],
+                       'stem': ['PbO + H₂ → Pb + H₂O']},
+                      {'question': 'Describe how the colour of the solution in the beaker changes.',
+                       'rows': [('pt', 6, 3), ('pt', 7, 3)],
+                       'stem': ['A clean iron nail is placed in a beaker containing a solution of copper '
+                                'sulfate.']},
+                      {'question': 'Copy and complete the following reaction which occurs in the beaker: Fe '
+                                   '+ CuSO₄ → ______ + ______',
+                       'rows': [('pt', 8, 3), ('pt', 9, 3)],
+                       'stem': ['A clean iron nail is placed in a beaker containing a solution of copper '
+                                'sulfate.']}],
+            'picture': False,
+            'topic': 'physics-and-chemistry-9-2'}})

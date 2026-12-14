@@ -762,3 +762,185 @@ LEDGER["Q12(d)"]["split"][2]["stem"].extend(['The balanced equation for the prep
  'H2 (g) + ½O₂ (g) → H₂O ₍ₗ₎ ΔH = – 286 kJ mol⁻¹',
  'Ca ₍ₛ₎ + 2C ₍ₛ₎ → CaC₂ ₍ₛ₎ ΔH = – 60 kJ mol⁻¹',
  'Ca ₍ₛ₎ + H2 (g) + O₂ (g) → Ca(OH)₂ ₍ₛ₎ ΔH = – 985 kJ mol⁻¹'])
+
+# Codex final text and formula review — 14 December 2026.
+# Every region is a source rectangle, read by the formula-aware PDF reader.
+LEDGER['Q2(ii)']['split'][0]['rows'].append(('rp',1,6,{'route':'formula'}))
+LEDGER['Q2(ii)']['split'][4]['rows'][-1] = ('region',6,[(55,630,540,665),(55,665,150,680)],3)
+LEDGER['Q3(d)']['rows'][-1] = ('region',8,[(55,690,540,720),(55,720,350,738)],3,{'note':'[approximate method …maximum 6]'})
+LEDGER['Q3(e)(ii)']['rows'][-1] = ('region',9,[(55,226,240,255)],3)
+LEDGER['Q5(i)']['rows'][1] = ('region',12,[(55,355,275,385)],3)
+LEDGER['Q5(iii)']['split'][2]['rows'][0] = ('region',13,[(55,272,205,310)],3)
+LEDGER['Q8(c)']['split'][3]['rows'] = [('region',21,[(55,76.5,300,92)],3,{'unit':'Q8(c)(ii)'})]
+LEDGER['Q4(b)']['split'][3].update(stem=[_FIG6,_Q4DATA,_Q4GRAPH],qfigure=_Q4TABLE)
+_alpha = LEDGER['Q6(d)']['split']
+_alpha[:1] = [dict(stem=[_PO],question='What is an alpha particle?',rows=[('pt',0,3),('pt',1,3)],note='The scheme prints a heading of 3 but two answer lines priced …3; with the following 3-mark ask these make the paper’s subtotal of 9.'),dict(stem=[_PO],question='How far can alpha particles penetrate air?',rows=[('pt',2,3,{'note':0})])]
+for _g in _alpha: _g.pop('by_mark',None)
+LEDGER.update({'Q9(a)': {'split': [{'question': 'Define (i) a weak acid,',
+                      'rows': [('pt', 0, 3), ('pt', 1, 3)],
+                      'stem': [],
+                      'roman': 'i'},
+                     {'question': 'a strong base, according to the Brønsted-Lowry theory.',
+                      'rows': [('pt', 0, 3, {'unit': 'Q9(a)(ii)'})],
+                      'stem': ['Define'],
+                      'roman': 'ii'},
+                     {'question': 'What is the conjugate base of CH₃COOH?',
+                      'rows': [('pt', 1, 3, {'unit': 'Q9(a)(ii)'})],
+                      'stem': [],
+                      'at': 'Q9(a)'},
+                     {'question': 'Is this conjugate base weak or strong? Justify your answer.',
+                      'rows': [('pt', 2, 3, {'unit': 'Q9(a)(ii)'})],
+                      'stem': ['What is the conjugate base of CH₃COOH?'],
+                      'at': 'Q9(a)'}],
+           'picture': False,
+           'topic': 'physics-and-chemistry-9-3'},
+ 'Q9(b)': {'split': [{'question': 'Define pH.', 'rows': [('pt', 0, 3)], 'stem': []},
+                     {'question': 'Calculate the pH of the 0.12 M potassium hydroxide solution.',
+                      'rows': [('pt', 1, 3), ('pt', 2, 3)],
+                      'stem': []}],
+           'picture': False,
+           'topic': 'physics-and-chemistry-9-3'},
+ 'Q9(d)': {'split': [{'question': 'What is an acid-base indicator?', 'rows': [('pt', 0, 6)], 'stem': []},
+                     {'question': 'Name a suitable indicator for this titration.',
+                      'rows': [('pt', 1, 3)],
+                      'stem': ['Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution '
+                               'of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M '
+                               'standard solution of potassium hydroxide, which is a strong base, using a '
+                               'suitable indicator. One rough and two accurate titrations were carried out.',
+                               'The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ '
+                               '22.3 cm³',
+                               'The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK '
+                               '+ H₂O']},
+                     {'question': 'State the colour change observed in the conical flask at the end point of '
+                                  'this titration.',
+                      'rows': [('pt', 2, 3), ('pt', 3, 3, {'note': 0})],
+                      'stem': ['Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution '
+                               'of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M '
+                               'standard solution of potassium hydroxide, which is a strong base, using a '
+                               'suitable indicator. One rough and two accurate titrations were carried out.',
+                               'The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ '
+                               '22.3 cm³',
+                               'The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK '
+                               '+ H₂O']}],
+           'picture': False,
+           'topic': 'physics-and-chemistry-9-3'},
+ 'Q9(e)(i)': {'stem': ['Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of '
+                       'diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution '
+                       'of potassium hydroxide, which is a strong base, using a suitable indicator. One '
+                       'rough and two accurate titrations were carried out.',
+                       'The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³',
+                       'The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O',
+                       'Calculate the concentration of CH₃COOH in the diluted vinegar solution in:',
+                       '[H = 1; C = 12; O = 16]'],
+              'rows': [('pt', 0, 3),
+                       ('region', 23, [(55, 105, 435, 138)], 3),
+                       ('region', 23, [(55, 140, 350, 170)], 3)],
+              'picture': False},
+ 'Q9(e)(ii)': {'stem': ['Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of '
+                        'diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard '
+                        'solution of potassium hydroxide, which is a strong base, using a suitable '
+                        'indicator. One rough and two accurate titrations were carried out.',
+                        'The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³',
+                        'The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O',
+                        'Calculate the concentration of CH₃COOH in the diluted vinegar solution in:',
+                        '[H = 1; C = 12; O = 16]'],
+               'picture': False},
+ 'Q8(b)(iii)': {'split': [{'question': 'excited state.',
+                           'rows': [('pt', 0, 3)],
+                           'stem': ['Explain the following terms used in Bohr’s model of the hydrogen '
+                                    'atom:']},
+                          {'question': 'What happens when an electron in an excited state in an atom falls '
+                                       'to a lower energy state?',
+                           'rows': [('pt', 1, 6, {'note': 0})],
+                           'stem': [],
+                           'at': 'Q8(b)'},
+                          {'question': 'Describe how to carry out a flame test on a salt of element 11.',
+                           'rows': [('pt', 2, 3), ('pt', 3, 3), ('pt', 4, 3)],
+                           'stem': [],
+                           'at': 'Q8(b)',
+                           'note': 'The scheme prints a 4×3 heading but only three answer lines, each priced '
+                                   '…3. These nine marks make the paper’s total of 24 for Q8(b).'}],
+                'picture': False},
+ 'Q10(a)': {'split': [{'question': 'Place the metals iron, silver, sodium and magnesium in the order they '
+                                   'occur in the electrochemical series.',
+                       'rows': [('pt', 0, 6, {'note': 0})],
+                       'stem': []},
+                      {'question': 'Explain why everyday objects are rarely made of magnesium and never made '
+                                   'of sodium.',
+                       'rows': [('pt', 1, 3)],
+                       'stem': []}],
+            'picture': False},
+ 'Q10(d)': {'question': 'Explain why a piece of magnesium ribbon wound tightly around an iron key, as shown '
+                        'in Figure 14, protects the key from corrosion.'},
+ 'Q10(e)': {'split': [{'question': 'What is electrolysis?', 'rows': [('pt', 0, 3), ('pt', 1, 3)], 'stem': []},
+                      {'question': 'State Faraday’s first law of electrolysis.',
+                       'rows': [('pt', 2, 3), ('pt', 3, 3)],
+                       'stem': []},
+                      {'question': 'Write balanced equations for the reactions at the cathode and at the '
+                                   'anode.',
+                       'rows': [('pt', 4, 3), ('pt', 5, 3)],
+                       'stem': ['A second identical iron key is electroplated with silver to protect it from '
+                                'corrosion using an electrolysis arrangement as shown in Figure 15.'],
+                       'qfigure': {'page': 8,
+                                   'rect': (375, 296, 569, 480),
+                                   'alt': 'Figure 15: a silver electrode labelled Ag and an iron key '
+                                          'labelled Fe are immersed in AgNO₃ solution; a battery and ammeter '
+                                          'complete the circuit.'}},
+                      {'question': 'the charge that flows',
+                       'rows': [('pt', 6, 3, {'note': 0})],
+                       'stem': ['A second identical iron key is electroplated with silver to protect it from '
+                                'corrosion using an electrolysis arrangement as shown in Figure 15.',
+                                'A current of 1.93 A is passed through the silver nitrate solution for 2.5 '
+                                'minutes.',
+                                'Calculate:'],
+                       'roman': 'i'}],
+            'picture': False},
+ 'Q10(e)(ii)': {'question': 'the mass of silver plated on the key.',
+                'stem': ['A second identical iron key is electroplated with silver to protect it from '
+                         'corrosion using an electrolysis arrangement as shown in Figure 15.',
+                         'A current of 1.93 A is passed through the silver nitrate solution for 2.5 minutes.',
+                         'Calculate:',
+                         '[Ag = 108; 1 faraday = 96 485 C]'],
+                'picture': False},
+ 'Q12(a)': {'split': [{'question': 'Define electronegativity.',
+                       'rows': [('pt', 0, 3), ('pt', 1, 3)],
+                       'stem': []},
+                      {'question': 'Explain the general increase in electronegativity values across a period '
+                                   'in the periodic table.',
+                       'rows': [('pt', 2, 3), ('pt', 3, 3)],
+                       'stem': []}],
+            'picture': False},
+ 'Q12(a)(ii)': {'split': [{'question': 'carbon and hydrogen.',
+                           'rows': [('pt', 0, 3, {'note': 0})],
+                           'stem': ['Use electronegativity values to predict the type of bond in the '
+                                    'simplest compound of:']},
+                          {'question': 'Which of these two compounds occurs in crystalline form?',
+                           'rows': [('pt', 1, 2)],
+                           'stem': ['Use electronegativity values to predict the type of bond in the '
+                                    'simplest compound of: magnesium and oxygen carbon and hydrogen.'],
+                           'at': 'Q12(a)'},
+                          {'question': 'What type of crystal is formed? (Refer to formulae and tables '
+                                       'booklet, p.81.)',
+                           'rows': [('pt', 2, 2)],
+                           'stem': ['Use electronegativity values to predict the type of bond in the '
+                                    'simplest compound of: magnesium and oxygen carbon and hydrogen.',
+                                    'Which of these two compounds occurs in crystalline form?'],
+                           'at': 'Q12(a)'}],
+                'picture': False},
+ 'Q12(b)(ii)': {'split': [{'question': 'Use the electron pair repulsion theory to explain: (i) the shape of '
+                                       'an ammonia molecule, (ii) the bond angle in an ammonia molecule.',
+                           'rows': [('pt', 0, 3), ('pt', 1, 3), ('any', [[2, 3]], 1, [2], {'sep': ','})],
+                           'stem': [],
+                           'roman': 'i',
+                           'span': 'ii'},
+                          {'question': 'Does an ammonia molecule have a dipole moment? Justify your answer.',
+                           'rows': [('pt', 5, 3), ('pt', 6, 3)],
+                           'stem': [],
+                           'at': 'Q12(b)'},
+                          {'question': 'Account for the difference in shape between an ammonia molecule and '
+                                       'a boron trifluoride molecule.',
+                           'rows': [('any', [[7, 8]], 1, [2], {'sep': '/'})],
+                           'stem': [],
+                           'at': 'Q12(b)'}],
+                'picture': False}})
+LEDGER['Q8(b)(iii)']['split'][2].update(stem=[_FIG13S],qfigure=_FIG13)

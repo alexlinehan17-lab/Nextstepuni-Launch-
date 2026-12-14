@@ -152,6 +152,23 @@ def _piece(text, opts):
     return text
 
 
+def _table_cells(scheme, u, page, boxes, formula=False):
+    """Lift table cells with their printed headers; coordinates never supply answer text."""
+    if scheme is None or page not in u.pages:
+        raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
+    pg = scheme.doc[page - 1]
+    texts = []
+    for box in boxes:
+        rect = PCC.PS.fitz.Rect(box)
+        if rect.is_empty or not pg.rect.contains(rect):
+            raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
+        text = PCC.PS.region_text(pg, box, inside=True, glyphs=scheme.glyphs, single_line=formula).strip()
+        if not text:
+            raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+        texts.append(text)
+    return (' ' if formula else ' — ').join(texts)
+
+
 def ledger_rows(u, spec, units=None, scheme=None):
     """Rows for a unit from its ledger entry (see the module docstring). In a split card (Sitting._ledger_split) a
     row's opts may name another unit whose lines it reads, {'unit': 'Q12(b)(iii)'}: a roman printed inline in the
@@ -189,6 +206,8 @@ def ledger_rows(u, spec, units=None, scheme=None):
             sels, claim, steps = item[1], item[2], item[3]
 
             def one(x):
+                if isinstance(x, dict) and 'cells' in x:
+                    return _table_cells(scheme, u, x['page'], x['cells'])
                 # (F8) An option may be a line of another part of the same letter, {'unit': 'Q12(b)', 'line': 3}: one
                 # closing ("first correct…9, second correct…3") prices answers the scheme prints under two parts,
                 # "State (i) one physical property of CO₂," (a further ask of Q12(b)) and "(ii) one chemical property
@@ -204,7 +223,11 @@ def ledger_rows(u, spec, units=None, scheme=None):
             lines = [one(x) for x in sels]
             # (The scheme's margin closing glued to a line, "... tasteless, etc  any one" (S4), is no option's words.)
             lines = [re.sub(r'\s+any\s+(?:one|two|three|four)\s*$', '', t) for t in lines]
-            if opts.get('sep'):
+            table_options = all(isinstance(x, dict) and 'cells' in x for x in sels)
+            if table_options:
+                # Commas or alternatives inside a table cell stay in that option.
+                opt_list = lines
+            elif opts.get('sep'):
                 opt_list = []
                 for t in lines:
                     opt_list += [o.strip(' /') for o in re.split(r'\s*' + re.escape(opts['sep']) + r'\s*', PCC.strip_any(t))
@@ -212,6 +235,8 @@ def ledger_rows(u, spec, units=None, scheme=None):
             else:
                 opt_list = PCC.options_of(lines)
             r = {'kind': 'anyN', 'options': opt_list, 'claim': claim, 'steps': steps, 'lines': lines}
+            if table_options:
+                r['joined'] = True
             if any(isinstance(x, (list, tuple)) and any(isinstance(p, int) and isinstance(q, int) and q != p + 1
                                                         for p, q in zip(x, x[1:])) for x in sels):
                 # (R7) An option joining lines the scheme does not print together (2015 Ordinary Q3: the rays' line and
@@ -224,27 +249,22 @@ def ledger_rows(u, spec, units=None, scheme=None):
                 r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
                               [a for a in u.answers if a.note][opts['note']].text]
             rows.append(r)
-        elif kind == 'cells':
+        elif kind in ('cells', 'region'):
             # A completed table: select its printed row/column headers and
             # answer cell by PDF rectangles. Each cell remains a scored row;
             # the ledger supplies coordinates, never replacement answer text.
             page, boxes, marks = item[1:4]
-            if scheme is None or page not in u.pages:
-                raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
-            pg = scheme.doc[page - 1]
-            texts = []
-            for box in boxes:
-                rect = PCC.PS.fitz.Rect(box)
-                if rect.is_empty or not pg.rect.contains(rect):
-                    raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
-                text = PCC.PS.region_text(pg, box, inside=True, glyphs=scheme.glyphs).strip()
-                if not text:
-                    raise ValueError(f'{u.label}: empty table cell rectangle {box}')
-                texts.append(text)
-            rows.append({'kind': 'point', 'text': ' — '.join(texts), 'marks': marks, 'joined': True})
+            r = {'kind': 'point', 'text': _table_cells(scheme, u, page, boxes, formula=kind == 'region'), 'marks': marks, 'joined': True}
+            if 'route' in opts:
+                r['route'] = opts['route']
+            if 'note' in opts:
+                r['notes'] = [opts['note']]
+            rows.append(r)
         elif kind == 'rp':
             # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
             r = {'kind': 'point', 'text': _piece(u.reprint[item[1]][1], opts), 'marks': item[2]}
+            if 'route' in opts:
+                r['route'] = opts['route']
             if 'note' in opts:
                 r['notes'] = [opts['note']]
             rows.append(r)
@@ -1697,6 +1717,17 @@ class Sitting:
                           'marks': sum(r['marks'] for r in grp), 'route': name,
                           'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
                                                            f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+                if self.year <= 2013:
+                    # The existing criterion-parts controls preserve every
+                    # printed award when alternative routes exceed six rows.
+                    # Gate to this pending batch; shipped sittings stay exact.
+                    awards = {0}
+                    for part in grp:
+                        awards |= {n + part['marks'] for n in list(awards)}
+                    joined.update(kind='criterion', permittedMarks=sorted(awards),
+                                  parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
+                                          'marks': part['marks'], 'permittedMarks': [0, part['marks']]}
+                                         for j, part in enumerate(grp, 1)])
                 at = out.index(grp[0])
                 out = [r for r in out if r not in grp]
                 out.insert(at, joined)

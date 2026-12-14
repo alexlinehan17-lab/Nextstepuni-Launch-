@@ -17,7 +17,7 @@ P = 'physics-and-chemistry-'
 _FIG1 = {'page': 2, 'rect': (365, 160, 560, 360),
          'alt': 'Figure 1: a child in the air above a round trampoline, arms raised, with an arrow pointing straight up '
                 'beside the child.'}
-_FIG2 = {'page': 2, 'rect': (420, 420, 560, 605),
+_FIG2 = {'page': 2, 'rect': (420, 405, 560, 605),
          'alt': 'Figure 2: a straight vertical wire passing through the middle of a flat horizontal card, with an arrow '
                 'on the wire pointing up.'}
 
@@ -34,7 +34,7 @@ _Q2EXP = ('Figure 3 shows an arrangement of two trolleys on a sloped track that 
           'conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that '
           'was stationary. Both trolleys then moved together at a new constant velocity.')
 _Q2DATA = 'The mass of trolley B was increased and the process was repeated. The following data were obtained:'
-_Q3TABLE = {'page': 3, 'rect': (85, 612, 500, 658),
+_Q3TABLE = {'page': 3, 'rect': (82, 612, 500, 658),
             'alt': 'The paper\'s table: i/degrees 10.0, 20.0, 30.0, 40.0, 50.0, 60.0, 70.0; r/degrees 7.0, 13.0, 19.5, '
                    '25.0, 31.0, 35.0, 39.0.'}
 _Q3A = 'Refraction occurs when light changes direction as it passes from one medium into another.'
@@ -262,7 +262,7 @@ LEDGER = {
          'rows': [('pt', 11, 3),
                   ('pt', 12, 3, {'note': 'The scheme draws the diagram, shown below, and a second arrangement marked '
                                          '"(–1)".'})],
-         'solution': {'page': 7, 'rect': (50, 347, 545, 550),
+         'solution': {'page': 7, 'rect': (50, 346, 545, 550),
                       'alt': 'The marking scheme\'s two lines, "ray enters short side of prism at right angles …3" and '
                              '"ray leaves short side at right angles …3", and its diagram: a ray enters one short side '
                              'of a right-angled prism at right angles, is reflected at the long side and leaves '

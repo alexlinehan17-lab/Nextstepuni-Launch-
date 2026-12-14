@@ -46,7 +46,7 @@ _FIG1 = {'page': 2, 'rect': (392, 282, 545, 386),
          'alt': 'Figure 1: five parallel rays, each with an arrow, travel to the right and meet a tall lens drawn '
                 'bulging outwards on both faces; after the lens the rays close in, cross at a point marked F and '
                 'spread out again.'}
-_FIG2 = {'page': 2, 'rect': (365, 430, 545, 502),
+_FIG2 = {'page': 2, 'rect': (365, 430, 575, 502),
          'alt': 'Figure 2: two identical waves drawn one above the other, in step with each other; an arrow points '
                 'from them to a single wave of the same wavelength and about twice the height.'}
 _FIG3 = {'page': 2, 'rect': (433, 608, 548, 724),
@@ -78,11 +78,12 @@ _Q5TERMS = {'page': 4, 'rect': (98, 353, 510, 378),
 _FIG7 = {'page': 4, 'rect': (372, 434, 524, 531),
          'alt': 'Figure 7: a circuit diagram. A battery marked 12 V in the top wire, and in the bottom wire two lamps '
                 'one after the other, each marked 3 Ω.'}
-_FIG8 = {'page': 4, 'rect': (357, 625.6, 522, 721.5),
+_FIG8 = {'page': 4, 'rect': (357, 620, 522, 723),
+         'holes': [(357, 704, 402, 721), (357, 620, 386, 625.6), (492, 620, 522, 625.6)],
          'alt': 'Figure 8: a transformer drawn as a square grey frame with a square hole. A is a line to the wire wound '
                 'round the left-hand side of the frame, which has two leads; B is a line to the wire wound round the '
                 'right-hand side, with fewer turns and two leads; C is a line to the grey frame at its lower right. '
-                'The last word of the paper\'s sentence beside the figure, "supply.", shows at the lower left.',
+                'The grey frame is continuous around the coils.',
          'labels': [('A', 'the part on the left-hand side of the frame, between the two leads on the left', True),
                     ('B', 'the part on the right-hand side of the frame, between the two leads on the right', True),
                     ('C', 'the grey frame itself', True)]}
@@ -262,7 +263,7 @@ LEDGER = {
     # ---------------------------------------------------------------- Q3 --
     # Six asks, each its own tariff ("2×3, 2×3"; "6, 6", "any two… 2×6"; "4×3", the scheme's completed figure shown;
     # "4×3", the calculation set as fractions the text layer garbles and a scale diagram, "/" between them on each
-    # line; "6"; "4×3", two tables the reader does not read as lines: an 'ask' row, the tables shown).
+    # line; "6"; "4×3", two tables, each a menu of printed statements priced any four at 3 marks).
     'Q3': {'split': [
         {'question': 'State the laws of reflection of light.',
          'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0}), ('pt', 2, 3), ('pt', 3, 3, {'note': 2})],
@@ -277,7 +278,7 @@ LEDGER = {
          'note': 'The scheme draws the completed figure, shown below, and adds "[ray between mirrors not vertical '
                  '(–1)]".',
          'qfigure': _FIG5,
-         'solution': {'page': 7, 'rect': (398, 298, 522, 456),
+         'solution': {'page': 7, 'rect': (398, 298, 523.5, 456),
                       'alt': 'The marking scheme\'s Figure 5 completed: the ray of light travels level to the left and '
                              'strikes the top mirror, is reflected straight down to the bottom mirror, and is '
                              'reflected level to the left towards X; each part of the ray carries an arrow.'},
@@ -303,8 +304,40 @@ LEDGER = {
         {'stem': [_F5S, _F6S],
          'question': 'Give two differences between this image formed in the concave mirror and an image of an object '
                      'formed when using a periscope.',
-         'rows': [('ask', 12, {'note': 'This row is the scheme\'s two tables of differences, shown below: one for each '
-                                       'way of reading "this image", each priced "any four …4×3".'})],
+         'rows': [('any',
+           [{'page': 8, 'cells': [(43, 133, 166, 147), (43, 146, 262, 160)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 146, 527, 160)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 159, 262, 186)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 159, 527, 186)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 185, 262, 199)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 185, 527, 199)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 198, 262, 212)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 198, 527, 212)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 212, 262, 225.5)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 212, 527, 225.5)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 225.5, 262, 251)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 225.5, 527, 251)]},
+            {'page': 8, 'cells': [(43, 133, 166, 147), (43, 251, 262, 265)]},
+            {'page': 8, 'cells': [(295, 133, 392, 147), (295, 251, 527, 265)]}],
+           4,
+           [3, 3, 3, 3],
+           {'route': 'diagram or real image',
+            'note': 'The scheme prices this table “any four …4×3”; each selected printed statement earns 3 marks.'}),
+          ('any',
+           [{'page': 8, 'cells': [(43, 341, 166, 355), (43, 354.5, 264, 368)]},
+            {'page': 8, 'cells': [(295, 341, 392, 355), (295, 354.5, 527, 368)]},
+            {'page': 8, 'cells': [(43, 341, 166, 355), (43, 394, 264, 420)]},
+            {'page': 8, 'cells': [(295, 341, 392, 355), (295, 394, 527, 420)]},
+            {'page': 8, 'cells': [(43, 341, 166, 355), (43, 420, 264, 433.5)]},
+            {'page': 8, 'cells': [(295, 341, 392, 355), (295, 420, 527, 433.5)]},
+            {'page': 8, 'cells': [(43, 341, 166, 355), (43, 433.5, 264, 447)]},
+            {'page': 8, 'cells': [(295, 341, 392, 355), (295, 433.5, 527, 447)]},
+            {'page': 8, 'cells': [(43, 341, 166, 355), (295, 341, 392, 355), (270, 368, 305, 381.5)]},
+            {'page': 8, 'cells': [(43, 341, 166, 355), (295, 341, 392, 355), (274, 381.5, 302, 394.5)]}],
+           4,
+           [3, 3, 3, 3],
+           {'route': 'use or virtual image',
+            'note': 'The scheme gives this alternative reading of “this image”, also “any four …4×3”.'})],
          'solution': {'page': 8, 'rect': (37, 104, 548, 472),
                       'alt': 'The marking scheme\'s two tables, each with the columns Image in concave mirror and '
                              'Image in Periscope. First, where candidate takes ‘this image’ to refer to the diagram or '

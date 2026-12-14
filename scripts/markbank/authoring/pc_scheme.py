@@ -497,7 +497,7 @@ class Unit:
 
 
 
-def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, own_line=False):
+def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, own_line=False, single_line=False):
     """The text inside `clip` read as one line: every stacked fraction written
     numerator/denominator (bracketed when either holds more than one term),
     raised type as superscript, lowered as subscript. Built from the page's
@@ -539,8 +539,11 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
     def line_of(items):
         if not items:
             return ''
-        main = max(items, key=lambda s: (s['size'], len(s['t'].strip())))
+        bodies = [s for s in items if not s.get('frac')] if single_line else items
+        main = max(bodies or items, key=lambda s: (s['size'], len(s['t'].strip())))
         base, size = main['base'], main['size']
+        if single_line and bodies:
+            base = max(s['base'] for s in bodies if s['size'] >= 0.85 * size)
         out = []
         prev = None
         for s in sorted(items, key=lambda s: s['x0']):
@@ -600,6 +603,29 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
                       'y1': bar.y1 + 4, 'base': bar.y1 + 3.5, 'size': max(spans[i]['size'] for i in num + den) + 3,
                       'frac': True})
     rest = [s for i, s in enumerate(spans) if i not in used]
+    if single_line:
+        # Explicit ledger regions contain ONE typeset formula line. Its fraction
+        # baselines need not match the surrounding equals signs. Read in x order,
+        # keeping the fraction tokens already reconstructed from the PDF's bars.
+        # Word's Equation Editor draws a radical as three connected strokes;
+        # it has no text glyph. Recognise that shape beside a fraction only.
+        strokes = [item[1:] for d in page.get_drawings() for item in d['items']
+                   if item[0] == 'l' and rect.contains(item[1]) and rect.contains(item[2])]
+        near = lambda a, b: abs(a.x - b.x) < 0.7 and abs(a.y - b.y) < 0.7
+        for a, b in strokes:
+            if not (0 < b.x - a.x < 4 and -3 < b.y - a.y < 0):
+                continue
+            for c, d in strokes:
+                if not (near(b, c) and 0 < d.x - c.x < 5 and d.y - c.y > 4):
+                    continue
+                for e, f in strokes:
+                    if not (near(d, e) and 0 < f.x - e.x < 6 and e.y - f.y > d.y - c.y):
+                        continue
+                    for s in rest:
+                        if s.get('frac') and 0 <= s['x0'] - f.x < 5 and f.y < s['y0'] < s['y1'] < e.y:
+                            s['t'] = '√(' + s['t'] + ')'
+                            s['x0'] = a.x
+        return line_of(rest)
     # Printed lines are made by the full-size type (and the fractions); raised
     # and lowered type then joins the line whose baseline is nearest.
     big = max((s['size'] for s in rest if s.get('frac') is None), default=0)
@@ -689,6 +715,22 @@ class Scheme:
             for pno in range(1, self.doc.page_count + 1):
                 self.rows += rows_of([s for s in segs if s.page == pno])
         self.units = self._units()
+        if (year, level, deferred) == (2010, 'hl', False):
+            # Q8(b)(iii), scheme p20: the flame-test heading says 4×3,
+            # but exactly three answer lines carry …3. Those nine marks make
+            # the paper's Q8(b) total of 24. Expose the actual printed cells
+            # so the three separately priced asks can remain separate cards.
+            u = next(u for u in self.units if u.label == 'Q8(b)(iii)')
+            priced = [a for a in u.answers if not a.note][2:]
+            assert u.tariffs == ['3', '6', '4×3'] and [a.cell for a in priced] == ['…3'] * 3
+            u.tariffs[-1] = ', '.join(a.cell.removeprefix('…') for a in priced)
+            # Q6(d), scheme p17: the definition heading says 3, while
+            # its two answer lines each print …3. The next ask prints 3;
+            # together they make the paper's subtotal of 9.
+            u = next(u for u in self.units if u.label == 'Q6(d)')
+            priced = [a for a in u.answers if not a.note][:2]
+            assert u.tariffs[:2] == ['3', '3'] and [a.cell for a in priced] == ['…3'] * 2
+            u.tariffs[0] = ', '.join(a.cell.removeprefix('…') for a in priced)
         if (year, level, deferred) == (2010, 'ol', False):
             # Q8(ii) prints no heading tariff; its two definition lines each
             # carry …3. Expose that printed run to the ledger's ask splitter.
