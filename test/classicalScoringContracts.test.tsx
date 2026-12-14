@@ -1,8 +1,7 @@
 import React from 'react';
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
@@ -18,13 +17,13 @@ vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new
 afterEach(cleanup);
 const cards = [...fixtures.named, ...fixtures.choices];
 const scheme = (card: typeof cards[number]) => comparableScheme(readFileSync(
-  new URL(`../examiner-reports/classical-studies/schemes/${card.year}-${card.level === 'higher' ? 'hl' : 'ol'}.md`, import.meta.url), 'utf8'));
+  resolve(__dirname, `../examiner-reports/classical-studies/schemes/${card.year}-${card.level === 'higher' ? 'hl' : 'ol'}.md`), 'utf8'));
 const runtime = <T,>(card: T) => ({ source: 'sec', specVersion: 'fixture', paperFileid: null,
   schemeCitation: 'Source-format compatibility fixture; not a released card.', ...card });
 
 describe('Classical named criteria and selected complete responses', () => {
   it('builds the 27 reviewed rubric fixtures in isolated output without touching live decks', () => {
-    const root = fileURLToPath(new URL('../', import.meta.url));
+    const root = resolve(__dirname, '..');
     const scratch = mkdtempSync(join(tmpdir(), 'classical-builder-'));
     const isolated = new Set(['scripts', 'scripts/markbank', 'components', 'components/MarkBank',
       'components/MarkBank/cards', 'components/MarkBank/cards/classical-studies']);
