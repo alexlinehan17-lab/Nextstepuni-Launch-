@@ -1,0 +1,376 @@
+# Physics and Chemistry (LC023) — resume note
+
+Lane: Claude worker launched by the control desk (alexlinehan-75), 8 December 2026. Alex: "Let's give Hebrew and
+Physics and Chemistry to this terminal. Get to work". Worktree ~/nsu-design-work/physics-chemistry (sparse; branch
+claude/physics-chemistry-20261208 from main 14e40f859). Card id prefix `pc-`, deck id `physics-and-chemistry`.
+
+## Census (the denominator)
+`python3 scripts/markbank/authoring/paper_census.py physics-and-chemistry` = **3,550 leaf asks over 32 papers**
+(2010-2026, no 2020; the 2022 deferred Higher paper is not yet in the census — see "Deferred").
+Two census fixes so far, both gated to this subject: LETTER_RUNS widened to (r) for every P&C sitting (Q1 and Q7
+run (a)-(o)/(r)); `_i_is_letter` reads a second inline "(i)" inside the block the letter opens (2026 HL Q7(i)).
+Engineering 2010-2020 HL census verified byte-identical under the change.
+
+## Coverage (covered/N) — census N = 3,572 (32 papers 2010-2026; 2022 deferred HL not yet in the census)
+N: 3,550 -> 3,560 (2024 HL sub-letters) -> 3,571 (2022 HL paper misprint "5." for Q4(b)) -> 3,572 (2018 OL Q3,
+which the census had read into Q2). 2018-2026 leaves are fixed from here on (LIVE).
+- LIVE: #564 (10 Dec) 2026 + 2025 = 651; #579 (11 Dec, f231da1e8b, deployed) 2024 + 2023 -> 1,282; #581 (11 Dec,
+  592cc5da5a) 2022, 2021, 2019, 2018 -> **2,204 of 3,572**, 2,464 cards, 0 excluded, 0 orphans.
+- Drafted, NOT written (ledgers on main via #581): 2017 HL 112/113 (171 cards; Q7(i) waits on F5; the BF₃ card is
+  mis-id'd pc-2017-hl-q7-h-i until F5 is fixed), 2017 OL 80/80 (133), 2016 HL 131/132 (166; Q9(d)(iii) waits on F9),
+  2016 OL 93/93 (134; 2 TOTAL lines wait on F1). These four -> PR 4 after the Round 5 reader pass.
+- Not started: 2015-2010 (12 sittings) and the 2022 deferred HL. Reader drafts after pass 3 e.g. 2010 OL 34/67.
+- Known: 2010 HL Q10(e)(ii) census text swallows Q11; 2015 HL Q12(b) "(ii)" line.
+- **Filing fault (not fixed):** write_filing's word scoring files many organic-chemistry asks under
+  "C | Chemical Equations" ("formula" is one of its words), e.g. pc-2018-hl-q7-m, -n-i, -n-ii, -o; and
+  pc-2018-hl-q7-i-2 (acid rain) belongs under Oxides. Fix the scoring (prefer the heading of the card's own syllabus
+  node when unambiguous) and re-file; it moves live cards' Atlas headings, so list them in the live-fix PR.
+
+## Plumbing done on the branch (PR 1)
+deck.ts DECKS loader; build-deck.mjs SUBJECTS entry; test/markBankDeck.test.ts imports + deckSize rows;
+test/markBankServingCounts.test.ts 95 -> 97 decks; atlas model switched on (askTopics.ts MODEL_SUBJECTS) with the
+filing written by pc_all.write_filing() on the Atlas's own 28 exam-topic headings (physicsAndChemistryExamTopics
+pins 28); test/fixtures/atlasModelKnownMisses.json gains P&C (ATLAS_MISSES_WRITE=1: a newly switched-on subject);
+coverage-baseline.json (reconcile.py physics-and-chemistry --baseline write); subjectShowcase.json; pictures
+(build.py --subject physics-and-chemistry, then verify.py; the receipt is merged by
+physics-chemistry/merge_receipt.py (lanes folder; run from the worktree root) because this Mac's paper store lacks Art 2015 sheets).
+Batch-end order: pc_all.py Y L --write (each sitting) -> build-deck -> write_filing -> build-ask-topics ->
+ATLAS_MISSES_WRITE=1 vitest atlasModelChecks -> showcase -> landing ask-topics -> pictures build + verify + merge
+-> reconcile --baseline write -> tests, typecheck, typecheck:test, lint (no local `npm run build`: disk).
+
+## Pipeline (all mine, all new files)
+- pc_scheme.py reads a scheme into units (q, letter, roman, sub): reprint lines, answer lines, mark cells. Two eras:
+  2010-2023 (reprint BOLD + tariff "2×3"; answers regular with "…3") and 2024-2026 (reprint regular; answers bold;
+  cells "[4+2]"/"(4 + 2)"). Stacked fractions are rebuilt by region_text (a/b). glyphmap-physics-and-chemistry.json
+  (derive_glyphs.py --subject) repairs this subject's subset fonts; one survivor hand-settled by looking (U+0D4E = ≈).
+- pc_paper.py lifts the question words from the PAPER by matching the scheme's reprint (contiguity-scored).
+- pc_cards.py prices rows from the cells (runs across sibling parts, any-N menus, "//" halves, wrapped lines);
+  a cell it cannot lay on lines one-to-one across parts becomes ONE questionTotal card at the letter (never split).
+- pc_all.py builds cards + the sitting ledger pc_<year>_<level>.py; --write replaces the sitting in
+  scripts/markbank/authored/physics-and-chemistry.json, regenerates the scheme .md (extract-scheme.py + an
+  appended block of this reader's lines, for the provenance gate) and figures-physics-and-chemistry.json.
+- pc_topics.py files each ask under the syllabus outline (curriculum.ts physics-and-chemistry-x-y): the exam-topic
+  labels have no heading for sound, waves, Doppler, circular motion, the electron or particle physics.
+- Helper brief: HELPER-BRIEF.md in this folder.
+
+## Traps found
+- The 2024-2026 schemes set "//" both as route separator (2026 HL Q2(a)(i)) and between two priced halves of one
+  line (Q3(a)(i)); the reader splits a single line at "//" only when that gives exactly the cell's addends.
+- A non-bold row in an answer area is sometimes an answer (2026 HL Q12(b)(i) "13kg = 13000g [2]"): ledger 'rp'.
+- Chemistry subscripts are set as a separate lower row; region_text attaches small type to the nearest full line.
+- Paper lift must be contiguous: "Identify compound F." matched inside "Identify a suitable catalyst ... compound F".
+
+
+## Decisions (recorded 10 Dec 2026)
+- **Lift is deterministic** (pc_paper anchors sorted by rarity then reprint order). Check any reader change under
+  PYTHONHASHSEED=0 and 1 against the authored deck: repro script logic is in scratchpad/pc/repro.py (copy below).
+- **SEC rewording ("SI" vs "S.I.")**: threshold stays 0.85; settle in the sitting ledger with 'question' (a
+  token fold broke _text's token-to-text mapping, tried and reverted).
+- **Older letters with several separately priced asks and printed subtotals** (2010 HL Q4(a): (6)+(12)+(6)):
+  R7 says split where the scheme gives separate marks. Decision: SPLIT, one card per printed subtotal group,
+  ids: the letter's plain id first (pc-2010-hl-q4-a), then -2, -3 (as Biology's bio-2024-hl-q14-c-iv / -c-iv-2;
+  no 2010-2023 card is live, so no live id moves), refs "2010 HL Q4(a) — <the ask's first words, lifted>" (the
+  build keeps an em-dash suffix as a distinct item and reconcile reads the letter).
+  BUILT 10 Dec (commit 91bb300266, Sitting._split, 2010-2023 schemes only): a card per subtotal only where every
+  printed figure agrees (each reprinted ask has one tariff and they add up in order to the paper's subtotals;
+  each row comes from one ask's lines; each ask lifts from the paper on its own). It applies at BOTH levels
+  (Ordinary prints more of them): 124 leaves hold 2+ subtotals; 20 letters split into 62 cards; refused letters
+  stay one card and print an UNSPLIT line with the reason. Any ledger entry for a letter turns its split off.
+  A split card keeps the letter's page picture. RULING (coordinator, 10 Dec evening): where one subtotal group
+  holds several asks the scheme prices each with its own tariff, each such ask is its own card (R7; CARD-STANDARD
+  5's Biology two-asks-marked-3-each example), never straddling a paper subtotal; fall back to one card per
+  subtotal group, then to one card, where the evidence tests fail. Reader pass 3 builds this plus a ledger `split`
+  key for units the automatic split refuses. Open: a group whose ask leans on the previous ask ("…cannot
+  be deflected by these means?", 2016 OL Q6(b)-5) does not get that ask as its stem yet.
+- **An unnumbered ask after the last roman but before the total** is carded with that roman (census files it there).
+- **RULINGS 11 Dec (coordinator):** (1) An ask that only points back ("Explain your answer.", "Give a reason for
+  your answer.", "Justify…") stays on the card of the ask it explains as its own priced rows, unless the paper prints
+  a subtotal between them (pc_all does this since 11 Dec). (2) Romans printed inside one sentence ("Define (i)
+  atomic number, (ii) atomic mass") are separate printed parts: one card per roman wherever the scheme's marks lay
+  on each roman one to one (its own tariff, or "N×M" with N = the number of romans); otherwise one joint card on
+  the printed total, never divided (CARD-STANDARD 5: chem-2020-hl-q4-d-i-ii is the wrongly bundled example).
+  Confirmed on pass 4's questions (11 Dec): a short item whose two romans carry "…3" each is two 3-mark cards
+  (2021 HL Q7(a), 2022 HL Q1(b): each answer line prints its own …3); asks printed after inline romans stay with the
+  last roman where the census counts the romans, at the letter where the census holds the letter whole; a tariff
+  printed over asks carded in different places uses the ledger key 'shared' (2018 OL Q6(c)); where two printed
+  figures disagree, the card follows the tariff and its note quotes both (2019 OL Q12(c), CARD-STANDARD 10i).
+- Ledger keys added by passes 3-4 (see scratchpad r3/ and r4/progress.md): split, groups, 'split': 'asks', unit,
+  roman, at, shared; stem and groups work on joint parts.
+- Era A reader (helper, 9 Dec): 2023 HL 154/169, 2023 OL 127/146, 2021 HL 141/148, 2016 HL 117/132,
+  2013 OL 55/68, 2010 HL 71/84 drafted before ledgers; 88 PROBLEM lines in those six (21 shared cell vs parts'
+  tariffs, 17 rows not matching tariff, 15 reprint not found, 9 romans printed twice, 6 unreadable cell,
+  5 lines with no mark, 4 further ask after the total, 3 shared-card part with no words, 3 singles).
+- 2024 HL: helper C died mid-run (API timeout 9 Dec); its partial ledger is pc_2024_hl.py (untracked) — check it
+  with pc_all.py 2024 hl before redoing.
+- 10 Dec (second worker): ledgers for 2024 HL/OL and 2023 HL/OL drafted by four check-mode helpers (committed on
+  branch claude/pc-2024-20261210). They found ~35 reader defects, listed in READER-DEFECTS-20261210.md (this
+  folder) with examples; reader pass 1 (census sub-letters, newer layout, pc_paper, pc_all) then pass 2 (older
+  layout) fix them before any more ledgers are written, because a reader fix shifts the answer-line numbers that
+  ledgers name.
+- Reader pass 1 (10 Dec, commit 24394b1f48): census 3,550 -> **3,560** (2024 HL sub-letters inside romans now
+  read as the roman's words: 161 -> 171 leaves; 2024 OL Q12(b)(iv) replaces a false Q12(c)(iv)). 2023 HL 169/169,
+  2023 OL 146/146, 2024 HL 171/171, 2024 OL 145/145 in check mode. New ledger keys: `words` (a joint card's words
+  without dissolving the joint), `glue: False`, `stem` (a card's whole stem, each piece lifted at 95%+), and a
+  sitting-level `TOTALS` (a known paper-vs-scheme total mismatch becomes a NOTED line; say it on the card too,
+  CARD-STANDARD 10f: 2023 OL Q10(a) paper (36), scheme 30).
+- **HELD live-card fixes (LIVE_YEARS in pc_paper.py):** pass 1's lift and lead-in fixes (A4, A5/A7, A6, P2, the
+  lead-in dedupe, the caption trim) are switched OFF for 2025 and 2026, because turned on they change 75 live
+  cards (list: scratchpad r1/live-ungated.txt; copy kept in this folder as live-ungated-20261210.txt). Several are
+  real faults now live: 2025 OL Q9(b)(ii) "the inert ‐ + electrodes"; a lead-in printed twice on 2026 OL
+  Q5(a)(iv), 2025 HL Q11(a)(iv), 2025 OL Q10(c)(iii); equations glued into the ask on 2025 HL Q12(c)(i),
+  Q9(c)(iv), 2026 OL Q9(a)(iii); 2026 HL Q7(m) and 2026 OL Q7(l) have picture: True but no page. Plan: a
+  separate live-card fix PR under the standing rulings (ids, conceptIds, marks unchanged; every changed card
+  listed before/after with its page; coordinator review), never mixed into a coverage PR (R11: no live card
+  changes in a coverage merge).
+- **Live display fix (10 Dec, in PR 2):** the app treats a question figure as the printed ask and HIDES the typed
+  question unless `includesPrompt: false` (SessionScreen.tsx ~3090). Every pc_all paper crop (qfigure) is a figure,
+  so pc_all now sets `questionFigureIncludesPrompt: False` (ledger qfigure 'prompt': True for a crop that prints the
+  whole ask). 15 live cards showed a figure and no question (e.g. pc-2026-hl-q4-b-iv); only that field changes.
+- **Six-row cap (test/markBankDeck "structural caps", MAX_ROWS 6):** where routes take a card past six rows,
+  pc_all._rows joins the LAST routes' rows into one row each (scheme lines side by side, printed marks summed, a note
+  giving the split); the first route keeps its split (2023 HL Q2(a)(ii), Q2(b)(v), Q5(b)(i)).
+- **Picture cuts:** test/markBankPicturesOnCard requires every hole < 25% of its region; restructure into separate
+  pieces (figure as its own piece) rather than splitting holes. 25 pc- hand cuts in page-choices.json so far.
+- Local test runs in this sparse worktree fail for OTHER subjects (their figure files are not on disk); judge only
+  physics-and-chemistry lines and the structural-caps test.
+- Dark mode checked 10 Dec on the live 2025/2026 sample (PC1's 11 cards, laptop + phone): looks right (white
+  printed pictures on the dark page, thin-line boxes, scheme drawings only after the reveal). Tool:
+  tools/card-photos with `CARD_THEME=dark CHROME_BIN=<playwright headless_shell> python3 card_photos.py PCDARK
+  after --builds pc --workers 1` (CARD_THEME added to card_photos.py 10 Dec). Cosmetic, live: 2026 HL Q12(a)
+  rows end in the scheme's separators ("… remove //", "positive ion formed /").
+
+## Worker 3 (12 Dec 2026, launched by alexlinehan-75) — state as it goes
+- Branch claude/pc-2016-2017-20261212 (from main 592cc5da5a); WIP pushes to wip/pc-2016-2017-20261212.
+- Reader pass 6 (commit f7cd5cc53c): F1 (ledger LETTERS), F2 (CLOSE_OPEN "according"), F3 (a lower-case line under a
+  short line is a new answer, 2010-2017), F5 (2017 HL Q7(i) the letter), F6/F10 (a lift may open on "½"), F7 (romans
+  that are only question words share the closing), F8 (regular-type tariff beside a bold ask; a further ask's lines
+  after a closing are lines; 'any' options may read another part's line {'unit','line'}; comma-ended closings), F9
+  (a page number is never a decimal's whole part), F11 (paper.py INLINE_SENTENCE_MARKERS 2016 HL), F12 (joint rows
+  lose a trailing "//", 2010-2017), a level "=" between fractions read as "=" (2010-2017). F4 (CambriaMath bold
+  digits) left per sitting (ledger GLYPHS): each sitting's subset differs. Repro 2016-2026: scratchpad r6/repro.py.
+- Census convention (12 Dec): romans inside ONE sentence of a letter the census holds whole stay one leaf (cards per
+  roman via the ledger's 'roman'); romans on lines of their own, or a run the census read only in part, are leaves.
+  Census repairs 2014 HL/OL, 2015 HL/OL (commit 90026c9ed0): N 3,575 -> 3,596.
+- Phase-1 census audits (CENSUS-AUDIT-TASK.md) then ledgers (LEDGER-NOTES-R6.md) for 2015/2014 by four helpers.
+- Cut review by helpers (CUT-HELPER-TASK.md, tools in scratchpad cuts3/).
+- 12 Dec ~05:00: PR 4 content committed e490ad50d6 on claude/pc-2016-2017-20261212 (also pushed as
+  wip/pc-2016-2017-20261212): 2017/2016 written, 89 hand cuts, 25 crop fixes, residue for 4 cards, 5 re-filings,
+  17 StudyClix pins; P&C test lines clean locally (other subjects fail in this sparse tree, as always); typecheck and
+  lint passed. Battery was 17% (on battery): photograph sample PC4 (tools/card-photos/samples/PC4.json) NOT taken yet.
+- 2014/2015 ledgers drafted by helpers (untracked pc_2014_hl.py, pc_2014_ol.py, pc_2015_hl.py, pc_2015_ol.py). Open
+  for reader pass 7: 2015 HL Q6(a)(i)-(iii) needs a joint card ("first two correct describe and explain pairs 2×6,
+  …3 for remainder", max 5×3): plan = 'any' per-line dict taking a list of lines + split group 'span'; 2014 OL
+  TOTAL Q2 is check_census counting "(12)" twice (E1 stem cut: skip a leading printed mark); 2015 OL duplicate split
+  names (first 8 words) Q4(b); 'any' rows taking a 'note'. 2014 HL report still to come.
+
+- 12 Dec 05:21 UTC: **#582 MERGED** (04b9f8187b): 2017+2016 live -> 2,625 of 3,596. STATUS line posted.
+- PR 5 branch claude/pc-2014-2015-20261212 (from 04b9f8187b): reader pass 7 + 2015/2014 ledgers committed dacfd9df40
+  (also wip/pc-2014-2015-ledgers); census 3,601 (2012/2013 repairs). 2015/2014 written (build: 3,647 built, dropped
+  0). Known, left: 2014 HL Q6(d)(ii) holds the radon-damage ask with (ii) (3 + any-one 6) because the scheme's 3×3
+  sits on (i); 2014 HL Q7(j) shows its page (lift drops "+.").
+- 2013/2012 ledgers being written by helpers (2013hl a2da20c7eed4e12bc, 2013ol a4c6ae0da05362745, 2012hl
+  a34f9b2ac56db6cf7, 2012ol a7bd08d3ae64e7ddf). New LETTERS forms for them: {4: {'b': None}} (2012 HL Q4),
+  {11: {'g2': 'h'}} (2013 HL Q11's second "(g)").
+
+- 05:55 UTC, battery 10%: everything is pushed to wip/pc-2014-2015-ledgers (3b39729062: PR5 branch + check_census
+  fix + draft 2012/2013 ledgers). To resume PR 5: merge the cut proposals (scratchpad cuts3/proposals/2014-*.json,
+  2015-*.json, script as for 2016/2017: regions+why into page-choices.json, indent 2) and apply each cut helper's
+  crop-rect fixes to the ledgers; --write the four; batch_end.sh; verify; merge_receipt; reconcile --baseline write;
+  tests (P&C lines); remove unused 2014/2015 PNGs from the commit (git rm the ones no card names); PR; merge.
+
+## Worker 4 (14 Dec 2026, Fable 5.2, launched by the coordinator alexlinehan-0c) — state as it goes
+- Survived the 12 Dec battery death: branch claude/pc-2014-2015-20261212 at 7a16af7cf4; untracked ledgers pc_2012_hl.py,
+  pc_2013_hl.py, pc_2013_ol.py (= snapshot d998964b0b on wip/pc-2014-2015-ledgers; c9ab671816 never reached the remote);
+  NO pc_2012_ol.py (redone by a helper, 14 Dec). The old scratch folder was wiped: the cut tool snap.py (edge snap and
+  --check) was lost and is rewritten as cuts-20261212/cutsnap.py (copy it to <scratch>/cuts3/snap.py beside draw.py,
+  pg.py, zoom.py; make cuts3/authored.json with `node scripts/markbank/pictures/dump-runtime.mjs <path> authored`
+  through heavy.sh; pg.py with --file wants a dummy id first: `pg.py x 7 --file <pdf>`). New tools there: pngsheet.py
+  (contact sheets of a sitting's ledger crops), usnap.py (the reader's ledger-free reading of every sitting, to prove a
+  reader change moved no other sitting's answer lines). Scratch this session: /private/tmp/claude-501/s/308413058962/scratchpad/pc
+  (wiped by a reboot; helper task files point at it).
+- PR 5 (2015 + 2014): batch end run, verify clean for pc-, receipt merged, 47 cuts and 140 ledger crops all drawn and
+  looked at (one crop widened: 2015 OL Q6(b) sentence lost its full stop; 2015 OL Q7(g) now shows Figure 15, whose label
+  "limewater turns milky" the ask leans on: ledger picture True + hand cut); 6 residue reasons (Figure 13 on two 2015 HL
+  Q11(b) parts, the unmarked thermometer on four 2015 OL Q4(b) asks); StudyClix: 12 differences read, two asks re-filed
+  by reading (2015 HL Q3(c)-2, -3 infrared -> Light, Waves and Particles; FILING_READ), the rest pinned.
+- Census audits 2010 HL/OL, 2011 HL/OL done by helpers and repaired (commit 015c3788af): N 3,601 -> **3,626**
+  (2010 HL 86, 2010 OL 75, 2011 HL 84, 2011 OL 65). 2011 HL Q3(b) prints no ask and no mark (a lettered lead-in to
+  (c)-(e)): dropped from the census by an asserted repair in paper_census.census_merged; its words are the stem of
+  (c)-(e)'s cards. 2011 HL pp6-7 are strip-set pages (STRIP_SET_PAGES).
+- Reader pass 8 (pc_scheme.py, 14 Dec; only 2010 OL's reading moved, proved with usnap.py, repro 2014-2026 TOTAL DIFF 0
+  under seeds 0 and 1): QHEAD reads "Question7" (no space; 2010 OL p13); a bold tariff alone on its row and flush right
+  ("2×6" at x 470, 2010 OL p17) is the tariff, not a reprint line. 2010 OL draft went 47 cards 35/67 -> 65 cards 58/75.
+- Ledger helpers running (phase 2): 2012 OL, 2011 HL, 2011 OL, 2010 HL. 2010 OL waits for a free slot (its audit lists
+  about a dozen scheme-side faults for the ledger or a further reader pass: inline romans welded after "Calculate:",
+  bold answer lines read as reprint, Q9(a) cells set a line low).
+
+- **HANDOFF 19:12 UTC, 14 Dec: Claude's weekly usage is running out; Alex is handing the lane to a Codex terminal.**
+  The prompt for Codex is ../codex-handoff-2026-12-14/physics-chemistry.md (state, order, commands, traps).
+  PUSHED: branch claude/pc-2014-2015-20261212 at 305d9dd006 (PR 5 complete bar typecheck/lint result, photographs,
+  the pull request itself, merge, STATUS line). Snapshot wip/pc-2010-2013-ledgers-20261214 at 9af2e9bb02 = the eight
+  2010-2013 ledgers + 342 crop PNGs (untracked in the worktree on purpose). main still 04b9f8187b.
+  PR 5 checks done after the last notes: batch end re-run clean; repro seeds 0/1 TOTAL DIFF 0; no live card block
+  changed vs main (573 added); tests show no physics-and-chemistry line (37 failures are other subjects' missing files);
+  StudyClix fixture: only this subject's list changed (46 -> 57); Atlas known misses 144 -> 96.
+  2012 OL ledger DONE by its helper (131 cards, 81/81, 0/0/0); read by the worker (Q1-Q12): sound. Its open point:
+  Q7(k) scheme misprint (QUESTION FOR ALEX, default = as printed with the note).
+  Reader pass 9 APPLIED 19:19 in the worktree only (uncommitted pc_scheme.py; on snapshot 6cdc5562da; keep it OUT of
+  #586; repro seeds 0/1 still to run with it): reader-pass9-joiner.patch here (2011 HL pp6-7 joiner: digits, -0.2 overlap, no join onto a
+  chunk that opens on a space, closing punctuation); trial over all papers 2010-2023 changes only those four lines and
+  the 2011 OL cover line (cuts-20261212/segdiff.py). Helpers still writing 2011 HL, 2011 OL, 2010 HL, 2010 OL.
+  PR 5 IS OPEN: #586 (19:15 UTC, from 305d9dd006). Local typecheck rc 0.
+  EXACT NEXT STEP: read tct.log/lint.log (or re-run), photograph PC5 (PC5.json here), one light watcher on #586
+  (`gh pr checks 586 --watch --interval 60`), squash-merge on verify-web + verify-functions + analyse, confirm
+  "Verify and deploy" on main, MERGED line at the top of STATUS.md (2,979 of 3,626).
+
+- **STOPPED 19:13 UTC, 14 Dec, on Alex's word (relayed by the coordinator): all work ended; the lane goes to Codex.**
+  (Clock note: the times written in the bullet above were guessed a few minutes fast; this one is read from `date -u`.)
+  FINAL STATE: PR #586 open from 305d9dd006 (2015 + 2014; 2,979 of 3,626); at 19:12 verify-functions had passed and
+  verify-web, analyse and three others were still running; not watched since. Local typecheck passed; local
+  typecheck:test and lint were stopped unfinished; the PC5 photographs were NOT taken (samples PC5.json, PC5DARK.json).
+  Snapshot wip/pc-2010-2013-ledgers-20261214 at b0e20b9abf = the whole working copy beyond #586: eight ledgers
+  (2012/2013 four at 0/0/0; 2011 HL ~Q8-9, 2011 OL at Q5, 2010 HL at Q3-5, 2010 OL just begun: all four UNCHECKED,
+  helpers were stopped mid-edit, every file parses), 366 crop PNGs, and reader pass 9 in pc_scheme.py (repro seeds 0/1
+  TOTAL DIFF 0 for 2014-2026; its effect on the 2010-2013 drafts not compared). Nothing is unpushed.
+  The full handoff for Codex: ../codex-handoff-2026-12-14/physics-chemistry.md. NEXT: `gh pr checks 586` once; if
+  green, photographs, squash-merge, confirm deploy, MERGED line; then PR 6 (2013 + 2012).
+  QUESTION FOR ALEX not yet posted to STATUS.md: 2012 OL Q7(k) scheme misprint (default: as printed, with the note).
+
+## Next step (for whoever resumes)
+0. STATE 12 Dec ~06:05 UTC (worker 3; Mac on battery ~8%, may die). LIVE: 2,625 of 3,596 (#582 merged 04b9f8187b;
+   its deploy run was still in progress at 06:00: confirm it succeeded with `gh run list --branch main --limit 1`).
+   Census N is now 3,601 on the PR 5 branch (2012/2013 repairs in paper.py).
+   SNAPSHOT: branch wip/pc-2014-2015-ledgers (6819ae0b50) = PR 5 branch claude/pc-2014-2015-20261212 (local commits
+   dacfd9df40 reader pass 7 + 2015/2014 ledgers, 3e272aa2c4 2015/2014 written + batch end, not cuts) plus every
+   reader/ledger file as of 06:00 (check_census first-run fix; crop fixes for 2014 HL/OL and 2015 OL applied;
+   ledgers 2012 HL and 2013 OL finished, 2013 HL and 2012 OL nearly finished by helpers).
+   PERSISTENT COPIES (scratchpad /private/tmp is wiped by a reboot): cuts-20261212/ in this folder holds the cut
+   proposals for 2014-2017, the review tools (draw.py, snap.py, pg.py, zoom.py, repro.py, chk.sh ...) and
+   PENDING-CROP-FIXES-2015-HL.md (16 crop rects still to apply to pc_2015_hl.py, plus typed-text notes).
+   UPDATE 06:12: final snapshot d998964b0b on wip/pc-2014-2015-ledgers (2012 HL, 2013 HL, 2013 OL ledgers 0/0/0;
+   2012 OL ledger was still being written by its helper, NOT on the snapshot (if the Mac survived, look for an
+   untracked scripts/markbank/authoring/pc_2012_ol.py and run `pc_all.py 2012 ol` before redoing it): redo it from CENSUS-AUDIT-TASK.md's
+   phase 2 with the 2012 OL census decision (Q2(i)-(v) leaves, 81 leaves; Q12(a) first run 'at' the letter)).
+   #582 deploy ("Verify and deploy" on 04b9f8187b) SUCCEEDED (06:15 UTC): live.
+   UPDATE 06:15: steps (1)-(3) below are DONE and committed as 7a16af7cf4 on claude/pc-2014-2015-20261212 (snapshot
+   c9ab671816 on wip/pc-2014-2015-ledgers adds the 2012/2013 ledgers). Resume at (4).
+   TO FINISH PR 5 (2015 + 2014): (1) apply PENDING-CROP-FIXES-2015-HL.md; (2) merge cuts-20261212/2014-hl.json,
+   2014-ol.json, 2015-hl.json, 2015-ol.json into scripts/markbank/pictures/page-choices.json (regions + why; json
+   indent 2, ensure_ascii False, trailing newline); (3) `pc_all.py Y L --write` for 2015/2014 HL/OL (must print 0
+   PROBLEM/UNCOVERED/TOTAL), build-deck "dropped 0"; (4) batch_end.sh, then verify.py must show no pc- neighbour,
+   merge_receipt.py, `reconcile.py physics-and-chemistry --baseline write`; (5) tests via heavy.sh (P&C lines only;
+   expect StudyClix differences for 2014/2015 to read and pin as done for #582 with STUDYCLIX_MODEL_DIFFERENCES_WRITE=1
+   STUDYCLIX_MODEL_REFILED=physics-and-chemistry, and residue.json entries for "nothing" picture faults); typecheck,
+   lint; (6) git rm the unused 2014/2015 PNGs (no card names them) from the branch; delete the 2012/2013 ledgers from
+   the PR (they go in PR 6); repro 2016-2026 under seeds 0 and 1 must be TOTAL DIFF 0; (7) PR, merge on verify-web,
+   verify-functions, analyse; STATUS MERGED line; NOTES.
+   THEN PR 6 = 2013 + 2012 (ledgers on the snapshot branch; check each pc_all 0/0/0; cut review with 4 helpers via
+   CUT-HELPER-TASK.md), PR 7 = 2011 + 2010 (census audits first: CENSUS-AUDIT-TASK.md), then the 2022 deferred HL
+   (census_pc_deferred as census_chemistry_deferred; reconcile deferred regex '^pc-\d{4}-(?:hl|ol)-deferred-';
+   deferredIds.mjs; pc_all --deferred; its trial census reads 91 leaves with roman-gap flags in Q2/Q3), then the
+   live-fix PR. zsh trap: `"$C:refs/..."` is read as the `:r` modifier; write `"${C}:refs/..."`.
+   Not done in #582: the app-photograph sample PC4 (tools/card-photos) was held by the battery rule; the cuts were
+   all drawn as the app stacks them (draw.py) by the helpers and a sample by the worker.
+00. (older) STATE 11 Dec ~19:05: #579 and #581 merged (STATUS lines posted). Worktree on branch claude/pc-2018-2022-20261211
+   (= #581), clean apart from untracked check-mode PNGs. Next: (a) a reader pass for Round 5 (F1-F13 in
+   READER-DEFECTS-20261210.md), keeping 2018-2026 identical; (b) re-check the 2016/2017 ledgers, --write, draw every
+   picture cut, batch end, gates, PR 4; (c) 2015-2010 in fours; (d) the 2022 deferred HL; (e) the live-fix PR.
+1. Worktree ~/nsu-design-work/physics-chemistry. Branch fresh from origin/main for each PR; keep untracked ledgers
+   and crops. Disk was 9 GB free on 11 Dec; never run `npm run build` locally.
+2. Helpers: one sitting each, check mode, launched with "Your sitting: YEAR=…, LEVEL=…. Read and follow
+   LEDGER-HELPER-TASK.md" (this folder), plus the r3/r4/r5 progress notes for the newer ledger keys. Only ONE session
+   edits the reader (pc_*.py, paper.py) at a time; a reader change must reproduce every shipped sitting (2023-2026,
+   then 2018-2022 once PR 3 merges) card for card under PYTHONHASHSEED=0 and 1; run reader passes between ledger
+   batches. NEVER write a file with open(P,'w') in the same expression that reads it (it empties the file first:
+   lost pass 4's pc_all.py edits on 11 Dec; recovered from the helper's own record).
+3. Batch end: `pc_all.py Y L --write` per sitting, then `bash batch_end.sh` (this folder), then heavy.sh:
+   typecheck, typecheck:test, lint, `npx vitest run test/markBankDeck test/markBankPicturesOnCard
+   test/markBankCoverage test/atlasModel test/markBankServing test/studyclixQuestionParity` (judge
+   physics-and-chemistry lines only). build-deck must print "dropped 0" for pc- cards (too-short questions, lettered
+   parts without a labelled figure, a crop bound twice, untraceable rows are dropped). Then LOOK: draw EVERY new
+   picture cut (the automatic cutter is poor on these papers: 138 of ~190 cuts in 2023-24 and 220 of ~250 in
+   2018-22 needed hand cuts; verify.py misses cuts whose neighbour markers are cut off) and photograph a sample.
+4. Order: PR 3 (2018-2022) -> 2017-2014 -> 2013-2010 -> the 2022 deferred HL last (census: census_<subject>_deferred
+   pattern as Chemistry's; reconcile.py deferred list + id regex '^pc-\d{4}-(?:hl|ol)-deferred-'; deferredIds.mjs).
+5. Separate live-fix PR: held reader fixes (live-ungated-20261210.txt, 75 cards), 39 wrong live picture cuts
+   (live-bad-cuts-20261211.md), the organic-chemistry filing fault (Coverage section).
+
+## Codex continuation — 14 December 2026
+
+Takeover posted at 19:40 UTC. Worktree retained on `claude/pc-2014-2015-20261212`; all eight untracked ledgers match snapshot b0e20b9abf exactly; reader pass 9 remains unstaged and excluded from #586.
+- Main 28c9a63e06 was brought in once, generated showcase/landing/Atlas outputs rebuilt (six Atlas tests passed), and committed/pushed as 537f5c1679. PR #586 holds that commit. Pending reader and ledger work was excluded. Photograph run PC5/PC5DARK is running through heavy.sh; one GitHub watcher watches the PR.
+- Fresh check-mode runs: 2013 HL 150 cards/95 of 95; 2013 OL 128/68 of 68; 2012 HL 154/93 of 93; 2012 OL 131/81 of 81; 2011 HL 166/84 of 84; 2011 OL 138/65 of 65. All six print no PROBLEM/UNCOVERED/TOTAL. The two 2011 ledgers remain UNREVIEWED despite these counts.
+- 2010 HL 129 cards/82 of 86, 6 PROBLEM/4 UNCOVERED/3 TOTAL; 2010 OL 82/64 of 75, 11 PROBLEM/11 UNCOVERED/9 TOTAL. Full reports are `codex-20261214/check-YEAR-LEVEL.txt`. No deck writes performed.
+- Reader pass 9 comparison completed with no worktree changes: before loaded pc_scheme.py from 305d9dd006 in an isolated Python module; after used the working file. All 2010–2013 scheme units and problems are identical. Only two ledger-free draft question texts change, 2011 HL Q7(o) Figure 12 and Q8(a) chlorine; all other readings byte-identical. `codex-20261214/reader-pass9-review.txt` records both; 2012/2013 are unaffected, so pass 9 can accompany their batch after the existing shipped-deck reproduction evidence is checked.
+
+Continuation checkpoint: the unchecked pending work is safely pushed at `wip/codex-pc-ledgers-20261214` / dd8dbdda47921f020da4c339b1699781ad9ac2ff (never merge as-is). 2010 HL now checks 150 cards, 86/86 parts, zero PROBLEM/UNCOVERED/TOTAL after finishing Q10–Q12; full content review remains required. Reader pass 10 normalizes the sitting-specific 2010 HL Q12(d) dotted tariff and permits small reviewed holes in ledger crops. Both shipped 2014–2026 reproduction seeds finish TOTAL DIFF 0. Ledger-free comparison confirms only 2010 HL changes versus pass 9; all other 2010–2013 readings are identical. These changes remain outside #586. Source review renders and logs are in codex-20261214/.
+
+Continuation checkpoint (photo review): all 40 PC5/PC5DARK captures completed and every laptop/phone light/dark reveal inspected (20 paired sheets under codex-20261214/photo-review). Two defects found: 2015 HL Q3(d)(i)–(iv) inherited the unrelated Q3(a)–(c) prism stem; 2014 HL Q6(d)-2 Figure 10 included neighbouring (15). Both ledger fixes now applied, both sittings rewritten with 0/0/0. Authored JSON comparison proves only the four mirror stems changed. Figure 10 hole (363,763,389,780) removes (15) and preserves axes/caption; repaired PNG inspected. Batch end running (session 8146, pr586-photo-fixes-build.log). Only pc_all.py crop-hole support is STAGED via a HEAD-derived blob; its future table-cell extension remains UNSTAGED. Do not `git add pc_all.py` whole: would include future work. pc_scheme.py pass9/10/11 and eight ledgers remain outside #586. PR head still 537f5c1679 until photo-fix commit/push; one watcher session 77555. Need finish build/checks, commit named files, new photos of four mirror cards and the repaired radon graph in both sizes/themes, update PR body, latest-head CI and merge/deploy.
+
+Pending 2010 OL now checks 128 cards/939 marks, 75/75, 0 PROBLEM/UNCOVERED/TOTAL/UNSPLIT. Script codex-20261214/finish-2010-ol.py mechanically lifts question strings to the ledger. Q6–Q12 completed; source pages rendered/read. Q8 table now has six separately scored cells through new ledger row kind `cells` (PDF rectangles selecting headers, nuclide and answer, 3 marks each); no hand-authored answers. Q7(j) scheme prints no individual cells: two working lines joint6, not an invented split. Q12(b)(i) scheme reverses solid/liquid in its reprint; card follows paper A=solid/B=liquid, note records discrepancy. New source reader pass11 is gated to 2010 OL: right-side tariff classification, regular-type question classification, bold working lines classification, Q8(ii) two printed 3 cells exposed as heading tariff. Both shipped 2014–2026 reproduction seeds finish TOTAL DIFF0 before the intentional 2014/2015 photo repairs. FULL content and crop review of 2010/2011 remains owed; do not ship from counts alone. In particular original 2010 OL Figure6 crop ends at808 but caption ends809.1: extend and inspect during crop review. Snapshot file records new unchecked pushed branch head.
+
+Crop review checkpoint: all 35 2010 OL ledger crops and 43 2010 HL ledger crops inspected against their source pages. OL repaired Figure2 rays, Q1(i) equation, Figure3 wires/labels, Figure6 caption, Figure12 circuit, Q8 table edges and Figure16 apparatus; corrected Figure13/16 alt descriptions. HL repaired the Q2 gravitational formula crop, Q4 table right edge, Figure8 X/caption and the full diffraction arcs. All revised crops re-viewed. Q3(d) formula and Figure13 were rechecked and retained. Both sittings still 0/0/0 (HL150/86; OL128/75). These are pending ledgers only; full card text/mark review remains owed. Latest crop repairs are newer than snapshot7740d5e.
+
+PR6 preparation checkpoint: all180 ledger crops inspected (2013HL49/42 unique, OL30/26;2012HL46/33, OL55/37). Repaired cropped lens rays/captions, mirror virtual image, missing capacitor plate, graph/table edges, electroscope stand and neighbouring text slivers. Every changed crop re-viewed against source; allfour sittings still0/0/0. Two genuine scoring repairs: 2013OLQ12(b) and2012OLQ12(c) tables now use six separate3-mark `cells` rows, lifted from schemePDF rectangles, not a single18-mark `ask`. They require the pending pc_all.py cells extension in PR6. The original180-crop sheets and source renders live in codex-20261214; sheets predate final repairs, revised PNGs individually inspected. No new deck writes yet.
+Check orchestration: stopped old batch_end session8146 while it waited for the second Atlas check, then queued session67480 resume-pr586-checks.sh under ONE heavy lock, including remaining rebuild, pictures, verify, baseline and the subject test suite. Log pr586-final-checks.log. This corrects the inherited batch_end script leaving picture builds outside the lock. Future batch_end now wraps pictures in heavy.sh and only reruns the Atlas check if WRITE reports failure; full logs retained.
+
+
+Continuation checkpoint (Codex, final 2010 text review): PR586 latest pushed head is 5dcccaac231ec044ddbf8c213ea1114558adc1f7, containing only the four mirror-stem repairs, radon Figure10 repair and crop-hole support. Old 537f5c CI passed but does not accept the new head. Current one watcher session1486 writes pr586-fix-watch.log. Final rebuild/checks session67480 and 20 replacement photos session18480 remain queued under heavy.sh; logs pr586-final-checks.log and capture-pr586-fixes.log. Do not start duplicate watchers or rerun successful checks. Real index is empty; pc_all/pc_scheme future changes remain unstaged. Snapshot 2abdbc7ff984a74e3238b2fa54e8580f0fa9c1f9 (419 named files, includes latest2011 crops and2010 review changes) is on wip/codex-pc-ledgers-20261214, NEVER MERGE AS-IS.
+
+All original 2010–2013 ledger crops have now been reviewed, including2011HL73/46unique andOL67/46unique. 2011OL repaired Fig2 right575, periscope scheme right523.5, Fig8 rect357,620,522,723 with three neighbouring-text holes. 2011HL repaired Fig2 conductor top405, Q3 table left82, Q3(a)-4 prism top346. Newly introduced2010 crops were also inspected: OL Fig15, underlined Q10/Q12c sentences, titration working; HL Fig15 electrolysis. Final printed QUESTION cuts are still unbuilt/unreviewed for all2010–2013.
+
+New pending scoring work:2011OLQ3-6 comparison table now has two alternative any-four menus (14 and10 source options), lifted from table cells with literal headers; commas within one table cell remain one option. pc_all supports table selectors in anyN rows. Coalesced alternative routes on eight2010–2013 cards now retain their original separately priced criterion parts through the existing UI (14 merged routes); no UI changes. 2010OLQ5-4 retains the two printed law lines as two steps (6+3), not three loose alternatives. 2010OLQ10(iii) independently claimable pipette steps split on printed commas. Q12a three priced asks are now separate; both calculations carry reaction,17g and H/O data. Q10 formulas lifted correctly with new region rows. Final check:2010OL130cards939marks75/75,0/0/0.
+
+Full2010HL question/stem/answer review is now complete. Repaired Q2 weight formula route; replaced seven non-drawing ask rows with source-extracted formulas/configuration; added table context to Boyle graph verification; corrected fraction subscripts in Q9 titration; separated Q6d alpha/range, Q8b excited state/emission/flame test, Q9a/b/d, Q10a/e and Q12a/b separately priced asks. Q10d restores tightly. Q10e mass calculation now has current,time,Ag and faraday data. Q12b shape+angle stays jointly priced8 with both printed romans present. All ids remain pending (none live). Final check:168cards928marks86/86,0/0/0, saved check-2010-hl-finalreview.txt. Source renders scheme17/20/22/27 and paper8 inspected.
+
+Reader pass12 pending: pc_scheme.region_text(single_line=True) reads explicit ONE-line formula regions in x order after reconstructing fractions; it recognises the source PDF’s three-stroke radical beside a fraction. Default path unchanged. pc_all new row kind region lifts PDF rectangles (never typed answers), supports source notes/routes; rp now honours an explicit route (only2010HLusesit). Existing cells path unchanged. Sitting-specific2010HL repairs derive tariffs from actual priced cells: Q8biii heading4x3 but only3 lines of3, matching paper24; Q6d definition heading3 but two lines of3, matching paper9 with range. Both discrepancies remain explained on cards. Meaningful source checks of weight, mirror formula, pendulum root, transformer ratio, parallel resistance and2010OLtitration succeeded. New full shipped-deck reproduction with both seeds is STILL OWED after pass12; earlier reproduction is not acceptance for these changes.
+
+Helpers codex-20261214/finish-2010-ol.py and finish-2010-hl-review.py regenerate their appended review blocks using paper segment selectors. Edit helpers and rerun, not their generated ledger blocks. New source-math audit found many non-drawing ask rows still in2011–2013 ledgers (rg ask). MUST replace them with actual source rows/regions before PR6/7; the lane expressly allows ask rows only for drawings. Full2011–2013 text review remains owed: prior helper claims and 0/0/0 counts are insufficient. Further source fixes may be needed. No new deck writes performed.
+
+PR586 final rebuild finished: six Atlas tests passed; showcase/landing rebuilt unchanged; pictures779, flagged332,left0; receipts merged. Reconcile wrote expected baseline then exited120 because647 planned asks remain open; set-e therefore never reached subject suite. Standalone subject suite is now queued under heavy.sh, log pr586-subject-suite.log. Only three named generated files committed as8d220c0814: four mirror cards added to printedWords, picture receipt, coverage contentHash and verification receipt. pc_all/pc_scheme future work stayed unstaged. Photographs18480 should capture this head; no app-content change beyond the earlier five repaired examples.
+
+### Codex checkpoint — 14 December, 21:10 UTC
+
+PR586 head8d220c0814: 20 replacement phone/laptop/light/dark captures completed and personally inspected; all pass. Photo review receipt in codex-20261214/photo-review-fixes/REVIEW.md. PR body updated via gh (connector mutation returned403). Final local suite353 passed,37 failures all missing other-subject assets in sparse tree, no Physics and Chemistry failure. One existing GitHub watcher still running; no merge yet.
+
+Future batch only, not in586: completed full text/row review2013HL149cards/928marks/95parts and2013OL128cards/939marks/68parts, both zero problems/uncovered/totals. Local single_line region mode splits font spans by glyph baseline, preserves fraction exponents and reconstructs inspected radical strokes. Ledger-local inspected Cambria glyph maps recover blank-ToUnicode formulas. Formula placeholders replaced;2013HL indicator+justify kept together, missing context restored;2013OL mirror calculation/diagram alternatives selectable, merged image properties and mercury disadvantages separated, missing circuit/mass-fraction/titration formulas recovered. Source oddities retained with notes (2013HL gas substitution298;2013OL mercury low-temperature reason). New helpers finish-2013-hl-review.py and finish-2013-ol-review.py are reproducible source-coordinate edits. All2010text review remains complete. 2012HL review underway;2012OL and2011HL/OL full text review still owed. Fresh shipped reproduction after these reader extensions required before release. All2010–13 printed question cuts still owed.
+
+### Codex checkpoint — 14 December, 21:25 UTC
+
+2012 HL (154 cards, 928 marks, 93/93) and OL (131 cards, 939 marks, 81/81) full text/source formula reviews completed, 0/0/0. All original crop sheets viewed; printed cuts still owed. Source formula regions restore full fractions/radicals and the scheme’s alternatives. A scoped Symbol-font glyph split in explicit single-line regions repairs parentheses around an intervening different-font variable. Fresh both-seed shipped reproduction and all eight ledger checks are queued through heavy.sh (session 51183). Snapshot 85c295eaa05d402fcfbb8b42ca753ec696f95a7b is pushed and UNCHECKED, never merge as-is. 2011 HL full card text read; formula/context repairs identified and being applied. 2011 OL full reading still owed.
+
+PR586 on 8d220c0814: all CI passed, 20 final captures reviewed, no local failing test names this subject. Ordinary merge refused as behind base; main 69195c79c3 incorporated at 21:25. Both generated auto-merged files must be rebuilt from main’s seed, compared by subject, committed if changed, then new-head CI. Do not stage pc_all.py/pc_scheme.py or future ledgers into this PR.
+
+### Codex checkpoint — 14 December, 21:35 UTC
+
+All eight 2010–2013 sittings now source-reviewed and check 0/0/0: 2010 HL168/OL130, 2011 HL166/OL140, 2012 HL154/OL131, 2013 HL149/OL128. Higher928 marks and Ordinary939 each. All new 2011 crops viewed, including iron/boron nuclides and the separately priced thermometer symbols. Reader pass13 exposes the two inspected 2011OLQ4 symbol tariffs; source-gated, not an invented division. Both final shipped reproductions TOTAL DIFF0 under seeds0/1; all eight current logs clean. Snapshot c576d5e0769678e54b0fa62400ab56d80f68126b pushed; never merge as-is. Future pc_all/pc_scheme remain unstaged. Printed cuts and app captures still owed.
+
+2011 published oddities retained with notes: HigherQ6(c)(ii) prints total parallel current6A though asks each lamp; OrdinaryQ5(b) transformer prints voltage labels for a turns answer. Raw source and formula working retained. Final helpers are codex-20261214/finish-2011-{hl,ol}-review.py.
+
+PR586 main integration df09e4a22402: both generated auto-merged files rebuilt from origin/main seeds and compared exactly equal to merge result; Atlas6 tests pass and coverage2979/3626 unchanged. Awaiting prioritised #585 before starting the next CI cycle where possible, to avoid a known immediately stale branch.
+
+Prepared the deferred census audit without editing shared files: all paper pages2–11 read, 95 census leaves after four exact inline-marker fragments (initial91 misses Q2i/ii and Q3i/ii), zero continuity flags in the in-memory trial. Provisional105 was corrected to follow LEDGER-NOTES-R6’s inline-group convention; all separately marked asks still get cards. Details codex-20261214/deferred/CENSUS-REVIEW.md; initial authoring diagnostics deferred-2022-initial.txt. Deferred still has no authored cards and releases after2010/2011.
+
+
+## Codex continuation checkpoint — 2026-12-14 22:01 UTC
+
+PR #586 head 790c6581f1 includes main’s #585 catalogue removal; canonical showcase rebuild was identical to the merged output. Latest-head CI watcher is in codex-20261214/pr586-watch-latest-790c6581f1.log (the old pr586-watch-790c6581f1.log captured stale previous-head results and is not evidence). Serving-review failed on a live History-module network timeout (ETIMEDOUT/ENETUNREACH); both Physics and Chemistry levels passed its serving capture. Only that failed job was retried after the workflow completed. Required web/analyse checks remain running. No merge yet.
+
+All eight 2010–2013 ledgers are source-reviewed and check clean. Snapshot cc71b844fdf2e6a04674d4e42d5697e85668cf26 is pushed to wip/codex-pc-ledgers-20261214; never merge that unchecked snapshot. PR6 has 562 prospective cards and 28 hand-cut proposals: all 28 pass ink boundaries and all final render sheets were inspected. PR7 has 604 prospective cards; 21 original cut stacks were all inspected, and corrected proposals pass boundaries. Proposed render review is next. Real written runtime/cut sets must be compared before accepting prospective review, particularly 2010 OL Q10(iv), whose new full chemical-reaction stem removes the old sourceMaterial dependency.
+
+Source context repairs: 2013 HL Q4(c)-2/-3 retain pressure data without unrelated prior asks; 2010 OL Q10(iv) includes the printed reaction identifying the acid; Q12(b)(iii)–(v) retain the complete sulfur-dioxide introductory sentence. All changes remain in the future ledgers only.
+
+Deferred work is isolated in codex-20261214/deferred. Correct census is 95 (four inline marker fragments; inline one-sentence roman lists remain whole by LEDGER-NOTES-R6). trial.py uses the deferred PDF explicitly for scheme leaves and refuses --write. Its ledger now covers source-reviewed Q1–Q3; Q4 onward, crop review, and partial-credit control support remain. The ledger’s permittedMarks options are prospective and currently ignored by pc_all: add guarded support only in the deferred release, then reproduce all shipped sittings. No deferred changes have been made to production reader/census.
+
+
+## Physics and Chemistry low-disk checkpoint — 2026-12-14 22:04 UTC
+
+Current free disk 5.3 GiB; battery 66% unplugged. Handoff and LANE-COMMON require holding below 8 GiB. Stopped the queued deferred scheme-page render (session39630, PID64609); no files had been rendered by it. PR7 proposal drawing had already finished and all five sheets were then inspected. No local heavy job from this lane remains active. Existing lightweight remote-CI watcher40648 remains active for PR586; its log is pr586-watch-latest-790c6581f1.log. No merge or deployment was claimed.
+
+PR586 HEAD790c6581f1 incorporates main4fc4f649db (#585); canonical showcase rebuild identical. Required verify-web/analyse pending as of checkpoint; functions/browser/design-parent checks passed. Serving-review network-failed on History, with PC checks passing, and only the failed job was retried (new job152060004500). Existing accepted photographs still apply; no PC or Mark Bank UI changes in the main update. When latest checks pass, ordinary squash merge with match-head, verify its main deployment once, and post MERGED line. Do not use stale pr586-watch-790c6581f1.log (old-head success).
+
+2010–2013: all eight source/formula/text ledgers clean and fully reviewed. PR6 prospective562cards/28cuts, PR7 prospective604cards/21cuts. All49 hand-cut proposals pass boundaries and visual review; receipts in pr6-cuts/REVIEW.md and pr7-cuts/REVIEW.md. After586 merges and disk recovers: fresh branch from main, write2013/2012, batch_end, compare actual cards/cuts with drafts and apply only matching reviewed proposals, tests/filing/pins/residue/photos,merge; then2011/2010. Preserve untracked later files and unstaged reader work; no broad add, clean, reset or stash.
+
+Deferred: OUT-only draft in deferred/pc_2022_hl_deferred.py, loaded by trial.py (refuses --write); own-paper census95. Latest check-q1-q3.txt:99cards803marks88/95covered,13 PROBLEM, 7 UNCOVERED, 8 TOTAL, 1 UNSPLIT; Q1–Q3 no totals/problems now. Q2(iii) formulaW=mg6 restored explicitly; Q3Snellfraction is clean sini/sinr. Remaining source review Q4 onward, all deferred crops, census/reconcile/deferred-id production wiring and partial-credit control support. Prospective permittedMarks options on Q1(c)/Q1(i) are NOT currently emitted by production pc_all; add guarded support in the deferred release and reproduce shipped sittings. Never release this incomplete draft. Source scheme pages3,5–10 viewed;11–29 still need rendering after disk recovers. Paperpages2–11 already viewed.
+
+After deferred: separate live-fix PR for75heldreaderchanges,39wrongcuts,organicfilingfault, with before/after record and immutable IDs/concepts/marks. This remains part of Alex’s requested continuation.

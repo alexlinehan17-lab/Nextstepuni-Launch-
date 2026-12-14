@@ -1,0 +1,457 @@
+{
+  "pc-2010-hl-q1-d": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.275,
+        0.48,
+        0.329
+      ],
+      [
+        2,
+        0.507,
+        0.207,
+        0.946,
+        0.328
+      ]
+    ],
+    "why": "Only item (d) and the whole prism diagram, including the spectrum label cut off by the automatic crop; omit the section instructions."
+  },
+  "pc-2010-hl-q1-f": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.389,
+        0.825,
+        0.497
+      ]
+    ],
+    "why": "Only the optical-fibre question and its whole diagram and caption, without the section instructions or neighbouring items."
+  },
+  "pc-2010-hl-q1-l": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.725,
+        0.685,
+        0.778
+      ],
+      [
+        2,
+        0.689,
+        0.549,
+        0.958,
+        0.817
+      ]
+    ],
+    "why": "Only the conductor question and its complete magnet apparatus with caption; omit the section instructions and the following graph ask."
+  },
+  "pc-2010-hl-q1-m": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.789,
+        0.645,
+        0.812
+      ]
+    ],
+    "why": "This graph-drawing ask needs only its own printed words. Omit the previous item’s magnet and the section instructions."
+  },
+  "pc-2010-hl-q3-e-i": {
+    "regions": [
+      [
+        3,
+        0.087,
+        0.587,
+        0.83,
+        0.622
+      ],
+      [
+        3,
+        0.135,
+        0.621,
+        0.69,
+        0.64
+      ],
+      [
+        3,
+        0.183,
+        0.64,
+        0.69,
+        0.658
+      ]
+    ],
+    "why": "Only the mirror data, Calculate and roman (i); omit roman (ii) and the two decorative photographs."
+  },
+  "pc-2010-hl-q3-e-ii": {
+    "regions": [
+      [
+        3,
+        0.087,
+        0.587,
+        0.83,
+        0.622
+      ],
+      [
+        3,
+        0.135,
+        0.621,
+        0.69,
+        0.64
+      ],
+      [
+        3,
+        0.183,
+        0.656,
+        0.69,
+        0.676
+      ]
+    ],
+    "why": "Only the mirror data, Calculate and roman (ii); omit roman (i) and the two decorative photographs."
+  },
+  "pc-2010-hl-q3-f": {
+    "regions": [
+      [
+        3,
+        0.087,
+        0.864,
+        0.82,
+        0.932
+      ]
+    ],
+    "why": "Only the lens description, numerical data and image ask; omit the unrelated mirror photograph and decorative glasses photograph."
+  },
+  "pc-2010-hl-q5-i": {
+    "regions": [
+      [
+        4,
+        0.088,
+        0.626,
+        0.6,
+        0.691
+      ],
+      [
+        4,
+        0.136,
+        0.687,
+        0.6,
+        0.736
+      ],
+      [
+        4,
+        0.618,
+        0.58,
+        0.9,
+        0.745
+      ]
+    ],
+    "why": "Keep the phone’s battery context and Calculate, then only this roman and the full labelled resistor circuit. Omit the preceding definitions and later charger questions."
+  },
+  "pc-2010-hl-q5-ii": {
+    "regions": [
+      [
+        4,
+        0.088,
+        0.626,
+        0.6,
+        0.691
+      ],
+      [
+        4,
+        0.136,
+        0.735,
+        0.6,
+        0.754
+      ],
+      [
+        4,
+        0.618,
+        0.58,
+        0.9,
+        0.745
+      ]
+    ],
+    "why": "Keep the phone’s battery context and Calculate, then only this roman and the full labelled resistor circuit. Omit the preceding definitions and later charger questions."
+  },
+  "pc-2010-hl-q5-iii": {
+    "regions": [
+      [
+        4,
+        0.088,
+        0.626,
+        0.6,
+        0.691
+      ],
+      [
+        4,
+        0.136,
+        0.754,
+        0.65,
+        0.774
+      ],
+      [
+        4,
+        0.618,
+        0.58,
+        0.9,
+        0.745
+      ]
+    ],
+    "why": "Keep the phone’s battery context and Calculate, then only this roman and the full labelled resistor circuit. Omit the preceding definitions and later charger questions."
+  },
+  "pc-2010-hl-q10-d": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.284,
+        0.565,
+        0.336
+      ],
+      [
+        8,
+        0.63,
+        0.276,
+        0.923,
+        0.342
+      ]
+    ],
+    "why": "Only the magnesium-ribbon question and Figure 14 with its caption; omit the generic electrochemical-series introduction."
+  },
+  "pc-2010-hl-q10-e-i": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.336,
+        0.565,
+        0.387
+      ],
+      [
+        8,
+        0.136,
+        0.459,
+        0.565,
+        0.513
+      ],
+      [
+        8,
+        0.183,
+        0.512,
+        0.565,
+        0.532
+      ],
+      [
+        8,
+        0.629,
+        0.352,
+        0.958,
+        0.576
+      ]
+    ],
+    "why": "Keep the plating context, current and time, Calculate, this charge ask and Figure 15; omit the definitions, electrode-equation ask and mass ask."
+  },
+  "pc-2010-hl-q10-e-ii": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.336,
+        0.565,
+        0.387
+      ],
+      [
+        8,
+        0.136,
+        0.459,
+        0.565,
+        0.513
+      ],
+      [
+        8,
+        0.183,
+        0.528,
+        0.565,
+        0.567
+      ],
+      [
+        8,
+        0.629,
+        0.352,
+        0.958,
+        0.576
+      ]
+    ],
+    "why": "Keep the plating context, current and time, Calculate, this mass ask, the constants and Figure 15; omit the preceding definitions and charge ask."
+  },
+  "pc-2010-ol-q1-a": {
+    "regions": [
+      [
+        2,
+        0.136,
+        0.208,
+        0.65,
+        0.282
+      ],
+      [
+        2,
+        0.755,
+        0.17,
+        0.905,
+        0.313
+      ]
+    ],
+    "why": "Only the suitcase question and its gravitational constant, followed by the whole newton balance; omit general instructions and item (b)."
+  },
+  "pc-2010-ol-q4-a-3": {
+    "regions": [
+      [
+        4,
+        0.184,
+        0.123,
+        0.65,
+        0.244
+      ]
+    ],
+    "why": "Only the pump’s printed data and pressure calculation. Omit the preceding law and experiment asks; the pump photograph adds no numerical data."
+  },
+  "pc-2010-ol-q7-a": {
+    "regions": [
+      [
+        7,
+        0.136,
+        0.212,
+        0.9,
+        0.233
+      ],
+      [
+        7,
+        0.184,
+        0.23,
+        0.7,
+        0.252
+      ]
+    ],
+    "why": "Only the sodium-chloride statement and bonding ask, split before the adjacent photograph. Omit the section instructions, neighbouring proton question and decorative rock-salt photograph."
+  },
+  "pc-2010-ol-q10-iv": {
+    "regions": [
+      [
+        9,
+        0.136,
+        0.064,
+        0.865,
+        0.087
+      ],
+      [
+        9,
+        0.184,
+        0.371,
+        0.565,
+        0.421
+      ],
+      [
+        9,
+        0.136,
+        0.231,
+        0.63,
+        0.254
+      ]
+    ],
+    "why": "Keep the titration context and its printed chemical equation so the acid and base are identified, then the indicator ask alone; omit the other questions and apparatus."
+  },
+  "pc-2010-ol-q10-v": {
+    "regions": [
+      [
+        9,
+        0.136,
+        0.064,
+        0.865,
+        0.087
+      ],
+      [
+        9,
+        0.136,
+        0.128,
+        0.63,
+        0.15
+      ],
+      [
+        9,
+        0.136,
+        0.255,
+        0.63,
+        0.294
+      ],
+      [
+        9,
+        0.713,
+        0.086,
+        0.934,
+        0.33
+      ]
+    ],
+    "why": "Only the titration and apparatus context, safety ask and complete labelled glassware. Omit the preceding asks and next calculation."
+  },
+  "pc-2010-ol-q12-b-iii": {
+    "regions": [
+      [
+        10,
+        0.136,
+        0.39,
+        0.755,
+        0.414
+      ],
+      [
+        10,
+        0.184,
+        0.498,
+        0.63,
+        0.555
+      ]
+    ],
+    "why": "Keep the complete sulfur-dioxide context and only this roman; omit the section instructions, other asks and apparatus not needed for this question."
+  },
+  "pc-2010-ol-q12-b-iv": {
+    "regions": [
+      [
+        10,
+        0.136,
+        0.39,
+        0.755,
+        0.414
+      ],
+      [
+        10,
+        0.184,
+        0.562,
+        0.63,
+        0.585
+      ]
+    ],
+    "why": "Keep the complete sulfur-dioxide context and only this roman; omit the section instructions, other asks and apparatus not needed for this question."
+  },
+  "pc-2010-ol-q12-b-v": {
+    "regions": [
+      [
+        10,
+        0.136,
+        0.39,
+        0.755,
+        0.414
+      ],
+      [
+        10,
+        0.184,
+        0.592,
+        0.63,
+        0.616
+      ]
+    ],
+    "why": "Keep the complete sulfur-dioxide context and only this roman; omit the section instructions, other asks and apparatus not needed for this question."
+  }
+}
