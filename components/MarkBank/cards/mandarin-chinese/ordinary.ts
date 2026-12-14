@@ -1689,7 +1689,7 @@ export const CARDS: SecCard[] = [
     id: "man-2025-ol-b-5-a", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2025 OL Section B Q5(a)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 门 们 (i) 我 □ 都是学生。 (ii) 教室的 □ 是蓝色的。",
+    questionText: "门 们 (i) 我 □ 都是学生。 (ii) 教室的 □ 是蓝色的。",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "们", marks: 3, contextNote: "For “(i) 我 □ 都是学生。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -1703,7 +1703,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.210736,
+                            0.915997,
+                            0.375083
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1714,7 +1734,7 @@ export const CARDS: SecCard[] = [
     id: "man-2025-ol-b-5-b", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2025 OL Section B Q5(b)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 本 米 (i) 妹妹不喜欢吃 □ 饭。 (ii) 桌子上有一 □ 书。",
+    questionText: "本 米 (i) 妹妹不喜欢吃 □ 饭。 (ii) 桌子上有一 □ 书。",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "米", marks: 3, contextNote: "For “(i) 妹妹不喜欢吃 □ 饭。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -1728,7 +1748,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.437482,
+                            0.915997,
+                            0.602684
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1739,7 +1779,7 @@ export const CARDS: SecCard[] = [
     id: "man-2025-ol-b-5-c", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2025 OL Section B Q5(c)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 人 天 大 (i) 她是爱尔兰 □ 。 (ii) 我姐姐的眼睛很 □ 。 (iii) 我今 □ 有英语课。",
+    questionText: "人 天 大 (i) 她是爱尔兰 □ 。 (ii) 我姐姐的眼睛很 □ 。 (iii) 我今 □ 有英语课。",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "point", verbatim: "人", marks: 3, contextNote: "For “(i) 她是爱尔兰 □ 。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -1754,7 +1794,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.664299,
+                            0.915997,
+                            0.883444
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1765,7 +1825,7 @@ export const CARDS: SecCard[] = [
     id: "man-2025-ol-b-5-d", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2025 OL Section B Q5(d)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 果 早 草 (i) 你喜欢喝什么 □ 汁？ (ii) 我 □ 上八点去学校。 (iii) 我的羊喜欢吃小 □ 。",
+    questionText: "果 早 草 (i) 你喜欢喝什么 □ 汁？ (ii) 我 □ 上八点去学校。 (iii) 我的羊喜欢吃小 □ 。",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "point", verbatim: "果", marks: 3, contextNote: "For “(i) 你喜欢喝什么 □ 汁？”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -1777,10 +1837,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 5(d) — the options and the sentences",
           "pages": [
+                10,
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.062731,
+                            0.915997,
+                            0.28266
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1880,7 +1961,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.126009,
+                            0.915997,
+                            0.243539
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1980,7 +2081,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.261757,
+                            0.915997,
+                            0.379287
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2080,7 +2201,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.397434,
+                            0.915997,
+                            0.514964
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2180,7 +2321,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.533183,
+                            0.915997,
+                            0.650713
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2280,7 +2441,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.668931,
+                            0.915997,
+                            0.78639
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2377,10 +2558,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(f) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.062731,
+                            0.915997,
+                            0.180261
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2477,10 +2679,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(g) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.198479,
+                            0.915997,
+                            0.315938
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2577,10 +2800,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(h) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.334156,
+                            0.915997,
+                            0.451686
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2677,10 +2921,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(i) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.469905,
+                            0.915997,
+                            0.587363
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2699,16 +2964,50 @@ export const CARDS: SecCard[] = [
     { id: "r-4", kind: "point", verbatim: "Top-bottom structure", marks: 4, contextNote: "For “学”." },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 4",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 4(b)",
+          "title": "The printed question and table",
           "pages": [
-                8,
                 9
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.285439
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      8
+                ],
+                "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.57019
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2728,16 +3027,50 @@ export const CARDS: SecCard[] = [
     { id: "r-6", kind: "point", verbatim: "walk", marks: 1, contextNote: "In the row where the paper prints “超”, the box under “Meaning of the radical (Answer in English)”." },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 4",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 4(c)",
+          "title": "The printed question and table",
           "pages": [
-                8,
                 9
           ],
           "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.310071,
+                            0.915997,
+                            0.506485
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      8
+                ],
+                "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.57019
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3197,7 +3530,7 @@ export const CARDS: SecCard[] = [
     id: "man-2026-ol-b-5-a", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2026 OL Section B Q5(a)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 好 吗 (i) 早上 □ ！ (ii) 你好 □ ？",
+    questionText: "好 吗 (i) 早上 □ ！ (ii) 你好 □ ？",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "好", marks: 3, contextNote: "For “(i) 早上 □ ！”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -3211,7 +3544,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.210736,
+                            0.915997,
+                            0.375012
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3222,7 +3575,7 @@ export const CARDS: SecCard[] = [
     id: "man-2026-ol-b-5-b", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2026 OL Section B Q5(b)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 那 哪 (i) 你的姐姐在 □ 儿？ (ii) □ 是我的姐姐。",
+    questionText: "那 哪 (i) 你的姐姐在 □ 儿？ (ii) □ 是我的姐姐。",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "哪", marks: 3, contextNote: "For “(i) 你的姐姐在 □ 儿？”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -3236,7 +3589,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.446746,
+                            0.915997,
+                            0.603325
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3247,7 +3620,7 @@ export const CARDS: SecCard[] = [
     id: "man-2026-ol-b-5-c", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2026 OL Section B Q5(c)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 半 牛 生 (i) 哥哥不喜欢喝 □ 奶。 (ii) 现在是三点 □ 。 (iii) 祝你 □ 日快乐！",
+    questionText: "半 牛 生 (i) 哥哥不喜欢喝 □ 奶。 (ii) 现在是三点 □ 。 (iii) 祝你 □ 日快乐！",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "point", verbatim: "牛", marks: 3, contextNote: "For “(i) 哥哥不喜欢喝 □ 奶。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -3262,7 +3635,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.664299,
+                            0.915997,
+                            0.881235
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3273,7 +3666,7 @@ export const CARDS: SecCard[] = [
     id: "man-2026-ol-b-5-d", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
     section: "B", questionRef: "2026 OL Section B Q5(d)",
     stem: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once.",
-    questionText: "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 地 也 他 (i) □ 是我的哥哥。 (ii) 我 □ 八点去学校。 (iii) 请不要坐在 □ 上。",
+    questionText: "地 也 他 (i) □ 是我的哥哥。 (ii) 我 □ 八点去学校。 (iii) 请不要坐在 □ 上。",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r-1", kind: "point", verbatim: "他", marks: 3, contextNote: "For “(i) □ 是我的哥哥。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
@@ -3285,10 +3678,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 5(d) — the options and the sentences",
           "pages": [
+                10,
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The question exactly as the examination printed it."
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.111757,
+                            0.915997,
+                            0.191662
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.062731,
+                            0.915997,
+                            0.28266
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3391,7 +3805,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.126009,
+                            0.915997,
+                            0.243539
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3494,7 +3928,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.261757,
+                            0.915997,
+                            0.379287
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3597,7 +4051,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.397434,
+                            0.915997,
+                            0.514964
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3700,7 +4174,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.533183,
+                            0.915997,
+                            0.650713
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3803,7 +4297,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.668931,
+                            0.915997,
+                            0.78639
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3903,10 +4417,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(f) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.062731,
+                            0.915997,
+                            0.180261
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4006,10 +4541,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(g) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.198479,
+                            0.915997,
+                            0.315938
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4109,10 +4665,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(h) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.334156,
+                            0.915997,
+                            0.451686
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4212,10 +4789,31 @@ export const CARDS: SecCard[] = [
           "label": "Section B — Writing",
           "title": "Question 6(i) — answer in Mandarin Chinese",
           "pages": [
+                12,
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.124394
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.469905,
+                            0.915997,
+                            0.587363
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4235,15 +4833,49 @@ export const CARDS: SecCard[] = [
     { id: "r-5", kind: "point", verbatim: "Top-bottom structure", marks: 2, contextNote: "For “学”." },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 3",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 3(e)",
+          "title": "The printed question and table",
           "pages": [
-                6,
                 7
           ],
           "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.224631,
+                            0.915997,
+                            0.480903
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 3",
+                "title": "The material this question is about",
+                "pages": [
+                      6
+                ],
+                "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.396104
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
 ];

@@ -47,7 +47,8 @@ from markbank_text import unligature                             # noqa: E402
 SUBJECT = 'mandarin-chinese'
 SPEC_DIR = os.path.join(DIR, 'man_specs')
 TAGS = os.path.join(ROOT, 'scripts', 'paper-trail', 'topic-tags', 'tags', f'{SUBJECT}.json')
-AUDIO = os.path.join(ROOT, 'data', 'mandarinChineseAudio.json')
+# Source evidence for held listening drafts, outside the app's live audio catalogue.
+AUDIO = os.path.join(SPEC_DIR, 'audio.json')
 LEVEL_WORD = {'hl': 'higher', 'ol': 'ordinary'}
 LEVEL_TITLE = {'hl': 'Higher', 'ol': 'Ordinary'}
 AURAL_TOPIC = 'mandarin-chinese-2-1'
@@ -152,6 +153,69 @@ class Docs:
 
 
 # --------------------------------------------------------------- writing ---
+def written_regions(D, question, letter, own_pages, include_heading=True):
+    """The printed heading/instruction and this letter's own material only.
+
+    Mandarin's letter labels stand at x=57; the nested romans stand farther
+    right. The next letter, question or standalone OR closes this part.
+    These measured boundaries are drawn and reviewed with each released batch.
+    """
+    from man_paper import FURNITURE
+    rows = []
+    for p in range(1, D.pages('written') + 1):
+        for r in man_text.page_rows(D.doc('written')[p - 1], (D.year, D.level), p):
+            text = ' '.join(g[2] for g in r['groups'])
+            if not FURNITURE.match(text):
+                rows.append(dict(r, page=p, text=text))
+    heads = [i for i, r in enumerate(rows) if re.match(rf'^Question {question}\b', r['text'])]
+    if not heads:
+        # 2024 Ordinary prints Section B's instructions without a Question 5 head.
+        heads = [i for i, r in enumerate(rows) if question == 5 and r['text'].startswith('Section B')]
+    if len(heads) != 1:
+        raise SpecError(f'{D.year} {D.level}: cannot bound Question {question}: {heads}')
+    start = heads[0]
+    end = next((i for i in range(start + 1, len(rows)) if re.match(r'^Question \d+\b', rows[i]['text'])), len(rows))
+    markers = [(i, re.match(r'^\(([a-l])\)', r['text']).group(1))
+               for i, r in enumerate(rows[start:end], start)
+               if r['groups'][0][0] < 72 and re.match(r'^\(([a-l])\)', r['text'])]
+    target = [i for i, label in markers if label == letter]
+    if len(target) != 1:
+        raise SpecError(f'{D.year} {D.level}: cannot bound Q{question}({letter}): {target}')
+    a = target[0]
+    b = next((i for i in range(a + 1, end)
+              if any(i == j for j, _ in markers) or rows[i]['text'] == 'OR'), end)
+    regions = []
+    parts = ([rows[start:markers[0][0]]] if include_heading else [])
+    parts.append([r for r in rows[a:b] if r['page'] in own_pages])
+    for selected in parts:
+        for p in sorted({r['page'] for r in selected}):
+            part = [r for r in selected if r['page'] == p]
+            page = D.doc('written')[p - 1]
+            top = max(0, min(r['y'] for r in part) - 13)
+            bottom = min(page.rect.height, max(r['y'] for r in part) + 13)
+            # The final printed entry sits above its table's bottom rule.
+            # Include the whole ruled table, not a crop through its last row.
+            for table in page.find_tables(strategy='lines').tables:
+                if top <= table.bbox[1] <= bottom:
+                    bottom = max(bottom, min(page.rect.height, table.bbox[3] + 4))
+            limit = min([r['y'] - 13 for r in rows if r['page'] == p
+                         and r['y'] > max(x['y'] for x in part)
+                         and re.match(r'^\([a-l]\)|^Question \d+\b|^OR$', r['text'])]
+                        or [page.rect.height - 35])
+            # Character answer boxes and the map's outside frame are vector
+            # drawings, not ruled tables. Preserve their complete outlines.
+            boxes = [d['rect'] for d in page.get_drawings()]
+            boxes += [pymupdf.Rect(im['bbox']) for im in page.get_image_info()]
+            for box in boxes:
+                if top <= box.y0 <= bottom and box.y1 <= limit:
+                    bottom = max(bottom, min(limit, box.y1 + 4))
+            regions.append({'p': p, 'r': [round(50 / page.rect.width, 6),
+                                         round(top / page.rect.height, 6),
+                                         round((page.rect.width - 50) / page.rect.width, 6),
+                                         round(bottom / page.rect.height, 6)]})
+    return regions
+
+
 BAND = re.compile(r'^(\d+)\s*(?:to|[-\u2010-\u2015])?\s*(\d+)?\s*marks?\s+(.+)$')
 ITEM = re.compile(r'(?:^|\s)(?:\d\.|•)\s+')
 
@@ -303,6 +367,14 @@ def writing_cards(P, D, year, level):
     attribution = (f'SEC Mandarin Chinese {year} {LEVEL_TITLE[level]} Level examination paper — '
                    '© State Examinations Commission.')
 
+    def own_source(card):
+        source = card['sourceMaterial']
+        regions = written_regions(D, int(card['questionRef'].split(' Q')[1].split('(')[0]),
+                                  card['questionRef'].split('(')[1].split(')')[0], source['pages'])
+        source['regions'] = regions
+        source['pages'] = sorted({r['p'] for r in regions})
+        return card
+
     def rubric_card(ask, key, question, stem, maxima):
         total = maxima['communication'] + maxima['language']
         card = {
@@ -323,7 +395,7 @@ def writing_cards(P, D, year, level):
         }
         if stem:
             card['stem'] = stem
-        return card
+        return own_source(card)
 
     if level == 'hl':
         for ask in asks:
@@ -360,8 +432,8 @@ def writing_cards(P, D, year, level):
             covered.add(a.key)
         bank = items[0].stem
         key = ('B', 5, letter, None)
-        question = f'{head} {bank} ' + ' '.join(parts)
-        cards.append({
+        question = f'{bank} ' + ' '.join(parts)
+        cards.append(own_source({
             'id': card_id(year, level, key), 'subjectId': SUBJECT, 'level': LEVEL_WORD[level],
             'year': year, 'section': 'B', 'topicId': WRITTEN_PRODUCTION,
             'conceptId': concept_for(f'missing character {bank}', 'man-writing'),
@@ -375,7 +447,7 @@ def writing_cards(P, D, year, level):
                                'title': f'Question 5({letter}) — the options and the sentences',
                                'pages': sorted({page_of[a.key] for a in items}), 'attribution': attribution,
                                'presentationNote': 'The question exactly as the examination printed it.'},
-        })
+        }))
     q6 = [a for a in asks if a.q == 6]
     if q6:
         maxima = _maxima(D, grid_pages, 6)
@@ -634,9 +706,24 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
                 rows.append({'id': f'r-{n}', 'kind': 'point', 'verbatim': r['answer'], 'marks': None})
             total, tariff = marks, {'kind': 'questionTotal'}
         elif shape == 'unprinted':
-            rows.append({'id': 'r-1', 'kind': 'criterion', 'verbatim': UNPRINTED_ANSWER, 'marks': marks,
-                         'permittedMarks': list(range(marks + 1)), 'unprinted': True})
-            total = marks
+            parts = e.get('unprintedParts') or []
+            for part in parts:
+                if part.get('for') and not D.has(which, page, part['for']):
+                    fault(f'unprinted-answer label is not in the question: {part["for"]}')
+            row = {'id': 'r-1', 'kind': 'criterion', 'verbatim': UNPRINTED_ANSWER,
+                   'marks': marks, 'permittedMarks': [0, marks], 'unprinted': True}
+            if parts:
+                row['parts'] = [{'id': f'p-{n}', 'verbatim': part['for'], 'marks': part['marks'],
+                                 'permittedMarks': [0, part['marks']]}
+                                for n, part in enumerate(parts, 1)]
+                totals = {0}
+                for part in parts:
+                    totals |= {v + part['marks'] for v in totals}
+                row['permittedMarks'] = sorted(totals)
+                total = sum(p['marks'] for p in parts)
+            else:
+                total = marks
+            rows.append(row)
         else:
             fault(f'unknown shape "{shape}"')
             continue
@@ -690,6 +777,23 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
             'questionText': '\n'.join(re.sub(r'[ \t]+', ' ', ln).strip() for ln in question.split('\n')).strip(),
             'tariffModel': tariff, 'totalMarks': total, 'rows': rows,
         }
+        if grid and len(rows) > 6:
+            # Keep each printed table row together. Every blank has its own
+            # published award; this groups those awards without splitting the
+            # printed question or inventing a per-row mark.
+            groups, offset = [], 0
+            for prow in grid[1]:
+                count = sum(not c for c in prow)
+                if not count:
+                    continue
+                group_rows = rows[offset:offset + count]
+                groups.append({'sourceCardId': f'{card["id"]}-table-row-{len(groups) + 1}',
+                               'label': ' · '.join(c for c in prow if c),
+                               'rowIds': [r['id'] for r in group_rows],
+                               'marks': sum(r['marks'] for r in group_rows)})
+                offset += count
+            assert offset == len(rows)
+            card['taskGroups'] = groups
         if e.get('choices'):
             card['questionChoices'] = list(e['choices'])
         if unit == 'listening':
@@ -724,6 +828,22 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
                 'attribution': (f'SEC Mandarin Chinese {year} {LEVEL_TITLE[level]} Level examination paper — '
                                 '© State Examinations Commission.'),
                 'presentationNote': 'Read the material exactly as the examination printed it, then answer.'}
+            if key[2] and not key[3]:
+                regions = written_regions(D, q, key[2], [page])
+                card['sourceMaterial']['regions'] = regions
+                card['sourceMaterial']['pages'] = sorted({r['p'] for r in regions})
+                if shape in ('grid', 'ticks'):
+                    own = written_regions(D, q, key[2], [page], include_heading=False)
+                    passage = {**card['sourceMaterial'],
+                               'regions': [r for r in regions if r not in own]}
+                    passage['pages'] = sorted({r['p'] for r in passage['regions']})
+                    card['sourceMaterial'] = {
+                        **card['sourceMaterial'], 'kind': 'source-question',
+                        'label': f'Question {q}({key[2]})', 'title': 'The printed question and table',
+                        'pages': sorted({r['p'] for r in own}), 'regions': own, 'displayInline': True,
+                        'presentationNote': 'The table exactly as the examination printed it.'}
+                    if passage['pages']:
+                        card['additionalSourceMaterials'] = [passage]
         if unit == 'listening' and not listening:
             continue
         if unit == 'listening' and not recording:

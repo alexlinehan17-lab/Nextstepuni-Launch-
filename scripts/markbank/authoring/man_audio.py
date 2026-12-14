@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Write data/mandarinChineseAudio.json from the SEC archive's own listing.
+"""Write man_specs/audio.json from the SEC archive's own listing.
 
-    python3 scripts/markbank/authoring/man_audio.py
+    python3 scripts/markbank/authoring/man_audio.py <saved-archive-listing.jsonl>
 
 CARD-STANDARD 10g (coordinator, 19 Nov 2026): the recording names come from
 the archive listing saved 31 Aug 2026
@@ -13,21 +13,19 @@ address is the archive's exampapers path for that year, as Lithuanian, Polish
 and Portuguese carry it. Nothing is fetched here: lanes stay off the SEC site,
 and the audio-hosting lane uploads the copy. lt_audio.py is the model.
 """
+import argparse
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-MANIFEST = ('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/sources-tools/'
-            'sec-archive-manifest-20260831.jsonl')
-OUT = os.path.join(ROOT, 'data', 'mandarinChineseAudio.json')
+OUT = os.path.join(HERE, 'man_specs', 'audio.json')
 ARCHIVE = 'https://www.examinations.ie/archive/exampapers'
 SUBJECT = 'Mandarin Chinese'
 
 
-def listing_rows():
+def listing_rows(manifest):
     rows = []
-    with open(MANIFEST, encoding='utf-8') as fh:
+    with open(manifest, encoding='utf-8') as fh:
         for line in fh:
             if not line.strip():
                 continue
@@ -38,7 +36,9 @@ def listing_rows():
 
 
 def main():
-    rows = listing_rows()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("manifest", help="Saved SEC archive listing; this command makes no network requests")
+    rows = listing_rows(parser.parse_args().manifest)
     sound, aural = {}, {}
     for r in rows:
         label = str(r.get('label', ''))

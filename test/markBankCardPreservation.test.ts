@@ -3974,7 +3974,9 @@ describe('Mark Bank card preservation', () => {
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
       + appliedMathsDeferredTotal + peDeferredTotal + 170
       // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
-      + 288);
+      + 288
+      // Mandarin Chinese (2026-12-14): 44 writing/reading additions for 2026 and 2025.
+      + 44);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
         + russianAdditionIds.size + 170 + classicalReviewedAdditionIds.size
@@ -4006,7 +4008,9 @@ describe('Mark Bank card preservation', () => {
         // The small languages (Claude queue 5), Maltese's aside: its deck is not in `decks`.
         + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length
         // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
-        + 288);
+        + 288
+        // Mandarin Chinese (2026-12-14): 44 writing/reading additions for 2026 and 2025.
+        + 44);
     // Maths adds 21 net cards; Engineering adds five and withdraws one invalid card.
     // Physical Education completion adds 652 cards to the previous 19,328.
     // Russian 199, Japanese 600, Classical Studies 516 and Latin 227.

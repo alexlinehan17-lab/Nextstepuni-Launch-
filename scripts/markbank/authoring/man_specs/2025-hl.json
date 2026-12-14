@@ -793,7 +793,17 @@
    "shape": "unprinted",
    "marks": 6,
    "directive": "(Any reasonable answer)",
-   "note": "(2 x 3 marks)"
+   "note": "(2 x 3 marks)",
+   "unprintedParts": [
+    {
+     "for": "Choose a name for this nursery rhyme",
+     "marks": 3
+    },
+    {
+     "for": "explain the reason for your choice.",
+     "marks": 3
+    }
+   ]
   },
   {
    "unit": "reading",

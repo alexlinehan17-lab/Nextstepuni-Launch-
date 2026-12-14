@@ -5703,7 +5703,27 @@
     11
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.178955,
+      0.915997,
+      0.325629
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -5921,7 +5941,27 @@
     11
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.393658,
+      0.915997,
+      0.540332
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -6139,7 +6179,27 @@
     11
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.601164,
+      0.915997,
+      0.765226
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -6357,7 +6417,27 @@
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.135415,
+      0.915997,
+      0.281805
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -6575,7 +6655,27 @@
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.352684,
+      0.915997,
+      0.499358
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -6793,7 +6893,27 @@
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.567529,
+      0.915997,
+      0.696532
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -6819,14 +6939,30 @@
     "marks": 6,
     "permittedMarks": [
      0,
-     1,
-     2,
      3,
-     4,
-     5,
      6
     ],
     "unprinted": true,
+    "parts": [
+     {
+      "id": "p-1",
+      "verbatim": "Choose a name for this nursery rhyme",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "p-2",
+      "verbatim": "explain the reason for your choice.",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     }
+    ],
     "contextNote": "The scheme prints “(2 x 3 marks)”. The scheme prints “(Any reasonable answer)”."
    }
   ],
@@ -6839,7 +6975,27 @@
     6
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
+   "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.342232
+     ]
+    },
+    {
+     "p": 6,
+     "r": [
+      0.084003,
+      0.781235,
+      0.915997,
+      0.877173
+     ]
+    }
+   ]
   }
  },
  {
@@ -6942,18 +7098,94 @@
     "contextNote": "In the row where the paper prints “enclosure”, the box under “Radical of the character (Answer in Chinese)”."
    }
   ],
+  "taskGroups": [
+   {
+    "sourceCardId": "man-2025-hl-a-4-e-table-row-1",
+    "label": "场",
+    "rowIds": [
+     "r-1",
+     "r-2",
+     "r-3"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2025-hl-a-4-e-table-row-2",
+    "label": "Jump",
+    "rowIds": [
+     "r-4",
+     "r-5",
+     "r-6"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2025-hl-a-4-e-table-row-3",
+    "label": "宀",
+    "rowIds": [
+     "r-7",
+     "r-8",
+     "r-9"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2025-hl-a-4-e-table-row-4",
+    "label": "enclosure",
+    "rowIds": [
+     "r-10",
+     "r-11",
+     "r-12"
+    ],
+    "marks": 3
+   }
+  ],
   "notes": "The scheme gives this part 12 marks (scheme page 5); the paper prints it on page 10 of the written booklet.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "Question 4",
-   "title": "The material this question is about",
+   "kind": "source-question",
+   "label": "Question 4(e)",
+   "title": "The printed question and table",
    "pages": [
-    9,
     10
    ],
    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
-  }
+   "presentationNote": "The table exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.443539,
+      0.915997,
+      0.741568
+     ]
+    }
+   ],
+   "displayInline": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "label": "Question 4",
+    "title": "The material this question is about",
+    "pages": [
+     9
+    ],
+    "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.084003,
+       0.061876,
+       0.915997,
+       0.752256
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "man-2025-ol-a-4-a",
@@ -7473,7 +7705,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2025 OL Section B Q5(a)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 门 们 (i) 我 □ 都是学生。 (ii) 教室的 □ 是蓝色的。",
+  "questionText": "门 们 (i) 我 □ 都是学生。 (ii) 教室的 □ 是蓝色的。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -7504,7 +7736,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.210736,
+      0.915997,
+      0.375083
+     ]
+    }
+   ]
   }
  },
  {
@@ -7516,7 +7768,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2025 OL Section B Q5(b)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 本 米 (i) 妹妹不喜欢吃 □ 饭。 (ii) 桌子上有一 □ 书。",
+  "questionText": "本 米 (i) 妹妹不喜欢吃 □ 饭。 (ii) 桌子上有一 □ 书。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -7547,7 +7799,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.437482,
+      0.915997,
+      0.602684
+     ]
+    }
+   ]
   }
  },
  {
@@ -7559,7 +7831,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2025 OL Section B Q5(c)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 人 天 大 (i) 她是爱尔兰 □ 。 (ii) 我姐姐的眼睛很 □ 。 (iii) 我今 □ 有英语课。",
+  "questionText": "人 天 大 (i) 她是爱尔兰 □ 。 (ii) 我姐姐的眼睛很 □ 。 (iii) 我今 □ 有英语课。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -7597,7 +7869,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.664299,
+      0.915997,
+      0.883444
+     ]
+    }
+   ]
   }
  },
  {
@@ -7609,7 +7901,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2025 OL Section B Q5(d)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 果 早 草 (i) 你喜欢喝什么 □ 汁？ (ii) 我 □ 上八点去学校。 (iii) 我的羊喜欢吃小 □ 。",
+  "questionText": "果 早 草 (i) 你喜欢喝什么 □ 汁？ (ii) 我 □ 上八点去学校。 (iii) 我的羊喜欢吃小 □ 。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -7644,10 +7936,31 @@
    "label": "Section B — Writing",
    "title": "Question 5(d) — the options and the sentences",
    "pages": [
+    10,
     11
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.062731,
+      0.915997,
+      0.28266
+     ]
+    }
+   ]
   }
  },
  {
@@ -7776,7 +8089,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.126009,
+      0.915997,
+      0.243539
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -7906,7 +8239,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.261757,
+      0.915997,
+      0.379287
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8036,7 +8389,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.397434,
+      0.915997,
+      0.514964
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8166,7 +8539,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.533183,
+      0.915997,
+      0.650713
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8296,7 +8689,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.668931,
+      0.915997,
+      0.78639
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8423,10 +8836,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(f) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.062731,
+      0.915997,
+      0.180261
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8553,10 +8987,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(g) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.198479,
+      0.915997,
+      0.315938
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8683,10 +9138,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(h) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.334156,
+      0.915997,
+      0.451686
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8813,10 +9289,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(i) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.469905,
+      0.915997,
+      0.587363
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -8866,16 +9363,50 @@
   ],
   "notes": "The scheme gives this part 16 marks (scheme page 4); the paper prints it on page 9 of the written booklet.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "Question 4",
-   "title": "The material this question is about",
+   "kind": "source-question",
+   "label": "Question 4(b)",
+   "title": "The printed question and table",
    "pages": [
-    8,
     9
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
-  }
+   "presentationNote": "The table exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.285439
+     ]
+    }
+   ],
+   "displayInline": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "label": "Question 4",
+    "title": "The material this question is about",
+    "pages": [
+     8
+    ],
+    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.084003,
+       0.061876,
+       0.915997,
+       0.57019
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "man-2025-ol-a-4-c",
@@ -8937,16 +9468,50 @@
   ],
   "notes": "The scheme gives this part 6 marks (scheme page 5); the paper prints it on page 9 of the written booklet.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "Question 4",
-   "title": "The material this question is about",
+   "kind": "source-question",
+   "label": "Question 4(c)",
+   "title": "The printed question and table",
    "pages": [
-    8,
     9
    ],
    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
-  }
+   "presentationNote": "The table exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.084003,
+      0.310071,
+      0.915997,
+      0.506485
+     ]
+    }
+   ],
+   "displayInline": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "label": "Question 4",
+    "title": "The material this question is about",
+    "pages": [
+     8
+    ],
+    "attribution": "SEC Mandarin Chinese 2025 Ordinary Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.084003,
+       0.061876,
+       0.915997,
+       0.57019
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "man-2026-hl-a-1-a",
@@ -10081,7 +10646,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.178171,
+      0.915997,
+      0.32456
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -10299,7 +10884,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.391805,
+      0.915997,
+      0.538123
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -10517,7 +11122,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.104632,
+      0.915997,
+      0.160023
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.598242,
+      0.915997,
+      0.738575
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters."
  },
@@ -10735,7 +11360,27 @@
     14
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.135415,
+      0.915997,
+      0.281805
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -10953,7 +11598,27 @@
     14
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.3519,
+      0.915997,
+      0.498289
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -11171,7 +11836,27 @@
     14
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.117268
+     ]
+    },
+    {
+     "p": 14,
+     "r": [
+      0.084003,
+      0.56646,
+      0.915997,
+      0.71285
+     ]
+    }
+   ]
   },
   "stem": "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters."
  },
@@ -11275,18 +11960,94 @@
     "contextNote": "In the row where the paper prints “mouth”, the box under “Radical of the character (Answer in Chinese)”."
    }
   ],
+  "taskGroups": [
+   {
+    "sourceCardId": "man-2026-hl-a-4-e-table-row-1",
+    "label": "冫",
+    "rowIds": [
+     "r-1",
+     "r-2",
+     "r-3"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2026-hl-a-4-e-table-row-2",
+    "label": "馆",
+    "rowIds": [
+     "r-4",
+     "r-5",
+     "r-6"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2026-hl-a-4-e-table-row-3",
+    "label": "The measure word for vehicles",
+    "rowIds": [
+     "r-7",
+     "r-8",
+     "r-9"
+    ],
+    "marks": 3
+   },
+   {
+    "sourceCardId": "man-2026-hl-a-4-e-table-row-4",
+    "label": "mouth",
+    "rowIds": [
+     "r-10",
+     "r-11",
+     "r-12"
+    ],
+    "marks": 3
+   }
+  ],
   "notes": "The scheme gives this part 12 marks (scheme page 5); the paper prints it on page 11 of the written booklet.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "Question 4",
-   "title": "The material this question is about",
+   "kind": "source-question",
+   "label": "Question 4(e)",
+   "title": "The printed question and table",
    "pages": [
-    10,
     11
    ],
    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
-  }
+   "presentationNote": "The table exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.31057,
+      0.915997,
+      0.622067
+     ]
+    }
+   ],
+   "displayInline": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "label": "Question 4",
+    "title": "The material this question is about",
+    "pages": [
+     10
+    ],
+    "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.084003,
+       0.061876,
+       0.915997,
+       0.564346
+      ]
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "man-2026-ol-a-1",
@@ -11999,7 +12760,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2026 OL Section B Q5(a)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 好 吗 (i) 早上 □ ！ (ii) 你好 □ ？",
+  "questionText": "好 吗 (i) 早上 □ ！ (ii) 你好 □ ？",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -12030,7 +12791,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.210736,
+      0.915997,
+      0.375012
+     ]
+    }
+   ]
   }
  },
  {
@@ -12042,7 +12823,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2026 OL Section B Q5(b)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 那 哪 (i) 你的姐姐在 □ 儿？ (ii) □ 是我的姐姐。",
+  "questionText": "那 哪 (i) 你的姐姐在 □ 儿？ (ii) □ 是我的姐姐。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -12073,7 +12854,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.446746,
+      0.915997,
+      0.603325
+     ]
+    }
+   ]
   }
  },
  {
@@ -12085,7 +12886,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2026 OL Section B Q5(c)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 半 牛 生 (i) 哥哥不喜欢喝 □ 奶。 (ii) 现在是三点 □ 。 (iii) 祝你 □ 日快乐！",
+  "questionText": "半 牛 生 (i) 哥哥不喜欢喝 □ 奶。 (ii) 现在是三点 □ 。 (iii) 祝你 □ 日快乐！",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -12123,7 +12924,27 @@
     10
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.664299,
+      0.915997,
+      0.881235
+     ]
+    }
+   ]
   }
  },
  {
@@ -12135,7 +12956,7 @@
   "topicId": "mandarin-chinese-3-5",
   "conceptId": "man-missing",
   "questionRef": "2026 OL Section B Q5(d)",
-  "questionText": "Write down the missing character in each sentence below. Use the options given. Each character should be used only once. 地 也 他 (i) □ 是我的哥哥。 (ii) 我 □ 八点去学校。 (iii) 请不要坐在 □ 上。",
+  "questionText": "地 也 他 (i) □ 是我的哥哥。 (ii) 我 □ 八点去学校。 (iii) 请不要坐在 □ 上。",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -12170,10 +12991,31 @@
    "label": "Section B — Writing",
    "title": "Question 5(d) — the options and the sentences",
    "pages": [
+    10,
     11
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The question exactly as the examination printed it."
+   "presentationNote": "The question exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.084003,
+      0.111757,
+      0.915997,
+      0.191662
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.084003,
+      0.062731,
+      0.915997,
+      0.28266
+     ]
+    }
+   ]
   }
  },
  {
@@ -12306,7 +13148,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.126009,
+      0.915997,
+      0.243539
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -12440,7 +13302,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.261757,
+      0.915997,
+      0.379287
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -12574,7 +13456,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.397434,
+      0.915997,
+      0.514964
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -12708,7 +13610,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.533183,
+      0.915997,
+      0.650713
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -12842,7 +13764,27 @@
     12
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.668931,
+      0.915997,
+      0.78639
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -12973,10 +13915,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(f) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.062731,
+      0.915997,
+      0.180261
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -13107,10 +14070,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(g) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.198479,
+      0.915997,
+      0.315938
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -13241,10 +14225,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(h) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.334156,
+      0.915997,
+      0.451686
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -13375,10 +14380,31 @@
    "label": "Section B — Writing",
    "title": "Question 6(i) — answer in Mandarin Chinese",
    "pages": [
+    12,
     13
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084003,
+      0.061876,
+      0.915997,
+      0.124394
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.084003,
+      0.469905,
+      0.915997,
+      0.587363
+     ]
+    }
+   ]
   },
   "stem": "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese."
  },
@@ -13435,15 +14461,49 @@
   ],
   "notes": "The scheme gives this part 10 marks (scheme page 4); the paper prints it on page 7 of the written booklet.",
   "sourceMaterial": {
-   "kind": "source-text",
-   "label": "Question 3",
-   "title": "The material this question is about",
+   "kind": "source-question",
+   "label": "Question 3(e)",
+   "title": "The printed question and table",
    "pages": [
-    6,
     7
    ],
    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Read the material exactly as the examination printed it, then answer."
-  }
+   "presentationNote": "The table exactly as the examination printed it.",
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.084003,
+      0.224631,
+      0.915997,
+      0.480903
+     ]
+    }
+   ],
+   "displayInline": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "label": "Question 3",
+    "title": "The material this question is about",
+    "pages": [
+     6
+    ],
+    "attribution": "SEC Mandarin Chinese 2026 Ordinary Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.084003,
+       0.061876,
+       0.915997,
+       0.396104
+      ]
+     }
+    ]
+   }
+  ]
  }
 ]

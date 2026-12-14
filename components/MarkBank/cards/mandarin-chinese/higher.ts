@@ -2243,7 +2243,27 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.178955,
+                            0.915997,
+                            0.325629
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2362,7 +2382,27 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.393658,
+                            0.915997,
+                            0.540332
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2481,7 +2521,27 @@ export const CARDS: SecCard[] = [
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.601164,
+                            0.915997,
+                            0.765226
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2600,7 +2660,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.135415,
+                            0.915997,
+                            0.281805
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2719,7 +2799,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.352684,
+                            0.915997,
+                            0.499358
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2838,7 +2938,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.567529,
+                            0.915997,
+                            0.696532
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2851,7 +2971,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose a name for this nursery rhyme and explain the reason for your choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints “(2 x 3 marks)”. The scheme prints “(Any reasonable answer)”.", permittedMarks: [0,1,2,3,4,5,6], unprinted: true },
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints “(2 x 3 marks)”. The scheme prints “(Any reasonable answer)”.", permittedMarks: [0,3,6], parts: [{"id":"p-1","verbatim":"Choose a name for this nursery rhyme","marks":3,"permittedMarks":[0,3]},{"id":"p-2","verbatim":"explain the reason for your choice.","marks":3,"permittedMarks":[0,3]}], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2861,7 +2981,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.342232
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.781235,
+                            0.915997,
+                            0.877173
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2887,17 +3027,52 @@ export const CARDS: SecCard[] = [
     { id: "r-11", kind: "point", verbatim: "picture, map / because / country", marks: 1, contextNote: "In the row where the paper prints “enclosure”, the box under “Meaning of the character (Answer in English)”." },
     { id: "r-12", kind: "point", verbatim: "口", marks: 1, contextNote: "In the row where the paper prints “enclosure”, the box under “Radical of the character (Answer in Chinese)”." },
     ],
+    taskGroups: [{"sourceCardId":"man-2025-hl-a-4-e-table-row-1","label":"场","rowIds":["r-1","r-2","r-3"],"marks":3},{"sourceCardId":"man-2025-hl-a-4-e-table-row-2","label":"Jump","rowIds":["r-4","r-5","r-6"],"marks":3},{"sourceCardId":"man-2025-hl-a-4-e-table-row-3","label":"宀","rowIds":["r-7","r-8","r-9"],"marks":3},{"sourceCardId":"man-2025-hl-a-4-e-table-row-4","label":"enclosure","rowIds":["r-10","r-11","r-12"],"marks":3}],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 4",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 4(e)",
+          "title": "The printed question and table",
           "pages": [
-                9,
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.443539,
+                            0.915997,
+                            0.741568
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      9
+                ],
+                "attribution": "SEC Mandarin Chinese 2025 Higher Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.752256
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3624,7 +3799,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.178171,
+                            0.915997,
+                            0.32456
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3743,7 +3938,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.391805,
+                            0.915997,
+                            0.538123
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3862,7 +4077,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.598242,
+                            0.915997,
+                            0.738575
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3981,7 +4216,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.135415,
+                            0.915997,
+                            0.281805
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4100,7 +4355,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.3519,
+                            0.915997,
+                            0.498289
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4219,7 +4494,27 @@ export const CARDS: SecCard[] = [
                 14
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The task exactly as the examination printed it."
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0.084003,
+                            0.56646,
+                            0.915997,
+                            0.71285
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4245,16 +4540,51 @@ export const CARDS: SecCard[] = [
     { id: "r-11", kind: "point", verbatim: "to drink; coffee", marks: 1, contextNote: "In the row where the paper prints “mouth”, the box under “Meaning of the character (Answer in English)”." },
     { id: "r-12", kind: "point", verbatim: "口", marks: 1, contextNote: "In the row where the paper prints “mouth”, the box under “Radical of the character (Answer in Chinese)”." },
     ],
+    taskGroups: [{"sourceCardId":"man-2026-hl-a-4-e-table-row-1","label":"冫","rowIds":["r-1","r-2","r-3"],"marks":3},{"sourceCardId":"man-2026-hl-a-4-e-table-row-2","label":"馆","rowIds":["r-4","r-5","r-6"],"marks":3},{"sourceCardId":"man-2026-hl-a-4-e-table-row-3","label":"The measure word for vehicles","rowIds":["r-7","r-8","r-9"],"marks":3},{"sourceCardId":"man-2026-hl-a-4-e-table-row-4","label":"mouth","rowIds":["r-10","r-11","r-12"],"marks":3}],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 4",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 4(e)",
+          "title": "The printed question and table",
           "pages": [
-                10,
                 11
           ],
           "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.31057,
+                            0.915997,
+                            0.622067
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      10
+                ],
+                "attribution": "SEC Mandarin Chinese 2026 Higher Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.564346
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
 ];
