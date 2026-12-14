@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>local check</title>
+<style>html,body{margin:0;width:100%;height:100%;background:#fff}iframe{display:block;width:100%;height:100%;border:0}</style></head>
+<body><iframe title="local check" data-demo-account="true"></iframe>
+<script>
+  const p = new URLSearchParams(location.search); const f = document.querySelector('iframe');
+  f.setAttribute('data-app-preview', p.get('preview') || 'desktop');
+  f.src = '/?view=innovation-zone&tool=' + (p.get('tool') || 'paper-trail');
+</script></body></html>
