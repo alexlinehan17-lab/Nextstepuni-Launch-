@@ -37,7 +37,7 @@ def _asking(fig, *letters):
 
 
 # Paper figures and lines (each crop opened and looked at).
-_FIG2 = {'page': 2, 'rect': (406, 294, 548, 390),
+_FIG2 = {'page': 2, 'rect': (398, 294, 548, 394), 'holes': [(398, 333, 407, 350)],
          'alt': 'Figure 2: a triangular prism with an upright face on the left and its point on the right. A ray '
                 'with an arrow comes in level from the left through the upright face to the upper sloping face, near '
                 'the point marked X, turns straight down to the lower sloping face, and turns again to leave level '
@@ -46,10 +46,10 @@ _FIG2 = {'page': 2, 'rect': (406, 294, 548, 390),
 _Q1G = {'page': 2, 'rect': (110, 402, 520, 440), 'prompt': True,
         'alt': 'The paper\'s lines for Q1(g): Which one of the following types of radiation has the highest '
                'frequency? Four are listed: radio waves, blue light, ultraviolet light, red light.'}
-_Q1I = {'page': 2, 'rect': (110, 478, 468, 512), 'prompt': True,
+_Q1I = {'page': 2, 'rect': (110, 478, 473.5, 516), 'prompt': True,
         'alt': 'The paper\'s line for Q1(i): In the equation for Coulomb\'s law, F = 1 over 4πε times q1 q2 over d '
                'squared, set as fractions, what does d represent?'}
-_FIG3 = {'page': 2, 'rect': (438, 503, 570, 612),
+_FIG3 = {'page': 2, 'rect': (416, 507, 576, 616), 'holes': [(416, 572, 439, 590), (503, 507, 576, 524), (416, 507, 470, 524)],
          'alt': 'Figure 3: two capacitors, each drawn as two short parallel plates and labelled 4 μF, one in the '
                 'upper branch and one in the lower branch of a loop of wire; the branches meet at a dot on each side, '
                 'and a wire leads away from the right-hand dot.'}
@@ -66,7 +66,7 @@ _FIG5 = {'page': 3, 'rect': (385, 525, 520, 635),
                 'the upper left to the surface of the liquid and carries on, more steeply, down to the right inside '
                 'the liquid. An upright dashed line is drawn through the point where the ray meets the surface; the '
                 'angle between the ray and that line is marked 80º above the surface and 42º below it.'}
-_FIG6 = {'page': 3, 'rect': (355, 709, 565, 808),
+_FIG6 = {'page': 3, 'rect': (355, 709, 565, 813),
          'alt': 'Figure 6: a converging lens standing upright on a horizontal axis. An object, an upright arrow marked '
                 'O, stands on the axis 10 cm to the left of the lens; a point F is marked on the axis between the '
                 'object and the lens, 5 cm from the lens.'}
@@ -333,7 +333,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                'Calculate:'],
                       'roman': 'i',
                       'qfigure': {'page': 6,
-                                  'rect': (190, 125, 375, 250),
+                                  'rect': (170, 129, 423, 250),
                                   'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 '
                                          'Ω form a single series circuit.'}}],
            'picture': False,
@@ -345,7 +345,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                'rows': [('rp', 1, 3), ('pt', 0, 3)],
                'picture': False,
                'qfigure': {'page': 6,
-                           'rect': (190, 125, 375, 250),
+                           'rect': (170, 129, 423, 250),
                            'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form '
                                   'a single series circuit.'},
                'topic': 'physics-and-chemistry-6-9'},
@@ -355,7 +355,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                     'battery. The ammeter in the circuit gives a reading of 2.5 A.',
                                     'Calculate:'],
                            'qfigure': {'page': 6,
-                                       'rect': (190, 125, 375, 250),
+                                       'rect': (170, 129, 423, 250),
                                        'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω '
                                               'and 12 Ω form a single series circuit.'}},
                           {'question': 'What does the ammeter read in this new position?',
@@ -365,7 +365,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                     'The ammeter is now placed between the two resistors.'],
                            'at': 'Q6(c)',
                            'qfigure': {'page': 6,
-                                       'rect': (190, 125, 375, 250),
+                                       'rect': (170, 129, 423, 250),
                                        'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω '
                                               'and 12 Ω form a single series circuit.'}}],
                 'picture': False,
@@ -390,7 +390,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                       'qfigure': {'page': 6,
                                   'rect': (160, 530, 465, 680),
                                   'alt': 'Figure 13: radiation leaves a shielded radioactive sample and '
-                                         'passes between a negatively charged plate above and a positively '
+                                         'passes between a positively charged plate above and a negatively '
                                          'charged plate below. X travels straight; Y bends towards the '
                                          'negative plate.',
                                   'labels': [('X', 'the straight ray', True),
@@ -406,7 +406,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                       'qfigure': {'page': 6,
                                   'rect': (160, 530, 465, 680),
                                   'alt': 'Figure 13: radiation leaves a shielded radioactive sample and '
-                                         'passes between a negatively charged plate above and a positively '
+                                         'passes between a positively charged plate above and a negatively '
                                          'charged plate below. X travels straight; Y bends towards the '
                                          'negative plate.',
                                   'labels': [('X', 'the straight ray', False),
@@ -505,11 +505,12 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                        'solid A and the liquid B; the answers here follow that order.',
                'picture': False,
                'qfigure': {'page': 10,
-                           'rect': (418, 355, 568, 530),
-                           'alt': 'Figure 16: a flask containing solid A receives liquid B from a dropping '
-                                  'funnel; gas passes through liquid C and into an upright gas jar.',
+                           'rect': (418, 346.5, 580, 531),
+                           'alt': 'Figure 16: a heated flask contains solid A and liquid B, with a thistle '
+                                  'funnel through its stopper; gas passes through liquid C and into an '
+                                  'upright gas jar.',
                            'labels': [('A', 'the solid in the flask', True),
-                                      ('B', 'the liquid in the dropping funnel', True),
+                                      ('B', 'the liquid in the heated flask', True),
                                       ('C', 'the liquid in the wash bottle', False)]}},
  'Q8': {'split': [{'question': 'Explain the underlined terms.',
                    'rows': [('pt', 0, 3, {'note': 0}), ('pt', 1, 3), ('pt', 2, 3, {'note': 1}), ('pt', 3, 3)],
@@ -556,7 +557,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                  3)],
                        'stem': [],
                        'qfigure': {'page': 8,
-                                   'rect': (113, 143, 488, 242),
+                                   'rect': (107, 145, 489, 247),
                                    'alt': 'The paper’s blank boron table: columns Atom, Atomic number, Mass '
                                           'number, Number of neutrons; rows boron-10 and boron-11.'},
                        'solution': {'page': 15,

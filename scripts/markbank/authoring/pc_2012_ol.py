@@ -84,6 +84,7 @@ _Q1I = {'page': 2, 'rect': (110, 498, 478, 532), 'prompt': True,
         'alt': 'The paper\'s line for Q1(i): In the equation for Coulomb\'s law, F = 1 over 4πε times q1 q2 over d '
                'squared, set as fractions, what does d represent?'}
 _FIG4 = {'page': 2, 'rect': (408, 556, 558, 612),
+         'holes': [(408, 556, 414, 560)],
          'alt': 'Figure 4: two resistors drawn as boxes one after the other along one straight wire, labelled 4 Ω and '
                 '12 Ω.'}
 _FIG6 = {'page': 3, 'rect': (438, 355, 550, 456),
@@ -92,7 +93,8 @@ _FIG6 = {'page': 3, 'rect': (438, 355, 550, 456),
                 'right, parallel to the way it came in.'}
 _T3 = {'page': 3, 'rect': (170, 484, 420, 532),
        'alt': 'The paper\'s table: angle of incidence, i, 35º; angle of refraction, r, 22º.'}
-_FIG7 = {'page': 3, 'rect': (326, 572, 560, 671),
+_FIG7 = {'page': 3, 'rect': (308, 566, 548, 671),
+         'holes': [(308, 566, 370, 572), (530, 566, 548, 572), (308, 665, 329, 671)],
          'alt': 'Figure 7: a converging lens standing upright on a horizontal axis. A pin, an upright line marked O, '
                 'stands on the axis 6 cm to the left of the lens; a point F is marked on the axis on each side of the '
                 'lens, the left one 12 cm from the lens.'}
@@ -106,7 +108,7 @@ _FIG9 = {'page': 4, 'rect': (335, 565, 520, 735),
 _FIG10 = {'page': 5, 'rect': (100, 180, 515, 325),
           'alt': 'Figure 10: a shark, labelled 12 kg, facing a fish to its right, labelled 2.5 kg; an arrow above the '
                  'shark points right, towards the fish, and is labelled 1.1 m s⁻¹.'}
-_FIG11 = {'page': 5, 'rect': (370, 561, 550, 692),
+_FIG11 = {'page': 5, 'rect': (370, 561, 550, 710),
           'alt': 'Figure 11: an electroscope, drawn as a circle with a rod running down into it from a cap at the top; a '
                  'flat plate labelled zinc lies on the cap, and inside the circle a leaf stands out at an angle from '
                  'the rod.'}
@@ -286,7 +288,8 @@ LEDGER = {
                              '= 0.5736 over 0.3746; = 1.5(3); [accept 35 ÷ 22 = 1.59 …6].'}},
         {'stem': [_PIN], 'question': _IMAGE,
          'rows': [('crit', 18, 6), ('crit', 19, 6), ('crit', 20, 3), ('crit', 21, 3)], 'qfigure': _FIG7,
-         'solution': {'page': 8, 'rect': (284, 86, 580, 236),
+         'solution': {'page': 8, 'rect': (268, 104, 558, 236),
+                      'holes': [(268, 165, 284, 193)],
                       'alt': 'The marking scheme\'s Figure 7 completed: from the top of the pin one ray runs level to '
                              'the lens and bends down through F on the far side, and a second ray runs straight through '
                              'the centre of the lens. Both are drawn back to the left as thin lines, which meet above '
@@ -646,8 +649,7 @@ LEDGER = {
         {'stem': [_H2O2], 'question': 'Give one commercial use for oxygen.', 'rows': [('pt', 6, 6)], 'roman': 'vi'}],
         'picture': False, 'topic': P + '8-5'},
     # Three asks, each its own tariff ("6"; "6, 3": the drawing's two criteria, "first correct…6, second correct..3",
-    # the scheme's drawings shown; "6×3": the table, completed in a table the reader does not read as lines: an 'ask'
-    # row, the scheme's table shown).
+    # the scheme's drawings shown; "6×3": six table entries, each lifted with its printed row/column headers).
     'Q12(c)': {'split': [
         {'stem': [_SHAPE], 'question': 'What is meant by a ‘lone pair of electrons’?', 'rows': [('pt', 0, 6)]},
         {'stem': [], 'question': 'Sketch a diagram to show the arrangement of bonding pairs and lone pairs in a '
@@ -660,8 +662,12 @@ LEDGER = {
                              'overlapping two smaller circles marked H; a cross and a dot sit in each overlap, and two '
                              'pairs of crosses sit on the upper edge of the large circle.'}},
         {'stem': [_SHAPE], 'question': 'Copy and complete the following table:',
-         'rows': [('ask', 18, {'note': 'This row is the table: the scheme\'s completed table is shown below, "each '
-                                       'correct answer…3" for its six entries ("6×3").'})],
+         'rows': [('cells', 20, [(99, 578, 126, 595), (176, 547, 261, 575), (212, 578, 225, 595)], 3),
+                  ('cells', 20, [(99, 578, 126, 595), (401, 547, 463, 575), (399, 578, 464, 620)], 3),
+                  ('cells', 20, [(99, 623, 126, 640), (299, 547, 365, 575), (325, 623, 339, 640)], 3),
+                  ('cells', 20, [(99, 623, 126, 640), (401, 547, 463, 575), (399, 623, 454, 640)], 3),
+                  ('cells', 20, [(99, 644, 131, 660), (176, 547, 261, 575), (212, 644, 225, 660)], 3),
+                  ('cells', 20, [(99, 644, 131, 660), (299, 547, 365, 575), (325, 644, 339, 660)], 3)],
          'qfigure': _TABLE12C,
          'solution': {'page': 20, 'rect': (85, 540, 545, 688),
                       'alt': 'The marking scheme\'s table completed. NH3: number of bonding pairs 3, shape pyramidal or '

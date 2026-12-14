@@ -87,7 +87,7 @@ _FIG15 = {'page': 9, 'rect': (430, 75, 545, 320),
 _FIG16 = {'page': 9, 'rect': (375, 420, 560, 622),
           'alt': 'Figure 16: a Bunsen burner with a flame at its top; a ring near its foot is labelled collar, and a '
                  'tube entering its foot is labelled methane gas in. A butane lighter is held to the flame.'}
-_TABLE12B = {'page': 10, 'rect': (120, 392, 480, 455),
+_TABLE12B = {'page': 10, 'rect': (100, 392, 509, 455),
              'alt': 'The paper\'s table for Q12(b): columns Location in atom, Mass and Charge; rows Proton (nucleus, '
                     'blank, +1), Neutron (blank, blank, blank) and Electron (blank, 1/1836, blank).'}
 _EQ12C = {'page': 10, 'rect': (135, 722, 390, 746),
@@ -101,7 +101,7 @@ LEDGER = {
     'Q1(c)': {'rows': [('pt', 1, 6, {'note': 0})], 'picture': False, 'qfigure': _Q1C},
     # The answer is a drawing: the figure, and the scheme's completed figure.
     'Q1(e)': {'picture': False, 'qfigure': _FIG2,
-              'solution': {'page': 4, 'rect': (150, 418, 380, 502),
+              'solution': {'page': 4, 'rect': (205, 400, 350, 484),
                            'alt': 'The marking scheme\'s Figure 2 completed: five parallel rays pass through the lens '
                                   'and converge to one point on its right.'}},
     'Q1(f)': {'topic': P + '5-7'},
@@ -353,7 +353,7 @@ LEDGER = {
         {'question': 'Sketch a diagram to show the arrangement of electrons in a molecule of chlorine.',
          'rows': [('crit', 2, 3), ('crit', 3, 3), ('crit', 4, 3)],
          'note': 'The scheme draws the molecule, shown below, and allows two simpler drawings, …6 and …3.',
-         'solution': {'page': 16, 'rect': (40, 362, 545, 600),
+         'solution': {'page': 16, 'rect': (40, 364, 545, 600),
                       'alt': 'The marking scheme\'s chlorine molecule: two atoms drawn as overlapping sets of circles '
                              'of electrons sharing a pair where they overlap; two atoms of chlorine depicted …3, 34 '
                              'electrons represented by dots and/or crosses / 14 outer shell electrons …3, two electrons '
@@ -483,16 +483,20 @@ LEDGER = {
         'picture': False, 'topic': P + '8-5'},
     'Q12(a)(iii)': {'stem': [_ETH, _DATA12, _CALC12], 'question': 'the number of moles of hydrogen produced.',
                     'picture': False, 'topic': P + '8-5'},
-    # The table ("6×3", completed in a table the reader does not read as lines: an 'ask' row, the scheme's table
-    # shown), the protons and neutrons ((i) and (ii) priced together, "first correct …6, second correct… 3": one card)
+    # The table ("6×3"): lift each printed entry with its row and column headers as a scored row.
+    # The protons and neutrons ((i) and (ii) priced together, "first correct …6, second correct… 3": one card)
     # and the configuration ("2×3"), a card each.
     'Q12(b)': {'split': [
         {'stem': ['There are three subatomic particles: protons, neutrons and electrons.'],
          'question': 'Copy and complete the following table, filling in the missing information, in your answerbook.',
-         'rows': [('ask', 18, {'note': 'This row is the table: the scheme\'s completed table is shown below, "each '
-                                       'correct entry …6×3".'})],
+         'rows': [('cells', 23, [(128, 171, 168, 188), (332, 156, 364, 174), (341, 171, 354, 188)], 3),
+                  ('cells', 23, [(126, 185, 172, 202), (201, 156, 289, 174), (224, 185, 265, 202)], 3),
+                  ('cells', 23, [(126, 185, 172, 202), (332, 156, 364, 174), (341, 185, 354, 202)], 3),
+                  ('cells', 23, [(126, 185, 172, 202), (433, 156, 476, 174), (448, 185, 461, 202)], 3),
+                  ('cells', 23, [(125, 198, 174, 216), (201, 156, 289, 174), (207, 198, 283, 241)], 3),
+                  ('cells', 23, [(125, 198, 174, 216), (433, 156, 476, 174), (445, 198, 464, 216)], 3)],
          'qfigure': _TABLE12B,
-         'solution': {'page': 23, 'rect': (120, 155, 480, 238),
+         'solution': {'page': 23, 'rect': (100, 155, 507, 241),
                       'alt': 'The marking scheme\'s table completed. Proton: mass 1. Neutron: location in atom nucleus, '
                              'mass 1, charge 0. Electron: location in atom electron cloud or outside nucleus, charge –1.'}},
         {'stem': ['The atomic number of a fluorine (F) atom is 9 and its mass number is 19.'],

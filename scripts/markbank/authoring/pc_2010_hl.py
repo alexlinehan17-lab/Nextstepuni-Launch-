@@ -27,9 +27,10 @@ _Q1O = {'page': 2, 'rect': (85, 741, 400, 765),
 _Q4AU = {'page': 4, 'rect': (80, 139, 300, 185),
          'alt': 'The paper\'s sentence for Q4(a): The lower reference point on the Kelvin scale is absolute zero. Explain '
                 'the underlined term. The words "absolute zero" are underlined.'}
-_Q4TABLE = {'page': 4, 'rect': (110, 313, 480, 353),
+_Q4TABLE = {'page': 4, 'rect': (110, 313, 488, 355),
             'alt': 'The paper\'s table: P/kPa 101, 150, 175, 200, 225, 250; V/cm³ 20.0, 13.1, 11.2, 10.2, 8.8, 8.0.'}
-_FIG8 = {'page': 5, 'rect': (336, 210.1, 558, 264.5),
+_FIG8 = {'page': 5, 'rect': (334, 205, 558, 280),
+         'holes': [(334, 205, 410, 211), (520, 205, 545, 211), (334, 273, 350, 280)],
          'alt': 'Figure 8: a wave drawn along a horizontal axis, four crests showing. A horizontal double-headed arrow '
                 'marked X runs above the wave from over the first crest to over the trough that follows the third '
                 'crest. A vertical double-headed arrow marked Y, at the fourth crest, runs from the level of the crest '
@@ -146,7 +147,7 @@ LEDGER = {
                      'gravity at the surface of the earth?',
          'rows': [('pt', 7, 5),
                   ('pt', [8, 9], 1, {'note': 'The scheme adds "(can allow same symbols explained above)".'})],
-         'solution': {'page': 6, 'rect': (55, 408, 530, 479),
+         'solution': {'page': 6, 'rect': (55, 409.1, 530, 479),
                       'alt': 'The marking scheme\'s answer: g = Gm over r² / g = Gm over d², …5; where m is the mass (of '
                              'the earth) and r is the radius (of the earth) or d is distance (from object to earth’s '
                              'centre) (can allow same symbols explained above), …1.'}},
@@ -342,7 +343,7 @@ LEDGER = {
          'at': 'Q6(b)'},
         {'stem': [], 'question': _GAP, 'at': 'Q6(b)', 'qfigure': _FIG9,
          'rows': [('ask', 6, {'note': 'The scheme draws its answer, shown below, and prices it …6.'})],
-         'solution': {'page': 15, 'rect': (90, 444, 300, 558),
+         'solution': {'page': 15, 'rect': (90, 450, 300, 585),
                       'alt': 'The marking scheme\'s drawing: the straight wavefronts reach the barrier, and beyond the '
                              'gap four semicircular wavefronts spread out from it, one inside the next.'}},
         {'stem': [_GAP], 'at': 'Q6(b)', 'qfigure': _FIG9,

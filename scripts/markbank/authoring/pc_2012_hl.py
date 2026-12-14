@@ -24,6 +24,7 @@ LETTERS = {4: {'b': None}}
 
 # ---------------------------------------------------------------- paper crops (each opened and looked at)
 _Q1I = {'page': 2, 'rect': (80, 497, 475, 548),
+        'holes': [(80, 497, 300, 500)],
         'alt': 'The paper\'s ask for Q1(i): the equation defining temperature θ on the Celsius scale, θ over 100 equals '
                '(Xθ – X0) over (X100 – X0), and the question what Xθ and X100 represent.'}
 _FIG5 = {'page': 3, 'rect': (160, 575, 365, 694),
@@ -49,7 +50,7 @@ _Q9U = {'page': 7, 'rect': (55, 424, 545, 456),
                '"standard solution" are underlined.'}
 _Q10EQ = {'page': 8, 'rect': (160, 164, 400, 184),
           'alt': 'The paper\'s reaction: 2MgO + Si → 2Mg + SiO2.'}
-_FIG14 = {'page': 8, 'rect': (75, 445, 580, 566),
+_FIG14 = {'page': 8, 'rect': (75, 452, 580, 566),
           'alt': 'Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B '
                  '(to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to '
                  'CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.'}
@@ -205,7 +206,7 @@ LEDGER = {
                   'solution': {'page': 8, 'rect': (80, 596, 545, 682),
                                'alt': 'The marking scheme\'s working: m = v over u, …3; m = 20 over 30 = 2 over 3 or '
                                       '0.67, …3; [inverted m = 1.5 …3].'}},
-    'Q3(e)': {'solution': {'page': 9, 'rect': (90, 140, 420, 332),
+    'Q3(e)': {'solution': {'page': 9, 'rect': (170, 165, 440, 331),
                            'alt': 'The marking scheme\'s diagram: an object, an upright arrow, inside the focus f of a '
                                   'convex lens; rays from its tip pass through the lens and their dotted lines traced '
                                   'back meet at a larger upright image on the same side as the object.'}},

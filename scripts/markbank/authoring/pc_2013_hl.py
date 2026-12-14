@@ -17,7 +17,8 @@ P = 'physics-and-chemistry-'
 _WHOLE = 'The scheme\'s whole line for these marks is shown below.'
 
 # ---------------------------------------------------------------- paper crops (each opened and looked at)
-_FIG6 = {'page': 5, 'rect': (372, 249, 562, 400),
+_FIG6 = {'page': 5, 'rect': (372, 239, 562, 400),
+         'holes': [(372, 239, 390, 247)],
          'alt': 'Figure 6: a semi-circular glass block, flat side down. Ray A enters the curved side from below right, '
                 'meets the centre of the flat face at 37° to the normal and leaves upward at 24° to the normal; ray B '
                 'comes in from the upper right towards the centre at 45° to the normal.'}
@@ -27,7 +28,7 @@ _FIG7 = {'page': 5, 'rect': (420, 440, 560, 626),
 _FUSION = {'page': 5, 'rect': (190, 689, 365, 711),
            'alt': 'The paper\'s reaction: hydrogen-1 (atomic number 1) plus hydrogen-2 (1) gives helium-3 (2) and '
                   'energy.'}
-_Q5TABLE = {'page': 4, 'rect': (55, 560, 545, 610),
+_Q5TABLE = {'page': 4, 'rect': (55, 560, 545, 615),
             'alt': 'The paper\'s table: I (A) 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5; Δθ (K) 1.0, 4.1, 8.8, 15.8, 24.4, 36.1, '
                    '50.0.'}
 _FIG9 = {'page': 6, 'rect': (375, 525, 570, 730),
@@ -140,7 +141,8 @@ LEDGER = {
                             ('pt', 3, 3, {'route': 'force'}),
                             ('pt', 4, 3, {'piece': 2, 'sep': ' =', 'route': 'force', 'note': _WHOLE})],
                    'note': 'The scheme adds "[allow positive or negative sign]".',
-                   'solution': {'page': 7, 'rect': (52, 80, 545, 348),
+                    'solution': {'page': 7, 'rect': (52, 80, 545, 348),
+                                 'holes': [(500, 80, 540, 83)],
                                 'alt': 'The marking scheme\'s working: v = u + at / a = (v – u) over t; a = [2 – (–12)] '
                                        'over 0.08 = 175 m s⁻², …3; F = ma = 0.065 × 175 = 0.011375 N = 11.375 g m s⁻², '
                                        '…3; or F = (mv – mu) over t, …3; F = [0.00013 – (–0.00078)] over 0.08 = '
@@ -160,7 +162,7 @@ LEDGER = {
 
     # ---------------------------------------------------------------- Q3
     'Q3(c)': {'picture': False,
-              'solution': {'page': 8, 'rect': (110, 279, 345, 438),
+             'solution': {'page': 8, 'rect': (158, 287, 410, 434),
                            'alt': 'The marking scheme\'s ray diagram: an upright object O in front of a convex mirror; '
                                   'two rays from its top reflect off the mirror and their lines, traced back as dotted '
                                   'lines, meet behind the mirror at a smaller upright image I, between the mirror and '
@@ -243,7 +245,7 @@ LEDGER = {
          'rows': [('ask', 3, {'note': 'The scheme\'s first line, shown below, is priced …3.'}),
                   ('ask', 3, {'note': 'The scheme\'s second line, shown below, is priced …3.'}),
                   ('pt', 2, 3, {'note': 0})],
-         'solution': {'page': 11, 'rect': (52, 206, 545, 293),
+         'solution': {'page': 11, 'rect': (52, 206, 545, 312),
                       'alt': 'The marking scheme\'s working: V1 over T1 = V2 over T2, …3; 4.2 over 298 = 3.9 over T2, '
                              '…3; T2 = 258.14 K or –14.86 °C, …3.'}},
         {'stem': _Q4C + [_Q4C_ASK], 'question': 'Calculate the number of moles of hydrogen gas in the balloon.',
@@ -400,7 +402,7 @@ LEDGER = {
                       'alt': 'The marking scheme\'s first line: C = Q over V / Q = CV, …3.'}},
         {'question': 'Draw the electric field pattern around a charged capacitor.',
          'rows': [('crit', 8, 3), ('crit', 9, 3)],
-         'solution': {'page': 16, 'rect': (150, 363, 290, 628),
+         'solution': {'page': 16, 'rect': (198, 394, 307, 606),
                       'alt': 'The marking scheme\'s drawing: two parallel plates, + on the left and – on the right, with '
                              'straight parallel lines running from one to the other, each with an arrow pointing from '
                              'the + plate to the – plate, the lines at the ends bowing outward.'}},
@@ -495,7 +497,7 @@ LEDGER = {
          'question': 'Draw a dot and cross diagram to show how a sodium atom and a chlorine atom react to form sodium '
                      'chloride.',
          'rows': [('crit', 3, 3), ('crit', 4, 3), ('crit', 5, 3), ('crit', 6, 3)],
-         'solution': {'page': 20, 'rect': (52, 138, 330, 174),
+         'solution': {'page': 20, 'rect': (52, 138, 330, 175.5),
                       'alt': 'The marking scheme\'s diagram: a sodium atom with one outer electron (a cross) and a '
                              'chlorine atom with seven outer electrons (dots), an arrow, then a chloride ion in brackets '
                              'with eight outer electrons, the cross among them, and a minus charge, beside a sodium ion '
@@ -566,7 +568,8 @@ LEDGER = {
                   ('pt', [8, 9], 3), ('pt', 10, 3), ('pt', 11, 3, {'note': 3})],
          'note': 'The scheme prices the test, (i) and (ii) together, "6×3": the test\'s three lines (one route or the '
                  'other), (i)\'s one and (ii)\'s two.',
-         'solution': {'page': 23, 'rect': (52, 153, 545, 299),
+             'solution': {'page': 23, 'rect': (52, 153, 545, 299),
+                          'holes': [(52, 153, 505, 154.2), (510, 153, 540, 156)],
                       'alt': 'The marking scheme\'s working: V1M1 over n1 = V2M2 over n2 / (volume1 × molarity1 × '
                              'proticity2) = (volume2 × molarity2 × proticity1), …3; 25 × 0.05 over 1 = 24.55 × 0.1 over '
                              'n, …3; 25 × 0.05 over 1 = 24.55 × M2 over 2; ⇒ n = 1.96, indicates hydrochloric acid, …3; '
