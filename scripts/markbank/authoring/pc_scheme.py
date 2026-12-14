@@ -43,7 +43,9 @@ LETTER_RE = r'[a-r]'
 MARKER = re.compile(rf'^\(\s*({ROMAN_RE}|{LETTER_RE})\s*\)\s*')
 # A marker printed without its opening bracket ("b)", 2025 Higher scheme p24), read only where it stands alone.
 BARE_MARKER = re.compile(rf'^({ROMAN_RE}|{LETTER_RE})\)$')
-QHEAD = re.compile(r'^(?:QUESTION|Question)\s+(\d{1,2})\b\.?\s*|^(\d{1,2})\s*\.\s*(?=\(|[A-Z]|$)')
+# ("Question7", printed with no space, heads the 2010 Ordinary scheme's page 13: read as "Question 6"'s tail it
+# filed all fifteen items of Question 7 as Q6(a)-(o).)
+QHEAD = re.compile(r'^(?:QUESTION|Question)\s*(\d{1,2})\b\.?\s*|^(\d{1,2})\s*\.\s*(?=\(|[A-Z]|$)')
 # ... a closing alone on its row: "Any one method", "Any one other use", "Any two" (2024 Ordinary). A criterion
 # ("Any six points plotted correctly  [6]", 2024 Ordinary Q5(a)(ii)) names more than the thing counted.
 ANY_LINE = re.compile(r'^(?:\.{0,2}etc\.?\s+)?any\s+(?:\d|one|two|three|four|five|six)\b(?:\s+[a-z]+){0,2}$', re.I)
@@ -688,6 +690,12 @@ class Scheme:
                                        and o.size >= 0.85 * big) > 1:
                 return False
             if s.x0 >= 0.8 * self.width:
+                return True
+            # (Pass 8) A wide tariff set flush right starts left of the column: "2×6" at x 470-487, on a row of its
+            # own under "(i) Name the glassware labelled A and B." (2010 Ordinary p17), was read as a second line of
+            # the reprint, and the lift of every part after it failed.
+            if self.year <= 2013 and s.bold and row is not None and s.x0 >= 0.75 * self.width \
+                    and s.x1 >= 0.8 * self.width and len([o for o in row.segs if o.text.strip()]) == 1:
                 return True
             # A page set in two columns, a figure on the right, puts the marks column mid-page ("3×3" at
             # x 345 beside "Identify pieces of apparatus A, B and C.", 2023 Ordinary p22): a bold tariff

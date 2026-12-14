@@ -411,8 +411,9 @@ LEDGER = {
     'Q7(d)': {'rows': [('any', [0], 1, [6], {'sep': ','})]},
     'Q7(f)': {'rows': [('any', [0], 1, [6], {'sep': ','})], 'note': 'The scheme adds "[allow energy or heat …3]".',
               'picture': False},
-    # Figure 15 draws the gas bubbling into limewater; the ask names it.
-    'Q7(g)': {'picture': False},
+    # Figure 15 draws the gas bubbling into limewater and labels what is seen, "limewater turns milky": the ask
+    # ("... a chemical reaction with limewater as shown in Figure 15") leans on that label, so the card shows it.
+    'Q7(g)': {'picture': True},
     # The oxides are printed in the ask.
     'Q7(h)': {'picture': False},
     # Line 0 is the paper's skeleton equation read as a line with the tariff "2×3" as its cell. The scheme prints the

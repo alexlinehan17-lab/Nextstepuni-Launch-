@@ -1954,6 +1954,10 @@ FILING_READ = {
     'pc-2016-hl-q2-a-i': ('p-acceleration', 'defines mass (as 2023 OL Q2(a)(i))'),
     'pc-2016-hl-q2-c-i': ('p-acceleration', "a car's velocity after it accelerates from P to Q"),
     'pc-2016-hl-q2-c-ii': ('p-acceleration', "the car's velocity-time graph through acceleration and braking"),
+    # Read 14 Dec 2026 against the StudyClix headings for 2014/2015 Higher.
+    'pc-2015-hl-q3-c-2': ('p-light-waves-and-particles',
+                          'where infrared radiation lies beyond the red end of the spectrum'),
+    'pc-2015-hl-q3-c-3': ('p-light-waves-and-particles', 'how infrared radiation is detected'),
 }
 
 

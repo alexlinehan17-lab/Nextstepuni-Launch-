@@ -14275,5 +14275,32 @@
       ]
     ],
     "why": "Figure 18 is a photograph of a farm that neither ask needs: the rules' cut drew the whole of question 11, every later part with it. The cut is the biogas lead-in, then this ask with its mark (12) left blank, without the photograph or the ask before it, read off the paper."
+  },
+  "pc-2015-ol-q7-g": {
+    "regions": [
+      [
+        7,
+        0.1,
+        0.4435,
+        0.6,
+        0.4925
+      ],
+      [
+        7,
+        0.705,
+        0.336,
+        0.915,
+        0.602,
+        [
+          [
+            0.705,
+            0.379,
+            0.766,
+            0.4005
+          ]
+        ]
+      ]
+    ],
+    "why": "Figure 15 stands at the right of items (d) to (i), so a cut of this item's band holds its neighbours' lines. The cut is this item's two lines, then Figure 15 whole with its label \"limewater turns milky\" and its caption; the end of item (f)'s line that runs into the figure's band is left blank. Read off the paper."
   }
 }

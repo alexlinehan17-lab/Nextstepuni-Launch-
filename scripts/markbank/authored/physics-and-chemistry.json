@@ -111573,7 +111573,17 @@
    }
   ],
   "year": 2015,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    7
+   ],
+   "attribution": "SEC Physics and Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2015-ol-q7-h",
