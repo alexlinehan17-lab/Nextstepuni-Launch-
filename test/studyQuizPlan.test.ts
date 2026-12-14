@@ -10,7 +10,7 @@ import { describe, expect, test } from 'vitest';
 import { QUIZ_SIZE, isQuizCard, planQuiz, quizPool, quizTopicLabel, resolveQuizDeck, loadQuiz, preferShortQuestions } from '@/components/study/quiz/studyQuizPlan';
 import { SUBJECTS, builtDecks, loadCards } from '@/components/MarkBank/deck';
 import { cardsForCurriculumNode } from '@/components/MarkBank/curriculumMenu';
-import { CURRICULUM_SPECIFICATIONS, type CanonicalCurriculumSpecification } from '@/curriculumRegistry';
+import { CURRICULUM_SPECIFICATIONS, resolveSubjectId, type CanonicalCurriculumSpecification } from '@/curriculumRegistry';
 import type { SecCard, SecQuestionCard } from '@/types/markBank';
 
 const base = {
@@ -124,8 +124,12 @@ describe('which deck', () => {
   });
 
   test('a subject with no deck gets no quiz', () => {
-    // Agricultural Economics: a real subject (it is in the curriculum) that will never have a deck, because it is
-    // no longer examined. Hebrew Studies served here until it was carded (8 Dec 2026).
+    // Climate Action and Sustainable Development: a real subject (onboarding offers it, the curriculum resolves it)
+    // with no deck yet, because it is first examined in 2027. Hebrew Studies served here until it was carded
+    // (8 Dec 2026), then Agricultural Economics until it was taken out of the app (14 Dec 2026).
+    expect(resolveSubjectId('Climate Action and Sustainable Development')).toBeTruthy();
+    expect(resolveQuizDeck('Climate Action and Sustainable Development', undefined, [])).toBeNull();
+    // A subject taken out of the app reads as any unknown name does.
     expect(resolveQuizDeck('Agricultural Economics', undefined, [])).toBeNull();
     expect(resolveQuizDeck('Not a subject', undefined, [])).toBeNull();
   });

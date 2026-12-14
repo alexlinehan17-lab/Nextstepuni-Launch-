@@ -159,7 +159,10 @@ and these are now in the vault (native.ts wired for each new subject):
 Agriculture/Horticulture 3**, **Physical Education 4** (WHO-guideline
 infographics and energy-system/doping graphs — PE is an answer-booklet paper,
 so most extracted crops are blank grids) and **Agricultural Economics 1** (a
-supply-curve graph — the subject is otherwise table/ledger heavy). **LCA Crafts
+supply-curve graph — the subject is otherwise table/ledger heavy). *(14 December
+2026: Agricultural Economics was taken out of the app, as no student can sit
+it since Circular 0083/2018; its one figure left the vault with it. The crop
+file itself is kept.)* **LCA Crafts
 & Design was probed and correctly yielded zero** — its papers are photographic
 and poster stimuli, not technical drawings. Backfill of earlier years for the
 LCA technical strands is now COMPLETE across their full tagged archives:

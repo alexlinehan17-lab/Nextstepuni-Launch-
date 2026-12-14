@@ -682,6 +682,9 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                           'rect': (421, 72, 551, 280),
                           'alt': 'Figure 15: apparatus A is a graduated tube with a tap, B has a central '
                                  'bulb marked 20 cm³, and C is a conical vessel.'}},
+ 'Q10(iv)': {'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
+                      '(NaOH).',
+                      'The chemical equation for this titration is: HCl + NaOH → NaCl + H₂O']},
  'Q10(vi)': {'question': 'Calculate the molarity of the sodium hydroxide solution.',
              'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide '
                       '(NaOH).',
@@ -755,4 +758,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                        'stem': ['A clean iron nail is placed in a beaker containing a solution of copper '
                                 'sulfate.']}],
             'picture': False,
-            'topic': 'physics-and-chemistry-9-2'}})
+            'topic': 'physics-and-chemistry-9-2'},
+ 'Q12(b)(iii)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']},
+ 'Q12(b)(iv)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']},
+ 'Q12(b)(v)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']}})

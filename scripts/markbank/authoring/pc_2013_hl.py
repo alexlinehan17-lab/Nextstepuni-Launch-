@@ -766,6 +766,9 @@ LEDGER['Q4(c)']['split'][0]['rows']=[_region(11,[(52,206,125,236)],3),_region(11
 LEDGER['Q4(c)']['split'][0]['note']='The substitution is reproduced as printed in the scheme.'
 LEDGER['Q4(c)']['split'][2]['rows']=[('pt',[6,7],3,{'route':'ideal gas'}),('pt',8,3,{'route':'ideal gas','note':3}),_region(11,[(52,570,365,605)],3,route='ratio'),('pt',11,3,{'route':'ratio'})]
 LEDGER['Q4(c)']['split'][2]['solution']['alt']='The scheme’s alternative working and result, including its printed ratio substitutions.'
+_pressure_context=_Q4C_ASK.split('use Charles')[0].strip()
+LEDGER['Q4(c)']['split'][1]['stem']=_Q4C+[_pressure_context]
+LEDGER['Q4(c)']['split'][2]['stem']=_Q4C+[_pressure_context,LEDGER['Q4(c)']['split'][2]['stem'][-1]]
 _REGION_GLYPHS['Cambria#20Math'].update({1848:'V',1835:'I',3415:'/',1843:'Q'})
 LEDGER['Q5(a)']['split'][1]['rows']=[('pt',3,3,{'piece':1,'route':'words'}),('pt',4,3,{'piece':1,'route':'words','note':1}),_region(12,[(190,159,208,184)],3,route='formula'),('pt',4,3,{'piece':2,'route':'formula'})]
 LEDGER['Q5(b)']['split'][0]['stem']=[LEDGER['Q5(b)']['split'][1]['stem'][0]]
