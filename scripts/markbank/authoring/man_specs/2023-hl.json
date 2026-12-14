@@ -851,6 +851,32 @@
     }
    ],
    "marks": 9
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "b",
+    "i"
+   ],
+   "page": 5,
+   "schemePage": 4,
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "According to the notice board, one cannot go to the supermarket after 10pm."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "marks": 3
   }
  ]
 }

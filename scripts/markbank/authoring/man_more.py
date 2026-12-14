@@ -502,7 +502,8 @@ def _grid_rows(D, page, spage, grid_head, which='written', scheme_head=None):
             raise SpecError(f'a table row the paper leaves wholly blank cannot be named: {srow}')
         for j, (pc, sc) in enumerate(zip(prow, srow)):
             if pc:
-                if fold(pc) != fold(sc):
+                # the scheme may reprint a given box with another capital ("Late/evening", "Late/Evening")
+                if fold(pc).casefold() != fold(sc).casefold():
                     raise SpecError(f'the scheme reprints "{pc}" as "{sc}"')
                 continue
             # "土 (1 mark)"; the 2024 Higher scheme prints the mark bare: "家 1 mark", "黑 1mark"
@@ -559,10 +560,13 @@ def spec_cards(P, S, D, spec, year, level, listening=True):
             on_paper.append(e['intro'])
         if e.get('stem'):
             on_paper.append(e['stem'])
+        # A statement that wraps over two lines of a table cell can have its row label read between the
+        # lines ("... for her best friend’s (iii) birthday next year."): the page's own ruled cell holds it whole.
+        cells = {fold(c) for t in D.tables(which, page) for row in t for c in row if c}
         for text in on_paper:
             if not D.has(which, page, text) and not (
                     page + 1 <= D.pages(which) and D.has(which, page + 1, text)) and not (
-                    page > 1 and D.has(which, page - 1, text)):
+                    page > 1 and D.has(which, page - 1, text)) and fold(text) not in cells:
                 fault(f'not printed on booklet page {page}: "{text}"')
         shape = e.get('shape')
         rows_in = e.get('rows') or []

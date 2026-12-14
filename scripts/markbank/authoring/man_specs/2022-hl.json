@@ -702,21 +702,6 @@
    "shape": "unprinted",
    "marks": 2,
    "directive": "(Any reasonable answer)"
-  },
-  {
-   "unit": "reading",
-   "key": [
-    "A",
-    4,
-    "g",
-    null
-   ],
-   "page": 12,
-   "schemePage": 7,
-   "question": "Fill in the blanks. You will find the characters for the first column in the above letter.",
-   "shape": "grid",
-   "gridHead": "Radical of the character (Answer in Chinese)",
-   "marks": 12
   }
  ]
 }
