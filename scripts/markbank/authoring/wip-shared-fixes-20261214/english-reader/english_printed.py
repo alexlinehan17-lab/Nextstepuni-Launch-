@@ -1,14 +1,32 @@
 #!/usr/bin/env python3
-"""English, read from the printed question papers alone (prototype of the paper-only census).
+"""English, counted from the printed question papers alone.
 
-Every printed, separately marked part of a paper becomes one leaf, named by its printed address. Nothing here
-opens a marking scheme, a card or a review ledger.
+    python3 scripts/markbank/authoring/english_printed.py            # every paper: printed parts, and the total
+    python3 scripts/markbank/authoring/english_printed.py --check    # the committed record equals a fresh reading
+    python3 scripts/markbank/authoring/english_printed.py --write    # rewrite the committed record
+
+Every printed, separately marked part of a paper is one leaf, named by its printed address (the text or work it
+sits under, its question number and its part letters). Nothing here opens a marking scheme, a card or a review
+ledger: the papers are the eighty in `english-paper-inventory.json` (June 2010 to 2026, Higher and Ordinary,
+Papers 1 and 2, and the deferred sittings), each checked against the sha256 the inventory records. This is the
+denominator `reconcile.py english` counts the cards against.
+
+The stored text order of these papers cannot be trusted (a work stored before the one printed above it, a line
+drawn in overlapping pieces), so each line is rebuilt from where its letters sit on the page.
 """
 from __future__ import annotations
 
+import hashlib
+import json
+import os
 import re
+import sys
 
 import fitz
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+INVENTORY = ('scripts', 'markbank', 'authored', 'english-paper-inventory.json')
+RECORD = ('scripts', 'markbank', 'authored', 'english-printed-census.json')
 
 MARK_END = re.compile(r'\(\s*(\d{1,3})\s*(?:marks?)?\s*\)\s*\.?\s*$', re.I)
 EACH_PART = re.compile(r'Each\s+(?:part\s+|question\s+)?carries\s+(\d{1,3})\s+marks', re.I)
@@ -381,3 +399,98 @@ def read_paper(path, year, level, paper, deferred=False):
             raise PaperError(f'{where}: {row["id"]} read twice')
         seen.add(row['id'])
     return rows
+
+
+def sha256_of(path):
+    digest = hashlib.sha256()
+    with open(path, 'rb') as handle:
+        for block in iter(lambda: handle.read(1 << 20), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def printed_papers():
+    """Each inventory paper with its printed parts, or with `error` when it could not be read.
+
+    A paper that is missing, is not the file the inventory names, or does not read is reported as unread and
+    contributes no parts: it never makes the total smaller without saying so.
+    """
+    with open(os.path.join(ROOT, *INVENTORY), encoding='utf-8') as handle:
+        inventory = json.load(handle)['papers']
+    papers = []
+    for record in inventory:
+        level = {'higher': 'hl', 'ordinary': 'ol'}[record['level']]
+        deferred = record.get('sitting') == 'deferred'
+        source = record['questionPaper']
+        paper = {'id': record['id'], 'year': record['year'], 'level': level, 'paper': record['paper'],
+                 'deferred': deferred, 'file': source['path'], 'parts': []}
+        path = os.path.join(ROOT, source['path'])
+        if not os.path.exists(path):
+            paper['error'] = f"paper not found: {source['path']}"
+        elif sha256_of(path) != source['sha256']:
+            paper['error'] = f"not the paper the inventory names (sha256 differs): {source['path']}"
+        else:
+            try:
+                paper['parts'] = read_paper(path, record['year'], level, record['paper'], deferred=deferred)
+            except PaperError as problem:
+                paper['error'] = f'the printed paper did not read: {problem}'
+        papers.append(paper)
+    return papers
+
+
+def census_papers():
+    """The rows `paper_census.census('english')` returns: one per paper, one leaf per printed part."""
+    rows = []
+    for paper in printed_papers():
+        row = {
+            'year': paper['year'], 'level': paper['level'],
+            'paper': f"Paper {paper['paper']}" + (' (deferred sitting)' if paper['deferred'] else ''),
+            'leafCount': len(paper['parts']),
+            'leaves': [{'key': [part['id']], 'label': part['questionRef'], 'text': '', 'status': 'printed',
+                        'marks': part['marks']} for part in paper['parts']],
+            'marksSum': None, 'marksQuestions': 0, 'flags': [],
+        }
+        if paper.get('error'):
+            row['error'] = paper['error']
+        rows.append(row)
+    return rows
+
+
+def record_of(papers):
+    """The committed record: every paper's printed parts as [id, printed reference, marks]."""
+    return {
+        'rule': 'Read from the printed question papers alone by english_printed.py; never edited by hand. '
+                'One row per printed, separately marked part.',
+        'paperCount': len(papers),
+        'partCount': sum(len(paper['parts']) for paper in papers),
+        'papers': [{'id': paper['id'], 'file': paper['file'],
+                    'parts': [[part['id'], part['questionRef'], part['marks']] for part in paper['parts']]}
+                   for paper in papers],
+    }
+
+
+def main(argv):
+    papers = printed_papers()
+    unread = [paper for paper in papers if paper.get('error')]
+    for paper in papers:
+        print(f"{paper['id']}: " + (f"UNREAD, {paper['error']}" if paper.get('error')
+                                     else f"{len(paper['parts'])} printed parts"))
+    print(f"{len(papers) - len(unread)} of {len(papers)} papers read, "
+          f"{sum(len(paper['parts']) for paper in papers)} printed parts")
+    if unread:
+        return 1
+    path = os.path.join(ROOT, *RECORD)
+    text = json.dumps(record_of(papers), ensure_ascii=False, indent=1) + '\n'
+    if '--write' in argv:
+        with open(path, 'w', encoding='utf-8') as handle:
+            handle.write(text)
+        print(f'wrote {os.path.relpath(path, ROOT)}')
+    elif '--check' in argv:
+        if not os.path.exists(path) or open(path, encoding='utf-8').read() != text:
+            print(f'stale {os.path.relpath(path, ROOT)}; run english_printed.py --write', file=sys.stderr)
+            return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))
