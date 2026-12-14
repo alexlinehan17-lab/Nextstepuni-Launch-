@@ -7,14 +7,14 @@ const integerRange = (values, maximum) => Array.isArray(values)
 const matchesPublishedSource = (row, parts) => {
   const allocations = parts.map(part => part.marks).join('\\s*,\\s*');
   const lines = row.verbatim.trimEnd().split('\n').map(line => line.trim());
-  // The reviewed 2010/2011 forms put the total and allocations first.
+  // The reviewed 2010/2011 forms put the total and up to four allocations first.
   const opening = new RegExp(`^${row.marks}\\s+marks?\\.?\\s*(?:\\(${allocations}\\)|${allocations})\\.?$`, 'i');
   // Later schemes close the answer with a direction, the exact split (including
   // its printed full stop), and a parenthesised total. Keep that source order.
   // A number sequence in the body, or a split without its matching total, is
   // insufficient. This does not assign allocations to individual examples.
   const closing = new RegExp(`^[^\\d()]+\\(${allocations}\\.?\\)\\s*\\(${row.marks}(?:\\s+marks?)?\\)\\.?$`, 'i');
-  return opening.test(lines[0] ?? '') || closing.test(lines.at(-1) ?? '');
+  return (parts.length <= 4 && opening.test(lines[0] ?? '')) || closing.test(lines.at(-1) ?? '');
 };
 
 /** @param {import('../types/markBank').MarkRow} row */
