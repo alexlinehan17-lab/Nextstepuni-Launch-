@@ -534,3 +534,7 @@ _TOPICS = {
 }
 for _k, _v in _TOPICS.items():
     LEDGER.setdefault(_k, {})['topic'] = P + _v
+
+# Photo review: Q3(d) starts a separate mirror problem; the prism lead-in is Q3(a)–(c).
+for _k in ('Q3(d)(i)', 'Q3(d)(ii)', 'Q3(d)(iii)', 'Q3(d)(iv)'):
+    LEDGER.setdefault(_k, {})['stem'] = ['The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.']

@@ -51,9 +51,9 @@ _FIG8 = {'page': 5, 'rect': (405, 280, 535, 400),
          'alt': 'Figure 8: a 12 µF and an 8 µF capacitor connected in parallel, and that pair in series with a 4 µF '
                 'capacitor.'}
 _FIG10 = {'page': 5, 'rect': (363, 625, 575, 790),
+          'holes': [(363, 763, 389, 780)],
           'alt': 'Figure 10: a graph of mass radon-222 (g), 0 to 20, against time (days), 0 to 12: a curve falling '
-                 'from 20 at 0 days through marked points at about 10, 5 and 2.5; the paper\'s mark "(15)" for the '
-                 'part beside it.'}
+                 'from 20 at 0 days through marked points at about 10, 5 and 2.5.'}
 _Q6CU = {'page': 5, 'rect': (80, 411, 392, 491),
          'alt': 'The paper\'s paragraph for Q6(c), with the words "Diffraction", "interference" and "monochromatic light" '
                 'underlined.'}

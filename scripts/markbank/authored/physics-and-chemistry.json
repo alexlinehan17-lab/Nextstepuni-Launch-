@@ -105595,7 +105595,7 @@
   "conceptId": "2015-hl-q3-d-i",
   "section": "I",
   "questionRef": "2015 HL Q3(d)(i)",
-  "stem": "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+  "stem": "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
   "questionText": "Use the graph to find the image distance when the magnification is exactly 1.",
   "tariffModel": {
    "kind": "fixed"
@@ -105629,7 +105629,7 @@
   "conceptId": "2015-hl-q3-d-ii",
   "section": "I",
   "questionRef": "2015 HL Q3(d)(ii)",
-  "stem": "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+  "stem": "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
   "questionText": "What is the object distance when the magnification is 1?",
   "tariffModel": {
    "kind": "fixed"
@@ -105663,7 +105663,7 @@
   "conceptId": "2015-hl-q3-d-iii",
   "section": "I",
   "questionRef": "2015 HL Q3(d)(iii)",
-  "stem": "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+  "stem": "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
   "questionText": "Calculate the focal length of the mirror.",
   "tariffModel": {
    "kind": "fixed"
@@ -105704,7 +105704,7 @@
   "conceptId": "2015-hl-q3-d-iv",
   "section": "I",
   "questionRef": "2015 HL Q3(d)(iv)",
-  "stem": "A beam of monochromatic light undergoes refraction when it passes through a triangular glass prism. A beam of white light undergoes refraction and dispersion when it passes through the same prism. The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
+  "stem": "The graph in Figure 5 shows the relationship between image distance v and magnification m for a concave mirror.",
   "questionText": "What is the magnification when the object is placed 18 cm from the mirror?",
   "tariffModel": {
    "kind": "fixed"
