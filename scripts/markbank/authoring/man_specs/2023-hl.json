@@ -877,6 +877,237 @@
     }
    ],
    "marks": 3
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "b",
+    null
+   ],
+   "covers": [
+    [
+     "A",
+     2,
+     "b",
+     "i"
+    ],
+    [
+     "A",
+     2,
+     "b",
+     "ii"
+    ],
+    [
+     "A",
+     2,
+     "b",
+     "iii"
+    ]
+   ],
+   "page": 7,
+   "schemePage": 4,
+   "question": "Answer the following questions about the activities in the zoo.",
+   "shape": "mixed",
+   "marks": 10,
+   "rows": [
+    {
+     "answer": "Wednesday",
+     "marks": 2,
+     "for": "What day of the week can one see animals having their lunch?"
+    },
+    {
+     "options": [
+      "The names of the animals",
+      "their homes/where did they live",
+      "what weather they like",
+      "what activities they like"
+     ],
+     "pick": 3,
+     "per": 2,
+     "for": "There are four things tourists can learn about animals at the learning centre of the zoo. List three of them.",
+     "note": "(Answer any three, 2 marks each)"
+    },
+    {
+     "answer": "游乐场",
+     "marks": 2,
+     "for": "Where in the zoo can tourists find the treasure? Answer this question in Chinese."
+    }
+   ],
+   "conceptId": "man-about-activities-animals",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "What day of the week can one see animals having their lunch?"
+    },
+    {
+     "label": "(ii)",
+     "text": "There are four things tourists can learn about animals at the learning centre of the zoo. List three of them."
+    },
+    {
+     "label": "(iii)",
+     "text": "Where in the zoo can tourists find the treasure? Answer this question in Chinese."
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "e",
+    null
+   ],
+   "page": 10,
+   "schemePage": 6,
+   "question": "Fill in the blanks in the table below. You will find the characters for the first column in the poem above.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 12
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "c",
+    null
+   ],
+   "covers": [
+    [
+     "A",
+     2,
+     "c",
+     "i"
+    ],
+    [
+     "A",
+     2,
+     "c",
+     "ii"
+    ],
+    [
+     "A",
+     2,
+     "c",
+     "iii"
+    ]
+   ],
+   "page": 7,
+   "schemePage": 5,
+   "question": "Answer the following questions about the zoo tickets.",
+   "conceptId": "man-about-daily-price",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "What is the price of a student daily ticket?"
+    },
+    {
+     "label": "(ii)",
+     "text": "A student wishes to visit the zoo with two of his adult family members. What is the cheapest daily ticket available for them?"
+    },
+    {
+     "label": "(iii)",
+     "text": "How much is an annual zoo pass for a senior citizen?"
+    }
+   ],
+   "shape": "points",
+   "marks": 6,
+   "rows": [
+    {
+     "answer": "8 yuan/kuai",
+     "marks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "for": "What is the price of a student daily ticket?",
+     "note": "(1 mark for the number, 1 mark for the measure word)"
+    },
+    {
+     "answer": "35 yuan/kuai / the family ticket",
+     "marks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "for": "A student wishes to visit the zoo with two of his adult family members. What is the cheapest daily ticket available for them?",
+     "note": "(1 mark for the number, 1 mark for the measure word)"
+    },
+    {
+     "answer": "60 yuan/kuai",
+     "marks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "for": "How much is an annual zoo pass for a senior citizen?",
+     "note": "(1 mark for the number, 1 mark for the measure word)"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-0"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "d",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "The poem mentioned three locations. List one of them.",
+   "conceptId": "man-locations-poem",
+   "shape": "pick",
+   "pick": 1,
+   "per": 2,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Sky"
+    },
+    {
+     "answer": "forest"
+    },
+    {
+     "answer": "garden"
+    }
+   ],
+   "directive": "(Answer any one of the three)",
+   "topicId": "mandarin-chinese-3-1"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "a",
+    null
+   ],
+   "page": 12,
+   "schemePage": 6,
+   "question": "The author found the hot pot interesting for two reasons. Name one reason.",
+   "conceptId": "man-author-found-hot",
+   "shape": "pick",
+   "pick": 1,
+   "per": 2,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "The one who eats is also the one who cooks."
+    },
+    {
+     "answer": "You can cook whatever you want."
+    }
+   ],
+   "directive": "(Answer any of the two)",
+   "topicId": "mandarin-chinese-3-2"
   }
  ]
 }
