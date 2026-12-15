@@ -10,16 +10,16 @@ The resumed reader check produced all 1,431 later 2010–2018 drafts, with zero 
 
 | Route | Count |
 | --- | ---: |
-| Existing predicate candidate | 428 |
-| Original source form outside current predicate | 275 |
+| Existing predicate candidate | 429 |
+| Original source form outside current predicate | 285 |
 | Mixed or nested allocation | 19 |
-| Published cap or deduction | 11 |
+| Published cap | 10 |
 | Source contradiction | 4 |
-| Source passages separated by a bad PDF space glyph | 10 |
+| Source passages separated by a bad PDF space glyph | 0 (repaired) |
 
-Exact questions, complete guidance, source pages and allocation arrays are in `remaining-reviewed-preview/published-scoring-cases.json`. The separate candidate ledgers and `check-later-allocation-candidates.py` prepare and trace only the 428 compatible candidates. A source-shaped row is not a fully reviewed card: source notes, scoring behaviour, generated checks and current-design acceptance still apply.
+Exact questions, complete guidance, source pages and allocation arrays are in `remaining-reviewed-preview/published-scoring-cases.json`. The separate candidate ledgers and `check-later-allocation-candidates.py` prepare and trace the 429 compatible candidates. A source-shaped row is not a fully reviewed card: source notes, scoring behaviour, generated checks and current-design acceptance still apply.
 
-The 275 source forms must remain in their original order. Examples:
+The 285 source forms must remain in their original order. Examples:
 
 - 2018HL2(iii)(a): `A coherent account. (10, 10, 10,) (30 marks)` — trailing comma.
 - 2018HL2(iii)(b): `Three points. (At least one from during the siege) (7, 7, 6.) (20 marks)` — a printed qualifier.
@@ -29,7 +29,7 @@ The 275 source forms must remain in their original order. Examples:
 - Most 2013/2014 entries print the direction and allocations before the answer, and a bare total after it; 2013 often uses plus signs. Most 2012 headings print the total, then a direction, then the allocation. Never rewrite any into the 2011 short heading.
 - 2011HL4(ii) has five10 allocations at the head; the existing opening-heading contract permits at most four. 2011HL6(iii) also prints the nested/alternative `(4+3/4+3)` rule; four top-level allocations must not erase it.
 
-The 19 mixed/nested and 11 explicit numeric-cap cases are individually listed in the inventory. It is not a comprehensive search for every named criterion: further named source divisions include 2013HL5(i) funny30/serious20, 2012HL5(i)(a) danger5/politicians5/poets15, 2010HL2(ii) preparations15/battle25/consequences10, 2010HL8(iv)(b) description15/unusual10 with overlap, 2010OL3(iv) lover25/friend15/brother10, and 2010OL10(ii)(d) variety15/depth10. The full source reviews remain authoritative.
+The 19 mixed/nested and 10 explicit numeric-cap cases are individually listed in the inventory. It is not a comprehensive search for every named criterion: further named source divisions include 2013HL5(i) funny30/serious20, 2012HL5(i)(a) danger5/politicians5/poets15, 2010HL2(ii) preparations15/battle25/consequences10, 2010HL8(iv)(b) description15/unusual10 with overlap, 2010OL3(iv) lover25/friend15/brother10, and 2010OL10(ii)(d) variety15/depth10. The full source reviews remain authoritative.
 
 ## Eighty-two later Engagement/Development/Overall Evaluation cases
 
@@ -47,10 +47,25 @@ The 19 mixed/nested and 11 explicit numeric-cap cases are individually listed in
 `remaining-reviewed-preview/source-clarification-candidates.json` preserves four exact decisions:
 
 - 2016OL6(i)(a): the source opening says Oedipus; the question and remainder say Odysseus. Explain this without changing the source text or award.
-- 2016OL7(iv)(b): paper requests a summary, scheme assesses whether the candidate enjoyed the poem. Use unscored practice, keeping both originals. This card is excluded from the428 scoring candidates.
+- 2016OL7(iv)(b): paper requests a summary, scheme assesses whether the candidate enjoyed the poem. Use unscored practice, keeping both originals. This card is excluded from the429 scoring candidates.
 - 2015HL10(iv)(c): paper requests one difference; scheme prints two points5,5. State both; do not claim that two points necessarily means two differences.
 - 2013OL2(iv): the question offers Olympias, Roxane and Parmenio; the scheme adds Bessus. The exact extra paragraph is identified for omission from this question's guidance, keeping the three requested choices and their choose-two contract.
 
-2014Higher/Ordinary source Markdown contains U+0003 space glyphs on page footers. Existing `extract-scheme.py --glyph-ids --unnamed-glyphs` repairs them. Scratch regenerated copies and whole-text comparison show only repaired spaces, restored bullet glyphs and decoded Blank Page. No answer wording changes. These source copies have not yet been applied; the ten affected complete-passage traces need checking after application. Shared extraction/provenance code is untouched.
+2014Higher/Ordinary source Markdown contains U+0003 space glyphs on page footers. Existing `extract-scheme.py --glyph-ids --unnamed-glyphs` repairs them. Scratch regenerated copies and whole-text comparison show only repaired spaces, restored bullet glyphs and decoded Blank Page. No answer wording changes. Both regenerated source copies are now applied and checked. All185 drafts preserve question/context/photo/source words and scoring;15 previously split references now trace whole, including the10 allocation cases (now classified under unsupported original form, not disjoint passages). Source and comparison proofs are saved. Shared extraction/provenance code is untouched.
 
 The five newer legacy gaps (2021Ordinary two, 2022Higher one, 2022Ordinary two) now have source-checked scratch cards: `newer-legacy-drafts.json` and `newer-legacy-preview-proof.json`. The Ovid10+10 row passes the existing predicate. Six modern2025/2026 cases still need the exact band/order/cap contracts already described in SCORING-REMAINING-20261214.md. The 2011Ordinary scheme remains missing/misfiled; no SEC request has been made.
+
+
+## Existing grouped controls: additional concrete candidates
+
+The 429 compatible allocation candidates passed original-source tracing and the actual shared predicate. The first428 were not repeated when one additional case was corrected: 2015HL1(iv)(a)'s maximum5,000 is a historical government membership limit, not a marking cap. `published-allocation-combined-proof.json` records428+1; the source correction is `scoring-audit-correction.json`.
+
+The existing language-points allocationCap already supports a condition across the sum of grouped criteria. No shared change was made to demonstrate it:
+
+- `modern-cap-candidates.json`:2025HL7(a)/(b), three original7/7/6 strategy allocations under the14 cap;2025HL9(c), original6/4/2 response placements under the3 cap. The3 is a cap, not an extra normal award. No second requirement or missing model answer was invented.
+- `remaining-reviewed-preview/published-cap-candidates.json`:ten earlier complete-response allocations with their exact conditional ceilings.
+- `modern-cap-scoring-proof.json`:all13 passed the actual existing languageScoring module; full/partial/zero placements, applying the cap, clearing it and retaining an untouched zero were checked. This does not constitute source-gate or app acceptance.
+
+`remaining-reviewed-preview/choice-candidates.json` contains15 complete later choose-two-of-three candidates using existing language-points, with exact printed option labels and the original25-mark response allocations. Both source-conflicting questions (2014OL1(ii),2013OL4(iv)) are excluded. The2013OL2(iv) candidate omits only the unasked Bessus paragraph and keeps the remaining guidance as two original contiguous passages. Source decisions are in choice-candidate-source-decisions.json. The110-candidate tariff/source check (82named+15choice+13capped) passed, including all three legal option pairs and zero/partial states. Two2010 source matches initially failed because the general introductory note was appended to the question; it now remains a separate original passage. Only those two source checks and one2014 whitespace-only refresh were checked again. The110 successful tariff checks and15 successful scoring checks were retained. See prepared-rubric-final-proof.json; the initial failure record is preserved.
+
+The coordinator's first-batch PR is now#592; integration instructions are in coordinator-20261214/SCORING-FOLLOWUP.md. Do not copy its unmerged shared code. Later candidates still need the owner's scoped source acceptance, original anchor-table decisions where applicable, actual card checks and normal release gates.

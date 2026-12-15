@@ -1,11 +1,10 @@
 {
   "counts": {
-    "existing-contract-candidate": 428,
-    "source-form-unsupported": 275,
+    "existing-contract-candidate": 429,
+    "source-form-unsupported": 285,
     "mixed-or-nested-allocation": 19,
     "source-conflict": 4,
-    "published-cap-or-deduction": 11,
-    "disjoint-source-passages": 10
+    "published-cap-or-deduction": 10
   },
   "authoredWritten": false,
   "releaseReady": false,
@@ -4291,7 +4290,7 @@
     },
     {
       "id": "clas-2015-hl-t1iva",
-      "status": "published-cap-or-deduction",
+      "status": "existing-contract-candidate",
       "total": 35,
       "allocations": [
         12,
@@ -5610,7 +5609,7 @@
     },
     {
       "id": "clas-2014-hl-t2iiib",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 20,
       "allocations": [
         10,
@@ -5638,7 +5637,7 @@
     },
     {
       "id": "clas-2014-hl-t3ib",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 15,
       "allocations": [
         8,
@@ -5733,7 +5732,7 @@
     },
     {
       "id": "clas-2014-hl-t4ia",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 40,
       "allocations": [
         14,
@@ -5761,7 +5760,7 @@
     },
     {
       "id": "clas-2014-hl-t4iiia",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 40,
       "allocations": [
         14,
@@ -5911,7 +5910,7 @@
     },
     {
       "id": "clas-2014-hl-t6iia",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 35,
       "allocations": [
         12,
@@ -5953,7 +5952,7 @@
     },
     {
       "id": "clas-2014-hl-t7ia",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 35,
       "allocations": [
         12,
@@ -6010,7 +6009,7 @@
     },
     {
       "id": "clas-2014-hl-t7ivb",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 25,
       "allocations": [
         9,
@@ -6053,7 +6052,7 @@
     },
     {
       "id": "clas-2014-hl-t8iiid",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 25,
       "allocations": [
         9,
@@ -6110,7 +6109,7 @@
     },
     {
       "id": "clas-2014-hl-t9iib",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 20,
       "allocations": [
         10,
@@ -6317,7 +6316,7 @@
     },
     {
       "id": "clas-2014-ol-t2ia",
-      "status": "disjoint-source-passages",
+      "status": "source-form-unsupported",
       "total": 30,
       "allocations": [
         10,

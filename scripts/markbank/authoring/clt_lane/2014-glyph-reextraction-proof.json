@@ -6,14 +6,16 @@
     "candidateSha256": "3ec40a832dcc8656e1eb12263d9f89801663cb4c2de476106cf4547caa46660e",
     "beforeControl3": 82,
     "candidateControl3": 0,
-    "applied": false,
+    "applied": true,
     "wholeTextCompared": true,
     "permittedDifferences": [
       "U+0003 space glyphs",
       "bullet glyphs",
       "encoded Blank Page"
     ],
-    "answerWordingChanged": false
+    "answerWordingChanged": false,
+    "glyphIntroductionViewed": true,
+    "recheckedCards": 90
   },
   {
     "source": "examiner-reports/classical-studies/schemes/2014-ol.pdf",
@@ -22,13 +24,15 @@
     "candidateSha256": "aaf056d2fa57e2d8f38ed90d50374231c943c951825b19fe7dc13f78f69a6212",
     "beforeControl3": 64,
     "candidateControl3": 0,
-    "applied": false,
+    "applied": true,
     "wholeTextCompared": true,
     "permittedDifferences": [
       "U+0003 space glyphs",
       "bullet glyphs",
       "encoded Blank Page"
     ],
-    "answerWordingChanged": false
+    "answerWordingChanged": false,
+    "glyphIntroductionViewed": true,
+    "recheckedCards": 95
   }
 ]

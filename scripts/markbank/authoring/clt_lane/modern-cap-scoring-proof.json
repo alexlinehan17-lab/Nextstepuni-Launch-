@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "id": "clas-2025-hl-q7a",
+      "fullTotal": 20,
+      "conditionalCap": 14,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2025-hl-q7b",
+      "fullTotal": 20,
+      "conditionalCap": 14,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "fullTotal": 6,
+      "conditionalCap": 3,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2014-hl-t2iiia",
+      "fullTotal": 30,
+      "conditionalCap": 20,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2014-hl-t7iiia",
+      "fullTotal": 35,
+      "conditionalCap": 24,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2014-hl-t10ivc",
+      "fullTotal": 25,
+      "conditionalCap": 20,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t2ia",
+      "fullTotal": 20,
+      "conditionalCap": 17,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t2iiia",
+      "fullTotal": 10,
+      "conditionalCap": 7,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t5iii",
+      "fullTotal": 50,
+      "conditionalCap": 40,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t5ivb",
+      "fullTotal": 25,
+      "conditionalCap": 17,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t6iv",
+      "fullTotal": 50,
+      "conditionalCap": 45,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2013-hl-t7ia",
+      "fullTotal": 35,
+      "conditionalCap": 30,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    },
+    {
+      "id": "clas-2012-ol-t10iic",
+      "fullTotal": 30,
+      "conditionalCap": 20,
+      "untouchedZero": true,
+      "clearingConditionRestoresPlacement": true
+    }
+  ],
+  "authoredWritten": false,
+  "sourceGateAccepted": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

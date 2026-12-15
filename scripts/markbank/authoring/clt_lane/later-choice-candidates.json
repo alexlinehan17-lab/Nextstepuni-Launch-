@@ -1,0 +1,2765 @@
+[
+  {
+    "id": "clas-2018-ol-t1iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2018,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-agis-spartan-king-demosthenes",
+    "questionRef": "2018 OL Topic 1(iv)",
+    "questionText": "Write notes on any two of the following: Agis, the Spartan king; Demosthenes, the Athenian general; Nicias, the Athenian general.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Agis: Agis was a Spartan king and general. The Spartans were furious when he failed to capture Argos from Athens, but he redeemed himself at Mantinea where he flooded the land and forced the Athenians away from their advantageous position. He won the battle for the Spartans here. One of his most important roles was in the fortification of Decelea as a major military post in the later stage of the Peloponnesian War, giving them control of Attica and cutting off the primary route for food imports. This was a serious blow to Athens, which was being beaten in the Sicilian Expedition at the time.\n\nThree points. (9, 8, 8.) (25 marks)\n\nDemosthenes: The career of Demosthenes in the War featured a huge success in 425 BC at Pylos, over Sparta. He mounted a spirited defence with a small number at the point where he correctly assumed the Spartans would attack and prevented an out and out defeat. He even went down to the sea with 40 hoplites to stop the Spartans from landing. He made an inspirational speech to his men, urging them not to fear the enemy’s superior numbers. Bolstered by the arrival of the Athenian fleet, they defeated the Spartans and blockaded over 400 of them (many upper-class Spartans) on the nearby island of Sphacteria. Initially Demosthenes planned to starve out the Spartans, but this went on too long as the Spartans persuaded their Helots to risk getting them supplies. When a fire revealed much of the island, Demosthenes decided to attack the Spartans. The Spartans surrendered to Cleon and Demosthenes. The Greek world was shocked. It was a huge victory for Athens. Demosthenes fought in the Battle at Delium in which the Athenians were defeated by the Boeotians. He was a signatory of the Peace of Nicias in 421 BC. When things started to go wrong in the Sicilian Expedition, Demosthenes was one of the generals sent out when Nicias had written to Athens suggesting calling it off. At Epipolae Demosthenes risked a night engagement. Many Athenians were killed. Demosthenes now suggested that the Sicilian force should return home. Nicias was eventually persuaded to do this, but a lunar eclipse changed his mind and they stayed on. There was one last naval battle in Sicily, in which Demosthenes was the Athenian commander along with two others. The Athenian ships, confined and vulnerable, were defeated by the enemy who tricked them into delaying their escape by land. Led by Demosthenes, many of them got separated from Nicias and were attacked and forced to surrender. Demosthenes was executed.\n\nThree points. (9, 8, 8.) (25 marks)\n\nNicias: He was an Athenian politician and general during the first ten years the Peloponnesian War. Nicias proved his ability as a leader of offensive expeditions and in 421 negotiated the Peace of Nicias. The hostility of Sparta’s allies and the opposition of the Athenian general Alcibiades however, destroyed the peace. Nicias spoke out against the Sicilian Expedition but was defeated by the arguments of Alcibiades whom he distrusted. Nicias was one of the commanders placed in charge. While in Sicily, although he was ill, he was put in sole charge of the siege of Syracuse. The wall his forces attempted to build around Syracuse was not completed. Nicias asked to be relieved of his command, but instead reinforcements under Demosthenes arrived early in 413. When these failed to reverse the situation, Demosthenes favoured the withdrawal of the Athenian army, but an eclipse of the Moon occurred and the superstitious Nicias accepted his soothsayers’ advice to delay departure. The Syracusans soon afterwards forced the surrender of the Athenian forces, including Nicias, whom they executed.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Agis, the Spartan king",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Demosthenes, the Athenian general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Nicias, the Athenian general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2018-ol-t2ii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2018,
+    "section": "Topic 2(ii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-philip-father-alexander-cleitus",
+    "questionRef": "2018 OL Topic 2(ii)",
+    "questionText": "Write notes on any two of the following: Philip, father of Alexander; Cleitus, commander in Alexander’s army; Hephaestion, Alexander’s companion.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Philip: He was father of Alexander, King of Macedon and creator of the professional army which provided much of Alexander’s success. He defeated the Illyrian hill tribes and incorporated them into Macedonia; he defeated Athens and Thebes at Chaeronea. In this battle he gave invaluable military experienced to his son and rejoiced in Alexander’s success. He provided him with the best philosopher in Greece, Aristotle as his tutor. When his son calmed Bucephalus, Philip said that Macedonia would not be big enough for him. The king appointed Alexander as regent while he was away. He divorced Olympias (Alexander’s mother) and married Cleopatra. He and Alexander had a big row at this wedding. Later, at the wedding of his daughter, Philip was assassinated. He had been planning an expedition to the east at this time.\n\nThree points. (9, 8, 8.) (25 marks)\n\nCleitus: Cleitus the Black was an old friend of Alexander and had served under Philip. His sister had been Alexander’s nanny. He was one of Alexander’s most trusted commanders and saved his life at the Battle of the Granicus. He was an old-style Macedonian who did not like the oriental style of leadership which Alexander was adopting. He resented the Persians at court and hated the way some of the flatterers at court tried to equate Alexander to a god. Things came to a head at Marakanda where, after everyone had drunk too much, Cleitus lost his temper with the flatterers, reminded Alexander that his father was better than he was and that he, Cleitus had saved his life. Alexander ran him through with a spear and then bitterly regretted it.\n\nThree points. (9, 8, 8.) (25 marks)\n\nHephaestion was Alexander’s life-long friend/lover. The king relied on him for advice and support. As they moved east, Hephaestion became very oriental in his ways and loved the Persian language and way of life. This caused tension in the camp as some of the older Macedonians resented this (e.g. Craterus). Hephaestion was mistaken for Alexander by Darius’s mother but Alexander saved the woman’s blushes by insisting: “He is another Alexander.” He was made commander of the Cavalry Companions for a while. Alexander was devastated by his death at Ecbatana, (not long before his own) and had a tribe executed in his memory.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Philip, father of Alexander",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Cleitus, commander in Alexander’s army",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Hephaestion, Alexander’s companion",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2018-ol-t4iii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2018,
+    "section": "Topic 4(iii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "write-notes-cleopatra-queen-egypt-marcus",
+    "questionRef": "2018 OL Topic 4(iii)",
+    "questionText": "Write notes on any two of the following: Cleopatra, queen of Egypt; Marcus Agrippa, Augustus’s general; Agrippina, wife of Claudius.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Agrippina dominates the closing years of Claudius’ reign and the early years of Nero’s principate. Both Suetonius and Tacitus tell us about her role. Significant events include her marriage to Claudius; her scheming and plotting to have Nero adopted as his heir; the murder of Claudius; her huge influence over Nero in the early years of his reign; the opposition to her from Seneca and Burrus; the rift between her and Nero leading to her death. Candidates should also be given credit for knowledge of her life prior to her marriage to Claudius her survival through the reign of Tiberius when most of her family perished. Her character emerges through these events as strong, brave, ruthless and manipulative.\n\nThree points. (9, 8, 8.) (25 marks)\n\nMarcus Agrippa was a general, unswerving in his loyalty to Octavian/Augustus from helping in his rise on to marriage to his daughter Julia. He was his second in command in restoring Rome and played an important role in the defeat of Sextus Pompeius. He was commander at Actium where Antony and Cleopatra were defeated. He played a major part in the rebuilding of the city of Rome and fought successful campaigns on behalf of Augustus in Germany and the eastern provinces.\n\nThree points. (9, 8, 8.) (25 marks)\n\nCleopatra was queen of Egypt and had already had an affair with Julius Caesar. When Mark Antony travelled to Egypt after he and Augustus had split control of the Empire, he and Cleopatra allied and became lovers in the winter of 41-40 BC. But now, back in Rome, Antony was married to Augustus’s sister, Octavia, to cement the alliance between the two men. But there was tension now and leaving Octavia pregnant, Antony rejoined Cleopatra in Alexandria. Meanwhile in Rome, Octavian ran a very successful propaganda campaign against Antony, highlighting the immorality and treachery of his liaison with Cleopatra. After a new, more successful campaign against the Parthians, Antony announced the end of the alliance with Octavian in Alexandria. Civil war was now inevitable. This culminated in the Battle of Actium. It was a disaster for Antony and Cleopatra who escaped to Egypt, but they were pursued by Octavian. Eventually Antony committed suicide in the mistaken belief that Cleopatra had already done so. She then killed herself in captivity when she discovered that Octavian intended to bring her back to Rome as a prisoner.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Cleopatra, queen of Egypt",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Marcus Agrippa, Augustus’s general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Agrippina, wife of Claudius",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2017-ol-t2iii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2017,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-bucephalas-alexander-horse-callisthenes",
+    "questionRef": "2017 OL Topic 2(iii)",
+    "questionText": "Write notes on any two of the following: Bucephalas (Alexander’s horse); Callisthenes (philosopher); Parmenio (general).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Bucephalas: Alexander’s horse, black with an ox-shaped flash, which Philip was offered at a price of 13 talents. No one could tame him, but Alexander, a mere boy, said that he would try if Philp gave him the horse. He saw that the horse feared his own shadow and managed to tame him. Philip said that he would need new kingdoms, that Macedonia would not be big enough for him. Later Alexander threatened to kill a whole tribe when the horse was kidnapped in Bactria. The horse was returned. The horse died after the Battle of the Hydaspes.\n\nThree points. (9, 8, 8.) (25 marks)\n\nCallisthenes: The official historian of the expedition, nephew of Aristotle who thought he was clever but would get himself into trouble with his lack of common sense. Callisthenes impressed a lot of the younger Macedonians and got a reputation for stirring up trouble and spreading the idea that Alexander was becoming tyrannical. He was supposed to have said in response to a young man’s question about how to become famous, “kill the most famous man”. He alienated a lot of the Macedonians by being very austere and critical of them. He took a stand against proskynesis, or bowing down to Alexander however, which many of the Macedonians applauded. But this probably led to his downfall. He incurred the wrath of Alexander who implicated him in the Pages’ Plot and either had him dragged about in chains or executed, the time and cause of his death is not clear.\n\nThree points. (9, 8, 8.) (25 marks)\n\nParmenio: The general of whom Philip thought so highly and on whose support Alexander depended to secure power initially. But almost every mention of him includes his advice which is rejected by Alexander. This includes before the Granicus; the response to the offer of Darius; the night-attack before Gaugamela and other examples. However, he and his sons were in the highest positions in the army and Parmenio was usually given command of the left wing. He must have been good at his job. When his son, Philotas, was implicated in a plot (possible framed), Alexander sent two generals to Ecbatana where Parmenio was with half of the army and had him assassinated.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Bucephalas (Alexander’s horse)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Callisthenes (philosopher)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Parmenio (general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2017-ol-t4ii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2017,
+    "section": "Topic 4(ii)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "write-notes-agrippa-augustus-right-hand",
+    "questionRef": "2017 OL Topic 4(ii)",
+    "questionText": "Write notes on any two of the following: Agrippa (Augustus’s right‐hand man); Julia (Augustus’s daughter); Sejanus (Praetorian Prefect).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Agrippa was a general, unswerving in his loyalty to Octavian/Augustus. He helped Caesar’s heir in his rise to power and eventually was accepted into the imperial family by his marriage to Augustus’ daughter Julia. Agrippa was his second in command in restoring Rome and played an important role in the defeat of Sextus Pompeius. He was commander at Actium where Antony and Cleopatra were defeated. He played a major part in the rebuilding of the city of Rome and fought successful campaigns on behalf of Augustus in Germany and the eastern provinces.\n\nThree points. (9, 8, 8.) (25 marks)\n\nJulia was the daughter of Augustus and his first wife Scribonia. She was married off to Augustus’s general Marcus Agrippa, many years her senior after her first husband, Marcellus died.. She bore Agrippa five children. When Agrippa died, Julia was married off to Livia’s son, Tiberius who was forced to divorce his wife. The marriage was not a success. Julia led a wild social life, with a lot of partying and lovers. She was seen drunk in public and among her lovers was Mark Anthony’s son by his first wife. In 2 BC, when the gossip was getting so out of hand that Augustus could not ignore it. He decided to make an example of her to all of the women of Rome. She was exiled. No men were ever allowed to visit her and she was under constant guard. She was never allowed to return to Rome. Augustus’s treatment of Julia is described as cruel and unnatural as her punishment was very harsh. However, she did very much go against his principles and he felt that his attempt to restore moral standards in the city would be weakened if he didn’t make an example of her.\n\nThree points. (9, 8, 8.) (25 marks)\n\nSejanus was prefect of the Praetorian Guard. He was an ambitious manipulator of Tiberius and made himself indispensable to him. He seduced Livilla and arranged the death of Drusus and Agrippina and two of her sons, turning Tiberius against them. He saved Tiberius’ life and was trusted by him utterly till the truth came out about his plotting and Tiberius had Sejanus and his followers executed.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Agrippa (Augustus’s right‐hand man)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Julia (Augustus’s daughter)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Sejanus (Praetorian Prefect)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2016-ol-t1ii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2016,
+    "section": "Topic 1(ii)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-cleon-athenian-general-gylippus",
+    "questionRef": "2016 OL Topic 1(ii)",
+    "questionText": "Write notes on any two of the following: Cleon (the Athenian general); Gylippus (the Spartan general); Alcibiades (the Athenian politician).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Alcibiades was the most vocal supporter of the Sicilian Expedition. He was a proud Aristocrat and enormously popular. His part in the mutilation of the Hermae led to charges against him. He deserted the Athenian fleet and went over to the Spartans. Later he redeemed himself and returned to fight for Athens but abandoned them a second time.\n\nThree points. (9, 8, 8.) (25 marks)\n\nCleon was a politician who criticised the generals about Pylos. He was given command of the army and won a great success when he captured the Spartans on Sphacteria. However, he was responsible for the Athenian defeat at Amphipolis and was killed in the battle.\n\nThree points. (9, 8, 8.) (25 marks)\n\nGylippus was the daring Spartan general sent to help Syracuse against the Athenian force under Nicias in 414 BC. He had more initiative than Nicias and drove the Athenians back into a defensive position from where they were under constant attack. He then got reinforcements and finally defeated the Athenian reinforcements under Demosthenes in Sicily.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Cleon (the Athenian general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Gylippus (the Spartan general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Alcibiades (the Athenian politician)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2016-ol-t2iii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2016,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-cleitus-alexander-general-porus",
+    "questionRef": "2016 OL Topic 2(iii)",
+    "questionText": "Write notes on any two of the following: Cleitus (Alexander’s general); Porus (Indian king); Bessus (Persian commander).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Cleitus: Cleitus the Black was an old friend of Alexander’s and had served under Philip. His sister had been Alexander’s nanny. He was one of Alexander’s most trusted commanders and saved his life at the Battle of the Granicus. He was an old-style Macedonian who did not like the oriental style of leadership that Alexander was taking on. He resented the Persians at court and hated the way some of the flatterers at court tried to equate Alexander to a god. Things came to a head at Marakanda where, after everyone had drunk too much, Cleitus lost his temper with the flatterers, reminded Alexander that his father was better than he was and that he, Cleitus had saved the king’s life. Alexander ran him through with a spear and then bitterly regretted it.\n\nThree points. (9, 8, 8.) (25 marks)\n\nPorus: Porus was the exceptionally tall king of the Punjab region and the opponent in Alexander’s final pitched battle at the Hydaspes. He waited for Alexander on the far side of the river bank and Alexander tricked him by making noise along the river bank. When he crossed over he defeated Porus who had 200 elephants on his side, by making excellent use of his phalanx and his cavalry. When Taxiles went to fetch him, Porus, by now wounded badly would not come. But Alexander sent someone else and when Porus arrived, he asked him how he would like to be treated. Porus answered that he would like to be treated as a king. Alexander restored his kingdom to him and even extended it.\n\nThree points. (9, 8, 8.) (25 marks)\n\nBessus: He was a cousin of Darius and one of his advisers. But he turned on him after the Battle of Gaugamela and kept him under arrest as they fled from Alexander. He possibly meant to ransom him. When Darius’s dead body was found, Alexander made it his business to find and capture Bessus. Arrian finds fault with him for his barbaric treatment of Bessus whom he had mutilated and paraded before the army before he was killed in a Persian style execution.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Cleitus (Alexander’s general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Porus (Indian king)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Bessus (Persian commander)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2016-ol-t4iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2016,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "write-notes-livia-wife-augustus-julia",
+    "questionRef": "2016 OL Topic 4(iv)",
+    "questionText": "Write notes on any two of the following: Livia (wife of Augustus); Julia (daughter of Augustus); Germanicus (nephew of Tiberius).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Three points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Livia: Some of the following points should be included: Augustus divorced his first wife and married the pregnant and recently divorced Livia; her two sons were Drusus and Tiberius; the very traditional domestic life she and Augustus created; Augustus’ death; her inheritance of one-third of his estate and the title ‘Augusta’. She had Augustus “firmly under control”; Tacitus even implies she might have been involved in the death of Augustus. Then Tiberius’s self-imposed exile and Livia’s continuing efforts to persuade Augustus to let him return from Rhodes; she also worked successfully to have her son adopted by Augustus. There is some suggestion that Livia ordered the exile and later the execution of Agrippa Postumus just after Augustus’ death. The historian details the poor relations between mother and son which continued up to her death.\n\nThree points. (9, 8, 8.) (25 marks)\n\nGermanicus campaigned in Germany where he did not have great success and was recalled by Tiberius. He then became the man in charge of the Eastern Empire, conferred on him by Tiberius. He ill-advisedly visited Egypt (unauthorised). He clashed with Piso, governor of Syria; he ordered Piso out of Syria and shortly after died in mysterious circumstances in Syria. He was married to Agrippina.\n\nThree points. (9, 8, 8.) (25 marks)\n\nJulia, Augustus’ daughter, was raised very strictly and was used by her father for strategic, political marriages and to produce sons. Her husbands included Marcellus, Agrippa and Tiberius. She was exiled by Augustus for adultery (and possibly involvement in a plot) and died in exile.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Livia (wife of Augustus)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Julia (daughter of Augustus)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Germanicus (nephew of Tiberius)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2014-ol-t2iii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2014,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-philip-alexander-father-hephaestion",
+    "questionRef": "2014 OL Topic 2(iii)",
+    "questionText": "Write notes on any two of the following: Philip (Alexander’s father); Hephaestion (Alexander’s companion); Darius (King of the Persians).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Two developed points on each of two characters: (13,12.)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Two developed points on each of two characters: (13,12.)\n\nPhilip was father of Alexander, King of Macedon, the creator of the professional army which provided much of Alexander’s success. He defeated the Illyrian hill tribes and incorporated them into Macedonia; he defeated Athens and Thebes at Chaeronea and was hated by Demosthenes. Philip was immensely proud of his son and said that Macedonia would not be big enough for him. He married Olympias (Alexander’s mother) and subsequently set her aside for Cleopatra. He and Alexander had a big row at this wedding. Later, at the wedding of his daughter, Philip was assassinated. He had planned an expedition to the east. (25)\n\nHephaestion was Alexander’s life-long friend/lover. He relied on him for advice and support. As they moved east, Hephaestion fell for the ways of the orient and loved the Persian language and way of life. This caused tension in the camp as some of the older Macedonians resented this (e.g. Craterus). Hephaestion was mistaken for Alexander by Darius’s mother but Alexander said “He is another Alexander”. Alexander was devastated by his death at Ecbatana, (not long before his own). (25)\n\nDarius was the Great King of the Persians. He had risen to power from the position of royal courier as he was a distant cousin of his predecessor. He was not a great military man and Arrian feels somewhat sorry for him, saying that he was not a bad man, but a very unlucky one. He first makes a big mistake in moving from the Assyrian plains before the Battle of Issus, placing his army in a confined space. He flees rather hastily from the battle itself, losing his family, chariot, sword … etc. In an exchange of letters he tries to come to terms with Alexander, offering him all land west of the Euphrates River and his daughter in marriage, but Alexander pursues him to a great victory at Gaugamela. Darius dies in ignominious fashion, at the hands of his friends, including Bessus. (25)"
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Philip (Alexander’s father)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Hephaestion (Alexander’s companion)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Darius (King of the Persians)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2013-ol-t1iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2013,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-gylippus-spartan-general-agis",
+    "questionRef": "2013 OL Topic 1(iv)",
+    "questionText": "Write notes on any two of the following: Gylippus, the Spartan general; Agis, the Spartan king; Pericles, the Athenian politician.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Two significant points at least for each figure (25, 25)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Two significant points at least for each figure (25, 25)\n\nGylippus was the daring Spartan general sent to help Syracuse against the Athenian force under Nicias in 414 BC. He had more initiative than Nicias and drove the Athenians back into a defensive position from where they were under constant attack. He then got reinforcements and finally defeated the Athenian reinforcements under Demosthenes in Sicily.\n\nAgis was general at Mantinea where he flooded the land and forced the Athenians away from their advantageous position. He won the battle for the Spartans here. One of his most important roles was in the fortification of Decelea.\n\nPericles was the Athenian leader under whom the Peloponnesian War began. Thucydides admired him very much. One of the best sections of his History is Pericles’ Funeral Oration where he makes a wonderful speech summing up all of the reasons why Athenians should be so proud. He emphasises the fairness and justness of their society, the love of things of the mind, their openness and great legal system are among the things he praises. His eulogy for the fallen men shows his greatness as an orator. He led the Athenians into the war with an aggressive foreign policy, but Thucydides points out that his advice to protect the navy and the city and not to try to expand the empire was not always followed by his successors who, according to Thucydides were greedy demagogues. His death by plague was a terrible loss to the Athenians in the second year of the war and no one of his stature was there to replace him."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Gylippus, the Spartan general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Agis, the Spartan king",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Pericles, the Athenian politician",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2013-ol-t2iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2013,
+    "section": "Topic 2(iv)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "write-notes-olympias-alexander-mother-roxane",
+    "questionRef": "2013 OL Topic 2(iv)",
+    "questionText": "Write notes on any two of the following: Olympias, Alexander’s mother; Roxane, Alexander’s wife; Parmenio, Alexander’s general.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'At least two significant points on each figure (25, 25)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "At least two significant points on each figure (25, 25)\n\nOlympias was Alexander’s mother and wife of Philip. She came from Epirus and was fond of mystical cult religions. There were several stories about divine intervention in her conception and birth of Alexander. She was a very dominant person and very close to her son. She was possibly implicated in Philip’s death. Alexander later accused her of charging a high rent for the time in her womb as she constantly complained of Antipater in her letters to him.\n\nRoxane was the beautiful daughter of Oxyartes, the Bactrian chieftain who had defended the Rock of Sogdiana. Alexander fell in love with her and, though she was his captive, he married her. She bore him a son later on who did not survive infancy.",
+        "Parmenio was Alexander’s best general. He had served under Philip and his two sons, Nicanor and Philotas were also important commanders. On several occasions he offered Alexander advice which Alexander did not take (the Granicus; the letter from Darius; the warning about Philip the doctor). Eventually Alexander had him assassinated when his son Philotas was suspected of not informing of a plot on his life."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Olympias, Alexander’s mother",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Roxane, Alexander’s wife",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Parmenio, Alexander’s general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2012-ol-t1iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-demosthenes-athenian-general-brasidas",
+    "questionRef": "2012 OL Topic 1(iv)",
+    "questionText": "Write notes on any two of the following: Demosthenes, the Athenian general; Brasidas, the Spartan general; Archidamus, the Spartan king.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '25 marks (13, 12) 25 marks (13, 12) 25 marks (13, 12)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Demosthenes\n\n25 marks (13, 12)\n\nExaminers will look for two points from the following: Demosthenes’ role at Pylos and Sphacteria; his part in the Delium-Oropus campaign; his participation in the Sicilian Expedition.\n\nBrasidas\n\n25 marks (13, 12)\n\nExaminers will look for the following two points: Brasidas’ part in the Spartan attempt to capture Pylos; Brasidas’ command at Amphipolis and his victory and death there; his unusual personality (for a Spartan!).\n\nArchidamus\n\n25 marks (13, 12)\n\nTwo points from the following: His opposition to the war at that time and the strong arguments he put forward; his annual invasions of Attica; his role of Plataea."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Demosthenes, the Athenian general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Brasidas, the Spartan general",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Archidamus, the Spartan king",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2012-ol-t3iii",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 3(iii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "does-julius-caesar-tell-britain-britons",
+    "questionRef": "2012 OL Topic 3(iii)",
+    "questionText": "What does Julius Caesar tell us about Britain and the Britons under any two of the following headings: a) methods of warfare b) geography c) physical appearance and clothing?",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '(a) 25 marks (13, 12) (b) 25 marks (13, 12) (c) 25 marks (13, 12)' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "(a) 25 marks (13, 12)\n\nCandidates should focus on the use of chariots by the Britons.\n\n(b) 25 marks (13, 12)\n\nExaminers will look for Caesar’s idea of the shape of Britain, its orientations, the length of its coastline, distance from Gaul, mention of Ireland and the Isle of Man.\n\n(c) 25 marks (13, 12)\n\nThe wearing of skins, dying of bodies with woad, the shaving of all body hair except on the upper lip and long hair are all valid."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "methods of warfare",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "geography",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "physical appearance and clothing",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2010-ol-t1iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 1(iv)",
+    "topicId": "classical-studies-legacy-1",
+    "conceptId": "write-notes-nicias-athenian-general-brasidas",
+    "questionRef": "2010 OL Topic 1(iv)",
+    "questionText": "Write notes on any two of the following:- Nicias (the Athenian general); Brasidas (the Spartan general); Archidamus (the Spartan king).",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '25 marks X 2 Nicias (13,12). Brasidas (13,12). Archidamus (13,12).' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "25 marks X 2 Nicias (13,12).\n\nTwo significant points which could include the peace which bears his name, his role in forcing Cleon to Pylos; his central part in the whole Sicilian Expedition.\n\nBrasidas (13,12).\n\nThe two major contributions of Brasidas are his part in the battle at Pylos where he fought against the Athenians and distinguished himself and the campaign at Amphipolis where he defeated Cleon’s forces and died himself.\n\nArchidamus (13,12).\n\nHis long speech warning against going to war against Athens is significant as are his regular invasions of Attica and his conduct of the siege of Plataea.",
+        "NB Answers may contain valid points other than those listed."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Nicias (the Athenian general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-1-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Brasidas (the Spartan general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-2-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Archidamus (the Spartan king)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 13,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "guidance": []
+            },
+            {
+              "id": "option-3-allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  },
+  {
+    "id": "clas-2010-ol-t4iv",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 4(iv)",
+    "topicId": "classical-studies-legacy-4",
+    "conceptId": "write-notes-julia-daughter-augustus-quinctilius",
+    "questionRef": "2010 OL Topic 4(iv)",
+    "questionText": "Write notes on any two of the following:- Julia (daughter of Augustus); Quinctilius Varus (Augustus’ general); Marcus Agrippa.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Julia, daughter of Augustus: 25 marks. Quinctilius Varus: 25 marks. Marcus Agrippa: 25 marks.' for this part. Prepared choose-two candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 2,
+      "taskRequirements": [
+        "Julia, daughter of Augustus: 25 marks.\n\nCandidates must include her marriages (they do not have to know the names of all three husbands) and her banishment for adultery and death in exile. They could also include her very strict upbringing by her father.\n\nQuinctilius Varus: 25 marks.\n\nThere is just one event in Varus’ life that candidates need to know (the annihilation of his three legions in the Teutoberg Forest). Candidates will be expected to give a reasonably full account of this disaster.\n\nMarcus Agrippa: 25 marks.\n\nThere should be mention of at least two significant facts from his long and active contribution to Augustus’ (Octavian’s) rise and rule; his role in the defeat of Sextus Pompeius; his leadership in the successful engagement in the Battle of Actium; his role as second to Augustus in the reconstruction of Rome; his marriage to Julia. He was unwaveringly loyal to Augustus.\n\nCandidates must write on any two of the above.",
+        "NB Answers may contain valid points other than those listed."
+      ],
+      "groups": [
+        {
+          "id": "option-1",
+          "label": "Julia (daughter of Augustus)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-1-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-2",
+          "label": "Quinctilius Varus (Augustus’ general)",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-2-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "option-3",
+          "label": "Marcus Agrippa",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "option-3-allocation-1",
+              "label": "Complete response",
+              "maxMarks": 25,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Choose the two printed options you answered, then assess each complete response against the original guidance."
+    }
+  }
+]

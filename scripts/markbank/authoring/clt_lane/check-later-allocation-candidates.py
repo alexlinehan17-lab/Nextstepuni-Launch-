@@ -18,6 +18,12 @@ lane=Path(__file__).parent
 out=lane/'remaining-reviewed-preview'
 route=json.loads((out/'scoring-route-inventory.json').read_text())
 expected={d['id'] for d in route['decisions'] if d['status']=='existing-contract-candidate'}
+suffix=''
+if len(sys.argv)>1:
+    requested=set(sys.argv[1:])
+    assert requested<=expected, sorted(requested-expected)
+    expected=requested
+    suffix='-additional'
 reports=[]
 selected=[]
 for path in sorted(out.glob('*-published-candidate-ledger.json')):
@@ -44,17 +50,18 @@ for path in sorted(out.glob('*-published-candidate-ledger.json')):
     selected.extend(cards)
     reports.append({'sitting':tag,'allocationCards':len(cards),'sourceFlags':[]})
     print(tag,len(cards),'source-traced allocation candidates',flush=True)
-assert len(selected)==len(expected)==428
-(out/'published-allocation-candidates.json').write_text(json.dumps(selected,ensure_ascii=False,indent=2)+'\n')
+assert len(selected)==len(expected)
+candidate_path=out/f'published-allocation-candidates{suffix}.json'
+candidate_path.write_text(json.dumps(selected,ensure_ascii=False,indent=2)+'\n')
 module=Path('utils/markBankPublishedAllocations.mjs').resolve().as_uri()
 script=f"""import {{readFileSync}} from 'node:fs';
 import {{isPublishedAllocationRow}} from {json.dumps(module)};
-const cards=JSON.parse(readFileSync({json.dumps(str(out/'published-allocation-candidates.json'))},'utf8'));
+const cards=JSON.parse(readFileSync({json.dumps(str(candidate_path))},'utf8'));
 if(cards.some(c=>!isPublishedAllocationRow(c.rows[0]))) throw Error('Rejected candidate row');
-console.log('PASS: shared predicate accepts all 428 source-traced candidates');"""
+console.log('PASS: shared predicate accepts all {len(selected)} source-traced candidates');"""
 subprocess.run(['node','--input-type=module','-e',script],check=True)
-(out/'published-allocation-candidate-proof.json').write_text(json.dumps({'prepared':len(selected),
-    'reports':reports,'sourceFlags':0,'predicateAccepted':428,'authoredWritten':False,
+(out/f'published-allocation-candidate-proof{suffix}.json').write_text(json.dumps({'prepared':len(selected),
+    'reports':reports,'sourceFlags':0,'predicateAccepted':len(selected),'authoredWritten':False,
     'sourceClarificationsStillRequired':['clas-2016-ol-t6ia','clas-2015-hl-t10ivc'],
     'visualAccepted':False,'releaseReady':False},indent=2)+'\n')
 for level in ['hl','ol']:

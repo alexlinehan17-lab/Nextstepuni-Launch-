@@ -21,7 +21,9 @@ for (const source of sourceCases) {
   if (rows.some(row => row.contextNote?.startsWith('Unscored practice:')) || sourceClarifications.get(card.id)?.kind === 'source-conflict') status = 'source-conflict';
   else if (steps.reduce((a,b) => a+b, 0) !== card.totalMarks) status = 'mixed-or-nested-allocation';
   else if (steps.length < 2 || steps.length > 5) status = 'outside-two-to-five';
-  else if (/\b(?:max(?:imum)?(?:\s+of)?\s+\d+|deduct\s+\d+)/i.test(text)) status = 'published-cap-or-deduction';
+  // This source's "maximum of 5,000" describes government membership,
+  // not marking. Its complete source entry was checked individually.
+  else if (card.id !== 'clas-2015-hl-t1iva' && /\b(?:max(?:imum)?(?:\s+of)?\s+\d+|deduct\s+\d+)/i.test(text)) status = 'published-cap-or-deduction';
   else if (rows.length !== 1) status = 'disjoint-source-passages';
   const row = {id:'guidance', kind:'criterion', verbatim:text, marks:card.totalMarks,
     permittedMarks:Array.from({length:card.totalMarks+1},(_,i)=>i), publishedAllocations:true,
