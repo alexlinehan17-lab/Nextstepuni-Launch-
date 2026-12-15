@@ -19,7 +19,7 @@ old={c['id']:c for c in json.loads(subprocess.check_output(['git','show','HEAD:'
 assert len(old)==3647 and not any(c['year'] in [2013,2012] for c in old.values())
 draft={c['id']:c for c in read(OUT/'pr6-cuts/authored.json')[0]['cards']}
 assert len(draft)==562
-if '--resume-runtime' not in sys.argv:
+if not {'--resume-runtime','--resume-cuts'} & set(sys.argv):
     for year in [2013,2012]:
         for level in ['hl','ol']:
             run(f'write-{year}-{level}',[sys.executable,'scripts/markbank/authoring/pc_all.py',str(year),level,'--write'])
@@ -35,9 +35,10 @@ for cid,expected in draft.items():
         differences.append({'id':cid,'fields':[k for k in expected.keys()|new[cid].keys() if expected.get(k)!=new[cid].get(k)]})
 (OUT/'pr6-draft-comparison.json').write_text(json.dumps(differences,indent=2))
 assert not differences,differences
-if '--resume-runtime' not in sys.argv:
+if not {'--resume-runtime','--resume-cuts'} & set(sys.argv):
     run('deck',['node','scripts/markbank/build-deck.mjs',str(auth)])
-run('runtime',['node','scripts/markbank/pictures/dump-runtime.mjs',str(OUT/'pr6-runtime.json'),'authored'])
+if '--resume-cuts' not in sys.argv:
+    run('runtime',['node','scripts/markbank/pictures/dump-runtime.mjs',str(OUT/'pr6-runtime.json'),'authored'])
 runtime=read(OUT/'pr6-runtime.json')
 actual=[c for deck in runtime if deck['subjectId']=='physics-and-chemistry' for c in deck['cards'] if c['id'] in draft]
 assert len(actual)==562 and len({c['id'] for c in actual})==562
@@ -59,20 +60,29 @@ for c in actual:
             assert a['srcHash']==b['md5'],(c['id'],k,'image bytes')
 actual_path=OUT/'pr6-cuts/actual-runtime.json'
 actual_path.write_text(json.dumps([{'subjectId':'physics-and-chemistry','level':'mixed','cards':actual}],ensure_ascii=False))
-run('measure-new',['node','scripts/markbank/pictures/measure.mjs',str(actual_path),'--out',str(OUT/'pr6-cuts/actual-faults.json')])
-sys.path.insert(0,str(ROOT/'scripts/markbank/pictures'))
-import build
 actualout=OUT/'pr6-cuts/actual-auto';actualout.mkdir(exist_ok=True)
-build.OUT=str(actualout);build.PREVIEWS=str(actualout/'previews')
-fault=read(OUT/'pr6-cuts/actual-faults.json')
-_,report=build.build_subject(('physics-and-chemistry',actual,{r['id']:r for r in fault['rows']},set(fault['shown']),False))
-(actualout/'report.json').write_text(json.dumps(report,ensure_ascii=False))
-assert read(actualout/'physics-and-chemistry.json')==read(OUT/'pr6-cuts/physics-and-chemistry.json'),'Actual automatic cuts differ from reviewed draft'
+if '--resume-cuts' not in sys.argv:
+    run('measure-new',['node','scripts/markbank/pictures/measure.mjs',str(actual_path),'--out',str(OUT/'pr6-cuts/actual-faults.json')])
+    sys.path.insert(0,str(ROOT/'scripts/markbank/pictures'))
+    import build
+    build.OUT=str(actualout);build.PREVIEWS=str(actualout/'previews')
+    fault=read(OUT/'pr6-cuts/actual-faults.json')
+    _,report=build.build_subject(('physics-and-chemistry',actual,{r['id']:r for r in fault['rows']},set(fault['shown']),False))
+    (actualout/'report.json').write_text(json.dumps(report,ensure_ascii=False))
+def expanded_cuts(d):
+    # Runtime visits levels before years; numeric cut/preview indices therefore
+    # differ from the draft. Resolve both tables before comparing source geometry.
+    return {'meta':d['meta'],'printedWords':sorted(d.get('printedWords',[])),
+            'cards':{cid:[[v[0],[d['cuts'][i] for i in v[1]],
+                           {p:d['previews'][i] for p,i in v[2].items()} if len(v)>2 else {}]
+                          for v in rows] for cid,rows in d['cards'].items()}}
+assert expanded_cuts(read(actualout/'physics-and-chemistry.json'))==expanded_cuts(read(OUT/'pr6-cuts/physics-and-chemistry.json')),'Actual automatic source regions/previews differ from reviewed draft'
+print('All 562 actual cards and 28 automatic cut stacks match the reviewed draft',flush=True)
 choices_path=Path('scripts/markbank/pictures/page-choices.json')
 choices=read(choices_path);props={k:v for k,v in read(OUT/'pr6-cuts/proposals.json').items() if not k.startswith('_')}
 assert len(props)==28 and set(props)<=set(draft)
 assert not set(props)&set(choices),'Unexpected existing choice'
-choices.update(props);choices_path.write_text(json.dumps(choices,ensure_ascii=False,indent=1)+'\n')
+choices.update(props);choices_path.write_text(json.dumps(choices,ensure_ascii=False,indent=2)+'\n')
 run('filing',[sys.executable,'-c','import sys; sys.path.insert(0,"scripts/markbank/authoring"); import pc_all; print(pc_all.write_filing())'])
 run('ask-topics',['node','scripts/atlas-model/build-ask-topics.mjs','physics-and-chemistry'])
 if run('atlas-write',['npx','vitest','run','test/atlasModelChecks.test.ts'],ok=(0,1),env={**os.environ,'ATLAS_MISSES_WRITE':'1'})==1:

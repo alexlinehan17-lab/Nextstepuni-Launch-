@@ -13,14 +13,14 @@ D = {
   group(t(384).split(' (ii)')[0], [pt(0,3),pt(1,3)], roman='i'),
   group(t(384).split('(ii) ')[1], [pt(0,3,unit='Q9(a)(ii)')], ['Define'], roman='ii'),
   group(t(385), [pt(1,3,unit='Q9(a)(ii)')], at='Q9(a)'),
-  group(t(386), [pt(2,3,unit='Q9(a)(ii)')], [t(385)], at='Q9(a)')], picture=False, topic=P+'9-3'),
+  group(t(386), [pt(2,3,unit='Q9(a)(ii)')], [t(385)], at='Q9(a)')], picture=False, topic=P+'8-2'),
  'Q9(b)': dict(split=[
   group(t(389),[pt(0,3)]),
-  group(t(390),[pt(1,3),pt(2,3)])], picture=False, topic=P+'9-3'),
+  group(t(390),[pt(1,3),pt(2,3)])], picture=False, topic=P+'8-2'),
  'Q9(d)': dict(split=[
   group(t(401).split('(d) ')[1],[pt(0,6)]),
   group(t(402),[pt(1,3)],ctx),
-  group(t(403),[pt(2,3),pt(3,3,note=0)],ctx)], picture=False, topic=P+'9-3'),
+  group(t(403),[pt(2,3),pt(3,3,note=0)],ctx)], picture=False, topic=P+'8-2'),
  'Q9(e)(i)': dict(stem=ctx+[t(406),t(412)],rows=[pt(0,3),
   ('region',23,[(55,105,435,138)],3),('region',23,[(55,140,350,170)],3)],picture=False),
  'Q9(e)(ii)': dict(stem=ctx+[t(406),t(412)],picture=False),
@@ -71,4 +71,6 @@ for _g in _alpha: _g.pop('by_mark',None)
 '''
 extra += 'LEDGER.update('+pprint.pformat(D,width=110,sort_dicts=False)+')\n'
 extra += "LEDGER['Q8(b)(iii)']['split'][2].update(stem=[_FIG13S],qfigure=_FIG13)\n"
+extra += "\n# Final topic read: each ask's subject, not incidental vocabulary.\n"
+extra += "for _label,_suffix in {'Q1(h)':'1-3','Q1(i)':'1-3','Q1(m)':'6-17','Q3(c)':'5-0','Q3(e)(ii)':'5-1'}.items():\n    LEDGER.setdefault(_label,{})['topic']='physics-and-chemistry-'+_suffix\n"
 path.write_text(base+extra)

@@ -14302,5 +14302,602 @@
       ]
     ],
     "why": "Figure 15 stands at the right of items (d) to (i), so a cut of this item's band holds its neighbours' lines. The cut is this item's two lines, then Figure 15 whole with its label \"limewater turns milky\" and its caption; the end of item (f)'s line that runs into the figure's band is left blank. Read off the paper."
+  },
+  "pc-2013-hl-q1-d": {
+    "regions": [
+      [
+        2,
+        0.1,
+        0.3052,
+        0.41,
+        0.345
+      ],
+      [
+        2,
+        0.588,
+        0.2025,
+        0.877,
+        0.3783
+      ]
+    ],
+    "why": "Only item (d) and its complete labelled wave diagrams; omit the section instructions and neighbouring items."
+  },
+  "pc-2013-hl-q1-j": {
+    "regions": [
+      [
+        2,
+        0.1,
+        0.5873,
+        0.625,
+        0.611
+      ],
+      [
+        2,
+        0.663,
+        0.4798,
+        0.883,
+        0.671
+      ]
+    ],
+    "why": "Only the fuse question and its plug diagram, including the caption; omit the section instructions and item (k)."
+  },
+  "pc-2013-hl-q1-m": {
+    "regions": [
+      [
+        2,
+        0.1,
+        0.7197,
+        0.48,
+        0.7738
+      ],
+      [
+        2,
+        0.52,
+        0.7162,
+        0.815,
+        0.8414
+      ]
+    ],
+    "why": "Only the alternating-current ask and the whole graph with caption; omit item (n) and the section instructions."
+  },
+  "pc-2013-hl-q4-c": {
+    "regions": [
+      [
+        4,
+        0.1,
+        0.2749,
+        0.68,
+        0.3901
+      ]
+    ],
+    "why": "Keep the balloon data and this temperature ask only. The adjacent photograph contains no needed data."
+  },
+  "pc-2013-hl-q4-c-2": {
+    "regions": [
+      [
+        4,
+        0.1,
+        0.2749,
+        0.68,
+        0.3708,
+        [
+          [
+            0.472,
+            0.353,
+            0.68,
+            0.37
+          ]
+        ]
+      ],
+      [
+        4,
+        0.137,
+        0.3949,
+        0.625,
+        0.4192
+      ]
+    ],
+    "why": "Keep the printed balloon data and pressure clause, then only the moles ask; omit the earlier temperature instruction and later pressure ask."
+  },
+  "pc-2013-hl-q4-c-3": {
+    "regions": [
+      [
+        4,
+        0.1,
+        0.2749,
+        0.68,
+        0.3708,
+        [
+          [
+            0.472,
+            0.353,
+            0.68,
+            0.37
+          ]
+        ]
+      ],
+      [
+        4,
+        0.137,
+        0.424,
+        0.65,
+        0.4991
+      ]
+    ],
+    "why": "Keep the initial balloon data and pressure clause, then the altitude data and pressure ask. Omit the earlier temperature and moles asks and decorative photograph."
+  },
+  "pc-2013-hl-q7-g": {
+    "regions": [
+      [
+        6,
+        0.1,
+        0.4448,
+        0.64,
+        0.5303
+      ]
+    ],
+    "why": "Only the stibnite question, including both relative atomic masses; omit the general rubric and decorative photograph."
+  },
+  "pc-2013-hl-q8-b-4": {
+    "regions": [
+      [
+        7,
+        0.15,
+        0.2699,
+        0.71,
+        0.3046
+      ],
+      [
+        7,
+        0.767,
+        0.2031,
+        0.95,
+        0.3492
+      ]
+    ],
+    "why": "Only the named bonding ask and its complete ice picture; omit the other bonding asks and the salt picture."
+  },
+  "pc-2013-hl-q8-b-5": {
+    "regions": [
+      [
+        7,
+        0.15,
+        0.2699,
+        0.71,
+        0.3242
+      ],
+      [
+        7,
+        0.767,
+        0.2031,
+        0.95,
+        0.3492
+      ]
+    ],
+    "why": "Keep the preceding bond identification as context for “this type of bond”, then the formation ask; omit the other bonding asks and salt picture."
+  },
+  "pc-2012-hl-q1-c": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.2262,
+        0.73,
+        0.2648
+      ],
+      [
+        2,
+        0.746,
+        0.1692,
+        0.949,
+        0.37
+      ]
+    ],
+    "why": "Only the crane question and the complete crane figure with its height and caption; omit the rubric and item (d)."
+  },
+  "pc-2012-hl-q1-e": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.3088,
+        0.735,
+        0.3628
+      ],
+      [
+        2,
+        0.24,
+        0.372,
+        0.79,
+        0.5012
+      ]
+    ],
+    "why": "Only the diamond-ray question and Figure 2 whole, including A/B and shape labels; omit the neighbouring crane and section instructions."
+  },
+  "pc-2012-hl-q1-l": {
+    "regions": [
+      [
+        2,
+        0.087,
+        0.7298,
+        0.675,
+        0.7999
+      ],
+      [
+        2,
+        0.765,
+        0.6859,
+        0.945,
+        0.8851
+      ]
+    ],
+    "why": "Only the induction question and complete electroscope, including Figure 3’s caption; omit item (m) and the general rubric."
+  },
+  "pc-2012-hl-q2-i": {
+    "regions": [
+      [
+        3,
+        0.088,
+        0.2239,
+        0.87,
+        0.2827
+      ],
+      [
+        3,
+        0.088,
+        0.2862,
+        0.53,
+        0.3052
+      ],
+      [
+        3,
+        0.135,
+        0.3052,
+        0.56,
+        0.3248
+      ]
+    ],
+    "why": "Keep the printed car data, Calculate, and this roman only. Omit earlier experiment questions, other romans and the decorative car picture."
+  },
+  "pc-2012-hl-q2-ii": {
+    "regions": [
+      [
+        3,
+        0.088,
+        0.2239,
+        0.87,
+        0.2827
+      ],
+      [
+        3,
+        0.088,
+        0.2862,
+        0.53,
+        0.3052
+      ],
+      [
+        3,
+        0.135,
+        0.3248,
+        0.53,
+        0.3435
+      ]
+    ],
+    "why": "Keep the printed car data, Calculate, and this roman only. Omit earlier experiment questions, other romans and the decorative car picture."
+  },
+  "pc-2012-hl-q2-iii": {
+    "regions": [
+      [
+        3,
+        0.088,
+        0.2239,
+        0.87,
+        0.2827
+      ],
+      [
+        3,
+        0.088,
+        0.2862,
+        0.53,
+        0.3052
+      ],
+      [
+        3,
+        0.135,
+        0.3432,
+        0.53,
+        0.3622
+      ]
+    ],
+    "why": "Keep the printed car data, Calculate, and this roman only. Omit earlier experiment questions, other romans and the decorative car picture."
+  },
+  "pc-2012-hl-q2-iv": {
+    "regions": [
+      [
+        3,
+        0.088,
+        0.2239,
+        0.87,
+        0.2827
+      ],
+      [
+        3,
+        0.088,
+        0.2862,
+        0.53,
+        0.3052
+      ],
+      [
+        3,
+        0.135,
+        0.3622,
+        0.53,
+        0.3809
+      ]
+    ],
+    "why": "Keep the printed car data, Calculate, and this roman only. Omit earlier experiment questions, other romans and the decorative car picture."
+  },
+  "pc-2012-hl-q2-7": {
+    "regions": [
+      [
+        3,
+        0.088,
+        0.2239,
+        0.87,
+        0.2827
+      ],
+      [
+        3,
+        0.088,
+        0.3901,
+        0.51,
+        0.4115
+      ]
+    ],
+    "why": "Keep the car context and energy-conversion ask only; omit the preceding definitions, experiment and calculations."
+  },
+  "pc-2012-hl-q5-iii": {
+    "regions": [
+      [
+        4,
+        0.088,
+        0.5745,
+        0.61,
+        0.6416
+      ],
+      [
+        4,
+        0.616,
+        0.5071,
+        0.925,
+        0.6271
+      ],
+      [
+        4,
+        0.093,
+        0.6416,
+        0.908,
+        0.6951
+      ],
+      [
+        4,
+        0.1,
+        0.7675,
+        0.65,
+        0.8014
+      ]
+    ],
+    "why": "Keep the conductor context, circuit and printed measurements, then roman (iii) alone; omit the preceding definitions and other romans."
+  },
+  "pc-2012-hl-q6-c-4": {
+    "regions": [
+      [
+        5,
+        0.136,
+        0.5249,
+        0.61,
+        0.6378
+      ],
+      [
+        5,
+        0.136,
+        0.6437,
+        0.54,
+        0.682
+      ]
+    ],
+    "why": "Only the two supply voltages, adaptor description and turns question; omit earlier questions and the decorative adaptor photograph."
+  },
+  "pc-2012-hl-q7-c": {
+    "regions": [
+      [
+        6,
+        0.087,
+        0.25,
+        0.62,
+        0.2928
+      ],
+      [
+        6,
+        0.706,
+        0.1722,
+        0.946,
+        0.3658
+      ]
+    ],
+    "why": "Only item (c) and the whole diamond structure with its caption; omit general instructions and adjacent items."
+  },
+  "pc-2012-hl-q7-o": {
+    "regions": [
+      [
+        6,
+        0.087,
+        0.7399,
+        0.565,
+        0.8542
+      ],
+      [
+        6,
+        0.64,
+        0.6559,
+        0.924,
+        0.8364
+      ]
+    ],
+    "why": "Only the carbonyl-test context and structure ask with Figure 11; omit the adjacent methane question, diamond structure and rubric."
+  },
+  "pc-2012-hl-q10-d": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.2717,
+        0.865,
+        0.3058
+      ],
+      [
+        8,
+        0.136,
+        0.3055,
+        0.495,
+        0.3242
+      ],
+      [
+        8,
+        0.578,
+        0.3082,
+        0.958,
+        0.4412
+      ]
+    ],
+    "why": "Keep the molten-magnesium-chloride context, this ask alone and the complete labelled cell; omit other definitions and calculations."
+  },
+  "pc-2012-hl-q10-d-3": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.2717,
+        0.865,
+        0.3058
+      ],
+      [
+        8,
+        0.136,
+        0.3423,
+        0.495,
+        0.3756
+      ],
+      [
+        8,
+        0.578,
+        0.3082,
+        0.958,
+        0.4412
+      ]
+    ],
+    "why": "Keep the molten-magnesium-chloride context, this ask alone and the complete labelled cell; omit other definitions and calculations."
+  },
+  "pc-2012-hl-q10-d-4": {
+    "regions": [
+      [
+        8,
+        0.087,
+        0.2717,
+        0.865,
+        0.3058
+      ],
+      [
+        8,
+        0.136,
+        0.3753,
+        0.495,
+        0.3949
+      ],
+      [
+        8,
+        0.578,
+        0.3082,
+        0.958,
+        0.4412
+      ]
+    ],
+    "why": "Keep the molten-magnesium-chloride context, this ask alone and the complete labelled cell; omit other definitions and calculations."
+  },
+  "pc-2012-ol-q12-b-i": {
+    "regions": [
+      [
+        10,
+        0.137,
+        0.3931,
+        0.94,
+        0.4192
+      ],
+      [
+        10,
+        0.184,
+        0.424,
+        0.54,
+        0.465
+      ]
+    ],
+    "why": "Only the hydrogen-peroxide context and this roman; the apparatus is not needed for this ask. Omit the other romans and the general instruction line."
+  },
+  "pc-2012-ol-q12-b-ii": {
+    "regions": [
+      [
+        10,
+        0.137,
+        0.3931,
+        0.94,
+        0.4192
+      ],
+      [
+        10,
+        0.184,
+        0.4709,
+        0.58,
+        0.5119
+      ]
+    ],
+    "why": "Only the hydrogen-peroxide context and this roman; the apparatus is not needed for this ask. Omit the other romans and the general instruction line."
+  },
+  "pc-2012-ol-q12-b-v": {
+    "regions": [
+      [
+        10,
+        0.137,
+        0.3931,
+        0.94,
+        0.4192
+      ],
+      [
+        10,
+        0.184,
+        0.579,
+        0.48,
+        0.6039
+      ]
+    ],
+    "why": "Only the hydrogen-peroxide context and this roman; the apparatus is not needed for this ask. Omit the other romans and the general instruction line."
+  },
+  "pc-2012-ol-q12-b-vi": {
+    "regions": [
+      [
+        10,
+        0.137,
+        0.3931,
+        0.94,
+        0.4192
+      ],
+      [
+        10,
+        0.184,
+        0.6099,
+        0.56,
+        0.6342
+      ]
+    ],
+    "why": "Only the hydrogen-peroxide context and this roman; the apparatus is not needed for this ask. Omit the other romans and the general instruction line."
   }
 }
