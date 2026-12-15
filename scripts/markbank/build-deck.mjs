@@ -1893,7 +1893,10 @@ for (const c of cards) {
     const fault = badQuestion(c.questionText, c) || (classical
       ? classicalScoringContractFault(c, scheme) : ancientGreekPhotoChoiceFault(c, scheme));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
-    const sources = [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])];
+    // Complete Classical text questions do not require a separate reader.
+    // Validate every supplied reader; retain the Greek photograph requirement.
+    const sources = [...(classical && c.sourceMaterial === undefined ? [] : [c.sourceMaterial]),
+      ...(c.additionalSourceMaterials ?? [])];
     const sourceFault = sources.map((source, i) => sourceMaterialFault(source, `source[${i}]`)).find(Boolean);
     if (sourceFault) { dropped.push(`${c.id}: ${sourceFault}`); continue; }
     repairGlyphs(c);

@@ -2,7 +2,7 @@ import React from 'react';
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { spawnSync } from 'node:child_process';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen, { marksClaimed, partClaimId } from '../components/MarkBank/SessionScreen';
@@ -45,8 +45,10 @@ describe('Classical named criteria and selected complete responses', () => {
     try {
       mount('');
       writeFileSync(join(scratch, 'contracts.json'), JSON.stringify(cards));
-      const output = execFileSync(process.execPath, [join(scratch, 'scripts/markbank/build-deck.mjs'), join(scratch, 'contracts.json')], { cwd: scratch, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
-      expect(output).not.toMatch(/dropped\s+[1-9]/i);
+      const built = spawnSync(process.execPath, [join(scratch, 'scripts/markbank/build-deck.mjs'), join(scratch, 'contracts.json')], { cwd: scratch, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+      expect(built.error).toBeUndefined();
+      expect(built.status, built.stderr).toBe(0);
+      expect(built.stderr).toContain('built 27 cards, dropped 0');
       const high = readFileSync(join(scratch, protectedPaths[0]), 'utf8');
       const ordinary = readFileSync(join(scratch, protectedPaths[1]), 'utf8');
       for (const card of cards) expect(high + ordinary).toContain(`id: "${card.id}"`);
@@ -110,17 +112,17 @@ describe('Classical named criteria and selected complete responses', () => {
   it('uses the existing choice controls, keeps all guidance behind reveal and disables a third response', () => {
     const card = runtime(fixtures.choices[0]) as unknown as SecRubricCard & { rubric: LanguagePointsRubric };
     render(<SessionScreen cards={[card]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
-    expect(screen.queryByRole('button', { name: 'Cleon', exact: true })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Cleon' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Cleon', exact: true }));
-    fireEvent.click(screen.getByRole('button', { name: 'Pericles', exact: true }));
-    expect(screen.getByRole('button', { name: 'Archidamus', exact: true })).toBeDisabled();
+    fireEvent.click(screen.getByRole('button', { name: 'Cleon' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Pericles' }));
+    expect(screen.getByRole('button', { name: 'Archidamus' })).toBeDisabled();
     for (const group of card.rubric.groups.slice(0, 2)) for (const criterion of group.criteria!) {
-      fireEvent.click(screen.getByRole('button', { name: `Set ${criterion.label} to ${criterion.maxMarks} marks`, exact: true }));
+      fireEvent.click(screen.getByRole('button', { name: `Set ${criterion.label} to ${criterion.maxMarks} marks` }));
     }
     expect(screen.getByText('50 / 50')).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Cleon', exact: true }));
-    expect(screen.getByRole('button', { name: 'Archidamus', exact: true })).toBeEnabled();
+    fireEvent.click(screen.getByRole('button', { name: 'Cleon' }));
+    expect(screen.getByRole('button', { name: 'Archidamus' })).toBeEnabled();
     expect(screen.getByText('25 / 50')).toBeInTheDocument();
   });
 
@@ -131,7 +133,7 @@ describe('Classical named criteria and selected complete responses', () => {
     expect(languageMarks(card as Parameters<typeof languageMarks>[0], scores)).toBe(maximum);
     render(<SessionScreen cards={[card]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
-    for (const c of source.rubric.criteria) fireEvent.click(screen.getByRole('button', { name: `Set ${c.label} to ${c.maxMarks} marks`, exact: true }));
+    for (const c of source.rubric.criteria) fireEvent.click(screen.getByRole('button', { name: `Set ${c.label} to ${c.maxMarks} marks` }));
     expect(screen.getByText(`${maximum} / ${maximum}`)).toBeInTheDocument();
   });
 });
