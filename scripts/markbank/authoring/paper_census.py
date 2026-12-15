@@ -509,6 +509,27 @@ SUBJECTS = {
     'hebrew-studies': {'mode': 'sections', 'walker': 'heb'},
 }
 
+# Junior Cycle subjects (jc/JC-LANE.md, 15 Dec 2026), in a table of their own
+# so that everything that walks SUBJECTS -- reconcile --all, the coverage
+# ratchet, the lanes' re-measure -- reads exactly what it read before. The id
+# is the Paper Trail and curriculum id. Papers land as
+# examiner-reports/<jc id>/papers/<year>-<hl|ol|cl>-paper.pdf from the SEC's
+# JC<code><A|G|C>LP000EV files (scripts/markbank/fetch-corpus.py). A subject
+# lane asks for a different mode or walker in jc/groundwork/REQUESTS.md.
+JUNIOR_SUBJECTS = {
+    # One paper per level, Question 1 onwards numbered straight through.
+    'jc-mathematics': {'mode': 'merged'},
+    # One paper per level in Sections A-D; the reader is the English lane's
+    # to choose, and 'merged' is only the default until it does.
+    'jc-english': {'mode': 'merged'},
+}
+
+
+def subject_config(subject):
+    """The census table's entry for a subject, Leaving Certificate or Junior Cycle."""
+    return SUBJECTS.get(subject) or JUNIOR_SUBJECTS.get(subject) or {}
+
+
 MARKS = re.compile(r'\((\d{1,3})\s*marks?\)', re.I)
 # "Section 1", "Section A" as a header — never "Sections 2 and 3", which is a
 # cover line for a whole booklet, because \b cannot fall inside "Sections".
@@ -565,9 +586,9 @@ def sittings(subject):
     questions behind a "100%", until it was widened to the whole corpus.
     """
     root = PP.papers_dir(subject)
-    first = SUBJECTS.get(subject, {}).get('from')
+    first = subject_config(subject).get('from')
     # Sittings admitted ahead of the window, one at a time, as each is audited.
-    also = {tuple(s) for s in SUBJECTS.get(subject, {}).get('also', [])}
+    also = {tuple(s) for s in subject_config(subject).get('also', [])}
     found = collections.defaultdict(list)
     for f in sorted(os.listdir(root)):
         # 'cl' is the common-level token: LCVP is examined at one level, and
@@ -613,7 +634,7 @@ def _letter_run(subject):
     # continuity_flags also calls this with a LIST of letters (its result is
     # overwritten on the next line there), so only a subject name is looked up.
     if not run and isinstance(subject, str):
-        run = SUBJECTS.get(subject, {}).get('letters')
+        run = subject_config(subject).get('letters')
     return list(run) if run else [chr(ord('a') + i) for i in range(12)]
 
 
@@ -4650,7 +4671,7 @@ def _census_subject(subject):
     if subject == 'applied-maths':
         from applied_census import census_applied_maths
         return census_applied_maths()
-    cfg = SUBJECTS.get(subject, {'mode': 'merged'})
+    cfg = subject_config(subject) or {'mode': 'merged'}
     if cfg['mode'] == 'geography':
         path = os.path.join(
             ROOT, 'scripts', 'markbank', 'authored', 'geography-census.json')

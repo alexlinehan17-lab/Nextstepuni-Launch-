@@ -1,6 +1,7 @@
 /** Build-time inventory. Counts describe shipped content, not curriculum completeness. */
 import { PAPER_TRAIL_INDEX, PAPER_TRAIL_SUBJECTS } from '../../paperTrailData';
-import { SUBJECTS } from '../MarkBank/deck';
+import { SUBJECTS, markBankSubjectsForCycle } from '../MarkBank/deck';
+import { shownDeckSizes } from '../MarkBank/juniorRelease';
 import sizesJson from '../MarkBank/cards/sizes.json';
 import { subjectAtlasStats } from '../PaperTrail/topics';
 import { resolveSubjectId } from '../../curriculumRegistry';
@@ -13,15 +14,17 @@ export interface ShowcaseSubject {
 }
 
 export function buildSubjectShowcase(): ShowcaseSubject[] {
-  const sizes = sizesJson as Record<string, Record<string, number>>;
-  const bankSubjects = SUBJECTS.map(subject => ({
+  const sizes = shownDeckSizes(sizesJson as Record<string, Record<string, number>>);
+  // A released Junior Cycle subject counts under its own Junior Cycle archive subject (same id).
+  const bankSubjects = [...SUBJECTS, ...markBankSubjectsForCycle('junior')].map(subject => ({
     id: subject.id, canonical: resolveSubjectId(subject.id) ?? subject.id, name: subject.title,
     cards: Object.values(sizes[subject.id] ?? {}).reduce((sum, n) => sum + n, 0),
   }));
   const represented = new Set<string>();
   const result: ShowcaseSubject[] = PAPER_TRAIL_SUBJECTS.map(subject => {
     const canonical = subject.curriculumId ?? subject.id;
-    const bank = subject.cycle === 'lc' ? bankSubjects.find(item => item.canonical === canonical) : undefined;
+    const bank = subject.cycle === 'lc' ? bankSubjects.find(item => item.canonical === canonical)
+      : subject.cycle === 'jc' ? bankSubjects.find(item => item.id === subject.id) : undefined;
     if (bank) represented.add(bank.id);
     const atlas = subjectAtlasStats(subject.id);
     const paperIds = new Set<string>();

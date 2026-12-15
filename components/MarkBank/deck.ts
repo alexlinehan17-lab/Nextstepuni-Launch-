@@ -24,6 +24,8 @@ import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagr
 import { loadPictureCuts, withPictureCuts } from './pictureCuts';
 import { CURRICULUM } from '../../curriculum';
 import DECK_SIZES from './cards/sizes.json';
+import { JUNIOR_DECKS } from './cards/juniorDecks';
+import { JUNIOR_RELEASED_SUBJECT_IDS } from './juniorRelease';
 
 
 export interface TopicRef {
@@ -1806,10 +1808,38 @@ export const SUBJECTS = [
 
 export type SubjectId = (typeof SUBJECTS)[number]['id'];
 
-export const strandsFor = (subjectId: string) =>
-  SUBJECTS.find(s => s.id === subjectId)?.strands ?? STRANDS;
+/**
+ * Junior Cycle subjects with a Mark Bank deck (jc/JC-LANE.md, 15 Dec 2026).
+ *
+ * Kept OUT of SUBJECTS on purpose: SUBJECTS is the Leaving Certificate list a
+ * senior student's subject button, the landing page, the study quiz and the
+ * curriculum registry read, and "Mathematics" and "English" name a subject in
+ * both cycles. A junior student is offered these, and only these, once the
+ * subject is on JUNIOR_RELEASED_SUBJECT_IDS (markBankSubjectsForCycle).
+ * Each id is the Paper Trail and curriculum id; its topics are the subject's
+ * curriculum.ts strands. Decks load through cards/juniorDecks.ts, which the
+ * deck build writes.
+ */
+export const JUNIOR_SUBJECTS = [
+  { id: 'jc-mathematics', title: 'Mathematics', strands: legacyCatalogueStrands('jc-mathematics'), spec: 'Junior Cycle Mathematics specification' },
+  { id: 'jc-english', title: 'English', strands: legacyCatalogueStrands('jc-english'), spec: 'Junior Cycle English specification' },
+] as const;
 
-export const ALL_TOPICS: TopicRef[] = SUBJECTS.flatMap(s => s.strands).flatMap(s => s.topics);
+/** The one released list lives in ./juniorRelease (the landing page reads it without this module). */
+export { JUNIOR_RELEASED_SUBJECT_IDS, isShownDeck } from './juniorRelease';
+
+export type MarkBankCycle = 'junior' | 'senior';
+
+/** The Mark Bank subjects a student of this cycle may be offered. */
+export const markBankSubjectsForCycle = (cycle: MarkBankCycle) => cycle === 'junior'
+  ? JUNIOR_SUBJECTS.filter(subject => JUNIOR_RELEASED_SUBJECT_IDS.includes(subject.id))
+  : SUBJECTS;
+
+export const strandsFor = (subjectId: string) =>
+  SUBJECTS.find(s => s.id === subjectId)?.strands
+  ?? JUNIOR_SUBJECTS.find(s => s.id === subjectId)?.strands ?? STRANDS;
+
+export const ALL_TOPICS: TopicRef[] = [...SUBJECTS, ...JUNIOR_SUBJECTS].flatMap(s => s.strands).flatMap(s => s.topics);
 export const topicById = (id: string) => ALL_TOPICS.find(t => t.id === id);
 
 /**
@@ -2273,9 +2303,11 @@ export const levelsFor = (subjectId: string): Level[] => {
   return built.length ? built : ['higher', 'ordinary'];
 };
 
-/** Decks with cards in them, as "Biology Higher"-style labels. */
+/** Decks with cards in them, as "Biology Higher"-style labels; a Junior Cycle
+ *  deck reads "Junior Cycle Mathematics Higher", whether released or not. */
 export const builtDecks = (): { subjectId: string; level: Level; label: string }[] =>
-  SUBJECTS.flatMap(s => LEVELS
+  [...SUBJECTS.map(s => ({ id: s.id, title: s.title as string })),
+    ...JUNIOR_SUBJECTS.map(s => ({ id: s.id, title: `Junior Cycle ${s.title}` }))].flatMap(s => LEVELS
     .filter(l => deckSize(s.id, l) > 0)
     .map(l => ({ subjectId: s.id, level: l, label: `${s.title} ${LEVEL_LABEL[l]}` })));
 
@@ -2287,7 +2319,7 @@ export async function loadCards(subjectId: string, level: Level): Promise<SecCar
 
 /** The deck as its subject authored it, before picture cuts. The picture tools measure from this. */
 export async function loadAuthoredCards(subjectId: string, level: Level): Promise<SecCard[]> {
-  const load = DECKS[subjectId]?.[level];
+  const load = DECKS[subjectId]?.[level] ?? (level === 'foundation' ? undefined : JUNIOR_DECKS[subjectId]?.[level]);
   if (!load) return [];
   const mod = await load();
   if (subjectId !== 'biology') return mod.CARDS;
