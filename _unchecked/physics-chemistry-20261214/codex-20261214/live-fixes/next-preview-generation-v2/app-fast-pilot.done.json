@@ -1,0 +1,13 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "bdc19d10fe75af8cb519dfa52190d6094d5d10c734797b217e295b1088bdae9c",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "7c3f470f976e1e5e6eb7aeaabf32266e871696a6cf2722b16bc42561f16aa4e3"
+  },
+  "cards": [
+    "pc-2025-hl-q10-a-ii"
+  ],
+  "status": "Captured; personal visual and complex control review owed"
+}

@@ -121,3 +121,30 @@ Preview commit 90ab70798de64a201668c7244c4f01b0b77de357 pushed onwip/pc-live-pre
 Prepared/frozen app-plan has141capture cards in18groups:138neednewquestionviews,64scalarcases and12route/deduction/matching cases,66exact question/rendering/asset reuse candidates backedby earlierpersonalobservations.25new/changed original-page dialogs are included;unchanged dialogs not reopened. capture-next-preview-group.py andnext_preview_interactions.py use visible controls/read-onlyDOMassertions, all4device/theme states,partial/full/reset and exclusive routes. Pilotgroup0 queued as95747 throughheavy;collect once. No app/control acceptance yet. Do not edit plan/runner/module whilequeued.
 
 Snapshot helper expanded to include new receipts and prior failure proof. Next uncheckedbackup toqueue;308232a stilllastcompleted until its successor succeeds.
+
+
+2026-12-15 07:27 UTC:14252collected0,pusheduncheckedbackup8b01e1b27a532c0585c6bcdfcfb04a6cb5a1d52b (467projectfiles,616helpers).95747pilotcollected1 before any successfulviewmarker: the runner looked for the StudySession aria-livefooter, while this realcard screen uses #mark-bank-grade-guidance and initially says No marks selected yet. This was a harness assertion error,not a productscorefailure. Originalimages/log/plan/cases preserved in next-preview-generation-v2 initial-guidance-diagnostic artifacts. Corrected checks read visiblegradingtext, explicitly choosezero, verify allawards andreset; routedcases explicitlyzero afterclearingfullroute. No app/code/testexpectation changes.68748correctedgroup0pilotqueued;do not edit its plan/runner/helper.
+
+Preparedqueue-next-preview-captures.py (requires successfulpilot marker;notrun) and review-next-preview-pairs.py (prepares actualpairimages,neverautoaccepts;notrun). Exactreuseprovenance checked66earlieracceptedquestions: all132pairs/264rawviews unchanged,14previewassetversionschecked,0faults;UI920hashesunchanged. Receiptquestion-reuse-provenance.json. This retains priorpersonalobservations only forunchangedquestionpresentation; newcontrols stillneed actualviews. Latestuncheckedbackup8b01predates these correctedcapturehelpers.
+
+
+### 2026-12-15T08:08:19.193363+00:00 — linked candidate and continued source/control review
+
+93886 collected exit0: Alex-approved linked indicator canonical candidate passes143cards/95parts/964marks, all142other cards byte-exact and all33existing figure bytes retained. Candidate artifacts are underdeferred/linked-indicator. Original144-card snapshots remain unchanged because earlier933-card proof receipts bind them.37833actual-scorer preflight remains queued; amended blind-filing/capture/checkpoint helpers are prepared and must run only after it passes. Final compiled-deck/UI/release gates remain owed.
+
+71587 corrected chain/graph source proofs passed, both personally accepted; original failed cut-boundary diagnostic retained. Together withcells,3post-preview source refinements accepted. FiveBoyle/Ohm proofs46321, four spectrum/photons/coils proofs23676 andonecanonical photon-context trial63124 are queued; none duplicated. Photon change must pair complete original narrow-source crops with restored exact context and redundant wide figure removal; no source-only acceptance yet.
+
+47783 remains the sole immutable90ab capture continuation. Groups0/1 complete; group2 nearing completion. All50currently indexed pairs personally recorded:26accepted24requiring further text-size refinement. Four2025OLQ1a light question/reveal/partial3/full6pairs accepted; allother new control views stillneedpersonal review.57924 queued paired-image preparation for newly completed captures. No active runner/probe/helper/plan/preview edit.
+
+08:05resource19GiBfree100percentAC. Filing results remain absent. Releasequeue now also recordsArabic2016request07:50, after the existing595/596/English/PC sequence; PCyieldunchanged. No main refresh,CIwatcher,SECcalls,helperagents or terminalprompts. Snapshot helper includes new spectrum/photons/coils receipts; uncheckedbackup8b01stillpredates this work.
+
+
+### 2026-12-15T08:16:33.277546+00:00 — linked scorer/filing checkpoint and108actualpairs
+
+37833 collected exit0: all3actual-scorer linked indicator tests pass, including8claim combinations and non-additive reversed-pair3. Prepared amended blind deferred143packet underindependent-filings/deferred-linked, inputSHA3da4b5b2e4ed40dbe06bac8aa1f482510840fced4bbb2dac0fe107ef640d07c7; all142other payloads unchanged,143independentsecondreadings owed. Futurework now followsdeferred/CURRENT-CHECKPOINT.json. Linked samples51cards/204views prepared, notcaptured. Original144snapshots/samples/933proofbindings preserved. SharedSTATUS amendmentposted, no dispatch/helper.
+
+46321 collected0: allfiveBoyle/Ohm source stacks personallyaccepted with0boundaryfaults. Post-preview accepted8total.23676 collected1: coil diagramrightedge clips ink; originalproposal/log preserved. Expandedonlythatdiagramrightedge to410pt, allother card/cropinputsunchanged; corrected16832queued.63124 collected0:173canonical2025HLcards, onlyQ6bv exact photon context restored/removeredundantwidefigure;172others/scoringexact. Its sourceProposalSha is retained againstfirstdiagnosticproposal; boundaryamendmentreceiptprovesphoton cutgeometryunchanged, do notreruncanonical forcoil-onlychange.
+
+57924collected0:108actualpaired imagesready, all108personallyseen/recorded:78accepted30furtherrefinement (including6lenscontrolpairs withcontrolsaccepted/sourceaskreopened). New52acceptedcontrolpairs showcorrect0/3/6/unset/partial/fullpresentation. LensQ1h complete raysandconvex/converginganswer retained, own printedasksmallonphone; question-reuse-exceptions.json explicitlywithdraws priorquestionreuseforfutureacceptance withoutalteringhistoricalreceipt. Narroworiginallenssourceproposalqueued.
+
+47783 frozen90absolecapturedriver remainsactive;groups0–2complete/group3inprogress. No activepreview/runner/probe/helper/plan changes. PR6/PR7/deferred/organicindependentfilinggates andsharedcaps/bookletcutter unchanged. Nextuncheckedbackupqueuedafterthischeckpoint;8b01remainslastpusheduntilsuccess.

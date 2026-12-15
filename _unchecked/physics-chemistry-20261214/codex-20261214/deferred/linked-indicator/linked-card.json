@@ -1,0 +1,42 @@
+{
+  "id": "pc-2022-hl-deferred-q10-b-i-ii",
+  "subjectId": "physics-and-chemistry",
+  "topicId": "physics-and-chemistry-8-2",
+  "conceptId": "2022-hl-deferred-q10-b-i-ii",
+  "section": "II",
+  "questionRef": "2022 HL Q10(b)(i)–(ii) — Deferred sitting",
+  "questionText": "Name a suitable indicator for the titration of\n(i) a strong acid and a weak base\n(ii) a weak acid and a strong base.",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+    {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "methyl orange",
+      "marks": 3,
+      "route": "Correct indicators",
+      "contextNote": "(i) a strong acid and a weak base"
+    },
+    {
+      "id": "r2",
+      "kind": "point",
+      "verbatim": "phenolphthalein",
+      "marks": 3,
+      "contextNote": "(ii) a weak acid and a strong base.",
+      "route": "Correct indicators"
+    },
+    {
+      "id": "r3",
+      "kind": "point",
+      "verbatim": "phenolphthalein / methyl orange",
+      "marks": 3,
+      "route": "Reversed pair",
+      "alone": true,
+      "contextNote": "[reversed….3] The pair earns3marks in all when the two indicators are reversed; this is not added to the correct-indicator route."
+    }
+  ],
+  "year": 2022,
+  "level": "higher"
+}

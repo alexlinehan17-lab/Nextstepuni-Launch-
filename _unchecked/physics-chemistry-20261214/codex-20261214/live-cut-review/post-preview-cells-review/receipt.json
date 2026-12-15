@@ -1,0 +1,12 @@
+{
+  "status": "Accepted source-only proof; actual revised app views owed",
+  "proposalSha256": "2e1af31888fb039fc0a30572fad8c88d7348dc9b31edd54dcd95a858eb2ab89a",
+  "cards": [
+    "pc-2025-hl-q10-b-iv"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "811b705e46cc095754c24c4562ffa5f38bec1fc34d46a08d4af053079b69513f"
+  },
+  "personalReview": "Original paper12 intro words preserved in order, both complete electrochemical cells with theirG/electrode/electrolyte labels and porous separators, exact cathode-in-cellA question. No clipped ink or neighbouring ask. Narrower text and separate full diagrams target the phone readability finding.",
+  "reviewedAt": "2026-12-15T07:48:54.318611+00:00"
+}

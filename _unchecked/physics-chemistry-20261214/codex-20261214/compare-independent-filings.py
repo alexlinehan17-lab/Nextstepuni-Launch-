@@ -10,6 +10,9 @@ from pathlib import Path
 D = Path(__file__).parent / 'independent-filings'
 batch = sys.argv[1]
 assert batch in ('pr6', 'pr7', 'deferred')
+if '--linked-deferred' in sys.argv:
+    assert batch == 'deferred'
+    D = D / 'deferred-linked'
 read = lambda p: json.loads(p.read_text())
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 write = lambda p, value: p.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n')

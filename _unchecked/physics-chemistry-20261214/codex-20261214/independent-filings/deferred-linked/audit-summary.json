@@ -1,0 +1,12 @@
+{
+  "deferred": {
+    "cards": 143,
+    "secondReadingRequired": 143,
+    "settledByMatchingEvidence": 0,
+    "figures": 33,
+    "inputSha256": "3da4b5b2e4ed40dbe06bac8aa1f482510840fced4bbb2dac0fe107ef640d07c7",
+    "firstReadingSha256": "73717eda019fc4cefdd566681cd440525358701702a8f06e958db51b8fe2e6af",
+    "evidenceAuditSha256": "52c9e8d49719bda6ff0a93d6de45e5ccec48cd9b5419cdd4f6c5e07c2a8a5e1c",
+    "status": "Owner first reading only;143independent second readings remain."
+  }
+}

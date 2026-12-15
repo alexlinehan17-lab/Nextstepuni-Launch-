@@ -1,0 +1,22 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "2061d2c7a1ddf495a93944828f2992aeceab1b2ac5ecabd132ae1a05d9bf923d",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5d3f7e8487ad4a3246fb1d5349f61877f8d3b8690427bd5456cbf9b3f4f6394d"
+  },
+  "card": "pc-2025-ol-q10-c-iv",
+  "theme": "dark",
+  "size": "laptop",
+  "logSha256": "87706d610b5e9c2a044d35da892ec501011c3c5dc75de9f13371e9080779ef84",
+  "images": {
+    "pc-2025-ol-q10-c-iv-dark-laptop-question.png": "aaaaa9e76cf4ebd9778087631dbb69b5b7ec3d50ada7fd6874c2c21b3d1cde5e",
+    "pc-2025-ol-q10-c-iv-dark-laptop-revealed.png": "7b2515b42d6121bee32dc42fea8e9ac394469332c91b0e671f77484d085b1fea",
+    "pc-2025-ol-q10-c-iv-dark-laptop-award-3.png": "6e615e4e68202b95302e1e46e7b51ca10f676735653d5fb21400149d5a65de02",
+    "pc-2025-ol-q10-c-iv-dark-laptop-award-6.png": "23adce5b406eeca4a9f6b43a1dfc54f0339772703936d38e31f3c8390920d370"
+  },
+  "scalarInteraction": "Every permitted award, selected state, displayed score and reset checked",
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

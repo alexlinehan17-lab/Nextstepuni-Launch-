@@ -1,0 +1,2702 @@
+{
+  "pc-2025-hl-q10-a-ii-light-award-1": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "light",
+    "variant": "award-1",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-laptop-award-1.png",
+        "sha256": "f95ed37b422b9f96d8d3388980221cfefdcb69bb24eb2d879ada24d239245b3c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-phone-award-1.png",
+        "sha256": "c24d28bf54f46119f1cabd6213934ba3b4af7dd6df535f8a0edd7b3985344a1a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-light-award-1.jpg",
+    "pairSha256": "91b1f0532796516c469247b6421b9ad64ea0d58592920fc484a930d5a77e735c",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "1button visibly selected withneutraloutline/tick; bothdevices showYouclaimed1of6marks and5remaining. Other awards/notes remainlegible. Lightthemeonly;darkreviewremainsowed."
+  },
+  "pc-2025-hl-q10-a-ii-light-award-6": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-laptop-award-6.png",
+        "sha256": "103befff898eb6390835826cbc27cdb45589769d06ba14f253a448e3415dd87b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-phone-award-6.png",
+        "sha256": "3ed56c9aa2245faafb21d8c0a7003e38b99ecaa05d1317d5523988244da07a81",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-light-award-6.jpg",
+    "pairSha256": "0db1703bc3555beb51f0503cae03195e42a1c29ce4152018a1edbf6c124af975",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "6button visibly selected; bothdevices showYouclaimed6of6marks andAll6marks.Nothingleftbehind. Fullstateunambiguous andreadable. Lightthemeonly;darkreviewremainsowed."
+  },
+  "pc-2025-hl-q10-a-ii-light-page": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "light",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-laptop-page.png",
+        "sha256": "1903d75d768e9b05f5a5ea383f35331e71b51451f9b8644ea9f0b658abe063a2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-phone-page.png",
+        "sha256": "7edec38a9b898912f1b111231d64e6d99831130cfb313914ca1791643308871e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-light-page.jpg",
+    "pairSha256": "396d8f7968f778e938b24ffa4eb53a3857ffcb7871595b9759f03c0f3a62d551",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaperPDFpage12 opens inbothlayouts, withownQ10(a)(ii) andall6metalnames. Laptopviewportshowsownask;phonecompletepagehaszoomcontrols;no blank/loading/error state. Lightthemeonly;darkreviewremainsowed."
+  },
+  "pc-2025-hl-q10-a-ii-light-question": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-laptop-question.png",
+        "sha256": "cc69b64135f962d27e24a86ae2ac4147fbf7a5fb4ea5262c5222761713d88b00",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-phone-question.png",
+        "sha256": "4b23023392792da9d3ed455758b0a3ed3a90b955eceb334b723c4efc339278a5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-light-question.jpg",
+    "pairSha256": "bbbb6a0af5af5f39831c395811c71db07fe53acc569ff51e0dae904511cd8c5d",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete six-metal ordering ask and six names are legible, with correct6marks, intact phone/laptop layouts and working official-page entry. No clipping. Lightthemeonly;darkreviewremainsowed."
+  },
+  "pc-2025-hl-q10-a-ii-light-revealed": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-laptop-revealed.png",
+        "sha256": "761a2d35752648531ca2e572b47b239421ca783b398fc83b509e66fda0f7fe78",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-light-phone-revealed.png",
+        "sha256": "a9b266c41a211591f43dbfdb24981692b9e3e91a5f188997518f459f932053b8",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-light-revealed.jpg",
+    "pairSha256": "acdf54d69789f241dffb1b3bdc21038032fa08c7e96a8c6007d217d7c80d3d25",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact scheme ordering and both3marknotes are readable;0through6buttons complete with no initialselection, and visibleNo marks selected yet guidance. No clipping at phone/laptop sizes. Lightthemeonly;darkreviewremainsowed."
+  },
+  "pc-2025-hl-q10-a-ii-dark-award-1": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "dark",
+    "variant": "award-1",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-laptop-award-1.png",
+        "sha256": "9d91a0d94f28f7123201ef1f97f586be1c430468f3634d4b9894f2780e2b32d2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-phone-award-1.png",
+        "sha256": "dfbaf584de62f03dc83a71d5584c67548cb94af052bf086da79478427b37b713",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-dark-award-1.jpg",
+    "pairSha256": "0aa895b4e4cb87e8361a15118e47cccc7eca28dc6563ae264abae7908651762e",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "1button visibly selected withneutraloutline/tick; bothdevices showYouclaimed1of6marks and5remaining. Other awards/notes remainlegible. Darktheme personally inspected; same complete content/control state. Original printed page stays white."
+  },
+  "pc-2025-hl-q10-a-ii-dark-award-6": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-laptop-award-6.png",
+        "sha256": "22a40a2819264dc44439a5a08686462a9e2321b36c0d7f9bb4e9218b1908c92e",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-phone-award-6.png",
+        "sha256": "2aa61010806f1e78a9b2329bb6ca63a8bf7e40977fe5a3f85ab8ca087549d24b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-dark-award-6.jpg",
+    "pairSha256": "e2274ecbd4a12bb4a5a2b973b6ef3786309463ce6e15ee2bf721694939c5cad2",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "6button visibly selected; bothdevices showYouclaimed6of6marks andAll6marks.Nothingleftbehind. Fullstateunambiguous andreadable. Darktheme personally inspected; same complete content/control state. Original printed page stays white."
+  },
+  "pc-2025-hl-q10-a-ii-dark-page": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "dark",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-laptop-page.png",
+        "sha256": "44e42fe786039db748a5cd177c779821b668e674400216b329cff0948cffb355",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-phone-page.png",
+        "sha256": "ec65006525022a8377b815b7a2586f5fb71d21036d21d17aacf71487961f29ad",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-dark-page.jpg",
+    "pairSha256": "c4fb667a3493176c3788c8b5ba9502261025e6b760228607862662a99761dfce",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaperPDFpage12 opens inbothlayouts, withownQ10(a)(ii) andall6metalnames. Laptopviewportshowsownask;phonecompletepagehaszoomcontrols;no blank/loading/error state. Darktheme personally inspected; same complete content/control state. Original printed page stays white."
+  },
+  "pc-2025-hl-q10-a-ii-dark-question": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-laptop-question.png",
+        "sha256": "00008c3665bd1e6f28849da0d71780c9a4ec2202e623064928a53ed793792342",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-phone-question.png",
+        "sha256": "72d13b79f4696e8ffb56a1a3b0b2e7559036e74c6d80fe74be5bdf862c067fb4",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-dark-question.jpg",
+    "pairSha256": "86268e3c581aea2c01d8c0017c733f2d282a0e5fb47235da3d0c5cfc50ecae56",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete six-metal ordering ask and six names are legible, with correct6marks, intact phone/laptop layouts and working official-page entry. No clipping. Darktheme personally inspected; same complete content/control state. Original printed page stays white."
+  },
+  "pc-2025-hl-q10-a-ii-dark-revealed": {
+    "card": "pc-2025-hl-q10-a-ii",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-laptop-revealed.png",
+        "sha256": "43433a47bf669f5304a4037aebcbdd987fd2d4c7819103f25e54db708b429466",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-a-ii-dark-phone-revealed.png",
+        "sha256": "afcf23a7a4529e8141955b961f2826fe7bdf19667ca9fc4fdb7f855a5f0e8d28",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-a-ii-dark-revealed.jpg",
+    "pairSha256": "1a7939b33e1b62e8608d883121b371d697f1133d67ce25d2a6e6b18db9cceae7",
+    "status": "Accepted after personal inspection of laptop and phone pair",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact scheme ordering and both3marknotes are readable;0through6buttons complete with no initialselection, and visibleNo marks selected yet guidance. No clipping at phone/laptop sizes. Darktheme personally inspected; same complete content/control state. Original printed page stays white."
+  },
+  "pc-2025-hl-q10-b-iv-light-question": {
+    "card": "pc-2025-hl-q10-b-iv",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-b-iv-light-laptop-question.png",
+        "sha256": "70707ae60e9623e822d95406f110d32c4dab4a6382d3d87fd7898faad6a347fb",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-b-iv-light-phone-question.png",
+        "sha256": "9b2a2fdc71d486930bfc1153e52d00958c5b4cbe47f739ebb1202a6e9c3d0b23",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-b-iv-light-question.jpg",
+    "pairSha256": "5c155806051c9353a458b7eefe3ebdd68b8cb60abb5c7b1fb7715a43ba65a329",
+    "status": "Further source refinement required after actual app inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Own cathode ask is now clear, and both complete cells/labels are present. Shared introductory paragraph remains too small at actual phone CSS size. Split exact introductory text into narrower original-word regions and preserve each whole cell in its own crop, then recapture all four layouts. Raw dark-phone PNG independently inspected confirms complete diagrams; no missing-diagram defect."
+  },
+  "pc-2025-hl-q10-b-iv-dark-question": {
+    "card": "pc-2025-hl-q10-b-iv",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-b-iv-dark-laptop-question.png",
+        "sha256": "005e8730e5298ca785d9b8c8ea13cc2aee891bdd0251ccd4c311fbf57c91403b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q10-b-iv-dark-phone-question.png",
+        "sha256": "0f6c52e50adc6120287d22e0c9945e2350a3f6958960dc11788d0e4a7d931429",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q10-b-iv-dark-question.jpg",
+    "pairSha256": "a2d4892249a06e457fd691e7662789dad312ab39b54642ea1cd8713e90912e9d",
+    "status": "Further source refinement required after actual app inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Own cathode ask is now clear, and both complete cells/labels are present. Shared introductory paragraph remains too small at actual phone CSS size. Split exact introductory text into narrower original-word regions and preserve each whole cell in its own crop, then recapture all four layouts. Raw dark-phone PNG independently inspected confirms complete diagrams; no missing-diagram defect."
+  },
+  "pc-2025-hl-q11-b-i-light-page": {
+    "card": "pc-2025-hl-q11-b-i",
+    "theme": "light",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-light-laptop-page.png",
+        "sha256": "5829bdba2d2b9b0f363f0df1443601ce1bda951317f9360f418a623974537bfd",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-light-phone-page.png",
+        "sha256": "c6f97fd6f1725484683bb4a1b60b71b2bf72d3e36a67dbf06f7aa426f1d84bd3",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-i-light-page.jpg",
+    "pairSha256": "b46fac5725bc01ccc1fca9022cc9170b36a989f875802552a4a139049c11ae1c",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaper PDFpage13, entire original page available in reader; phone shows complete reaction-chain task, laptop preserves its normal scrollable view. White original paper retained in dark mode, with page identity, zoom controls and source attribution. Raw dark phone also personally inspected."
+  },
+  "pc-2025-hl-q11-b-i-light-question": {
+    "card": "pc-2025-hl-q11-b-i",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-light-laptop-question.png",
+        "sha256": "b843c1461596405bf72c798aa24015d8c012e18077cc3451cf158141b9a41062",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-light-phone-question.png",
+        "sha256": "4df6d290f0b4d15ebcb1953b38517fe25ec3f5223b75c426e09695a59ae884c7",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-i-light-question.jpg",
+    "pairSha256": "9f62150d23dcb837e0ae142edda0b20d04c693049983cc8c3f8a098b19d4d7b2",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q11-b-i-dark-page": {
+    "card": "pc-2025-hl-q11-b-i",
+    "theme": "dark",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-dark-laptop-page.png",
+        "sha256": "fddf06411e461fcb669fff93838ad7347a091c950b693e63dddac913b283dca2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-dark-phone-page.png",
+        "sha256": "8f193e17a88750a324ed0d38689e036dd5bd87c9cdd540fc1b445c4b3482aeb4",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-i-dark-page.jpg",
+    "pairSha256": "1e72a32a357289448cbacae807c5b34c09aec5328b6375e250fd8dff8644e335",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaper PDFpage13, entire original page available in reader; phone shows complete reaction-chain task, laptop preserves its normal scrollable view. White original paper retained in dark mode, with page identity, zoom controls and source attribution. Raw dark phone also personally inspected."
+  },
+  "pc-2025-hl-q11-b-i-dark-question": {
+    "card": "pc-2025-hl-q11-b-i",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-dark-laptop-question.png",
+        "sha256": "ee22a81ee84041b5b7faf974d39e00334a83af3d9451a233db3b6484bc0bc4e0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-i-dark-phone-question.png",
+        "sha256": "18f484713c1c9ebe90d3e5e0413797a1f2d2e0ebbc18a1ee363f2a86309fcdfe",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-i-dark-question.jpg",
+    "pairSha256": "dfda20988dfcf2607efc9e9ca8880089dd4b0fa40170d5f1b2cc4f6e34cb6ff0",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q11-b-ii-light-question": {
+    "card": "pc-2025-hl-q11-b-ii",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-ii-light-laptop-question.png",
+        "sha256": "93fb8eaeba44dd33bcf33b70758918c8527e10d5aa99a3a62283aa155fbb75e7",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-ii-light-phone-question.png",
+        "sha256": "029c8ad4695f3a38d20738c7ec636d640f1187bd5d76c1b40dbbe3ea6eed98e7",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-ii-light-question.jpg",
+    "pairSha256": "6b945549bfc0afa7d48d73f97b499c3846fe3165aecdb39b8d7f04c30b939a2e",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q11-b-ii-dark-question": {
+    "card": "pc-2025-hl-q11-b-ii",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-ii-dark-laptop-question.png",
+        "sha256": "041535894bbafd7220e32333379647f4bcb8b6311da2d8544d2a8f511b7604fc",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-ii-dark-phone-question.png",
+        "sha256": "2c5ed7cbb94959055dc9f8fad8c678be92ed8efa9ae0176a535798dc943aa8a1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-ii-dark-question.jpg",
+    "pairSha256": "2a0042388acf1e3d4ecfc7b8b81e1aa839133474304f2299f8cb82f593d4019a",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q11-b-iii-light-question": {
+    "card": "pc-2025-hl-q11-b-iii",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iii-light-laptop-question.png",
+        "sha256": "6ef4168eb716c1c015ea4eefd48f3e671796e27cf6c00bb5e036dfb3aa52012a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iii-light-phone-question.png",
+        "sha256": "35ae69a1e34b24b2b82a69698045c708b2746c51269b5704a3ec9cf77688ed76",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iii-light-question.jpg",
+    "pairSha256": "aa82509c9b83c76b207071b9b65e985b5685645b46303ef42c1baf8c4a3e0910",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full chain and prior(ii)/own(iii) prompts are present, including in the raw dark-phone image. Shared stem and prior prompt remain too small at phone CSS size; split original text into narrower intact-line regions while preserving the complete chain and exact words."
+  },
+  "pc-2025-hl-q11-b-iii-dark-question": {
+    "card": "pc-2025-hl-q11-b-iii",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iii-dark-laptop-question.png",
+        "sha256": "daf28a64c02bda922c3f9a15fa2fed5e217f89e6a8b329002c8e3ada12a51161",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iii-dark-phone-question.png",
+        "sha256": "1d4de761e83b20592e321ee22d773ab65e5f6547f32ab66f6dafc8e9f6efa1f6",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iii-dark-question.jpg",
+    "pairSha256": "d0a0d2765b6d92f41148e8ca591ebe59d72a4701f979c036dbd2458e5f23254a",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full chain and prior(ii)/own(iii) prompts are present, including in the raw dark-phone image. Shared stem and prior prompt remain too small at phone CSS size; split original text into narrower intact-line regions while preserving the complete chain and exact words."
+  },
+  "pc-2025-hl-q11-b-iv-light-page": {
+    "card": "pc-2025-hl-q11-b-iv",
+    "theme": "light",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-light-laptop-page.png",
+        "sha256": "5829bdba2d2b9b0f363f0df1443601ce1bda951317f9360f418a623974537bfd",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-light-phone-page.png",
+        "sha256": "c6f97fd6f1725484683bb4a1b60b71b2bf72d3e36a67dbf06f7aa426f1d84bd3",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iv-light-page.jpg",
+    "pairSha256": "597dbf37d04e601743a55d1522e66c1765fc3b8b8ef6549dc9d8e90e98344af6",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaper PDFpage13, entire original page available in reader; phone shows complete reaction-chain task, laptop preserves its normal scrollable view. White original paper retained in dark mode, with page identity, zoom controls and source attribution. Raw dark phone also personally inspected."
+  },
+  "pc-2025-hl-q11-b-iv-light-question": {
+    "card": "pc-2025-hl-q11-b-iv",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-light-laptop-question.png",
+        "sha256": "27ddf32e7e00e69d5cbdc48bf115782ed79ab6a60454750bdd4b3f5c9b5cc51d",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-light-phone-question.png",
+        "sha256": "f73fcd463e12eb48848e8f104a3c40438e611996ca8d03a647b107ae2e01ea22",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iv-light-question.jpg",
+    "pairSha256": "6bcfa56ff9878e8fe426a7f66dadbb9b44691e6f71e68974e661b09d9b0a14cc",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q11-b-iv-dark-page": {
+    "card": "pc-2025-hl-q11-b-iv",
+    "theme": "dark",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-dark-laptop-page.png",
+        "sha256": "fddf06411e461fcb669fff93838ad7347a091c950b693e63dddac913b283dca2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-dark-phone-page.png",
+        "sha256": "8f193e17a88750a324ed0d38689e036dd5bd87c9cdd540fc1b445c4b3482aeb4",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iv-dark-page.jpg",
+    "pairSha256": "9079e45f79b4a24d04791d91883be1becae25ebfbe7692fd949d09bc8adbfd81",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Correct original2025HLpaper PDFpage13, entire original page available in reader; phone shows complete reaction-chain task, laptop preserves its normal scrollable view. White original paper retained in dark mode, with page identity, zoom controls and source attribution. Raw dark phone also personally inspected."
+  },
+  "pc-2025-hl-q11-b-iv-dark-question": {
+    "card": "pc-2025-hl-q11-b-iv",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-dark-laptop-question.png",
+        "sha256": "7d2871f56010d5f7d0aa26b3d6bb8cf1756afa2fbdbe1aecc370487493719bf2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q11-b-iv-dark-phone-question.png",
+        "sha256": "ca35ec0c1e4a53786e1d8a38be02bf9339174c9382f2bc197a467569b6880b34",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q11-b-iv-dark-question.jpg",
+    "pairSha256": "375a0b2ebf48861d6fd9211b1b8297982c26431898213c514ca35bd10d445448",
+    "status": "Accepted on actual preview: question presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete ethene-to-ethanoic-acid reaction chain with A/B/Z and hydration/oxidation arrows; exact own ask visible, white printed figure in dark mode, no clipped labels or duplicate prompt. Laptop and phone inspected."
+  },
+  "pc-2025-hl-q3-b-i-light-question": {
+    "card": "pc-2025-hl-q3-b-i",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q3-b-i-light-laptop-question.png",
+        "sha256": "f0b769e7a76616031c893bae955391b764ba0ceed499ec089668b420b95eb8a2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q3-b-i-light-phone-question.png",
+        "sha256": "8f38d50ad95f575534bc50a2181ab5f51f1dd9ce6739b464eabdff276e7f18ae",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q3-b-i-light-question.jpg",
+    "pairSha256": "2f77e31e462be2bc7852ece8e69c4fadd44a1caf51d3e94cfeaa980133edf2be",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full convex-lens graph, both reciprocal axes/units/data points and own ask preserved. Phone shared setup remains too small; narrower original-text segments are needed while keeping the graph intact and its full extent. Source paragraph and own instruction must remain readable without opening the page."
+  },
+  "pc-2025-hl-q3-b-i-dark-question": {
+    "card": "pc-2025-hl-q3-b-i",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q3-b-i-dark-laptop-question.png",
+        "sha256": "ab118d143f47950341e1594194d9e64e6e3abfc3c23fb7a6d1eddcf87f1f1baf",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-captures/pc-2025-hl-q3-b-i-dark-phone-question.png",
+        "sha256": "3094d0d9393530f2f05b6c4babe0e8c7c1309c4db22e72ca569bad32f532ae69",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q3-b-i-dark-question.jpg",
+    "pairSha256": "e6f9170d6e1e1cb29c5dbd7a6fd17b6b4d068a6cd0776e550b66f4f68afb3507",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full convex-lens graph, both reciprocal axes/units/data points and own ask preserved. Phone shared setup remains too small; narrower original-text segments are needed while keeping the graph intact and its full extent. Source paragraph and own instruction must remain readable without opening the page."
+  },
+  "pc-2025-hl-q4-a-iii-light-page": {
+    "card": "pc-2025-hl-q4-a-iii",
+    "theme": "light",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-light-laptop-page.png",
+        "sha256": "6dd22ada7174d24d3e6564a93ea12705ac794a875344da8cc5160e43e730d30f",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-light-phone-page.png",
+        "sha256": "1266fd7f43814e1753cb87b24d6447795b1f48c3b7d28446429fb5a6ca6dc561",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iii-light-page.jpg",
+    "pairSha256": "a27e187e19273f8875b5b7016c51e4aaf527494b0f09dd6dceb92850c577e129",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Embedded Enlarge printed pages opens the original printed EXTRACT from2025HLpaper PDFpage5: full experiment setup, six-column P/V table, and own graph-paper instruction. The enlarged reader displays these source regions, not the entire exam page. Page identity, zoom controls and source attribution are present."
+  },
+  "pc-2025-hl-q4-a-iii-light-question": {
+    "card": "pc-2025-hl-q4-a-iii",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-light-laptop-question.png",
+        "sha256": "3123056f60f0153d2d63a88cc077225fd9cbd1469cd13f81b1a5051fdced2e20",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-light-phone-question.png",
+        "sha256": "2c7453d8e9cb4aea73c60e896e2d9c1a6bc792ab7e7f837c93aca63f83a5ef43",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iii-light-question.jpg",
+    "pairSha256": "e5919672f985e37cbc9b71274c8f22ab4174508a0ccdcdebe9851de788c2f8f1",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Boyles-law setup, all six P/V values with units, and own graph-paper instruction are complete. Introductory and own-instruction print is too small on the phone; split exact original text into narrower runs, preserve the complete table and no duplicated ask."
+  },
+  "pc-2025-hl-q4-a-iii-dark-page": {
+    "card": "pc-2025-hl-q4-a-iii",
+    "theme": "dark",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-dark-laptop-page.png",
+        "sha256": "6d706f9a7a7395083387fb014d23af6cd302e0f2503de9488173154cc65a9635",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-dark-phone-page.png",
+        "sha256": "106ab22d32bb2937802c95b8e24bbd93d19368de6733d07a79d9abc64df1eb88",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iii-dark-page.jpg",
+    "pairSha256": "0a9d824cf41435a7f3ac1e78574203727b2c9b6af6738ced90b237d0dc6d28d4",
+    "status": "Accepted on actual preview: original source reader",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Embedded Enlarge printed pages opens the original printed EXTRACT from2025HLpaper PDFpage5: full experiment setup, six-column P/V table, and own graph-paper instruction. The enlarged reader displays these source regions, not the entire exam page. Page identity, zoom controls and source attribution are present."
+  },
+  "pc-2025-hl-q4-a-iii-dark-question": {
+    "card": "pc-2025-hl-q4-a-iii",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-dark-laptop-question.png",
+        "sha256": "c81ffe6d63f8d6f54f5f6ed4f6b9526b4a3f525fd864f49bf06078a572560175",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iii-dark-phone-question.png",
+        "sha256": "093dee6f3ad840b6647e99ea87a2b93b3c64094ab4e87946d496a81020654650",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iii-dark-question.jpg",
+    "pairSha256": "7e84ef77fcfc3382cd0f2d3c7885a51e7e5b0fb07162b64f59bf0651f80090a7",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Boyles-law setup, all six P/V values with units, and own graph-paper instruction are complete. Introductory and own-instruction print is too small on the phone; split exact original text into narrower runs, preserve the complete table and no duplicated ask."
+  },
+  "pc-2025-hl-q4-a-iv-light-question": {
+    "card": "pc-2025-hl-q4-a-iv",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iv-light-laptop-question.png",
+        "sha256": "2f44853b97d0db569ff9358404acad8ebaa6a62235192d189217585f3ddeff05",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iv-light-phone-question.png",
+        "sha256": "db79598500f1a1ec065287424add4254e00426a0bff8d1fb71446646277d8c78",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iv-light-question.jpg",
+    "pairSha256": "8a9348359c506a802c8c7869d0fe5a945fa71ab4189b3c8cf1989cde343738c6",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full Boyles-law setup, all six P/V values and exact units, prior graph-paper instruction and own ask preserved. Own ask is readable; shared introductory and graph-instruction text remains too small on phone. Fit narrower original text runs while preserving the complete table and own ask."
+  },
+  "pc-2025-hl-q4-a-iv-dark-question": {
+    "card": "pc-2025-hl-q4-a-iv",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iv-dark-laptop-question.png",
+        "sha256": "116a0d499fca1eb0458e016be72ef660a95410c160ed12d58c36d44266da2654",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-iv-dark-phone-question.png",
+        "sha256": "ee46c7b40b06ac70200a23d173bdcc110632d759ba6b6274d6e1e4f5fa9dcf5c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-iv-dark-question.jpg",
+    "pairSha256": "3a6f5f997bcbb43966f39e0dd32d56a794d99e4493012c347aaedcc94d71dbf6",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full Boyles-law setup, all six P/V values and exact units, prior graph-paper instruction and own ask preserved. Own ask is readable; shared introductory and graph-instruction text remains too small on phone. Fit narrower original text runs while preserving the complete table and own ask."
+  },
+  "pc-2025-hl-q4-a-v-light-question": {
+    "card": "pc-2025-hl-q4-a-v",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-v-light-laptop-question.png",
+        "sha256": "094d9c0c0c52436b17e01d6fd7042321ad26fe4ea7a211d0def5b834410ea28d",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-v-light-phone-question.png",
+        "sha256": "9c9d61ecc2012206e1a599866d312b96402b1621f7d2c5fc7ffc161be6eb2d4c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-v-light-question.jpg",
+    "pairSha256": "dec02c68842f5ad070d94f0e040e1894c8c8cdb6bac3cba31ceb3d422dfc3aaa",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full Boyles-law setup, all six P/V values and exact units, prior graph-paper instruction and own ask preserved. Own ask is readable; shared introductory and graph-instruction text remains too small on phone. Fit narrower original text runs while preserving the complete table and own ask."
+  },
+  "pc-2025-hl-q4-a-v-dark-question": {
+    "card": "pc-2025-hl-q4-a-v",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-v-dark-laptop-question.png",
+        "sha256": "77cd6b8eada4291fb484396639c8133b6b7f3b3db2652640ec38b801f35ba1a8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q4-a-v-dark-phone-question.png",
+        "sha256": "b7a5aac532d497931630c0c6d174acafb45a9650e88e677face16b2a33446004",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q4-a-v-dark-question.jpg",
+    "pairSha256": "f0e62ef8f59d6802c43ba12130e7b6389a97a599a8396bb38f1e202be7d880dd",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full Boyles-law setup, all six P/V values and exact units, prior graph-paper instruction and own ask preserved. Own ask is readable; shared introductory and graph-instruction text remains too small on phone. Fit narrower original text runs while preserving the complete table and own ask."
+  },
+  "pc-2025-hl-q5-a-v-light-question": {
+    "card": "pc-2025-hl-q5-a-v",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-v-light-laptop-question.png",
+        "sha256": "5a61e5a8e0f5306d24f1c34b15933b3f06392bfb4f846e8d56a8a3bb4f76dd39",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-v-light-phone-question.png",
+        "sha256": "d59aa9f9dabc9f80a3b0a389c443f0874e7a068b9033e5bd45f4340fce47cc5d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q5-a-v-light-question.jpg",
+    "pairSha256": "98736b4aa56f2cd9869af1714660e26cb59bd38e6277e41656dece8ed40d5a68",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full circuit withX/Y/Z/R, table values/units, priorR-versusVgraph instruction and own ask preserved. Phone introduction and measurement sentence remain tiny; separate complete circuit from text and fit original prose into narrower runs. Own verification instruction is already readable."
+  },
+  "pc-2025-hl-q5-a-v-dark-question": {
+    "card": "pc-2025-hl-q5-a-v",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-v-dark-laptop-question.png",
+        "sha256": "b82706fad222e6202781ed2e7d2652d6df80211b4b083248fbaa636f60840628",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-v-dark-phone-question.png",
+        "sha256": "bb6094f595d84381f80df8ec32c257c04dbe90a94aec897f3bb86cc55a326074",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q5-a-v-dark-question.jpg",
+    "pairSha256": "1ed3c06c7767a1789aad0e17cb91ba858ddbc06c91f1092dfdfdd11a8c7a2c19",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full circuit withX/Y/Z/R, table values/units, priorR-versusVgraph instruction and own ask preserved. Phone introduction and measurement sentence remain tiny; separate complete circuit from text and fit original prose into narrower runs. Own verification instruction is already readable."
+  },
+  "pc-2025-hl-q5-a-vi-light-question": {
+    "card": "pc-2025-hl-q5-a-vi",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-vi-light-laptop-question.png",
+        "sha256": "225e9821c514436628f7f88a7cf3f63c04bd94918b3e1f032979870c2040994a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-vi-light-phone-question.png",
+        "sha256": "17dc664c4ef2ae73027c4de0927cad4be3a23dbf2e66c79ad072800c957645b9",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q5-a-vi-light-question.jpg",
+    "pairSha256": "79f6d1f3d76d6b91c947738cc2ba7cf3dfedc01b74f87af56d3a353dd11b65c7",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full circuit withX/Y/Z/R, table values/units, priorR-versusVgraph instruction and own ask preserved. Phone introduction and measurement sentence remain tiny; separate complete circuit from text and fit original prose into narrower runs. Own current-finding instruction also requires narrower text regions."
+  },
+  "pc-2025-hl-q5-a-vi-dark-question": {
+    "card": "pc-2025-hl-q5-a-vi",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-vi-dark-laptop-question.png",
+        "sha256": "b13e2a76f34b8bbc9fdfc75e2f246f1c31842a70faaa9b43923e5a68f72fcc60",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q5-a-vi-dark-phone-question.png",
+        "sha256": "8df78842f94a75ce6901e8d2474bf3eeb3a9b1f0d2a88e582b345790b5e5a5bb",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q5-a-vi-dark-question.jpg",
+    "pairSha256": "1df559f785128c0ab7e8214ae0de7e0c7b0861f8b66340455a60b215e0c8ce44",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full circuit withX/Y/Z/R, table values/units, priorR-versusVgraph instruction and own ask preserved. Phone introduction and measurement sentence remain tiny; separate complete circuit from text and fit original prose into narrower runs. Own current-finding instruction also requires narrower text regions."
+  },
+  "pc-2025-hl-q6-b-i-light-question": {
+    "card": "pc-2025-hl-q6-b-i",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-i-light-laptop-question.png",
+        "sha256": "5af4be53e2a6565186c9a3359da60865de0fab2bae3f09e769001b3702c9c530",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-i-light-phone-question.png",
+        "sha256": "47ca6203af2e2ebab20c406986d3def65ba93562245b8c9c62b3a8fb113b623f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-i-light-question.jpg",
+    "pairSha256": "281e7e377edd4bee64be61946a1f4f4ee690eb36413b080b701475fe6e44d922",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete spectrum order/labels and own naming ask are present. Shared introduction remains too small on phone; fit original introduction separately while preserving the complete spectrum strip."
+  },
+  "pc-2025-hl-q6-b-i-dark-question": {
+    "card": "pc-2025-hl-q6-b-i",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-i-dark-laptop-question.png",
+        "sha256": "4c45e60a6e69357731be2ce7026b488346da56fe36597979719a0e00a81d4a06",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-i-dark-phone-question.png",
+        "sha256": "b633bb83c099b176b9d698bea96b9dc30bd5e450e3fcf1e749f8c24658f6016d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-i-dark-question.jpg",
+    "pairSha256": "4e3eabff5ab872c75a02af027b0b090a9f0e1858ef7927669d1c2409693cf497",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete spectrum order/labels and own naming ask are present. Shared introduction remains too small on phone; fit original introduction separately while preserving the complete spectrum strip."
+  },
+  "pc-2025-hl-q6-b-iv-light-question": {
+    "card": "pc-2025-hl-q6-b-iv",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-iv-light-laptop-question.png",
+        "sha256": "7baa882d3eb60b86a15877b20dcab0817a2e65b2dd6f845e56628b070d76f974",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-iv-light-phone-question.png",
+        "sha256": "f0729404a64f448fffb4273c15bc8070903941cc60db45d36d3b179726fac155",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-iv-light-question.jpg",
+    "pairSha256": "5bd84c4c57dbe998f9b4ca66b185807c44b797982afa358e09ab80dce2da0907",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete spectrum and own frequency-comparison ask are present. Both introductory prose and own long ask need narrower original text runs on phone; preserve the complete strip and its order."
+  },
+  "pc-2025-hl-q6-b-iv-dark-question": {
+    "card": "pc-2025-hl-q6-b-iv",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-iv-dark-laptop-question.png",
+        "sha256": "3a2c507c9c4dc670fa401158b76703be8b24f8273dc6423a3674e85a5181bf10",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-iv-dark-phone-question.png",
+        "sha256": "b0fa8144ed91ab8c75aa6d84900d9f789bcc1d2ad2ecb520521eb0117c1625a0",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-iv-dark-question.jpg",
+    "pairSha256": "6b6da7a3c46b62b27d13cdfb151b53b63c2c13918701eb5e6b1621ac265d1a64",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete spectrum and own frequency-comparison ask are present. Both introductory prose and own long ask need narrower original text runs on phone; preserve the complete strip and its order."
+  },
+  "pc-2025-hl-q6-b-v-light-question": {
+    "card": "pc-2025-hl-q6-b-v",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-v-light-laptop-question.png",
+        "sha256": "8c7c05626e89271b44ad86d482c17b955447c4f0063fb3cdcafe9658d627cd20",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-v-light-phone-question.png",
+        "sha256": "a9ec934eb0941db40468d858a6f59ad70b1670cc69d207677a852b07d0c854ec",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-v-light-question.jpg",
+    "pairSha256": "de790541110d85104271c9df05fa2034ba4b2ca39bd53e433b987e2977b581a3",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "The complete original sentence with photons underlined is present but tiny on phone, while Explain the underlined term is readable. Replace the single wide questionFigure strip with original printed-text pieces including the complete setup and own ask; preserve underline, wording, scoring and attachment. Canonical metadata change will be required; not yet prepared."
+  },
+  "pc-2025-hl-q6-b-v-dark-question": {
+    "card": "pc-2025-hl-q6-b-v",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-v-dark-laptop-question.png",
+        "sha256": "5637a9726abd215dfc86a2386b3e7da1b2cd6fbd46bd9cdd3b2bb40bba26c8e2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-b-v-dark-phone-question.png",
+        "sha256": "323c73d4df0d3ec4d7535fb057d2690c95e0679b54bbb7adfb98c6ad78850b44",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-b-v-dark-question.jpg",
+    "pairSha256": "b31099976eaac147bf34250beaae0d41edc95fe9e682cbaec62104b80c23c747",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "The complete original sentence with photons underlined is present but tiny on phone, while Explain the underlined term is readable. Replace the single wide questionFigure strip with original printed-text pieces including the complete setup and own ask; preserve underline, wording, scoring and attachment. Canonical metadata change will be required; not yet prepared."
+  },
+  "pc-2025-hl-q6-c-v-light-question": {
+    "card": "pc-2025-hl-q6-c-v",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-c-v-light-laptop-question.png",
+        "sha256": "e561ee0d020a911257de6d46b04cf669046915e649744c2bca88e3d1806620ad",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-c-v-light-phone-question.png",
+        "sha256": "55ef249a11991f88fdd8b7386dc568cd033dd18794d00be99d14f66a3fd73781",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-c-v-light-question.jpg",
+    "pairSha256": "a985f255518eda08acdc3e400c1e735c0c8fbbf128ca754ed01dc63e2886bbc0",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete coilsA/B, battery,galvanometer andleftwardmotion arrow, plus exactownstationary-coilsask are present. Phone shared explanation is still tiny; fit exactintroductory text separately and retain complete figure/ownask."
+  },
+  "pc-2025-hl-q6-c-v-dark-question": {
+    "card": "pc-2025-hl-q6-c-v",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-c-v-dark-laptop-question.png",
+        "sha256": "f9c3ac08f4e06322eb24b3dac29add18ace97aa83285146313d2d720c6b9e8e0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-hl-q6-c-v-dark-phone-question.png",
+        "sha256": "25d0292d0af2c57e5d07b98d723acbf0b6b3d81a1490dc5dd74906e0d12eb7e3",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-hl-q6-c-v-dark-question.jpg",
+    "pairSha256": "58d3a1962163c9408bd436cc3e1963ca55666615652ff89472c5df0d6d812b5f",
+    "status": "Requires further source crop refinement",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Complete coilsA/B, battery,galvanometer andleftwardmotion arrow, plus exactownstationary-coilsask are present. Phone shared explanation is still tiny; fit exactintroductory text separately and retain complete figure/ownask."
+  },
+  "pc-2025-ol-q1-a-light-award-3": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-laptop-award-3.png",
+        "sha256": "b338de49e3573f0613142f9f332715799fb250d0ace47fd9cc96ac80e36d31c5",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-phone-award-3.png",
+        "sha256": "8934277bbb92afdf4f95ca1fa15fce401ca7e2a839c6db0715db9ac61fa33dd8",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-light-award-3.jpg",
+    "pairSha256": "e0d949652da3964ab45710612dcba68f693b268223fd6793d92428be21f07131",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Actual3mark button selected with clear outline/tick and visible3of6 guidance; remaining3marks, allsourcecalculation/note visible on laptop andphone."
+  },
+  "pc-2025-ol-q1-a-light-award-6": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-laptop-award-6.png",
+        "sha256": "563f34ab2a1204fb992350e4b050d14fe9d732b7716586e975d953b891a7194b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-phone-award-6.png",
+        "sha256": "3732e10c4e75635b8bb4433ede8d6dded8fa9db7fd02f59db020741bb2e9405d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-light-award-6.jpg",
+    "pairSha256": "13d5094971fa69e097a13e5686930bbd94392c980600a55288a55b0a59d756f4",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Actual6mark button selected with clear outline/tick and visible6of6 guidance; nothing leftunclaimed, fullsourcecalculation/note visible on laptop andphone."
+  },
+  "pc-2025-ol-q1-a-light-question": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-laptop-question.png",
+        "sha256": "01295507bda3eb468c07e9beb925d4d25398d093b1f85477e6761487dcef1242",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-phone-question.png",
+        "sha256": "beff78c8106e541212f1b0d7b7e8eb868cbbd7c2c61496335f92bd254d995e9e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-light-question.jpg",
+    "pairSha256": "b254fec72729dfa06cd399c5a9020bfe42ef08496673e96c4afeaa5088aff2e4",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact dog-weight question with5kg andg=9.8m/s² retained, clear on laptop and phone with unclipped superscript/units;6marks."
+  },
+  "pc-2025-ol-q1-a-light-revealed": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-laptop-revealed.png",
+        "sha256": "579b33e65fbdcb59affe90eee8816b333f2799cf8ea89a2adf6a97b0a7b1bb32",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-light-phone-revealed.png",
+        "sha256": "5789da90cb1c8ff7164f347b2e21b4ffea3e285fdbc243de69ec817b9155db30",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-light-revealed.jpg",
+    "pairSha256": "286114ce7433370b3b7c70fdb1dd92b95278c05c7da77c7d976e2b79af1429f1",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Source calculation5×9.8=49(N) and [accept partial answer for3] visible; exact0/3/6controls initiallyunselected, No marks selected yet; no wrapping/crop failure."
+  },
+  "pc-2025-ol-q1-a-dark-award-3": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-laptop-award-3.png",
+        "sha256": "221cdebdac98a37627bc31f62085ce372df888f1899b45db8481b5e843b953bd",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-phone-award-3.png",
+        "sha256": "410a241bfc6aa9d636f2acb2ca071d8e773c961c699f46c9d0c4751f4537977d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-dark-award-3.jpg",
+    "pairSha256": "206b9eb3a06fd00708d81880b721c5fba449acd580996e6d4ed31187749d96e2",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact5kgdogask,g9.8m/s²and49Ncalculation readable and complete on laptop and phone in dark. Selected3button has clear outline/tick and visible3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-a-dark-award-6": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-laptop-award-6.png",
+        "sha256": "30a4e92ea900673e097a9f42d61562b68b8013aba94ed55b326296192888fe54",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-phone-award-6.png",
+        "sha256": "6488051babe474f3ad97d1fc55ce02248f70dd3fd2fb04b786922563ab8b753c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-dark-award-6.jpg",
+    "pairSha256": "be4eeec041f1f5614728758c009810254c7029212e25155d589da3def495cb50",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact5kgdogask,g9.8m/s²and49Ncalculation readable and complete on laptop and phone in dark. Selected6button has clear outline/tick and visible6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-a-dark-question": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-laptop-question.png",
+        "sha256": "56122cc21832dcb26d88c77d0ca9877b9b5389dfc5ca857d277af480b43f8f54",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-phone-question.png",
+        "sha256": "420acc2aaca01773dad168130274932571c4113b1b87c84027d26dbc135c9afe",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-dark-question.jpg",
+    "pairSha256": "0cfe7a77523e8d9be99d63d552d369122eafe828d5bb9a6ec13c116327830ffb",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact5kgdogask,g9.8m/s²and49Ncalculation readable and complete on laptop and phone in dark. Complete question and clear reveal control."
+  },
+  "pc-2025-ol-q1-a-dark-revealed": {
+    "card": "pc-2025-ol-q1-a",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-laptop-revealed.png",
+        "sha256": "e2ed075f8751b611702ed3194bc81b44490d718479f46d6e135e4cbb6778fadd",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-a-dark-phone-revealed.png",
+        "sha256": "153eb68a6d0ff4912ec6f1d143758db7b9812ceac0c942cf6deb347985a491c5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-a-dark-revealed.jpg",
+    "pairSha256": "ae779f39a26a42a4f3e6d3de15b20faad16723b34f7434a2237a4ab772d08d9c",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact5kgdogask,g9.8m/s²and49Ncalculation readable and complete on laptop and phone in dark. Published partial3note and unselected0/3/6buttons visible; no marks selected yet."
+  },
+  "pc-2025-ol-q1-b-light-award-3": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-laptop-award-3.png",
+        "sha256": "c3c58635160f7980d3faa2a3a50f3b65b977ecb2e3eea0f895fe8e7d6177e335",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-phone-award-3.png",
+        "sha256": "9d7e8473bc2665985f12258e4807c88191e526beea03b08f7b73edab1a4a68d9",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-light-award-3.jpg",
+    "pairSha256": "46cc84698e33c6d9d0756f05e9fad82e99fdb4facb2034b6f588d631b4d4bf5b",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in light. Selected3button has clear outline/tick and visible3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-b-light-award-6": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-laptop-award-6.png",
+        "sha256": "512eca91bb7b6f8039cd0f488750919f715033989845acb56083122d8aa72f62",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-phone-award-6.png",
+        "sha256": "0fc8a05b722f6e7c1cb72af285cea238f1372f0609fb8b76f1f84944be76d990",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-light-award-6.jpg",
+    "pairSha256": "a0b24427ffe0b03c14de49457da16093d0ec987d646f4787ee0ed439e057f857",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in light. Selected6button has clear outline/tick and visible6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-b-light-question": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-laptop-question.png",
+        "sha256": "a9985cb546efedc4500aca36165d954b11e2919d3fbeefc29ec139edd35d3a71",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-phone-question.png",
+        "sha256": "2cc1a5eecbf316ee79378bddcb8a837f850af2a426b0e3fc05b44c96978a8f3a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-light-question.jpg",
+    "pairSha256": "64029887caa57b1addc3580f22019707f058e46f248f573cb301f9f85dc48115",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in light. Complete question and clear reveal control."
+  },
+  "pc-2025-ol-q1-b-light-revealed": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-laptop-revealed.png",
+        "sha256": "a1f5cf9269eeeb28f22e355440687611c9d742ebc7bedaee3514d269f74aaf6a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-light-phone-revealed.png",
+        "sha256": "183316330f4b017afeac7218173f4f755e391cc407718e8d844d7a1430f63c59",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-light-revealed.jpg",
+    "pairSha256": "a93093894e4ecca9bcf45808fe2884150682712e5f15ee69eabeb677f4ee776e",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in light. Published partial3note and unselected0/3/6buttons visible; no marks selected yet."
+  },
+  "pc-2025-ol-q1-b-dark-award-3": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-laptop-award-3.png",
+        "sha256": "62f7e2ddd87c9ee187ebe74c305b0b3b2073a73240264c1356c5bcfa051a7b52",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-phone-award-3.png",
+        "sha256": "0b179aa2e9e9e27973a11442d0ee8b7bd99348600d4aa5715d05867f3fa2e642",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-dark-award-3.jpg",
+    "pairSha256": "4a49cfcc5fee7efd49ea35d590971b536b4bc75022560286cf73c81a8b798cba",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in dark. Selected3button has clear outline/tick and visible3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-b-dark-award-6": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-laptop-award-6.png",
+        "sha256": "3729619464cff911028fbc28a98e0490ac70c27f00c78d3dcf2fc6ca1a772c77",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-phone-award-6.png",
+        "sha256": "a7837af2e4a4a6c95ce5f2f8904132b79aac5970404ac6ab66997a675c33bc41",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-dark-award-6.jpg",
+    "pairSha256": "612f5b260d952a45e55ca2c4a71388566b0ecf65bf50308effd831bdcfb58cc2",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in dark. Selected6button has clear outline/tick and visible6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-b-dark-question": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-laptop-question.png",
+        "sha256": "0ecd60732c79b71c345578207b066f16bdc6334ffe821b4392e767c3b8d6ba27",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-phone-question.png",
+        "sha256": "ed0a8c2fe00d052fd1cba72e23059775d6b804f6d6a99e5232a3e938f6b191bf",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-dark-question.jpg",
+    "pairSha256": "626168c76513c979a52db20c6494e25165acf11bbcbf990b87b39e2a7483b71d",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in dark. Complete question and clear reveal control."
+  },
+  "pc-2025-ol-q1-b-dark-revealed": {
+    "card": "pc-2025-ol-q1-b",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-laptop-revealed.png",
+        "sha256": "e5d0b47764e90b27a16dca49a11050a66ac395acb79975ae9968539fe661d50f",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-b-dark-phone-revealed.png",
+        "sha256": "1e619b8fecc526999182613d345bf12844c0ea7f4b1f77847fb34b1b14fdb66f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-b-dark-revealed.jpg",
+    "pairSha256": "94fe6eba7f665b3ac1ff0ef571776a5dee5d7877e79201b30cb39bcf0c313825",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact150N/3.5mworkaskand525Jcalculation readable and complete on laptop and phone in dark. Published partial3note and unselected0/3/6buttons visible; no marks selected yet."
+  },
+  "pc-2025-ol-q1-d-light-award-3": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-laptop-award-3.png",
+        "sha256": "8f5b652433e7f71f67bb957773346c1ef7d9f79242a089950bfc1c785c94efd8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-phone-award-3.png",
+        "sha256": "c418028c8db1aa2c06152b12db6f7ca44272d6a56162ffa02e154f367ad61555",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-light-award-3.jpg",
+    "pairSha256": "6c69ba68b25a3220ae732a08d488be8ae5a1dd144b8276c00a591b2a74516be7",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-d-light-award-6": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-laptop-award-6.png",
+        "sha256": "259398c7b6758cb53c8d40230925b3b205d86fd80ba6cd0bfb09978387e6b9e0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-phone-award-6.png",
+        "sha256": "16024a366810c6e011f81792c84f06f47101d9f811e786a65f78124b61cce782",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-light-award-6.jpg",
+    "pairSha256": "c059410ce6eee936a66513ed00bc68d7f39e659db52c6e2140c9999448d7e492",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-d-light-question": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-laptop-question.png",
+        "sha256": "7ccff365ea7dde2fc259310bae779834a456f6cbb773624a11bf74cc86876610",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-phone-question.png",
+        "sha256": "5452ad430add58cc63f24cbb28fe6769695fc3c951244a6bfab852b143ea111a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-light-question.jpg",
+    "pairSha256": "0b63eabfe8b8b90fc59c5ec7f13e660036f574cf069ebc998490eba9991ac83b",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-d-light-revealed": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-laptop-revealed.png",
+        "sha256": "996c8d60d62a98ec22809104364c17e277e43af935f6e2137437d42bded5682b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-light-phone-revealed.png",
+        "sha256": "1eaf9b7ccc14b8d87d4e4cb0995efa49b11de4b5e8c0effecfa701907af65249",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-light-revealed.jpg",
+    "pairSha256": "42a235eba9af0a1e7f9e8094b94d51edb6950be7312aacda7dc36d6112efee46",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-d-dark-award-3": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-laptop-award-3.png",
+        "sha256": "5926c4689ee19e759f39af2c61651a23c9ea8d73260eac10e1a36a157177125c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-phone-award-3.png",
+        "sha256": "4bcb87ce1e3609a11f3450683c5ce27539d4abc3d03d5361e637fbe6f91d8d1f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-dark-award-3.jpg",
+    "pairSha256": "4f937436022c0d45436868b1dadbb3ba396d85088cd28075923e040e268f745a",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-d-dark-award-6": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-laptop-award-6.png",
+        "sha256": "a93341c80c1bac40a25b0a30558c8d217eddf0015dbc56a31ff4a65ceb0c9e5e",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-phone-award-6.png",
+        "sha256": "5d0086173b718a5afd705a14d8fbef36181eda52c9e16b2735e52614bae82ddd",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-dark-award-6.jpg",
+    "pairSha256": "740bdb32295206f366049653b08aec2314836192a8c9225a1bbf960b98110781",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-d-dark-question": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-laptop-question.png",
+        "sha256": "d72d151d024f2230a8db6a4694c0b3b1614cac8c65b128e90ba8ee14c5ab54fe",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-phone-question.png",
+        "sha256": "9c1158d90467be6c9569e829841eac35ce2c57f117739de940851f7590921dc5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-dark-question.jpg",
+    "pairSha256": "0556f4e487e36cc2c296bc7b77bdcf9798df9949f0a5ba3be33dab20e786a4c7",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-d-dark-revealed": {
+    "card": "pc-2025-ol-q1-d",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-laptop-revealed.png",
+        "sha256": "f531ef9bc7eef013551230f7b0cbaa58f9a91b1d6c690370e0203c1e040d261c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-d-dark-phone-revealed.png",
+        "sha256": "88df1cc1c9681a97455f5704a62d3c1eff68ae5e92911cdbbeeba7bb52f196ed",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-d-dark-revealed.jpg",
+    "pairSha256": "821b41298904148b2d6fecd344a5d05599f3cef1dfb3e87bff91f769f1e13f1c",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Exact Newton third-law ask and full equal/opposite-reaction answer readable on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-e-light-award-3": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-laptop-award-3.png",
+        "sha256": "25684b13961b304ea03fcfbfa4180c6ecfdaee7d403f6abe0dbd53c9c5ee4b48",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-phone-award-3.png",
+        "sha256": "9ae1c157a3e929cf34ff3b44d9494eaea0dde1970172f1d2088f9698410065a6",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-light-award-3.jpg",
+    "pairSha256": "c6b2dc558aa157b05af7118b614711bc53ea1440a83475d16793093a7a368bcd",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-e-light-award-6": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-laptop-award-6.png",
+        "sha256": "1bb8756544374575df17fa1c09e60b582c549c07d408b0d24e04518ba0a23983",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-phone-award-6.png",
+        "sha256": "f9b1a6e1c45e259994aea4d53aad26fbde0642cfed38ebef720ed42b7af1f2fe",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-light-award-6.jpg",
+    "pairSha256": "202f2c2bf63a5b3d670d573c802570384985f54cdeebe1f14afa604cd5a4455c",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-e-light-question": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-laptop-question.png",
+        "sha256": "29e57e1821636c1f61dfc15c3d0fcb643a7a3a132d6fc3cf2b420fc0fba51f32",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-phone-question.png",
+        "sha256": "4699ee99ee1c812fd55b4a69514a5d1a3b64fb04d1bed9766e47f6cca6e2cc36",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-light-question.jpg",
+    "pairSha256": "5659c5bf48ece758e9e9c1fe02f1deea5dce2e3a9daecf8122a09892203c788e",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-e-light-revealed": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-laptop-revealed.png",
+        "sha256": "57ad198a2c196e34ff117f4c960341477b52e84bcfb51e40b3942b04bf430495",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-light-phone-revealed.png",
+        "sha256": "c4ca5e40c4a0fcf2c33a9a18c0bf37237c1dcde023284c1fda9aa94a92be3e5b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-light-revealed.jpg",
+    "pairSha256": "c54aea164c3272bca4b56ab0da1c125e48e5cd3b4cdbc02710926a438ad863d1",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-e-dark-award-3": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-laptop-award-3.png",
+        "sha256": "ccc05148731fdb50a3d7ae518a9e606bdebb5276cdfbcb3ab97d43409fac8898",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-phone-award-3.png",
+        "sha256": "3d7d557849931efb016f6dd967ff5ada3a7c52e9be0dc0f6ffce57ae8f008d6f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-dark-award-3.jpg",
+    "pairSha256": "6f7dcb53e40d2fa6cb2d8f2379f527d3e335c6b357efae581e832de897faa463",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-e-dark-award-6": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-laptop-award-6.png",
+        "sha256": "f4be4e8edc05b8c2e3f254dfc6a3e9f0533e05452ed2cf7fb7ad7ca4bda1c436",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-phone-award-6.png",
+        "sha256": "5e1133a0d7d7508bdadab802317919e1584712200f3949e0b00be332d339cb70",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-dark-award-6.jpg",
+    "pairSha256": "69a597859072ffdb157e475b3b63ea27fc6302643e233e09d4780b4c8dfd60ab",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-e-dark-question": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-laptop-question.png",
+        "sha256": "91293acf10228e33f015c68d4ff713bd9f2b6ecfbf3316886db3392cfefac2f4",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-phone-question.png",
+        "sha256": "e2c4302007e811e82c77a91bc4b009acbf356e64ec93cea636f8483f2ab07d17",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-dark-question.jpg",
+    "pairSha256": "f348936ac09fc28026619b3d93ea76212ea8ddc0d61cc60d56e86804c5d6dbce",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-e-dark-revealed": {
+    "card": "pc-2025-ol-q1-e",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-laptop-revealed.png",
+        "sha256": "6204adeec7ffbd5bb63ec4b1d4fc75aa5125d1315734ec0e0803db904ea4cbea",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-e-dark-phone-revealed.png",
+        "sha256": "e70930483dca275a72b501f6137b9c84f9b2e4e1f953833e730dd1704e74fb33",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-e-dark-revealed.jpg",
+    "pairSha256": "e122e9aa185db6116d18df5bb2a4c1149351b3f18532f5d75b0e1d194407206f",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Celsius lower fixed-point ask,0°Canswer readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-f-light-award-3": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-laptop-award-3.png",
+        "sha256": "4343110c323988eb21dc08d7788fd964982aa0eb367cf494d59dafbb6523dd71",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-phone-award-3.png",
+        "sha256": "056ecd2bd99eb789091705b0d0c787d610ea31bd114535547e651b4abd4cf7c1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-light-award-3.jpg",
+    "pairSha256": "3af920d3d52f0a51ccb28c1919c132815b5bfbfa8b2be83c1370ef9ec74f9a76",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-f-light-award-6": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-laptop-award-6.png",
+        "sha256": "5042d485497a74d813292ca6003345e4444257aef144e1d078b34dd019a6a5f7",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-phone-award-6.png",
+        "sha256": "1ba32bf508e9125526077196bfeb9829ed0f8ef1dcbe3eded6fd135f7b14a7b0",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-light-award-6.jpg",
+    "pairSha256": "2b6039dbea056b194497efe1dce8b1100f9d7ff9086cdc80db0e2bfe9253b6c0",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-f-light-question": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-laptop-question.png",
+        "sha256": "a86a7b94b3146b219e1345a4e20f55b3ac92b81a2eeb24e0f4ffc23655031915",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-phone-question.png",
+        "sha256": "d5e6b3fa0f28b05fc607ac278842af4e3da6fb88da1d4f2a822252c7ff89b459",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-light-question.jpg",
+    "pairSha256": "27322e614b61594d69db23392118fc38683de54fb16b7b3a4fe3806c5d76ed44",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-f-light-revealed": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-laptop-revealed.png",
+        "sha256": "cbc424c342adba1d3a5277663c3d8fa0df944c0aefb6871d4ddf5b1a218f1f00",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-light-phone-revealed.png",
+        "sha256": "9303c128dfa84d46fdfa460e55a09c1004bcf8dd4b744246391aee341806386b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-light-revealed.jpg",
+    "pairSha256": "9219ba59d048e15ba2ea6162e0ee25f49ef3b84e81232c0d0a8f15be54ca2004",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-f-dark-award-3": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-laptop-award-3.png",
+        "sha256": "c1838d657126d959ff3d37d1fce48877395fbb36fee46ec0ee89e629b71ce5c0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-phone-award-3.png",
+        "sha256": "0727dafc2e98ad3262f3bfad1010bfc4e47d3de29279bfc9629d0e3dc9b9ae3e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-dark-award-3.jpg",
+    "pairSha256": "82d7b4ca098bb50f995aa1904b7b5d2cfb8c72c1a58891a3b334f942d3604ffe",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-f-dark-award-6": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-laptop-award-6.png",
+        "sha256": "666e1eedec746a3e9ceab91f370f58ba5b93a7f011f99046dae81e7f48ae395e",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-phone-award-6.png",
+        "sha256": "7b44d0ea978d2972f5161afa13ba0dbde76f32bd7352f172ebb82a343ff8cbd1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-dark-award-6.jpg",
+    "pairSha256": "c12e97afd4f1fa41d08adbff8dc8e91b69ec6532437dc27122912ee066a63995",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-f-dark-question": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-laptop-question.png",
+        "sha256": "b5b189a187971beb2463a8237dc754c32170685633a7772f9bc0704f8a6c29c0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-phone-question.png",
+        "sha256": "62a1b0e38ef5ca3c537f00c870e23c7f954b2394c1c229f6cda5319523c9c4e9",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-dark-question.jpg",
+    "pairSha256": "91884ec9d93ff0c98a4d2fe7fcbcaa9aab8962489e33d1041fe9e4a7ef7ca124",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-f-dark-revealed": {
+    "card": "pc-2025-ol-q1-f",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-laptop-revealed.png",
+        "sha256": "0cb4ce5b8873ff6cd4ec1553ca5a9346434a8370b8fca57ecb1602f0e630a71c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-f-dark-phone-revealed.png",
+        "sha256": "c8b43daf1634c1143a703943be955703ea597ecef6d3950a77eaa31750308002",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-f-dark-revealed.jpg",
+    "pairSha256": "caa517b1dab7fe7b0d166c7f1c7477faee426b9b77d9e5b0b4cae825b1364e8d",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Thermometric-property ask and complete published definition readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-g-light-award-3": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-laptop-award-3.png",
+        "sha256": "7c726acf32a64a0792df5ffef89299d03ce727392d2e545daed7fafb29349779",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-phone-award-3.png",
+        "sha256": "9082cd0d3227dfc6a559dfa0045b16f2dd26b66f326b102641178bcd3175419a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-light-award-3.jpg",
+    "pairSha256": "694e869aa299dbd8271553c4d77cf9a99104874db6f5c67951c78aa4034e75cd",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-g-light-award-6": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-laptop-award-6.png",
+        "sha256": "3b07081888e8940af62c5a60c0b863ee59baa0813ee750cc7ab7503f88c45a38",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-phone-award-6.png",
+        "sha256": "1bc456ca8cf5d579319603758369b628cf032344fbe2a7058bef7fb811da40c5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-light-award-6.jpg",
+    "pairSha256": "276cfbac541726732d7b95dc3d1d4481052c127f6623eb5ae766741c10be4922",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-g-light-question": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-laptop-question.png",
+        "sha256": "43540865f0f1473b8e6d87545239cd8c26abb81022906511bf81d56d6eb619d1",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-phone-question.png",
+        "sha256": "e2d736e562bf479401505fbca4256310fffa6fc74600d7ba49f2a4e885a1448a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-light-question.jpg",
+    "pairSha256": "9cb421e0886f5585e3fcbbb100ffa5b796c1c27209f4f4523f61c8b027b6d265",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-g-light-revealed": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-laptop-revealed.png",
+        "sha256": "0cdfd86fbdcb53df64b9020d823c21d6542d9983a2fd1c05b2c1deea919d6a46",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-light-phone-revealed.png",
+        "sha256": "a934d0368f94eef067c7a167bc573a040a91090d304ee11a0bd3a69155be5236",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-light-revealed.jpg",
+    "pairSha256": "c47d7f78127c8a8827f05b4ee1df7025129fe7e591ebbb98c0246c32df039e81",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-g-dark-award-3": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-laptop-award-3.png",
+        "sha256": "57f3e84d0a957e97570491778e7bba8b66b2c5f389c884dab08f734fc95b84a5",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-phone-award-3.png",
+        "sha256": "48c4c942ae5b9ea6930a21fe129c506ca0ea3391487979646953c1d6c85dc263",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-dark-award-3.jpg",
+    "pairSha256": "392a0c70c8714a8bdd86f00e2a23f873c3331af84d937c38e67e41b99c8120ff",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-g-dark-award-6": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-laptop-award-6.png",
+        "sha256": "9f3d2f489caaff185ffc5a7a0e6a8bc33a60aceaf15ce84500133145bfc87056",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-phone-award-6.png",
+        "sha256": "4c2b5186eb6fb4e4942a6f1c4cd94541f711bd005b263959ed5f48a497302e8c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-dark-award-6.jpg",
+    "pairSha256": "2e334840db49f07d7b1c77c6cf146b5b9b1ee1850626245737740ae4585d1ec4",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-g-dark-question": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-laptop-question.png",
+        "sha256": "12f709afd8e5ba85946151f3531f72abc59b78294f581d0c0f538bf019436da8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-phone-question.png",
+        "sha256": "2452defded26f0b374d19888edceee8d481c64d86c8a841dc62e00c9c7d52061",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-dark-question.jpg",
+    "pairSha256": "52a07d0fe6d7da6264e8517403c61448bbd0ab8b5e6c602308484ebb7e0f7ce5",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-g-dark-revealed": {
+    "card": "pc-2025-ol-q1-g",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-laptop-revealed.png",
+        "sha256": "75b2e445c3b38d4b2b9ad4537cb271cda53ffd57b1697e1fa1853089d1709785",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-g-dark-phone-revealed.png",
+        "sha256": "d0ab74a5918dcd983d4f0bff3e906c54110ca09a6bea6bebe69547d5f2068cd6",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-g-dark-revealed.jpg",
+    "pairSha256": "c77ac6e54408ec8cf8b4ecb108dd57422510d3d0cd487e77c48299c4793b5b07",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Refraction ask and full medium-to-medium definition readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-h-light-award-3": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-laptop-award-3.png",
+        "sha256": "d962f43371be1ce74458235976a8c4572fe9f53f188e143b926b9d0013e7168a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-phone-award-3.png",
+        "sha256": "08b36eeeec241543b5bb548f68f9d68abc02b9c4c068ebc1cd5edaf82b9e4736",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-light-award-3.jpg",
+    "pairSha256": "7f4cf086d5c04976bfe97f36ff52e24f6ddf0f64e804bbe1be05a32ad5214753",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; selected3tick/outline and3of6/Shakyguidance clear."
+  },
+  "pc-2025-ol-q1-h-light-award-6": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-laptop-award-6.png",
+        "sha256": "6e9977d6ee95a71a73c8c72ff76156154a8cb4134127aa83d4727ad812e537be",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-phone-award-6.png",
+        "sha256": "cdabb4192fe885762fd33d92fa2bd237c3c4f00654c2afee268ec86b95f14fce",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-light-award-6.jpg",
+    "pairSha256": "bf6b635187cac60ad3ffc49bebc5c17be92fb7f37b2e755c23f22b2e0770b62b",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; selected6tick/outline and6of6/Gotitguidance clear."
+  },
+  "pc-2025-ol-q1-h-light-revealed": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-laptop-revealed.png",
+        "sha256": "16f05a013ac2cac6624ca2964fd1c5fc86ea016c54d7c6679707786ea7249130",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-light-phone-revealed.png",
+        "sha256": "71c83b31dc6565483384bc96294cd717163caf5cee864832800328a4df3b738c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-light-revealed.jpg",
+    "pairSha256": "5f399ec6af7ec4a81525158af439d6bc22c482bdd15a077a2a78c254727dab89",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; unselected0/3/6andunsetguidance clear."
+  },
+  "pc-2025-ol-q1-h-dark-award-3": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-laptop-award-3.png",
+        "sha256": "9516f79c860527076954399a7c8d466a726d029fe67c014b94c47599af17f3d9",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-phone-award-3.png",
+        "sha256": "b5529c9c8727c675b84f3c65682746b4231530bfc855ec851a0587aa2b87dc87",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-dark-award-3.jpg",
+    "pairSha256": "6fa8947364677ba781344b71414444858409db5c39fdb938cceef275a2226347",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; selected3tick/outline and3of6/Shakyguidance clear."
+  },
+  "pc-2025-ol-q1-h-dark-award-6": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-laptop-award-6.png",
+        "sha256": "8d4fa54f3fa2e99cc6849a004c9105f166645f1115da5e8dcf6111befe2b6cf2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-phone-award-6.png",
+        "sha256": "eb2dcca30dd7a3b5e4510f0139ef056a9bb5e0778053e09de4c134e9cc86d93b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-dark-award-6.jpg",
+    "pairSha256": "0632fb04e211862d3ee4fdc82260c3ac61780f1f3eb88c6bd3bf65ea10aec771",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; selected6tick/outline and6of6/Gotitguidance clear."
+  },
+  "pc-2025-ol-q1-h-dark-revealed": {
+    "card": "pc-2025-ol-q1-h",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-laptop-revealed.png",
+        "sha256": "ab9e87b001f5dfdf40a63ca517140e24710381ea90fef149eb6b204effdc50bb",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-h-dark-phone-revealed.png",
+        "sha256": "7562aa820dba040d1164291100d2ea89483115b664882899ab7e2ef84fabd3b1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-h-dark-revealed.jpg",
+    "pairSha256": "62bff9926eeed3ff664c5febdd24f87f041e03a532a12f5000e4ce4d3fd7b59c",
+    "status": "Further source refinement required; scoring controls accepted",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Full converging lens/rays preserved, but printed own ask remains too small at390pxphone width. Reopen earlier unchanged-question reuse for narrow original-text crops. Convex/converging answer and published partial3note readable; unselected0/3/6andunsetguidance clear."
+  },
+  "pc-2025-ol-q1-i-light-award-3": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-laptop-award-3.png",
+        "sha256": "1ebedf06f821f5023a87707a7801a4635c94c9028ecde805d2d52c642f385a7b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-phone-award-3.png",
+        "sha256": "3936f3e8eb97054e9627bae8a8660dabd591a9e4f11703e0f3f4c06489263403",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-light-award-3.jpg",
+    "pairSha256": "5dc92f650c79eb988ed187d429a5560e03e625468dd48c27bb38dd96e4d01917",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-i-light-award-6": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-laptop-award-6.png",
+        "sha256": "48deb591295a42859ad5e50b51f87112d5095044fda19bee9092d02158bd8a0c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-phone-award-6.png",
+        "sha256": "24e6025b5dadfc12295bbe8a42e67365aaa4bc14ae52b9412b817f4a33f05c90",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-light-award-6.jpg",
+    "pairSha256": "dec8051121ebb323ebb7077cf7730741abe2a5768253761b3ffa09e264104bf5",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-i-light-question": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-laptop-question.png",
+        "sha256": "f57fa7a42a8daff6c3ec66f70f76047cce9c1e8aa8462aa186bd638e0cfbdd01",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-phone-question.png",
+        "sha256": "d6ef7bd606151cb8c1caf03d62991fbc9c4733d47bea3b3c278825bacf570545",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-light-question.jpg",
+    "pairSha256": "3ed1695d5b7f174b0c912f77646a0e18dc4229f455033c4c6fd0c2c43ed4ffa5",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-i-light-revealed": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-laptop-revealed.png",
+        "sha256": "ab2c0993bb05363e51560a08af5c8b73e8ba1cee60ce96a88c3d0bf46bd95310",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-light-phone-revealed.png",
+        "sha256": "41b6fb24f72e305acc4f790c75ec142207385fb5770dc21cd28215e7e9de0904",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-light-revealed.jpg",
+    "pairSha256": "6367d1ae54a610b6c4917c2a555ab185847d9a3fd8e8b7b04a2ccb9748597067",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-i-dark-award-3": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-laptop-award-3.png",
+        "sha256": "c6ee8d8204bfc528f1fe500f525e1c5e9e562f4aa78dda690a76d94bf3fc37f2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-phone-award-3.png",
+        "sha256": "e3f3eda6491fbe94c8ad27e433aa6bce5be905e7b63e6ecd58aace324224681a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-dark-award-3.jpg",
+    "pairSha256": "7bc1075274464ef08ad6642b70ddd5f6d314e05c14b31c291fbbe9eb4fae0c79",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear selected3outline/tick and3of6/Shakyguidance."
+  },
+  "pc-2025-ol-q1-i-dark-award-6": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-laptop-award-6.png",
+        "sha256": "db005ba457bd33e8c74fe3d5fd60ae69193e0250f8afa7e14ccfb36d1b904147",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-phone-award-6.png",
+        "sha256": "46c0aabbb2bff12ec63470ca6f68a130359e676ca427f59d662c8dd06631ef24",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-dark-award-6.jpg",
+    "pairSha256": "9da900278a7dd3a0da61462d1a5e5005bb4f90d401a368d92ad0d52d695ff24d",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear selected6outline/tick and6of6/Gotitguidance."
+  },
+  "pc-2025-ol-q1-i-dark-question": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-laptop-question.png",
+        "sha256": "94e5ba74e63364f0e0f2b32f408b1f58f3e07df49a0b14cb4b58895c2a0cd74a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-phone-question.png",
+        "sha256": "3b39a8948929c06fabf8258394f76030d52d637b6e3af930bdde6158f8c1795d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-dark-question.jpg",
+    "pairSha256": "c3aebc7d9cd7fa3bdf8fa64d95f26b1c18fd0b6261d64067e1625600b08d8f46",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Clear reveal control."
+  },
+  "pc-2025-ol-q1-i-dark-revealed": {
+    "card": "pc-2025-ol-q1-i",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-laptop-revealed.png",
+        "sha256": "05116e52de0cbe0a5990ff43992d48c58cf5b7c09a18e9e30f9531a4e4a24be0",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-i-dark-phone-revealed.png",
+        "sha256": "28b578f5164a91f4b101b29026995e39cbaf8bafdd10a54d3e5875a24deaab03",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-i-dark-revealed.jpg",
+    "pairSha256": "8475fd61c9f4c157497cc78db2fe86d61c41b8821ec9baaa14b327ef608c796e",
+    "status": "Accepted on actual preview: question/control presentation",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
+    "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  }
+}

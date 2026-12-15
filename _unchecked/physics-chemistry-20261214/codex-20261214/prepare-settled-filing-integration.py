@@ -18,6 +18,9 @@ D = O / 'independent-filings'
 R = Path('/Users/alexlinehan/nsu-design-work/physics-chemistry')
 batch = sys.argv[1]
 assert batch in ('pr6', 'pr7', 'deferred')
+if '--linked-deferred' in sys.argv:
+    assert batch == 'deferred'
+    D = D / 'deferred-linked'
 read = lambda p: json.loads(p.read_text())
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 result_path = D / f'{batch}-settled-filings.json'
@@ -25,7 +28,7 @@ if not result_path.exists():
     print(json.dumps({'batch': batch, 'status': 'Held: complete independent decisions have not arrived; no patch prepared'}))
     raise SystemExit(2)
 # The comparator revalidates exact IDs, source hashes and independent methods.
-subprocess.run([sys.executable, str(O / 'compare-independent-filings.py'), batch], check=True)
+subprocess.run([sys.executable, str(O / 'compare-independent-filings.py'), batch] + (['--linked-deferred'] if '--linked-deferred' in sys.argv else []), check=True)
 result = read(result_path)
 summary = read(D / 'audit-summary.json')[batch]
 decisions = result['decisions']

@@ -8,8 +8,11 @@ import json
 from pathlib import Path
 
 def total_step(earned, total):
-    wanted = f'{earned} / {total} self-assessed marks'
-    return 'eval=(()=>{const wanted='+json.dumps(wanted)+";const seen=[...document.querySelectorAll('[aria-live=polite]')].map(e=>e.innerText.trim());if(!seen.includes(wanted))throw Error('Wrong total '+JSON.stringify(seen));return {verifiedTotal:wanted};})()"
+    wanted = f'You claimed {earned} of {total} marks'
+    return 'eval=(()=>{const wanted='+json.dumps(wanted)+";const guidance=document.querySelector('#mark-bank-grade-guidance');if(!guidance||!guidance.getBoundingClientRect().height||!guidance.innerText.includes(wanted))throw Error('Wrong grade guidance '+guidance?.innerText);return {verifiedTotal:wanted};})()"
+
+def initial_step():
+    return "eval=(()=>{const p=document.querySelector('#mark-bank-grade-guidance');if(!p||!p.getBoundingClientRect().height||!/(No marks|No points|Nothing) selected yet\\./.test(p.innerText))throw Error('Expected unassessed initial guidance');return {initialGuidance:p.innerText};})()"
 
 def award(row, mark):
     return 'aria='+f"Award {mark} marks for {row['verbatim']}"
@@ -25,7 +28,7 @@ def selected_step(row, mark, disabled=None):
 
 def complex_steps(cid, card, stem):
     total, rows = card['totalMarks'], card['rows']
-    steps, images = [total_step(0, total)], []
+    steps, images = [initial_step()], []
 
     def click(action, score):
         steps.extend([action, 'sleep=200', total_step(score, total)])
@@ -54,6 +57,7 @@ def complex_steps(cid, card, stem):
 
     if cid == 'pc-2026-ol-q3-a-ii':
         assert total == 9 and rows[2]['permittedMarks'] == [0, 2, 3]
+        click(award(rows[2], 0), 0)
         click('sel=button.mb-pt:not([data-claimed="true"])', 3)
         click('sel=button.mb-pt:not([data-claimed="true"])', 6)
         for mark in [0, 2, 3]:
@@ -72,6 +76,7 @@ def complex_steps(cid, card, stem):
     assert alternative['permittedMarks'] == [0, alternative['marks']]
     assert sum(r['route'] == alternative['route'] for r in rows) == 1
     partial = alternative['marks']
+    click(award(alternative, 0), 0)
     click(award(alternative, partial), partial)
     steps.append(selected_step(alternative, partial))
     shot('alternative-'+str(partial))
@@ -88,7 +93,13 @@ def complex_steps(cid, card, stem):
             earned = total
             for row in normal:
                 earned -= row['marks']
-                click('sel=button.mb-pt[data-claimed="true"]', earned)
+                if earned:
+                    click('sel=button.mb-pt[data-claimed="true"]', earned)
+                else:
+                    # Select-all cleared this alternative to unassessed. Once
+                    # ordinary credit is cleared, deliberately assess zero.
+                    steps.extend(['sel=button.mb-pt[data-claimed="true"]', 'sleep=200'])
+                    click(award(alternative, 0), 0)
         else:
             assert len(normal) == 1 and normal[0]['kind'] == 'anyN'
             click(award(alternative, 0), 0)

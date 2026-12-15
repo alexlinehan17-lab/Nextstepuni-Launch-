@@ -1,0 +1,14 @@
+{
+  "status": "Accepted source-only proof; actual revised app views owed",
+  "proposalSha256": "b20b49fb7883dbda2d227b5e7138fbd460e02e6c82ef80db6926254be2ffb6ca",
+  "cards": [
+    "pc-2025-hl-q11-b-iii",
+    "pc-2025-hl-q3-b-i"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "a83c0fd63edfaa147dc8445fb02eb891cfe366022041040f83571848c34fe582",
+    "sheet-02.png": "72691ff4e160a7bdf8f222121c39e7bacc8915709ed379cb4caed05af96a516b"
+  },
+  "reviewedAt": "2026-12-15T07:57:29.302677+00:00",
+  "personalReview": "Both source sheets personally inspected. Q11biii: all shared introduction/complete reaction chain/prior(ii)/own(iii) words preserved, both end-box outlines now within crop. Q3bi: original reciprocal-distance graph/axes/units/points complete; full setup, focal-length ask and answerbook note in original order. No clipped ink or unrelated ask."
+}

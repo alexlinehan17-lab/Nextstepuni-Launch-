@@ -1,0 +1,63 @@
+{
+  "status": "Compared; personal comparison review pending",
+  "images": [
+    {
+      "image": "pc-2025-hl-q10-a-ii-light-laptop-question.png",
+      "oldSha256": "cc69b64135f962d27e24a86ae2ac4147fbf7a5fb4ea5262c5222761713d88b00",
+      "newSha256": "cc69b64135f962d27e24a86ae2ac4147fbf7a5fb4ea5262c5222761713d88b00",
+      "size": [
+        2560,
+        1600
+      ],
+      "differenceBox": null,
+      "pixelsIdentical": true
+    },
+    {
+      "image": "pc-2025-hl-q10-a-ii-light-laptop-page.png",
+      "oldSha256": "1903d75d768e9b05f5a5ea383f35331e71b51451f9b8644ea9f0b658abe063a2",
+      "newSha256": "1903d75d768e9b05f5a5ea383f35331e71b51451f9b8644ea9f0b658abe063a2",
+      "size": [
+        3840,
+        2400
+      ],
+      "differenceBox": null,
+      "pixelsIdentical": true
+    },
+    {
+      "image": "pc-2025-hl-q10-a-ii-light-laptop-revealed.png",
+      "oldSha256": "761a2d35752648531ca2e572b47b239421ca783b398fc83b509e66fda0f7fe78",
+      "newSha256": "761a2d35752648531ca2e572b47b239421ca783b398fc83b509e66fda0f7fe78",
+      "size": [
+        2560,
+        1710
+      ],
+      "differenceBox": null,
+      "pixelsIdentical": true
+    },
+    {
+      "image": "pc-2025-hl-q10-a-ii-light-laptop-award-1.png",
+      "oldSha256": "f95ed37b422b9f96d8d3388980221cfefdcb69bb24eb2d879ada24d239245b3c",
+      "newSha256": "f95ed37b422b9f96d8d3388980221cfefdcb69bb24eb2d879ada24d239245b3c",
+      "size": [
+        2560,
+        1682
+      ],
+      "differenceBox": null,
+      "pixelsIdentical": true
+    },
+    {
+      "image": "pc-2025-hl-q10-a-ii-light-laptop-award-6.png",
+      "oldSha256": "103befff898eb6390835826cbc27cdb45589769d06ba14f253a448e3415dd87b",
+      "newSha256": "103befff898eb6390835826cbc27cdb45589769d06ba14f253a448e3415dd87b",
+      "size": [
+        2560,
+        1682
+      ],
+      "differenceBox": null,
+      "pixelsIdentical": true
+    }
+  ],
+  "oldMarkerSha256": "b4a6214feeb7dddc6cda1934ed638e2d65207edb451eb947f31f57e6959ef309",
+  "newMarkerSha256": "7a468bac011c54228473fedee112f6d4950ef1978ad15c5dce8c49804b6becd2",
+  "pilotSha256": "a8bf97e2e06081c5a545b38c74f22f12471a14ecf2aa1031d80b56ab3d6cc917"
+}

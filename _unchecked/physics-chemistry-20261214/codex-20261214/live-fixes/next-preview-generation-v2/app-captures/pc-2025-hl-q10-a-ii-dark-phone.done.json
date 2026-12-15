@@ -1,0 +1,23 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "e1a553f7a4815727a51e66bd44a0c3caf77bfdaf6ca10741df9ed88313e214e8",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5b8effbece43455b2f29e0c47cd6aa7e305760ce061e309229e6dfdfcf9912a9"
+  },
+  "card": "pc-2025-hl-q10-a-ii",
+  "theme": "dark",
+  "size": "phone",
+  "logSha256": "337c888438fad707c271aba13d9afe03efdf2fc20da21869b33855552316d3c3",
+  "images": {
+    "pc-2025-hl-q10-a-ii-dark-phone-question.png": "72d13b79f4696e8ffb56a1a3b0b2e7559036e74c6d80fe74be5bdf862c067fb4",
+    "pc-2025-hl-q10-a-ii-dark-phone-page.png": "ec65006525022a8377b815b7a2586f5fb71d21036d21d17aacf71487961f29ad",
+    "pc-2025-hl-q10-a-ii-dark-phone-revealed.png": "afcf23a7a4529e8141955b961f2826fe7bdf19667ca9fc4fdb7f855a5f0e8d28",
+    "pc-2025-hl-q10-a-ii-dark-phone-award-1.png": "dfbaf584de62f03dc83a71d5584c67548cb94af052bf086da79478427b37b713",
+    "pc-2025-hl-q10-a-ii-dark-phone-award-6.png": "2aa61010806f1e78a9b2329bb6ca63a8bf7e40977fe5a3f85ab8ca087549d24b"
+  },
+  "scalarInteraction": "Every permitted award, selected state, displayed score and reset checked",
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

@@ -1,0 +1,23 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "2061d2c7a1ddf495a93944828f2992aeceab1b2ac5ecabd132ae1a05d9bf923d",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5d3f7e8487ad4a3246fb1d5349f61877f8d3b8690427bd5456cbf9b3f4f6394d"
+  },
+  "card": "pc-2025-ol-q10-c-iii",
+  "theme": "light",
+  "size": "laptop",
+  "logSha256": "80f723c000fec61f26079504a79fb71514f938f6ede37aa7532cd146bdc88313",
+  "images": {
+    "pc-2025-ol-q10-c-iii-light-laptop-question.png": "2ec1062cbbdfdecc5786e63e0bde21ad318d6c038b218ad73a065846c4a0d5cd",
+    "pc-2025-ol-q10-c-iii-light-laptop-revealed.png": "702ace0d9710579012b1d3da88b04d85b8581833f4e462fb3d0a34cb7cf48cee",
+    "pc-2025-ol-q10-c-iii-light-laptop-alternative-4.png": "7452acfaad483fd0f1ec4f10be0cf237872379d876c05b9783ffaf10998bfb02",
+    "pc-2025-ol-q10-c-iii-light-laptop-full-route-1.png": "1bf7aa49d2e4b75109f7e1da526b8973ff4032fd50adcf7938f91ec56d33e91a",
+    "pc-2025-ol-q10-c-iii-light-laptop-alternative-after-full.png": "7452acfaad483fd0f1ec4f10be0cf237872379d876c05b9783ffaf10998bfb02"
+  },
+  "scalarInteraction": null,
+  "complexInteraction": "Visible full/alternative routes, published intermediate totals and reset checked",
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

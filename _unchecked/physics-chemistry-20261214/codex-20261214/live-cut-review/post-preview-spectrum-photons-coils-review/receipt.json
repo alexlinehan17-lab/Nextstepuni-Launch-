@@ -1,0 +1,14 @@
+{
+  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+  "cards": [
+    "pc-2025-hl-q6-b-i",
+    "pc-2025-hl-q6-b-iv",
+    "pc-2025-hl-q6-b-v",
+    "pc-2025-hl-q6-c-v"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "182331673ad75c769c7391c5e745c35eae6cb139f738a1fb8174832f9db932c0",
+    "sheet-02.png": "d90cc3d6dc3091e99996d77aa0daadebb5d915d9e98d0a9c5ea1e23f6f2eda30"
+  }
+}

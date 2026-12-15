@@ -1,0 +1,9 @@
+--- a/scripts/markbank/authoring/pc_2022_hl_deferred.py
++++ b/scripts/markbank/authoring/pc_2022_hl_deferred.py
+@@ -294,3 +294,6 @@
+ LEDGER['Q6(b)']['split'][2]['topic'] = 'physics-and-chemistry-6-5'
+ LEDGER['Q12(a)']['split'][2]['topic'] = 'physics-and-chemistry-8-1'
+ LEDGER['Q12(a)']['split'][3]['topic'] = 'physics-and-chemistry-8-1'
++
++# Alex approved the linked6-mark indicator exception on15December2026.
++LINKED_INDICATOR_PAIR = "Q10(b)(i)–(ii)"

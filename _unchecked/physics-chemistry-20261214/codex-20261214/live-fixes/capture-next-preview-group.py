@@ -43,12 +43,14 @@ def resources():
 
 def check_scalar(case, mark=None):
     labels = [f"Award {n} marks for {case['criterionText']}" for n in case['awards']]
-    wanted = f"{0 if mark is None else mark} / {case['totalMarks']} self-assessed marks"
+    wanted = 'No marks selected yet.' if mark is None else f"You claimed {mark} of {case['totalMarks']} marks"
     js = "(()=>{const row=document.querySelector('.mb-criterion[aria-label=\"Marking criterion 1\"]');if(!row)throw Error('Missing criterion');const buttons=[...row.querySelectorAll('button.mb-mark-btn')];const labels=buttons.map(b=>b.getAttribute('aria-label'));"
     js += 'if(JSON.stringify(labels)!==JSON.stringify('+json.dumps(labels)+"))throw Error('Unexpected mark buttons: '+JSON.stringify(labels));"
-    js += 'const wanted='+json.dumps(wanted)+";const totals=[...document.querySelectorAll('[aria-live=polite]')].map(e=>e.innerText.trim());if(!totals.includes(wanted))throw Error('Unexpected total: '+JSON.stringify(totals));"
+    js += 'const wanted='+json.dumps(wanted)+";const guidance=document.querySelector('#mark-bank-grade-guidance');if(!guidance||!guidance.getBoundingClientRect().height||!guidance.innerText.includes(wanted))throw Error('Unexpected grade guidance: '+guidance?.innerText);"
     if mark is not None:
         js += 'const chosen='+json.dumps(f"Award {mark} marks for {case['criterionText']}")+";const on=buttons.filter(b=>b.getAttribute('aria-pressed')==='true');if(on.length!==1||on[0].getAttribute('aria-label')!==chosen)throw Error('Wrong selected award');"
+    else:
+        js += "if(buttons.some(b=>b.getAttribute('aria-pressed')==='true'))throw Error('Initial award unexpectedly selected');"
     return 'eval='+js+"return {verifiedTotal:wanted,labels};})()"
 
 resources()

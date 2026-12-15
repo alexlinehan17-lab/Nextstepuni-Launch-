@@ -1,0 +1,23 @@
+{
+  "status": "Expanded coil diagram right edge after detected ink cut; source/app review owed",
+  "priorProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-first-diagnostic.json",
+  "priorSha256": "544b0c716a082bf204d9261810cd6209e1c0672c8937ce42c06735f85f1a3f81",
+  "newSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+  "onlyChangedCard": "pc-2025-hl-q6-c-v",
+  "region": 5,
+  "before": [
+    8,
+    0.299049,
+    0.108076,
+    0.67034,
+    0.239905
+  ],
+  "after": [
+    8,
+    0.299049,
+    0.108076,
+    0.688756,
+    0.239905
+  ],
+  "photonCardCutsUnchanged": true
+}

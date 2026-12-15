@@ -1,0 +1,22 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "2061d2c7a1ddf495a93944828f2992aeceab1b2ac5ecabd132ae1a05d9bf923d",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5d3f7e8487ad4a3246fb1d5349f61877f8d3b8690427bd5456cbf9b3f4f6394d"
+  },
+  "card": "pc-2025-ol-q1-i",
+  "theme": "light",
+  "size": "laptop",
+  "logSha256": "d634380dca7771c4f4b6a68468500e4b3b53fff66246e97d32c06e8877e89f8c",
+  "images": {
+    "pc-2025-ol-q1-i-light-laptop-question.png": "f57fa7a42a8daff6c3ec66f70f76047cce9c1e8aa8462aa186bd638e0cfbdd01",
+    "pc-2025-ol-q1-i-light-laptop-revealed.png": "ab2c0993bb05363e51560a08af5c8b73e8ba1cee60ce96a88c3d0bf46bd95310",
+    "pc-2025-ol-q1-i-light-laptop-award-3.png": "1ebedf06f821f5023a87707a7801a4635c94c9028ecde805d2d52c642f385a7b",
+    "pc-2025-ol-q1-i-light-laptop-award-6.png": "48deb591295a42859ad5e50b51f87112d5095044fda19bee9092d02158bd8a0c"
+  },
+  "scalarInteraction": "Every permitted award, selected state, displayed score and reset checked",
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

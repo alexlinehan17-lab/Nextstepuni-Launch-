@@ -1,0 +1,19 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "e1a553f7a4815727a51e66bd44a0c3caf77bfdaf6ca10741df9ed88313e214e8",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5b8effbece43455b2f29e0c47cd6aa7e305760ce061e309229e6dfdfcf9912a9"
+  },
+  "card": "pc-2025-hl-q3-b-i",
+  "theme": "dark",
+  "size": "phone",
+  "logSha256": "a3ce689670684a626f23d60f6c3b05ae2306832b098a96d6c430927c3cb00d3b",
+  "images": {
+    "pc-2025-hl-q3-b-i-dark-phone-question.png": "3094d0d9393530f2f05b6c4babe0e8c7c1309c4db22e72ca569bad32f532ae69"
+  },
+  "scalarInteraction": null,
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "pc-2025-hl-q6-b-v",
+  "subjectId": "physics-and-chemistry",
+  "topicId": "physics-and-chemistry-7-2",
+  "conceptId": "2025-hl-q6-b-v",
+  "section": "I",
+  "questionRef": "2025 HL Q6(b)(v)",
+  "stem": "Under certain conditions photons cause electrons to be released from the surface of a metal.",
+  "questionText": "Explain the underlined term.",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 3,
+  "rows": [
+    {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "quantum (packet) of light (electromagnetic) energy",
+      "marks": 3
+    }
+  ],
+  "year": 2025,
+  "level": "higher",
+  "sourceMaterial": {
+    "kind": "source-illustration",
+    "label": "OFFICIAL QUESTION PAGE",
+    "title": "Official question page",
+    "pages": [
+      7
+    ],
+    "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+    "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
+}

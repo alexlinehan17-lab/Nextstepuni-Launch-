@@ -1,0 +1,18 @@
+{
+  "status": "Accepted original-source refinement after personal inspection; actual app views owed",
+  "proposalSha256": "806635f16b415872bb5ceedaa44d616b5f374fd188344b4a75d9f2ae46c8eaa0",
+  "cards": [
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q4-a-iv",
+    "pc-2025-hl-q4-a-v",
+    "pc-2025-hl-q5-a-v",
+    "pc-2025-hl-q5-a-vi"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "3c01d3f08229cf987cec6a6e6534068c7abbf3ff6586dfb1737b0b2109794f86",
+    "sheet-02.png": "7f21a8494da4006cfb9c557c96f71aee52b4ca5078eeec610a4cefb47088cb06",
+    "sheet-03.png": "0157a84c0ed97ff03e2fc6ac3e0dae0bb2ea936a0def1e07b30b1014b3b97316",
+    "sheet-04.png": "6eee19a78951e3b4454b07509b520380fd7f5aefaaeda96e6526ca2eddbe4765"
+  },
+  "finding": "All five source stacks personally inspected across sheets01–04. Exact Boyle setup, completeP/Vtable and prior plotting instruction retained; exact Ohm setup, complete battery/R/X/Y/Zcircuit, fullR/Vtable and prior plotting instruction retained. Each own ask complete. No clipped ink or retyped/reordered source values. Proof typography is not app-size acceptance."
+}

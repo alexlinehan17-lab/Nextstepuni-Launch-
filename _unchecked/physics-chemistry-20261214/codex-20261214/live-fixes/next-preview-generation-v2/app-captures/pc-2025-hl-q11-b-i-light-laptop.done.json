@@ -1,0 +1,20 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "e1a553f7a4815727a51e66bd44a0c3caf77bfdaf6ca10741df9ed88313e214e8",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5b8effbece43455b2f29e0c47cd6aa7e305760ce061e309229e6dfdfcf9912a9"
+  },
+  "card": "pc-2025-hl-q11-b-i",
+  "theme": "light",
+  "size": "laptop",
+  "logSha256": "f8e74a123dc85dfd70e1b6de4b02d79351a8c19ccaf1ba2b599fc0079feec8b0",
+  "images": {
+    "pc-2025-hl-q11-b-i-light-laptop-question.png": "b843c1461596405bf72c798aa24015d8c012e18077cc3451cf158141b9a41062",
+    "pc-2025-hl-q11-b-i-light-laptop-page.png": "5829bdba2d2b9b0f363f0df1443601ce1bda951317f9360f418a623974537bfd"
+  },
+  "scalarInteraction": null,
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

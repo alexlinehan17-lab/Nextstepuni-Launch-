@@ -1,0 +1,22 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "2061d2c7a1ddf495a93944828f2992aeceab1b2ac5ecabd132ae1a05d9bf923d",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5d3f7e8487ad4a3246fb1d5349f61877f8d3b8690427bd5456cbf9b3f4f6394d"
+  },
+  "card": "pc-2025-ol-q1-d",
+  "theme": "light",
+  "size": "phone",
+  "logSha256": "32220b31ce2223630bd42bfe64f1ee5bc37650d0021f50e2cf3fe17a098aad02",
+  "images": {
+    "pc-2025-ol-q1-d-light-phone-question.png": "5452ad430add58cc63f24cbb28fe6769695fc3c951244a6bfab852b143ea111a",
+    "pc-2025-ol-q1-d-light-phone-revealed.png": "1eaf9b7ccc14b8d87d4e4cb0995efa49b11de4b5e8c0effecfa701907af65249",
+    "pc-2025-ol-q1-d-light-phone-award-3.png": "c418028c8db1aa2c06152b12db6f7ca44272d6a56162ffa02e154f367ad61555",
+    "pc-2025-ol-q1-d-light-phone-award-6.png": "16024a366810c6e011f81792c84f06f47101d9f811e786a65f78124b61cce782"
+  },
+  "scalarInteraction": "Every permitted award, selected state, displayed score and reset checked",
+  "complexInteraction": null,
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

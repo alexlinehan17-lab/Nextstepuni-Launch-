@@ -15,7 +15,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Na Mg Al Zn Cu Ag",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -29,7 +29,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "5 × 9.8 = 49 (N)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -43,7 +43,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "150 × 3.5 = 525 (J)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -57,7 +57,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "for every action there is an equal and opposite reaction",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -71,7 +71,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "0 (°C)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -85,7 +85,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "physical property that changes measurable with temperature",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -99,7 +99,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "bending of light as it travels from one medium to another",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -113,7 +113,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "convex / converging",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -127,7 +127,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "fibre optics/ mirage etc.",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -141,7 +141,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "wavelength / λ",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -155,7 +155,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "direction of vibration perpendicular (parallel) to the direction of motion",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -169,7 +169,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -183,7 +183,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "change the voltage (of alternating current)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -197,7 +197,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "16+16 = 32 (µF)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -211,7 +211,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -225,7 +225,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "5 + 10 = 15 Ω",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -239,7 +239,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "12/15 = 0.8 A",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -253,7 +253,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "12 × 0.8 = 9.6 W",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -267,7 +267,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "150000/60 = 2500 W",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -281,7 +281,7 @@
       ],
       "totalMarks": 9,
       "criterionText": "value from graph ≈ 260 kPa",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -295,7 +295,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "s",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -309,7 +309,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "0.25 × 6.0 × 10²³ = 1.5 × 10²³",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -323,7 +323,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "can behave as both an acid and a base",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -337,7 +337,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "–log₁₀(0.1) = 1",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -351,7 +351,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Cu₂O",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -365,7 +365,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "heat change for a reaction depends only on initial and final states",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -379,7 +379,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "food flavouring/ food preservation/making esters",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -393,7 +393,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "ethanol, C₂H₅OH",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -407,7 +407,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "contains at least one carbon – carbon double (triple) bond",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -421,7 +421,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "joule / J",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -435,7 +435,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "265 × 9.8 = 2597 N",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -449,7 +449,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "vector quantities have a direction",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -463,7 +463,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "a = 8.5/18 = 0.472 m s ⁻²",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -477,7 +477,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "660 + 273 = 933 K",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -491,7 +491,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "diagram to show: at least one wave spreading out from the slit",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -505,7 +505,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "The scheme prints no answer for this part.",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -519,7 +519,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "magnification",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -533,7 +533,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "10 ÷ 2 = 5 (cm)",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -547,7 +547,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "leaf collapses",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -561,7 +561,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "330 + 330 = 660",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -575,7 +575,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "photoelectric effect",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -589,7 +589,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "diagram to show magnet, field lines and correct direction",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -603,7 +603,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Geiger counter",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -617,7 +617,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "5.6 × 120 = 672 m",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -631,7 +631,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "reverses direction( over time ) / suitable diagram",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -645,7 +645,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "voltage induced by a moving magnet",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -659,7 +659,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "time for half the nuclei in a sample to decay",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -673,7 +673,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "2.5 × 22.4 = 56L",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -687,7 +687,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -701,7 +701,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "potassium_copper_zinc",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -715,7 +715,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "6",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -729,7 +729,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "food flavouring etc.",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -743,7 +743,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "proton donor",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -757,7 +757,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -771,7 +771,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "correct structure",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -785,7 +785,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "acidic oxide / causes acid rain",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -799,7 +799,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "24.31 g /24",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -813,7 +813,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "120 ÷ 24.31 =4.94",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -827,7 +827,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "correct diagram",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -841,7 +841,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "hydrogen bonding/van der waals / dipole-dipole",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -855,7 +855,7 @@
       ],
       "totalMarks": 5,
       "criterionText": "rate of change of displacement / speed in a given direction / s ÷ t",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -869,7 +869,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Draw the structural formula of C₃H₆ (propene).",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -883,7 +883,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     },
@@ -897,7 +897,7 @@
       ],
       "totalMarks": 6,
       "criterionText": "evaporation / distillation",
-      "interaction": "Use visible award buttons only. Assert available labels and zero initial total; click every permitted value, assert aria-pressed and visible self-assessed total. Capture partial and full states. No React/internal state injection.",
+      "interaction": "Use visible award buttons only. Assert exact choices and unassessed initial guidance; explicitly choose zero, then every permitted award. Assert selected state and visible grading text; capture partial/full states and reset. No React/internal state injection.",
       "sourcePage": "Do not reopen unchanged paper/PDF for a scoring-only check. Source questions are separately compared/captured.",
       "status": "Prepared only; run after fresh compiled preview is committed and input hashes bound."
     }

@@ -1,0 +1,6 @@
+{
+  "status": "Prepared only; focused actual capture comparison required before continuation",
+  "sharedProbeUnchangedSha256": "5b8effbece43455b2f29e0c47cd6aa7e305760ce061e309229e6dfdfcf9912a9",
+  "localProbeSha256": "7c3f470f976e1e5e6eb7aeaabf32266e871696a6cf2722b16bc42561f16aa4e3",
+  "scope": "Only readiness after initial render/outside opened PDF dialog changes. Fonts ready, every visible image complete with positive natural width, motion finished, stable DOM geometry for three frames. Same real clicks/screenshot methods and existing server. No product/shared-tool change."
+}

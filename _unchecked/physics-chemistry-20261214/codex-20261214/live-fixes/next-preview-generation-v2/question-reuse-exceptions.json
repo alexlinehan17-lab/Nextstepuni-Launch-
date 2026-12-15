@@ -1,0 +1,17 @@
+{
+  "status": "Later actual-control inspection reopened this question presentation; old reuse receipt preserved",
+  "reuseReceiptSha256": "deb6255c63383739c59d384525571797b5a1a14a8f017a5b11fb7ce198509476",
+  "cards": {
+    "pc-2025-ol-q1-h": {
+      "finding": "Own printed question text too small on phone in actual90abcontrol views; full lens/rays complete. Prepare narrower original-text pieces, preserve whole lens and rerender/review after active frozen capture finishes.",
+      "evidencePairs": [
+        "pc-2025-ol-q1-h-light-award-3",
+        "pc-2025-ol-q1-h-light-award-6",
+        "pc-2025-ol-q1-h-light-revealed",
+        "pc-2025-ol-q1-h-dark-award-3",
+        "pc-2025-ol-q1-h-dark-award-6",
+        "pc-2025-ol-q1-h-dark-revealed"
+      ]
+    }
+  }
+}

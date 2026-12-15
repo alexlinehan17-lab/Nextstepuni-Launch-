@@ -1,0 +1,17 @@
+{
+  "status": "Approved linked candidate supersedes the old deferred144-card draft for future work; not generated or released",
+  "authoredPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/authored.json",
+  "authoredSha256": "28610fe79e8511dc39a0943a2cecbfd7d0db293d29ed901711c9e58e9402774c",
+  "ledgerPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/pc_2022_hl_deferred.py",
+  "ledgerSha256": "35b6c39384e852a973be0b0b40996eb897e379efb691eb4e0a3556ec577ba985",
+  "readerPatchPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/reader-linked-indicator.patch",
+  "readerPatchSha256": "6b06a7d29bfb375607e4fe542eaa5edf390ecd77e6da81a8dac17d1f01888c30",
+  "capturePlanPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/capture-plan.json",
+  "capturePlanSha256": "51d198a5893dfc064ce53fb6252f92fd183533b73e859244c6a74c1cd8e73539",
+  "filingPacketPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/independent-filings/deferred-linked/deferred-second-reading-input.json",
+  "filingPacketSha256": "3da4b5b2e4ed40dbe06bac8aa1f482510840fced4bbb2dac0fe107ef640d07c7",
+  "preservedHistoricalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/review-cards-current.json",
+  "preservedHistoricalSha256": "0b6d538a2aa36d31522530b7f6d1f77f8671e277fe2406c084282a33fd90fcc8",
+  "releaseOrder": "PR6, PR7, then deferred; live fixes follow",
+  "integration": "Rebase the deferred controls and narrow linked reader method onto the post-PR7 reader. Regenerate the five-file source/census wiring against that base. Do not copy the whole trial reader. Canonical regeneration, filing integration, existing5 plus linked3 compiled tests, current-design captures and ordinary CI/merge/deploy gates remain required."
+}

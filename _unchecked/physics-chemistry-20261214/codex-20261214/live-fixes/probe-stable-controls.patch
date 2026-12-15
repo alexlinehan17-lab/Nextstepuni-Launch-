@@ -1,0 +1,44 @@
+--- existing shared probe (unchanged)
++++ local stable-control probe
+@@ -18,7 +18,7 @@
+  * aria=<label> | wait=<text> | sleep=<ms> | scroll=<y> | key=<Key> | type=<text> | eval=<js> | settle |
+  * show=<text> | shot=<file> | full=<file> | whole=<file> (full, with every inner pane grown to its end).
+  */
+-import { launchChrome, Session } from './harness/lib.mjs';
++import { launchChrome, Session } from 'file:///Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/harness/lib.mjs';
+ import { existsSync, readFileSync } from 'node:fs';
+ import { execFileSync } from 'node:child_process';
+ 
+@@ -91,6 +91,32 @@
+   await s.send('Fetch.enable', { patterns: [{ urlPattern: '*/exam-figures/*', requestStage: 'Request' }] });
+   await s.goto(src);
+   await s.settle({ extra: 1500 });
++  // The initial render and open PDF readers retain the normal network settle.
++  // Later local control states wait for fonts, visible images and stable layout
++  // rather than unrelated network activity. Uses the same screenshot methods.
++  const normalSettle = s.settle.bind(s);
++  s.settle = async (options = {}) => {
++    if (await s.exists('.mb-source-reader-dialog')) return normalSettle(options);
++    await s.eval('document.fonts.ready.then(() => true)');
++    await s.wait('[...document.images].filter(i => __cap.visible(i)).every(i => i.complete && i.naturalWidth > 0)',
++      { timeout: 10000, poll: 100, label: 'visible source images completely loaded' });
++    await s.eval('__cap.finishMotion()');
++    await s.eval(`(async () => {
++      const sample = () => [...document.querySelectorAll('body, .mb-session-workspace, .mb-criterion, .mb-mark-btn, img')]
++        .filter(e => e.tagName === 'BODY' || __cap.visible(e))
++        .map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(v => Math.round(v * 10)); });
++      let previous = '', stable = 0;
++      for (let i = 0; i < 50; i++) {
++        await new Promise(resolve => requestAnimationFrame(() => setTimeout(resolve, 50)));
++        const current = JSON.stringify(sample());
++        stable = current === previous ? stable + 1 : 0;
++        if (stable >= 3) return true;
++        previous = current;
++      }
++      throw Error('Control layout did not stabilise');
++    })()`);
++    await s.sleep(Math.min(options.extra ?? 200, 500));
++  };
+   for (const step of steps) {
+     const cut = step.indexOf('=');
+     const name = cut < 0 ? step : step.slice(0, cut);

@@ -1,0 +1,23 @@
+{
+  "binding": {
+    "commit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "planSha256": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "scriptSha256": "2061d2c7a1ddf495a93944828f2992aeceab1b2ac5ecabd132ae1a05d9bf923d",
+    "interactionHelperSha256": "2602bfe91cf9d199584d2da6a5586c3bb81d17a74e0df47b2494b28bd5d16090",
+    "probeSha256": "5d3f7e8487ad4a3246fb1d5349f61877f8d3b8690427bd5456cbf9b3f4f6394d"
+  },
+  "card": "pc-2025-ol-q10-c-iii",
+  "theme": "light",
+  "size": "phone",
+  "logSha256": "d0b383bf0b943fb6fa09482fc8df79b06b77cb592e4ade9d95414e5bd5de3372",
+  "images": {
+    "pc-2025-ol-q10-c-iii-light-phone-question.png": "ea23ae86aae6b1e49b70ea834b7512bd8f6e1af5fc667814cba2eabd417985c0",
+    "pc-2025-ol-q10-c-iii-light-phone-revealed.png": "73cc7ec8de6e9e708535fbdedb93ae1bc11df3915879df27e8355c1ea6739bcf",
+    "pc-2025-ol-q10-c-iii-light-phone-alternative-4.png": "e78d41ac2b68ffcd1d46359ec2d4b62e354a8f5449034c9d0a6bda86d80864d5",
+    "pc-2025-ol-q10-c-iii-light-phone-full-route-1.png": "e5b61a1d12d56a792409f190f45da80c8b9b27673b7730a55afed72fff9ccafa",
+    "pc-2025-ol-q10-c-iii-light-phone-alternative-after-full.png": "e78d41ac2b68ffcd1d46359ec2d4b62e354a8f5449034c9d0a6bda86d80864d5"
+  },
+  "scalarInteraction": null,
+  "complexInteraction": "Visible full/alternative routes, published intermediate totals and reset checked",
+  "status": "Captured and DOM checks passed; personal visual review owed"
+}

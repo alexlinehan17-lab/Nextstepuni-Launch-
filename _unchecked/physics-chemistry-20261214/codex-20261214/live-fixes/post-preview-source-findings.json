@@ -1,0 +1,33 @@
+{
+  "status": "Proposed source-only refinement; boundary/personal source/app checks owed",
+  "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+  "cards": [
+    "pc-2025-hl-q10-b-iv"
+  ],
+  "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC023ALP000EV.pdf",
+  "sourceSha256": "023befb99ad2121d977a8db9754654361624bd7a850ccc551425c9ecb80619a1",
+  "previousChoice": {
+    "regions": [
+      [
+        12,
+        0.0358,
+        0.2064,
+        0.9212,
+        0.4656
+      ],
+      [
+        12,
+        0.1394,
+        0.5796,
+        0.5443,
+        0.601
+      ]
+    ],
+    "why": "Preserve complete two-cell source context/diagrams. Tighten only the own cathode question to its original ink bounds so its lettering is readable on a phone; whole-section24marks remains excluded."
+  },
+  "capturedPairHashes": {
+    "light": "5c155806051c9353a458b7eefe3ebdd68b8cb60abb5c7b1fb7715a43ba65a329",
+    "dark": "a2d4892249a06e457fd691e7662789dad312ab39b54642ea1cd8713e90912e9d"
+  },
+  "limits": "Do not mutate active preview, accepted67composition or its bound capture inputs. Apply only after successful source proof and complete frozen capture run."
+}

@@ -1,0 +1,63 @@
+{
+  "pc-2025-hl-q10-b-iv": {
+    "regions": [
+      [
+        12,
+        0.0919,
+        0.207838,
+        0.491666,
+        0.226841
+      ],
+      [
+        12,
+        0.48948,
+        0.207838,
+        0.877296,
+        0.226841
+      ],
+      [
+        12,
+        0.139578,
+        0.225225,
+        0.551661,
+        0.244228
+      ],
+      [
+        12,
+        0.549566,
+        0.225225,
+        0.866649,
+        0.244228
+      ],
+      [
+        12,
+        0.13958,
+        0.242613,
+        0.2796,
+        0.261615
+      ],
+      [
+        12,
+        0.166325,
+        0.268409,
+        0.487215,
+        0.461995
+      ],
+      [
+        12,
+        0.539296,
+        0.268409,
+        0.866906,
+        0.461995
+      ],
+      [
+        12,
+        0.1394,
+        0.5796,
+        0.5443,
+        0.601
+      ]
+    ],
+    "why": "Actual phone review of90ab confirms own ask is readable but shared introductory text is still small. Preserve every original introductory word and both complete labelledcells, fitting exact text runs and each whole cell separately. Own3markask/scoring unchanged."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "One canonical source-context delta passed; original-crop/app checks still owed",
+  "card": "pc-2025-hl-q6-b-v",
+  "sittingCards": 173,
+  "unchangedCards": 172,
+  "coveredParts": 172,
+  "before": {
+    "id": "pc-2025-hl-q6-b-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2025-hl-q6-b-v",
+    "section": "I",
+    "questionRef": "2025 HL Q6(b)(v)",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "quantum (packet) of light (electromagnetic) energy",
+        "marks": 3
+      }
+    ],
+    "year": 2025,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2025-hl-q6-b-v-paper",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "after": {
+    "id": "pc-2025-hl-q6-b-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2025-hl-q6-b-v",
+    "section": "I",
+    "questionRef": "2025 HL Q6(b)(v)",
+    "stem": "Under certain conditions photons cause electrons to be released from the surface of a metal.",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "quantum (packet) of light (electromagnetic) energy",
+        "marks": 3
+      }
+    ],
+    "year": 2025,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "readerSha256": "2e7d99e919cdab2eb62fe22485e048917e161cbb35d1ce9e9a6ecdd325a3de61",
+  "baseCardsSha256": "6ffd5c9ce113adc2850f89e77295f9eeba037b4152bcf256ee7ebdc782b7d84f",
+  "sourceProposalSha256": "544b0c716a082bf204d9261810cd6209e1c0672c8937ce42c06735f85f1a3f81",
+  "scoringUnchanged": true
+}
