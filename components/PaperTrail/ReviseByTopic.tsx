@@ -327,9 +327,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   //    is a plain row into the full paper. ──
   if (subjectId && subtopicId) {
     const years = new Set(questions.map(q => q.year));
-    const referenceEntries = examTopicTaxonomyFor(subjectId)?.topics
-      .find(topic => topic.id === subtopicId)?.officialQuestionKeys.length ?? 0;
-    const referenceOnly = questions.length === 0 && referenceEntries > 0;
+    // A topic on the course that no printed paper has asked (an oral, a project): it is listed, and it says so plainly.
+    const neverAsked = questions.length === 0;
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
     const inYear = yearFilter === 'all' ? questions : questions.filter(q => q.year === yearFilter);
@@ -347,10 +346,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           <div className="ta-topic-copy">
             <p className="t-label">{subjectLabel(subjectId)} · {eyebrowLevel ?? CATEGORY_LABEL[categoryOf(subjectId) as string] ?? 'Topic Atlas'}</p>
             <h2 ref={headingRef} tabIndex={-1} className="t-title outline-none">{topicLabel(subtopicId)}</h2>
-            {referenceOnly ? (
-              <p aria-live="polite" className="t-sub">
-                {referenceEntries} reference entr{referenceEntries === 1 ? 'y' : 'ies'} · official source files pending
-              </p>
+            {neverAsked ? (
+              <p className="t-sub">No past paper questions are filed under this topic.</p>
             ) : shown.length === questions.length ? (
               <p className="t-sub ta-record" aria-label={`${questions.length} questions across ${years.size} years, marking scheme beneath each`}>
                 <b>{questions.length} {questions.length === 1 ? 'question' : 'questions'}</b>, asked in <b>{years.size} of the last {totalYears} years</b>
@@ -399,11 +396,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
         {subjectId === 'politics-and-society' && <Button className="ta-politics" onClick={() => setPoliticsView('tasks')}>Browse individual practice tasks</Button>}
 
         <div className="ta-years-list">
-          {referenceOnly ? (
-            <p className="t-meta ta-note">
-              This reference topic is retained, but its official question material is not available in the local SEC corpus yet.
-            </p>
-          ) : shown.length === 0 ? (
+          {neverAsked ? null : shown.length === 0 ? (
             <p className="t-meta ta-note">
               No questions match that filter. <TextButton onClick={() => { setLevelFilter('all'); setYearFilter('all'); }}>Show all</TextButton>
             </p>
