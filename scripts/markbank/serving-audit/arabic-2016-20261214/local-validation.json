@@ -503,7 +503,7 @@
     "eslint.log": "fa6cc69eddbd16b02848af2d48de85f7b5ee9a2e5caccf1ce681c2f9675a64e2",
     "parity.log": "f6f9bc0c00df3e09eaaa18947f0cdd5130e9f1aed14aee006d9c930f204b382d"
   },
-  "visualReview": "Partial: card chunks0/12 and reader chunks000/004/008 accepted. Five corrected chunk6 captures and selected-state checks queued; remaining175-card/42-binding plan still owed.",
+  "visualReview": "163 of 175 cards formally accepted; all 170 unaffected cards personally reviewed; all 42 source readers accepted. Five corrected extraction cards require fresh four-mode review.",
   "remoteChecks": "not started",
   "releaseReady": false,
   "scoringComponentsRevision": {
@@ -523,6 +523,36 @@
       "eslint.log": "51bf2af91e849d138bd8305592a96ecbfbc7f910e2a359e0fe99c50da15bdd91"
     },
     "affectedTestsPassed": 171,
-    "applicableDeckTestsPassed": 109
+    "applicableDeckTestsPassed": 109,
+    "supersededBy": "extractionNoteRevision: five extraction answers keep single three-mark awards; 65 genuine vowel allocations retained"
+  },
+  "extractionNoteRevision": {
+    "validatedAt": "2026-12-15T07:47:34.070302+00:00",
+    "status": "affected build, tests, deck checks, typechecks and lint passed; five replacement captures pending",
+    "changedCards": [
+      "ara-2023-ol-q11-a",
+      "ara-2023-ol-q11-b",
+      "ara-2023-ol-q11-c",
+      "ara-2023-ol-q11-d",
+      "ara-2023-ol-q11-e"
+    ],
+    "otherAuthoredRecordsExact": 745,
+    "genuineVowelAllocationRows": 65,
+    "affectedTestsPassed": 172,
+    "applicableDeckTestsPassed": 109,
+    "sourceReviewPacketSha256": "4226c1abfb2d41d081c9720752aecc44b89aab9d065d82191a551410266a04f2",
+    "authorParitySha256": "1946da2d38d17120e9535a2d8778611b7be64103e9f336e9d158239e0fd2f8cb",
+    "authoredSha256": "2f04aedd1e821c1a3de33e3f75298df78cc96e07e5d22694e7abe5ff42a9a638",
+    "phaseLogs": {
+      "build.log": "3d67ba5512eaa528e1d9360fbde30eb787489ab6c98026b8feea335a23da1e61",
+      "pins.log": "ebbbf14842fb36dda7fcc28d0d18ea83a3b2037521440cbc841d10b2b21621da",
+      "parity.log": "bab7db045221ef5f18aa8bfdbadf4c95f1ef5ff726c0c14e4d7cb9cb35ffbdf1",
+      "tests.log": "f0b7e9dd771c6079b832189f74bb085da4593eb53c22b29104df16cdeeb39a5e",
+      "deck-tests.log": "226d915a129bf6ca8abf1d01375a3a10680c0957b77ec9aa76b3e24d40f540a7",
+      "typecheck.log": "91654d78f7a6dfe93aa900912b544873a38dd96b449620ca6c5a049a8fe0d13d",
+      "typecheck-test.log": "805d213613a18b9337c9e79fc680e81022c1847081460f7298da7640c2a9aa65",
+      "eslint.log": "6349eb695d771ebcebb6355833f894da721fdc63b33f05b164e62fa3ecb6eeed"
+    },
+    "scope": "Only the five extraction-note cards changed. Prior unrelated source, font, asset, filing and generator checks remain valid."
   }
 }

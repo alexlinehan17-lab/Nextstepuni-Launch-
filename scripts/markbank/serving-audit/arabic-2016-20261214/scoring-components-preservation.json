@@ -75,5 +75,12 @@
   ],
   "unchangedRecords": 680,
   "onlyChanges": "Existing full-answer point rows become criterion rows with literal source-labelled2+1 parts; all wording, notes, source attachments, IDs, filings and total marks are unchanged.",
-  "correctedAuthoredSha256": "e0be646a2e2f18b9a3aed2299b2bf0071ca8615464b654b3dd5cd6bc59920301"
+  "correctedAuthoredSha256": "e0be646a2e2f18b9a3aed2299b2bf0071ca8615464b654b3dd5cd6bc59920301",
+  "supersededBySourceScopeRevision": {
+    "file": "extraction-note-2023.json",
+    "sha256": "4226c1abfb2d41d081c9720752aecc44b89aab9d065d82191a551410266a04f2",
+    "currentAuthoredSha256": "2f04aedd1e821c1a3de33e3f75298df78cc96e07e5d22694e7abe5ff42a9a638",
+    "genuineVowelAllocations": 65,
+    "fiveExtractionAnswersRemainSinglePoints": true
+  }
 }

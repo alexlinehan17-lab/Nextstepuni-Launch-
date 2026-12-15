@@ -571,7 +571,19 @@ class Author:
             component_matches = [labels for phrases, labels in component_sources
                                  if all(phrase in source_note for phrase in phrases)]
             assert len(component_matches) <= 1, (ref, notes)
+            if (year, level, ask.question) == (2023, 'ol', 11):
+                # The scheme puts its vowel note under extraction Q11 (printed p12).
+                # Keep the quoted conflict and the priced answer; do not move it to Q12.
+                assert not underlined and 'استخرج' in stem and component_matches, ref
+                self.cards[-1]['rows'][0]['contextNote'] += (
+                    ' The paper asks for words or grammatical forms from the quotation, '
+                    'not a vowel ending and its justification. The scheme prints the quoted '
+                    'allocation note under Question 11, alongside three marks for each '
+                    'extraction answer. This card keeps that three-mark award without '
+                    'inventing separate vowel or justification marks.')
+                component_matches = []
             if component_matches:
+                assert underlined, (ref, 'A vowel allocation must belong to a vowel ask')
                 criterion = self.cards[-1]['rows'][0]
                 assert marks == 3 and criterion['kind'] == 'point', (ref, criterion)
                 ending_label, reason_label = component_matches[0]

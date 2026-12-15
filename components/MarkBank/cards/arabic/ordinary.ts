@@ -8299,7 +8299,7 @@ export const CARDS: SecCard[] = [
     questionText: "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(أ) مضاف إليه.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "عيوب الناس", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "point", verbatim: "عيوب الناس", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks." },
     ],
   } as SecCard,
   {
@@ -8312,7 +8312,7 @@ export const CARDS: SecCard[] = [
     questionText: "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ب) فعل الشرط.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "نَظَرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "point", verbatim: "نَظَرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks." },
     ],
   } as SecCard,
   {
@@ -8325,7 +8325,7 @@ export const CARDS: SecCard[] = [
     questionText: "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ج) حرف عطف.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "ف_ ثم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "point", verbatim: "ف_ ثم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks." },
     ],
   } as SecCard,
   {
@@ -8338,7 +8338,7 @@ export const CARDS: SecCard[] = [
     questionText: "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(د) اسم إشارة مبني على الفتح.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "ذاك", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "point", verbatim: "ذاك", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks." },
     ],
   } as SecCard,
   {
@@ -8351,7 +8351,7 @@ export const CARDS: SecCard[] = [
     questionText: "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ه) جواب الشرط.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "criterion", verbatim: "انكرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
+    { id: "r-1", kind: "point", verbatim: "انكرَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks." },
     ],
   } as SecCard,
   {

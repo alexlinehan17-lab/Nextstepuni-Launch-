@@ -11291,36 +11291,10 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "criterion",
+            "kind": "point",
             "verbatim": "عيوب الناس",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "parts": [
-              {
-                "id": "vowel",
-                "verbatim": "ending accent",
-                "marks": 2,
-                "permittedMarks": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "id": "justification",
-                "verbatim": "justification",
-                "marks": 1,
-                "permittedMarks": [
-                  0,
-                  1
-                ]
-              }
-            ]
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -11369,36 +11343,10 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "criterion",
+            "kind": "point",
             "verbatim": "نَظَرَ",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "parts": [
-              {
-                "id": "vowel",
-                "verbatim": "ending accent",
-                "marks": 2,
-                "permittedMarks": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "id": "justification",
-                "verbatim": "justification",
-                "marks": 1,
-                "permittedMarks": [
-                  0,
-                  1
-                ]
-              }
-            ]
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -11447,36 +11395,10 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "criterion",
+            "kind": "point",
             "verbatim": "ف_ ثم",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "parts": [
-              {
-                "id": "vowel",
-                "verbatim": "ending accent",
-                "marks": 2,
-                "permittedMarks": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "id": "justification",
-                "verbatim": "justification",
-                "marks": 1,
-                "permittedMarks": [
-                  0,
-                  1
-                ]
-              }
-            ]
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -11525,36 +11447,10 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "criterion",
+            "kind": "point",
             "verbatim": "ذاك",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "parts": [
-              {
-                "id": "vowel",
-                "verbatim": "ending accent",
-                "marks": 2,
-                "permittedMarks": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "id": "justification",
-                "verbatim": "justification",
-                "marks": 1,
-                "permittedMarks": [
-                  0,
-                  1
-                ]
-              }
-            ]
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -11603,36 +11499,10 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "criterion",
+            "kind": "point",
             "verbatim": "انكرَ",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
-            "permittedMarks": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "parts": [
-              {
-                "id": "vowel",
-                "verbatim": "ending accent",
-                "marks": 2,
-                "permittedMarks": [
-                  0,
-                  2
-                ]
-              },
-              {
-                "id": "justification",
-                "verbatim": "justification",
-                "marks": 1,
-                "permittedMarks": [
-                  0,
-                  1
-                ]
-              }
-            ]
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."

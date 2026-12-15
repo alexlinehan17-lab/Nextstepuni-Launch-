@@ -1,0 +1,432 @@
+{
+  "at": "2026-12-15T07:28:51.643899+00:00",
+  "finding": "The scheme prints a vowel/justification allocation under extraction Q11. The paper asks for five extractions and the scheme prices each at three marks. Q12 has vowel answers but no printed allocation note.",
+  "resolution": "Preserve every source string and three-mark award; show the source conflict explicitly and retain each extraction answer as a single point. Do not transfer or invent an allocation for Q12.",
+  "source": [
+    {
+      "file": "examiner-reports/arabic/papers/2023-ol-paper.pdf",
+      "sha256": "c5e1f09a98fc5c8d64bc58ae92b0efb0afa2db427b417af215feb902812a42c5",
+      "physicalPages": [
+        9
+      ]
+    },
+    {
+      "file": "examiner-reports/arabic/schemes/2023-ol.pdf",
+      "sha256": "9ea0dd475c5f4f83ad4dfdba6fdbcca0ee96a8aa109187fb7f0ee9daf9144de6",
+      "physicalPages": [
+        14,
+        15
+      ]
+    }
+  ],
+  "viewedImages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-release/scoring-components/source-2023-ol-paper-p9.png",
+      "sha256": "6b4bb899b2f11afdf9fbd84301b63f505da1ac6b05dd6861fcca4937b3569c21",
+      "personallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-release/scoring-components/source-2023-ol-scheme-p14.png",
+      "sha256": "8f46e0e6d3c756ca0b0c53529a53e1df27796a80ba44699f082937753021ac1d",
+      "personallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-release/scoring-components/source-2023-ol-scheme-p15.png",
+      "sha256": "19a7b78655144fa43ab4702bb97dbc0b786d8fadbda2790d27fe1d6f81d54906",
+      "personallyViewed": true
+    }
+  ],
+  "changes": {
+    "ara-2023-ol-q11-a": {
+      "before": {
+        "id": "ara-2023-ol-q11-a",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-a",
+        "questionRef": "2023 OL Q11(a)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(أ) مضاف إليه.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "criterion",
+            "verbatim": "عيوب الناس",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2023-ol-q11-a",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-a",
+        "questionRef": "2023 OL Q11(a)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(أ) مضاف إليه.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "عيوب الناس",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      }
+    },
+    "ara-2023-ol-q11-b": {
+      "before": {
+        "id": "ara-2023-ol-q11-b",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-b",
+        "questionRef": "2023 OL Q11(b)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ب) فعل الشرط.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "criterion",
+            "verbatim": "نَظَرَ",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2023-ol-q11-b",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-b",
+        "questionRef": "2023 OL Q11(b)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ب) فعل الشرط.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "نَظَرَ",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      }
+    },
+    "ara-2023-ol-q11-c": {
+      "before": {
+        "id": "ara-2023-ol-q11-c",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-c",
+        "questionRef": "2023 OL Q11(c)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ج) حرف عطف.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "criterion",
+            "verbatim": "ف_ ثم",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2023-ol-q11-c",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-c",
+        "questionRef": "2023 OL Q11(c)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ج) حرف عطف.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "ف_ ثم",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      }
+    },
+    "ara-2023-ol-q11-d": {
+      "before": {
+        "id": "ara-2023-ol-q11-d",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-d",
+        "questionRef": "2023 OL Q11(d)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(د) اسم إشارة مبني على الفتح.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "criterion",
+            "verbatim": "ذاك",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2023-ol-q11-d",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-d",
+        "questionRef": "2023 OL Q11(d)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(د) اسم إشارة مبني على الفتح.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "ذاك",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      }
+    },
+    "ara-2023-ol-q11-e": {
+      "before": {
+        "id": "ara-2023-ol-q11-e",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-e",
+        "questionRef": "2023 OL Q11(e)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ه) جواب الشرط.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "criterion",
+            "verbatim": "انكرَ",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2023-ol-q11-e",
+        "subjectId": "arabic",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-e",
+        "questionRef": "2023 OL Q11(e)",
+        "questionText": "\"من نظر في عيوب الناس فأنكرها ثم رضيها لنفسه فذاك الأحمق بعينه.\" استخرج من القول السابق:\n(ه) جواب الشرط.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "انكرَ",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\" The paper asks for words or grammatical forms from the quotation, not a vowel ending and its justification. The scheme prints the quoted allocation note under Question 11, alongside three marks for each extraction answer. This card keeps that three-mark award without inventing separate vowel or justification marks."
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
+      }
+    }
+  },
+  "allOther745RecordsExact": true
+}

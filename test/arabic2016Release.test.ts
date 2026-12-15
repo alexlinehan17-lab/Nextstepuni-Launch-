@@ -14,7 +14,7 @@ const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(
 
 describe('Arabic 2016 source-reviewed release', () => {
   it('lets the student claim the printed two-mark ending and one-mark explanation independently', () => {
-    expect(vowelAllocations.sourceCases).toHaveLength(70);
+    expect(vowelAllocations.sourceCases).toHaveLength(65);
     const cards = new Map([...HIGHER, ...ORDINARY].map(card => [card.id, card]));
     for (const source of vowelAllocations.sourceCases) {
       const card = cards.get(source.id);
@@ -31,6 +31,32 @@ describe('Arabic 2016 source-reviewed release', () => {
           [`${row.id}:justification`]: justification,
         }), `${source.id}: ending ${vowel}, explanation ${justification}`).toBe(vowel + justification);
       }
+    }
+  });
+
+  it('keeps the extraction answers as three-mark points and discloses the misplaced vowel note', () => {
+    const cards = ORDINARY.filter(card => /^ara-2023-ol-q11-[a-e]$/.test(card.id));
+    expect(cards).toHaveLength(5);
+    for (const card of cards) {
+      if (!isPointCard(card)) throw new Error(`Missing extraction point: ${card.id}`);
+      expect(card.totalMarks, card.id).toBe(3);
+      expect(card.rows, card.id).toHaveLength(1);
+      const row = card.rows[0];
+      expect(row.kind, card.id).toBe('point');
+      expect(row.marks, card.id).toBe(3);
+      expect(row.parts, card.id).toBeUndefined();
+      expect(row.permittedMarks, card.id).toBeUndefined();
+      expect(row.contextNote, card.id).toContain('2 marks allocated for each ending accent and 1 mark for the justification');
+      expect(row.contextNote, card.id).toContain('The paper asks for words or grammatical forms from the quotation');
+      expect(row.contextNote, card.id).toContain('without inventing separate vowel or justification marks');
+    }
+    // Q12 has its own complete vowel answers; the scheme does not print this split there.
+    const next = ORDINARY.filter(card => /^ara-2023-ol-q12-[a-e]$/.test(card.id));
+    expect(next).toHaveLength(5);
+    for (const card of next) {
+      if (!isPointCard(card)) throw new Error(`Missing Q12 answer: ${card.id}`);
+      expect(card.rows[0].parts, card.id).toBeUndefined();
+      expect(card.rows[0].contextNote, card.id).not.toContain('2 marks allocated');
     }
   });
 
