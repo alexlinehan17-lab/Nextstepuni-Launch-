@@ -1,0 +1,30 @@
+{
+  "status": "Canonical in-memory trial accepted;2 exact source-context repairs;170 other cards and all scoring unchanged",
+  "cards": 172,
+  "coveredParts": 183,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q5(b)(v)": {
+      "stem": [
+        "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+        "Draw a graph, on graph paper, to show the relationship between t and θ."
+      ]
+    },
+    "Q6(b)(iii)": {
+      "stem": [
+        "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+        "Draw a graph, on graph paper, to represent this data."
+      ]
+    }
+  },
+  "changedCards": [
+    "pc-2026-hl-q5-b-v",
+    "pc-2026-hl-q6-b-iii"
+  ],
+  "limits": "Source-only trial;170 other cards and all rows/totals exact. All rows/figures/totals unchanged; original source crops restore complete context. Active preview unchanged; final canonical generation and revised app views owed."
+}

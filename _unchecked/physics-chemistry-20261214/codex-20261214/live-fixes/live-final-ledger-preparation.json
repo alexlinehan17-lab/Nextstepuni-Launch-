@@ -5,14 +5,18 @@
     "app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
     "app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
     "booklet-authoring-trial.json": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
-    "live-final-expected-cards.json": "14637c7c0f7d573b2b8af8f451659fc02699dc99ba67d8ffc1856391ab5abed0",
+    "live-final-expected-cards.json": "8636e4679df74aba8de1ad450065831d085b378fd29ea498817c57d2b6db1382",
     "app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
     "app-athlete-context-trial.json": "73ab3ed1c28ddfa80f9e2d2dafefca5d15f811d43106e86bde594a5c95d84ed7",
     "app-pressure-graph-context-trial.json": "ac31aec1e2e90ed2af88390b870eed81a31f2977d96c18ce4db8e96a4e46658f",
     "app-point-charge-context-trial.json": "ca0a80b5c1c84f05fbf99f918d520d9dcf5e087c8a3b6f5640be599d4e628910",
     "app-housing-picture-trial.json": "481556185976c2364f7fb8b747c7f2e2cb1e144a6d6d9e48327c9c1a5f27ed0d",
     "app-electrolyte-context-trial.json": "9e7c799d9858fa4154204e3c95d9ad61ca250a05129757356929204280611869",
-    "app-2026-context-trial.json": "1d323dfe98afa213174771ca54d178795e502154b80771ad8817ecd40d95d3e5"
+    "app-2026-context-trial.json": "1d323dfe98afa213174771ca54d178795e502154b80771ad8817ecd40d95d3e5",
+    "app-thermal-nuclear-circuit-trial.json": "07d6abc809d6cf00904d7b5c443bc1cf5bdc973bc4a7ef33f54bc9509e17d4dd",
+    "app-interference-titration-gas-trial.json": "7ec9a6c70c64324a3e8023a257fe94a7cc2340bc08bf8c98ba4fd3cfc240995f",
+    "next-source-composition.json": "4fb48311da6934f862e188142f281b1f215c0b4102835996a50d7bce419e46a4",
+    "app-electrical-gas-table-trial.json": "b063366dc33c97119c817c5e5999cde4c82e9966b48c80adac8c480ef6aadede"
   },
   "ledgerBaselines": {
     "scripts/markbank/authoring/pc_2025_hl.py": {
@@ -25,17 +29,19 @@
     },
     "scripts/markbank/authoring/pc_2026_hl.py": {
       "sha256": "14c7880f9c2a8521972628624c755d0827408d938babf4d6021fb909140e5028",
-      "changedLedgerEntries": 28
+      "changedLedgerEntries": 29
     },
     "scripts/markbank/authoring/pc_2026_ol.py": {
       "sha256": "2d4cb3e1505e8928231654fb2a086b4eea79afc4f680fb839d07f656e906e6e1",
       "changedLedgerEntries": 28
     }
   },
-  "changedLedgerEntries": 108,
-  "expectedCardChanges": 102,
+  "changedLedgerEntries": 109,
+  "expectedCardChanges": 103,
   "scoringFieldsUnchanged": true,
-  "overridesSha256": "902b639a62f6fb0e9dbd411d0ac833679fa2a48f3308e7200bb7906404f5402a",
-  "patchSha256": "4990ee769d76d33f1420ac08df8fa782fef5f07da1deac16d133a407c74859f0",
-  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app40 source refinements compose74cuts;38removals and2activefigure bounds remain separately source-bound; the old masked Q12(d)(iii) figure is superseded by a complete printed-source stack. Scoring/complete-row-text repairs and the pending thermal/nuclear/circuit proposals are not in this source-only patch. Active preview unchanged."
+  "overridesSha256": "ccf6dee549d264569e223e2dc592933154d42226bd4f9e1c8ccf97dc6294f176",
+  "patchSha256": "e09084f5892726988157ed5863fddeb48baa5e4a1aaedae93001318ce310fd81",
+  "sourceRefinementStacks": 67,
+  "combinedHandCuts": 82,
+  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. The accepted source-composition receipt binds the crop refinements;37removals and2activefigure bounds remain separately source-bound. The old masked Q12(d)(iii) figure is superseded by a complete printed-source stack. Scoring/complete-row-text repairs remain separate from this source-only patch. Active preview unchanged."
 }

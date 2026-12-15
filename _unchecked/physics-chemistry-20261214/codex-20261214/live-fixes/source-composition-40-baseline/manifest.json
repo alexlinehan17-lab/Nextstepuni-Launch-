@@ -1,0 +1,12 @@
+{
+  "app-refined-expected-live-cards.json": "6011bf8439fe1f7632e59bb6cc95f9269b2625cb3e4cba7f1a95ec7cf5049e83",
+  "live-final-expected-cards.json": "14637c7c0f7d573b2b8af8f451659fc02699dc99ba67d8ffc1856391ab5abed0",
+  "app-refined-page-choices.json": "8d0938f762f90922c25a7107528c7b2aa2f052207388f82035b7e892ad69bb41",
+  "app-refinement-composition.json": "076408f70f845d49ce12eb08ce1b6a3648dd17c5a294d5d6d876c76916d5c2de",
+  "app-latest-context-composition.json": "839d4c537fb9d08716a4387ea559712f35fea1ce66a0bbff5bfab74053acaaae",
+  "live-final-source-composition.json": "51c6020506a74aa8940dd9eba7a2b91214616c5e9dd75840b602e0f4ce6f770b",
+  "app-refinements-preparation-receipt.json": "87c469c3bfe7f24287a612be088a609e19d6aab1c0f6d171552f022331bb4b61",
+  "live-final-ledger-overrides.json": "902b639a62f6fb0e9dbd411d0ac833679fa2a48f3308e7200bb7906404f5402a",
+  "live-final-ledgers.patch": "4990ee769d76d33f1420ac08df8fa782fef5f07da1deac16d133a407c74859f0",
+  "live-final-ledger-preparation.json": "33a64f1694943bfe5a3f24e10ab9c09b64f54d423850ab800454798c9512ace9"
+}

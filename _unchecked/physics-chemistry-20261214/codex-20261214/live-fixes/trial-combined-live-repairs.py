@@ -86,6 +86,20 @@ for name in ['reader-live-repairs.patch', 'reader-booklet-attachment.patch']:
     inputs[name] = sha(O / name)
     code = apply_exact_patch(code, O / name)
 
+# The two restored multiline table cells must also reach the generated scheme
+# proof. The first compiled-deck test caught their omission from that proof.
+# Extend only the personally source-reviewed 2025 Ordinary Q12(b)(i) menu.
+old_join = """                if r.get('joined') and self.year <= 2022:
+                    self.md_extra.extend(opts)
+"""
+new_join = """                if r.get('joined') and (self.year <= 2022 or (
+                        self.year == 2025 and self.level == 'ol' and not self.deferred
+                        and u.label == 'Q12(b)(i)' and i == 1)):
+                    self.md_extra.extend(opts)
+"""
+assert code.count(old_join) == 1
+code = code.replace(old_join, new_join)
+
 source = bound('live-final-ledger-overrides.json')
 expected = {c['id']: c for c in bound('live-final-expected-cards.json')}
 assert len(expected) == 640
@@ -206,11 +220,16 @@ for year, level, is_deferred in [(2025, 'hl', False), (2025, 'ol', False),
     sitting = module.Sitting(year, level, deferred=is_deferred)
     leaves, missing, bad = sitting.check_census()
     key = f'{year}-{level}' + ('-deferred' if is_deferred else '')
+    if (year, level, is_deferred) == (2025, 'ol', False):
+        matching_options = expected['pc-2025-ol-q12-b-i']['rows'][0]['group']['options']
+        assert len(matching_options) == 7 and all(option in sitting.md_extra for option in matching_options)
     actual.update({c['id']: c for c in sitting.cards})
     censuses[key] = {'cards': len(sitting.cards), 'coveredParts': len(leaves),
                      'missing': missing, 'badTotals': bad, 'problems': sitting.problems}
 all_expected = {**expected, **regression, **deferred}
 report = {'status': 'Diagnostic', 'readerBaseSha256': sha(reader), 'inputs': inputs,
+          'generatedReaderSha256': hashlib.sha256(code.encode()).hexdigest(),
+          'trialScriptSha256': sha(Path(__file__)),
           'cards': len(actual), 'liveCards': len(expected), 'scoringControlCards': len(scoring_ids),
           'matchingTextCards': 1, 'regression2013Cards': len(regression), 'deferredCards': len(deferred),
           'censuses': censuses, 'added': sorted(actual.keys() - all_expected.keys()),

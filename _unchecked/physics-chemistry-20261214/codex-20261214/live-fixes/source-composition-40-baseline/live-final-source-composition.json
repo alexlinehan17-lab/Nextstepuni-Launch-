@@ -1,0 +1,26 @@
+{
+  "status": "Source preparation only; final canonical generation, shared cutter fix, complete revised app views and all release gates required",
+  "cards": 640,
+  "changedFromOriginal": 102,
+  "unchangedFromOriginal": 538,
+  "bookletAttachmentCards": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ],
+  "expectedCardsSha256": "14637c7c0f7d573b2b8af8f451659fc02699dc99ba67d8ffc1856391ab5abed0",
+  "bookletAuthoringTrialSha256": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
+  "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
+  "activePreview": "unchanged859a",
+  "combinedHandCuts": 74,
+  "combinedPictureRemovals": 38,
+  "pictureRemovalTrialSha256": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
+  "scoringScope": "All rows/totals remain exact in this source-only expectation; successful titration/table trials and newly audited controls are separate, unapplied work.",
+  "sourceRefinementStacks": 40,
+  "latestContextCompositionSha256": "839d4c537fb9d08716a4387ea559712f35fea1ce66a0bbff5bfab74053acaaae",
+  "housingAttachmentTrialSha256": "481556185976c2364f7fb8b747c7f2e2cb1e144a6d6d9e48327c9c1a5f27ed0d",
+  "electrolyteContextTrialSha256": "9e7c799d9858fa4154204e3c95d9ad61ca250a05129757356929204280611869",
+  "context2026TrialSha256": "1d323dfe98afa213174771ca54d178795e502154b80771ad8817ecd40d95d3e5",
+  "supersededQuestionFigure": "pc-2026-hl-q12-d-iii: old masked image replaced by complete original printed-source stack; old figure proof is not final acceptance"
+}

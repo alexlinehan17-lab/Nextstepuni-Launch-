@@ -1,0 +1,34 @@
+{
+  "purpose": "Isolated app preview only; NEVER MERGE",
+  "baseCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "cards": 4209,
+  "liveCards": 640,
+  "changedFromPreviousPreview": 97,
+  "sourceHashes": {
+    "scripts/markbank/authored/physics-and-chemistry.json": "b14077fc1121ca8aa88f1201be4539cb0bf601de4773d558206fb61a329ac533",
+    "components/MarkBank/cards/physics-and-chemistry/higher.ts": "b9de648ddbe582e140247252c7f8a8a176f39722b16d708e8aa46c9c6fda5168",
+    "components/MarkBank/cards/physics-and-chemistry/ordinary.ts": "36c340dd7332d4f4d5b91c24308b0d2ec2a87e471eb6572611bfb4166891a83e",
+    "components/MarkBank/cards/pictures/physics-and-chemistry.json": "9c30f803b626880fa8b393e4ee6841f5586b518c78aa5edee235c0249577218a",
+    "components/MarkBank/figures-physics-and-chemistry.json": "8a00b88d32b50e44e2726e93d9538c212699f7aae5b711dd4dcb6b9a69a74898",
+    "examiner-reports/physics-and-chemistry/schemes/2025-ol.md": "487fa73c96c6fa0f035a013f541a59be236b517425c191e45d7193657be3c62c"
+  },
+  "inputs": {
+    "combined-live-repairs-trial.json": "ee01a49dcb48fb77e2a7d80d2076380a97707a0108536d721af9c504e99bc7c6",
+    "combined-live-repairs-cards.json": "6ffd5c9ce113adc2850f89e77295f9eeba037b4152bcf256ee7ebdc782b7d84f",
+    "combined-live-repairs-ledger-overrides.json": "682cd6e17b5527e4831ace488c748795dd6eec38943765b34924cfb10a8fd722",
+    "pc_all-combined-live-trial.py": "2e7d99e919cdab2eb62fe22485e048917e161cbb35d1ce9e9a6ecdd325a3de61",
+    "app-refined-page-choices.json": "7491a5fef0a48247d424029ae857ad5b428c243fd0767df54cea754bb65c7a91",
+    "live-final-picture-removals.json": "4f0b4068e60da57a813b5174b67069127a0b87394c3d2959cb652fe9f18aa74b",
+    "next-source-composition.json": "4fb48311da6934f862e188142f281b1f215c0b4102835996a50d7bce419e46a4",
+    "physicsChemistryLiveAwards.test.ts": "77735b20139783a1cdcde90a64e70d609c13672a304ad21efaa0e9465d94c833",
+    "physicsChemistry2025TitrationAwards.test.ts": "3d940bda9d05bb98ee14711c9daa30d31eb52a3f5b3a1aff6989c663dfdcd5d6",
+    "scheme-proof-recovery.json": "88d6170fab6a61a61a99686ed15b9058f470b3aef5b029363bb65adf495ac746"
+  },
+  "excludedBookletBindings": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ],
+  "limits": "Conditional caps, filing, four booklet views and final release/main integration remain. Actual source/control views and a separate explicit review commit are still owed."
+}

@@ -69,3 +69,55 @@ Preparedcombinedliveauthoring trial79048 throughheavy: composes acceptedsource o
 
 
 06:14 UTC: Prepared physicsChemistryLiveAwards.test.ts against final compiled CARDS, with no row overlay or filesystem-plan imports:63scalar checks,9route checks,2formula-combination checks,1C-label deduction,1matching-table check over128selections plus duplicate/invalid selections. This is NOT run against the current pre-fix deck and is not a pass claim. Existing two2025titration tests stay separate. Final-awards-test-preparation.json binds expected sourceplans.
+
+
+### 06:23 UTC continuation — combined trial passed
+
+79048 exit0: combined authoring trial933cards passesexactly, including640live with75distinctcontrolrepairs+matchingtext+accepted40-stacksourcecomposition,1492013HL unchanged,144deferred unchanged, allsixcensuses clean. Productionwriteguard/indexpreserved. Artifacts combined-live-repairs-trial/cards/ledger-overrides.json,pc_all-combined-live-trial.py,reader-combined-live-trial.patch. This proves composition only, not fullfiguregeneration/finalcompileddeck/app/filing/caps/booklet/releaseapproval. No repeatneeded unlessacceptedinputschange.72496actualprecaution scorer1/1passed.
+
+30983 first8-stackthermal/nuclear/circuit sourcecheck stoppedontiny standalonepartlabels/oneword, before authoring. Preservedfirstattemptproposal/log. Corrected14tinyfragments byjoining adjacent same-original-line regions, queued52194; nofinalacceptanceyet. Prepared12furtherinterference/titration/gascrops andthreeHLstemrepairs, queued51359. OriginalHL8/11,OL2/12/14personallyseen. Newcontextrepairs:Q6dvfullprecedingwavelengthask;Q9cii fullaverage-volumeinstruction;Q9cv restoreDescribehowtodanglingdilutionfragment. No scoringchange.
+
+85359 prepared224pairs; all224nowpersonallyinspected/recorded:98accepted126revision/reopened,448deviceviews. Light/darkgroup12/13findings agree. Remainingactualcapturegroups14–17 still70083; active859a immutable. 67564pusheduncheckedbackup308232a4b3511a012ca08647cab58cc95d86e9e1,467projectfiles519helpers,nevermerge. It predatescorrectedthermalproposal/new12cropbatch/latest32pairreviews; do notclaimlatestbackupcomplete.
+
+
+### 2026-12-15 06:46 UTC — source/app continuation
+
+19378 collected0, prepared240pairs;51359 collected1:12cropstacks boundaryclean but two long concatenated ledgerstems failed original-source lift. Firstattemptproposal/trial/logpreserved. Corrected only segmentation at existing originalledger passageboundaries, identical joinedtext;36270collected0:172cards183parts,threeexactstemrepairs169othersexact/scoringunchanged. All12sourcesheets personallyinspected andaccepted.
+
+52194thermal8batch previouslycollected0; sixsourcesheets nowallpersonallyinspected andaccepted.4724glassblocksourceproofcollected0;onesheetpersonallyinspected,fullray/normal/A/B/C/30°/19.5°context andownask,noinkcut. Acceptedapp-source refinements61total; these21lateststacksnotyetincomposed40-stackexpectedcards/patch. Original61proposalsimmutable.
+
+43287collected0(lognamedlive-app-pairs-0648.logdespiteactualstart06:38):256pairsready,all256personallyinspected/recorded:118accepted138revision/reopened,512deviceviews. Latest16pairsof2026OLQ5/Q6 foundfivecardsneedingrepair:Q5aivmissingfullprior3-hourinstruction;Q5bi flattenedwordbank;Q5bii/iii tinyowntext;Q6ci tinymatchingprose/bank. Originalpaper6/8personallyseen. Fourprecisesourcecrops andtwoauthoreddeltasqueued70179throughheavy,loglive-app-electrical-gas-table.log. Q5bi pictureTrue/page6withdrawsoneoriginalremovalwhenaccepted; Q5aivaddsfulloriginalprioriiiask.148cards149parts,146othersexact expected,NO resultyet. Do not claimtheseaccepted.
+
+Preparedcompose-next-source-refinements.pywithfrozen40-stackbaseline/source-composition-40-baseline. It nowrequires65acceptedstacksincludingpendingelectrical/gas,6newstemchanges/1restoredattachment; notrun. compose-final-ledger-overrides.pyextendedwithtyped2026HL/OLtrialinputsandboundexpectedcount,notrun. Existingcomposed40-stackdata/933cardcombinedpassunchanged. Reruncombinedtrialonlyafteracceptedinputsarecomposed. Snapshothelperincludesnewreceiptdirectories/frozenbaseline; latestpushedbackupstill308232a4b3511a012ca08647cab58cc95d86e9e1,doesnotinclude thischeckpoint.
+
+70083stillimmutable859a;16groupscompleted,remaining17/18captures. Noactivepreviewmutation/newgeneratorrun. Nextpreviewmayincorporateacceptedsource+75controlsforactualcompileddeck/UIchecks onlyaftercurrentcapturesfinish; booklet4andwholecapsremainheldforsharedowner. Existingfinalcompiled76tests+2titrationpreparedbutnotrun.
+
+Lastcompactsharedgatecheck06:35:allfourindependentfilingfilesabsent,bookletworkunchanged03:17,releasequeueunchanged04:41;PCyieldtoEnglishafter595/596stands.21.5GiBfree100percentAC. NoSECcalls,agents,terminalprompts,mainrefresh,CIduplicationorPR6releaseclaim.
+
+06:50 UTC: Prepared generate-next-isolated-preview.py, notexecuted. Requires all18oldcapturemarkers/all274personallyreviewedpairs, latestacceptedcombinedtrialSHA andmatching sourcecomposition. Isolated859abranchonly; builds75controlrepairs+acceptedsource whileomittingfourpendingbookletbindings, regenerates4sittings/PNG/deck/cuts, comparesall4209cardsandunrelatedcuts/UI, checks76+2finalcompiledtests. Exactreaderpatchisforthispreviewonly,neverapplywholeoverfuturepostPR7/deferredrelease. AddedgeneratedReaderSha256/trialScriptSha256bindingtothenextnecessarycombinedtrial; existing933passnotrerun. Lastcompactgatecheck06:50unchanged,nostartedreviewfilesorbooklet/capfix.
+
+
+### 2026-12-15 07:13 UTC — complete first preview review and next build
+
+All 274 laptop/phone pairs personally inspected and hash-bound (548 question views): 132 accepted, 142 requiring revision or reopened. The final two reaction crops passed source-boundary checks and personal source-sheet inspection. Accepted app source refinements now 67, composing 82 hand-cut choices and 37 removals. Source-only expected changes remain 100 without booklet / 103 with booklet; 109 minimal ledger entries. No scoring changes in that source-only composition.
+
+59725 collected exit0, but its radiation-context proposal is withdrawn as a no-op: before and expected cards were identical and all four actual views contain the full alpha sentence. Original diagnostics preserved; corrected receipt reports zero actual changes. Not included in composition.
+
+50462 collected exit0: updated combined canonical trial passes all 933 cards, including 75 controlled live scoring repairs, all 149 preserved 2013HL cards and all 144 current deferred cards, with six clean censuses. Original 40-stack combined proof preserved separately. Job17283 is now generating the next isolated preview through heavy.sh; writers/deck completed, pictures in progress at last compact read. Collect without rerunning. Final compiled76+2 tests and actual revised source/control views remain owed. Do not edit the running generator or its bound inputs. Preview branch remains NEVER MERGE.
+
+Prepared prepare-next-app-plan.py and capture-next-preview-group.py: bind actual committed deck/cuts/PNG/UI, capture changed questions and newly restored source pages, press every scalar award through visible controls, assert selected state and displayed score. Complex route/table interactions remain separate. Helpers are syntax checked but not yet run. No automatic visual acceptance from matching hashes.
+
+Last compact external-gate check: PR6 26 third readings, PR7 328 second readings, deferred144 second readings and organic23 thirds all still absent. Booklet cutter/shared caps response absent; release queue unchanged04:41, PC yielded to English after595/596. No PR6 main refresh, new CI watcher, SEC requests, helper agents or duplicate terminal prompts. Resource check20.9GiB free,100percent AC. Latest completed unchecked backup remains308232a; next checkpoint backup still needed.
+
+
+### 2026-12-15 07:22 UTC — compiled preview saved, actual controls starting
+
+17283 first preview build completed writers/deck/cuts but tests stopped before execution on unsupported --minWorkers. 85121 resumed only tests with --maxWorkers=1:77/78 passed; matching-table test caught card2025OLQ12bi dropped because complete D/F strings were missing from generated scheme provenance. The source-read region options were correct, but pc_all._rows appended joined options only for years<=2022. No test expectations were weakened.
+
+11977 collected0: narrow guarded addition for only2025OLQ12(b)(i) row1 exports all seven source-read options to scheme proof;933-card combined trial still exact, all six censuses clean. Previous67-stack trial/code preserved atcombined-67-first-proof. 39425 recovery collected0, generated undernext-preview-generation-v2 with explicit hash-bound starting state. Rebuilt affected2025OLwriter/deck/cuts and tests, retained three unaffected writer proofs. All4209 authored IDs present in actual compiled decks,zero drops;78/78 compiled tests pass. SharedUI920filehashes unchanged.82handcut geometries exact including holes and valid sourceIndex-1 for unattached printed question;37removals absent;unrelatedcut/choice changes zero.
+
+Preview commit 90ab70798de64a201668c7244c4f01b0b77de357 pushed onwip/pc-live-preview-20261215;21explicitfiles,trackedtreeclean,NEVER MERGE. This is actual-app review only,not finalrelease. MainPR6 branch103c remains untouched. Booklet4bindings omitted pending sharedcutter;wholecaps andfiling gates remainheld.
+
+Prepared/frozen app-plan has141capture cards in18groups:138neednewquestionviews,64scalarcases and12route/deduction/matching cases,66exact question/rendering/asset reuse candidates backedby earlierpersonalobservations.25new/changed original-page dialogs are included;unchanged dialogs not reopened. capture-next-preview-group.py andnext_preview_interactions.py use visible controls/read-onlyDOMassertions, all4device/theme states,partial/full/reset and exclusive routes. Pilotgroup0 queued as95747 throughheavy;collect once. No app/control acceptance yet. Do not edit plan/runner/module whilequeued.
+
+Snapshot helper expanded to include new receipts and prior failure proof. Next uncheckedbackup toqueue;308232a stilllastcompleted until its successor succeeds.

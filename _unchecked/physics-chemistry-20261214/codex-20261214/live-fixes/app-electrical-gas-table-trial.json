@@ -1,0 +1,29 @@
+{
+  "status": "Canonical in-memory trial accepted;2 exact source-context repairs;146 other cards and all scoring unchanged",
+  "cards": 148,
+  "coveredParts": 149,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q5(a)(iv)": {
+      "stem": [
+        "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode.",
+        "Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day.",
+        "For the remainder of each day (21 hours) the television is in standby mode."
+      ]
+    },
+    "Q5(b)(i)": {
+      "picture": true,
+      "picturePage": 6
+    }
+  },
+  "changedCards": [
+    "pc-2026-ol-q5-a-iv",
+    "pc-2026-ol-q5-b-i"
+  ],
+  "limits": "Source-only trial;146 other cards and all rows/totals exact. All rows/figures/totals unchanged; original source crops restore complete context. Active preview unchanged; final canonical generation and revised app views owed."
+}

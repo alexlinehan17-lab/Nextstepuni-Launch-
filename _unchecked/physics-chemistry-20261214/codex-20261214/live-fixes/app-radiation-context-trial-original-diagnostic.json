@@ -1,0 +1,22 @@
+{
+  "status": "Canonical in-memory trial accepted;1 exact source-context repair;147 other cards and all scoring unchanged",
+  "cards": 148,
+  "coveredParts": 149,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q6(d)(vi)": {
+      "stem": [
+        "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      ]
+    }
+  },
+  "changedCards": [
+    "pc-2026-ol-q6-d-vi"
+  ],
+  "limits": "Source-only trial;147 other cards and all rows/totals exact. All rows/figures/totals unchanged; original source crops restore complete context. Active preview unchanged; final canonical generation and revised app views owed."
+}

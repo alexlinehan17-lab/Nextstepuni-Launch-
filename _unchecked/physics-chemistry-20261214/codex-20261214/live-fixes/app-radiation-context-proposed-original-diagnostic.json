@@ -1,0 +1,78 @@
+{
+  "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+  "sourceSha256": "08801d402ab61a8be985dc460656419231cc026298eb2c3c6d7154700cf84cb7",
+  "sourceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper8.png",
+  "sourceImageSha256": "a79478af70a95b8e97365eb1d7dc503f6db4948d9fd65d24fb6606de4dff1b33",
+  "sourceReview": "Originalpaper8 personally inspected; the full preceding alpha-particle sentence is necessary for two other types. Own12markask andallrows preserved. Lightphone inspected; otherappviews remainowed.",
+  "ledgerOverrides": {
+    "Q6(d)(vi)": {
+      "stem": [
+        "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      ]
+    }
+  },
+  "before": {
+    "pc-2026-ol-q6-d-vi": {
+      "id": "pc-2026-ol-q6-d-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-6",
+      "conceptId": "2026-ol-q6-d-vi",
+      "section": "I",
+      "questionRef": "2026 OL Q6(d)(vi)",
+      "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
+      "questionText": "State two other types of nuclear radiation.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "beta",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "gamma",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    }
+  },
+  "expected": {
+    "pc-2026-ol-q6-d-vi": {
+      "id": "pc-2026-ol-q6-d-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-6",
+      "conceptId": "2026-ol-q6-d-vi",
+      "section": "I",
+      "questionRef": "2026 OL Q6(d)(vi)",
+      "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
+      "questionText": "State two other types of nuclear radiation.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "beta",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "gamma",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "combined-live-repairs-trial.json": "aa7bbe93d787eb8d6ecfeef10bdc06a4776713ae0b6906d207cdae0123b6a010",
+  "combined-live-repairs-cards.json": "536338f83c6846377703e380ed696adf1ba0ad6cd8d06c58a66069134f1312b9",
+  "combined-live-repairs-ledger-overrides.json": "34dc87741d33ebff78a5ab4fad18a5781523f772ffed21b7ff621ffc96c88ef2",
+  "pc_all-combined-live-trial.py": "f771190ede2088da4bd124ac2d477df4343c4e094566454b10b7f06cd9da99c3",
+  "reader-combined-live-trial.patch": "4bcd69f520b235783dc44951db90938a29a1ecc2ec089e36a35a93a089fc4325"
+}

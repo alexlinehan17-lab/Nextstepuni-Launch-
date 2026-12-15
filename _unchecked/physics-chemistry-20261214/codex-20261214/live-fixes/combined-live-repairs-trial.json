@@ -4,8 +4,8 @@
   "inputs": {
     "reader-live-repairs.patch": "8bff644ce474a89475265bb246ee0708a627c146b16227345f17d457fd15de74",
     "reader-booklet-attachment.patch": "aab8161d5fda4f242fd35ef23af0fa7e7beb1326450e242cadd79e20541f5d8b",
-    "live-final-ledger-overrides.json": "902b639a62f6fb0e9dbd411d0ac833679fa2a48f3308e7200bb7906404f5402a",
-    "live-final-expected-cards.json": "14637c7c0f7d573b2b8af8f451659fc02699dc99ba67d8ffc1856391ab5abed0",
+    "live-final-ledger-overrides.json": "ccf6dee549d264569e223e2dc592933154d42226bd4f9e1c8ccf97dc6294f176",
+    "live-final-expected-cards.json": "8636e4679df74aba8de1ad450065831d085b378fd29ea498817c57d2b6db1382",
     "live-scalar-awards-trial.json": "b41f067278a91de0ad035fa89fb1d99fac9da185f6a470c70bb63d4868be665c",
     "live-scalar-awards-cards.json": "f3fb87f9843c52dbb378b7f4da5a4f5df99f5d21437b52a6da0b80250a73652e",
     "live-alternative-awards-trial.json": "374e1f9766dedaba4dcdfdb807037436ec234ac4c1626f139d04893d231239b3",
@@ -17,6 +17,8 @@
     "app-matching-table-rows-trial.json": "a9a24f222dffcb80996875b95bd333a156a556880740b31a4effbcc4b468e18a",
     "app-matching-table-card.json": "fc5da79902a01d92a103249d109b29c77d080654b3c2cd2500da1f57198c9932"
   },
+  "generatedReaderSha256": "2e7d99e919cdab2eb62fe22485e048917e161cbb35d1ce9e9a6ecdd325a3de61",
+  "trialScriptSha256": "d26b200f3ff30b544a7b6803a49981af8628f00cf54f3de2a7e45571d7ccf141",
   "cards": 933,
   "liveCards": 640,
   "scoringControlCards": 75,

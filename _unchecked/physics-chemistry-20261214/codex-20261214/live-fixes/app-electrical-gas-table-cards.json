@@ -1,0 +1,84 @@
+{
+  "pc-2026-ol-q5-a-iv": {
+    "id": "pc-2026-ol-q5-a-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-12",
+    "conceptId": "2026-ol-q5-a-iv",
+    "section": "I",
+    "questionRef": "2026 OL Q5(a)(iv)",
+    "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day. For the remainder of each day (21 hours) the television is in standby mode.",
+    "questionText": "Calculate the total number of kilowatt hours (kW h) consumed by the television in one day.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "0.0005 × 21 = 0.0105 (kWh)",
+        "marks": 4
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "0.273 + 0.0105 = 0.2835 (kWh)",
+        "marks": 2
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q5-b-i": {
+    "id": "pc-2026-ol-q5-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-8",
+    "conceptId": "2026-ol-q5-b-i",
+    "section": "I",
+    "questionRef": "2026 OL Q5(b)(i)",
+    "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two",
+    "questionText": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 15,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "two / product / inversely / square / distance",
+        "marks": null,
+        "group": {
+          "claimMax": 5,
+          "perOption": 7,
+          "options": [
+            "two",
+            "product",
+            "inversely",
+            "square",
+            "distance"
+          ],
+          "perOptionSteps": [
+            7,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  }
+}

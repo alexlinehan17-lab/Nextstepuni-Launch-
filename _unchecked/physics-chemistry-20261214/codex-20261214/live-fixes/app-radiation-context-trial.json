@@ -1,0 +1,21 @@
+{
+  "status": "Withdrawn no-op diagnostic: no source-context repair",
+  "cards": 148,
+  "coveredParts": 149,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q6(d)(vi)": {
+      "stem": [
+        "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      ]
+    }
+  },
+  "changedCards": [],
+  "limits": "Original diagnostic counted proposed IDs without checking an actual field delta. Before and expected cards are identical; no authoring repair and no composition input. Job 59725 collected exit0.",
+  "actualChangedCards": 0
+}

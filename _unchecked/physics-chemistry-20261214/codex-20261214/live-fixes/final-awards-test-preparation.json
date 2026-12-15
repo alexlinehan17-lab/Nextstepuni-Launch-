@@ -1,5 +1,5 @@
 {
-  "status": "Prepared only; run against final compiled release deck, not the current pre-fix deck",
+  "status": "78 tests passed against fresh isolated compiled preview (76 in this suite and 2 titration tests). Final release integration remains owed.",
   "file": "physicsChemistryLiveAwards.test.ts",
   "sha256": "77735b20139783a1cdcde90a64e70d609c13672a304ad21efaa0e9465d94c833",
   "scalarCards": 63,
@@ -11,5 +11,7 @@
     "live-alternative-awards-plan.json": "fb4f1a0ddd7df8138d37e85b5d94044ed146e588d2e1bf6f3a0a720eb30f5996",
     "live-precaution-awards-plan.json": "41e5bce649c566651c2a10591203874271a9f58b0a27c736009467a51aa0c5c4",
     "app-matching-table-card.json": "fc5da79902a01d92a103249d109b29c77d080654b3c2cd2500da1f57198c9932"
-  }
+  },
+  "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+  "compiledTestLogSha256": "82f375f9163a3d21026001e1ffaae3d09ed34472ff64d77c628e0dc2d8b666f1"
 }

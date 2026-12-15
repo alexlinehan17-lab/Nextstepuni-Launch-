@@ -1,0 +1,39 @@
+{
+  "status": "Canonical in-memory trial accepted;3 exact source-context repairs;169 other cards and all scoring unchanged",
+  "cards": 172,
+  "coveredParts": 183,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q6(d)(v)": {
+      "stem": [
+        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+        "Calculate the wavelength of the light."
+      ]
+    },
+    "Q9(c)(ii)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH."
+      ]
+    },
+    "Q9(c)(v)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³.",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      ]
+    }
+  },
+  "changedCards": [
+    "pc-2026-hl-q6-d-v",
+    "pc-2026-hl-q9-c-ii",
+    "pc-2026-hl-q9-c-v"
+  ],
+  "limits": "Source-only trial;169 other cards and all rows/totals exact. All rows/figures/totals unchanged; original source crops restore complete context. Active preview unchanged; final canonical generation and revised app views owed."
+}

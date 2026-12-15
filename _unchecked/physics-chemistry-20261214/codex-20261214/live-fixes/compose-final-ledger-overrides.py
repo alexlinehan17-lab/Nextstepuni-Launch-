@@ -21,7 +21,9 @@ inputs = ['ledger-lift-trial.json', 'app-refinement-trial.json',
           'live-final-expected-cards.json', 'app-titration-picture-removal-trial.json',
           'app-athlete-context-trial.json', 'app-pressure-graph-context-trial.json',
           'app-point-charge-context-trial.json', 'app-housing-picture-trial.json',
-          'app-electrolyte-context-trial.json', 'app-2026-context-trial.json']
+          'app-electrolyte-context-trial.json', 'app-2026-context-trial.json',
+          'app-thermal-nuclear-circuit-trial.json', 'app-interference-titration-gas-trial.json',
+          'next-source-composition.json', 'app-electrical-gas-table-trial.json']
 lift = read(O / inputs[0])
 assert not lift['misses']
 overrides = copy.deepcopy(lift['overrides'])
@@ -29,10 +31,13 @@ graphs = read(O / inputs[1])
 photons = read(O / inputs[2])
 booklet = read(O / inputs[3])
 picture = read(O / inputs[5])
-extras = [read(O / name) for name in inputs[6:-2]]
-electrolyte = read(O / inputs[-2])
-context2026 = read(O / inputs[-1])
-for result in (graphs, photons, booklet, picture, electrolyte, context2026, *extras):
+extras = [read(O / name) for name in inputs[6:10]]
+electrolyte = read(O / inputs[10])
+context2026 = read(O / inputs[11])
+later_hl = [read(O / name) for name in inputs[12:14]]
+composition = read(O / inputs[14])
+later_ol = read(O / inputs[15])
+for result in (graphs, photons, booklet, picture, electrolyte, context2026, later_ol, *extras, *later_hl):
     assert 'accepted' in result['status'].lower(), result['status']
     assert not result['differences'] and not result['censusMissing'] and not result['badTotals'] and not result['problems']
 for sitting, extra in [('2025-hl', graphs['ledgerOverrides']),
@@ -40,7 +45,8 @@ for sitting, extra in [('2025-hl', graphs['ledgerOverrides']),
                        ('2025-ol', picture['ledgerOverrides']),
                        ('2026-ol', booklet['ledgerOverrides']),
                        ('2026-hl', electrolyte['ledgerOverrides']),
-                       ('2026-hl', context2026['ledgerOverrides'])] + [('2025-ol', result['ledgerOverrides']) for result in extras]:
+                       ('2026-hl', context2026['ledgerOverrides']),
+                       ('2026-ol', later_ol['ledgerOverrides'])] + [('2025-ol', result['ledgerOverrides']) for result in extras] + [('2026-hl', result['ledgerOverrides']) for result in later_hl]:
     for label, delta in extra.items():
         overrides.setdefault(sitting, {}).setdefault(label, {}).update(copy.deepcopy(delta))
 
@@ -86,7 +92,8 @@ for card in expected:
         assert card[key] == prior[key], (card['id'], key)
     if card != prior:
         changed.append(card['id'])
-assert len(changed) == 102
+assert len(changed) == composition['changedFromOriginal']['live-final-expected-cards.json']
+assert sha(O / 'live-final-expected-cards.json') == composition['outputs']['live-final-expected-cards.json']
 out = O / 'live-final-ledger-overrides.json'
 out.write_text(json.dumps(minimal, ensure_ascii=False, indent=2) + '\n')
 patch = O / 'live-final-ledgers.patch'
@@ -96,6 +103,8 @@ receipt = {'status': 'Source patch prepared only; shared support, final generati
            'ledgerBaselines': baselines, 'changedLedgerEntries': sum(map(len, minimal.values())),
            'expectedCardChanges': len(changed), 'scoringFieldsUnchanged': True,
            'overridesSha256': sha(out), 'patchSha256': sha(patch),
-           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app40 source refinements compose74cuts;38removals and2activefigure bounds remain separately source-bound; the old masked Q12(d)(iii) figure is superseded by a complete printed-source stack. Scoring/complete-row-text repairs and the pending thermal/nuclear/circuit proposals are not in this source-only patch. Active preview unchanged.'}
+           'sourceRefinementStacks': composition['sourceStacks'],
+           'combinedHandCuts': composition['combinedCuts'],
+           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. The accepted source-composition receipt binds the crop refinements;37removals and2activefigure bounds remain separately source-bound. The old masked Q12(d)(iii) figure is superseded by a complete printed-source stack. Scoring/complete-row-text repairs remain separate from this source-only patch. Active preview unchanged.'}
 (O / 'live-final-ledger-preparation.json').write_text(json.dumps(receipt, indent=2) + '\n')
 print(json.dumps(receipt, indent=2))

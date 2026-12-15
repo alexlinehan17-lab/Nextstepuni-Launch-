@@ -1,0 +1,74 @@
+{
+  "status": "Combined canonical in-memory trial accepted; source/scoring compose; 2013 and deferred cards exact",
+  "readerBaseSha256": "f7e4d763ba863322017315b445151ccc5a23f2d7686f5f99ec16dfe6837943b6",
+  "inputs": {
+    "reader-live-repairs.patch": "8bff644ce474a89475265bb246ee0708a627c146b16227345f17d457fd15de74",
+    "reader-booklet-attachment.patch": "aab8161d5fda4f242fd35ef23af0fa7e7beb1326450e242cadd79e20541f5d8b",
+    "live-final-ledger-overrides.json": "902b639a62f6fb0e9dbd411d0ac833679fa2a48f3308e7200bb7906404f5402a",
+    "live-final-expected-cards.json": "14637c7c0f7d573b2b8af8f451659fc02699dc99ba67d8ffc1856391ab5abed0",
+    "live-scalar-awards-trial.json": "b41f067278a91de0ad035fa89fb1d99fac9da185f6a470c70bb63d4868be665c",
+    "live-scalar-awards-cards.json": "f3fb87f9843c52dbb378b7f4da5a4f5df99f5d21437b52a6da0b80250a73652e",
+    "live-alternative-awards-trial.json": "374e1f9766dedaba4dcdfdb807037436ec234ac4c1626f139d04893d231239b3",
+    "live-alternative-awards-cards.json": "d7fa7d0a94a08456ac613dfc8a0e53144b5cf40977cdcb287e736e0a33bbc534",
+    "live-precaution-awards-trial.json": "9a9aeba4fbdbb438a4cb3b102c93a89b8ead4c948b36484f3a428671bb5b9ee5",
+    "live-precaution-awards-cards.json": "57c8a75e22bf58d938d17326251c343bce7c6c58ee9c63660afdd22e0ff5e3b6",
+    "live-titration-scoring-trial.json": "9325b2ae48c5a06ac69d45e0cc7045051b483854b9337ccec50c2fdce525d4f8",
+    "live-titration-scoring-cards.json": "bcb8de52635def5159944b0c7f4da625776f1131af792c52eba388081cbb393b",
+    "app-matching-table-rows-trial.json": "a9a24f222dffcb80996875b95bd333a156a556880740b31a4effbcc4b468e18a",
+    "app-matching-table-card.json": "fc5da79902a01d92a103249d109b29c77d080654b3c2cd2500da1f57198c9932"
+  },
+  "cards": 933,
+  "liveCards": 640,
+  "scoringControlCards": 75,
+  "matchingTextCards": 1,
+  "regression2013Cards": 149,
+  "deferredCards": 144,
+  "censuses": {
+    "2025-hl": {
+      "cards": 173,
+      "coveredParts": 172,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2025-ol": {
+      "cards": 147,
+      "coveredParts": 147,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-hl": {
+      "cards": 172,
+      "coveredParts": 183,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-ol": {
+      "cards": 148,
+      "coveredParts": 149,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2013-hl": {
+      "cards": 149,
+      "coveredParts": 95,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2022-hl-deferred": {
+      "cards": 144,
+      "coveredParts": 95,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    }
+  },
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "limits": "In-memory composition only. Figures reuse reviewed metadata, not regenerated PNGs. Whole-card caps and two graph-rule interpretations remain pending with shared owner. Final filing, booklet cutter, compiled deck, revised app views and release gates remain."
+}

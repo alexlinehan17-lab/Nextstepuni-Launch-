@@ -516,9 +516,16 @@
       "picture": true,
       "topic": "physics-and-chemistry-1-2"
     },
+    "Q5(b)(v)": {
+      "stem": [
+        "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+        "Draw a graph, on graph paper, to show the relationship between t and θ."
+      ]
+    },
     "Q6(b)(iii)": {
       "stem": [
-        "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21"
+        "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+        "Draw a graph, on graph paper, to represent this data."
       ],
       "picture": true,
       "topic": "physics-and-chemistry-7-6"
@@ -555,7 +562,8 @@
     },
     "Q6(d)(v)": {
       "stem": [
-        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below."
+        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+        "Calculate the wavelength of the light."
       ],
       "picture": true,
       "topic": "physics-and-chemistry-5-5"
@@ -575,7 +583,8 @@
     "Q9(c)(ii)": {
       "stem": [
         "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
-        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH."
       ],
       "picture": true,
       "topic": "physics-and-chemistry-8-2"
@@ -599,7 +608,7 @@
     "Q9(c)(v)": {
       "stem": [
         "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
-        "a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³.",
+        "Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³.",
         "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
       ],
       "picture": true,
@@ -661,6 +670,7 @@
     "Q5(a)(iv)": {
       "stem": [
         "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode.",
+        "Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day.",
         "For the remainder of each day (21 hours) the television is in standby mode."
       ],
       "picture": false
@@ -669,9 +679,10 @@
       "stem": [
         "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
       ],
-      "picture": false,
+      "picture": true,
       "topic": "physics-and-chemistry-6-8",
-      "keepStem": true
+      "keepStem": true,
+      "picturePage": 6
     },
     "Q5(b)(ii)": {
       "stem": [

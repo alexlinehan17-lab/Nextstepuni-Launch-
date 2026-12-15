@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "scripts/markbank/pictures/verify.py"
+  ],
+  "inputs": {
+    "combined-live-repairs-trial.json": "ee01a49dcb48fb77e2a7d80d2076380a97707a0108536d721af9c504e99bc7c6",
+    "combined-live-repairs-cards.json": "6ffd5c9ce113adc2850f89e77295f9eeba037b4152bcf256ee7ebdc782b7d84f",
+    "combined-live-repairs-ledger-overrides.json": "682cd6e17b5527e4831ace488c748795dd6eec38943765b34924cfb10a8fd722",
+    "pc_all-combined-live-trial.py": "2e7d99e919cdab2eb62fe22485e048917e161cbb35d1ce9e9a6ecdd325a3de61",
+    "app-refined-page-choices.json": "7491a5fef0a48247d424029ae857ad5b428c243fd0767df54cea754bb65c7a91",
+    "live-final-picture-removals.json": "4f0b4068e60da57a813b5174b67069127a0b87394c3d2959cb652fe9f18aa74b",
+    "next-source-composition.json": "4fb48311da6934f862e188142f281b1f215c0b4102835996a50d7bce419e46a4",
+    "physicsChemistryLiveAwards.test.ts": "77735b20139783a1cdcde90a64e70d609c13672a304ad21efaa0e9465d94c833",
+    "physicsChemistry2025TitrationAwards.test.ts": "3d940bda9d05bb98ee14711c9daa30d31eb52a3f5b3a1aff6989c663dfdcd5d6",
+    "scheme-proof-recovery.json": "88d6170fab6a61a61a99686ed15b9058f470b3aef5b029363bb65adf495ac746"
+  },
+  "logSha256": "af77b53193d39e2a5bb705314d7d7fec1471ec63e344aa9d7b451706f59765db"
+}

@@ -5,13 +5,6 @@
         6,
         0.0919,
         0.18019,
-        0.121257,
-        0.199192
-      ],
-      [
-        6,
-        0.139639,
-        0.18019,
         0.525818,
         0.199192
       ],
@@ -54,13 +47,6 @@
         6,
         0.139579,
         0.312232,
-        0.163191,
-        0.331235
-      ],
-      [
-        6,
-        0.187213,
-        0.312232,
         0.545616,
         0.331235
       ],
@@ -74,13 +60,6 @@
       [
         6,
         0.139476,
-        0.434655,
-        0.167422,
-        0.453658
-      ],
-      [
-        6,
-        0.187219,
         0.434655,
         0.577693,
         0.453658
@@ -100,20 +79,13 @@
         0.472399
       ]
     ],
-    "why": "Complete heating introduction, full seven-column time/temperature table, exact preceding graph-paper instruction and own11degreeincrease ask. Exclude only24section subtotal. No invented axes."
+    "why": "Complete heating introduction, full seven-column time/temperature table, exact preceding graph-paper instruction and own11degreeincrease ask. Exclude only24section subtotal. No invented axes. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q5-c-iii": {
     "regions": [
       [
         6,
         0.091898,
-        0.493586,
-        0.11924,
-        0.512589
-      ],
-      [
-        6,
-        0.139643,
         0.493586,
         0.509003,
         0.512589
@@ -136,13 +108,6 @@
         6,
         0.139478,
         0.790665,
-        0.172364,
-        0.809667
-      ],
-      [
-        6,
-        0.187225,
-        0.790665,
         0.580548,
         0.809667
       ],
@@ -161,7 +126,7 @@
         0.828408
       ]
     ],
-    "why": "Whole6V circuit, allthree3ohm resistors, ammeter and switch. Full exact6A redesign ask; no21section subtotal."
+    "why": "Whole6V circuit, allthree3ohm resistors, ammeter and switch. Full exact6A redesign ask; no21section subtotal. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-b-ii": {
     "regions": [
@@ -197,25 +162,11 @@
         7,
         0.139478,
         0.500356,
-        0.16773,
-        0.519358
-      ],
-      [
-        7,
-        0.187212,
-        0.500356,
-        0.584431,
-        0.519358
-      ],
-      [
-        7,
-        0.582253,
-        0.500356,
         0.63069,
         0.519358
       ]
     ],
-    "why": "Complete originalThallium201context and allseven mass/timecolumns, exact graph-paper instruction. Noexam-wide33markheader."
+    "why": "Complete originalThallium201context and allseven mass/timecolumns, exact graph-paper instruction. Noexam-wide33markheader. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-b-iii": {
     "regions": [
@@ -251,20 +202,6 @@
         7,
         0.139478,
         0.500356,
-        0.16773,
-        0.519358
-      ],
-      [
-        7,
-        0.187212,
-        0.500356,
-        0.584431,
-        0.519358
-      ],
-      [
-        7,
-        0.582253,
-        0.500356,
         0.63069,
         0.519358
       ],
@@ -272,18 +209,11 @@
         7,
         0.139478,
         0.524869,
-        0.172367,
-        0.543871
-      ],
-      [
-        7,
-        0.187152,
-        0.524869,
         0.602642,
         0.543871
       ]
     ],
-    "why": "Complete originaldecaycontext/table and required preceding graph-paper instruction, exact half-life ask. Excludeexam-wide instructions."
+    "why": "Complete originaldecaycontext/table and required preceding graph-paper instruction, exact half-life ask. Excludeexam-wide instructions. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-b-v": {
     "regions": [
@@ -319,18 +249,11 @@
         7,
         0.139478,
         0.647363,
-        0.167427,
-        0.666365
-      ],
-      [
-        7,
-        0.18722,
-        0.647363,
         0.378388,
         0.666365
       ]
     ],
-    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactYask."
+    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactYask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-b-vi": {
     "regions": [
@@ -366,18 +289,11 @@
         7,
         0.139478,
         0.673301,
-        0.172064,
-        0.692304
-      ],
-      [
-        7,
-        0.187152,
-        0.673301,
         0.510238,
         0.692304
       ]
     ],
-    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactZask."
+    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactZask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-c-iv": {
     "regions": [
@@ -406,13 +322,6 @@
         8,
         0.139479,
         0.380427,
-        0.172062,
-        0.39943
-      ],
-      [
-        8,
-        0.187153,
-        0.380427,
         0.608275,
         0.39943
       ],
@@ -424,7 +333,7 @@
         0.39943
       ]
     ],
-    "why": "Complete original12V four-capacitor circuit, all1/9microfarad values andA/B/Cconnections; exactB-to-Achargeask."
+    "why": "Complete original12V four-capacitor circuit, all1/9microfarad values andA/B/Cconnections; exactB-to-Achargeask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q6-c-v": {
     "regions": [
@@ -453,13 +362,6 @@
         8,
         0.139477,
         0.40494,
-        0.167423,
-        0.423943
-      ],
-      [
-        8,
-        0.187209,
-        0.40494,
         0.603202,
         0.423943
       ],
@@ -471,6 +373,6 @@
         0.423943
       ]
     ],
-    "why": "Complete original12V four-capacitor circuit andalllabels, exactB-to-Cobservationandjustification; no33section subtotal."
+    "why": "Complete original12V four-capacitor circuit andalllabels, exactB-to-Cobservationandjustification; no33section subtotal. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   }
 }

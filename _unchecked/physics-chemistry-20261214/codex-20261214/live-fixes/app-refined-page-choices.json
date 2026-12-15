@@ -161,179 +161,899 @@
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1344,
-        0.31,
-        0.6468,
-        0.3501
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.3814,
-        0.3507,
-        0.6183,
-        0.4504
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
       ],
       [
         11,
-        0.1361,
-        0.4596,
-        0.8064,
-        0.5487
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.091896,
+        0.312232,
+        0.505187,
+        0.331235
+      ],
+      [
+        11,
+        0.503019,
+        0.312232,
+        0.640393,
+        0.331235
+      ],
+      [
+        11,
+        0.139575,
+        0.32962,
+        0.230431,
+        0.348622
+      ],
+      [
+        11,
+        0.383052,
+        0.351544,
+        0.616579,
+        0.448931
+      ],
+      [
+        11,
+        0.139478,
+        0.461164,
+        0.526871,
+        0.480166
+      ],
+      [
+        11,
+        0.524691,
+        0.461164,
+        0.792291,
+        0.480166
+      ],
+      [
+        11,
+        0.187158,
+        0.478551,
+        0.34992,
+        0.497553
+      ],
+      [
+        11,
+        0.139579,
+        0.503064,
+        0.543442,
+        0.522066
+      ],
+      [
+        11,
+        0.139579,
+        0.527577,
+        0.557321,
+        0.546579
+      ],
+      [
+        11,
+        0.555145,
+        0.527577,
+        0.793853,
+        0.546579
       ]
     ],
-    "why": "Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total."
+    "why": "Full propanoic-acid context, originalindicator table andallthreeasks ofthe15markgroup. Split originalprose atwordboundaries; no card/tariff split."
   },
   "pc-2026-hl-q9-c-i": {
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1344,
-        0.5641,
-        0.9106,
-        0.7295
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.1361,
-        0.7328,
-        0.877,
-        0.7553
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
+      ],
+      [
+        11,
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.091898,
+        0.565148,
+        0.496778,
+        0.585362
+      ],
+      [
+        11,
+        0.494624,
+        0.566342,
+        0.877166,
+        0.585344
+      ],
+      [
+        11,
+        0.139577,
+        0.583729,
+        0.559278,
+        0.602731
+      ],
+      [
+        11,
+        0.557107,
+        0.583729,
+        0.798614,
+        0.602731
+      ],
+      [
+        11,
+        0.31417,
+        0.605701,
+        0.690501,
+        0.628266
+      ],
+      [
+        11,
+        0.139577,
+        0.633539,
+        0.562251,
+        0.652541
+      ],
+      [
+        11,
+        0.560127,
+        0.633539,
+        0.902366,
+        0.652541
+      ],
+      [
+        11,
+        0.139577,
+        0.650926,
+        0.247906,
+        0.669928
+      ],
+      [
+        11,
+        0.139444,
+        0.673397,
+        0.907228,
+        0.728029
+      ],
+      [
+        11,
+        0.139478,
+        0.734584,
+        0.563647,
+        0.753586
+      ],
+      [
+        11,
+        0.561439,
+        0.734584,
+        0.867583,
+        0.753604
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Complete originalpropanoic-acid/titrationcontext, exactbalancedreaction andallthree originalreadings; exactownask. No decorativebottle/sectionsubtotal or inventeddata."
   },
   "pc-2026-hl-q9-c-ii": {
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1344,
-        0.5641,
-        0.9106,
-        0.7295
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.1361,
-        0.7574,
-        0.7023,
-        0.7803
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
+      ],
+      [
+        11,
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.091898,
+        0.565148,
+        0.496778,
+        0.585362
+      ],
+      [
+        11,
+        0.494624,
+        0.566342,
+        0.877166,
+        0.585344
+      ],
+      [
+        11,
+        0.139577,
+        0.583729,
+        0.559278,
+        0.602731
+      ],
+      [
+        11,
+        0.557107,
+        0.583729,
+        0.798614,
+        0.602731
+      ],
+      [
+        11,
+        0.31417,
+        0.605701,
+        0.690501,
+        0.628266
+      ],
+      [
+        11,
+        0.139577,
+        0.633539,
+        0.562251,
+        0.652541
+      ],
+      [
+        11,
+        0.560127,
+        0.633539,
+        0.902366,
+        0.652541
+      ],
+      [
+        11,
+        0.139577,
+        0.650926,
+        0.247906,
+        0.669928
+      ],
+      [
+        11,
+        0.139444,
+        0.673397,
+        0.907228,
+        0.728029
+      ],
+      [
+        11,
+        0.139478,
+        0.734584,
+        0.563647,
+        0.753586
+      ],
+      [
+        11,
+        0.561439,
+        0.734584,
+        0.867583,
+        0.753604
+      ],
+      [
+        11,
+        0.139476,
+        0.759168,
+        0.54083,
+        0.778171
+      ],
+      [
+        11,
+        0.538662,
+        0.759168,
+        0.687263,
+        0.778171
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Complete originalpropanoic-acid/titrationcontext, exactbalancedreaction andallthree originalreadings; exactownask. Full precedingaverage-volumeinstruction included for average-titre reference. No decorativebottle/sectionsubtotal or inventeddata."
   },
   "pc-2026-hl-q9-c-iii": {
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1344,
-        0.5641,
-        0.9106,
-        0.7295
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.1361,
-        0.7815,
-        0.8484,
-        0.8052
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
+      ],
+      [
+        11,
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.091898,
+        0.565148,
+        0.496778,
+        0.585362
+      ],
+      [
+        11,
+        0.494624,
+        0.566342,
+        0.877166,
+        0.585344
+      ],
+      [
+        11,
+        0.139577,
+        0.583729,
+        0.559278,
+        0.602731
+      ],
+      [
+        11,
+        0.557107,
+        0.583729,
+        0.798614,
+        0.602731
+      ],
+      [
+        11,
+        0.31417,
+        0.605701,
+        0.690501,
+        0.628266
+      ],
+      [
+        11,
+        0.139577,
+        0.633539,
+        0.562251,
+        0.652541
+      ],
+      [
+        11,
+        0.560127,
+        0.633539,
+        0.902366,
+        0.652541
+      ],
+      [
+        11,
+        0.139577,
+        0.650926,
+        0.247906,
+        0.669928
+      ],
+      [
+        11,
+        0.139444,
+        0.673397,
+        0.907228,
+        0.728029
+      ],
+      [
+        11,
+        0.139576,
+        0.783681,
+        0.524633,
+        0.802684
+      ],
+      [
+        11,
+        0.522526,
+        0.783681,
+        0.836244,
+        0.802702
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Complete originalpropanoic-acid/titrationcontext, exactbalancedreaction andallthree originalreadings; exactownask. No decorativebottle/sectionsubtotal or inventeddata."
   },
   "pc-2026-hl-q9-c-iv": {
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1344,
-        0.5641,
-        0.9106,
-        0.7295
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.1361,
-        0.8064,
-        0.8484,
-        0.8302
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
+      ],
+      [
+        11,
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.091898,
+        0.565148,
+        0.496778,
+        0.585362
+      ],
+      [
+        11,
+        0.494624,
+        0.566342,
+        0.877166,
+        0.585344
+      ],
+      [
+        11,
+        0.139577,
+        0.583729,
+        0.559278,
+        0.602731
+      ],
+      [
+        11,
+        0.557107,
+        0.583729,
+        0.798614,
+        0.602731
+      ],
+      [
+        11,
+        0.31417,
+        0.605701,
+        0.690501,
+        0.628266
+      ],
+      [
+        11,
+        0.139577,
+        0.633539,
+        0.562251,
+        0.652541
+      ],
+      [
+        11,
+        0.560127,
+        0.633539,
+        0.902366,
+        0.652541
+      ],
+      [
+        11,
+        0.139577,
+        0.650926,
+        0.247906,
+        0.669928
+      ],
+      [
+        11,
+        0.139444,
+        0.673397,
+        0.907228,
+        0.728029
+      ],
+      [
+        11,
+        0.139476,
+        0.808194,
+        0.524674,
+        0.827197
+      ],
+      [
+        11,
+        0.522526,
+        0.808194,
+        0.837012,
+        0.827215
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Complete originalpropanoic-acid/titrationcontext, exactbalancedreaction andallthree originalreadings; exactownask. No decorativebottle/sectionsubtotal or inventeddata."
   },
   "pc-2026-hl-q9-c-v": {
     "regions": [
       [
         11,
-        0.0907,
-        0.0662,
-        0.7157,
-        0.158
+        0.091897,
+        0.067814,
+        0.513545,
+        0.086835
       ],
       [
         11,
-        0.1848,
-        0.1663,
-        0.6855,
-        0.2078,
-        [
-          [
-            0.1848,
-            0.1663,
-            0.3041,
-            0.1865
-          ]
-        ]
+        0.511369,
+        0.067814,
+        0.642903,
+        0.086817
       ],
       [
         11,
-        0.1344,
-        0.5641,
-        0.9106,
-        0.7295
+        0.091897,
+        0.085202,
+        0.487562,
+        0.104204
       ],
       [
         11,
-        0.1361,
-        0.8311,
-        0.8619,
-        0.8551
+        0.485376,
+        0.085202,
+        0.700214,
+        0.104204
+      ],
+      [
+        11,
+        0.091897,
+        0.102589,
+        0.465058,
+        0.121591
+      ],
+      [
+        11,
+        0.462856,
+        0.102589,
+        0.706725,
+        0.121591
+      ],
+      [
+        11,
+        0.091897,
+        0.119976,
+        0.497707,
+        0.138978
+      ],
+      [
+        11,
+        0.495591,
+        0.119976,
+        0.699031,
+        0.138978
+      ],
+      [
+        11,
+        0.091897,
+        0.137434,
+        0.409183,
+        0.156437
+      ],
+      [
+        11,
+        0.139569,
+        0.16788,
+        0.475259,
+        0.188076
+      ],
+      [
+        11,
+        0.473136,
+        0.169073,
+        0.677338,
+        0.188093
+      ],
+      [
+        11,
+        0.187157,
+        0.185267,
+        0.562956,
+        0.205463
+      ],
+      [
+        11,
+        0.091898,
+        0.565148,
+        0.496778,
+        0.585362
+      ],
+      [
+        11,
+        0.494624,
+        0.566342,
+        0.877166,
+        0.585344
+      ],
+      [
+        11,
+        0.139577,
+        0.583729,
+        0.559278,
+        0.602731
+      ],
+      [
+        11,
+        0.557107,
+        0.583729,
+        0.798614,
+        0.602731
+      ],
+      [
+        11,
+        0.31417,
+        0.605701,
+        0.690501,
+        0.628266
+      ],
+      [
+        11,
+        0.139577,
+        0.633539,
+        0.562251,
+        0.652541
+      ],
+      [
+        11,
+        0.560127,
+        0.633539,
+        0.902366,
+        0.652541
+      ],
+      [
+        11,
+        0.139577,
+        0.650926,
+        0.247906,
+        0.669928
+      ],
+      [
+        11,
+        0.139444,
+        0.673397,
+        0.907228,
+        0.728029
+      ],
+      [
+        11,
+        0.139476,
+        0.832707,
+        0.54058,
+        0.85171
+      ],
+      [
+        11,
+        0.538455,
+        0.832707,
+        0.853023,
+        0.851728
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Complete originalpropanoic-acid/titrationcontext, exactbalancedreaction andallthree originalreadings; exactownask. Full Describehow dilutioninstruction retained,200to1000cm3, nofragment. No decorativebottle/sectionsubtotal or inventeddata."
   },
   "pc-2026-hl-q11-d-iv": {
     "regions": [
@@ -946,55 +1666,130 @@
     "regions": [
       [
         6,
-        0.0358,
-        0.1784,
-        0.9213,
-        0.3011
+        0.0919,
+        0.18019,
+        0.525818,
+        0.199192
       ],
       [
         6,
-        0.0358,
-        0.4332,
-        0.9213,
-        0.4768,
-        [
-          [
-            0.8688,
-            0.4534,
-            0.9082,
-            0.4724
-          ]
-        ]
+        0.523636,
+        0.18019,
+        0.8631,
+        0.199192
+      ],
+      [
+        6,
+        0.139578,
+        0.198931,
+        0.552355,
+        0.217933
+      ],
+      [
+        6,
+        0.550183,
+        0.19608,
+        0.866222,
+        0.217933
+      ],
+      [
+        6,
+        0.139576,
+        0.217672,
+        0.447321,
+        0.236674
+      ],
+      [
+        6,
+        0.151205,
+        0.248219,
+        0.907228,
+        0.299287
+      ],
+      [
+        6,
+        0.139579,
+        0.312232,
+        0.545616,
+        0.331235
+      ],
+      [
+        6,
+        0.543433,
+        0.309382,
+        0.793587,
+        0.331235
+      ],
+      [
+        6,
+        0.139476,
+        0.434655,
+        0.577693,
+        0.453658
+      ],
+      [
+        6,
+        0.575364,
+        0.434655,
+        0.897358,
+        0.453658
+      ],
+      [
+        6,
+        0.187156,
+        0.453396,
+        0.265768,
+        0.472399
       ]
     ],
-    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    "why": "Complete heating introduction, full seven-column time/temperature table, exact preceding graph-paper instruction and own11degreeincrease ask. Exclude only24section subtotal. No invented axes. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q5-c-iii": {
     "regions": [
       [
         6,
-        0.0358,
-        0.492,
-        0.9213,
-        0.731
+        0.091898,
+        0.493586,
+        0.509003,
+        0.512589
       ],
       [
         6,
-        0.0358,
-        0.7892,
-        0.9213,
-        0.8325,
-        [
-          [
-            0.8689,
-            0.8094,
-            0.9083,
-            0.8284
-          ]
-        ]
+        0.506825,
+        0.493586,
+        0.678636,
+        0.512589
+      ],
+      [
+        6,
+        0.302409,
+        0.517815,
+        0.715702,
+        0.728029
+      ],
+      [
+        6,
+        0.139478,
+        0.790665,
+        0.580548,
+        0.809667
+      ],
+      [
+        6,
+        0.578348,
+        0.790665,
+        0.888628,
+        0.809667
+      ],
+      [
+        6,
+        0.187156,
+        0.809406,
+        0.498222,
+        0.828408
       ]
     ],
-    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    "why": "Whole6V circuit, allthree3ohm resistors, ammeter and switch. Full exact6A redesign ask; no21section subtotal. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2026-hl-q10-b-vii": {
     "regions": [
@@ -1234,13 +2029,41 @@
     "regions": [
       [
         7,
-        0.0358,
-        0.3884,
-        0.9213,
-        0.5235
+        0.139579,
+        0.390689,
+        0.558099,
+        0.409691
+      ],
+      [
+        7,
+        0.555919,
+        0.390689,
+        0.837461,
+        0.409691
+      ],
+      [
+        7,
+        0.139579,
+        0.406366,
+        0.285109,
+        0.425368
+      ],
+      [
+        7,
+        0.176405,
+        0.435867,
+        0.823225,
+        0.486936
+      ],
+      [
+        7,
+        0.139478,
+        0.500356,
+        0.63069,
+        0.519358
       ]
     ],
-    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    "why": "Complete originalThallium201context and allseven mass/timecolumns, exact graph-paper instruction. Noexam-wide33markheader. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
   },
   "pc-2025-ol-q6-b-ii": {
     "regions": [
@@ -1461,47 +2284,102 @@
     "regions": [
       [
         14,
-        0.0358,
-        0.0906,
-        0.9212,
-        0.3628
+        0.091886,
+        0.092327,
+        0.49171,
+        0.111348
       ],
       [
         14,
-        0.0358,
-        0.4323,
-        0.9212,
-        0.4742
+        0.489526,
+        0.092327,
+        0.863356,
+        0.11133
+      ],
+      [
+        14,
+        0.31921,
+        0.119952,
+        0.707302,
+        0.35867
+      ],
+      [
+        14,
+        0.139445,
+        0.4338,
+        0.556852,
+        0.452802
+      ],
+      [
+        14,
+        0.554669,
+        0.4338,
+        0.90445,
+        0.45282
+      ],
+      [
+        14,
+        0.187148,
+        0.451187,
+        0.309978,
+        0.47019
       ]
     ],
-    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+    "why": "Full CO2context andwholeapparatus withLiquidX/SolidY andbothvessels/tubes. Exactdensitycomparisonquestion splitatwordboundaries; published12marks unchanged."
   },
   "pc-2026-ol-q3-a-iii": {
     "regions": [
       [
         4,
-        0.0359,
-        0.0662,
-        0.9212,
-        0.2919
+        0.091886,
+        0.067814,
+        0.505737,
+        0.086817
       ],
       [
         4,
-        0.0359,
-        0.3385,
-        0.9212,
-        0.4056,
-        [
-          [
-            0.8688,
-            0.3826,
-            0.9082,
-            0.4016
-          ]
-        ]
+        0.503659,
+        0.067814,
+        0.845792,
+        0.086817
+      ],
+      [
+        4,
+        0.34273,
+        0.103325,
+        0.673701,
+        0.290974
+      ],
+      [
+        4,
+        0.139546,
+        0.340665,
+        0.545888,
+        0.359667
+      ],
+      [
+        4,
+        0.543702,
+        0.340665,
+        0.887608,
+        0.359667
+      ],
+      [
+        4,
+        0.139546,
+        0.358052,
+        0.54792,
+        0.377054
+      ],
+      [
+        4,
+        0.139445,
+        0.382565,
+        0.603988,
+        0.401567
       ]
     ],
-    "why": "Retain the refraction diagram establishing the30-degree angle to the normal and all given angle data; mask only whole-section24marks."
+    "why": "Preserve original full glass-block context,30°/19.5° angles,complete ray/normal/A/B/C diagram and exact own refractive-index ask. Split original prose at word boundaries for phone readability; exclude unrelated tasks and24subtotal; no authored-card or scoring change."
   },
   "pc-2025-hl-q11-b-iii": {
     "regions": [
@@ -1663,77 +2541,196 @@
     "regions": [
       [
         2,
-        0.0359,
-        0.3423,
-        0.8146,
-        0.3863
+        0.091874,
+        0.343871,
+        0.500014,
+        0.362874
       ],
       [
         2,
-        0.8179,
-        0.2975,
-        0.9103,
-        0.4258
+        0.497852,
+        0.343871,
+        0.809054,
+        0.362874
+      ],
+      [
+        2,
+        0.139534,
+        0.361259,
+        0.495548,
+        0.380261
+      ],
+      [
+        2,
+        0.493362,
+        0.361259,
+        0.590425,
+        0.380261
+      ],
+      [
+        2,
+        0.818185,
+        0.300475,
+        0.908908,
+        0.42399
       ]
     ],
-    "why": "Keep own diffraction question and complete incident wavefront/gap diagram; remove exam instructions and neighbouring tiger photo."
+    "why": "Complete exactdiffractioninstruction andoriginaluncompletedwavefront/gapdiagram. No solutiondrawn or unrelatedasks."
   },
   "pc-2026-ol-q5-b-ii": {
     "regions": [
       [
         6,
-        0.0359,
-        0.5273,
-        0.8242,
-        0.5965
+        0.139546,
+        0.529786,
+        0.496358,
+        0.548789
       ],
       [
         6,
-        0.8276,
-        0.522,
-        0.9103,
-        0.6505
+        0.494176,
+        0.529786,
+        0.695157,
+        0.548789
+      ],
+      [
+        6,
+        0.836665,
+        0.526128,
+        0.902187,
+        0.649644
+      ],
+      [
+        6,
+        0.139445,
+        0.554299,
+        0.522844,
+        0.573302
+      ],
+      [
+        6,
+        0.52067,
+        0.554299,
+        0.809713,
+        0.573302
+      ],
+      [
+        6,
+        0.187126,
+        0.571687,
+        0.417453,
+        0.590689
       ]
     ],
-    "why": "Keep full charged parallel-plate capacitor lead-in, own field-drawing ask and plate diagram; omit unrelated Coulomb word bank."
+    "why": "Preserve original fullcharged parallelplate diagram,both polarities and own exact draw-field/direction ask; split original prose for phone readability."
   },
   "pc-2026-ol-q5-b-iii": {
     "regions": [
       [
         6,
-        0.1394,
-        0.5282,
-        0.7023,
-        0.5499
+        0.139546,
+        0.529786,
+        0.496358,
+        0.548789
       ],
       [
         6,
-        0.0359,
-        0.5947,
-        0.8242,
-        0.6387
+        0.494176,
+        0.529786,
+        0.695157,
+        0.548789
       ],
       [
         6,
-        0.8276,
-        0.522,
-        0.9103,
-        0.6505
+        0.836665,
+        0.526128,
+        0.902187,
+        0.649644
+      ],
+      [
+        6,
+        0.139445,
+        0.5962,
+        0.549443,
+        0.615202
+      ],
+      [
+        6,
+        0.547267,
+        0.5962,
+        0.757718,
+        0.615202
+      ],
+      [
+        6,
+        0.187126,
+        0.613587,
+        0.29215,
+        0.632589
       ]
     ],
-    "why": "Restore the charged parallel-plate capacitor lead-in and keep own discharge ask/diagram; omit unrelated Coulomb word bank."
+    "why": "Preserve original fullcharged parallelplate diagram,both polarities and own exact discharge ask; split original prose for phone readability."
   },
   "pc-2026-ol-q6-c-i": {
     "regions": [
       [
         8,
-        0.0835,
-        0.0662,
-        0.9211,
-        0.4525
+        0.091886,
+        0.067814,
+        0.514692,
+        0.086817
+      ],
+      [
+        8,
+        0.512508,
+        0.067814,
+        0.856281,
+        0.086817
+      ],
+      [
+        8,
+        0.139566,
+        0.085202,
+        0.551807,
+        0.104204
+      ],
+      [
+        8,
+        0.549629,
+        0.085202,
+        0.611728,
+        0.104204
+      ],
+      [
+        8,
+        0.162965,
+        0.106888,
+        0.838346,
+        0.374109
+      ],
+      [
+        8,
+        0.139478,
+        0.378574,
+        0.546283,
+        0.397577
+      ],
+      [
+        8,
+        0.5441,
+        0.378574,
+        0.85611,
+        0.397577
+      ],
+      [
+        8,
+        0.220087,
+        0.406176,
+        0.840026,
+        0.451306
       ]
     ],
-    "why": "Keep complete A–H table and all eight candidate terms; remove following kinetic-theory lead-in."
+    "why": "Retain all eight A–H table rows,borders and originaldescriptions,complete matchinginstruction and all eight bankwords. Tighten original intro/ask regions; preservepublished29marks."
   },
   "pc-2026-ol-q8-b-i": {
     "regions": [
@@ -1791,84 +2788,161 @@
     "regions": [
       [
         11,
-        0.1394,
-        0.0662,
-        0.9089,
-        0.1057
+        0.139635,
+        0.067814,
+        0.508555,
+        0.086835
       ],
       [
         11,
-        0.0359,
-        0.3459,
-        0.9211,
-        0.3925
+        0.506369,
+        0.067814,
+        0.902744,
+        0.086817
+      ],
+      [
+        11,
+        0.139576,
+        0.085202,
+        0.412279,
+        0.104204
+      ],
+      [
+        11,
+        0.139576,
+        0.347292,
+        0.522402,
+        0.366294
+      ],
+      [
+        11,
+        0.52021,
+        0.347292,
+        0.600208,
+        0.366294
+      ],
+      [
+        11,
+        0.404892,
+        0.365796,
+        0.64682,
+        0.388361
       ]
     ],
-    "why": "Keep hydrogen/heated copper-oxide conditions, incomplete printed reaction and own completion ask; omit apparatus used by another task."
+    "why": "Retain fullhydrogen/copperoxide context and exactcopy/complete ask with whole originalunfinishedCuO+H₂ reaction. Tighten originalprose so phonewords andsubscripts remainreadable; no scoringorcardtextchange."
   },
   "pc-2026-ol-q9-a-iii": {
     "regions": [
       [
         11,
-        0.0359,
-        0.3985,
-        0.9211,
-        0.4718
+        0.13956,
+        0.400665,
+        0.48696,
+        0.419685
+      ],
+      [
+        11,
+        0.48478,
+        0.400665,
+        0.783196,
+        0.419667
+      ],
+      [
+        11,
+        0.416653,
+        0.422803,
+        0.635059,
+        0.445368
+      ],
+      [
+        11,
+        0.139579,
+        0.450475,
+        0.36467,
+        0.469477
       ]
     ],
-    "why": "Keep only complete steam/magnesium reaction including MgO+X and own identification ask; omit unrelated copper-oxide context and apparatus."
+    "why": "Retain completeoriginalsteam/magnesium context,whole H₂O+Mg→MgO+X andownIdentifyX ask. Splitoriginalprose atwordboundaries,keep formulaasprinted;no scoringorcardtextchange."
   },
   "pc-2026-ol-q10-a-ii": {
     "regions": [
       [
         12,
-        0.0359,
-        0.0662,
-        0.7513,
-        0.0923
+        0.091906,
+        0.067814,
+        0.48793,
+        0.086817
       ],
       [
         12,
-        0.7546,
-        0.0698,
-        0.9103,
-        0.3156
+        0.485744,
+        0.067814,
+        0.683277,
+        0.086817
       ],
       [
         12,
-        0.1394,
-        0.1158,
-        0.5443,
-        0.1366
+        0.757703,
+        0.072447,
+        0.907228,
+        0.313539
+      ],
+      [
+        12,
+        0.139486,
+        0.116841,
+        0.537567,
+        0.135843
       ]
     ],
-    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+    "why": "Complete originalHCl standard-solutionintroduction/bottle/1.6Mlabel/pictogram, exactownask. Split originaltext atwordboundaries; onlysection15 excluded."
   },
   "pc-2026-ol-q10-a-iii": {
     "regions": [
       [
         12,
-        0.0359,
-        0.0662,
-        0.7513,
-        0.0923
+        0.091906,
+        0.067814,
+        0.48793,
+        0.086817
       ],
       [
         12,
-        0.7546,
-        0.0698,
-        0.9103,
-        0.3156
+        0.485744,
+        0.067814,
+        0.683277,
+        0.086817
       ],
       [
         12,
-        0.1394,
-        0.1398,
-        0.7023,
-        0.1793
+        0.757703,
+        0.072447,
+        0.907228,
+        0.313539
+      ],
+      [
+        12,
+        0.139486,
+        0.141354,
+        0.507282,
+        0.160356
+      ],
+      [
+        12,
+        0.505094,
+        0.141354,
+        0.696007,
+        0.160356
+      ],
+      [
+        12,
+        0.187166,
+        0.158812,
+        0.364483,
+        0.177814
       ]
     ],
-    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+    "why": "Complete originalHCl standard-solutionintroduction/bottle/1.6Mlabel/pictogram, exactownask. Split originaltext atwordboundaries; onlysection15 excluded."
   },
   "pc-2025-hl-q4-a-iii": {
     "regions": [
@@ -2513,5 +3587,395 @@
       ]
     ],
     "why": "Retain both complete original thermometer context sentences and the entire C-labelled apparatus inline, so as shown has its picture; preserve the exact low-temperature gas and justification ask. No neighbouring asks or30subtotal."
+  },
+  "pc-2026-hl-q6-b-iii": {
+    "regions": [
+      [
+        7,
+        0.139579,
+        0.390689,
+        0.558099,
+        0.409691
+      ],
+      [
+        7,
+        0.555919,
+        0.390689,
+        0.837461,
+        0.409691
+      ],
+      [
+        7,
+        0.139579,
+        0.406366,
+        0.285109,
+        0.425368
+      ],
+      [
+        7,
+        0.176405,
+        0.435867,
+        0.823225,
+        0.486936
+      ],
+      [
+        7,
+        0.139478,
+        0.500356,
+        0.63069,
+        0.519358
+      ],
+      [
+        7,
+        0.139478,
+        0.524869,
+        0.602642,
+        0.543871
+      ]
+    ],
+    "why": "Complete originaldecaycontext/table and required preceding graph-paper instruction, exact half-life ask. Excludeexam-wide instructions. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
+  },
+  "pc-2026-hl-q6-b-v": {
+    "regions": [
+      [
+        7,
+        0.139579,
+        0.549382,
+        0.541231,
+        0.568384
+      ],
+      [
+        7,
+        0.539051,
+        0.549382,
+        0.848989,
+        0.568384
+      ],
+      [
+        7,
+        0.139579,
+        0.568194,
+        0.206986,
+        0.587197
+      ],
+      [
+        7,
+        0.446894,
+        0.589074,
+        0.618259,
+        0.617577
+      ],
+      [
+        7,
+        0.139478,
+        0.647363,
+        0.378388,
+        0.666365
+      ]
+    ],
+    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactYask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
+  },
+  "pc-2026-hl-q6-b-vi": {
+    "regions": [
+      [
+        7,
+        0.139579,
+        0.549382,
+        0.541231,
+        0.568384
+      ],
+      [
+        7,
+        0.539051,
+        0.549382,
+        0.848989,
+        0.568384
+      ],
+      [
+        7,
+        0.139579,
+        0.568194,
+        0.206986,
+        0.587197
+      ],
+      [
+        7,
+        0.446894,
+        0.589074,
+        0.618259,
+        0.617577
+      ],
+      [
+        7,
+        0.139478,
+        0.673301,
+        0.510238,
+        0.692304
+      ]
+    ],
+    "why": "Restore originalTl208 beta-decay equation inline with allsuperscripts/subscripts, X/Y/Z andelectron sign; fullintroandexactZask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
+  },
+  "pc-2026-hl-q6-c-iv": {
+    "regions": [
+      [
+        8,
+        0.139479,
+        0.11684,
+        0.520489,
+        0.135843
+      ],
+      [
+        8,
+        0.518305,
+        0.11684,
+        0.684864,
+        0.135843
+      ],
+      [
+        8,
+        0.32089,
+        0.147268,
+        0.693861,
+        0.346793
+      ],
+      [
+        8,
+        0.139479,
+        0.380427,
+        0.608275,
+        0.39943
+      ],
+      [
+        8,
+        0.606091,
+        0.380427,
+        0.742889,
+        0.39943
+      ]
+    ],
+    "why": "Complete original12V four-capacitor circuit, all1/9microfarad values andA/B/Cconnections; exactB-to-Achargeask. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
+  },
+  "pc-2026-hl-q6-c-v": {
+    "regions": [
+      [
+        8,
+        0.139479,
+        0.11684,
+        0.520489,
+        0.135843
+      ],
+      [
+        8,
+        0.518305,
+        0.11684,
+        0.684864,
+        0.135843
+      ],
+      [
+        8,
+        0.32089,
+        0.147268,
+        0.693861,
+        0.346793
+      ],
+      [
+        8,
+        0.139477,
+        0.40494,
+        0.603202,
+        0.423943
+      ],
+      [
+        8,
+        0.601156,
+        0.40494,
+        0.799662,
+        0.423943
+      ]
+    ],
+    "why": "Complete original12V four-capacitor circuit andalllabels, exactB-to-Cobservationandjustification; no33section subtotal. Original part labels stay with the adjacent original text line; no standalone tiny label crop."
+  },
+  "pc-2026-hl-q6-d-v": {
+    "regions": [
+      [
+        8,
+        0.139577,
+        0.517244,
+        0.558597,
+        0.536247
+      ],
+      [
+        8,
+        0.556411,
+        0.517244,
+        0.805928,
+        0.536247
+      ],
+      [
+        8,
+        0.139577,
+        0.534632,
+        0.544722,
+        0.553634
+      ],
+      [
+        8,
+        0.542555,
+        0.534632,
+        0.676235,
+        0.553634
+      ],
+      [
+        8,
+        0.233527,
+        0.559382,
+        0.772824,
+        0.768409
+      ],
+      [
+        8,
+        0.139477,
+        0.767434,
+        0.499655,
+        0.786437
+      ],
+      [
+        8,
+        0.139477,
+        0.791947,
+        0.517444,
+        0.81095
+      ],
+      [
+        8,
+        0.515295,
+        0.791947,
+        0.622335,
+        0.81095
+      ]
+    ],
+    "why": "Full originalYoung-slit context/diagram/labels andpriorwavelengthinstruction supply thiswavelength; exactownphotonenergyask. No sourcewording/numeric/scoring change."
+  },
+  "pc-2026-hl-q6-d-vi": {
+    "regions": [
+      [
+        8,
+        0.139577,
+        0.517244,
+        0.558597,
+        0.536247
+      ],
+      [
+        8,
+        0.556411,
+        0.517244,
+        0.805928,
+        0.536247
+      ],
+      [
+        8,
+        0.139577,
+        0.534632,
+        0.544722,
+        0.553634
+      ],
+      [
+        8,
+        0.542555,
+        0.534632,
+        0.676235,
+        0.553634
+      ],
+      [
+        8,
+        0.233527,
+        0.559382,
+        0.772824,
+        0.768409
+      ],
+      [
+        8,
+        0.139477,
+        0.816461,
+        0.555578,
+        0.835463
+      ],
+      [
+        8,
+        0.553395,
+        0.816461,
+        0.761838,
+        0.835463
+      ]
+    ],
+    "why": "Full originalYoung-slit context/diagram/labels with exactownotherphenomenonask; only33section subtotal excluded."
+  },
+  "pc-2026-ol-q5-b-i": {
+    "regions": [
+      [
+        6,
+        0.091886,
+        0.358123,
+        0.495572,
+        0.377126
+      ],
+      [
+        6,
+        0.49341,
+        0.358123,
+        0.780732,
+        0.377126
+      ],
+      [
+        6,
+        0.233527,
+        0.382423,
+        0.848426,
+        0.402613
+      ],
+      [
+        6,
+        0.139546,
+        0.424537,
+        0.553462,
+        0.443539
+      ],
+      [
+        6,
+        0.551276,
+        0.424537,
+        0.871551,
+        0.443539
+      ],
+      [
+        6,
+        0.139546,
+        0.456176,
+        0.531076,
+        0.475178
+      ],
+      [
+        6,
+        0.528892,
+        0.456176,
+        0.872164,
+        0.475178
+      ],
+      [
+        6,
+        0.139546,
+        0.48076,
+        0.565456,
+        0.499762
+      ],
+      [
+        6,
+        0.563278,
+        0.48076,
+        0.84782,
+        0.499762
+      ]
+    ],
+    "why": "Restore full original five-word Coulomb-law bank and entire dotted statement inline; preserve every blank/word and published15marks."
   }
 }

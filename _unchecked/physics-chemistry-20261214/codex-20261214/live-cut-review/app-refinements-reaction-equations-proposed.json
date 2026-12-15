@@ -1,0 +1,82 @@
+{
+  "pc-2026-ol-q9-a-ii": {
+    "regions": [
+      [
+        11,
+        0.139635,
+        0.067814,
+        0.508555,
+        0.086835
+      ],
+      [
+        11,
+        0.506369,
+        0.067814,
+        0.902744,
+        0.086817
+      ],
+      [
+        11,
+        0.139576,
+        0.085202,
+        0.412279,
+        0.104204
+      ],
+      [
+        11,
+        0.139576,
+        0.347292,
+        0.522402,
+        0.366294
+      ],
+      [
+        11,
+        0.52021,
+        0.347292,
+        0.600208,
+        0.366294
+      ],
+      [
+        11,
+        0.404892,
+        0.365796,
+        0.64682,
+        0.388361
+      ]
+    ],
+    "why": "Retain fullhydrogen/copperoxide context and exactcopy/complete ask with whole originalunfinishedCuO+H₂ reaction. Tighten originalprose so phonewords andsubscripts remainreadable; no scoringorcardtextchange."
+  },
+  "pc-2026-ol-q9-a-iii": {
+    "regions": [
+      [
+        11,
+        0.13956,
+        0.400665,
+        0.48696,
+        0.419685
+      ],
+      [
+        11,
+        0.48478,
+        0.400665,
+        0.783196,
+        0.419667
+      ],
+      [
+        11,
+        0.416653,
+        0.422803,
+        0.635059,
+        0.445368
+      ],
+      [
+        11,
+        0.139579,
+        0.450475,
+        0.36467,
+        0.469477
+      ]
+    ],
+    "why": "Retain completeoriginalsteam/magnesium context,whole H₂O+Mg→MgO+X andownIdentifyX ask. Splitoriginalprose atwordboundaries,keep formulaasprinted;no scoringorcardtextchange."
+  }
+}

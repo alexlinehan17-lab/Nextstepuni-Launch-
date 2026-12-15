@@ -1,0 +1,148 @@
+{
+  "sourcePdf": "/Users/alexlinehan/nsu-design-work/physics-chemistry/examiner-reports/physics-and-chemistry/papers/2026-hl-paper.pdf",
+  "sourceSha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+  "ledgerOverrides": {
+    "Q6(d)(v)": {
+      "stem": [
+        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+        "Calculate the wavelength of the light."
+      ]
+    },
+    "Q9(c)(ii)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH."
+      ]
+    },
+    "Q9(c)(v)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³.",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      ]
+    }
+  },
+  "before": {
+    "pc-2026-hl-q6-d-v": {
+      "id": "pc-2026-hl-q6-d-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-5",
+      "conceptId": "2026-hl-q6-d-v",
+      "section": "I",
+      "questionRef": "2026 HL Q6(d)(v)",
+      "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+      "questionText": "Calculate the energy of a photon of this wavelength.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "E = hc/λ / E = hf /c = λf",
+          "marks": 5
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "E = 6.626 × 10⁻³⁴ × (2.9979×10⁸)/(8.9972 × 10⁻⁷) /E = 6.626x10⁻³⁴x 3.332x10¹⁴/ 2.9979x10⁸= 8.9972x10⁻⁷f",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "E = 2.21× 10⁻¹⁹ J",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "pc-2026-hl-q9-c-ii": {
+      "id": "pc-2026-hl-q9-c-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-hl-q9-c-ii",
+      "section": "II",
+      "questionRef": "2026 HL Q9(c)(ii)",
+      "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+      "questionText": "Calculate the number of moles of NaOH in the average titre.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(0.20 ×16.65)/1000 = 0.00333 (moles) / 3.3 × 10⁻³ / 3.0 × 10⁻³ / 0.003",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "pc-2026-hl-q9-c-v": {
+      "id": "pc-2026-hl-q9-c-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-hl-q9-c-v",
+      "section": "II",
+      "questionRef": "2026 HL Q9(c)(v)",
+      "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+      "questionText": "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "1000/200 = 5 (dilution factor)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "9.86 × 5 = 49.3 (g) / 49",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    }
+  }
+}

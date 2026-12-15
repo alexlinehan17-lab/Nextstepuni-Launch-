@@ -1,0 +1,818 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -167,6 +167,93 @@
+             raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+         texts.append(text)
+     return (' ' if formula else ' — ').join(texts)
++
++
++# Source-reviewed live awards, 15 December 2026: exact row and recipe only.
++REVIEWED_LIVE_ROW_AWARDS = {(2025, 'hl', 'Q10(a)(ii)', 1, 'pt'): [0, 1, 2, 3, 4, 5, 6],
++ (2025, 'ol', 'Q1(a)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(b)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(d)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(e)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(f)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(g)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(h)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(i)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(j)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(k)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(l)', 1, 'ask'): [0, 3, 6],
++ (2025, 'ol', 'Q1(n)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(p)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(r)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q10(c)(iii)', 4, 'region'): [0, 4],
++ (2025, 'ol', 'Q10(c)(iv)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q11(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q2(c)(ii)', 2, 'region'): [0, 3],
++ (2025, 'ol', 'Q4(b)(iii)', 1, 'pt'): [0, 3, 9],
++ (2025, 'ol', 'Q5(b)(v)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q5(b)(vi)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q5(b)(vii)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q6(b)(iv)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(a)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(f)', 2, 'region'): [0, 3],
++ (2025, 'ol', 'Q7(h)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(j)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(k)', 1, 'ask'): [0, 3, 6],
++ (2025, 'ol', 'Q7(l)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(m)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(o)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(p)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(q)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(r)', 1, 'ask'): [0, 3, 6],
++ (2026, 'hl', 'Q9(c)(iii)', 4, 'region'): [0, 3],
++ (2026, 'ol', 'Q1(a)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(b)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(c)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(d)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(e)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(f)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(g)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(j)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(k)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(m)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(n)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(o)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(q)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(r)', 2, 'region'): [0, 3],
++ (2026, 'ol', 'Q10(c)(ii)', 5, 'region'): [0, 3],
++ (2026, 'ol', 'Q10(c)(iii)', 4, 'region'): [0, 6],
++ (2026, 'ol', 'Q11(a)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q11(b)(iv)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(b)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(b)(iii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(c)(iv)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(c)(v)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q2(a)(i)', 1, 'pt'): [0, 3, 5],
++ (2026, 'ol', 'Q2(a)(iii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q3(a)(ii)', 3, 'pt'): [0, 2, 3],
++ (2026, 'ol', 'Q3(c)(i)', 3, 'region'): [0, 3],
++ (2026, 'ol', 'Q4(a)(iv)', 3, 'region'): [0, 4],
++ (2026, 'ol', 'Q6(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q6(b)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q6(d)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(g)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(m)', 3, 'region'): [0, 3],
++ (2026, 'ol', 'Q7(o)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(p)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(r)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q9(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q9(b)(vi)', 1, 'pt'): [0, 3, 6]}
++REVIEWED_LIVE_ALONE_ROUTES = {(2025, 'ol', 'Q10(c)(iii)'): {'formula only': 4},
++ (2025, 'ol', 'Q2(c)(ii)'): {'partial answer': 3},
++ (2025, 'ol', 'Q7(f)'): {'partial answer': 3},
++ (2026, 'hl', 'Q9(c)(iii)'): {'formula only': 3},
++ (2026, 'ol', 'Q1(r)'): {'partial answer': 3},
++ (2026, 'ol', 'Q10(c)(ii)'): {'colours reversed': 3},
++ (2026, 'ol', 'Q10(c)(iii)'): {'formula only': 6},
++ (2026, 'ol', 'Q3(c)(i)'): {'partial answer': 3},
++ (2026, 'ol', 'Q7(m)'): {'partial answer': 3}}
+ 
+ 
+ def ledger_rows(u, spec, units=None, scheme=None):
+@@ -298,9 +385,13 @@
+             # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+             # answer and the volume/significant-figure deductions. Keep these
+             # source-defined awards selectable; do not infer them elsewhere.
+-            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+-                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+-                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
++            reviewed_live = (scheme and not scheme.deferred
++                             and REVIEWED_LIVE_ROW_AWARDS.get((scheme.year, scheme.level, home.label, len(rows), kind))
++                             == opts['permittedMarks'])
++            if not (reviewed_live or (scheme and ((scheme.year == 2013 and scheme.level == 'hl'
++                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit'))
++                    or (scheme.deferred and scheme.year == 2022 and kind != 'any')))):
++                raise ValueError(f'{home.label}: explicit partial awards require a reviewed source')
+             permitted = opts['permittedMarks']
+             cap = rows[-1].get('marks')
+             if (not isinstance(permitted, list) or not permitted
+@@ -309,6 +400,15 @@
+                     or permitted[-1] != cap):
+                 raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+             rows[-1]['permittedMarks'] = permitted
++        if opts.get('alone'):
++            allowed = (REVIEWED_LIVE_ALONE_ROUTES.get((scheme.year, scheme.level, home.label), {})
++                       if scheme and not scheme.deferred else {})
++            reviewed_live = (opts.get('route') in allowed
++                             and rows[-1].get('marks') == allowed[opts['route']]
++                             and rows[-1].get('permittedMarks') == [0, allowed[opts['route']]])
++            if not (reviewed_live or (scheme and scheme.deferred and scheme.year == 2022 and opts.get('route'))):
++                raise ValueError(f'{home.label}: a partial-only route requires a reviewed source and a route')
++            rows[-1]['alone'] = True
+     return rows
+ 
+ 
+@@ -800,6 +900,14 @@
+                                    'examination paper — © State Examinations Commission.',
+                     'presentationNote': 'Open the exact examination page to use its published chart, table, '
+                                         'photograph or diagram.'}
++            if spec.get('referenceMaterials'):
++                # The four source-reviewed 2026 Ordinary Q8 asks need the exact
++                # original Formulae and Tables pages. The shared deck builder
++                # validates the document identity, edition and permitted pages.
++                if self.deferred or self.year != 2026 or self.level != 'ol' or u.label not in {
++                        'Q8(a)(i)', 'Q8(a)(ii)', 'Q8(a)(vi)', 'Q8(b)(i)'}:
++                    raise ValueError(f'{u.label}: reference materials require a reviewed source binding')
++                card['additionalSourceMaterials'] = spec['referenceMaterials']
+             card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
+             # An older part printing several subtotals: a card per ask where the scheme agrees (_split); a part the
+             # ledger splits ('split', _ledger_split); a joint part's own further asks (_further).
+@@ -1731,6 +1839,8 @@
+                 row['contextNote'] = note
+             if 'permittedMarks' in r:
+                 row.update(kind='criterion', permittedMarks=r['permittedMarks'])
++            if r.get('alone'):
++                row['alone'] = True
+             if r.get('route'):
+                 row['route'] = r['route']
+                 routes[r['route']] = routes.get(r['route'], 0) + worth
+@@ -1758,17 +1868,17 @@
+                           'marks': sum(r['marks'] for r in grp), 'route': name,
+                           'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
+                                                            f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+-                if self.year <= 2013:
+-                    # The existing criterion-parts controls preserve every
+-                    # printed award when alternative routes exceed six rows.
+-                    # Gate to this pending batch; shipped sittings stay exact.
++                if self.year <= 2013 or (self.deferred and self.year == 2022):
++                    # Preserve each published partial award inside an alternative
++                    # route; June 2014 onward remains byte-identical.
+                     awards = {0}
+                     for part in grp:
+                         awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
+                     joined.update(kind='criterion', permittedMarks=sorted(awards),
+                                   parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
+                                           'marks': part['marks'],
+-                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
++                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']]),
++                                          **({'contextNote': part['contextNote']} if self.deferred and part.get('contextNote') else {})}
+                                          for j, part in enumerate(grp, 1)])
+                 at = out.index(grp[0])
+                 out = [r for r in out if r not in grp]
+@@ -1777,8 +1887,14 @@
+             for i, r in enumerate(out, 1):
+                 r['id'] = f'r{i}'
+         if routes:
+-            vals = set(routes.values())
+-            if len(vals) != 1:
++            alone = {name for name in routes if all(r.get('alone') for r in out if r.get('route') == name)}
++            vals = {value for name, value in routes.items() if name not in alone}
++            allowed = REVIEWED_LIVE_ALONE_ROUTES.get((self.year, self.level, u.label), {}) if not self.deferred else {}
++            valid_partial = (not alone or (len(vals) == 1
++                             and all(0 < routes[name] < next(iter(vals)) for name in alone)
++                             and ((self.deferred and self.year == 2022)
++                                  or all(name in allowed and routes[name] == allowed[name] for name in alone))))
++            if len(vals) != 1 or not valid_partial:
+                 self.problems.append(f'{u.label}: routes pay {routes}')
+                 return None, 0
+             total += vals.pop()
+--- a/scripts/markbank/authoring/pc_2025_hl.py
++++ b/scripts/markbank/authoring/pc_2025_hl.py
+@@ -461,3 +461,125 @@
+  'topic': 'physics-and-chemistry-8-2',
+  'glue': False,
+  'keepStem': True})
++
++# Isolated reviewed source/scoring preview; never merge this preview branch.
++LEDGER.setdefault('Q10(a)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 1, 2, 3, 4, 5, 6]}]]})
++LEDGER.setdefault('Q11(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(iv)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(v)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(vi)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(b)(i)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['A', 'the box after the hydration arrow', True],
++                        ['B', 'the box after the oxidation arrow', True],
++                        ['Z', 'the arrow from B to ethanoic acid', False]]}})
++LEDGER.setdefault('Q11(b)(ii)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['A', 'the box after the hydration arrow', True],
++                        ['B', 'the box after the oxidation arrow', True]]},
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'picturePage': 13})
++LEDGER.setdefault('Q11(b)(iii)', {}).update({'stem': ['The reaction scheme shows how ethene can be converted to ethanoic acid.',
++          'the structures of molecules A and B, showing all the atoms and bonds.'],
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(b)(iv)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['Z', 'the arrow from B to ethanoic acid', True]]}})
++LEDGER.setdefault('Q12(c)(i)', {}).update({'stem': ['PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the '
++          'equation: PCl₃ + 3H₂O → H₃PO₃ + 3X'],
++ 'question': 'Identify compound X?',
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-5',
++ 'glue': False,
++ 'keepStem': True})
++LEDGER.setdefault('Q4(a)(iv)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
++          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
++          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
++          'suitable graph on graph paper showing the relationship between the pressure and volume '
++          'of a gas.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-3',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q4(a)(v)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
++          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
++          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
++          'suitable graph on graph paper showing the relationship between the pressure and volume '
++          'of a gas.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-3',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(a)(v)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8 Plot a graph, on graph paper, of R versus V.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(vi)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8 Plot a graph, on graph paper, of R versus V.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(vii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8',
++          'One of the data points is inconsistent with the other data points.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(a)(viii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8',
++          'One of the data points is inconsistent with the other data points.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
++          'and a scan is carried out to detect the gamma rays emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(a)(vi)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
++          'and a scan is carried out to detect the gamma rays emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(ii)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': True, 'picturePage': 7, 'stem': [], 'glue': False})
++LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['Under certain conditions photons cause electrons to be released from the surface of a '
++          'metal.'],
++ 'picture': False})
++LEDGER.setdefault('Q6(b)(vii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-3-0'})
++LEDGER.setdefault('Q6(b)(viii)', {}).update({'stem': ['a UV photon with a wavelength of 2.54 × 10⁻⁹ m.'], 'picture': False})
++LEDGER.setdefault('Q6(c)(i)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q6(c)(vi)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
++          'conductor as shown.'],
++ 'picture': True})
++LEDGER.setdefault('Q6(c)(vii)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
++          'conductor as shown.'],
++ 'picture': True})
++LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and '
++          'making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was '
++          'required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the '
++          'following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂'],
++ 'question': 'Identify the element M.',
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2',
++ 'glue': False,
++ 'keepStem': True})
+--- a/scripts/markbank/authoring/pc_2025_ol.py
++++ b/scripts/markbank/authoring/pc_2025_ol.py
+@@ -308,3 +308,201 @@
+           'water. The image on the right shows an apparatus that can be used to carry out '
+           'electrolysis of acidified water using inert electrodes.'],
+  'topic': 'physics-and-chemistry-8-3'})
++
++# Isolated reviewed source/scoring preview; never merge this preview branch.
++LEDGER.setdefault('Q1(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(b)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(d)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(e)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(f)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(h)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(k)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(l)', {}).update({'picture': False,
++ 'topic': 'physics-and-chemistry-5-5',
++ 'rows': [['ask',
++           6,
++           {'note': 'The scheme answers with a sketch, priced "(6)" and "[accept partial answer '
++                    'for 3]".',
++            'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(n)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(r)', {}).update({'rows': [['pt', [0, 1], 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q10(b)(iv)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration. A',
++          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
++          'A white tile was placed under B and a few drops of another solution Z added.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration. A',
++          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
++          'A white tile was placed under B and a few drops of another solution Z added.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(c)(iii)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration.',
++          'The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
++          '(KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette '
++          'containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 '
++          'cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in '
++          'Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2',
++ 'rows': [['pt',
++           1,
++           3,
++           {'route': 'worked calculation',
++            'note': 'The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with '
++                    '19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 '
++                    'M result are retained here.'}],
++          ['pt', 2, 3, {'route': 'worked calculation'}],
++          ['pt',
++           3,
++           3,
++           {'piece': 1,
++            'sep': '[',
++            'note': 'The scheme adds "[award 4 marks for formula if not other marks awarded]".',
++            'route': 'worked calculation'}],
++          ['region',
++           18,
++           [[198, 156, 484, 173]],
++           4,
++           {'route': 'formula only', 'alone': True, 'permittedMarks': [0, 4]}]]})
++LEDGER.setdefault('Q10(c)(iv)', {}).update({'stem': ['The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
++          '(KOH) is: HCl + KOH → KCl + H₂O'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-2',
++ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q11(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q12(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(b)(i)', {}).update({'rows': [['any',
++           [0,
++            1,
++            2,
++            {'page': 20,
++             'region': [[88, 431, 104, 448],
++                        [117, 423, 426, 439.3],
++                        [117, 438.8, 171, 455],
++                        [469, 423, 500, 440]]},
++            7,
++            {'page': 20,
++             'region': [[89, 493, 104, 510],
++                        [117, 485, 412, 501.3],
++                        [117, 500.8, 184, 517],
++                        [466, 485, 503, 502]]},
++            11],
++           7,
++           [6, 5, 2, 2, 2, 2, 2]]]})
++LEDGER.setdefault('Q2(a)(iv)', {}).update({'stem': [],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-0-9',
++ 'qfigure': {'page': 3,
++             'rect': [83, 97, 406, 151],
++             'alt': 'The examination paper states that kinetic energy can be calculated using the '
++                    'equation below and prints K.E. = one half m v squared, with a proper stacked '
++                    'one-half fraction.'}})
++LEDGER.setdefault('Q2(b)(i)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-2',
++ 'picturePage': 3})
++LEDGER.setdefault('Q2(b)(ii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-2',
++ 'picturePage': 3})
++LEDGER.setdefault('Q2(b)(iii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-9',
++ 'picturePage': 3})
++LEDGER.setdefault('Q2(c)(ii)', {}).update({'rows': [['any', [0], 1, [6], {'sep': '//', 'route': 'named precaution'}],
++          ['region',
++           7,
++           [[407, 666.7, 543, 681]],
++           3,
++           {'route': 'partial answer', 'alone': True, 'permittedMarks': [0, 3]}]]})
++LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': ['plane mirror.'], 'picture': True, 'topic': 'physics-and-chemistry-5-0'})
++LEDGER.setdefault('Q3(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-0'})
++LEDGER.setdefault('Q4(b)(iii)', {}).update({'stem': ['The following data were recorded during an experiment to investigate the relationship '
++          'between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume '
++          '(Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160',
++          'Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).'],
++ 'keepStem': True,
++ 'rows': [['pt', 0, 9, {'note': 0, 'permittedMarks': [0, 3, 9]}]]})
++LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['The force between the two‐point charges is 0.40 N.'], 'picture': False})
++LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ["The following terms are used in stating Ohm's law: potential difference (voltage)",
++          'constant conductor current'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True})
++LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': True, 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(b)(v)', {}).update({'stem': ['The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q5(b)(vi)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q5(b)(vii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are '
++          'moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m '
++          's⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision '
++          'is 0.45 m s⁻¹.',
++          'After the cans collide they continue to move in the same direction.'],
++ 'topic': 'physics-and-chemistry-0-3'})
++LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
++          'foods. The table below indicates the electrical energy converted over a six‐minute '
++          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
++          '900'],
++ 'topic': 'physics-and-chemistry-6-8'})
++LEDGER.setdefault('Q6(b)(iv)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
++          'foods. The table below indicates the electrical energy converted over a six‐minute '
++          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
++          '900'],
++ 'topic': 'physics-and-chemistry-6-8',
++ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q6(d)(iii)', {}).update({'stem': ['The image shows the path of positively charged alpha‐particles, emitted by a '
++          'radioactive substance, as they pass through a pair of oppositely charged plates.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-7-6',
++ 'picturePage': 8})
++LEDGER.setdefault('Q7(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(f)', {}).update({'rows': [['any', [0], 1, [6], {'sep': ',', 'route': 'named substance'}],
++          ['region',
++           13,
++           [[395.7585754394531, 319.31988525390625, 542.8328857421875, 334.31988525390625]],
++           3,
++           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q7(h)', {}).update({'rows': [['pt', 1, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(k)', {}).update({'rows': [['ask',
++           6,
++           {'note': 'The scheme draws the structure and prices it "(6)". [accept partial answer '
++                    'for 3]',
++            'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(l)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(m)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(q)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(r)', {}).update({'rows': [['ask',
++           6,
++           {'note': 'The scheme draws the structure with the group circled, priced "(6)". [accept '
++                    'partial answer for 3]',
++            'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q9(b)(ii)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
++          'water.'],
++ 'question': 'Suggest a suitable material for use as the inert electrodes.',
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q9(b)(v)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
++          'water. The image on the right shows an apparatus that can be used to carry out '
++          'electrolysis of acidified water using inert electrodes.'],
++ 'topic': 'physics-and-chemistry-8-3'})
+--- a/scripts/markbank/authoring/pc_2026_hl.py
++++ b/scripts/markbank/authoring/pc_2026_hl.py
+@@ -236,3 +236,142 @@
+           'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
+  'picture': True,
+  'topic': 'physics-and-chemistry-8-2'})
++
++# Isolated reviewed source/scoring preview; never merge this preview branch.
++LEDGER.setdefault('Q10(b)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. '
++          'This is a type of partially purified copper characterised by its blistered or bubbly '
++          'surface due to the release of SO₂ gas.',
++          'Identify the two ions formed when copper(II) sulfate dissociates in solution.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q11(c)(iii)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(c)(iv)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(c)(v)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(d)(iv)', {}).update({'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
++          'A C₂H₂ B C₂H₅OH C HCOOH D',
++          'C₆H₆'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'keepStem': True})
++LEDGER.setdefault('Q11(d)(v)', {}).update({'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
++          'A C₂H₂ B C₂H₅OH C HCOOH D',
++          'C₆H₆'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'keepStem': True})
++LEDGER.setdefault('Q12(d)(iii)', {}).update({'picture': True, 'topic': 'physics-and-chemistry-8-5', 'qfigure': None, 'picturePage': 15})
++LEDGER.setdefault('Q2(a)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-0-4'})
++LEDGER.setdefault('Q3(b)(i)', {}).update({'picture': True, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q3(b)(iv)', {}).update({'stem': ['In an experiment to verify Snell’s law, the angle of incidence i and the angle of '
++          'refraction r for a ray of light as it passes from air into glass was measured and the '
++          'following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44',
++          'Draw a suitable graph to verify Snell’s law.']})
++LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
++          'range of measuring instruments, including the thermometer.',
++          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q4(b)(v)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
++          'range of measuring instruments, including the thermometer.',
++          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q5(b)(v)', {}).update({'stem': ['A constant current was passed through a fixed mass of water, at room temperature, for '
++          'varying lengths of time t. The temperature of the water θ was recorded after each time '
++          'interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 '
++          '20.5 23.2 25.6 28.0',
++          'Draw a graph, on graph paper, to show the relationship between t and θ.']})
++LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['The table shows the radioactive decay of a sample of Thallium–201 measured over a '
++          '240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 '
++          '0.25 0.21',
++          'Draw a graph, on graph paper, to represent this data.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
++          'Tl–208.'],
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
++          'Tl–208.'],
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(c)(iv)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(c)(v)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(d)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
++          'interference pattern on a screen as shown in the diagram below.',
++          'Calculate the wavelength of the light.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
++          'interference pattern on a screen as shown in the diagram below.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q7(m)', {}).update({'picture': False,
++ 'question': 'Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →',
++ 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q9(c)(ii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³',
++          'Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q9(c)(iii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2',
++ 'rows': [['pt',
++           0,
++           5,
++           {'route': 'worked calculation',
++            'note': 'The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are '
++                    'retained as printed.'}],
++          ['pt', 1, 2, {'route': 'worked calculation'}],
++          ['pt', 2, 2, {'note': 0, 'route': 'worked calculation'}],
++          ['region',
++           18,
++           [[111.90036010742188, 355.00482177734375, 388.5219421386719, 368.98480224609375]],
++           3,
++           {'route': 'formula only', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q9(c)(v)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          'Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to '
++          'exactly 1000 cm³.',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
+--- a/scripts/markbank/authoring/pc_2026_ol.py
++++ b/scripts/markbank/authoring/pc_2026_ol.py
+@@ -197,3 +197,145 @@
+  'topic': 'physics-and-chemistry-8-3',
+  'glue': False,
+  'keepStem': True})
++
++# Isolated reviewed source/scoring preview; never merge this preview branch.
++LEDGER.setdefault('Q1(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(b)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(c)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(d)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(e)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(f)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(k)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(m)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(n)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(q)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q1(r)', {}).update({'rows': [['any', [0], 2, [4, 2], {'sep': ',', 'route': 'named processes'}],
++          ['region',
++           6,
++           [[453, 191, 523, 205], [55, 204.5, 120, 218.5]],
++           3,
++           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q10(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(c)(ii)', {}).update({'rows': [['pt', 0, 3, {'piece': 1, 'sep': '//', 'route': 'phenolphthalein'}],
++          ['pt', 1, 3, {'piece': 1, 'sep': '//', 'route': 'phenolphthalein', 'note': 0}],
++          ['pt', 0, 3, {'piece': 2, 'sep': '//', 'route': 'methyl-orange'}],
++          ['pt', 1, 3, {'piece': 2, 'sep': '//', 'route': 'methyl-orange', 'note': 0}],
++          ['region',
++           17,
++           [[373.73602294921875, 536.0234375, 540.087646484375, 550.00341796875]],
++           3,
++           {'route': 'colours reversed', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q10(c)(iii)', {}).update({'rows': [['pt', 0, 3, {'route': 'worked calculation'}],
++          ['pt', 1, 3, {'route': 'worked calculation'}],
++          ['pt', 2, 3, {'note': 0, 'route': 'worked calculation'}],
++          ['region',
++           17,
++           [[111.89920043945312, 617.7440185546875, 291.4927062988281, 631.7239990234375]],
++           6,
++           {'route': 'formula only', 'permittedMarks': [0, 6], 'alone': True}]]})
++LEDGER.setdefault('Q11(a)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q11(b)(iv)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q12(b)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q12(b)(iii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q12(c)(iv)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q12(c)(v)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q2(a)(i)', {}).update({'rows': [['pt', 0, 5, {'note': 0, 'permittedMarks': [0, 3, 5]}]]})
++LEDGER.setdefault('Q2(a)(iii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q2(b)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-0-2'})
++LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q3(a)(ii)', {}).update({'rows': [['pt', 0, 3], ['pt', 1, 3], ['pt', 2, 3, {'note': 0, 'permittedMarks': [0, 2, 3]}]]})
++LEDGER.setdefault('Q3(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-3'})
++LEDGER.setdefault('Q3(c)(i)', {}).update({'rows': [['pt', 0, 3, {'route': 'drawn rays'}],
++          ['pt', 1, 3, {'note': 0, 'route': 'drawn rays'}],
++          ['region',
++           8,
++           [[408.0032653808594, 484.9542541503906, 542.6513671875, 498.9342346191406]],
++           3,
++           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q3(c)(ii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
++          'the lens.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-5-4'})
++LEDGER.setdefault('Q3(c)(iii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
++          'the lens.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-5-4'})
++LEDGER.setdefault('Q4(a)(iv)', {}).update({'rows': [['pt', 0, 2, {'route': 'written method'}],
++          ['pt', 1, 2, {'note': 0, 'route': 'written method'}],
++          ['region',
++           9,
++           [[111.90139770507812, 292.65936279296875, 419.545654296875, 306.63934326171875]],
++           4,
++           {'route': 'labelled diagram', 'permittedMarks': [0, 4]}]]})
++LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['Some laboratory thermometers contain the liquid metal mercury (Hg).'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in '
++          'standby mode.',
++          'Calculate the number of kilowatt hours (kW h) consumed by the television when used for '
++          '3 hours each day.',
++          'For the remainder of each day (21 hours) the television is in standby mode.'],
++ 'picture': False})
++LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ['The following terms are used in expressing Coulomb’s law of electrical forces: distance '
++          'inversely product square two'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-8',
++ 'keepStem': True,
++ 'picturePage': 6})
++LEDGER.setdefault('Q5(b)(ii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q5(b)(iii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q6(b)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-6-18'})
++LEDGER.setdefault('Q6(c)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-1-3'})
++LEDGER.setdefault('Q6(d)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q7(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(l)', {}).update({'picture': False,
++ 'question': 'Balance the following equation: FeCl₂ + Cl₂ → FeCl₃',
++ 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q7(m)', {}).update({'rows': [['pt', 0, 4, {'route': 'worked calculation'}],
++          ['pt', 1, 2, {'note': 0, 'route': 'worked calculation'}],
++          ['region',
++           13,
++           [[409.2574462890625, 556.603759765625, 542.6043090820312, 570.583740234375]],
++           3,
++           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
++LEDGER.setdefault('Q7(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q7(r)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q8(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
++LEDGER.setdefault('Q8(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
++LEDGER.setdefault('Q8(b)(i)', {}).update({'stem': ['You should use the information found on pages 79, 80 and 81 of the Formulae and Tables '
++          'booklet when answering this question.',
++          'The type of bonding in a compound is related to the electronegativity values of the '
++          'elements it contains.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-0'})
++LEDGER.setdefault('Q8(b)(ii)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q8(b)(iii)', {}).update({'stem': ['The arrangement of ions in a crystal of lithium chloride is shown.'], 'picture': True})
++LEDGER.setdefault('Q9(a)(iii)', {}).update({'stem': ['Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → '
++          'MgO + X'],
++ 'question': 'Identify substance X.',
++ 'topic': 'physics-and-chemistry-8-3',
++ 'glue': False,
++ 'keepStem': True})
++LEDGER.setdefault('Q9(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
++LEDGER.setdefault('Q9(b)(vi)', {}).update({'rows': [['pt', [0, 1], 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})

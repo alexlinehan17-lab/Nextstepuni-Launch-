@@ -184,7 +184,18 @@
              card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
              # An older part printing several subtotals: a card per ask where the scheme agrees (_split); a part the
              # ledger splits ('split', _ledger_split); a joint part's own further asks (_further).
-@@ -1714,6 +1839,8 @@
+@@ -1664,7 +1789,9 @@
+                 if len(opts) < r['claim']:
+                     self.problems.append(f'{u.label}: menu with {len(opts)} options for {r["claim"]} marks')
+                     return None, 0
+-                if r.get('joined') and self.year <= 2022:
++                if r.get('joined') and (self.year <= 2022 or (
++                        self.year == 2025 and self.level == 'ol' and not self.deferred
++                        and u.label == 'Q12(b)(i)' and i == 1)):
+                     self.md_extra.extend(opts)
+                 group = {'claimMax': r['claim'], 'perOption': max(steps), 'options': opts}
+                 if len(set(steps)) > 1:
+@@ -1714,6 +1841,8 @@
                  row['contextNote'] = note
              if 'permittedMarks' in r:
                  row.update(kind='criterion', permittedMarks=r['permittedMarks'])
@@ -193,7 +204,7 @@
              if r.get('route'):
                  row['route'] = r['route']
                  routes[r['route']] = routes.get(r['route'], 0) + worth
-@@ -1741,17 +1868,17 @@
+@@ -1741,17 +1870,17 @@
                            'marks': sum(r['marks'] for r in grp), 'route': name,
                            'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
                                                             f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
@@ -216,7 +227,7 @@
                                           for j, part in enumerate(grp, 1)])
                  at = out.index(grp[0])
                  out = [r for r in out if r not in grp]
-@@ -1760,8 +1887,14 @@
+@@ -1760,8 +1889,14 @@
              for i, r in enumerate(out, 1):
                  r['id'] = f'r{i}'
          if routes:

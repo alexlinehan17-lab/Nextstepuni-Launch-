@@ -239,7 +239,7 @@
 + 'topic': 'physics-and-chemistry-8-3'})
 --- a/scripts/markbank/authoring/pc_2026_hl.py
 +++ b/scripts/markbank/authoring/pc_2026_hl.py
-@@ -97,3 +97,122 @@
+@@ -97,3 +97,130 @@
  LEDGER['Q1(r)']['question'] = ('Identify particle X which is formed by the fusion of two helium–3 nuclei as shown by '
                                 'the equation:')
  LEDGER['Q7(q)']['solution']['rect'] = (60, 257, 500, 320)
@@ -287,9 +287,15 @@
 +          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q5(b)(v)', {}).update({'stem': ['A constant current was passed through a fixed mass of water, at room temperature, for '
++          'varying lengths of time t. The temperature of the water θ was recorded after each time '
++          'interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 '
++          '20.5 23.2 25.6 28.0',
++          'Draw a graph, on graph paper, to show the relationship between t and θ.']})
 +LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['The table shows the radioactive decay of a sample of Thallium–201 measured over a '
 +          '240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 '
-+          '0.25 0.21'],
++          '0.25 0.21',
++          'Draw a graph, on graph paper, to represent this data.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-7-6'})
 +LEDGER.setdefault('Q6(b)(v)', {}).update({'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
@@ -306,7 +312,8 @@
 + 'topic': 'physics-and-chemistry-6-7'})
 +LEDGER.setdefault('Q6(d)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-5'})
 +LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
-+          'interference pattern on a screen as shown in the diagram below.'],
++          'interference pattern on a screen as shown in the diagram below.',
++          'Calculate the wavelength of the light.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-5-5'})
 +LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
@@ -324,7 +331,8 @@
 +          'The titration reaction is described by the following balanced chemical equation: '
 +          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
 +          'carried out. The results are shown in the table below. Approximate titration First '
-+          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³',
++          'Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-8-2'})
 +LEDGER.setdefault('Q9(c)(iii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
@@ -353,8 +361,8 @@
 +          'a preservative to prevent mould. A student carried out an investigation in a school '
 +          'laboratory to determine the concentration of propanoic acid in a solution of '
 +          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
-+          'a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 '
-+          'cm³.',
++          'Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to '
++          'exactly 1000 cm³.',
 +          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
 +          'The titration reaction is described by the following balanced chemical equation: '
 +          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
@@ -364,7 +372,7 @@
 + 'topic': 'physics-and-chemistry-8-2'})
 --- a/scripts/markbank/authoring/pc_2026_ol.py
 +++ b/scripts/markbank/authoring/pc_2026_ol.py
-@@ -116,3 +116,102 @@
+@@ -116,3 +116,105 @@
  # Q5(b)(i): the scheme fills Coulomb's law into its reprint, the five filled words priced [7+2+2+2+2]
  # (the reader read "(b)" as a sub-letter until 8 Dec; settled by the coordinator after the helper's report).
  LEDGER['Q5(b)(i)'] = {'rows': [('rpwords', [(1, 4), (1, 12), (2, 4), (2, 8), (2, 11)], 5, [7, 2, 2, 2, 2])]}
@@ -390,13 +398,16 @@
 + 'topic': 'physics-and-chemistry-1-2'})
 +LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in '
 +          'standby mode.',
++          'Calculate the number of kilowatt hours (kW h) consumed by the television when used for '
++          '3 hours each day.',
 +          'For the remainder of each day (21 hours) the television is in standby mode.'],
 + 'picture': False})
 +LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ['The following terms are used in expressing Coulomb’s law of electrical forces: distance '
 +          'inversely product square two'],
-+ 'picture': False,
++ 'picture': True,
 + 'topic': 'physics-and-chemistry-6-8',
-+ 'keepStem': True})
++ 'keepStem': True,
++ 'picturePage': 6})
 +LEDGER.setdefault('Q5(b)(ii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-6-7'})

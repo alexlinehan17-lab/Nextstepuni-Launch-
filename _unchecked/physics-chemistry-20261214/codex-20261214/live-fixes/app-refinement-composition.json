@@ -1,10 +1,10 @@
 {
   "status": "Composed source-accepted deltas only; actual combined canonical generation and revised app views owed",
   "cards": 640,
-  "textOrAttachmentRepairsFromOriginal": 99,
-  "unchangedCardsFromOriginal": 541,
-  "additionalStemDeltas": 12,
-  "combinedHandCuts": 74,
+  "textOrAttachmentRepairsFromOriginal": 100,
+  "unchangedCardsFromOriginal": 540,
+  "additionalStemDeltas": 18,
+  "combinedHandCuts": 82,
   "additionalCutTargets": [
     "pc-2025-hl-q4-a-iii",
     "pc-2025-hl-q4-a-iv",
@@ -18,24 +18,33 @@
     "pc-2025-ol-q6-d-iii",
     "pc-2026-hl-q12-d-iii",
     "pc-2026-hl-q3-b-i",
-    "pc-2026-hl-q4-b-v"
+    "pc-2026-hl-q4-b-v",
+    "pc-2026-hl-q6-b-iii",
+    "pc-2026-hl-q6-b-v",
+    "pc-2026-hl-q6-b-vi",
+    "pc-2026-hl-q6-c-iv",
+    "pc-2026-hl-q6-c-v",
+    "pc-2026-hl-q6-d-v",
+    "pc-2026-hl-q6-d-vi",
+    "pc-2026-ol-q5-b-i"
   ],
   "originalRemovals": 41,
   "bookletAttachments": "Not in this640-card intermediate; included in live-final-expected-cards.json",
   "activePreview": "unchanged859a",
   "files": {
-    "app-refined-expected-live-cards.json": "6011bf8439fe1f7632e59bb6cc95f9269b2625cb3e4cba7f1a95ec7cf5049e83",
-    "app-refined-page-choices.json": "8d0938f762f90922c25a7107528c7b2aa2f052207388f82035b7e892ad69bb41"
+    "app-refined-expected-live-cards.json": "3f8b2b54c223d1b56f003cc59a3df9eb3932d6edd1949bbd9dbb81646acb69d2",
+    "app-refined-page-choices.json": "7491a5fef0a48247d424029ae857ad5b428c243fd0767df54cea754bb65c7a91"
   },
   "additionalSourceAttachmentRemovals": 1,
-  "combinedRemovals": 38,
+  "combinedRemovals": 37,
   "withdrawnPictureRemovals": [
     "pc-2025-ol-q2-b-i",
     "pc-2025-ol-q2-b-ii",
     "pc-2025-ol-q2-b-iii",
-    "pc-2026-hl-q3-b-i"
+    "pc-2026-hl-q3-b-i",
+    "pc-2026-ol-q5-b-i"
   ],
-  "sourceRefinementStacks": 40,
+  "sourceRefinementStacks": 67,
   "missingSourceAttachmentsAdded": [
     "pc-2025-ol-q6-d-iii"
   ],

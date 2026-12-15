@@ -1,0 +1,235 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -167,6 +167,93 @@
+             raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+         texts.append(text)
+     return (' ' if formula else ' — ').join(texts)
++
++
++# Source-reviewed live awards, 15 December 2026: exact row and recipe only.
++REVIEWED_LIVE_ROW_AWARDS = {(2025, 'hl', 'Q10(a)(ii)', 1, 'pt'): [0, 1, 2, 3, 4, 5, 6],
++ (2025, 'ol', 'Q1(a)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(b)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(d)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(e)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(f)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(g)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(h)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(i)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(j)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(k)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(l)', 1, 'ask'): [0, 3, 6],
++ (2025, 'ol', 'Q1(n)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(p)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q1(r)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q10(c)(iii)', 4, 'region'): [0, 4],
++ (2025, 'ol', 'Q10(c)(iv)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q11(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q2(c)(ii)', 2, 'region'): [0, 3],
++ (2025, 'ol', 'Q4(b)(iii)', 1, 'pt'): [0, 3, 9],
++ (2025, 'ol', 'Q5(b)(v)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q5(b)(vi)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q5(b)(vii)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q6(b)(iv)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(a)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(f)', 2, 'region'): [0, 3],
++ (2025, 'ol', 'Q7(h)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(j)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(k)', 1, 'ask'): [0, 3, 6],
++ (2025, 'ol', 'Q7(l)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(m)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(o)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(p)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(q)', 1, 'pt'): [0, 3, 6],
++ (2025, 'ol', 'Q7(r)', 1, 'ask'): [0, 3, 6],
++ (2026, 'hl', 'Q9(c)(iii)', 4, 'region'): [0, 3],
++ (2026, 'ol', 'Q1(a)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(b)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(c)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(d)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(e)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(f)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(g)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(j)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(k)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(m)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(n)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(o)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(q)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q1(r)', 2, 'region'): [0, 3],
++ (2026, 'ol', 'Q10(c)(ii)', 5, 'region'): [0, 3],
++ (2026, 'ol', 'Q10(c)(iii)', 4, 'region'): [0, 6],
++ (2026, 'ol', 'Q11(a)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q11(b)(iv)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(b)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(b)(iii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(c)(iv)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q12(c)(v)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q2(a)(i)', 1, 'pt'): [0, 3, 5],
++ (2026, 'ol', 'Q2(a)(iii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q3(a)(ii)', 3, 'pt'): [0, 2, 3],
++ (2026, 'ol', 'Q3(c)(i)', 3, 'region'): [0, 3],
++ (2026, 'ol', 'Q4(a)(iv)', 3, 'region'): [0, 4],
++ (2026, 'ol', 'Q6(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q6(b)(ii)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q6(d)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(g)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(m)', 3, 'region'): [0, 3],
++ (2026, 'ol', 'Q7(o)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(p)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q7(r)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q9(b)(i)', 1, 'pt'): [0, 3, 6],
++ (2026, 'ol', 'Q9(b)(vi)', 1, 'pt'): [0, 3, 6]}
++REVIEWED_LIVE_ALONE_ROUTES = {(2025, 'ol', 'Q10(c)(iii)'): {'formula only': 4},
++ (2025, 'ol', 'Q2(c)(ii)'): {'partial answer': 3},
++ (2025, 'ol', 'Q7(f)'): {'partial answer': 3},
++ (2026, 'hl', 'Q9(c)(iii)'): {'formula only': 3},
++ (2026, 'ol', 'Q1(r)'): {'partial answer': 3},
++ (2026, 'ol', 'Q10(c)(ii)'): {'colours reversed': 3},
++ (2026, 'ol', 'Q10(c)(iii)'): {'formula only': 6},
++ (2026, 'ol', 'Q3(c)(i)'): {'partial answer': 3},
++ (2026, 'ol', 'Q7(m)'): {'partial answer': 3}}
+ 
+ 
+ def ledger_rows(u, spec, units=None, scheme=None):
+@@ -298,9 +385,13 @@
+             # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+             # answer and the volume/significant-figure deductions. Keep these
+             # source-defined awards selectable; do not infer them elsewhere.
+-            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+-                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+-                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
++            reviewed_live = (scheme and not scheme.deferred
++                             and REVIEWED_LIVE_ROW_AWARDS.get((scheme.year, scheme.level, home.label, len(rows), kind))
++                             == opts['permittedMarks'])
++            if not (reviewed_live or (scheme and ((scheme.year == 2013 and scheme.level == 'hl'
++                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit'))
++                    or (scheme.deferred and scheme.year == 2022 and kind != 'any')))):
++                raise ValueError(f'{home.label}: explicit partial awards require a reviewed source')
+             permitted = opts['permittedMarks']
+             cap = rows[-1].get('marks')
+             if (not isinstance(permitted, list) or not permitted
+@@ -309,6 +400,15 @@
+                     or permitted[-1] != cap):
+                 raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+             rows[-1]['permittedMarks'] = permitted
++        if opts.get('alone'):
++            allowed = (REVIEWED_LIVE_ALONE_ROUTES.get((scheme.year, scheme.level, home.label), {})
++                       if scheme and not scheme.deferred else {})
++            reviewed_live = (opts.get('route') in allowed
++                             and rows[-1].get('marks') == allowed[opts['route']]
++                             and rows[-1].get('permittedMarks') == [0, allowed[opts['route']]])
++            if not (reviewed_live or (scheme and scheme.deferred and scheme.year == 2022 and opts.get('route'))):
++                raise ValueError(f'{home.label}: a partial-only route requires a reviewed source and a route')
++            rows[-1]['alone'] = True
+     return rows
+ 
+ 
+@@ -540,7 +640,16 @@
+             # The ask's own words, and every lead-in above it: the letter's, the roman's.
+             ask = lifted.get(u.key)
+             if spec.get('question'):
+-                got = self.draft.paper.lift(spec['question'])
++                # Reviewed 2025 Ordinary Q9(b)(ii): electrode polarity glyphs are
++                # set between the two lines of this ask, not part of its wording.
++                clean_glyphs = (self.year, self.level, u.label) == (2025, 'ol', 'Q9(b)(ii)')
++                paper_glyphs = self.draft.paper.glyph_labels
++                try:
++                    if clean_glyphs:
++                        self.draft.paper.glyph_labels = True
++                    got = self.draft.paper.lift(spec['question'])
++                finally:
++                    self.draft.paper.glyph_labels = paper_glyphs
+                 if not got or got[1] < 0.95:
+                     self.problems.append(f'{u.label}: the ledger\'s question is not the paper\'s words')
+                     continue
+@@ -648,7 +757,9 @@
+                             if _dangling(tl[-1].strip()):
+                                 stems[i] = ' '.join(tl[:-1]).strip()
+                         stems = [x for x in stems if x]
+-            elif ask and stems and re.match(r'^[A-Z]', ask):
++            elif ask and stems and re.match(r'^[A-Z]', ask) and not spec.get('keepStem'):
++                # Explicitly reviewed live word banks/equations can end without
++                # punctuation; keepStem preserves those source-lifted fragments.
+                 # ... and a dangling lead-in phrase ("Define", "Define, according to Brønsted-Lowry theory,")
+                 # belongs to those parts only, never to a full question, in whichever stem it ends (2023 HL Q12(d)(vi):
+                 # the letter's "Define, according to ..." above the lead-in of (vi)).
+@@ -770,6 +881,12 @@
+                 if spec.get(which):
+                     self._figure(card, spec, which)
+             page = self._page_of(u)
++            if 'picturePage' in spec:
++                # Repeated generic questions can resolve to an earlier page.
++                # A reviewed ledger may bind its source illustration explicitly.
++                page = spec['picturePage']
++                if type(page) is not int or not 1 <= page <= self.draft.paper.doc.page_count:
++                    raise ValueError(f'{u.label}: picturePage must identify an original paper page')
+             if page is None and joint:
+                 # A jointly priced letter with no words of its own: the page its first part is printed on.
+                 first = next((x for x in d.units if x.key == joint['units'][0]), None)
+@@ -783,6 +900,14 @@
+                                    'examination paper — © State Examinations Commission.',
+                     'presentationNote': 'Open the exact examination page to use its published chart, table, '
+                                         'photograph or diagram.'}
++            if spec.get('referenceMaterials'):
++                # The four source-reviewed 2026 Ordinary Q8 asks need the exact
++                # original Formulae and Tables pages. The shared deck builder
++                # validates the document identity, edition and permitted pages.
++                if self.deferred or self.year != 2026 or self.level != 'ol' or u.label not in {
++                        'Q8(a)(i)', 'Q8(a)(ii)', 'Q8(a)(vi)', 'Q8(b)(i)'}:
++                    raise ValueError(f'{u.label}: reference materials require a reviewed source binding')
++                card['additionalSourceMaterials'] = spec['referenceMaterials']
+             card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
+             # An older part printing several subtotals: a card per ask where the scheme agrees (_split); a part the
+             # ledger splits ('split', _ledger_split); a joint part's own further asks (_further).
+@@ -1714,6 +1839,8 @@
+                 row['contextNote'] = note
+             if 'permittedMarks' in r:
+                 row.update(kind='criterion', permittedMarks=r['permittedMarks'])
++            if r.get('alone'):
++                row['alone'] = True
+             if r.get('route'):
+                 row['route'] = r['route']
+                 routes[r['route']] = routes.get(r['route'], 0) + worth
+@@ -1741,17 +1868,17 @@
+                           'marks': sum(r['marks'] for r in grp), 'route': name,
+                           'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
+                                                            f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+-                if self.year <= 2013:
+-                    # The existing criterion-parts controls preserve every
+-                    # printed award when alternative routes exceed six rows.
+-                    # Gate to this pending batch; shipped sittings stay exact.
++                if self.year <= 2013 or (self.deferred and self.year == 2022):
++                    # Preserve each published partial award inside an alternative
++                    # route; June 2014 onward remains byte-identical.
+                     awards = {0}
+                     for part in grp:
+                         awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
+                     joined.update(kind='criterion', permittedMarks=sorted(awards),
+                                   parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
+                                           'marks': part['marks'],
+-                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
++                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']]),
++                                          **({'contextNote': part['contextNote']} if self.deferred and part.get('contextNote') else {})}
+                                          for j, part in enumerate(grp, 1)])
+                 at = out.index(grp[0])
+                 out = [r for r in out if r not in grp]
+@@ -1760,8 +1887,14 @@
+             for i, r in enumerate(out, 1):
+                 r['id'] = f'r{i}'
+         if routes:
+-            vals = set(routes.values())
+-            if len(vals) != 1:
++            alone = {name for name in routes if all(r.get('alone') for r in out if r.get('route') == name)}
++            vals = {value for name, value in routes.items() if name not in alone}
++            allowed = REVIEWED_LIVE_ALONE_ROUTES.get((self.year, self.level, u.label), {}) if not self.deferred else {}
++            valid_partial = (not alone or (len(vals) == 1
++                             and all(0 < routes[name] < next(iter(vals)) for name in alone)
++                             and ((self.deferred and self.year == 2022)
++                                  or all(name in allowed and routes[name] == allowed[name] for name in alone))))
++            if len(vals) != 1 or not valid_partial:
+                 self.problems.append(f'{u.label}: routes pay {routes}')
+                 return None, 0
+             total += vals.pop()

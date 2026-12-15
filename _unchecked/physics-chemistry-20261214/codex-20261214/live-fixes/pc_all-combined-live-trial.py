@@ -1789,7 +1789,9 @@ class Sitting:
                 if len(opts) < r['claim']:
                     self.problems.append(f'{u.label}: menu with {len(opts)} options for {r["claim"]} marks')
                     return None, 0
-                if r.get('joined') and self.year <= 2022:
+                if r.get('joined') and (self.year <= 2022 or (
+                        self.year == 2025 and self.level == 'ol' and not self.deferred
+                        and u.label == 'Q12(b)(i)' and i == 1)):
                     self.md_extra.extend(opts)
                 group = {'claimMax': r['claim'], 'perOption': max(steps), 'options': opts}
                 if len(set(steps)) > 1:

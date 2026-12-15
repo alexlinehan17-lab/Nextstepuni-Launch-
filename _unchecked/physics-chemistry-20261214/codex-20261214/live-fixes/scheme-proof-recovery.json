@@ -1,0 +1,34 @@
+{
+  "status": "Explicit recovery from hash-bound failed preview; no source/marks changes. Rebuild only affected scheme proof/deck/cuts and unfinished tests.",
+  "baseCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "startingTrackedDiffSha256": "412d44d5af5cd22cbe6ae2730d09b9bfe20318d91ebfa982729ee46dcf616734",
+  "startingFileHashes": {
+    "components/MarkBank/cards/physics-and-chemistry/higher.ts": "b9de648ddbe582e140247252c7f8a8a176f39722b16d708e8aa46c9c6fda5168",
+    "components/MarkBank/cards/physics-and-chemistry/ordinary.ts": "731e203819d3b7d204a0dff7ec8d783cc3b251e3a25a76d71e04724a39be7d42",
+    "components/MarkBank/cards/pictures/physics-and-chemistry.json": "37badc8e3cc78b46ccf4ea495243e130260c401b89466d8fd9b2cbbcea89cdbb",
+    "components/MarkBank/cards/sizes.json": "9139f1c87ac266119fbd34252b7e646661a46de050c75a4c91c0ff8b57e69ac1",
+    "components/MarkBank/figures-physics-and-chemistry.json": "8a00b88d32b50e44e2726e93d9538c212699f7aae5b711dd4dcb6b9a69a74898",
+    "public/exam-figures/markbank-sheets/physics-and-chemistry/2025-LC023GLP000EV-p3.webp": "1356aa33352fa0685d0131e764959f3515a21a0c740ed04491212792ce6e5a4e",
+    "public/exam-figures/markbank-sheets/physics-and-chemistry/2025-LC023GLP000EV-p8.webp": "c2ce19015117f67fd4763bed698c76ed2b155b4ec0208027a5fa431cc25f86e5",
+    "public/exam-figures/markbank-sheets/physics-and-chemistry/2026-LC023ALP000EV-p15.webp": "bb07f1da2a093121a05ff26b6623000e01b209ad0b0f98c0f356196bcf988275",
+    "public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-i-paper.png": "2fea18a02079ae9f7ada7f99f07fb1575205830b1db126a7799c6c06b5dd2938",
+    "public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-ii-paper.png": "2fea18a02079ae9f7ada7f99f07fb1575205830b1db126a7799c6c06b5dd2938",
+    "public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-iv-paper.png": "2fea18a02079ae9f7ada7f99f07fb1575205830b1db126a7799c6c06b5dd2938",
+    "scripts/markbank/authored/physics-and-chemistry.json": "b14077fc1121ca8aa88f1201be4539cb0bf601de4773d558206fb61a329ac533",
+    "scripts/markbank/authoring/pc_2025_hl.py": "df822aea0e8efd63c4b48e1afae733c4f0c6ecf32107d8845c0fb5d483af164a",
+    "scripts/markbank/authoring/pc_2025_ol.py": "a9da1cbf48c5c23a7385ac6469054ac707a8fb2c402e6aabdd86fa31df5dba9d",
+    "scripts/markbank/authoring/pc_2026_hl.py": "6979789df1d4427eae5ab41c00e12bc285b9d86bf1868343f05195c04d6e70c3",
+    "scripts/markbank/authoring/pc_2026_ol.py": "b5a3db7d065b1f5ac2f911b0134e65cb00a2eaebe79cc0825ef2ad9741f221e1",
+    "scripts/markbank/authoring/pc_all.py": "f771190ede2088da4bd124ac2d477df4343c4e094566454b10b7f06cd9da99c3",
+    "scripts/markbank/pictures/page-choices.json": "4e051bbee0dce3088f12f053e7b20ea163d96f1e6cc4890193242f95c704a388",
+    "scripts/markbank/pictures/verify-receipt.json": "9486d25b8710a5bfce7663df72ed28938e127be1348bbd39b2afb37bebccfdcf",
+    "test/physicsChemistry2025TitrationAwards.test.ts": "3d940bda9d05bb98ee14711c9daa30d31eb52a3f5b3a1aff6989c663dfdcd5d6",
+    "test/physicsChemistryLiveAwards.test.ts": "77735b20139783a1cdcde90a64e70d609c13672a304ad21efaa0e9465d94c833"
+  },
+  "retainedWriterProofs": {
+    "writer-2025-hl.done.json": "f65447a6b93b20ae1cb3884f06bd32e0c2be579f458562f38518598cef189449",
+    "writer-2026-hl.done.json": "63de286cf9028fe7d1bcd8c0a837d94761ddc830240d7f0175989ced54d04469",
+    "writer-2026-ol.done.json": "6071dbc3cdd5f18291bafba0c4046473e04c2d6a806b651e1eaeb689507e4ef9"
+  },
+  "failure": "First deck built4208/dropped1: repaired matching D/F cell strings absent from generated source proof. Compiled78 tests:77pass, matching card missing. No test expectations relaxed."
+}

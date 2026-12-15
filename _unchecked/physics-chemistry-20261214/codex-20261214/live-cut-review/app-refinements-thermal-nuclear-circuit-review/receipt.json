@@ -1,0 +1,23 @@
+{
+  "status": "Accepted original-source refinement; final app views and generation owed",
+  "proposalSha256": "5daf336e5a927576af1e5c0167717439776cef22970b53c5d87bbe73179592b0",
+  "cards": [
+    "pc-2026-hl-q5-b-v",
+    "pc-2026-hl-q5-c-iii",
+    "pc-2026-hl-q6-b-ii",
+    "pc-2026-hl-q6-b-iii",
+    "pc-2026-hl-q6-b-v",
+    "pc-2026-hl-q6-b-vi",
+    "pc-2026-hl-q6-c-iv",
+    "pc-2026-hl-q6-c-v"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "7e37b83df7c2a9b7263c2e5ed1d03f67053fa9ee85856edcdcf9ffbecf43b0f1",
+    "sheet-02.png": "c47162524d68d6a3eaf6041c4d3503d0bd179a75ab299378bce5d90dd861cb91",
+    "sheet-03.png": "14caa323c093eeb8dbc433a2426733ddc52c606057bafc1622587452dcdf174d",
+    "sheet-06.png": "251c54368f0a550b4322e629ac7b4b9aee3a631949ae3138c9a81c9dab96a540",
+    "sheet-04.png": "84f05a36aff6c7f79ef085efd0688b178da1c53ef1485c83c8dca11b950a3705",
+    "sheet-05.png": "8cb6b953b2b423eb0457c479bd64f593af945368d2cb72a873a54ad226d4798c"
+  },
+  "personalReview": "All six original-source sheets personally inspected: full heating intro/table/prior graph instruction and11°C ask; whole6V/three3Ω/ammeter circuit; fullTl201 table/graph/half-life wording; completeTl208 beta equation with208/81,X/Y/Z,0/−1; full12V capacitor circuit with1µF×3,9µF,A/B/C and exact own asks. No ink cut. Source-sheet scaling is diagnostic only; final actual app readability remains owed."
+}

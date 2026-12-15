@@ -1,0 +1,56 @@
+{
+  "pc-2026-ol-q3-a-iii": {
+    "regions": [
+      [
+        4,
+        0.091886,
+        0.067814,
+        0.505737,
+        0.086817
+      ],
+      [
+        4,
+        0.503659,
+        0.067814,
+        0.845792,
+        0.086817
+      ],
+      [
+        4,
+        0.34273,
+        0.103325,
+        0.673701,
+        0.290974
+      ],
+      [
+        4,
+        0.139546,
+        0.340665,
+        0.545888,
+        0.359667
+      ],
+      [
+        4,
+        0.543702,
+        0.340665,
+        0.887608,
+        0.359667
+      ],
+      [
+        4,
+        0.139546,
+        0.358052,
+        0.54792,
+        0.377054
+      ],
+      [
+        4,
+        0.139445,
+        0.382565,
+        0.603988,
+        0.401567
+      ]
+    ],
+    "why": "Preserve original full glass-block context,30°/19.5° angles,complete ray/normal/A/B/C diagram and exact own refractive-index ask. Split original prose at word boundaries for phone readability; exclude unrelated tasks and24subtotal; no authored-card or scoring change."
+  }
+}

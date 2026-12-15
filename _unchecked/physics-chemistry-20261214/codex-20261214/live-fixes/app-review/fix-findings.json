@@ -150,7 +150,25 @@
   },
   "pc-2025-ol-q5-b-v": {
     "status": "One source introductory sentence refinement prepared; source/app acceptance owed",
-    "finding": "Actual phone view shrinks the shared circuit introductory sentence because its source region includes page-wide whitespace. Split the exact sentence only at the gap after resistor; keep existing own ask and complete5\u03a9/10\u03a9/12V circuit unchanged.",
+    "finding": "Actual phone view shrinks the shared circuit introductory sentence because its source region includes page-wide whitespace. Split the exact sentence only at the gap after resistor; keep existing own ask and complete5Ω/10Ω/12V circuit unchanged.",
     "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-resistance-proposed.json"
+  },
+  "pc-2026-ol-q9-a-ii": {
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
+    "finding": "Full hydrogen/copper-oxide context, copy-and-complete ask, subscripts, arrow and blanks are present, but print is too small on phone. Fit exact original words and full equation separately; published 9 marks unchanged.",
+    "observedPairs": [
+      "PCLIVEPREVIEW-pc-2026-ol-q9-a-ii",
+      "PCLIVEPREVIEWDARK-pc-2026-ol-q9-a-ii"
+    ],
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2026-ol-q9-a-iii": {
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
+    "finding": "Full steam/magnesium context, H2O plus Mg to MgO plus X equation and own Identify X ask are present, but print is too small on phone. Fit exact original words and full equation separately; published 9 marks unchanged.",
+    "observedPairs": [
+      "PCLIVEPREVIEW-pc-2026-ol-q9-a-iii",
+      "PCLIVEPREVIEWDARK-pc-2026-ol-q9-a-iii"
+    ],
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   }
 }
