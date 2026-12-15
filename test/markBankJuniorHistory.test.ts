@@ -1,0 +1,56 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle History in Mark Bank (jc/terminals/history.md, 15 Dec 2026).
+ *
+ * One Common Level paper a sitting, 360 marks in eight questions. The cards are
+ * written by scripts/markbank/authoring/jc_history_cards.py, which refuses any
+ * card whose words are not the paper's or whose rows are not the scheme's; this
+ * pins what it wrote, so a sitting that loses a part or a mark fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+
+const ROOT = resolve(__dirname, '..');
+type AuthoredRow = { marks: number; route?: string; alone?: boolean };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[] };
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-history.json'), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-history.json'), 'utf8'));
+
+// The scheme's total for each question, as it prints them.
+const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2026: { cards: 37, questions: [51, 45, 39, 36, 42, 63, 42, 42] },
+};
+
+describe('Junior Cycle History deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-history')).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS['jc-history'] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: every question carries the scheme's marks, 360 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      const perQuestion = sitting.questions.map((_, i) => cards
+        .filter(card => card.section === `Q${i + 1}`)
+        .reduce((sum, card) => sum + card.totalMarks, 0));
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(360);
+    });
+  }
+
+  it('every built card is the authored card, filed under History topics in the Topic Atlas', async () => {
+    const built = await loadCards('jc-history', 'common');
+    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    for (const card of authored) {
+      const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
+      expect(topics.every(topic => /^jc-history-\d+-\d+$/.test(topic)), card.id).toBe(true);
+      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+    }
+  });
+});

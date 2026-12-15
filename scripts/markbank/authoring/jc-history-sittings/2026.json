@@ -1,0 +1,1601 @@
+{
+ "year": 2026,
+ "questions": {
+  "1": {
+   "stem": [
+    "This question deals with archaeology and the impact of climate change."
+   ],
+   "schemeTotal": 51,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: Extracts from a government report on Ireland’s archaeological heritage.",
+     "p": 4,
+     "box": [
+      54,
+      108,
+      545,
+      283
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: Photographs of historic sites.",
+     "p": 4,
+     "box": [
+      54,
+      289,
+      545,
+      740
+     ]
+    }
+   }
+  },
+  "2": {
+   "stem": [
+    "This question deals with the Age of Exploration. Look at the diagram below and answer the questions which follow."
+   ],
+   "schemeTotal": 45,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Diagram showing the movement of plants, animals and diseases after 1492.",
+     "p": 7,
+     "box": [
+      54,
+      128,
+      545,
+      397
+     ]
+    }
+   }
+  },
+  "3": {
+   "stem": [
+    "This question deals with the Renaissance. Look at the sources below and answer the questions which follow."
+   ],
+   "schemeTotal": 39,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Scribes in Echternach Abbey, Luxembourg, c. 1040.",
+     "p": 10,
+     "box": [
+      54,
+      128,
+      545,
+      422
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: A printer’s workshop in Belgium, c. 1600.",
+     "p": 10,
+     "box": [
+      54,
+      438,
+      545,
+      720
+     ]
+    }
+   }
+  },
+  "4": {
+   "stem": [
+    "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland."
+   ],
+   "schemeTotal": 36,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: Historian Marianne Elliott describes her research into the life of Wolfe Tone (1763-1798) for a book published in 1989.",
+     "p": 13,
+     "box": [
+      54,
+      113,
+      545,
+      432
+     ]
+    }
+   }
+  },
+  "5": {
+   "stem": [
+    "Answer the questions that follow in relation to the world war you studied.",
+    "Did you study World War I or World War II? Tick (✓) one of the following:",
+    "World War I",
+    "World War II"
+   ],
+   "schemeTotal": 42,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: British wartime posters.",
+     "p": 15,
+     "box": [
+      54,
+      164,
+      545,
+      540
+     ]
+    }
+   }
+  },
+  "6": {
+   "stem": [
+    "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow."
+   ],
+   "schemeTotal": 63,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: Account of Ettie Steinberg and her family.",
+     "p": 18,
+     "box": [
+      54,
+      128,
+      545,
+      580
+     ]
+    },
+    "t": {
+     "kind": "source-illustration",
+     "label": "Timeline",
+     "title": "Timeline of Ettie Steinberg’s life",
+     "p": 19,
+     "box": [
+      54,
+      150,
+      545,
+      730
+     ]
+    }
+   }
+  },
+  "7": {
+   "stem": [
+    "This question deals with the Northern Ireland Troubles.",
+    "In October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack."
+   ],
+   "schemeTotal": 42,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Cartoon by Martyn Turner, The Irish Times, 10 October 1996.",
+     "p": 21,
+     "box": [
+      54,
+      169,
+      545,
+      413
+     ]
+    }
+   }
+  },
+  "8": {
+   "stem": [
+    "This question deals with the impact of sporting, cultural and social movements on Irish life.",
+    "In 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish."
+   ],
+   "schemeTotal": 42,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: The front cover and an extract from Aisteoirí Ghaoth Dobhair 1931-1981 / The Gweedore Players 1931-1981 by historian Noel Ó Gallchóir.",
+     "p": 24,
+     "box": [
+      54,
+      142,
+      545,
+      685
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Long-term weather conditions are changing/climate change",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Flooding/Wind damage/coastal erosion/soil movement/wildfires",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "perOptionSteps": [
+       2,
+       1
+      ],
+      "options": [
+       "Flooding",
+       "Wind damage",
+       "coastal erosion",
+       "soil movement",
+       "wildfires"
+      ]
+     },
+     "contextNote": [
+      "1 example: 2 marks",
+      "2+ examples: 3 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Discovery of new archaeological sites/more visits to heritage sites",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "text": [
+    "Use Source 2 to match the statements below with the correct photograph number. An example is given.",
+    "Drought affects crop growth and can reveal hidden archaeological features underground. — 2",
+    "Flooding around historic sites can weaken foundations and walls.",
+    "Storms cause underwater sands to shift and can expose sunken ships and their contents.",
+    "Violent winds can damage historic buildings causing them to collapse.",
+    "Wildfires can reveal historic sites which had been overgrown.",
+    "Rising sea levels cause coastal erosion leading to the gradual loss of historic sites on or near the coast."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Flooding around historic sites can weaken foundations and walls. — 1",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Storms cause underwater sands to shift and can expose sunken ships and their contents. — 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Violent winds can damage historic buildings causing them to collapse. — 3",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Wildfires can reveal historic sites which had been overgrown. — 5",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Rising sea levels cause coastal erosion leading to the gradual loss of historic sites on or near the coast. — 4",
+     "marks": 3
+    }
+   ],
+   "matching": "Photograph numbers: [2] 1 6 3 5 4"
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-0-0"
+   ],
+   "text": [
+    "In your opinion, what is the impact of climate change on Ireland’s archaeological heritage? Tick (✓) one of the following.",
+    "Positive",
+    "Negative",
+    "Both positive and negative",
+    "Give two reasons for your opinion, using evidence from Source 1 and/or Source 2."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "If an attempt is made to justify the choice, award any tick",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Two reasons",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Mark the quality of each reason on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant",
+      "Specific evidence from the source(s) required to earn full 3 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "f",
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    5,
+    6
+   ],
+   "topic": "jc-history-0-6",
+   "also": [
+    "jc-history-0-8",
+    "jc-history-1-12"
+   ],
+   "join": "(g) asks about \"this site or building\": the one named in (f).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of historic site or building",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Location of site or building",
+     "marks": 3,
+     "contextNote": [
+      "If no location is given award 0 marks to generic “castle” or “monastery” etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Description",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale out of 6 marks:",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Significance",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale out of 6 marks:",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-4",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two foodstuffs introduced to Europe: 2 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two foodstuffs introduced to America: 2 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "One product from America",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of its impact",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "One import from Europe",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of choice",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d",
+    "e"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    7,
+    8
+   ],
+   "topic": "jc-history-2-4",
+   "join": "(e) asks for an account of \"the conquistador’s actions\": the one named in (d).",
+   "text": [
+    "(d) Name a conquistador you studied and name the civilisation he conquered.",
+    "(e) Write an account of the conquistador’s actions. Your account could include points such as:",
+    "• The conquistador’s aims",
+    "• Tactics used by the conquistador",
+    "• The impact of the conquistador’s actions on the civilisation, etc."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of conquistador",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Name of civilisation",
+     "marks": 3,
+     "contextNote": [
+      "Award marks to the civilisation linked to the named conquistador, e.g. CAM: Cortes-Aztecs-Mexico or PIP: Pizzaro-Incas-Peru"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the named conquistador’s aims, tactics, impact, etc. • A development of a key point offering new information.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Unrelated biographical information earns 0 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-2-2",
+   "also": [
+    "jc-history-2-1",
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each relevant point to a maximum of 12 marks: • A key point relating to the production of books by scribes and by the printing press. • A development of a key point offering new information.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "If an answer does not deal with both hand-written manuscripts and the printing press, cap the maximum mark at 9 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-2-2",
+   "also": [
+    "jc-history-2-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Three different changes",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Change",
+     "contextNote": [
+      "Mark the quality of each explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-2-2",
+   "text": [
+    "Write about one named Renaissance figure of your choice. Include details such as:",
+    "• Brief biographical details relevant to this person’s work",
+    "• Details about specific works/inventions by this person",
+    "• How this person changed art/science/literature, etc."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of Renaissance figure",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the named figure’s work, achievements, relevant life events, and/or impact on art/science/literature, etc. • A development of a key point offering new information.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Unrelated biographical information earns 0 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-1-4"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Paris",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Washington DC",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-1-4"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Secondary source",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Reason",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the reason on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-1-4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Journals, his account of his life, letters, notes",
+     "marks": null,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [
+       "Journals",
+       "his account of his life",
+       "letters",
+       "notes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-1-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The use of violence/rebellion/revolution to achieve independence from Britain.",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-1-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of rebellion",
+     "marks": 3,
+     "contextNote": [
+      "Do not accept the 1916 Rising."
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Look for 3 ways in which the named rebellion had an impact on Ireland for 3 x 3 marks.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-0-2",
+   "also": [
+    "jc-history-2-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "One similarity",
+     "marks": 3,
+     "contextNote": [
+      "Answer may refer to the central figure, background, text, use of colour, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "One difference",
+     "marks": 3,
+     "contextNote": [
+      "Answer may refer to the central figure, background, text, use of colour, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-2-7",
+   "also": [
+    "jc-history-0-2",
+    "jc-history-1-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of the answer on a sliding scale out of 6 marks",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = incorrect/no merit/irrelevant",
+      "Answer must refer to relevant poster to gain an “excellent” mark."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-2-7",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "join": "(d) asks about \"one of the countries you named in part (c)\".",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Three named countries relating to the relevant war: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Accept Ireland for World War I.",
+      "Accept Northern Ireland for World War II."
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Look for three reasons/factors that led to this country becoming involved in the war: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Do not award marks for naming the country again."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-6",
+   "also": [
+    "jc-history-2-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Four relevant points",
+     "marks": 12,
+     "slide": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Mark each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-2-9",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Ettie Steinberg: 28",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Wojteck Glück: 29/30",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Leon Glück: 3",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "sources": [
+    "s1",
+    "t"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-2-9"
+   ],
+   "parts": [
+    "b"
+   ],
+   "text": [
+    "Use information from Source 1 to insert six key facts into a timeline of Ettie Steinberg’s life. An example is given."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "1914: Ettie Steinberg was born.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "1925: The Steinberg family moved to Dublin/Ireland.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "1937: Ettie Steinberg married Wojteck Glück.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "1939: Leon Glück was born.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "1940: Germany invaded France/the family left Paris.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "1942: The Glück family was arrested/deported/murdered.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "sources": [
+    "s1",
+    "t"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-2-9"
+   ],
+   "parts": [
+    "c"
+   ],
+   "text": [
+    "Draw an arrow to link each key fact to the correct date on the timeline, as shown by the blue arrow pointing to 1912."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Six arrows reasonably on target: 6 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 6,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    12,
+    13
+   ],
+   "topic": "jc-history-2-9",
+   "text": [
+    "Explain six of the following terms as they relate to Nazi persecution of Jewish people.",
+    "• Antisemitism",
+    "• Propaganda",
+    "• Nuremberg Laws",
+    "• Gestapo",
+    "• Kristallnacht",
+    "• Ghetto",
+    "• Concentration Camp",
+    "• Einsatzgruppen",
+    "• Final Solution",
+    "• Genocide",
+    "• Nuremberg Trials",
+    "• Holocaust Denial"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of six terms",
+     "marks": 18,
+     "slide": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Term",
+     "contextNote": [
+      "Mark each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant",
+      "Be careful to award marks to the SIX highest-scoring answers only.",
+      "Look for definitions such as the following, or words to similar effect:",
+      "Antisemitism: Hostility to or prejudice against Jewish people.",
+      "Propaganda: The organised spreading of information/misinformation to persuade people to believe a particular point-of-view.",
+      "Nuremberg Laws: A set of anti-Jewish laws introduced in 1935. German Jews were no longer regarded as German citizens. Jews were banned from marrying or having relationships with non-Jews.",
+      "Gestapo: A secret police force in Nazi Germany which persecuted anyone seen as an opponent of the Nazi regime, including Jewish people.",
+      "Kristallnacht: An attack, organised by the Nazis, on Jewish synagogues, homes and businesses in November 1938. Around 100 Jewish people were killed, thousands were arrested and there was widespread damage to property.",
+      "Ghetto: An over-crowded, closely-guarded area of a city/town where Jewish people were forced to live separately from non-Jews.",
+      "Concentration Camp: A place of imprisonment/forced labour/death for those seen as enemies by the Nazi regime.",
+      "Einsatzgruppen: Paramilitary death squads/mobile killing units which accompanied the German army into Nazi-occupied Europe and carried out mass murder of Jews and other people, often by shooting.",
+      "Final Solution: The Nazi plan to kill all Jewish people in Europe.",
+      "Genocide: The crime of deliberately trying to destroy a group of people based on their religious, national, racial or ethnic background.",
+      "Nuremberg Trials: The trial of leading Nazis accused of war crimes and crimes against humanity, held in Nuremberg after World War II ended.",
+      "Holocaust Denial: The use of antisemitic propaganda to falsely allege that the Holocaust did not happen and/or to minimise its seriousness. Holocaust deniers deny the historical reality of the Holocaust."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-0-1",
+   "also": [
+    "jc-history-0-2",
+    "jc-history-1-9"
+   ],
+   "text": [
+    "Do you think that the cartoonist approved or disapproved of the IRA? Tick (✓) one of the following:",
+    "Approved",
+    "Disapproved",
+    "Explain your answer with reference to how the cartoon is drawn and worded."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Tick for disapproved",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation re. drawing",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of each explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation re. wording",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of each explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-1-9",
+   "also": [
+    "jc-history-0-6"
+   ],
+   "join": "(c) and (d) ask about \"this event\": the one named in (b).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of specific/identifiable event",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Look for three points giving details of the event: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of the answer on a sliding scale out of 6 marks",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = incorrect/no merit/irrelevant",
+      "Answer must address the significant and/or controversial nature of the event to earn an “excellent” mark."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-1-9",
+   "text": [
+    "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given.",
+    "1. Decommissioning",
+    "2. Prisoner releases",
+    "3. Principle of consent",
+    "4. Power-sharing",
+    "5. Referendum",
+    "6. Right of identity/citizenship",
+    "Hundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA.",
+    "A public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA.",
+    "All political parties who support the GFA work together to govern Northern Ireland.",
+    "People in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports.",
+    "A united Ireland can be created if a majority of people in Northern Ireland agree to it.",
+    "Paramilitary groups who supported the GFA took part in a supervised process which put guns, explosives and other weapons out of use. — 1"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Hundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA. — 2",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA. — 5",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "All political parties who support the GFA work together to govern Northern Ireland. — 4",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "People in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports. — 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A united Ireland can be created if a majority of people in Northern Ireland agree to it. — 3",
+     "marks": 3
+    }
+   ],
+   "matching": "Numbered terms: 2, 5, 4, 6, 3, [1]"
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-1-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "To put on plays in Irish/to pass the long winter evenings/to provide recreation for the community",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-1-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Áine Níc Giolla Bhríde",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-1-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Long history/prizes won/challenges overcome/achievements",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-1-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "One primary source",
+     "marks": 3,
+     "contextNote": [
+      "e.g., photograph/newspaper article/play programme/interview with member of the society or member of an audience, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Information that could be found in the named source",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-1-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of a verifiable movement/organisation",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-0-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "An item made and/or used by people in the past",
+     "marks": 3,
+     "route": "a"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Answer such as “item found by an archaeologist”",
+     "marks": 1,
+     "route": "b",
+     "alone": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "A named artefact without explanation",
+     "marks": 1,
+     "route": "c",
+     "alone": true
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-8",
+   "also": [
+    "jc-history-0-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Artefact",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Reason it would be helpful",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the reason on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = incorrect/no merit/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "h"
+   ],
+   "sources": [],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-8",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the impact of the movement on Irish life at local and/or national level • A development of a key point offering new information.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    }
+   ]
+  }
+ ]
+}

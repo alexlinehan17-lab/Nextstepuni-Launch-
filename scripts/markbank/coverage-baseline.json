@@ -527,6 +527,21 @@
     },
     "refsHash": "4b8a3c93acd307e6"
   },
+  "jc-history": {
+    "cards": 37,
+    "contentHash": "41f4162e1bf9b9fb",
+    "coveragePct": 100.0,
+    "covered": 42,
+    "excluded": 0,
+    "leaves": 42,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 1,
+      "hash": "ddfa1db69e4fb676"
+    },
+    "refsHash": "aae2650baf39adb2"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "95d622303c56e4af",
