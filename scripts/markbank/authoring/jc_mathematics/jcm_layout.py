@@ -9,10 +9,12 @@ A unit's question is cut as horizontal bands of the page, stacked into one pictu
     part      each priced part, from its marker to the next marker
 
 Inside each band the blank working space is taken out: an answer box (a black-ruled frame
-holding the grey grid, or an empty frame) is dropped, except what is printed in it (a
-template such as "x² − 7x + 12 = (x − 3)(   )", the answer slots "a = ... b = ...",
-tick boxes) and any large drawing in it (the circle of a pie chart). A sitting override can
-keep a whole box the student must draw on ("On the grid below, draw ...").
+holding the grey grid, or an empty frame) is dropped. A box with something printed in it (a
+template such as "x² − 7x + 12 = (x − 3)(   )", the answer slots "a = ... b = ...", tick
+boxes, a formula "A = πr²") or a large drawing (the circle of a pie chart) is shown whole: a
+strip of it read as a cut-off picture (desk, 15 Dec 2026, 2025 OL Q4(b)). A bare label
+("Calculations:") does not count. A sitting override can keep a whole box the student must
+draw on ("On the grid below, draw ...").
 """
 from __future__ import annotations
 
@@ -28,9 +30,19 @@ from jcm_paper import Paper, Line  # noqa: E402
 import mathtext as M  # noqa: E402
 
 STEM_X = 66            # lines starting left of this sit at the stem / letter-marker margin
-LABEL_ONLY = re.compile(r'^(Reason|Calculations|Workings?)\s*:?\s*$')
+LABEL_ONLY = re.compile(r'^(Reason|Calculations|Workings?)(,? if needed)?\s*:?\s*$')
 HEADER = re.compile(r'^(Question\s+\d+|\(Suggested maximum time)')
 CLIP_X = (48, 550)
+
+
+def _prose_denominator(text):
+    """A stacked "fraction" whose denominator is prose: several words ("€2·49/((i) Work out the)",
+    a price over the line under its table) or a word ending a sentence ("1/students.", a key's box
+    over the line below). A word fraction stays one word: "opposite/adjacent" (OL 2026 p22)."""
+    for d in re.findall(r'/(\([^()]*(?:\([^()]*\)[^()]*)*\)|\S+)', text):
+        if len(re.findall(r'[A-Za-z]{3,}', d)) >= 2 or re.fullmatch(r'[a-z]{3,}\.', d):
+            return True
+    return False
 
 
 def _inside(rect, line):
@@ -162,6 +174,8 @@ class Layout:
     def _kept_whole(self, box):
         if any(box.page == p and box.rect.y0 - 2 <= y <= box.rect.y1 + 2 for p, y in self.keep_boxes):
             return True
+        if any(not LABEL_ONLY.match(l.text) and not self._dropped(l) for l in box.texts):
+            return True
         return any(it.height >= 30 for it in box.items)
 
     def _dropped(self, line):
@@ -187,6 +201,8 @@ class Layout:
         for l in P.lines[p]:
             if l.y1 < y0 or l.y0 > y1 or self._dropped(l):
                 continue
+            if l.text.strip() == '.':
+                continue    # a stray full stop typeset by a box's corner (OL 2024 p14, under Q8(c)(ii)'s box)
             if any(_inside(b.rect, l) for b in boxes):
                 continue
             out.append((fitz.Rect(l.x0, l.y0, l.x1, l.y1), l))
@@ -195,6 +211,25 @@ class Layout:
                 continue
             out.append((fitz.Rect(f), None))
         return [(r & fitz.Rect(0, y0, 600, y1), l) for r, l in out if (r & fitz.Rect(0, y0, 600, y1)).height >= 0]
+
+    def _short_of_dropped(self, p, bottom, end):
+        """A band's lower margin stops above a dropped line or an unshown box just under its content
+        (HL 2024 p11: the footer sits 2.7pt under Q7(b)'s box, and a 4pt margin showed the tops of its
+        letters; HL 2024 p20: a blank box starts 1pt under Q13(a)(b)'s last line)."""
+        for l in self.P.lines[p]:
+            if bottom - 0.5 <= l.y0 < end and self._dropped(l):
+                end = l.y0 - 0.5
+        for b in self.P.boxes.get(p, []):
+            if bottom - 0.5 <= b.rect.y0 < end:
+                end = max(bottom, b.rect.y0 - 2)    # clear of the frame's stroke
+        return end
+
+    def _clear_of_boxes(self, p, start, top):
+        """A band's upper margin starts below an unshown box that ends just above its content."""
+        for b in self.P.boxes.get(p, []):
+            if start < b.rect.y1 <= top + 0.5:
+                start = min(top, b.rect.y1 + 2)
+        return start
 
     def bands(self, segs, gap=14):
         """The shown sub-bands [(page, y0, y1, None)] of a list of segments, plus, for a figure that
@@ -209,10 +244,10 @@ class Layout:
                     cur[1] = max(cur[1], r.y1)
                 else:
                     if cur:
-                        out.append((p, max(y0, cur[0] - 4), min(y1, cur[1] + 4), None))
+                        out.append((p, self._clear_of_boxes(p, max(y0, cur[0] - 4), cur[0]), self._short_of_dropped(p, cur[1], min(y1, cur[1] + 4)), None))
                     cur = [r.y0, r.y1]
             if cur:
-                out.append((p, max(y0, cur[0] - 4), min(y1, cur[1] + 4), None))
+                out.append((p, self._clear_of_boxes(p, max(y0, cur[0] - 4), cur[0]), self._short_of_dropped(p, cur[1], min(y1, cur[1] + 4)), None))
             straddle = [f for f in self.P.figures.get(p, []) if y0 <= f.y0 < y1 - 4 and f.y1 > y1 + 4]
             if straddle:
                 x0, x1 = min(f.x0 for f in straddle), max(f.x1 for f in straddle)
@@ -241,6 +276,8 @@ class Layout:
             for x0, top, bottom, text in rows:
                 if re.search(r'/[:;]', text):
                     continue    # a prose line read over a ratio's colons is no fraction (HL 2025 Q7(c), p15)
+                if _prose_denominator(text):
+                    continue    # a table's or key's rule read as a bar over the words below it (OL 2024 pp4, 13)
                 lines = [l for l in lines if not (top - 1 <= (l.y0 + l.y1) / 2 <= bottom + 1 and l.x0 >= x0 - 2)]
                 lines.append(Line(p, x0, top, x0 + 5 * len(text), bottom, text.strip()))
             lines.sort(key=lambda l: (round(l.y0), l.x0))
@@ -306,7 +343,8 @@ class Layout:
                     keep.append(l)                              # a display line: an equation on its own row
             keep.sort(key=lambda l: (round(l.y0 / 3), l.x0))
             for l in keep:
-                words.append(re.sub(r'^\(([a-h]|i{1,3}|iv|vi{0,3})\)\s+', '', l.text))
+                # every leading marker: a fraction row keeps both "(c) (i)" (HL 2024 Q13(c)(i), p21)
+                words.append(re.sub(r'^(?:\(([a-h]|i{1,3}|iv|vi{0,3})\)\s+)+', '', l.text))
         text = ' '.join(words)
         return re.sub(r'\s+', ' ', text).strip()
 

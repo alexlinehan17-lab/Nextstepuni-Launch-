@@ -199,6 +199,11 @@ class Scheme:
                                if 'Model Solutions & Marking Notes' in p.get_text()), 7)
         self.units = []
         self.problems = []
+        # A part cell that names fewer parts than its row prices (2024 OL p22 prints "(a)" over (a), (b), (c)):
+        # sittings.py 'scheme_labels' [(page, q, printed, read as, why)], each also recorded as a misprint.
+        from sittings import SITTINGS
+        self.labels = {(p, q, printed): read for p, q, printed, read, _ in
+                       SITTINGS.get((year, lv), {}).get('scheme_labels', [])}
         self._read(first_page)
 
     def _read(self, first_page):
@@ -206,41 +211,73 @@ class Scheme:
         for i in range(first_page - 1, len(self.doc)):
             page, pn = self.doc[i], i + 1
             hs, vs = _rules(page)
-            lines = _lines(page, [x for x in vs if 40 < x < 570])
+            lines = _lines(page, [x for x in vs if 40 < x < 585])
             bars_all = _bars(page)
             fix, _ = cambria.fix_table(page, _GLYPHS)
-            notes_x = max((x for x in vs if 40 < x < 570), default=300)
+            notes_x = max((x for x in vs if 40 < x < 585), default=300)
             fracs = []
             if any(b[0] > 300 for b in bars_all):
                 heads = [bb for bb, t in lines if t == 'Marking Notes']
                 cut = heads[0][0] - 3 if heads else 300
                 fracs = [f for f in M.fractions(page, cut=cut, fix=fix) if f[0] >= cut - 2]
             bars_ok = []
-            head = next(((bb, t) for bb, t in lines if HEADER.match(t) and bb[0] < 80), None)
-            if head is None:
+            # One table per question header. A page can hold two (2024 OL p11: Q5 and Q6), and a page with
+            # none continues the question above (2024 OL pp7, 10, 15, 19 print no header row).
+            qheads = sorted(((bb, t) for bb, t in lines if HEADER.match(t) and bb[0] < 80), key=lambda h: h[0][1])
+            if not qheads and (q is None or len(hs) < 2):
                 continue
-            q = int(HEADER.match(head[1]).group(1))
-            mm = next((MODEL_HEAD.search(t) for bb, t in lines if MODEL_HEAD.search(t)), None)
-            model_marks = int(mm.group(1)) if mm else model_marks
             # the table: x from its left rule to its right rule; columns at the interior rules
-            xs = [x for x in vs if 40 < x < 570]
+            xs = [x for x in vs if 40 < x < 585]
             left, right = min(xs), max(xs)
             # the column rules run the full height of a row; a grid drawn in a solution does not
-            heads = [bb for bb, t in lines if t.startswith('Model Solution') or t == 'Marking Notes']
             inner = sorted(x for x in xs if left + 5 < x < right - 5)
             c1 = inner[0]                         # end of the part cell
             notes_head = next((bb for bb, t in lines if t == 'Marking Notes'), None)
             c2 = max(x for x in inner if notes_head is None or x <= notes_head[0] + 1)
-            rows = [y for y in hs if y > head[0][1] - 4]
-            # first interval is the header row
-            for r0, r1 in zip(rows[1:], rows[2:]):
+            if fracs and notes_head is None:
+                fracs = [f for f in M.fractions(page, cut=c2 + 2, fix=fix) if f[0] >= c2]
+            # segments: (question, rules); a header's table starts at the last rule at or above its text (the
+            # header row is 21pt tall in 2024 OL, its top rule 6pt above the text), and its first interval is
+            # the header row. Rules above the first header continue the question before.
+            segments = []
+            if qheads:
+                tops = [max((y for y in hs if y <= h[0][1] + 1), default=h[0][1] - 4) for h in qheads]
+                before = [y for y in hs if y <= tops[0] - 1]
+                if q is not None and len(before) >= 2:
+                    segments.append((q, model_marks, before))
+                for k, h in enumerate(qheads):
+                    hq = int(HEADER.match(h[1]).group(1))
+                    lo, hi = tops[k], tops[k + 1] if k + 1 < len(qheads) else 1e9
+                    mm = next((MODEL_HEAD.search(t) for bb, t in lines
+                               if MODEL_HEAD.search(t) and lo - 1 <= bb[1] < hi), None)
+                    segments.append((hq, int(mm.group(1)) if mm else model_marks,
+                                     [y for y in hs if lo - 0.5 <= y < hi - 0.5][1:]))
+            else:
+                segments.append((q, model_marks, hs))
+            for q, model_marks, rows in segments:
+                self._rows(page, pn, q, model_marks, rows, lines, left, right, c1, c2, fracs, bars_all, bars_ok)
+
+    def _rows(self, page, pn, q, model_marks, rows, lines, left, right, c1, c2, fracs, bars_all, bars_ok):
+        if True:
+            for r0, r1 in zip(rows, rows[1:]):
                 cell = lambda x_lo, x_hi: [(bb, t) for bb, t in lines
                                            if x_lo - 1 <= bb[0] < x_hi - 1 and r0 - 1 <= bb[1] < r1 - 1]
                 # The label is read character by character inside the part cell: a run like
                 # "(c)(d) (c)" is ONE span crossing the rule (HL 2026 p25).
+                if not cell(left, right + 2):
+                    continue                      # an empty band (2024 OL p8: the header row's second rule)
                 raw = page.get_text('text', clip=fitz.Rect(left, r0, c1, r1))
+                # "&" joins labels: "(b) (i)(ii) &(iii)", "(a) (i)(ii) & (b)" (2024 OL pp8, 9)
                 label = ' '.join(m.group(1).strip() for m in
-                                 (re.match(r'^\s*((?:\([a-z]+\)\s*[,\-–]?\s*)+)', ln) for ln in raw.split('\n')) if m)
+                                 (re.match(r'^\s*&?\s*((?:\([a-z]+\)\s*[,\-–&]?\s*)+)', ln) for ln in raw.split('\n')) if m)
+                label = label.replace('&', ' ').strip()
+                if not label and any(u.q == q for u in self.units):
+                    # a continuation page with an empty part cell prints the label at the head of the solution
+                    # ("(c)", 2024 OL p7)
+                    sol = cell(c1, c2)
+                    m = re.match(r'^\s*((?:\([a-z]+\)\s*)+)', sol[0][1]) if sol else None
+                    label = m.group(1).strip() if m else ''
+                label = self.labels.get((pn, q, label), label)
                 notes = cell(c2, right)
                 # A stacked fraction in the notes ("lets 1/2 bh equal 4h", HL 2026 p22) is read back into its
                 # row by mathtext.fractions; the row replaces the flattened lines and is quoted like any other.
