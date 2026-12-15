@@ -25,11 +25,12 @@
 /* The rest of the record: one lined box, each part a row in it. */
 .pms-box { margin-top: var(--space-3); overflow: hidden; border: 1px solid var(--outline-soft); border-radius: var(--r-box); background: var(--surface-paper); }
 .pms-marks { padding-bottom: 14px; }
-.pms-marks-open { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); width: 100%; min-height: 64px; padding: 14px var(--space-3) 10px var(--space-4); border: 0; background: none; color: var(--ink-primary); text-align: left; }
+.pms-marks-open.ui-press { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); width: 100%; min-height: 64px; padding: 14px var(--space-3) 10px var(--space-4); border: 0; background: none; color: var(--ink-primary); text-align: left; }
 .pms-marks-open > span > span { display: block; }
 .pms-badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; padding: 0 var(--space-3); }
-.pms-badges > button { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 0; border: 0; background: none; color: var(--ink-primary); text-align: center; transition: transform var(--t-press) var(--ease-out); }
-.pms-badges > button:active { transform: scale(0.98); }
+.pms-badge.ui-press { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 0; border: 0; background: none; color: var(--ink-primary); text-align: center; transition: transform var(--t-press) var(--ease-out); }
+.pms-marks-open.ui-press:active { transform: none; }
+.pms-badge.ui-press:active { background: none; }
 .pms-badge-name { margin-top: 6px; font-size: 14px; line-height: 18px; letter-spacing: -0.015em; }
 .pms-badges .crew-stamp.crew-stamp.crew-stamp { padding: 0; border: 0; outline: 0; border-radius: 0; background: none; transform: none; }
 .ui-list.pms-rows { border-bottom: 0; }
@@ -71,4 +72,4 @@
 .pms-gallery .crew-stamp-status, .pms-gallery .crew-stamp-card:not(.is-collected) .crew-stamp-date { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .pms-gallery .crew-stamp-card:not(.is-collected) .crew-stamp-status { position: static; order: 5; width: auto; height: auto; overflow: visible; clip-path: none; }
 .pms-gallery .crew-achievement-caption { color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
-@media (prefers-reduced-motion: reduce) { .pms-badges > button { transition: none; } .pms-badges > button:active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pms-badge.ui-press { transition: none; } .pms-badge.ui-press:active { transform: none; } }

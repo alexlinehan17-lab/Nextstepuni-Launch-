@@ -5,7 +5,7 @@
    range, ink for the lines you read against. Tokens only. Replaces progress.css,
    refinements.css and dashboard-refined.css for this screen. */
 
-.mp-page { min-height: 100%; background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); }
+.mp-page { min-height: 100%; outline: none; background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); }
 .mp-page--phone { padding-bottom: calc(var(--edge-bottom) + var(--space-12)); }
 .mp-page--phone .mp-col { padding: 0 var(--space-6); }
 /* A laptop: the laptop page (tokens.md; the survey's sections 3 and 4): the points card, the graph of your time

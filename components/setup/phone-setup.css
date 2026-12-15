@@ -12,6 +12,11 @@
 .psu-vision > .t-meta { flex: 1; min-width: 0; color: var(--ink-secondary); }
 .psu-crew { display: grid; grid-template-columns: repeat(7, 44px); justify-content: space-between; gap: 10px 0; margin: var(--space-3) var(--space-2) 0 0; }
 .psu-crew > * { align-self: center; justify-self: center; }
+@media (max-width: 379px) {
+  .psu-crew { grid-template-columns: repeat(7, minmax(0, 1fr)); margin-right: 0; }
+  .psu-crew > * { scale: .86; }
+}
+@media (max-width: 339px) { .psu-crew { grid-template-columns: repeat(4, 44px); } .psu-crew > * { scale: none; } }
 .psu-figures { display: flex; justify-content: space-between; margin: var(--space-3) var(--space-2) 0 0; }
 .psu-figures > span { display: flex; align-items: center; gap: var(--space-2); }
 .psu-figures b { font-size: 26px; font-weight: 400; line-height: 30px; letter-spacing: -0.045em; }

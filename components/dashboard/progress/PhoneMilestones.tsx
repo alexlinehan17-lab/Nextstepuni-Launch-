@@ -17,7 +17,7 @@ import type { StrategyMasteryRecord } from '../../../types';
 import type { CurriculumLevel } from '../../../utils/authUtils';
 import { Button } from '../../ui/Button';
 import { Drawing, StepMarks } from '../../ui/Drawing';
-import { List, Row } from '../../ui/List';
+import { List, PressBox, Row } from '../../ui/List';
 import { PhoneHead, PhonePage, type InnerPage } from '../../ui/PhonePage';
 import { Sheet } from '../../ui/Sheet';
 import AchievementGallery, { AchievementBadge } from '../../AchievementGallery';
@@ -142,12 +142,12 @@ export function PhoneMilestones(props: Props) {
         <h2 id="pms-more" className="t-heading">More of your record</h2>
         <div className="pms-box">
           <div className="pms-marks">
-            <button type="button" className="ui-part pms-marks-open" onClick={() => inner.open('badges')}>
+            <PressBox className="pms-marks-open" onPress={() => inner.open('badges')}>
               <span><span className="t-row">Marks of progress</span><span className="t-meta">{earned ? `${earned} earned` : 'Every collection starts with a first step.'}</span></span>
               <ChevronRight className="ph-chev" size={20} strokeWidth={1.75} aria-hidden="true" />
-            </button>
-            {recent.length ? <div className="pms-badges">{recent.map(item => <button type="button" className="ui-part" key={item.id} onClick={() => onBadge(item.id)}>
-              <AchievementBadge achievementId={item.id} size={80} /><span className="pms-badge-name">{item.title}</span><span className="t-meta">{dateLabel(item.id)}</span></button>)}</div> : null}
+            </PressBox>
+            {recent.length ? <div className="pms-badges">{recent.map(item => <PressBox className="pms-badge" key={item.id} onPress={() => onBadge(item.id)}>
+              <AchievementBadge achievementId={item.id} size={80} /><span className="pms-badge-name">{item.title}</span><span className="t-meta">{dateLabel(item.id)}</span></PressBox>)}</div> : null}
           </div>
           <List label="More of your record" className="pms-rows">
             <Row title="Best efforts" meta={efforts || 'Your best day and week will appear here.'} onPress={() => inner.open('best')} />

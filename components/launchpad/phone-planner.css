@@ -14,10 +14,10 @@
 .plp-week [aria-disabled='true'] { color: var(--ink-muted); cursor: default; }
 .plp-now { text-align: center; }
 .plp-days { display: flex; gap: 2px; margin: 10px -6px 0; padding-bottom: 14px; }
-.plp-day { display: flex; flex: 1; min-width: 0; min-height: 84px; flex-direction: column; align-items: center; padding: 9px 0 0; border: 1px solid transparent; border-radius: var(--r-ctl); background: none; color: var(--ink-primary); font-family: var(--font-ui); transition: background-color var(--t-press) var(--ease-out); -webkit-tap-highlight-color: transparent; }
-.plp-day:active { background: var(--surface-soft); }
-.plp-day[data-empty] { color: var(--ink-muted); }
-.plp-day[aria-pressed='true'] { padding-top: 8px; border: 2px solid var(--outline-strong); color: var(--ink-primary); }
+.plp-day.ui-press { display: flex; flex: 1; min-width: 0; min-height: 84px; flex-direction: column; align-items: center; padding: 9px 0 0; border: 1px solid transparent; border-radius: var(--r-ctl); background: none; color: var(--ink-primary); font-family: var(--font-ui); transition: background-color var(--t-press) var(--ease-out); -webkit-tap-highlight-color: transparent; }
+.plp-day.ui-press:active { transform: none; background: var(--surface-soft); }
+.plp-day--empty.ui-press { color: var(--ink-muted); }
+.plp-day.ui-press[aria-pressed='true'] { padding-top: 8px; border: 2px solid var(--outline-strong); color: var(--ink-primary); }
 .plp-day-letter { color: var(--ink-secondary); font-size: 12px; line-height: 15px; }
 .plp-day-date { font-size: 20px; line-height: 26px; letter-spacing: -0.03em; }
 .plp-day[aria-pressed='true'] .plp-day-date { font-weight: 700; }
@@ -30,8 +30,8 @@
 .plp-event { margin-top: var(--space-2) !important; }
 .plp-next { margin-top: var(--space-4); }
 .plp-next .ui-paper-face { padding: 18px 20px 20px; }
-.plp-next-open { display: flex; width: 100%; align-items: center; gap: 18px; margin: 0 0 var(--space-4); padding: 0; border: 0; background: none; color: inherit; font-family: var(--font-ui); text-align: left; -webkit-tap-highlight-color: transparent; }
-.plp-next-open:active { opacity: .7; }
+.plp-next-open.ui-press { display: flex; width: 100%; align-items: center; gap: 18px; margin: 0 0 var(--space-4); padding: 0; border: 0; background: none; color: inherit; font-family: var(--font-ui); text-align: left; -webkit-tap-highlight-color: transparent; }
+.plp-next-open.ui-press:active { transform: none; background: none; opacity: .7; }
 .plp-next-words { display: flex; flex: 1; min-width: 0; flex-direction: column; }
 .plp-next-name { font-size: 27px; line-height: 32px; letter-spacing: -0.045em; overflow-wrap: anywhere; }
 .plp-blocks { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-5); }
@@ -53,3 +53,10 @@
 .plp-track i { display: block; height: 100%; border-radius: 3px; background: var(--ink-primary); }
 .plp-why { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-6); }
 .plp-why p { color: var(--ink-secondary); font-size: 15px; line-height: 23px; }
+
+/* An iPhone with Display Zoom on (320 wide): the subject's name stays whole beside a smaller drawing. */
+@media (max-width: 339px) {
+  .plp-next-open.ui-press { gap: 12px; }
+  .plp-next-open > :first-child { zoom: .78; }
+  .plp-next-name { font-size: 22px; line-height: 28px; }
+}

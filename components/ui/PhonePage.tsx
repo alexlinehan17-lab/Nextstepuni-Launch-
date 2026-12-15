@@ -27,7 +27,7 @@ interface PhonePageProps {
 
 export function PhonePage({ title, over, onBack, actions, className = '', loading = false, children }: PhonePageProps) {
   return (
-    <main className={`ph min-h-screen ${className}`.trim()} tabIndex={-1}>
+    <main className={`ph min-h-[100dvh] ${className}`.trim()} tabIndex={-1}>
       <div className="ph-bar"><TopBar ruled leave={{ kind: 'back', onPress: onBack }} over={over} title={title} action={actions} /></div>
       <div className="ph-body" data-loading={loading ? '' : undefined}>{children}</div>
     </main>

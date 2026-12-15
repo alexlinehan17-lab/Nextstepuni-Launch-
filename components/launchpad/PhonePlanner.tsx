@@ -108,12 +108,12 @@ export function PhonePlanner({ entries, dates, today, weekOffset, onWeekChange, 
           const count = entries.filter(entry => entry.day === index).length;
           const school = events(index).length;
           return (
-            <button key={key} type="button" className="plp-day" aria-pressed={index === day} data-empty={count ? undefined : ''} onClick={() => setChosenDay(index)}
-              aria-label={[`${days[index]} ${date.getDate()}${key === today ? ', today' : ''}`, plural(count, 'block'), school ? plural(school, 'school event') : ''].filter(Boolean).join(', ')}>
+            <PressBox key={key} className={count ? 'plp-day' : 'plp-day plp-day--empty'} pressed={index === day} onPress={() => setChosenDay(index)}
+              label={[`${days[index]} ${date.getDate()}${key === today ? ', today' : ''}`, plural(count, 'block'), school ? plural(school, 'school event') : ''].filter(Boolean).join(', ')}>
               <span className="plp-day-letter">{days[index][0]}</span>
               <span className="plp-day-date">{date.getDate()}</span>
               <span className="plp-day-marks">{Array.from({ length: Math.min(count, 4) }, (_, mark) => <i key={mark} />)}{school ? <i data-school="" /> : null}</span>
-            </button>
+            </PressBox>
           );
         })}
       </div>
@@ -127,7 +127,7 @@ export function PhonePlanner({ entries, dates, today, weekOffset, onWeekChange, 
 
         {next ? (
           <PaperSheet className="plp-next" label="Your next block">
-            <button type="button" className="plp-next-open" onClick={() => onOpenBlock(next)} aria-label={`${next.block.subjectName}, ${blockWords(next)}. Its to-dos and choices`}>
+            <PressBox className="plp-next-open" onPress={() => onOpenBlock(next)} label={`${next.block.subjectName}, ${blockWords(next)}. Its to-dos and choices`}>
               <SubjectDrawing subject={next.block.subjectName} size={104} maxWidth={112} maxHeight={112} />
               <span className="plp-next-words">
                 <span className="t-meta">{others.some(isComplete) ? 'Next up' : 'First up'}</span>
@@ -135,7 +135,7 @@ export function PhonePlanner({ entries, dates, today, weekOffset, onWeekChange, 
                 <span className="t-sub">{blockWords(next)}</span>
               </span>
               <ChevronRight className="ph-chev" size={20} strokeWidth={1.75} aria-hidden="true" />
-            </button>
+            </PressBox>
             {onStudy ? <Button kind="main" size="lg" block arrow="forward" onClick={() => onStudy(next)}>Study this block</Button> : null}
           </PaperSheet>
         ) : null}
