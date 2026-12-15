@@ -503,7 +503,7 @@
     "eslint.log": "fa6cc69eddbd16b02848af2d48de85f7b5ee9a2e5caccf1ce681c2f9675a64e2",
     "parity.log": "f6f9bc0c00df3e09eaaa18947f0cdd5130e9f1aed14aee006d9c930f204b382d"
   },
-  "visualReview": "163 of 175 cards formally accepted; all 170 unaffected cards personally reviewed; all 42 source readers accepted. Five corrected extraction cards require fresh four-mode review.",
+  "visualReview": "All 175 affected cards and 42 source readers personally accepted in phone/laptop/light/dark; 40 selected-control scoring assertions passed. Retained sheets and replacement captures are hash-bound.",
   "remoteChecks": "not started",
   "releaseReady": false,
   "scoringComponentsRevision": {
@@ -528,7 +528,7 @@
   },
   "extractionNoteRevision": {
     "validatedAt": "2026-12-15T07:47:34.070302+00:00",
-    "status": "affected build, tests, deck checks, typechecks and lint passed; five replacement captures pending",
+    "status": "affected build, tests, deck checks, typechecks, lint and all five replacement card views passed",
     "changedCards": [
       "ara-2023-ol-q11-a",
       "ara-2023-ol-q11-b",
@@ -553,6 +553,19 @@
       "typecheck-test.log": "805d213613a18b9337c9e79fc680e81022c1847081460f7298da7640c2a9aa65",
       "eslint.log": "6349eb695d771ebcebb6355833f894da721fdc63b33f05b164e62fa3ecb6eeed"
     },
-    "scope": "Only the five extraction-note cards changed. Prior unrelated source, font, asset, filing and generator checks remain valid."
-  }
+    "scope": "Only the five extraction-note cards changed. Prior unrelated source, font, asset, filing and generator checks remain valid.",
+    "visualRetentionSha256": "c133c60915daabb489535fbfe1a897287a7102f934e1aab7181ada31ed1eaec7"
+  },
+  "visualReceiptSha256": "143bd4e7705161bd0c598424247f6c63360d13ecf201eb4aa341e6397492e8f5",
+  "sourceConflictIndependentReview": {
+    "packetSha256": "4226c1abfb2d41d081c9720752aecc44b89aab9d065d82191a551410266a04f2",
+    "status": "Requested from coordinator; decision not yet incorporated"
+  },
+  "remainingReleaseGates": [
+    "coordinator release sequencing",
+    "final main integration if changed",
+    "latest-head required CI",
+    "protected squash merge",
+    "main Verify and deploy"
+  ]
 }
