@@ -249,6 +249,23 @@ def build(year):
                 crit = {'id': k['id'], 'label': k.get('label'), 'maxMarks': k['max'],
                         'permittedMarks': list(range(0, k['max'] + 1)), 'guidance': guidance}
                 grid = k.get('grid')
+                if k.get('bands'):
+                    # A small grid the scheme prints as lines, not a table (2026 HL Q5(b) Forbairt: "Forbairt mhaith
+                    # ar an mothúchán | 6-5 | ..."): each band's descriptor and range lifted as printed. Its bands
+                    # cover every mark once from their lowest printed mark to the maximum; the permitted marks stay
+                    # 0 to the maximum, and no band is made up below (build-deck gridBands.mjs, jc-irish only).
+                    bands = []
+                    for b in k['bands']:
+                        lifted([b['label'], b['range']], level, 'scheme', f'{cid} band')
+                        rng = printed_range(b['range'])
+                        if not rng:
+                            refusals.append(f'{cid}: band range {b["range"]!r} not read')
+                            continue
+                        bands.append({'label': b['label'], 'marks': sorted(rng), 'guidance': []})
+                    spans = sorted(m for b in bands for m in b['marks'])
+                    if not spans or spans != list(range(spans[0], k['max'] + 1)):
+                        refusals.append(f'{cid}: {k["id"]} bands cover {spans}, not their lowest mark to {k["max"]} once')
+                    crit['bands'] = bands
                 if grid:
                     g, err = scheme_grid(year, level, grid['page'])
                     if err:
@@ -258,8 +275,8 @@ def build(year):
                     crit['label'] = crit['label'] or g['label']
                     marks = sorted(m for b in g['bands'] for m in b['marks'])
                     if grid.get('bands', True):
-                        if marks != list(range(0, k['max'] + 1)):
-                            refusals.append(f'{cid}: grid on p{grid["page"]} covers {marks[:1]}..{marks[-1:]}, not 0..{k["max"]} once')
+                        if not marks or marks != list(range(marks[0], k['max'] + 1)):
+                            refusals.append(f'{cid}: grid on p{grid["page"]} covers {marks[:1]}..{marks[-1:]}, not its lowest mark to {k["max"]} once')
                         bands = []
                         for b in g['bands']:
                             for line in b['guidance'] + b['printed']:

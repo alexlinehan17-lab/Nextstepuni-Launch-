@@ -671,13 +671,33 @@
       6
      ],
      "guidance": [
-      "Forbairt = 6",
-      "Forbairt mhaith ar an mothúchán",
-      "6-5",
-      "Forbairt réasúnta ar an mothúchán",
-      "4-3",
-      "Forbairt lag ar an mothúchán",
-      "2-1"
+      "Forbairt = 6"
+     ],
+     "bands": [
+      {
+       "label": "Forbairt mhaith ar an mothúchán",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Forbairt réasúnta ar an mothúchán",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Forbairt lag ar an mothúchán",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      }
      ]
     }
    ],
@@ -974,33 +994,96 @@
      ],
      "guidance": [
       "N.B: (Taispeáin tic do gach pointe agus cuir mar is cóir)",
-      "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad.",
-      "Ard",
-      "50 - 44",
-      "Scríobhann an t-iarrthóir blag bunaithe ar na pointí atá luaite.",
-      "Fócas maith / Ábhar úrnua / smaointe cliste",
-      "5/6 phointe forbartha go maith",
-      "Tuiscint mhaith ar sainréim teanga áititheach",
-      "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
-      "Scríbhneoireacht eagraithe go maith",
-      "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard.",
-      "Meán",
-      "43 - 25",
-      "Cuid den fócas caillte / Ábhar cuí / smaointe reasúnta",
-      "Forbairt theoranta ar 3/6 phointe",
-      "Teanga atá saghas ábhartha don tasc",
-      "Réasúnta soiléir ach lochtanna le sonrú",
-      "Scríbhneoireacht eagraithe de shaghas",
-      "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta.",
-      "Íseal",
-      "24 - 5",
-      "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
-      "Iarracht forbairt a dhéanamh ar 1/6 phointe",
-      "Smaointe loma le fíor bheagán forbairt",
-      "Mí néata, mí eagraithe agus doiléir",
-      "Teanga theoranta bhriste",
-      "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
-      "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+      "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+     ],
+     "bands": [
+      {
+       "label": "Ard",
+       "marks": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+       ],
+       "guidance": [
+        "Scríobhann an t-iarrthóir blag bunaithe ar na pointí atá luaite.",
+        "Fócas maith / Ábhar úrnua / smaointe cliste",
+        "5/6 phointe forbartha go maith",
+        "Tuiscint mhaith ar sainréim teanga áititheach",
+        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+        "Scríbhneoireacht eagraithe go maith",
+        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+       ]
+      },
+      {
+       "label": "Meán",
+       "marks": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+       ],
+       "guidance": [
+        "Cuid den fócas caillte / Ábhar cuí / smaointe reasúnta",
+        "Forbairt theoranta ar 3/6 phointe",
+        "Teanga atá saghas ábhartha don tasc",
+        "Réasúnta soiléir ach lochtanna le sonrú",
+        "Scríbhneoireacht eagraithe de shaghas",
+        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+       ]
+      },
+      {
+       "label": "Íseal",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+       ],
+       "guidance": [
+        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+        "Iarracht forbairt a dhéanamh ar 1/6 phointe",
+        "Smaointe loma le fíor bheagán forbairt",
+        "Mí néata, mí eagraithe agus doiléir",
+        "Teanga theoranta bhriste",
+        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+       ]
+      }
      ]
     }
    ],
@@ -1339,13 +1422,30 @@
       3
      ],
      "guidance": [
-      "Cúis = 3",
-      "Cur síos maith ar an gcúis",
-      "3",
-      "Cur síos réasúnta ar an gcúis",
-      "2",
-      "Cur síos lag ar an gcúis",
-      "1"
+      "Cúis = 3"
+     ],
+     "bands": [
+      {
+       "label": "Cur síos maith ar an gcúis",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Cur síos réasúnta ar an gcúis",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Cur síos lag ar an gcúis",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      }
      ]
     }
    ],
@@ -1536,13 +1636,32 @@
       6
      ],
      "guidance": [
-      "Míniú = 6",
-      "Míniú maith",
-      "6 - 5",
-      "Míniú réasúnta",
-      "4 - 3",
-      "Míniú lag",
-      "2"
+      "Míniú = 6"
+     ],
+     "bands": [
+      {
+       "label": "Míniú maith",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Míniú réasúnta",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Míniú lag",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      }
      ]
     }
    ],
