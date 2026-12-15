@@ -320,10 +320,12 @@ def build(year, crops_dir=None):
                 if kind == 'band' and extra:
                     cards.extend(extra)
                 cards.append(card)
-                leaves_out.append({'card': cid, 'page': (part or q)['page'], 'level': level, 'q': q['n'], 'label': label,
-                                   'filing': filing, 'question': question_text, 'stem': stem,
-                                   'choices': card.get('questionChoices'), 'source': base.get('sourceMaterial'),
-                                   'crop': crop_box(part, q, pages)})
+                for each_card in (extra if kind == 'band' else []) + [card]:
+                    leaves_out.append({'card': each_card['id'], 'page': (part or q)['page'], 'level': level, 'q': q['n'],
+                                       'label': label, 'filing': filing, 'question': question_text, 'stem': stem,
+                                       'focus': each_card['questionRef'].split(' \u2014 ')[1] if ' \u2014 ' in each_card['questionRef'] else None,
+                                       'choices': card.get('questionChoices'), 'source': base.get('sourceMaterial'),
+                                       'crop': crop_box(part, q, pages)})
                 question_tags.setdefault((level, q['n']), []).append(filing)
         for q in questions:
             if marks_by_q.get(q['n']) != q['marks']:
@@ -476,7 +478,7 @@ def main():
         for leaf in leaves:
             leaf['cropPath'] = paths[leaf['card']]
     if lane:
-        packet = [{'card': l['card'], 'level': l['level'], 'question': l['question'], 'stem': l['stem'],
+        packet = [{'card': l['card'], 'level': l['level'], 'question': l['question'], 'stem': l['stem'], 'focus': l['focus'],
                    'choices': l['choices'], 'crop': l.get('cropPath'),
                    'source': l['source'] and {'title': l['source']['title'], 'pages': l['source']['pages']}}
                   for l in leaves]
