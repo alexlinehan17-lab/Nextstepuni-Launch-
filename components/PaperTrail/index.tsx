@@ -245,6 +245,9 @@ interface PaperTrailProps {
   /** Open straight into a sub-surface (the Topic Atlas tool card mounts the
    *  same component aimed at the topic browser). */
   initialView?: 'revise';
+  /** The Topic Atlas tool for a junior student: list only these subjects (the released Junior Cycle subjects,
+   *  MarkBank/juniorRelease.ts). Unset, the topic browser lists every tagged subject in the student's cycle. */
+  atlasSubjectIds?: readonly string[];
 }
 
 const PaperTrail: React.FC<PaperTrailProps> = ({
@@ -256,6 +259,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   onboardingExamDate,
   onOpenTool,
   initialView,
+  atlasSubjectIds,
 }) => {
   const { state, isLoaded, recordRecent, updatePage, setFilters, finishReading } = usePaperFinder(uid);
   const journeyView = useOptionalProgress()?.journeyView ?? null;
@@ -683,7 +687,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     const inCycleTagged = taggedSubjects()
       .map(id => subjectById.get(id))
       .filter((s): s is PaperTrailSubject => (
-        !!s && paperTrailSubjectVisibleForProfile(s, junior, isLca)
+        !!s && paperTrailSubjectVisibleForProfile(s, junior, isLca) && (!atlasSubjectIds || atlasSubjectIds.includes(s.id))
       ))
       .sort((a, b) => paperTrailSubjectLabel(a).localeCompare(paperTrailSubjectLabel(b)));
     const mineNames = new Set(studentSubjects ?? []);

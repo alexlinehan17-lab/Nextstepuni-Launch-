@@ -17,6 +17,27 @@
  */
 export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = [];
 
+/**
+ * Junior Cycle subjects whose decks carry listening cards (cards with
+ * `audioMaterial`, sat in Listening Studio). An id goes here and into
+ * LISTENING_SUBJECT_IDS (components/ListeningStudio/model.ts) together. Empty.
+ */
+export const JUNIOR_LISTENING_SUBJECT_IDS: readonly string[] = [];
+
+/**
+ * Whether a junior student's Launchpad shows a cycle-gated practice tool: Mark
+ * Bank and Topic Atlas once a Junior Cycle subject is released, Listening
+ * Studio once a released one has listening cards. Senior students are not
+ * asked: they see every one of these, as before.
+ */
+export const juniorToolOpen = (
+  toolId: 'mark-bank' | 'topic-atlas' | 'listening-studio',
+  released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS,
+  listening: readonly string[] = JUNIOR_LISTENING_SUBJECT_IDS,
+): boolean => (toolId === 'listening-studio'
+  ? released.some(id => listening.includes(id))
+  : released.length > 0);
+
 /** Every Leaving Certificate deck, and a Junior Cycle deck once its subject is released. */
 export const isShownDeck = (subjectId: string): boolean =>
   !subjectId.startsWith('jc-') || JUNIOR_RELEASED_SUBJECT_IDS.includes(subjectId);
