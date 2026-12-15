@@ -1,10 +1,10 @@
 {
  "attached": {
   "missing": {},
-  "sources": 53363
+  "sources": 53515
  },
  "cuts": {
-  "checked": 5665,
+  "checked": 5661,
   "reference_not_read": 139
  },
  "files": {
@@ -32,7 +32,7 @@
   "latin": "6e4193c71d104f9b",
   "lcvp": "2dbb22451f89d34f",
   "lithuanian": "2e4806653efecf05",
-  "mandarin-chinese": "9f0d6cc04c29df2a",
+  "mandarin-chinese": "0bd127a7c25918f0",
   "maths": "883ceebd717268f3",
   "music": "f3f8472baaaa37c6",
   "physical-education": "8fc2505287f572a8",

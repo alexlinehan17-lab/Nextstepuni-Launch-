@@ -4,7 +4,8 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import type { SecCard, SecQuestionCard } from '@/types/markBank';
 import type * as Deck from '@/components/MarkBank/deck';
 
-const mocks = vi.hoisted(() => ({ loadCards: vi.fn(async (): Promise<SecCard[]> => []), commitReview: vi.fn(), track: vi.fn() }));
+const mocks = vi.hoisted(() => ({ loadCards: vi.fn(async (): Promise<SecCard[]> => []), commitReview: vi.fn(), track: vi.fn(), journey: vi.fn() }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => ({ sendJourneyEvent: mocks.journey }) }));
 vi.mock('@/components/MarkBank/deck', async importOriginal => ({ ...(await importOriginal<typeof Deck>()), loadCards: mocks.loadCards }));
 vi.mock('@/components/MarkBank/store', () => {
   const empty = () => ({ v: 1, cards: {}, updatedAt: 0 });
@@ -21,6 +22,7 @@ import { CARDS as LCVP_CARDS } from '@/components/MarkBank/cards/lcvp/common';
 import { CARDS as HE_CARDS } from '@/components/MarkBank/cards/home-economics/higher';
 import { REVIEWED_CARDS } from '@/components/MarkBank/cards/russian/reviewed';
 import { CARDS as MGR_CARDS } from '@/components/MarkBank/cards/modern-greek/higher';
+import noAwardFixture from './fixtures/markBankNoAward.json';
 
 // Russian 2012 Higher C1 Q2(ii): one of Codex's confidence holds still to be converted (R3/R4).
 // Home Economics and Japanese holds were converted on 19 Nov 2026 and score as question totals.
@@ -102,6 +104,44 @@ test('a section-total card closes as a review, never as 0 marks available', asyn
   expect(screen.queryByText('Available')).not.toBeInTheDocument();
   expect(mocks.commitReview).toHaveBeenCalledTimes(1);
   expect(mocks.track).not.toHaveBeenCalled();
+});
+
+test.each(['Got it', 'Shaky', 'Missed it'])('an explicit no-award remains practisable without accuracy or Journey marks: %s', async grade => {
+  mocks.loadCards.mockResolvedValue([noAwardFixture.card as SecQuestionCard]);
+  await start('Arabic');
+  expect(screen.getByText('No marks awarded')).toBeInTheDocument();
+  expect(screen.getByText(noAwardFixture.card.rows[0].verbatim)).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: grade }));
+  if (grade === 'Missed it') {
+    // The existing retry remains available even though this task is unscored.
+    expect(mocks.commitReview).toHaveBeenCalledTimes(1);
+    expect(mocks.track).not.toHaveBeenCalled();
+    expect(mocks.journey).not.toHaveBeenCalled();
+    fireEvent.click(await screen.findByRole('button', { name: 'Reveal the marking scheme' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+  }
+  expect(await screen.findByText('Your review is complete.')).toBeInTheDocument();
+  expect(screen.getByText(grade === 'Missed it'
+    ? '2 answer reviews had no calculated marks.' : '1 answer review had no calculated marks.')).toBeInTheDocument();
+  expect(screen.queryByText('Every mark banked.')).not.toBeInTheDocument();
+  expect(screen.queryByText('Marks banked')).not.toBeInTheDocument();
+  expect(mocks.commitReview).toHaveBeenCalledTimes(grade === 'Missed it' ? 2 : 1);
+  expect(mocks.track).not.toHaveBeenCalled();
+  expect(mocks.journey).not.toHaveBeenCalled();
+});
+
+test('a reference-only answer with printed marks also records a review, not zero accuracy or Journey marks', async () => {
+  const { noAward: _rule, ...source } = noAwardFixture.card;
+  const reference = { ...source, id: 'synthetic-reference-only', totalMarks: 20 } as SecQuestionCard;
+  mocks.loadCards.mockResolvedValue([reference]);
+  await start('Arabic');
+  expect(screen.getByText('20 marks')).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+  expect(await screen.findByText('Your review is complete.')).toBeInTheDocument();
+  expect(screen.getByText('1 answer review had no calculated marks.')).toBeInTheDocument();
+  expect(mocks.commitReview).toHaveBeenCalledTimes(1);
+  expect(mocks.track).not.toHaveBeenCalled();
+  expect(mocks.journey).not.toHaveBeenCalled();
 });
 
 test.each([false, true])('a priced answer still reports its assessed accuracy when claimed=%s', async claimed => {
