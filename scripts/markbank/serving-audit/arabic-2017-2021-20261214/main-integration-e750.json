@@ -1,0 +1,60 @@
+{
+  "base": "e7503253f08772949b1d0c7f65a6d6d921e75944",
+  "reviewedHead": "9db6c7406f1279164191499bc2fefa82ee50d4ed",
+  "results": {
+    "scripts/markbank/authored/arabic.json": "exact reviewed bytes",
+    "components/MarkBank/cards/arabic/higher.ts": "exact reviewed bytes",
+    "components/MarkBank/cards/arabic/ordinary.ts": "exact reviewed bytes",
+    "components/MarkBank/figures-arabic.json": "exact reviewed bytes",
+    "data/atlasModel/arabic.json": "exact reviewed bytes",
+    "scripts/atlas-model/filings/arabic.json": "exact reviewed bytes",
+    "scripts/markbank/serving-audit/release-union/boundaries-20261201/arabic-source-boundaries.json": "exact reviewed bytes",
+    "data/paperTrail/paperTopicTags.json": "all non-Arabic entries exact pinned main",
+    "components/landing/subjectShowcase.json": "all non-Arabic entries exact pinned main",
+    "components/MarkBank/cards/sizes.json": "all non-Arabic entries exact pinned main",
+    "scripts/markbank/coverage-baseline.json": "all non-Arabic entries exact pinned main",
+    "test/fixtures/atlasModelKnownMisses.json": {
+      "arabicCardsMissingAtlas": 0,
+      "earlierYearQuestionsStillAwaitingCards": 238,
+      "parity": "Arabic entries exact reviewed head; all non-Arabic entries exact pinned main"
+    },
+    "test/fixtures/atlasModelRuledMisses.json": "five model-covered Arabic rulings removed; all other rulings exact pinned main",
+    "data/paperTrail/paperTopicTags-runtime.json": "decoded non-Arabic runtime entries exact pinned main",
+    "public/assets/landing/ask/topics.json": "decoded non-Arabic landing entries exact pinned main"
+  },
+  "otherDeckFilesExact": 127,
+  "markBankComponentMarkupAndAllCssExact": true,
+  "changedPublishedAllocationUtilityUnusedByArabic": true,
+  "retainedVisualReceiptSha256": "518787eb4271fe5b192c828d889521f30950248b746da976b6af44217d3a60f4",
+  "retainedChecks": "Prior Arabic source/crop/reader visual checks, app/test types and lint. Main type diff is a comment; builder change is Classical-only, and the published-allocation utility has no Arabic consumer. New combined deck/generators and six integration suites run separately.",
+  "integrationInputs": {
+    "reviewedHead": "9db6c7406f1279164191499bc2fefa82ee50d4ed",
+    "main": "e7503253f08772949b1d0c7f65a6d6d921e75944",
+    "generatedConflictsSeededFromPinnedMain": [
+      "data/paperTrail/paperTopicTags-runtime.json",
+      "data/paperTrail/paperTopicTags.json",
+      "data/paperTrail/topicTags.ts",
+      "test/fixtures/atlasModelRuledMisses.json"
+    ],
+    "rebuildRequired": false,
+    "componentMarkupAndStyleUnchangedByMain": true,
+    "sharedTypeChange": "Comment only",
+    "sharedBuilderChange": "Classical Studies-specific rubric/source gate; Arabic path unchanged"
+  },
+  "validation": {
+    "cardsBuilt": 682,
+    "cardsDropped": 0,
+    "integrationSuites": 6,
+    "integrationTests": 159,
+    "phasesPassed": [
+      "deck",
+      "known-misses",
+      "landing",
+      "pins",
+      "ruled-misses",
+      "showcase",
+      "tags",
+      "tests"
+    ]
+  }
+}

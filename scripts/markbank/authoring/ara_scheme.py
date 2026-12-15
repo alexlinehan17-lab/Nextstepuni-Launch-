@@ -140,6 +140,7 @@ class AraScheme:
         self.totals = {}            # question -> the "N marks Total" it prints
         self.grid = set()           # questions marked by the C&E grid
         self.notes = {}             # question -> the split it states in English
+        self.accept = {}            # question -> the lines of its "Accept" cell (2014-2021 layout)
         self._read()
 
     def _read(self):
@@ -169,6 +170,15 @@ class AraScheme:
             for pno, page in enumerate(doc, 1):
                 entries, labels = [], []
                 lines = ara_text.page_lines(page)
+                # The 2014-2021 table has a fourth column at the far left, headed "Accept". Where
+                # it holds text, a whole-width line welds that text onto the answer beside it
+                # (2017 Ordinary p8: Q11's "أ. يُقبل أي اسم ذُكر في النص." read as two more
+                # answers), so the page is read without that column and the column on its own.
+                side = []
+                edge = self._accept_edge(page)
+                if edge is not None:
+                    side = ara_text.page_lines(page, clip=(0, edge))
+                    lines = ara_text.page_lines(page, clip=(edge, 1e9))
                 marks_x = self._marks_column(lines)
                 for line in lines:
                     text = line['text']
@@ -207,9 +217,28 @@ class AraScheme:
                         marks, text = int(text), ''
                     entries.append({'y': y, 'text': text, 'marks': marks,
                                     'page': pno, 'grid': grid, 'total': total})
+                before = current
                 current = self._place(entries, labels, current)
+                for line in side:
+                    y = (line['bbox'][1] + line['bbox'][3]) / 2
+                    above = [q for ly, q in labels if ly <= y + LABEL_GRACE_PT]
+                    q = above[-1] if above else before
+                    if q and line['text'].strip() != 'Accept':
+                        self.accept.setdefault(q, []).append(line['text'])
         finally:
             doc.close()
+
+    @staticmethod
+    def _accept_edge(page):
+        """The x where the "Accept" column ends, on a page whose Accept column holds text."""
+        import ara_grid
+        for cols, _rows in ara_grid.tables(page):
+            if len(cols) < 5:
+                continue
+            if any(l['text'].strip() != 'Accept'
+                   for l in ara_text.page_lines(page, clip=(cols[0], cols[1]))):
+                return cols[1]
+        return None
 
     @staticmethod
     def _marks_column(lines):
@@ -305,6 +334,17 @@ class AraScheme:
                 r.letter = fixes[(question, i)]
         if not paper_letters:
             return [(None, r) for r in rows]
+        if len(rows) == 2 * len(paper_letters) and all(
+                rows[2 * i].letter is None and rows[2 * i].text
+                and rows[2 * i + 1].letter == paper_letters[i]
+                for i in range(len(paper_letters))):
+            # 2017 Ordinary Q12 (pp8-9) prints each answer on two lines: the word with its
+            # ending, in bold, against the part's marks, and under it the lettered reason
+            # ("يحضرَ" / "أ- فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة."). One answer: the word,
+            # then its reason, as the parsing rows are written.
+            rows = [Row(r.question, r.arabic_letter, f'{w.text} {r.text}'.strip(),
+                        w.marks if w.marks is not None else r.marks, w.page, w.y)
+                    for w, r in zip(rows[0::2], rows[1::2])]
         if len(rows) != len(paper_letters):
             return []
         printed = [r.letter for r in rows]

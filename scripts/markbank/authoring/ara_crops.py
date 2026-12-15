@@ -316,6 +316,96 @@ def choice_line_entries(write=False):
     return out, refused
 
 
+# A scheme cell that is a PICTURE in the scheme's own file: 2021 Ordinary sets the lists of
+# Q7(ب) and Q7(ج), with the three rows under each, as pasted images (pp5-6), so nothing in the
+# cell can be lifted as words. The card shows the cell as the SEC printed it, with the marking
+# scheme (a solution crop, as German 2014 Ordinary's model answer is shown). Named, not
+# detected; `rows` is the three row names read on the picture (14 Dec 2026), which the marks
+# column beside it prices in type (20, 10, 5 and the total they make).
+SCHEME_PICTURES = {
+    (2021, 'ol', 7, 'b'): {'rows': ('Communication and Content',
+                                    'Knowledge and Application of Language',
+                                    'Accuracy of Language')},
+    (2021, 'ol', 7, 'c'): {'rows': ('Communication and Content',
+                                    'Knowledge and Application of Language',
+                                    'Accuracy of Language')},
+}
+
+
+def scheme_key(year, level, question, letter):
+    return f'ara-{year}-{level}-q{question}' + (f'-{letter}' if letter else '') + '-scheme'
+
+
+def scheme_picture_crop(year, level, question, letter):
+    """PNG bytes of the answer cell of the ask's row in the scheme, or a refusal string.
+
+    The cell is found by the table's own rules (ara_grid): the ask's row, the column left of the
+    marks. It must hold a picture and no type, and the crop is drawn in to the picture's ink."""
+    import ara_grid
+    G = ara_grid.AraGrid(year, level)
+    block = next((b for b in G.blocks if b.key == (question, letter)), None)
+    if block is None or len(block.pages) != 1:
+        return 'the ask\'s row was not found on one page of the scheme'
+    if block.answer:
+        return 'the cell holds type, not only a picture'
+    pno = block.pages[0]
+    doc = pymupdf.open(G.path)
+    try:
+        page = doc[pno - 1]
+        y0, y1 = block.spans[pno]
+        own = [cols for cols, rows in ara_grid.tables(page) if rows[0] - 2 <= y0 and y1 <= rows[-1] + 2]
+        if not own or len(own[0]) < 4:
+            return 'the table\'s columns were not found'
+        cols = own[0]
+        cell = pymupdf.Rect(cols[-4] + 1.5, y0 + 1.5, cols[-3] - 1.5, y1 - 1.5)
+        mat = page.rotation_matrix
+        if not any((pymupdf.Rect(i['bbox']) * mat).intersects(cell) for i in page.get_image_info()):
+            return 'no picture stands in the cell'
+        pix = page.get_pixmap(dpi=DPI, clip=cell, alpha=False)
+        w, h, n = pix.width, pix.height, pix.n
+        rows = [any(pix.samples[(y * w + x) * n] < 200 for x in range(w)) for y in range(h)]
+        colsink = [any(pix.samples[(y * w + x) * n] < 200 for y in range(0, h, 2)) for x in range(w)]
+        if not any(rows):
+            return 'the cell is blank'
+        k = DPI / 72.0
+        top, bottom = rows.index(True), h - 1 - rows[::-1].index(True)
+        left, right = colsink.index(True), w - 1 - colsink[::-1].index(True)
+        pad = 5.0
+        clip = pymupdf.Rect(max(cell.x0, cell.x0 + left / k - pad), max(cell.y0, cell.y0 + top / k - pad),
+                            min(cell.x1, cell.x0 + right / k + pad), min(cell.y1, cell.y0 + bottom / k + pad))
+        return page.get_pixmap(dpi=DPI, clip=clip, alpha=False).tobytes('png'), pno
+    finally:
+        doc.close()
+
+
+def scheme_picture_entries(write=False):
+    out, refused = {}, []
+    for (year, level, question, letter) in sorted(SCHEME_PICTURES):
+        ref = f'{year} {level.upper()} Q{question}' + (f'({letter})' if letter else '')
+        got = scheme_picture_crop(year, level, question, letter)
+        if isinstance(got, str):
+            refused.append((ref, got))
+            continue
+        png, pno = got
+        key = scheme_key(year, level, question, letter)
+        if write:
+            os.makedirs(FIG_DIR, exist_ok=True)
+            with open(os.path.join(FIG_DIR, f'{key}.png'), 'wb') as fh:
+                fh.write(png)
+        out[key] = {
+            'src': f'/exam-figures/arabic/{key}.png',
+            'md5': hashlib.md5(png).hexdigest(),
+            'alt': (f'The marking scheme\u2019s printed cell for {ref}: its list in Arabic, headed '
+                    f'"تجدر الإشارة إلى:", over the three rows it marks on, '
+                    f'{", ".join(SCHEME_PICTURES[(year, level, question, letter)]["rows"])}, cropped from '
+                    f'page {pno} of the scheme as the State Examinations Commission set it.'),
+            'attribution': (f'SEC Leaving Certificate Arabic {year} {LEVEL_TITLE[level]} Level '
+                            f'marking scheme — © State Examinations Commission'),
+            'solution': True,
+        }
+    return out, refused
+
+
 def question_entries(write=False):
     out, refused = {}, []
     for (year, level, question, letter), how in PRINTED_QUESTIONS.items():
@@ -389,13 +479,16 @@ def main():
                     help='the whole printed asks named in PRINTED_QUESTIONS (the Qur’an verses)')
     ap.add_argument('--choice-lines', action='store_true',
                     help='the printed line of each Ordinary Q10 part named in CHOICE_LINES')
+    ap.add_argument('--scheme-pictures', action='store_true',
+                    help='the scheme cells named in SCHEME_PICTURES (a picture in the scheme\'s own file)')
     ap.add_argument('--write', action='store_true')
     args = ap.parse_args()
-    if args.questions or args.choice_lines:
+    if args.questions or args.choice_lines or args.scheme_pictures:
         manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
-        got, refused = (question_entries if args.questions else choice_line_entries)(write=args.write)
+        got, refused = (question_entries if args.questions else choice_line_entries if args.choice_lines
+                        else scheme_picture_entries)(write=args.write)
         manifest.update(got)
-        print(f'{"printed questions" if args.questions else "choice lines"}: {len(got)} crops, {len(refused)} refused')
+        print(f'{"printed questions" if args.questions else "choice lines" if args.choice_lines else "scheme pictures"}: {len(got)} crops, {len(refused)} refused')
         for ref, why in refused:
             print(f'   REFUSED {ref}: {why}')
         if args.write:
