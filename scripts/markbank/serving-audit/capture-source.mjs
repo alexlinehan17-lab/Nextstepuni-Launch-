@@ -14,7 +14,7 @@ try {
     stdin: { resolveDir: process.cwd(), sourcefile: 'serving-inventory.ts', loader: 'ts', contents: `
       import { readFile, writeFile } from 'node:fs/promises';
       import { createHash } from 'node:crypto';
-      import { builtDecks, deckSize, loadCards, SUBJECTS } from './components/MarkBank/deck';
+      import { builtDecks, deckSize, isShownDeck, loadCards, SUBJECTS } from './components/MarkBank/deck';
       import { askRecord, modelHeadingGroups, registerAtlasModelFile } from './components/PaperTrail/atlasModel';
       import { cardsForMenuTopic, markBankCurriculumMenu, menuTopicIds } from './components/MarkBank/curriculumMenu';
       import { listeningSittings, LISTENING_SUBJECT_IDS } from './components/ListeningStudio/model';
@@ -22,7 +22,8 @@ try {
         : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(k => [k, canonical(value[k])])) : value;
       const hash = value => createHash('sha256').update(JSON.stringify(canonical(value))).digest('hex');
       const decks = [];
-      for (const { subjectId, level } of builtDecks()) {
+      // The audit covers what a student is served: a Junior Cycle deck joins it when it is released.
+      for (const { subjectId, level } of builtDecks().filter(deck => isShownDeck(deck.subjectId))) {
         const cards = await loadCards(subjectId, level);
         // esbuild does not expand Vite's glob; use the model's supported script
         // registration path. The route test separately exercises Vite loading.

@@ -88,3 +88,10 @@ export const isShownDeck = (subjectId: string): boolean =>
 /** The deck manifest (cards/sizes.json) without the decks students are not shown. */
 export const shownDeckSizes = <T>(sizes: Record<string, T>): Record<string, T> =>
   Object.fromEntries(Object.entries(sizes).filter(([subjectId]) => isShownDeck(subjectId)));
+
+/**
+ * Whether the questions after a study session are offered. They are drawn from
+ * the Leaving Certificate decks by subject name, and "Mathematics" and
+ * "English" name a subject in both cycles, so a junior student gets none.
+ */
+export const studyQuizOpenForCycle = (curriculumLevel: string | undefined): boolean => curriculumLevel !== 'junior';
