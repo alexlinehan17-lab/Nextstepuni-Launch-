@@ -47,6 +47,182 @@
   }
  ],
  "asks": {
+  "jc-english-2024-hl-q1-a": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q1-b": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q1-c": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q1-d": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q1-e": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q2": [
+   [
+    "jc-english-2-0",
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q3-a": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q3-b": [
+   [
+    "jc-english-1-2"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q4": [
+   [
+    "jc-english-1-2",
+    "jc-english-1-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q5": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-5"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q6": [
+   [
+    "jc-english-2-1",
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q7": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-5"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q8": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-hl-q9": [
+   [
+    "jc-english-1-4"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q1": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q10": [
+   [
+    "jc-english-2-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q11": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q2": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q3": [
+   [
+    "jc-english-2-1",
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q4": [
+   [
+    "jc-english-2-0",
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q5-a": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q5-b": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q6": [
+   [
+    "jc-english-2-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q7": [
+   [
+    "jc-english-1-1",
+    "jc-english-2-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q8": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q9-a": [
+   [
+    "jc-english-2-1",
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2024-ol-q9-b": [
+   [
+    "jc-english-2-1",
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
   "jc-english-2025-hl-q1": [
    [
     "jc-english-1-3"

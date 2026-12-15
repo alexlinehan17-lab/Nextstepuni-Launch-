@@ -44,9 +44,13 @@ QHEAD = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 H
 AWARD_EACH = re.compile(r'(?:Award (\d+) marks? for each correct answer|Each correct answer marks? x (\d+))')
 # "Name of film x 2 marks"; 2025 OL also prices "Name a play you have studied x 1 mark", "Title of novel x 1 mark",
 # "Author x 1 mark" and "Heading x 2 marks".
-NAME_ROW = re.compile(r'^((?:Name|Title) .+?|Author|Heading)\s+x\s*(\d+)\s*marks?\b\s*(.*)$')
-IMPRESSION = re.compile(r'^Mark\b.*?\bEx\s*(\d+)(?:\s*marks?\b.*)?$')  # 2025 OL Q9: "Mark by impression Ex 15"
-TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with the table below\.?)$')
+# 2024 OL Q7(a) "Title of novel: Award 1 mark", Q11(a) "Title of poem: 1 mark"
+NAME_ROW = re.compile(r'^((?:Name|Title) .+?|Author|Heading)(?:\s+x\s*|:\s*(?:Award\s+)?)(\d+)\s*marks?\b\s*(.*)$')
+TITLE_AWARD = re.compile(r'^Award (\d+) marks? for any reasonable (?:title|heading)\.?$')  # 2024 OL Q6, beside its grid
+# 2025 OL Q9: "Mark by impression Ex 15"; 2024 HL Q7 "Mark by impression ex 20.", OL Q11(c) "... Ex 10 x 3"
+IMPRESSION = re.compile(r'^Mark\b.*?\b[Ee]x\s*(\d+)(?:\s*marks?\b.*|\s*x\s*(\d+)|\.)?$')
+TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with (?:the )?table below\.?'
+                       r'|Award \d+ marks in line with (?:Table \d+|table below))$')  # 2024 OL Q5, Q9
 INDICATIVE = re.compile(r'^(Indicative (material|responses)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"
 RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
 LEVEL = re.compile(r'^(High|Medium|Middle|Low)$')
@@ -81,6 +85,8 @@ def scheme_lines(year, level):
         for l in P.page_lines(page, pno):
             if l.y0 > 760 and (P.FURNITURE.match(l.text) or l.text.startswith('Junior Cycle')):
                 continue
+            if l.y0 > 715 and DIGITS.match(l.text) and 280 < l.x0 < 320:
+                continue  # 2024 prints its page number higher, at y 729
             if lines and re.match(r'^x\s*\d+\s*marks?$', l.text) and abs(lines[-1].y0 - l.y0) < 3:
                 # 2025 OL Q12 sets "Author" and its "x 1 mark" as two runs on one line
                 prev = lines[-1]
@@ -125,7 +131,9 @@ def blocks(year, level):
             # "(a)" at x 85): a regular label counts only as the question's next letter, so prose that opens "(b)"
             # mid-block cannot start a part.
             nxt = 'a' if key is None else chr(ord(key[1]) + 1)
-            if lab and l.x0 < 90 and (l.lead_bold and l.x0 < 80 or lab.group(1) == nxt):
+            # 2024 HL Q8 indents its bold "(a)" and "(b)" to x 106, under the question's "Title of poem:"
+            if lab and (l.x0 < 90 and (l.lead_bold and l.x0 < 80 or lab.group(1) == nxt)
+                        or l.x0 < 110 and l.lead_bold and lab.group(1) == nxt):
                 key = (q, lab.group(1))
                 out[key] = []
                 if lab.group(2):
@@ -200,7 +208,9 @@ def small_table(lines, start):
         return None, []
     cells = sorted(min(digit_rows, key=lambda v: (v[0].page, v[0].y0)), key=lambda l: l.x0)
     top = start.y1
-    labels = [l for l in after if l.page == cells[0].page and top - 1 <= l.y0 < cells[0].y0 - 1 and not DIGITS.match(l.text)]
+    heads = [l for l in after if l.page == cells[0].page and top - 1 <= l.y0 < cells[0].y0 - 1 and re.match(r'^Table \d+$', l.text)]
+    labels = [l for l in after if l.page == cells[0].page and top - 1 <= l.y0 < cells[0].y0 - 1 and not DIGITS.match(l.text)
+              and l not in heads]  # 2024 OL Q5(a) heads its table "Table 1": the cue names it
     cols = [[] for _ in cells]
     for l in labels:
         cx = (l.x0 + l.x1) / 2
@@ -211,7 +221,7 @@ def small_table(lines, start):
         name = ' '.join(x.text for x in sorted(col, key=lambda x: x.y0))
         JOINED[name] = [x.text for x in sorted(col, key=lambda x: x.y0)]
         bands.append({'label': name, 'printed': cell.text, 'marks': [int(cell.text)]})
-    used = set(id(x) for x in labels) | set(id(x) for x in cells)
+    used = set(id(x) for x in labels) | set(id(x) for x in cells) | set(id(x) for x in heads)
     return bands, used
 
 
@@ -222,19 +232,22 @@ def quality_grid(lines):
         return None, None, set()
     grid = [l for l in lines if (l.page, l.y0) >= (head.page, head.y0 - 1)]
     levels = [l for l in grid if LEVEL.match(l.text) and l.x0 < 130]
-    ranges = [l for l in grid if RANGE.match(l.text) and l.x0 > 400]
-    ex = next((l for l in grid if re.match(r'^Ex \d+$', l.text) and l.x0 > 400), None)
+    # The range column starts at its "Mark Range" heading: x 392 in 2024, past x 400 in 2025 and 2026.
+    mr = next((l for l in grid if l.page == head.page and abs(l.y0 - head.y0) < 4 and l.text.startswith('Mark')), None)
+    col = min(400, mr.x0 - 4) if mr else 400
+    ranges = [l for l in grid if RANGE.match(l.text) and l.x0 > col]
+    ex = next((l for l in grid if re.match(r'^Ex \d+$', l.text) and l.x0 > col), None)
     if not levels or len(levels) != len(ranges):
         raise SystemExit(f'grid at p{head.page}: {len(levels)} band names, {len(ranges)} ranges')
     bands, used = [], set()
     for i, lev in enumerate(levels):
         lo = lev.y0 - 4
         hi = levels[i + 1].y0 - 4 if i + 1 < len(levels) and levels[i + 1].page == lev.page else 10_000
-        desc = [l for l in grid if l.page == lev.page and lo <= l.y0 < hi and 140 < l.x0 < 400]
+        desc = [l for l in grid if l.page == lev.page and lo <= l.y0 < hi and 140 < l.x0 < col]
         nxt = levels[i + 1] if i + 1 < len(levels) else None
         if nxt is not None and nxt.page == lev.page + 1:
             # the band runs on at the top of the next page, down to the next band's name (2025 HL Q4's Medium band)
-            desc += [l for l in grid if l.page == nxt.page and l.y0 < nxt.y0 - 4 and 140 < l.x0 < 400]
+            desc += [l for l in grid if l.page == nxt.page and l.y0 < nxt.y0 - 4 and 140 < l.x0 < col]
         rng = min(ranges, key=lambda r: abs(r.y0 - lev.y0))
         a, b = (int(x) for x in RANGE.match(rng.text).groups())
         bands.append({'label': lev.text, 'printed': rng.text, 'marks': list(range(min(a, b), max(a, b) + 1)),
@@ -243,6 +256,58 @@ def quality_grid(lines):
     header = [l for l in grid if l.page == head.page and head.y0 - 1 <= l.y0 < levels[0].y0 - 4]
     used |= {id(l) for l in header}
     return bands, (ex.text if ex else None), used
+
+
+def impression(text):
+    m = IMPRESSION.match(text)
+    out = {'text': text, 'ex': int(m.group(1))}
+    if m.group(2):
+        out['times'] = int(m.group(2))  # "Mark by impression Ex 10 x 3": three answers, one grid each
+    return out
+
+
+def appendix_marks(doc, appendix):
+    """A table in the appendices that prices every ask ("Question / Marks", "1a 2", "2 20": 2024 HL Appendix 4):
+    {(question, letter or None): (marks, page, printed row)}."""
+    out = {}
+    if not appendix:
+        return out
+    for i in range(appendix - 1, doc.page_count):
+        lines = P.page_lines(doc[i], i + 1)
+        for l in lines:
+            m = re.match(r'^(\d{1,2})([a-e]?)$', l.text)
+            if not m:
+                continue
+            cell = [r for r in lines if r is not l and abs(r.y0 - l.y0) < 3 and r.x0 > l.x1 + 40 and DIGITS.match(r.text)]
+            if len(cell) == 1:
+                out[(int(m.group(1)), m.group(2) or None)] = (int(cell[0].text), i + 1, f'{l.text} {cell[0].text}')
+    return out
+
+
+BOX_LABEL = re.compile(r'^(?:Title|Name) of [A-Za-z ]+:$')  # 2024 HL Q3(b) "Title of play:": the paper's answer box
+
+
+def reprint_lead(lines, used, asked):
+    """The block's first paragraphs when they reprint the question in words of their own (2024 HL Q3(a) "If you were
+    directing a Shakespearean play, would you use ...", Q1(e) "... to placate the Old Athenian?" where the paper
+    prints "satisfy"; OL Q6 "Give your article a suitable title."): three in four of each one's words are the
+    paper's. The first paragraph that is not ends the reprint."""
+    paras = []
+    for l in lines:
+        if id(l) in used or l.text.strip() == '\u2713':
+            continue
+        if not paras or l.page != paras[-1][-1].page or l.y0 - paras[-1][-1].y1 > 8:
+            paras.append([])
+        paras[-1].append(l)
+    lead = []
+    for para in paras:
+        words = re.findall(r'[a-z]+', norm(' '.join(x.text for x in para)))
+        if (not words or re.match(r'^(Expect|Reward|Candidates|Allow|Mark|Award|Indicative)\b', para[0].text)
+                or sum(w in asked for w in words) / len(words) < 0.75 or lead and len(words) < 6):
+            # (a short line after the reprint is the paper's box, "Film/Novel:" in 2025 HL Q4, and stays the scheme's)
+            break
+        lead += para
+    return lead
 
 
 def read_block(lines, paper_leaf, page_ticks):
@@ -254,10 +319,21 @@ def read_block(lines, paper_leaf, page_ticks):
     opts = paper_leaf.get('options') or []
     if opts:
         found = []
-        for l in lines:
+        for k, l in enumerate(lines):
             for o in opts:
                 if norm(l.text) == norm(o) or norm(l.text).startswith(norm(o) + ' ') or norm(o) in ('true', 'false') and norm(o) in norm(l.text).split():
                     found.append((o, l))
+                elif len(norm(l.text)) >= 20 and norm(o).startswith(norm(l.text) + ' '):
+                    # 2024 HL Q1(d) reprints an option over two lines and ticks it beside the second: the option
+                    # is the lines that together print it, and the tick may stand beside any of them
+                    text, span = l.text, [l]
+                    for nxt in [x for x in lines[k + 1:k + 4] if x.text.strip() != '\u2713'][:2]:
+                        if nxt.page != l.page or abs(nxt.x0 - l.x0) > 2 or nxt.y0 - span[-1].y1 > 6:
+                            break
+                        text, span = text + ' ' + nxt.text, span + [nxt]
+                        if norm(text) == norm(o):
+                            found += [(o, x) for x in span]
+                            break
         hits = []
         for t in page_ticks:
             cands = [(o, l) for o, l in found if l.page == t[0] and abs((l.y0 + l.y1) / 2 - (t[1].y0 + t[1].y1) / 2) < 8]
@@ -293,8 +369,14 @@ def read_block(lines, paper_leaf, page_ticks):
     last_echo = None
     res['prose_started'] = False
     grid_at = min(((l.page, l.y0) for l in lines if id(l) in used and res['bands'] and not res['tick']), default=None)
+    lead = {id(x) for x in reprint_lead(lines, used, set(re.findall(r'[a-z]+', norm(
+        paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or [])))))}
     for l in lines:
         if id(l) in used:
+            continue
+        if id(l) in lead:
+            res['echo'].append(l.text)
+            last_echo = l
             continue
         if grid_at and (l.page, l.y0) > grid_at and mode == 'indicative':
             mode = 'after-grid'  # the indicative list ends where the band grid or table begins
@@ -318,7 +400,7 @@ def read_block(lines, paper_leaf, page_ticks):
             continue
         if IMPRESSION.match(l.text) and l.bold and mode != 'indicative':
             # 2025 OL Q9 sets its whole impression line in bold
-            res['impression'] = {'text': l.text, 'ex': int(IMPRESSION.match(l.text).group(1))}
+            res['impression'] = impression(l.text)
             mode = 'after-mark'
             continue
         if l.bold and mode == 'indicative':
@@ -330,6 +412,15 @@ def read_block(lines, paper_leaf, page_ticks):
             else:
                 res['notes'].append(l.text)  # a bold examiner note
             continue
+        if BOX_LABEL.match(l.text) and l.x0 > 84:
+            # the paper's box, reprinted without a mark at x 87 (2024); 2025 HL Q3 sets its "Name of poet:" at x 80
+            # inside its guidance, and that card is released as it reads
+            res.setdefault('boxes', []).append(l.text)
+            continue
+        m = TITLE_AWARD.match(l.text)
+        if m:
+            res['nameRows'].append({'verbatim': l.text, 'marks': int(m.group(1)), 'note': '', 'line': l.text})
+            continue
         m = AWARD_EACH.search(l.text)
         if m:
             res['awardEach'] = int(m.group(1) or m.group(2))
@@ -337,13 +428,18 @@ def read_block(lines, paper_leaf, page_ticks):
             continue
         if IMPRESSION.match(l.text) or TABLE_CUE.match(l.text):
             if IMPRESSION.match(l.text):
-                res['impression'] = {'text': l.text, 'ex': int(IMPRESSION.match(l.text).group(1))}
+                res['impression'] = impression(l.text)
             mode = 'after-mark'
             continue
         if INDICATIVE.match(l.text):
             mode = 'indicative'
             res['indicativeHead'] = l.text
             continue
+        if (mode == 'indicative' and ind and l.x0 < 85 and not l.text.startswith('•') and ind[-1].text.startswith('•')
+                and l.page == ind[-1].page and l.y0 - ind[-1].y1 > 15 and len(l.text) > 60):
+            # 2024 OL Q5(b) prints its indicative list first, then a paragraph of its own prose; a short line there
+            # heads the list's next group (2025 HL "Symbolism", "Explanation for question chosen:")
+            mode = 'prose'
         if mode == 'indicative':
             ind.append(l)
         elif l.text.startswith('•') and mode != 'indicative' and (
@@ -397,6 +493,24 @@ def read(year, level, census=None):
         res['echoMatches'] = bool(res['echo']) and norm(' '.join(res['echo'])).replace(' ', '') in norm(
             ' '.join(leaf['stem']) + ' ' + leaf['text']).replace(' ', '')
         asks.append(res)
+    priced = appendix_marks(doc, appendix)
+    for res in asks:
+        if res['tick'] and res['awardEach'] is None and (res['q'], res['label']) in priced:
+            # 2024 HL prints no mark beside its ticks; its Appendix 4 prices each ask ("1a 2")
+            res['awardEach'], page, res['awardEachRow'] = priced[(res['q'], res['label'])]
+            res['pages'] = sorted(set(res['pages']) | {page})
+    for res in asks:
+        if kind(res) != 'UNREAD' or not res['label']:
+            continue
+        # 2024 OL Q9 prints its guidance once, under (b): "In each case, ..." and "Mark 2 × 5 in line with table
+        # below.": the parts share it, each marked on its own table
+        sib = [r for r in asks if r['q'] == res['q'] and r is not res and r['bands'] and r['prose']
+               and r['prose'][0].startswith('In each case')]
+        if len(sib) == 1:
+            for k in ('bands', 'gridHead', 'prose', 'indicative', 'notes'):
+                res[k] = sib[0][k]
+            res['pages'] = sorted(set(res['pages']) | set(sib[0]['pages']))
+            res['sharedFrom'] = sib[0]['label']
     return {'year': year, 'level': level, 'appendixPage': appendix, 'asks': asks}
 
 
