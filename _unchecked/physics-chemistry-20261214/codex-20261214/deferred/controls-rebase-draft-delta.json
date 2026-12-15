@@ -1,0 +1,59 @@
+{
+  "pc-2022-hl-deferred-q3-vii": {
+    "rows": {
+      "draft": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ray enters normal to long side",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "total internal reflection twice",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "ray leaves normal to long side",
+          "marks": 3,
+          "contextNote": "[Allow ray deflected by 90\u00b0 by total internal reflection parallel to long side \u20263]"
+        }
+      ],
+      "trial": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ray enters normal to long side",
+          "marks": 3,
+          "route": "180-degree path"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "total internal reflection twice",
+          "marks": 3,
+          "route": "180-degree path"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "ray leaves normal to long side",
+          "marks": 3,
+          "route": "180-degree path"
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "ray deflected by 90\u00b0 by total internal reflection parallel to long side",
+          "marks": 3,
+          "contextNote": "The scheme allows this alternative for 3 marks in all; it is not added to the 180-degree route.",
+          "alone": true,
+          "route": "90-degree partial"
+        }
+      ]
+    }
+  }
+}

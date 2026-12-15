@@ -1,0 +1,332 @@
+{
+  "pc-2026-hl-q11-b-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "classifies the organic addition/substitution reaction",
+    "cardSha256": "175170d8d76b85cf629e606e5948c1eb6e8298c6c9e7b0417a009ec025f6d2d6"
+  },
+  "pc-2026-hl-q11-b-iii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies the catalyst in the organic reaction",
+    "cardSha256": "22c5519069f18b99d7d5176599a1d6a18fde38de5370fadff66d1abc655d416f"
+  },
+  "pc-2026-hl-q11-c-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "writes the ethyne preparation reaction",
+    "cardSha256": "330503ea83c7dc32cdbdb36a4564000f3f4b1e81f812cdb76ec0807b486181bc"
+  },
+  "pc-2026-hl-q11-d-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies the catalyst in the C2H2-to-F conversion",
+    "cardSha256": "62a3348aba6438e47c27f2fdcb184372805bfd126718285437335f02627f341e"
+  },
+  "pc-2026-hl-q11-d-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies the organic product F",
+    "cardSha256": "79db5a87d6a8b32273ee0d9fceef825f288915727ced6f3d3b8a7e9704a3c5df"
+  },
+  "pc-2026-hl-q11-d-iii": {
+    "heading": "c-organic-chemistry",
+    "reason": "classifies the synthesis of ethanol from F",
+    "cardSha256": "af74fce5fe96fafad9e63debde94dc7c64456aff4bd79f0895acd8d270fa4eb4"
+  },
+  "pc-2026-hl-q7-j-i": {
+    "heading": "c-bonding-and-molecular-theory",
+    "reason": "identifies intramolecular bonding in methane",
+    "cardSha256": "dc7ff4925f521591a20694d4fe7e6ba4457b485f63e783438b38343ec0c8d10a"
+  },
+  "pc-2026-hl-q7-j-ii": {
+    "heading": "c-bonding-and-molecular-theory",
+    "reason": "identifies intermolecular forces in methane",
+    "cardSha256": "8502721b078dadf6ac9c3cb3730ce80c29bbef0bd80b37adbdf6e9628f2b04e9"
+  },
+  "pc-2026-hl-q7-p": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "3655b90c01a42b45936a3969c4f8051fb4a3d106d3dc0de97d63bea8b0defb22"
+  },
+  "pc-2026-hl-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "09a024157d01dcb412d4821d00cbc34102b3c2973f492c8e6289c313fcdb0b5a"
+  },
+  "pc-2026-ol-q7-p": {
+    "heading": "c-bonding-and-molecular-theory",
+    "reason": "counts electrons in a covalent triple bond",
+    "cardSha256": "d93b6bdf8c44b1bae0bb8fab7902faba52c1dac73d8efd472ce6faa8df1150a3"
+  },
+  "pc-2026-ol-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "70aaff72d230ffe826f7d1e9a8600cbcb32682d4cb4810772a9efbec45d7f739"
+  },
+  "pc-2026-ol-q7-r": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the properties or reaction of an organic carboxylic acid",
+    "cardSha256": "96292e44c53bf3b5d0847bdfb967c6c615679ac7e6dc2e121457d8978ef41429"
+  },
+  "pc-2025-hl-q11-a-vi": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "1f23c708b7d9bfd559efb9b5cc4b6354a7b51c8ae42c1df9fd09d5723c18aede"
+  },
+  "pc-2025-hl-q11-c-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the properties or reaction of an organic carboxylic acid",
+    "cardSha256": "221a03b673ff9282dd77fdf4029c96088265f5bd64d055a11b5f1e6a9521608c"
+  },
+  "pc-2025-hl-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "6fdd367e2325dcde33d3ccd9999b2e676aceff514394596963f3e0331d214655"
+  },
+  "pc-2025-ol-q11-a-iii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "a2de7ea8e5a3ee530893d231fead2d78fb91aa7a0f747172c0aa38755cb1bcf5"
+  },
+  "pc-2025-ol-q7-k": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "d3afab07d701e0de7b8a5f96720f2ee6695da5abda7e4f1a2053ee079ec2c8ac"
+  },
+  "pc-2025-ol-q7-r": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "0008499164e6796ce217ae810500d943102c1083cdf74a1dd0e19d7946902d6b"
+  },
+  "pc-2024-hl-q11-a-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies molecular formula in the organic reaction scheme",
+    "cardSha256": "233ec6a21d6c9690edc2afc15d04a581040654e25e81664fc5ad739a5a048419"
+  },
+  "pc-2024-hl-q11-b-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "part tests the named organic compound, its functional group or reaction",
+    "cardSha256": "7c0f118a977ac7242898959c7a2985dcf6c29c06478bae7472c4ce1b829523bb"
+  },
+  "pc-2024-hl-q7-r": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "780638d93eb9c626227b4f5a0f312ee34fd053690bf5a255d842da1a9453674e"
+  },
+  "pc-2024-ol-q11-a-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "4c2cc9c55c11ab0810889c9282d9084e6f6af30e16686a42ab6189b1e5cadcdb"
+  },
+  "pc-2024-ol-q7-p": {
+    "heading": "c-bonding-and-molecular-theory",
+    "reason": "counts electrons in a covalent triple bond",
+    "cardSha256": "8c9616270d7ccebbcdea28284854e3a22879fecee119818e1066c99ba8410921"
+  },
+  "pc-2024-ol-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "names the displayed organic structure",
+    "cardSha256": "f5e651b7804d02abd1af9fd552ad7c416315b47f906f51529f2c01c55100bced"
+  },
+  "pc-2023-hl-q11-a-iii": {
+    "heading": "c-organic-chemistry",
+    "reason": "writes the organic reaction represented by the source scheme",
+    "cardSha256": "fb6b4bdc50e2db3a2f2dbf3d3b116452398027146eed5e540baff4f2bf560d2a"
+  },
+  "pc-2023-hl-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "e340370d7f40e4ff7919d7e505eafdf36c3eddb1696dd2ba14cd7bd152da9d5b"
+  },
+  "pc-2023-hl-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the aldehyde functional-group test",
+    "cardSha256": "da3a5ce849b8c8c4451d9f51ec21e79b62977b5361f896f6ee158a3e59fcf1f4"
+  },
+  "pc-2023-hl-q7-r": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "8fa6757d1ecbee184def8bb9a3668fba4b3757a5fe496b9f14665125afd49e53"
+  },
+  "pc-2023-ol-q7-l": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "fe2cb4267b8fae9d4ffc6e584a1c3f12b7172f94aac670630790bf5693ba7178"
+  },
+  "pc-2023-ol-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies an organic functional group in the displayed structure",
+    "cardSha256": "b2a086e73d486230adc785d405b72c1833f5c5a33974c51112271cced068aa54"
+  },
+  "pc-2023-ol-q7-r": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies a ketone in organic chemistry",
+    "cardSha256": "b47433e16d5d6ca73618de2f062c8fa6b1bdddcbd6efc9ee69b563f84000b2e0"
+  },
+  "pc-2022-hl-q11-b-iv": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses organic alcohol/aldehyde structure or oxidation chemistry",
+    "cardSha256": "2541fdbe700a1dba600d2b232f426f8b092b21d2b01cc930a5b42de88b3066b5"
+  },
+  "pc-2022-hl-q11-c-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "939deb528da91fc30beaa6ed8f9cb6b608de6b147305f4b4b506c3b1e4fc94cf"
+  },
+  "pc-2022-hl-q7-p": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "aad16cdb9cc503f4fb2b97d3c804c64e33f2f15bd487bb03af9949c844d0e965"
+  },
+  "pc-2022-ol-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses organic alcohol/aldehyde structure or oxidation chemistry",
+    "cardSha256": "66b626de0af6d8d506003a4212aa822b262030f30950001fcfc0d3a2a37e23a8"
+  },
+  "pc-2021-hl-q7-q": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "73368fca359ec7e8c15921be91ede0a3ebfc42a34661c9bda6951c6f7bc4ca38"
+  },
+  "pc-2021-ol-q11-c-2": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "01936de65720c56dce0d14cbaf6d6c5da4a36f581635bd9201c3fcacf04ef7e4"
+  },
+  "pc-2021-ol-q11-d-2": {
+    "heading": "c-thermochemistry",
+    "reason": "calculates energy from the published molar enthalpy; the organic reactant does not determine the heading",
+    "cardSha256": "3937b566e92b0202cc3ade9cef583313fbbb55f77a9c3e2b2b3706f652f10da0"
+  },
+  "pc-2019-hl-q7-l": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "4fb4740b4845c1dd4c8c7c698a59f6c8455afe4ecb889e32bdef47faaf46a9b5"
+  },
+  "pc-2019-ol-q11-7": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "4760e04d263adbd8d8bfbe7dda00e484d8923ee9332dba61ebd96b2d979aab2f"
+  },
+  "pc-2019-ol-q12-c-i-ii": {
+    "heading": "c-bonding-and-molecular-theory",
+    "reason": "predicts BF3 and CH4 bond angles from electron pairs",
+    "cardSha256": "57041fa0189266346cf89605fab48f99a95b64917d13e247f9a69b27f23cd943"
+  },
+  "pc-2018-hl-q11-c-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "0eff09ce9211ff37674780adca82a23f37e998764af12c46b9ef7e6e9131909f"
+  },
+  "pc-2018-hl-q11-d-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "db3cde212aeb44333975437ad358090a868086b6beb27cc0171fb253127a5f08"
+  },
+  "pc-2018-hl-q11-d-ii-2": {
+    "heading": "c-organic-chemistry",
+    "reason": "gives the application of the organic combustion reaction",
+    "cardSha256": "5be7c07e518ba45c0cf32f0d312f97c6ec08194a2fffdb8b57e220c0342d6469"
+  },
+  "pc-2018-hl-q7-m": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "4aecf51da95ed925fed8409fd86e41e42d17d079e183b65ce640c5514f5ef646"
+  },
+  "pc-2018-hl-q7-n-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "76af6984dda8a5f77f6706ba1c76445bc5d6ca753eddd7a9a663053f1fbf8ef1"
+  },
+  "pc-2018-hl-q7-n-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies an organic functional group in the displayed structure",
+    "cardSha256": "795300334a20b113ffe6c255f75e037ec6df7d5f32d73c49c767f577cee0a54e"
+  },
+  "pc-2018-hl-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "4cc0de4b3481e50ebe3c06c34ea78e232126d282e8e4cf0b5480e938b2aede68"
+  },
+  "pc-2018-ol-q11": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "bcffdaa5fdea16c623162a3910a9aa8255d1720f8d66fb84314ed537a3879b68"
+  },
+  "pc-2018-ol-q11-2": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "7209de54e90cde86a1c2f092235e828f35dabada195fa8f009ebd7c3ea86f79a"
+  },
+  "pc-2018-ol-q11-7": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "44170a3ad390342931c39ebce70f60b20c3cf5e330ba8d2ee78cb87c54a2add5"
+  },
+  "pc-2018-ol-q11-8": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies a ketone in organic chemistry",
+    "cardSha256": "1fddb2b1a2ff96454f6ee75ec8a5b461d088c0bbcf7a6cf209ce554252853b4d"
+  },
+  "pc-2017-hl-q7-n-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "94da278b83550196e3c881059ba402ccc840e948526ca39dd9e0706d9eeea8f8"
+  },
+  "pc-2017-hl-q7-n-ii": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "491202a4d466d9c2cb66e50e3cfca2d8879b176019c31f7eef2ab2140cd07fa6"
+  },
+  "pc-2017-hl-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "cf3d3221bbb43663b71add5de600a78587d85384e17d982f808857d0ad1bc1c8"
+  },
+  "pc-2017-ol-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "e5073a660ba973c8e51e53182bc6f6336f3afb70bf844ca556092a03f5c283b8"
+  },
+  "pc-2016-hl-q11-b-i": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "23bcd506c3b6b1cabf70be18c1d5248236129f48535d7b0c0ad084adf48e436e"
+  },
+  "pc-2016-hl-q7-m": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "137ca56117886b539f4ebd154e5a8bb975f0ab65462aa18f5e7f99d1da1eb8f9"
+  },
+  "pc-2016-hl-q7-n": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "105657dfffa828cc1bff34dd4b184701c415c19b6d3adbb2beefc9c62c30d6a2"
+  },
+  "pc-2016-ol-q7-o": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "402d3751b781bc4e372f8f4d0d93e6e81d3e2b29f614f10c97ddc1eed3dc9942"
+  },
+  "pc-2015-hl-q11-a-v-2": {
+    "heading": "c-organic-chemistry",
+    "reason": "draws and names members of organic homologous families",
+    "cardSha256": "8879a31ccd5e6030e003f21aa623576d8fbe6135244b3da8499e017b8a80a02b"
+  },
+  "pc-2015-hl-q7-n": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses methane substitution chemistry and its conditions/products",
+    "cardSha256": "f7e566b429556f42dcf35edb9052f620c14da5f9c3973140a87e8b23076e1294"
+  },
+  "pc-2015-ol-q7-n": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "c9e4160d52598b8caf4d6b6cd1943697d65b3f451b1dabe099f81dd2067cc25b"
+  },
+  "pc-2014-hl-q11-e": {
+    "heading": "c-organic-chemistry",
+    "reason": "uses the combustion reaction of an organic compound",
+    "cardSha256": "78498f3540f411ee7f804e3cf033d6a7d6e32ee5ca5141d143ea95a013bd5247"
+  },
+  "pc-2014-ol-q11-5": {
+    "heading": "c-organic-chemistry",
+    "reason": "identifies, names or draws organic molecular structure",
+    "cardSha256": "1f10b2ea94a935d5c5e905f307f211a57c00d32fe85bd8887c61835d8a04ebaa"
+  }
+}

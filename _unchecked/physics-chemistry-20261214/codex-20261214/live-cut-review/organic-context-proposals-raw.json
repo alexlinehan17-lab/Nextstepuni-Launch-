@@ -1,0 +1,47 @@
+{
+  "pc-2026-hl-q11-a-ii": {
+    "regions": [
+      [
+        13,
+        0.1394,
+        0.0914,
+        0.672,
+        0.1306
+      ],
+      [
+        13,
+        0.7342,
+        0.0713,
+        0.9089,
+        0.1496
+      ]
+    ],
+    "why": "Restore full A\u2013D identity table including A=C2H2 and complete own homologous-series question; remove whole-section15marks."
+  },
+  "pc-2026-hl-q11-c-ii": {
+    "regions": [
+      [
+        13,
+        0.1394,
+        0.2803,
+        0.5796,
+        0.3361
+      ],
+      [
+        13,
+        0.5947,
+        0.2838,
+        0.9123,
+        0.4311
+      ],
+      [
+        13,
+        0.1394,
+        0.3646,
+        0.5561,
+        0.4026
+      ]
+    ],
+    "why": "Restore all three lines of own ethyne-preparation lead-in, full water/Y preparation apparatus and own reaction ask; exclude separately priced tests/definitions."
+  }
+}

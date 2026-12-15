@@ -16,11 +16,11 @@ put('pc-2026-hl-q9-b',[acid,r(11,80,261,385,296),r(11,229,298,357,379),r(11,81,3
 titration=r(11,80,475,542,613)
 # The necessary dilution sentence is a source fragment after “Describe how”.
 # Keep it in two exact lines, removing only the prior instruction (hole).
-dilution=r(11,110,140,408,175,(110,140,177,157))
+dilution=r(11,110,140,408,175,(110,140,181,157))
 for roman,y0,y1,x1 in [('i',617,636,522),('ii',638,657,418),('iii',658,678,505),('iv',679,699,505),('v',700,720,513)]:
  put('pc-2026-hl-q9-c-'+roman,[acid]+([dilution] if roman=='v' else [])+[titration,r(11,81,y0,x1,y1)],'Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total.')
 # Ester identity depends on B and C in the source table, not the preceding F conversion diagram.
-table=r(13,445,60,539,126);ester=r(13,81,610,514,630)
+table=r(13,437,60,541,126);ester=r(13,81,610,514,630)
 for roman,y0,y1,x1 in [('iv',631,650,287),('v',652,672,435)]:
  put('pc-2026-hl-q11-d-'+roman,[table,ester,r(13,81,y0,x1,y1)],'Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total.')
 assert len(props)==13,len(props)

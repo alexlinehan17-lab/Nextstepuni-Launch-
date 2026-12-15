@@ -473,3 +473,29 @@ Resume91636queued viaheavy.sh withpr6-context-after-cut-review.py/logpr6-context
 44522 PR7contextdraftrefreshcompleted0:17reviewedstemchanges,587othersandallcrops exact, allfourcensuses clean. Outputsread,sourcepunctuationpreserved (several retainedquestionmarks). NoPR7releasewrite. Deferredproposalrebasedto currentreader in memory, writeguardverified; queued7471comparesall144textdraftcardsexact before/after, no rendering/releasewrites.
 
 All146livecutstacks/32sheets personally inspected; exacthashes/cardids/findingssavedlive-cut-review/original-stack-review.json. No replacement is accepted yet.42whole-picturecandidatesremain afterwithdrawing2026HLQ10bvi/vii removals; keep purificationcontext. Additional partial-stack problemsrecorded: missinggraphs/tables, duplicatedimages, unrelatedwordbanks/photo, brokenlead-ins, examinstructions/sectionmarks. ExistingbookletflagFALSEremains unresolvedforcitedexternalvalues. NoSECrequestsorotherterminalprompts.
+
+
+## Resumed checkpoint — 2026-12-15 01:42 UTC
+
+91636 completed picture verification and stopped only on stale origin/main receipt comparison. merge_receipt.py now preserves the actual checked-out HEAD receipt and asserts all other subject files against it.95315 resumed from receipt/reconcile and is taking36 PC6CTX views, then tests/types/newtestlint/bothseed repro. No duplicate writer or picturebuild run.
+
+7471 deferred trial was successful but comparison used a stale six-change reference; all144 trial cards compared exactly to authoritative reviewed draft. Only stale OUT prism rows refreshed, no image/release changes. controls-rebase-reviewed.json records this.
+
+Liveplan now57 proposed source repairs; metadata/topic differences mean it is not merely57stem edits. Last combined tool had created a backup then failed its guard before changes, so no whole-plan application occurred. Only10 text captions belonging to the13critical picture proposals now updated OUT-only; immutable scoring and source metadata unchanged. Missing queued helper restored before84868 execution. Await actual ink/visual review; no replacement acceptance claimed.
+
+Pushed uncheckedbackup0edea899b2b163b256b6ef6db14f39a9d37c6114 still predates these latter receipts. Merge hold acknowledged inSTATUS; do not integrate main or enable merge until coordinator’s reserved queue clears. Alex indicator exception now directly pending in async question. Expected appStorage formulaebooklet HEAD403, savedreceipt; no SEC requests.
+
+
+## PR6 committed and pushed, queue hold — 2026-12-15 01:53 UTC
+
+Head103c86a7d0501249499d13c1cc920c8292aba39e, branchclaude/pc-2012-2013-20261215.220releasefiles, Codexauthor; realindexclean. All96retainedappviews accepted inpr6-photo-review/final-acceptance.json.95315collected0:399tests362pass37reviewedOTHERsubjectmissingassets,0unexpected; types/lintpass; BOTHnewshippedreproseedsTOTALDIFF0. Auditpassed3647oldcards/filings779cutstacks preserved,183newfigures27handcuts4209total. pr6-prepare-commit.py alreadyranandstaged; DO NOT rerunitsHEAD3647guard aftercommit. Sourcebasec355savedreceipts.
+
+NoPRcreated/watcherrunning yet. Coordinatorheldqueue591→594→592→590→595→596; nextslotrequestedwithpushedhead. Delaycurrent-mainintegration/PRcreation/fullCIuntilslot; thenordinarycanonicalregeneration/latestchecks/merge/deploy. PRbodypreparedpr6-pull-request-body.md. No liveclaim.
+
+PR7expandedcaptureplanPC7/PC7DARK29samples=116views,coveringall17contextrefinements;75explicitfilings58differautomatic. Productiongenerationstillnotrun. DeferredAlexindicator-exceptionasyncpending,unapplied.
+
+Livecritical84868collected1:13proposalsrendered3sheets,oneinkfaultpc-2026-hl-q9-bpiece3rightedge. Allpersonalrenderreviewstillowed. Followup51795collected0:28proposalsrendered6sheets,0inkfaults; personalreviewstillowed. TheseareOUTonly,noacceptanceorproductionchange. Extra5addedbeforefirstrender:3hand-rule/coil+2organic-context. criticalA–Dtableborderwaswidened437..541ptbeforefirstreview.
+
+Picture-removalproposalnow41,not42:2026OLq3aiiirefractiondiagramretainedbecauseitshows30degistothenormal. prepare-picture-removal-plan.pykeepssourceexactneededfragmentsandimmutableIDs/rows/marks; noapply. Live57textplansremainproposals,questionText/sourceMaterial/topicchangesareexplicitnotallstem-only. Only10criticalcaptionsupdatedinOUTauthored.
+
+66livefilingfirstreadcomplete(60organic,5bonding,1thermo),blindpacketprepared; coordinatorreservedexistinggrowthbutnotdispatchedduetoactive-writerrestriction. Do notduplicateprompt. Coordinatorlocatedlocalbooklet /Users/alexlinehan/Documents/Nextstepuni-Filled-Dark-Artwork-20260926/examiner-reports/reference/sec-formulae-and-tables-2014.pdf SHA25606d778df0c572a406698dfbdfd6e075bdef83118364c2717fd015854203ae3a3,97pages. Currentfeatureflagfalse;HEAD403wasnotabsenceproof. Boundedbookletsourceverificationandavailabilityworkowed; noSECrequest.

@@ -1,0 +1,164 @@
+{
+  "PC6CTX-pc-2013-hl-q5-c-2.jpg": {
+    "sha256": "4dde5911ac72a6a4fe1c93b789e853524e6cfd6e6ab2b15b0a7a1cc5afd2aeea",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2013-hl-q8-b-5.jpg": {
+    "sha256": "7a2429f54cabebc8c515353d4016519e94dff9c37b9d25c406b9b09232083686",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2013-hl-q10-e-2.jpg": {
+    "sha256": "bd35a46285ddf7654298f06e58571bc7806ab460584b735ffe7490ede05d1879",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2013-ol-q5-a-ii-3.jpg": {
+    "sha256": "562eb77dcef39a46edd8e74328e5678c97b9733a179aca91d2b0e4e1ba72fc23",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2013-ol-q8-b-5.jpg": {
+    "sha256": "2831892439dcecd074264b521d44c8775ce54796d710a9f428e95d99983fb558",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2012-hl-q6-a-4.jpg": {
+    "sha256": "14232ae742a603d307fd95079fac1e64035a742382796e6cfabb0b7ac14ddc3c",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2012-hl-q6-b-5.jpg": {
+    "sha256": "027b06c848e448a5eebf291fac60ee9ef272ea71847e9f49241c8b461951c065",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own context and question complete; figures and underlining legible where required; controls readable. Full-resolution phone Q8b5 independently checked to confirm marks are not clipped."
+  },
+  "PC6CTX-pc-2012-ol-q2-2.jpg": {
+    "sha256": "f8a228a4b45efa34cf698df280d0c50da23dcb28d6600fe2acb590be3060f300",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own gravity-experiment context and precaution ask complete and legible."
+  },
+  "PC6CTX-pc-2013-hl-q9-e.jpg": {
+    "sha256": "562d875567190736f781dfa887aae4f1531ca16fd19c65e5535425aca045b3b4",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Both complete exclusive methods visible; calculation parts0/3,0/3,0/2/3 and volume0/6/9; common3+3+last0/2/3; source18-mark task and equations complete."
+  },
+  "PC6CTXDARK-pc-2013-hl-q5-c-2.jpg": {
+    "sha256": "d50561d603edc7013e188f183fd3461de11f1a04231258a7013fa119594b8416",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Dark-theme own context, complete figure where required, question and controls legible on both devices."
+  },
+  "PC6CTXDARK-pc-2013-hl-q8-b-5.jpg": {
+    "sha256": "840c507287cdd141dd43f5b0555a3963bfdcaf0360981ba47632c88b36bd17b0",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Dark-theme own context, complete figure where required, question and controls legible on both devices."
+  },
+  "PC6CTXDARK-pc-2013-hl-q10-e-2.jpg": {
+    "sha256": "74a95fd5b9dcdaef0b061ce2ec27a833672e039954bc63f360de419789227300",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Dark-theme own context, complete figure where required, question and controls legible on both devices."
+  },
+  "PC6CTXDARK-pc-2013-ol-q5-a-ii-3.jpg": {
+    "sha256": "036d5a29bffd3df3e735bb4520a76799b9cc0fcb88e30dd89bd2ad32454e299f",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Dark-theme own context, complete figure where required, question and controls legible on both devices."
+  },
+  "PC6CTXDARK-pc-2013-ol-q8-b-5.jpg": {
+    "sha256": "f4767cfbf941ed3170b12850e7119dfcc38f8ab40fca0508cbe1694e77bf66bb",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own source context and ask legible in dark theme on both devices."
+  },
+  "PC6CTXDARK-pc-2012-hl-q6-a-4.jpg": {
+    "sha256": "1292d0d3730a3aad8a7d92c2a193a975b5321cab0183d22de31d5dfb97c9d525",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own source context and ask legible in dark theme on both devices."
+  },
+  "PC6CTXDARK-pc-2012-hl-q6-b-5.jpg": {
+    "sha256": "1b38803ce18f91b8dd67baedddc99e3b1805188bc1fd3a1dba1865721d8caced",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Complete photon source fragment and original monochromatic underline legible in dark theme on both devices; own question and controls clear."
+  },
+  "PC6CTXDARK-pc-2012-ol-q2-2.jpg": {
+    "sha256": "27c4fad43f7e7d3c710456f1abf510f35a822047795d48bd11190f73ba71e617",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Own gravity-experiment context and precaution ask remain legible on both devices in dark theme."
+  },
+  "PC6CTXDARK-pc-2013-hl-q9-e.jpg": {
+    "sha256": "6b7dc0c36b185cc117e0487439d60fe8c28ba95b3ad1ef91eefb239199b8b394",
+    "devices": [
+      "laptop",
+      "phone"
+    ],
+    "verdict": "accepted",
+    "note": "Both complete exclusive titration methods and their source partial awards visible and legible in dark theme on both devices; all18 marks represented and controls distinct."
+  }
+}

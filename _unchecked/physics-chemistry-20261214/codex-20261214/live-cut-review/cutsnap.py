@@ -97,8 +97,14 @@ def edge_ink(A, r, holes=()):
     h, w = A.shape
     x0, y0, x1, y1 = int(r[0] * w), int(r[1] * h), int(r[2] * w), int(r[3] * h)
     out = []
-    if A.any(x0, y0, x1, y0 + 1): out.append('top')
-    if A.any(x0, max(y0, y1 - 1), x1, y1): out.append('bottom')
+    def row(y):
+        n = A.count(x0, y, x1, y + 1)
+        for hh in holes:
+            hx0, hy0, hx1, hy1 = int(hh[0] * w), int(hh[1] * h), int(hh[2] * w), int(hh[3] * h)
+            if hy0 <= y < hy1: n -= A.count(max(x0, hx0), y, min(x1, hx1), y + 1)
+        return n
+    if row(y0) > 0: out.append('top')
+    if row(max(y0, y1 - 1)) > 0: out.append('bottom')
     def col(x):
         n = A.count(x, y0, x + 1, y1)
         for hh in holes:
@@ -145,6 +151,7 @@ def check(path_json):
             bad += 1
             print(cid, '; '.join(msgs))
     print(f'{len([k for k in props if not k.startswith("_")])} cards checked, {bad} with faults')
+    return bad
 
 
 if __name__ == '__main__':

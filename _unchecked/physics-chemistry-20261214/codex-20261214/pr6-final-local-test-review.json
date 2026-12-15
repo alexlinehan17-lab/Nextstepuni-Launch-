@@ -1,0 +1,156 @@
+{
+  "passed": 362,
+  "reviewedSparseFailures": [
+    {
+      "file": "markBankDeck.test.ts",
+      "test": "figures are real crops from the paper every figure file exists"
+    },
+    {
+      "file": "markBankDeck.test.ts",
+      "test": "figures are real crops from the paper every recorded hash matches the file actually on disk"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files accounting: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files agricultural-science: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files ancient-greek: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files applied-maths: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files art: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files biology: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files business: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files chemistry: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files classical-studies: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files computer-science: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files economics: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files engineering: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files english: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files french: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files geography: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files german: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files history: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files home-economics: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files irish: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files italian: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files japanese: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files latin: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files lcvp: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files lithuanian: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files mandarin-chinese: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files maths: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files music: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files physical-education: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files physics: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files polish: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files politics-and-society: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files portuguese: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files russian: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files spanish: cuts are well formed and belong to real cards"
+    },
+    {
+      "file": "markBankPicturesOnCard.test.ts",
+      "test": "Mark Bank: the picture cut files technology: cuts are well formed and belong to real cards"
+    }
+  ],
+  "unexpectedFailures": 0,
+  "reportSha256": "d5696e054f18397d7c5a4cb51e38c5fa4310a0e20e5b0b12c525726818e03132",
+  "fullLatestHeadCIRequired": true
+}

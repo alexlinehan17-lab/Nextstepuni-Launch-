@@ -1,0 +1,3428 @@
+{
+  "pc-2025-hl-q11-a-iii": {
+    "before": {
+      "id": "pc-2025-hl-q11-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-iii",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(iii)",
+      "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
+      "questionText": "Explain why it is possible to collect ethene over water.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ethene is insoluble in water",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q11-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-iii",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(iii)",
+      "questionText": "Explain why it is possible to collect ethene over water.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ethene is insoluble in water",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Explain why it is possible to collect ethene over water.",
+      "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+          "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q11-a-iv": {
+    "before": {
+      "id": "pc-2025-hl-q11-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-iv",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(iv)",
+      "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄. The ethene collected is passed through a solution of acidified KMnO₄.",
+      "questionText": "State the colour change that occurs.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "purple",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to colourless",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q11-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-iv",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(iv)",
+      "stem": "The ethene collected is passed through a solution of acidified KMnO₄.",
+      "questionText": "State the colour change that occurs.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "purple",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to colourless",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [
+      "The ethene collected is passed through a solution of acidified KMnO₄."
+    ],
+    "sourceEvidence": {
+      "question": "State the colour change that occurs.",
+      "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+          "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q11-a-v": {
+    "before": {
+      "id": "pc-2025-hl-q11-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-v",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(v)",
+      "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄.",
+      "questionText": "Identify the property of ethene responsible for the colour change.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "unsaturation",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q11-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-v",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(v)",
+      "stem": "The ethene collected is passed through a solution of acidified KMnO₄.",
+      "questionText": "Identify the property of ethene responsible for the colour change.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "unsaturation",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [
+      "The ethene collected is passed through a solution of acidified KMnO₄."
+    ],
+    "sourceEvidence": {
+      "question": "Identify the property of ethene responsible for the colour change.",
+      "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+          "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q11-a-vi": {
+    "before": {
+      "id": "pc-2025-hl-q11-a-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-vi",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(vi)",
+      "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
+      "questionText": "Write a balanced chemical equation for the combustion of ethene.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O",
+          "marks": 6,
+          "contextNote": "The scheme prices this equation \"(4 × 1 + 2)\"."
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q11-a-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2025-hl-q11-a-vi",
+      "section": "II",
+      "questionRef": "2025 HL Q11(a)(vi)",
+      "questionText": "Write a balanced chemical equation for the combustion of ethene.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O",
+          "marks": 6,
+          "contextNote": "The scheme prices this equation \"(4 × 1 + 2)\"."
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Write a balanced chemical equation for the combustion of ethene.",
+      "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+          "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q5-a-i": {
+    "before": {
+      "id": "pc-2025-hl-q5-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-11",
+      "conceptId": "2025-hl-q5-a-i",
+      "section": "I",
+      "questionRef": "2025 HL Q5(a)(i)",
+      "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
+      "questionText": "State Ohm’s law.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "current in a conductor is proportional to potential difference // I ∝ V",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "at constant temperature",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q5-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-11",
+      "conceptId": "2025-hl-q5-a-i",
+      "section": "I",
+      "questionRef": "2025 HL Q5(a)(i)",
+      "questionText": "State Ohm’s law.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "current in a conductor is proportional to potential difference // I ∝ V",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "at constant temperature",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State Ohm’s law.",
+      "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 6,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper6.png",
+          "sha256": "d61aa1d68ace06d182cabb2edd1cf976dcafdfad2e2bb8990d3a6c519a21072c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q6-b-ii": {
+    "before": {
+      "id": "pc-2025-hl-q6-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-9",
+      "conceptId": "2025-hl-q6-b-ii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(ii)",
+      "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
+      "questionText": "State the speed of X–rays in a vacuum.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "2.99792458 ×10⁸m s⁻¹ / 3 × 10⁸ m s⁻¹",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q6-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-9",
+      "conceptId": "2025-hl-q6-b-ii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(ii)",
+      "questionText": "State the speed of X–rays in a vacuum.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "2.99792458 ×10⁸m s⁻¹ / 3 × 10⁸ m s⁻¹",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State the speed of X–rays in a vacuum.",
+      "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 7,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+          "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q6-c-i": {
+    "before": {
+      "id": "pc-2025-hl-q6-c-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-16",
+      "conceptId": "2025-hl-q6-c-i",
+      "section": "I",
+      "questionRef": "2025 HL Q6(c)(i)",
+      "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects.",
+      "questionText": "What is meant by electromagnetic induction?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "emf induced",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "by changing magnetic flux (field)",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q6-c-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-16",
+      "conceptId": "2025-hl-q6-c-i",
+      "section": "I",
+      "questionRef": "2025 HL Q6(c)(i)",
+      "questionText": "What is meant by electromagnetic induction?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "emf induced",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "by changing magnetic flux (field)",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What is meant by electromagnetic induction?",
+      "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 8,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper8.png",
+          "sha256": "d1e8a1ed0b5fe2eb08c9ffe6e3f2c43508618d00f49029226523ac3c03d0ca86"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q6-b-vi": {
+    "before": {
+      "id": "pc-2025-hl-q6-b-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-2",
+      "conceptId": "2025-hl-q6-b-vi",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(vi)",
+      "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal.",
+      "questionText": "Identify this phenomenon.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "photoelectric effect",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q6-b-vi",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-2",
+      "conceptId": "2025-hl-q6-b-vi",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(vi)",
+      "stem": "Under certain conditions photons cause electrons to be released from the surface of a metal.",
+      "questionText": "Identify this phenomenon.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "photoelectric effect",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [
+      "Under certain conditions photons cause electrons to be released from the surface of a metal."
+    ],
+    "sourceEvidence": {
+      "question": "Identify this phenomenon.",
+      "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 7,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+          "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q6-b-vii": {
+    "before": {
+      "id": "pc-2025-hl-q6-b-vii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-3-0",
+      "conceptId": "2025-hl-q6-b-vii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(vii)",
+      "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
+      "questionText": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+          "marks": 3,
+          "ask": true,
+          "contextNote": "The scheme writes the formula and the values substituted into it, shown below, and prices them (3)."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "f = 1.18 × 10¹⁷Hz",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "figureKey": "physics-and-chemistry-2025-hl-q6-b-vii-scheme",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q6-b-vii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-3-0",
+      "conceptId": "2025-hl-q6-b-vii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(vii)",
+      "questionText": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+          "marks": 3,
+          "ask": true,
+          "contextNote": "The scheme writes the formula and the values substituted into it, shown below, and prices them (3)."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "f = 1.18 × 10¹⁷Hz",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "figureKey": "physics-and-chemistry-2025-hl-q6-b-vii-scheme"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+      "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 7,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+          "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-hl-q6-b-viii": {
+    "before": {
+      "id": "pc-2025-hl-q6-b-viii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-2",
+      "conceptId": "2025-hl-q6-b-viii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(viii)",
+      "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
+      "questionText": "Calculate the energy of the UV photon in (vii).",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "E = hf / E = 6.626 × 10⁻³⁴× 1.18 × 10¹⁷",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "E=7.82 × 10⁻¹⁷J",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-hl-q6-b-viii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-2",
+      "conceptId": "2025-hl-q6-b-viii",
+      "section": "I",
+      "questionRef": "2025 HL Q6(b)(viii)",
+      "stem": "a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
+      "questionText": "Calculate the energy of the UV photon in (vii).",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "E = hf / E = 6.626 × 10⁻³⁴× 1.18 × 10¹⁷",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "E=7.82 × 10⁻¹⁷J",
+          "marks": 3
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [
+      "a UV photon with a wavelength of 2.54 × 10⁻⁹ m."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the energy of the UV photon in (vii).",
+      "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 7,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+          "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q1-l": {
+    "before": {
+      "id": "pc-2025-ol-q1-l",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-5",
+      "conceptId": "2025-ol-q1-l",
+      "section": "I",
+      "questionRef": "2025 OL Q1(l)",
+      "questionText": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\"."
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "figureKey": "physics-and-chemistry-2025-ol-q1-l-scheme",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          2
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q1-l",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-5",
+      "conceptId": "2025-ol-q1-l",
+      "section": "I",
+      "questionRef": "2025 OL Q1(l)",
+      "questionText": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\"."
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "figureKey": "physics-and-chemistry-2025-ol-q1-l-scheme"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+      "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 2,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper2.png",
+          "sha256": "ff3053e512977c9fdb60eded95396bc24fda1863de6ca4b281830babd7a1f691"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q12-a-ii": {
+    "before": {
+      "id": "pc-2025-ol-q12-a-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-ii",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(ii)",
+      "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
+      "questionText": "Explain the role of a catalyst in a chemical reaction.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "speeds up a chemical reaction",
+          "marks": 8
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q12-a-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-ii",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(ii)",
+      "questionText": "Explain the role of a catalyst in a chemical reaction.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "speeds up a chemical reaction",
+          "marks": 8
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Explain the role of a catalyst in a chemical reaction.",
+      "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 14,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+          "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q12-a-iii": {
+    "before": {
+      "id": "pc-2025-ol-q12-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-iii",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(iii)",
+      "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
+      "questionText": "Describe a test to verify that the gas collected is oxygen.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "light a splint until its glowing with no flame",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "hold over test tube of gas",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "glowing splint relights",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q12-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-iii",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(iii)",
+      "questionText": "Describe a test to verify that the gas collected is oxygen.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "light a splint until its glowing with no flame",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "hold over test tube of gas",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "glowing splint relights",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Describe a test to verify that the gas collected is oxygen.",
+      "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 14,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+          "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q12-a-iv": {
+    "before": {
+      "id": "pc-2025-ol-q12-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-iv",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(iv)",
+      "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
+      "questionText": "State one use for oxygen gas.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "respiration/ combustion etc.",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q12-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2025-ol-q12-a-iv",
+      "section": "II",
+      "questionRef": "2025 OL Q12(a)(iv)",
+      "questionText": "State one use for oxygen gas.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "respiration/ combustion etc.",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State one use for oxygen gas.",
+      "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 14,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+          "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q3-a-ii": {
+    "before": {
+      "id": "pc-2025-ol-q3-a-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-0",
+      "conceptId": "2025-ol-q3-a-ii",
+      "section": "I",
+      "questionRef": "2025 OL Q3(a)(ii)",
+      "stem": "The diagram shows an incident ray of light striking a plane mirror.",
+      "questionText": "State the laws of reflection of light.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "angle of incidence equals angle of reflection",
+          "marks": 8
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "incident, reflected and normal ray all lie in the same plane",
+          "marks": 4
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q3-a-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-0",
+      "conceptId": "2025-ol-q3-a-ii",
+      "section": "I",
+      "questionRef": "2025 OL Q3(a)(ii)",
+      "questionText": "State the laws of reflection of light.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 12,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "angle of incidence equals angle of reflection",
+          "marks": 8
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "incident, reflected and normal ray all lie in the same plane",
+          "marks": 4
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State the laws of reflection of light.",
+      "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper4.png",
+          "sha256": "6d7010a3baecec9fdd1815139e4530b57c34659fae5025b839131dabd26b38a9"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q2-b-i": {
+    "before": {
+      "id": "pc-2025-ol-q2-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2025-ol-q2-b-i",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(i)",
+      "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the average acceleration of the athlete.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 16,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "7.6 - 6",
+          "marks": 8
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 2 s = 0.6 ms⁻¹",
+          "marks": 8
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q2-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2025-ol-q2-b-i",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(i)",
+      "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the average acceleration of the athlete.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 16,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "7.6 - 6",
+          "marks": 8
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 2 s = 0.6 ms⁻¹",
+          "marks": 8
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "an athlete of mass 68 kg taking part in a long jump.",
+      "the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the average acceleration of the athlete.",
+      "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 3,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+          "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q2-b-ii": {
+    "before": {
+      "id": "pc-2025-ol-q2-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2025-ol-q2-b-ii",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(ii)",
+      "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the force produced by the athlete during the acceleration.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "68 × 0.6",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "40.8 N",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q2-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2025-ol-q2-b-ii",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(ii)",
+      "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the force produced by the athlete during the acceleration.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "68 × 0.6",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "40.8 N",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "an athlete of mass 68 kg taking part in a long jump.",
+      "the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the force produced by the athlete during the acceleration.",
+      "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 3,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+          "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q2-b-iii": {
+    "before": {
+      "id": "pc-2025-ol-q2-b-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-9",
+      "conceptId": "2025-ol-q2-b-iii",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(iii)",
+      "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the change in kinetic energy of the athlete during the acceleration.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "KE(final) - KE(initial) / ½(68)(7.3)² - / ½(68)(6.1)²",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "546.72 J",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q2-b-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-9",
+      "conceptId": "2025-ol-q2-b-iii",
+      "section": "I",
+      "questionRef": "2025 OL Q2(b)(iii)",
+      "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+      "questionText": "Calculate the change in kinetic energy of the athlete during the acceleration.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "KE(final) - KE(initial) / ½(68)(7.3)² - / ½(68)(6.1)²",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "546.72 J",
+          "marks": 2
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "an athlete of mass 68 kg taking part in a long jump.",
+      "the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the change in kinetic energy of the athlete during the acceleration.",
+      "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 3,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+          "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2025-ol-q9-b-ii": {
+    "before": {
+      "id": "pc-2025-ol-q9-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2025-ol-q9-b-ii",
+      "section": "II",
+      "questionRef": "2025 OL Q9(b)(ii)",
+      "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes.",
+      "questionText": "Suggest a suitable material for use as the inert ‐ + electrodes.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "graphite / platinum / gold etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "graphite",
+              "platinum",
+              "gold etc."
+            ]
+          }
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2025-ol-q9-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2025-ol-q9-b-ii",
+      "section": "II",
+      "questionRef": "2025 OL Q9(b)(ii)",
+      "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water.",
+      "questionText": "Suggest a suitable material for use as the inert electrodes.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "graphite / platinum / gold etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "graphite",
+              "platinum",
+              "gold etc."
+            ]
+          }
+        }
+      ],
+      "year": 2025,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "Both oxidation and reduction occur during the process of the electrolysis of acidified water."
+    ],
+    "sourceEvidence": {
+      "question": "Suggest a suitable material for use as the inert ‐ + electrodes.",
+      "reason": "The inert-electrode material ask needs the electrolysis context, not polarity or gas labels. Remove the stray polarity glyphs in its text and evaluate removing the apparatus cut.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 11,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper11.png",
+          "sha256": "433ba466e334e0c20294836e0adc0214983561ae0576af8e6feb31b8620febd2"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q10-b-i": {
+    "before": {
+      "id": "pc-2026-hl-q10-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-i",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(i)",
+      "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+      "questionText": "State Faraday’s first law of electrolysis.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "mass or volume or amount of a substance liberated at an electrode",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "is proportional to the quantity of charge that passes through an electrolyte",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q10-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-i",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(i)",
+      "questionText": "State Faraday’s first law of electrolysis.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "mass or volume or amount of a substance liberated at an electrode",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "is proportional to the quantity of charge that passes through an electrolyte",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State Faraday’s first law of electrolysis.",
+      "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+          "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q10-b-ii": {
+    "before": {
+      "id": "pc-2026-hl-q10-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-ii",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(ii)",
+      "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+      "questionText": "What energy conversion occurs during electrolysis?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "electrical",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to chemical",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q10-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-ii",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(ii)",
+      "questionText": "What energy conversion occurs during electrolysis?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "electrical",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to chemical",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What energy conversion occurs during electrolysis?",
+      "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+          "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q10-b-iii": {
+    "before": {
+      "id": "pc-2026-hl-q10-b-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-iii",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(iii)",
+      "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+      "questionText": "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Cu²⁺",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "SO₄²⁻",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q10-b-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-3",
+      "conceptId": "2026-hl-q10-b-iii",
+      "section": "II",
+      "questionRef": "2026 HL Q10(b)(iii)",
+      "questionText": "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Cu²⁺",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "SO₄²⁻",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
+      "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+          "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q11-c-iii": {
+    "before": {
+      "id": "pc-2026-hl-q11-c-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-iii",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(iii)",
+      "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
+      "questionText": "What is meant by the term unsaturated hydrocarbon?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "at least one carbon to carbon double or triple bond",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q11-c-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-iii",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(iii)",
+      "questionText": "What is meant by the term unsaturated hydrocarbon?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "at least one carbon to carbon double or triple bond",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What is meant by the term unsaturated hydrocarbon?",
+      "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+          "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q11-c-iv": {
+    "before": {
+      "id": "pc-2026-hl-q11-c-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-iv",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(iv)",
+      "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
+      "questionText": "Describe how acidified potassium permanganate can be used to show C₂H₂ is unsaturated.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "bubble C₂H₂ through potassium permanganate",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "purple solution decolourises",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q11-c-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-iv",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(iv)",
+      "questionText": "Describe how acidified potassium permanganate can be used to show C₂H₂ is unsaturated.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "bubble C₂H₂ through potassium permanganate",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "purple solution decolourises",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Describe how acidified potassium permanganate can be used to show C₂H₂ is unsaturated.",
+      "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+          "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q11-c-v": {
+    "before": {
+      "id": "pc-2026-hl-q11-c-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-v",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(v)",
+      "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
+      "questionText": "Draw the structure of the product of the addition of bromine to C₂H₂ showing all atoms and bonds.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 3,
+          "contextNote": "The scheme prints only \"correct structure\" for this part.",
+          "unprinted": true
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q11-c-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-4",
+      "conceptId": "2026-hl-q11-c-v",
+      "section": "II",
+      "questionRef": "2026 HL Q11(c)(v)",
+      "questionText": "Draw the structure of the product of the addition of bromine to C₂H₂ showing all atoms and bonds.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 3,
+          "contextNote": "The scheme prints only \"correct structure\" for this part.",
+          "unprinted": true
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Draw the structure of the product of the addition of bromine to C₂H₂ showing all atoms and bonds.",
+      "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 13,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+          "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-hl-q3-b-i": {
+    "before": {
+      "id": "pc-2026-hl-q3-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-2",
+      "conceptId": "2026-hl-q3-b-i",
+      "section": "I",
+      "questionRef": "2026 HL Q3(b)(i)",
+      "stem": "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+      "questionText": "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "transparent block / ray box / laser / pins / detail e.g. paper, ruler, protractor",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 6,
+            "options": [
+              "transparent block",
+              "ray box / laser / pins",
+              "detail e.g. paper, ruler, protractor"
+            ],
+            "perOptionSteps": [
+              6,
+              3
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-hl-q3-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-2",
+      "conceptId": "2026-hl-q3-b-i",
+      "section": "I",
+      "questionRef": "2026 HL Q3(b)(i)",
+      "stem": "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+      "questionText": "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "transparent block / ray box / laser / pins / detail e.g. paper, ruler, protractor",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 6,
+            "options": [
+              "transparent block",
+              "ray box / laser / pins",
+              "detail e.g. paper, ruler, protractor"
+            ],
+            "perOptionSteps": [
+              6,
+              3
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    "retainedSourceFragments": [
+      "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44"
+    ],
+    "sourceEvidence": {
+      "question": "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
+      "reason": "The ask draws experimental apparatus. Retain the Snell experiment context; the measured data table is not required for this apparatus task.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper4.png",
+          "sha256": "222a6d3cb5b70e2161d91a1f2d9f8f61dfdc7d0af618e9309cdd150878c14a50"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q10-a-i": {
+    "before": {
+      "id": "pc-2026-ol-q10-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-ol-q10-a-i",
+      "section": "II",
+      "questionRef": "2026 OL Q10(a)(i)",
+      "stem": "The diagram shows a standard solution of hydrochloric acid (HCl).",
+      "questionText": "What is meant by the term standard solution?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(solution of )known concentration",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q10-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-ol-q10-a-i",
+      "section": "II",
+      "questionRef": "2026 OL Q10(a)(i)",
+      "questionText": "What is meant by the term standard solution?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(solution of )known concentration",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What is meant by the term standard solution?",
+      "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper12.png",
+          "sha256": "a541600714bde0a794189c2da318afee4ed4952bc72876a2ddd487f571d4fa77"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q3-a-i": {
+    "before": {
+      "id": "pc-2026-ol-q3-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-2",
+      "conceptId": "2026-ol-q3-a-i",
+      "section": "I",
+      "questionRef": "2026 OL Q3(a)(i)",
+      "stem": "The diagram below shows how a ray of light travels through a rectangular glass block.",
+      "questionText": "What is meant by the refraction of light?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "the bending of light",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q3-a-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-2",
+      "conceptId": "2026-ol-q3-a-i",
+      "section": "I",
+      "questionRef": "2026 OL Q3(a)(i)",
+      "questionText": "What is meant by the refraction of light?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "the bending of light",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What is meant by the refraction of light?",
+      "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+          "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q3-b-ii": {
+    "before": {
+      "id": "pc-2026-ol-q3-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-3",
+      "conceptId": "2026-ol-q3-b-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(b)(ii)",
+      "stem": "The diagram shows a ray of monochromatic light entering a fibre optic cable.",
+      "questionText": "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "total internal reflection",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q3-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-3",
+      "conceptId": "2026-ol-q3-b-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(b)(ii)",
+      "questionText": "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "total internal reflection",
+          "marks": 6
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
+      "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+          "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q5-b-iv": {
+    "before": {
+      "id": "pc-2026-ol-q5-b-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-7",
+      "conceptId": "2026-ol-q5-b-iv",
+      "section": "I",
+      "questionRef": "2026 OL Q5(b)(iv)",
+      "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+      "questionText": "State three factors which affect the capacitance of a parallel-plate capacitor.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "distance between plates",
+          "marks": 5
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "permittivity",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "area of overlap",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q5-b-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-7",
+      "conceptId": "2026-ol-q5-b-iv",
+      "section": "I",
+      "questionRef": "2026 OL Q5(b)(iv)",
+      "questionText": "State three factors which affect the capacitance of a parallel-plate capacitor.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "distance between plates",
+          "marks": 5
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "permittivity",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "area of overlap",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State three factors which affect the capacitance of a parallel-plate capacitor.",
+      "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 6,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper6.png",
+          "sha256": "0ca5749a9456b493d98c653bfc7325cb946d54f96fcb67f6a7a0385f7c490dfb"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q12-a-iv": {
+    "before": {
+      "id": "pc-2026-ol-q12-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2026-ol-q12-a-iv",
+      "section": "II",
+      "questionRef": "2026 OL Q12(a)(iv)",
+      "stem": "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
+      "questionText": "Describe a test to verify that the gas jar is full of CO₂.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 13,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "lit splint (into the jar)",
+          "marks": 10
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "it will extinguish / flame will go out",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q12-a-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-5",
+      "conceptId": "2026-ol-q12-a-iv",
+      "section": "II",
+      "questionRef": "2026 OL Q12(a)(iv)",
+      "questionText": "Describe a test to verify that the gas jar is full of CO₂.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 13,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "lit splint (into the jar)",
+          "marks": 10
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "it will extinguish / flame will go out",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Describe a test to verify that the gas jar is full of CO₂.",
+      "reason": "The named carbon dioxide test asks do not require its preparation apparatus.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 14,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper14.png",
+          "sha256": "b77d8ad90e6487b622e8fdac970a179584e4c94f10c747452eab6b3cf1dbaf44"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q12-a-v": {
+    "before": {
+      "id": "pc-2026-ol-q12-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-ol-q12-a-v",
+      "section": "II",
+      "questionRef": "2026 OL Q12(a)(v)",
+      "stem": "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
+      "questionText": "Describe a chemical test to verify that CO₂ is an acidic gas.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "litmus / universal indicator ( into the jar)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "goes red / result",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          14
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q12-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-2",
+      "conceptId": "2026-ol-q12-a-v",
+      "section": "II",
+      "questionRef": "2026 OL Q12(a)(v)",
+      "questionText": "Describe a chemical test to verify that CO₂ is an acidic gas.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "litmus / universal indicator ( into the jar)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "goes red / result",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Describe a chemical test to verify that CO₂ is an acidic gas.",
+      "reason": "The named carbon dioxide test asks do not require its preparation apparatus.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 14,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper14.png",
+          "sha256": "b77d8ad90e6487b622e8fdac970a179584e4c94f10c747452eab6b3cf1dbaf44"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q2-b-v": {
+    "before": {
+      "id": "pc-2026-ol-q2-b-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2026-ol-q2-b-v",
+      "section": "I",
+      "questionRef": "2026 OL Q2(b)(v)",
+      "stem": "The table shows the velocity of an e-scooter at constant time intervals along a road. Time (s) 0.0 0.5 1.0 1.5 2.0 2.5 Velocity (m s⁻¹) 0.0 0.8 1.6 2.4 3.2 4.0",
+      "questionText": "State two factors which determine the maximum acceleration of an e-scooter.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "mass (of scooter)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "forces (on scooter) / friction / gravity etc.",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          3
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q2-b-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-0-2",
+      "conceptId": "2026-ol-q2-b-v",
+      "section": "I",
+      "questionRef": "2026 OL Q2(b)(v)",
+      "questionText": "State two factors which determine the maximum acceleration of an e-scooter.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "mass (of scooter)",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "forces (on scooter) / friction / gravity etc.",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State two factors which determine the maximum acceleration of an e-scooter.",
+      "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 3,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper3.png",
+          "sha256": "1d04bfa71f65b8dfcc9ce8f36f5daf79e894b19c708457d6edf0857f5a5e74a1"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q4-b-iv": {
+    "before": {
+      "id": "pc-2026-ol-q4-b-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-1-2",
+      "conceptId": "2026-ol-q4-b-iv",
+      "section": "I",
+      "questionRef": "2026 OL Q4(b)(iv)",
+      "stem": "The following table shows the data obtained in an experiment to establish the calibration curve of a thermometer. Temperature (°C) 0 20 40 60 80 100 Length (mm) 20 48 76 104 132 160 Some laboratory thermometers contain the liquid metal mercury (Hg).",
+      "questionText": "State two reasons why mercury is suitable for use in a thermometer.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "high thermal conductivity / expands uniformly / high boiling point / low freezing point",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "high thermal conductivity",
+              "expands uniformly",
+              "high boiling point",
+              "low freezing point"
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q4-b-iv",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-1-2",
+      "conceptId": "2026-ol-q4-b-iv",
+      "section": "I",
+      "questionRef": "2026 OL Q4(b)(iv)",
+      "stem": "Some laboratory thermometers contain the liquid metal mercury (Hg).",
+      "questionText": "State two reasons why mercury is suitable for use in a thermometer.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "high thermal conductivity / expands uniformly / high boiling point / low freezing point",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "high thermal conductivity",
+              "expands uniformly",
+              "high boiling point",
+              "low freezing point"
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "Some laboratory thermometers contain the liquid metal mercury (Hg)."
+    ],
+    "sourceEvidence": {
+      "question": "State two reasons why mercury is suitable for use in a thermometer.",
+      "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 5,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper5.png",
+          "sha256": "3045ad103803804b64f370938ac3ee335d10ed626f93ad80a2eecc20c2cfcf9e"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q6-c-ii": {
+    "before": {
+      "id": "pc-2026-ol-q6-c-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-1-3",
+      "conceptId": "2026-ol-q6-c-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q6(c)(ii)",
+      "stem": "Many discoveries about the nature of matter are based on the study of gases and their properties. Consider the descriptions in the table below. The kinetic theory of gases makes predictions about the particle nature of gases.",
+      "questionText": "State two assumptions of the kinetic theory of gases.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "particles in constant motion",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "volume occupied (by particles) is negligible",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          8
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q6-c-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-1-3",
+      "conceptId": "2026-ol-q6-c-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q6(c)(ii)",
+      "questionText": "State two assumptions of the kinetic theory of gases.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "particles in constant motion",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "volume occupied (by particles) is negligible",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "State two assumptions of the kinetic theory of gases.",
+      "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 8,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper8.png",
+          "sha256": "a79478af70a95b8e97365eb1d7dc503f6db4948d9fd65d24fb6606de4dff1b33"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q3-c-ii": {
+    "before": {
+      "id": "pc-2026-ol-q3-c-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-4",
+      "conceptId": "2026-ol-q3-c-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(c)(ii)",
+      "stem": "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+      "questionText": "Calculate the image distance, v.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "1/u +1/v = 1/f / substitution",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "v = 3 cm",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q3-c-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-4",
+      "conceptId": "2026-ol-q3-c-ii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(c)(ii)",
+      "stem": "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+      "questionText": "Calculate the image distance, v.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "1/u +1/v = 1/f / substitution",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "v = 3 cm",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the image distance, v.",
+      "reason": "All lens formula quantities are in the text; the previous ray-completion drawing is not needed for these calculations.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+          "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q3-c-iii": {
+    "before": {
+      "id": "pc-2026-ol-q3-c-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-4",
+      "conceptId": "2026-ol-q3-c-iii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(c)(iii)",
+      "stem": "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+      "questionText": "Calculate the magnification, m.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "m = v/u /substitution",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "m = 0.5",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          4
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q3-c-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-5-4",
+      "conceptId": "2026-ol-q3-c-iii",
+      "section": "I",
+      "questionRef": "2026 OL Q3(c)(iii)",
+      "stem": "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+      "questionText": "Calculate the magnification, m.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 9,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "m = v/u /substitution",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "m = 0.5",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens."
+    ],
+    "sourceEvidence": {
+      "question": "Calculate the magnification, m.",
+      "reason": "All lens formula quantities are in the text; the previous ray-completion drawing is not needed for these calculations.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 4,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+          "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q5-b-i": {
+    "before": {
+      "id": "pc-2026-ol-q5-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-8",
+      "conceptId": "2026-ol-q5-b-i",
+      "section": "I",
+      "questionRef": "2026 OL Q5(b)(i)",
+      "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+      "questionText": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 15,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "two / product / inversely / square / distance",
+          "marks": null,
+          "group": {
+            "claimMax": 5,
+            "perOption": 7,
+            "options": [
+              "two",
+              "product",
+              "inversely",
+              "square",
+              "distance"
+            ],
+            "perOptionSteps": [
+              7,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q5-b-i",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-6-8",
+      "conceptId": "2026-ol-q5-b-i",
+      "section": "I",
+      "questionRef": "2026 OL Q5(b)(i)",
+      "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two",
+      "questionText": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 15,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "two / product / inversely / square / distance",
+          "marks": null,
+          "group": {
+            "claimMax": 5,
+            "perOption": 7,
+            "options": [
+              "two",
+              "product",
+              "inversely",
+              "square",
+              "distance"
+            ],
+            "perOptionSteps": [
+              7,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [
+      "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
+    ],
+    "sourceEvidence": {
+      "question": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
+      "reason": "Coulomb word-bank task; restore the actual words and remove the unrelated capacitor drawing.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 6,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper6.png",
+          "sha256": "0ca5749a9456b493d98c653bfc7325cb946d54f96fcb67f6a7a0385f7c490dfb"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q8-a-iii": {
+    "before": {
+      "id": "pc-2026-ol-q8-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-0",
+      "conceptId": "2026-ol-q8-a-iii",
+      "section": "II",
+      "questionRef": "2026 OL Q8(a)(iii)",
+      "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
+      "questionText": "What do elements in the same group have in common?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "same properties / same number of electrons on outer shell",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q8-a-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-0",
+      "conceptId": "2026-ol-q8-a-iii",
+      "section": "II",
+      "questionRef": "2026 OL Q8(a)(iii)",
+      "questionText": "What do elements in the same group have in common?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 2,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "same properties / same number of electrons on outer shell",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What do elements in the same group have in common?",
+      "reason": "The group-membership property and ionisation-energy definition do not require filling the adjacent Li/Cl table.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 10,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+          "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q8-a-v": {
+    "before": {
+      "id": "pc-2026-ol-q8-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-0",
+      "conceptId": "2026-ol-q8-a-v",
+      "section": "II",
+      "questionRef": "2026 OL Q8(a)(v)",
+      "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
+      "questionText": "What is meant by the first ionisation energy of an atom of an element?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(minimum) energy required",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to remove (the mostly loosely bound) or outer )electron",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q8-a-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-0",
+      "conceptId": "2026-ol-q8-a-v",
+      "section": "II",
+      "questionRef": "2026 OL Q8(a)(v)",
+      "questionText": "What is meant by the first ionisation energy of an atom of an element?",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(minimum) energy required",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to remove (the mostly loosely bound) or outer )electron",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "What is meant by the first ionisation energy of an atom of an element?",
+      "reason": "The group-membership property and ionisation-energy definition do not require filling the adjacent Li/Cl table.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 10,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+          "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  },
+  "pc-2026-ol-q8-b-ii": {
+    "before": {
+      "id": "pc-2026-ol-q8-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-1",
+      "conceptId": "2026-ol-q8-b-ii",
+      "section": "II",
+      "questionRef": "2026 OL Q8(b)(ii)",
+      "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
+      "questionText": "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "correct electrons and charge on lithium",
+          "marks": 4,
+          "contextNote": "The scheme prices this line \"[2+2]\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "correct electrons and charge on chlorine",
+          "marks": 4,
+          "contextNote": "The scheme prices this line \"[2+2]\"."
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "proposed": {
+      "id": "pc-2026-ol-q8-b-ii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-8-1",
+      "conceptId": "2026-ol-q8-b-ii",
+      "section": "II",
+      "questionRef": "2026 OL Q8(b)(ii)",
+      "questionText": "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "correct electrons and charge on lithium",
+          "marks": 4,
+          "contextNote": "The scheme prices this line \"[2+2]\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "correct electrons and charge on chlorine",
+          "marks": 4,
+          "contextNote": "The scheme prices this line \"[2+2]\"."
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    "retainedSourceFragments": [],
+    "sourceEvidence": {
+      "question": "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
+      "reason": "Valence-electron dot/cross diagram request; the later crystal-lattice drawing belongs only to part (iii).",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 10,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+          "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+        }
+      ]
+    },
+    "status": "Prepared only. Lift each fragment reproducibly in the source ledger; rebuild runtime and source attachments, remove only obsolete hand choices, inspect all actual app views before accepting."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "pc-2022-hl-deferred-q3-vii",
+  "subjectId": "physics-and-chemistry",
+  "topicId": "physics-and-chemistry-5-3",
+  "conceptId": "2022-hl-deferred-q3-vii",
+  "section": "I",
+  "questionRef": "2022 HL Q3(vii) \u2014 Deferred sitting",
+  "questionText": "Copy the diagram of a 45\u00b0\u2013 90\u00b0\u2013 45\u00b0 prism shown in Figure 4 into your answerbook and use it to show how the direction of a ray of light can be changed, by total internal reflection, through an angle of 180\u00b0.",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 9,
+  "rows": [
+    {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "ray enters normal to long side",
+      "marks": 3
+    },
+    {
+      "id": "r2",
+      "kind": "point",
+      "verbatim": "total internal reflection twice",
+      "marks": 3
+    },
+    {
+      "id": "r3",
+      "kind": "point",
+      "verbatim": "ray leaves normal to long side",
+      "marks": 3,
+      "contextNote": "[Allow ray deflected by 90\u00b0 by total internal reflection parallel to long side \u20263]"
+    }
+  ],
+  "year": 2022,
+  "level": "higher",
+  "figureKey": "physics-and-chemistry-2022-hl-deferred-q3-vii-scheme",
+  "questionFigureKey": "physics-and-chemistry-2022-hl-deferred-q3-vii-paper",
+  "questionFigureIncludesPrompt": false,
+  "questionFigure": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q3-vii-paper.png",
+    "md5": "bb6838c84a26185619bc02cfdf9ea1cf",
+    "alt": "Figure 4: a right-angled isosceles prism.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2022 HL Q3(vii) \u2014 Deferred sitting",
+    "year": 2022,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper \u2014 \u00a9 State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      224,
+      668,
+      380,
+      766
+    ],
+    "includesPrompt": false
+  },
+  "figure": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q3-vii-scheme.png",
+    "md5": "41044e22c1098697b35b5a35addcb5cf",
+    "alt": "Figure 4 completed: the ray undergoes two internal reflections and leaves in the opposite direction.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2022 HL Q3(vii) \u2014 Deferred sitting",
+    "year": 2022,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      315,
+      700,
+      479,
+      840
+    ],
+    "solution": true
+  },
+  "paperFileid": "LC023ALP000EV-deferred",
+  "kind": "question"
+}

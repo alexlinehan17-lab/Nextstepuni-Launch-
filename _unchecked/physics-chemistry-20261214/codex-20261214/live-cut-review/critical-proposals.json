@@ -1,0 +1,376 @@
+{
+  "pc-2025-hl-q5-a-iv": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.527,
+        0.5578,
+        0.5499
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-v": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.5511,
+        0.5578,
+        0.5748
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.5748,
+        0.7829,
+        0.5998
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-vii": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1378,
+        0.6078,
+        0.6855,
+        0.6306
+      ],
+      [
+        6,
+        0.1361,
+        0.6318,
+        0.3545,
+        0.6556
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-viii": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1378,
+        0.6078,
+        0.6855,
+        0.6306
+      ],
+      [
+        6,
+        0.1361,
+        0.6568,
+        0.7728,
+        0.6805
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2026-hl-q9-b": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.31,
+        0.6468,
+        0.3501
+      ],
+      [
+        11,
+        0.3847,
+        0.3507,
+        0.5998,
+        0.4504
+      ],
+      [
+        11,
+        0.1361,
+        0.4596,
+        0.8064,
+        0.5487
+      ]
+    ],
+    "why": "Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total."
+  },
+  "pc-2026-hl-q9-c-i": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7328,
+        0.877,
+        0.7553
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-ii": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7574,
+        0.7023,
+        0.7803
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-iii": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7815,
+        0.8484,
+        0.8052
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-iv": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.8064,
+        0.8484,
+        0.8302
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-v": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1848,
+        0.1663,
+        0.6855,
+        0.2078,
+        [
+          [
+            0.1848,
+            0.1663,
+            0.3041,
+            0.1865
+          ]
+        ]
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.8311,
+        0.8619,
+        0.8551
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q11-d-iv": {
+    "regions": [
+      [
+        13,
+        0.7342,
+        0.0701,
+        0.9089,
+        0.1508
+      ],
+      [
+        13,
+        0.1361,
+        0.7245,
+        0.8635,
+        0.7482
+      ],
+      [
+        13,
+        0.1361,
+        0.7494,
+        0.4822,
+        0.772
+      ]
+    ],
+    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+  },
+  "pc-2026-hl-q11-d-v": {
+    "regions": [
+      [
+        13,
+        0.7342,
+        0.0701,
+        0.9089,
+        0.1508
+      ],
+      [
+        13,
+        0.1361,
+        0.7245,
+        0.8635,
+        0.7482
+      ],
+      [
+        13,
+        0.1361,
+        0.774,
+        0.7308,
+        0.7981
+      ]
+    ],
+    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+  }
+}

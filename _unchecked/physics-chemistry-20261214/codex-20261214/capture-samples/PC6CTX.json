@@ -1,0 +1,68 @@
+{
+  "what": "Eight own-context refinements; exact source fragments, unchanged marks",
+  "cards": [
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2013-hl-q5-c-2",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2013-hl-q8-b-5",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2013-hl-q10-e-2",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2013-ol-q5-a-ii-3",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2013-ol-q8-b-5",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2012-hl-q6-a-4",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2012-hl-q6-b-5",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2012-ol-q2-2",
+      "show": "question",
+      "why": "Own context without the preceding separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2013-hl-q9-e",
+      "show": "revealed",
+      "why": "Published alternative partial credit and separately priced calculation steps within the row cap"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "pc-2025-hl-q6-c-v": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.0665,
+        0.9106,
+        0.2387
+      ],
+      [
+        8,
+        0.1394,
+        0.3729,
+        0.9089,
+        0.3943
+      ]
+    ],
+    "why": "Retain own complete coils and galvanometer setup/labels plus stationary-coils ask; omit the following separately priced hand-rule tasks."
+  },
+  "pc-2025-hl-q6-c-vi": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.4216,
+        0.667,
+        0.4608
+      ],
+      [
+        8,
+        0.7023,
+        0.3943,
+        0.8955,
+        0.5297
+      ],
+      [
+        8,
+        0.1394,
+        0.4644,
+        0.5947,
+        0.4846
+      ]
+    ],
+    "why": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+  },
+  "pc-2025-hl-q6-c-vii": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.4216,
+        0.667,
+        0.4608
+      ],
+      [
+        8,
+        0.7023,
+        0.3943,
+        0.8955,
+        0.5297
+      ],
+      [
+        8,
+        0.1394,
+        0.4893,
+        0.6552,
+        0.5095
+      ]
+    ],
+    "why": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+  }
+}

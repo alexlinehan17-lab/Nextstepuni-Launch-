@@ -1,0 +1,2080 @@
+{
+  "instructions": "Read each actual part and source figures independently. Choose its own heading; do not read organic-first-reading.json, the current filing, or candidate suggestions. Return id/heading/reason. No edits to release files. All files/source pages are local; no SEC requests.",
+  "cards": [
+    {
+      "id": "pc-2026-hl-q11-b-ii",
+      "questionRef": "2026 HL Q11(b)(ii)",
+      "questionText": "Classify this reaction as addition or substitution.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "substitution",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q11-b-iii",
+      "questionRef": "2026 HL Q11(b)(iii)",
+      "questionText": "Identify the catalyst involved in this reaction.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Fe/FeBr₃",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q11-c-ii",
+      "questionRef": "2026 HL Q11(c)(ii)",
+      "questionText": "Write a balanced chemical equation for the preparation of C₂H₂.",
+      "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂",
+          "marks": 6,
+          "contextNote": "The scheme prices this equation \"[4 × 1 + 2]\"."
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q11-d-i",
+      "questionRef": "2026 HL Q11(d)(i)",
+      "questionText": "Identify a suitable catalyst for the synthesis of compound F from C₂H₂.",
+      "stem": "Compound A can be converted to compound B via the following scheme.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "nickel / palladium / platinum",
+          "marks": 3
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q11-d-ii",
+      "questionRef": "2026 HL Q11(d)(ii)",
+      "questionText": "Identify compound F.",
+      "stem": "Compound A can be converted to compound B via the following scheme.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ethene",
+          "marks": 3
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q11-d-iii",
+      "questionRef": "2026 HL Q11(d)(iii)",
+      "questionText": "Classify the type of reaction occurring in the synthesis of C₂H₅OH from compound F.",
+      "stem": "Compound A can be converted to compound B via the following scheme.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "addition / hydration",
+          "marks": 3
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q7-j-i",
+      "questionRef": "2026 HL Q7(j)(i)",
+      "questionText": "Identify, in methane (CH₄), the type of: intramolecular bonding present,",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "covalent",
+          "marks": 4
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q7-j-ii",
+      "questionRef": "2026 HL Q7(j)(ii)",
+      "questionText": "Identify, in methane (CH₄), the type of: intermolecular forces present.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Van der Waals",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q7-p",
+      "questionRef": "2026 HL Q7(p)",
+      "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Cl₂",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "uv light",
+          "marks": 2
+        }
+      ],
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-hl-q7-q",
+      "questionRef": "2026 HL Q7(q)",
+      "questionText": "Draw the structures of the two compounds that have the molecular formula C₄H₁₀, showing all atoms and all bonds.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structures of the two compounds that have the molecular formula C₄H₁₀, showing all atoms and all bonds.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the two structures and prices them [4+2]."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2026-hl-q7-q-scheme",
+      "year": 2026,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2026-ol-q7-p",
+      "questionRef": "2026 OL Q7(p)",
+      "questionText": "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "6",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2026-ol-q7-q",
+      "questionRef": "2026 OL Q7(q)",
+      "questionText": "Copy the structural formula for phenol and circle the hydroxyl group.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "correct group circled",
+          "marks": 6
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2026,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2026-ol-q7-r",
+      "questionRef": "2026 OL Q7(r)",
+      "questionText": "State one use for ethanoic acid.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "food flavouring etc.",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "year": 2026,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2025-hl-q11-a-vi",
+      "questionRef": "2025 HL Q11(a)(vi)",
+      "questionText": "Write a balanced chemical equation for the combustion of ethene.",
+      "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O",
+          "marks": 6,
+          "contextNote": "The scheme prices this equation \"(4 × 1 + 2)\"."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2025,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2025-hl-q11-c-ii",
+      "questionRef": "2025 HL Q11(c)(ii)",
+      "questionText": "Write a balanced chemical equation for the reaction of ethanoic acid with sodium hydroxide.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "CH₃COOH + NaOH → CH₃COONa + H₂O",
+          "marks": 6,
+          "contextNote": "The scheme prices this equation \"(4 × 1 + 2)\"."
+        }
+      ],
+      "year": 2025,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2025-hl-q7-q",
+      "questionRef": "2025 HL Q7(q)",
+      "questionText": "Write a balanced chemical equation for the monochlorination of methane in the presence of uv light.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Write a balanced chemical equation for the monochlorination of methane in the presence of uv light.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme writes the balanced equation, shown below, and prices it \"(4 × 1 + 2)\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2025-hl-q7-q-scheme",
+      "year": 2025,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2025-ol-q11-a-iii",
+      "questionRef": "2025 OL Q11(a)(iii)",
+      "questionText": "Draw the structural formula of the component named in (ii).",
+      "stem": "Natural gas consists of a mixture of component hydrocarbon gases including methane, ethane, propane and butane which are all alkanes.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structural formula of the component named in (ii).",
+          "marks": 3,
+          "ask": true,
+          "contextNote": "The scheme draws the structure and prices it \"(3)\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2025-ol-q11-a-iii-scheme",
+      "year": 2025,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2025-ol-q7-k",
+      "questionRef": "2025 OL Q7(k)",
+      "questionText": "Draw the structural formula of C₃H₆ (propene).",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structural formula of C₃H₆ (propene).",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure and prices it \"(6)\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2025-ol-q7-k-scheme",
+      "year": 2025,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2025-ol-q7-r",
+      "questionRef": "2025 OL Q7(r)",
+      "questionText": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure with the group circled, priced \"(6)\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2025-ol-q7-r-scheme",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2025,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2024-hl-q11-a-ii",
+      "questionRef": "2024 HL Q11(a)(ii)",
+      "questionText": "Write a molecular formula for compound B.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₆H₁₂",
+          "marks": 6
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2024,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2024-hl-q11-b-ii",
+      "questionRef": "2024 HL Q11(b)(ii)",
+      "questionText": "Write a balanced equation for the reaction occurring.",
+      "stem": "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "CaC₂ + 2H₂O →",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "C₂H₂ + Ca(OH)₂",
+          "marks": 2
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2024,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2024-hl-q7-r",
+      "questionRef": "2024 HL Q7(r)",
+      "questionText": "Draw the structural formula of 3-methyl-but-1-ene.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "double bond in correct location",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "CH₃ group attached to correct C and number of H’s correct and in correct location",
+          "marks": 2
+        }
+      ],
+      "year": 2024,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2024-ol-q11-a-ii",
+      "questionRef": "2024 OL Q11(a)(ii)",
+      "questionText": "Sketch the structural formula of a molecule of butane.",
+      "stem": "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch the structural formula of a molecule of butane.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure, shown below, and prices it \"structural formula shown [6]\". [accept partial answer for 4]"
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2024-ol-q11-a-ii-scheme",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2024,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2024-ol-q7-p",
+      "questionRef": "2024 OL Q7(p)",
+      "questionText": "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "six",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 4]"
+        }
+      ],
+      "year": 2024,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2024-ol-q7-q",
+      "questionRef": "2024 OL Q7(q)",
+      "questionText": "State the name of the molecule represented by the structural formula in Figure 18.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ethanol",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 4]"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2024,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2023-hl-q11-a-iii",
+      "questionRef": "2023 HL Q11(a)(iii)",
+      "questionText": "Write a balanced equation for reaction 1.",
+      "stem": "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₅OH →",
+          "marks": 2,
+          "route": "A"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "C₂H₄ + H₂O",
+          "marks": 1,
+          "contextNote": "[not balanced (–1)]",
+          "route": "A"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "C₂H₅OH + Al₂O₃ →",
+          "marks": 2,
+          "route": "B"
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "C₂H₄ + Al(OH)₃",
+          "marks": 1,
+          "contextNote": "[not balanced (–1)]",
+          "route": "B"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          10
+        ],
+        "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2023,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2023-hl-q7-o",
+      "questionRef": "2023 HL Q7(o)",
+      "questionText": "Figure 11 shows the structure of a toluene molecule. What is the molecular formula of toluene?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₇H₈",
+          "marks": 6,
+          "contextNote": "[C₆H₅CH₃ (−1)]"
+        }
+      ],
+      "questionFigureKey": "physics-and-chemistry-2023-hl-q7-o-paper",
+      "year": 2023,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2023-hl-q7-q",
+      "questionRef": "2023 HL Q7(q)",
+      "questionText": "What colour change would you expect to observe if a little of Fehling’s reagent were heated gently in the presence of a few drops of an aldehyde?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "blue to",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(brick) red precipitate",
+          "marks": 3
+        }
+      ],
+      "year": 2023,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2023-hl-q7-r",
+      "questionRef": "2023 HL Q7(r)",
+      "questionText": "Draw the two possible structures of a molecule with formula C₄H₁₀.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the two possible structures of a molecule with formula C₄H₁₀.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the two structures, shown below, and prices them \"first correct …4, second …2\"; the hydrogen atoms need not be shown."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2023-hl-q7-r-scheme",
+      "year": 2023,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2023-ol-q7-l",
+      "questionRef": "2023 OL Q7(l)",
+      "questionText": "Copy, complete and balance the following equation for the complete combustion of ethyne in oxygen: C₂H₂ + O₂ → ____ + ____",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₂ + 2½O₂ → 2CO₂ + H₂O",
+          "marks": 3,
+          "contextNote": "The scheme gives these marks for \"correct products\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "balanced",
+          "marks": 3
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2023,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2023-ol-q7-q",
+      "questionRef": "2023 OL Q7(q)",
+      "questionText": "Select two compounds which contain the hydroxyl group from the following list: butane ethanol ethene methane phenol",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "ethanol / phenol",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "ethanol",
+              "phenol"
+            ],
+            "perOptionSteps": [
+              4,
+              2
+            ]
+          }
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2023,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2023-ol-q7-r",
+      "questionRef": "2023 OL Q7(r)",
+      "questionText": "Give an example of a chemical classified as a ketone.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "propanone / acetone / CH₃COCH₃ / butanone / nail varnish remover, etc.",
+          "marks": 6
+        }
+      ],
+      "year": 2023,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2022-hl-q11-b-iv",
+      "questionRef": "2022 HL Q11(b)(iv)",
+      "questionText": "Write a balanced equation for the dehydration reaction of ethanol used to produce the unsaturated hydrocarbon ethene.",
+      "stem": "Some unsaturated hydrocarbons take part in addition reactions.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₅OH → / C₂H₅OH + Al₂O₃ →",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "C₂H₄ + H₂O / C₂H₄ + Al(OH)₃",
+          "marks": 3,
+          "contextNote": "[Not balanced ….(–3)]"
+        }
+      ],
+      "year": 2022,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2022-hl-q11-c-i",
+      "questionRef": "2022 HL Q11(c)(i)",
+      "questionText": "Write a balanced equation for the first reaction in which chloromethane is formed.",
+      "stem": "When methane is mixed with excess chlorine in the presence of ultraviolet light, methane’s hydrogen atoms are replaced, one by one, to give a series of four chloroalkanes, the first two of which are chloromethane and dichloromethane.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "CH₄ + Cl₂ →",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "CH₃Cl + HCl",
+          "marks": 3,
+          "contextNote": "[Not balanced ….(–3)]"
+        }
+      ],
+      "year": 2022,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2022-hl-q7-p",
+      "questionRef": "2022 HL Q7(p)",
+      "questionText": "Give the systematic IUPAC name for an alcohol that has the same molecular formula as diethyl ether (C₂H₅OC₂H₅).",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "butanol / butan-1-ol / 1-butanol / butan-2-ol / 2-butanol / 2-methylpropan-2-ol / 2-methylpropan-1-ol",
+          "marks": 6
+        }
+      ],
+      "year": 2022,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2022-ol-q7-o",
+      "questionRef": "2022 OL Q7(o)",
+      "questionText": "How many atoms, of which element, are lost when a molecule of ethanol (C₂H₅OH) is oxidised to a molecule of ethanal (CH₃CHO)?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "2",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "H or hydrogen",
+          "marks": 3
+        }
+      ],
+      "year": 2022,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2021-hl-q7-q",
+      "questionRef": "2021 HL Q7(q)",
+      "questionText": "Show that propanal and propanone are structural isomers, i.e. they have the same molecular formula (C₃H₆O) but different structural formulae.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "CH₃CH₂CHO / C₂H₅CHO / CH₃COCH₃",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "CH₃CH₂CHO / C₂H₅CHO",
+              "CH₃COCH₃"
+            ],
+            "perOptionSteps": [
+              4,
+              2
+            ]
+          }
+        }
+      ],
+      "year": 2021,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2021-ol-q11-c-2",
+      "questionRef": "2021 OL Q11(c) — Sketch the structural formula of propene",
+      "questionText": "Sketch the structural formula of propene.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch the structural formula of propene.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure, shown below, and adds \"Hs need not be shown explicitly\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2021-ol-q11-c-2-scheme",
+      "year": 2021,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2021-ol-q11-d-2",
+      "questionRef": "2021 OL Q11(d) — Calculate the overall quantity of energy involved when",
+      "questionText": "Calculate the overall quantity of energy involved when 5 moles of C₃H₆ react fully.",
+      "stem": "Hydrogen adds to propene according to the following balanced equation: C₃H₆ + H₂ → C₃H₈ ΔH = –124.7 kJ mol⁻¹",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "5 × 124.7 =",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "623.5 kJ",
+          "marks": 3,
+          "contextNote": "[accept either positive or negative answer]"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          9
+        ],
+        "attribution": "SEC Physics and Chemistry 2021 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2021,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2019-hl-q7-l",
+      "questionRef": "2019 HL Q7(l)",
+      "questionText": "Write a balanced equation for the complete combustion of C₂H₂ in oxygen, the reaction that produces an oxyacetylene welding flame.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₂ + 2½O₂ → 2CO₂ + H₂O / 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O",
+          "marks": 3,
+          "contextNote": "The scheme gives these 3 marks for the formulae."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "balancing",
+          "marks": 3
+        }
+      ],
+      "year": 2019,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2019-ol-q11-7",
+      "questionRef": "2019 OL Q11 — Give the chemical formulae for both products",
+      "questionText": "Give the chemical formulae for both products.",
+      "stem": "When separate samples of methane and ethene are burned in excess oxygen the same two products are formed.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "CO₂",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "H₂O",
+          "marks": 6,
+          "contextNote": "[Name instead of formula (–1)]"
+        }
+      ],
+      "year": 2019,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2019-ol-q12-c-i-ii",
+      "questionRef": "2019 OL Q12(c)(i)–(ii)",
+      "questionText": "State the size of the bond angle found in (i) BF₃, (ii) CH₄.",
+      "stem": "The shape of a molecule can be predicted from the number of bond pairs of electrons and the number of lone pairs of electrons around the central atom.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(i): 120",
+          "marks": null,
+          "contextNote": "The scheme prices these parts together with one cell, first correct…6, second correct…3, and prints no mark beside each part or line: the card is scored on its total, 9."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(ii): 109.5 [104 to 109.5]",
+          "marks": null
+        }
+      ],
+      "year": 2019,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2018-hl-q11-c-i",
+      "questionRef": "2018 HL Q11(c)(i)",
+      "questionText": "Draw the structural formula for A.",
+      "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structural formula for A.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme accepts any one of the three structures shown below, and adds \"[accept structure with localised double bonds …3]\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2018-hl-q11-c-i-scheme",
+      "questionFigureKey": "physics-and-chemistry-2018-hl-q11-c-i-paper",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q11-d-ii",
+      "questionRef": "2018 HL Q11(d)(ii) — Write a balanced equation for the combustion of",
+      "questionText": "Write a balanced equation for the combustion of B in oxygen.",
+      "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₂ + 2½O₂ → 2CO₂ + H₂O / 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O",
+          "marks": 3,
+          "contextNote": "The scheme gives these marks for \"correct formulae\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "balancing correct formulae",
+          "marks": 3
+        }
+      ],
+      "questionFigureKey": "physics-and-chemistry-2018-hl-q11-d-ii-paper",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q11-d-ii-2",
+      "questionRef": "2018 HL Q11(d)(ii) — Give a common application of this reaction",
+      "questionText": "Give a common application of this reaction.",
+      "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow. Write a balanced equation for the combustion of B in oxygen.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(oxyacetylene) welding / cutting metal",
+          "marks": 3
+        }
+      ],
+      "questionFigureKey": "physics-and-chemistry-2018-hl-q11-d-ii-2-paper",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q7-m",
+      "questionRef": "2018 HL Q7(m)",
+      "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "chlorine / Cl₂",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "ultraviolet (light) / uv (light) / sunshine",
+          "marks": 3
+        }
+      ],
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q7-n-i",
+      "questionRef": "2018 HL Q7(n)(i)",
+      "questionText": "Circle the methyl group in your structure.",
+      "stem": "Copy Figure 12 of the structure of alanine, an amino acid used by living organisms to synthesise protein.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Circle the methyl group in your structure.",
+          "marks": 3,
+          "ask": true,
+          "contextNote": "The scheme's answer is its Figure 12 completed, shown below."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2018-hl-q7-n-i-scheme",
+      "questionFigureKey": "physics-and-chemistry-2018-hl-q7-n-i-paper",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q7-n-ii",
+      "questionRef": "2018 HL Q7(n)(ii)",
+      "questionText": "What is the group inside the box called?",
+      "stem": "Copy Figure 12 of the structure of alanine, an amino acid used by living organisms to synthesise protein.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "carbonyl",
+          "marks": 3
+        }
+      ],
+      "questionFigureKey": "physics-and-chemistry-2018-hl-q7-n-ii-paper",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-hl-q7-o",
+      "questionRef": "2018 HL Q7(o)",
+      "questionText": "Name a compound that has the molecular formula C₄H₈ and draw its structure.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "structure",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "corresponding name",
+          "marks": 3,
+          "contextNote": "[Position of double bond in butene omitted from name or incorrect (−1)]"
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2018-hl-q7-o-scheme",
+      "year": 2018,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2018-ol-q11",
+      "questionRef": "2018 OL Q11 — Give the formula of butane, a propellant used",
+      "questionText": "Give the formula of butane, a propellant used in hair spray.",
+      "stem": "Figure 17 shows examples of common household products containing organic compounds.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₄H₁₀",
+          "marks": 6
+        }
+      ],
+      "year": 2018,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2018-ol-q11-2",
+      "questionRef": "2018 OL Q11 — Sketch a structural formula for a butane molecule",
+      "questionText": "Sketch a structural formula for a butane molecule.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch a structural formula for a butane molecule.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws two structures, shown below, and adds \"[Accept either correct C₄H₁₀ structure]\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2018-ol-q11-2-scheme",
+      "year": 2018,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2018-ol-q11-7",
+      "questionRef": "2018 OL Q11 — Copy, complete and balance the equation for the",
+      "questionText": "Copy, complete and balance the equation for the combustion of the ketone.",
+      "stem": "The equation for the heat of formation of the ketone found in nail polish remover is: 3C + ½O₂ + 3H₂ → CH₃COCH₃ ΔH = –249 kJ mol⁻¹ CH₃COCH₃ + ___ → CO₂ + H₂O",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "O₂",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "CH₃COCH₃ + 4O₂ → 3CO₂ + 3H₂O",
+          "marks": 6,
+          "contextNote": "The scheme gives these marks for \"balancing\"."
+        }
+      ],
+      "year": 2018,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2018-ol-q11-8",
+      "questionRef": "2018 OL Q11 — Name the ketone found in nail polish remover",
+      "questionText": "Name the ketone found in nail polish remover.",
+      "stem": "The equation for the heat of formation of the ketone found in nail polish remover is: 3C + ½O₂ + 3H₂ → CH₃COCH₃ ΔH = –249 kJ mol⁻¹",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "propanone / acetone",
+          "marks": 6
+        }
+      ],
+      "year": 2018,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2017-hl-q7-n-i",
+      "questionRef": "2017 HL Q7(n)(i)",
+      "questionText": "Circle the carbonyl group in your structure.",
+      "stem": "Copy Figure 12, the structure of vanillin which is the main ingredient in the flavouring vanilla, into your answer book.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Circle the carbonyl group in your structure.",
+          "marks": 3,
+          "ask": true,
+          "contextNote": "The scheme circles the carbonyl group on its drawing, shown below."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2017-hl-q7-n-i-scheme",
+      "questionFigureKey": "physics-and-chemistry-2017-hl-q7-n-i-paper",
+      "year": 2017,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2017-hl-q7-n-ii",
+      "questionRef": "2017 HL Q7(n)(ii)",
+      "questionText": "What is the molecular formula of vanillin?",
+      "stem": "Copy Figure 12, the structure of vanillin which is the main ingredient in the flavouring vanilla, into your answer book.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₈H₈O₃",
+          "marks": 3
+        }
+      ],
+      "questionFigureKey": "physics-and-chemistry-2017-hl-q7-n-ii-paper",
+      "year": 2017,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2017-hl-q7-o",
+      "questionRef": "2017 HL Q7(o)",
+      "questionText": "Write a balanced equation for the complete combustion of benzene (C₆H₆) in oxygen.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "formulae",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "balanced",
+          "marks": 3
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2017-hl-q7-o-scheme",
+      "year": 2017,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2017-ol-q7-o",
+      "questionRef": "2017 OL Q7(o)",
+      "questionText": "Figure 16 shows the structural formula of ethanol. Copy the structure and draw a circle around the functional group.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Figure 16 shows the structural formula of ethanol. Copy the structure and draw a circle around the functional group.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the circle, shown below, and prices it \"…6\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2017-ol-q7-o-scheme",
+      "questionFigureKey": "physics-and-chemistry-2017-ol-q7-o-paper",
+      "year": 2017,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2016-hl-q11-b-i",
+      "questionRef": "2016 HL Q11(b)(i)",
+      "questionText": "Draw the structures of an ethanol molecule and of an ethanoic acid molecule.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structures of an ethanol molecule and of an ethanoic acid molecule.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the two structures, shown below, and gives 3 marks for \"correct ethanol structure\" and 3 for \"correct ethanoic acid structure\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2016-hl-q11-b-i-scheme",
+      "year": 2016,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2016-hl-q7-m",
+      "questionRef": "2016 HL Q7(m)",
+      "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "chlorine / Cl₂",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "ultraviolet (light) / uv (light) / sunlight",
+          "marks": 3
+        }
+      ],
+      "year": 2016,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2016-hl-q7-n",
+      "questionRef": "2016 HL Q7(n)",
+      "questionText": "The molecular formula for methylbenzene, shown on the left in Figure 16, is C₇H₈. What is the molecular formula for aspirin shown on the right?",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₉H₈O₄",
+          "marks": 6,
+          "contextNote": "[Any two elements correctly counted allow…3]"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "year": 2016,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2016-ol-q7-o",
+      "questionRef": "2016 OL Q7(o)",
+      "questionText": "Figure 16 shows the structural formula of methanoic acid which is found in ant stings. Copy the structure and draw a circle around the acidic hydrogen.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Figure 16 shows the structural formula of methanoic acid which is found in ant stings. Copy the structure and draw a circle around the acidic hydrogen.",
+          "marks": 6,
+          "ask": true
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2016-ol-q7-o-scheme",
+      "questionFigureKey": "physics-and-chemistry-2016-ol-q7-o-paper",
+      "year": 2016,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2015-hl-q11-a-v-2",
+      "questionRef": "2015 HL Q11(a)(v) — Draw the structural formula and give the IUPAC",
+      "questionText": "Draw the structural formula and give the IUPAC name for the second member of any two of the families you name.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "any two correct structures",
+          "marks": 6,
+          "contextNote": "The scheme prices this \"….2×3\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "any two correct matching names",
+          "marks": 6,
+          "contextNote": "The scheme prices this \"….2×3\" and adds \"[if first member of the alkenes or alkynes given….(–3) but once only]\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2015-hl-q11-a-v-2-scheme",
+      "year": 2015,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2015-hl-q7-n",
+      "questionRef": "2015 HL Q7(n)",
+      "questionText": "Name two products formed when sunlight falls on an equimolar mixture of methane and chlorine.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "chloromethane, CH₃Cl, CH₂Cl2, CHCl3, etc / hydrogen chloride / HCl",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 5,
+            "options": [
+              "chloromethane, CH₃Cl, CH₂Cl2, CHCl3, etc",
+              "hydrogen chloride / HCl"
+            ],
+            "perOptionSteps": [
+              5,
+              1
+            ]
+          }
+        }
+      ],
+      "year": 2015,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2015-ol-q7-n",
+      "questionRef": "2015 OL Q7(n)",
+      "questionText": "Sketch the structural formula of ethanol (C₂H₅OH).",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch the structural formula of ethanol (C₂H₅OH).",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structural formula, shown below, and adds \"[Allow either 2 carbon atoms joined together …3 or OH group present …3]\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2015-ol-q7-n-scheme",
+      "year": 2015,
+      "level": "ordinary"
+    },
+    {
+      "id": "pc-2014-hl-q11-e",
+      "questionRef": "2014 HL Q11(e)",
+      "questionText": "Ethene burns in air with a luminous flame. Write a balanced equation for the complete combustion of ethene.",
+      "stem": "Ethene is a small hydrocarbon molecule and is the first member of the alkene homologous series.",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O",
+          "marks": 3,
+          "contextNote": "The scheme gives these marks for \"correct products\"."
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "balanced",
+          "marks": 3,
+          "contextNote": "[incorrect equation but balanced...3]"
+        }
+      ],
+      "year": 2014,
+      "level": "higher"
+    },
+    {
+      "id": "pc-2014-ol-q11-5",
+      "questionRef": "2014 OL Q11 — Draw the structural formula for ethene (C₂H₄)",
+      "questionText": "Draw the structural formula for ethene (C₂H₄).",
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structural formula for ethene (C₂H₄).",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure, shown below, and adds \"[neither carbon nor hydrogen atoms need be explicitly shown]\"."
+        }
+      ],
+      "figureKey": "physics-and-chemistry-2014-ol-q11-5-scheme",
+      "year": 2014,
+      "level": "ordinary"
+    }
+  ],
+  "allowedHeadings": {
+    "c-acids-and-bases": "acid|\\bbase|alkali|\\bph\\b|indicator|titrat|neutralis|volumetric|burette|pipette|molar|concentration|standard solution|br.nsted|\\bsalt",
+    "c-atomic-theory": "\\batom|electron configuration|energy level|orbital|sublevel|isotope|relative atomic mass|mass spectrometer|emission spectrum|flame test|bohr|proton|neutron|nucleus|ionisation energy|quantum",
+    "c-bonding-and-molecular-theory": "\\bbond|ionic|covalent|polar|intermolecular|van der waals|lattice|shape|electronegativity|dot and cross|allotrope|graphite|diamond|crystal|valency",
+    "c-chemical-equations": "equation|balance|\\bmoles?\\b|molar mass|relative molecular mass|percentage by mass|empirical formula|s\\.t\\.p|formula",
+    "c-chlorides": "chloride|hydrochloric|chlorine",
+    "c-electrochemistry-and-the-activity-series": "electroly|electrode|anode|cathode|activity series|electrochemical series|faraday|electroplat|displace|liberate",
+    "c-hydrides": "hydride|ammonia",
+    "c-organic-chemistry": "organic|hydrocarbon|alkane|alkene|alkyne|benzene|aromatic|homologous|isomer|functional group|alcohol|carboxylic|ester|polymer|cracking",
+    "c-oxidation-and-reduction": "oxidi[sz]|reduc|redox|oxidation number",
+    "c-oxides": "oxide",
+    "c-the-elements": "periodic table|\\bgroup\\b|\\bperiod\\b|alkali metal|halogen|noble gas|transition metal|\\belements?\\b|non-metal",
+    "c-thermochemistry": "heat of|exothermic|endothermic|enthalpy|δh|∆h|calorimeter|combustion|fuel|kj",
+    "p-acceleration": "accelerat|velocity-time|v = u \\+ at|s = ut",
+    "p-force-mass-momentum": "\\bforce|newton.s|momentum|inertia|f = ma|collision",
+    "p-gravitation": "gravitation|universal|\\borbit|satellite|\\bmoon|\\bplanet",
+    "p-pressure-moments-gravity": "weight|pressure|moment|centre of gravity|density|equilibrium",
+    "p-speed-displacement-velocity": "speed|displacement|velocity|distance",
+    "p-conductors-insulators-and-electric-fields": "electric field|charge|electroscope|conductor|insulator",
+    "p-current-electricity": "current|resist|ohm|circuit|fuse|potential difference|voltage",
+    "p-electromagnetic-induction-ac-dc-transformers": "induc|transformer|alternating|a\\.c\\.|generator|dynamo",
+    "p-light-waves-and-particles": "wave|light|photo|interference|diffraction|spectrum|colour|electromagnetic",
+    "p-radioactivity": "radioactiv|alpha|beta|gamma|half-life|nucle|fission|fusion|isotope",
+    "p-reflection-and-mirrors": "reflect|mirror",
+    "p-refraction-and-lenses": "refract|lens|critical angle|snell",
+    "p-work-energy-power": "work|energy|power|joule|watt"
+  },
+  "sourceRoot": "/Users/alexlinehan/nsu-design-work/physics-chemistry",
+  "figures": {
+    "physics-and-chemistry-2026-hl-q7-q-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q7-q-scheme.png",
+      "md5": "bb1939dad0e5056b9e3d02e5fb8a333c",
+      "alt": "The marking scheme draws two structural formulas of C4H10, every atom and bond shown: a straight chain of four carbon atoms, and a chain of three carbon atoms with a fourth carbon atom bonded to the middle one.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2026 HL Q7(q)",
+      "year": 2026,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 15,
+      "sourceRect": [
+        60,
+        257,
+        500,
+        320
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2025-hl-q7-q-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q7-q-scheme.png",
+      "md5": "ac6d9289b78b93c797debdb01019535f",
+      "alt": "The marking scheme's equation: CH4 plus Cl2, with \"uv light\" written over the arrow, gives CH3Cl plus HCl.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2025 HL Q7(q)",
+      "year": 2025,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 17,
+      "sourceRect": [
+        80,
+        189,
+        250,
+        212
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2025-ol-q11-a-iii-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q11-a-iii-scheme.png",
+      "md5": "a1533896abdc6811c45af38b20eeecd7",
+      "alt": "The marking scheme draws the structural formula of methane: one carbon atom bonded to four hydrogen atoms.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2025 OL Q11(a)(iii)",
+      "year": 2025,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 19,
+      "sourceRect": [
+        108,
+        172,
+        165,
+        222
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2025-ol-q7-k-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q7-k-scheme.png",
+      "md5": "82fb1b9a285318be74012ad9f55c895a",
+      "alt": "The marking scheme draws the structural formula of propene: a chain of three carbon atoms with a double bond between the second and third, the first carbon bonded to three hydrogen atoms, the second to one and the third to two.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2025 OL Q7(k)",
+      "year": 2025,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 13,
+      "sourceRect": [
+        82,
+        569,
+        152,
+        620
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2025-ol-q7-r-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q7-r-scheme.png",
+      "md5": "fe9fb0896a09c4e100050ea5d869aa81",
+      "alt": "The marking scheme draws the structural formula of ethanal: a CH3 group bonded to a carbon atom that carries one hydrogen atom and a double-bonded oxygen atom, with a red ring drawn round the C=O. The end of the line of text above shows at its top left.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2025 OL Q7(r)",
+      "year": 2025,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 14,
+      "sourceRect": [
+        136,
+        323,
+        200,
+        374
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2024-ol-q11-a-ii-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q11-a-ii-scheme.png",
+      "md5": "abcff46905dde5e9c90ae45424f87219",
+      "alt": "The marking scheme's two structures, either side of \"Or\": a straight chain of four carbon atoms with ten hydrogen atoms; and a chain of three carbon atoms with a CH3 group on the middle one.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2024 OL Q11(a)(ii)",
+      "year": 2024,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 25,
+      "sourceRect": [
+        70,
+        220,
+        180,
+        348
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2023-hl-q7-o-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-o-paper.png",
+      "md5": "c4e9e1fdd910b8f92dcda40e5e1ebcdc",
+      "alt": "Figure 11: a benzene ring drawn as a hexagon with a circle inside, with a CH3 group bonded to one corner.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2023 HL Q7(o)",
+      "year": 2023,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        440,
+        575,
+        560,
+        703
+      ]
+    },
+    "physics-and-chemistry-2023-hl-q7-r-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-r-scheme.png",
+      "md5": "5715722e7a79a34dde6712f875703303",
+      "alt": "The marking scheme's two structures of C4H10, every atom and bond shown: a straight chain of four carbon atoms, and a chain of three carbon atoms with a CH3 group on the middle one; below them the scheme's note \"[Hs need not be explicitly shown]\".",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2023 HL Q7(r)",
+      "year": 2023,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2023 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 23,
+      "sourceRect": [
+        55,
+        80,
+        300,
+        312
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2021-ol-q11-c-2-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2021-ol-q11-c-2-scheme.png",
+      "md5": "72bf4b7f6a076a556076e8990b79918e",
+      "alt": "The marking scheme's structure of propene, drawn two ways with \"or\" between them: a zigzag skeletal line ending in a double line; and every atom shown, a CH3 group bonded to a carbon with one hydrogen, joined by a double bond to a CH2 group. Below: \"Hs need not be shown explicitly\".",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2021 OL Q11(c) — Sketch the structural formula of propene",
+      "year": 2021,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2021 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 25,
+      "sourceRect": [
+        45,
+        395,
+        545,
+        485
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2018-hl-q11-c-i-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-c-i-scheme.png",
+      "md5": "80cf33bf14bcb924fd4e3eab71cf22c0",
+      "alt": "The marking scheme's three structures of benzene: a hexagon with a circle inside; the same with a hydrogen atom on each corner; and six carbon atoms in a ring, each with its hydrogen atom, a circle inside.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q11(c)(i)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 27,
+      "sourceRect": [
+        55,
+        574,
+        345,
+        646
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2018-hl-q11-c-i-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-c-i-paper.png",
+      "md5": "ba654301bcdf7d609090a8b0b94849c3",
+      "alt": "Figure 17: a reaction scheme of five boxes in a row, each lettered above. A is a box marked C6H6; an arrow runs to it from box B, marked C2H2. From B an arrow labelled X, with H2 written under it, runs to box C, marked C2H4. An arrow labelled Y runs to C from box D, marked C2H5OH, and an arrow runs from D to box E, marked CH3CHO.",
+      "lettersVisible": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "X",
+        "Y"
+      ],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q11(c)(i)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 10,
+      "sourceRect": [
+        58,
+        463,
+        560,
+        532
+      ]
+    },
+    "physics-and-chemistry-2018-hl-q11-d-ii-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-d-ii-paper.png",
+      "md5": "ba654301bcdf7d609090a8b0b94849c3",
+      "alt": "Figure 17: a reaction scheme of five boxes in a row, each lettered above. A is a box marked C6H6; an arrow runs to it from box B, marked C2H2. From B an arrow labelled X, with H2 written under it, runs to box C, marked C2H4. An arrow labelled Y runs to C from box D, marked C2H5OH, and an arrow runs from D to box E, marked CH3CHO.",
+      "lettersVisible": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "X",
+        "Y"
+      ],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q11(d)(ii) — Write a balanced equation for the combustion of",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 10,
+      "sourceRect": [
+        58,
+        463,
+        560,
+        532
+      ]
+    },
+    "physics-and-chemistry-2018-hl-q11-d-ii-2-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-d-ii-2-paper.png",
+      "md5": "ba654301bcdf7d609090a8b0b94849c3",
+      "alt": "Figure 17: a reaction scheme of five boxes in a row, each lettered above. A is a box marked C6H6; an arrow runs to it from box B, marked C2H2. From B an arrow labelled X, with H2 written under it, runs to box C, marked C2H4. An arrow labelled Y runs to C from box D, marked C2H5OH, and an arrow runs from D to box E, marked CH3CHO.",
+      "lettersVisible": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "X",
+        "Y"
+      ],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q11(d)(ii) — Give a common application of this reaction",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 10,
+      "sourceRect": [
+        58,
+        463,
+        560,
+        532
+      ]
+    },
+    "physics-and-chemistry-2018-hl-q7-n-i-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-i-scheme.png",
+      "md5": "a2074233bd705f07eb1922276534db92",
+      "alt": "The marking scheme's Figure 12 completed: the structure of alanine with a circle drawn around the CH3 group, and the box around the second carbon and its double-bonded oxygen.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q7(n)(i)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 20,
+      "sourceRect": [
+        320,
+        476,
+        460,
+        555
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2018-hl-q7-n-i-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-i-paper.png",
+      "md5": "3d10b43cb7beabfaed2faa032b46c9b9",
+      "alt": "Figure 12: the structure of alanine. A nitrogen atom with two hydrogen atoms is bonded to a carbon atom that carries a hydrogen above and a CH3 group below; that carbon is bonded to a second carbon that has a double-bonded oxygen above and an OH group below, and a box is drawn around this second carbon and its double-bonded oxygen.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q7(n)(i)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        415,
+        625,
+        560,
+        712
+      ]
+    },
+    "physics-and-chemistry-2018-hl-q7-n-ii-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-ii-paper.png",
+      "md5": "3d10b43cb7beabfaed2faa032b46c9b9",
+      "alt": "Figure 12: the structure of alanine. A nitrogen atom with two hydrogen atoms is bonded to a carbon atom that carries a hydrogen above and a CH3 group below; that carbon is bonded to a second carbon that has a double-bonded oxygen above and an OH group below, and a box is drawn around this second carbon and its double-bonded oxygen.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q7(n)(ii)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        415,
+        625,
+        560,
+        712
+      ]
+    },
+    "physics-and-chemistry-2018-hl-q7-o-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-o-scheme.png",
+      "md5": "3be20b8ac682d21b931044a035ff96a8",
+      "alt": "The marking scheme's table of accepted compounds, each drawn as a skeletal formula, a full structure and a condensed formula: 2-butene or but-2-ene, CH3CH=CHCH3, drawn in its two forms; 1-butene or but-1-ene, CH2=CHCH2CH3; and cyclobutane, a square of four CH2 groups.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 HL Q7(o)",
+      "year": 2018,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 20,
+      "sourceRect": [
+        52,
+        672,
+        540,
+        772
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2018-ol-q11-2-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-ol-q11-2-scheme.png",
+      "md5": "40edfb78c3e53fc83c04443f12df308b",
+      "alt": "The marking scheme's two structures for C4H10, each in a box. Left: four carbon atoms in a chain, the end carbons each bonded to three hydrogen atoms and the middle carbons each to two. Right: three carbon atoms in a chain with a CH3 group bonded to the middle carbon, the end carbons each bonded to three hydrogen atoms and the middle carbon to one.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2018 OL Q11 — Sketch a structural formula for a butane molecule",
+      "year": 2018,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2018 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 20,
+      "sourceRect": [
+        45,
+        120,
+        560,
+        275
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2017-hl-q7-n-i-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-scheme.png",
+      "md5": "5835e076150ac58e8d84fe279ed92b1c",
+      "alt": "The marking scheme's drawing of vanillin with a circle drawn round the C=O carbon and its double-bonded oxygen, with the H on that carbon.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 HL Q7(n)(i)",
+      "year": 2017,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 21,
+      "sourceRect": [
+        318,
+        445,
+        502,
+        546
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2017-hl-q7-n-i-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-paper.png",
+      "md5": "726390a1a89085bdc280ad3952497835",
+      "alt": "Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on one corner, an OH group on the corner below it, and on a third corner a carbon double-bonded to O and bonded to H.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 HL Q7(n)(i)",
+      "year": 2017,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        398,
+        624,
+        562,
+        725
+      ]
+    },
+    "physics-and-chemistry-2017-hl-q7-n-ii-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-ii-paper.png",
+      "md5": "726390a1a89085bdc280ad3952497835",
+      "alt": "Figure 12: the structure of vanillin. A benzene ring with an O–CH3 group on one corner, an OH group on the corner below it, and on a third corner a carbon double-bonded to O and bonded to H.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 HL Q7(n)(ii)",
+      "year": 2017,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        398,
+        624,
+        562,
+        725
+      ]
+    },
+    "physics-and-chemistry-2017-hl-q7-o-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-o-scheme.png",
+      "md5": "9615737bf0eb474964778259feea319c",
+      "alt": "The marking scheme's lines: C6H6 + 7½O2 → 6CO2 + 3H2O / 2C6H6 + 15O2 → 12CO2 + 6H2O, then \"formulae …3\" and \"balanced …3\".",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 HL Q7(o)",
+      "year": 2017,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 21,
+      "sourceRect": [
+        52,
+        563,
+        540,
+        605
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2017-ol-q7-o-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-scheme.png",
+      "md5": "b31a897e2fc1ec977547903e787985b5",
+      "alt": "The marking scheme's Figure 16 completed: the structural formula of ethanol with a circle drawn around the OH group on the right.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 OL Q7(o)",
+      "year": 2017,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 20,
+      "sourceRect": [
+        298,
+        452,
+        470,
+        566
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2017-ol-q7-o-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-paper.png",
+      "md5": "970153bba3496fafc879eb4853915f24",
+      "alt": "Figure 16: the structural formula of ethanol, H–C–C–O–H in a row, with an H above and below each carbon atom.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2017 OL Q7(o)",
+      "year": 2017,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2017 Ordinary Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        440,
+        652,
+        548,
+        734
+      ]
+    },
+    "physics-and-chemistry-2016-hl-q11-b-i-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q11-b-i-scheme.png",
+      "md5": "84f80672c2934e4d2279fbe5665d5987",
+      "alt": "The marking scheme's structures: ethanol written CH3CH2OH with the OH circled, then \"/\" and ethanol drawn in full, two carbon atoms each with its hydrogen atoms and an OH on the second, the OH circled; ethanoic acid drawn in full, a carbon with three hydrogen atoms joined to a carbon with a double-bonded O and an OH, that group circled, then \"/\" and CH3COOH with the COOH circled.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2016 HL Q11(b)(i)",
+      "year": 2016,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 27,
+      "sourceRect": [
+        52,
+        478,
+        545,
+        553
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2016-ol-q7-o-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-scheme.png",
+      "md5": "8c4b7a580e997563bfd2e98e86c46c66",
+      "alt": "The marking scheme's Figure 16 completed: the same structural formula with a circle drawn round the H joined to the lower O.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2016 OL Q7(o)",
+      "year": 2016,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 19,
+      "sourceRect": [
+        290,
+        460,
+        445,
+        580
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2016-ol-q7-o-paper": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-paper.png",
+      "md5": "fcdfd3859278af8c9959d26fbb76e3e7",
+      "alt": "Figure 16: a structural formula. A carbon atom C is joined to an H on its left by a single line, to an O above it by a double line, and to an O below right by a single line; that O is joined to an H on its right.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2016 OL Q7(o)",
+      "year": 2016,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2016 Ordinary Level examination paper — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 7,
+      "sourceRect": [
+        415,
+        655,
+        530,
+        762
+      ]
+    },
+    "physics-and-chemistry-2015-hl-q11-a-v-2-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q11-a-v-2-scheme.png",
+      "md5": "31453001d8827c923adb65edee13be2c",
+      "alt": "The marking scheme's table: ethane drawn as H3C–CH3 and in full, named ethane; propene drawn as a skeletal line and in full, named propene; propyne drawn as a skeletal line and as HC≡C–CH3, named propyne.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2015 HL Q11(a)(v) — Draw the structural formula and give the IUPAC",
+      "year": 2015,
+      "level": "higher",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Higher Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023ALP000EV.pdf",
+      "sourcePage": 26,
+      "sourceRect": [
+        88,
+        328,
+        520,
+        532
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2015-ol-q7-n-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q7-n-scheme.png",
+      "md5": "a4b4fc92bcd2d8959275738cc4a1aebb",
+      "alt": "The marking scheme's structural formula of ethanol: two carbon atoms joined in a row, the left one bonded to three H atoms, the right one to two H atoms and to an O atom, which is bonded to an H atom.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2015 OL Q7(n)",
+      "year": 2015,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 18,
+      "sourceRect": [
+        100,
+        229,
+        205,
+        289
+      ],
+      "solution": true
+    },
+    "physics-and-chemistry-2014-ol-q11-5-scheme": {
+      "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q11-5-scheme.png",
+      "md5": "bc8c15870d2333955d56c4832f1accc7",
+      "alt": "The marking scheme's structural formula for ethene: two carbon atoms C joined by a double line, each joined by a single line to two hydrogen atoms H, one above and one below.",
+      "lettersVisible": [],
+      "labelMeanings": [],
+      "questionRef": "2014 OL Q11 — Draw the structural formula for ethene (C₂H₄)",
+      "year": 2014,
+      "level": "ordinary",
+      "attribution": "SEC Leaving Certificate Physics and Chemistry 2014 Ordinary Level marking scheme — © State Examinations Commission",
+      "sourceDocument": "LC023GLP000EV.pdf",
+      "sourcePage": 22,
+      "sourceRect": [
+        100,
+        312,
+        230,
+        395
+      ],
+      "solution": true
+    }
+  }
+}

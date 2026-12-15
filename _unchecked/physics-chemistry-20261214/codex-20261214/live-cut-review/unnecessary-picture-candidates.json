@@ -490,17 +490,5 @@
         "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
       }
     ]
-  },
-  "pc-2026-ol-q3-a-iii": {
-    "question": "Calculate n, the refractive index of the glass block.",
-    "reason": "The exact air-to-glass context and both incidence/refraction angles are in the text; the previous A/B/C identification labels are not needed.",
-    "sourcePages": [
-      {
-        "page": 4,
-        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
-        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
-      }
-    ],
-    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed"
   }
 }

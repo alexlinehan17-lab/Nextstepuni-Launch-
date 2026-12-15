@@ -1,0 +1,15 @@
+{
+  "status": "Raw proposals, ink and visual acceptance still required",
+  "pagesPersonallyViewed": {
+    "2025HL": [
+      2,
+      4,
+      5,
+      8
+    ],
+    "2026HL": [
+      13
+    ]
+  },
+  "criticalTableCorrection": "A\u2013D left outer border is near439pt; widen to437pt rather than cutting it at445pt. Both ester proposals keep the whole table."
+}

@@ -15,15 +15,15 @@ files.update(['test/physicsChemistry2012Brownian.test.ts','test/physicsChemistry
 for p in (root/'public/exam-figures/physics-and-chemistry/markbank').glob('physics-and-chemistry-*.png'):
     if '-2010-' in p.name or '-2011-' in p.name or '-2012-' in p.name or '-2013-' in p.name or '-2022-hl-deferred-' in p.name:files.add(str(p.relative_to(root)))
 g('add','--',*sorted(files),env=env)
-drafts=[out.parent/'NOTES.md']
-for base in [out/'deferred',out/'deferred-cuts',out/'pr6-cuts',out/'pr7-cuts',out/'live-fixes',out/'pr6-photo-review',out/'live-cut-review']:
+drafts=[out.parent/'NOTES.md',out.parent/'merge_receipt.py']
+for base in [out/'deferred',out/'deferred-cuts',out/'pr6-cuts',out/'pr7-cuts',out/'live-fixes',out/'pr6-photo-review',out/'live-cut-review',out/'capture-samples']:
     drafts.extend(p for p in base.glob('*') if p.is_file() and p.suffix in {'.py','.sh','.json','.md','.patch'} and p.stat().st_size<2_000_000)
 drafts.extend(p for p in out.glob('*') if p.is_file() and p.suffix in {'.py','.sh','.md','.patch','.json'} and p.stat().st_size<2_000_000)
 for p in drafts:
     rel=str(p.relative_to(out.parent));blob=g('hash-object','-w',str(p))
     g('update-index','--add','--cacheinfo','100644',blob,'_unchecked/physics-chemistry-20261214/'+rel,env=env)
 tree=g('write-tree',env=env)
-commit=g('commit-tree',tree,'-p',prev,'-m','UNCHECKED WIP: PR6 generation, reviewed deferred cuts and live repair decisions; never merge as-is')
+commit=g('commit-tree',tree,'-p',prev,'-m','UNCHECKED WIP: PR6 accepted, future source/crop checkpoints; never merge as-is',env={**os.environ,'GIT_AUTHOR_NAME':'Codex','GIT_AUTHOR_EMAIL':'codex@openai.com','GIT_COMMITTER_NAME':'Codex','GIT_COMMITTER_EMAIL':'codex@openai.com'})
 g('update-ref',ref,commit,prev)
 assert g('write-tree')==real_index,'Real index unexpectedly changed'
 (out/'snapshot-latest.txt').write_text(commit+'\nUnchecked backup only; never merge.\n')

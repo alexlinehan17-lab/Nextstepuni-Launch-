@@ -1,0 +1,208 @@
+{
+  "what": "Physics and Chemistry 2010–2011: source, scoring, crops and all 17 refined contexts, 15 December 2026",
+  "cards": [
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q1-k",
+      "show": "revealed",
+      "why": "Published formula and verbal alternatives"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q6-c-ii",
+      "show": "revealed",
+      "why": "Printed parallel-current answer and discrepancy note"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q7-a-ii",
+      "show": "question",
+      "why": "Nuclide notation and own atomic ask"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q3-4",
+      "show": "revealed",
+      "why": "Mirror calculation and independently priced drawing alternative"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q4-2",
+      "show": "revealed",
+      "why": "First source equation-symbol ask with complete printed notation"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q4-10",
+      "show": "revealed",
+      "why": "Second separately priced source equation-symbol ask"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q10-viii",
+      "show": "revealed",
+      "why": "Titration fraction, substitution and published answer"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q1-d",
+      "show": "question",
+      "why": "Full prism drawing and spectrum label"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q8-b-2",
+      "show": "revealed",
+      "why": "Flame-test rows and printed tariff discrepancy"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q9-a-2",
+      "show": "revealed",
+      "why": "Acid/base reaction and completed scoring cells"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q10-iv",
+      "show": "question",
+      "why": "Indicator card has the printed reaction identifying both reagents"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q12-b-iii",
+      "show": "question",
+      "why": "Complete sulfur-dioxide context with only its own ask"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q2-9",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q6-b-5",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q11-d-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q11-e-2",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2011-hl-q11-e-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q8-4",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q9-a-6",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q11-5",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2011-ol-q12-b-4",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q4-a-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q9-a-2",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q10-c",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2010-hl-q11-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q3-6",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q5-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q6-a-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "ordinary",
+      "card": "pc-2010-ol-q11-3",
+      "show": "question",
+      "why": "Review the source-exact context after removing the previous separately priced instruction"
+    }
+  ]
+}

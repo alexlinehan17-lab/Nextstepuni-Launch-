@@ -1,0 +1,10 @@
+{
+  "cards": 144,
+  "marks": 964,
+  "coverage": "95/95",
+  "allFieldsComparedTo": "review-cards-current.json (authoritative post-review draft)",
+  "allCardFields": "exact",
+  "writeGuard": "active",
+  "staleReferences": "text-only-cards.json had six prior approved differences; deferred-cuts/authored.json still had the older prism rows. Both now match the already-reviewed draft. Geometry and image bytes unchanged.",
+  "reviewedSha256": "ccb41184068fb15f3cd722e08cd816485c9b36a68047df887fd3baa32c68c730"
+}

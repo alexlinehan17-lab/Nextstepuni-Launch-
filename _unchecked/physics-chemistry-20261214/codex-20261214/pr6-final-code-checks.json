@@ -1,0 +1,7 @@
+{
+  "typecheck": 0,
+  "typecheck-test": 0,
+  "lint": 0,
+  "new-test-lint": 0,
+  "note": "App typecheck and full lint passed initially; test types rerun after linking existing functions dependencies; new scoring test linted."
+}

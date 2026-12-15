@@ -1,0 +1,36 @@
+{
+  "draftOnly": true,
+  "changed": {
+    "pc-2025-hl-q5-a-v": [
+      "stem"
+    ],
+    "pc-2025-hl-q5-a-vi": [
+      "stem"
+    ],
+    "pc-2025-hl-q5-a-vii": [
+      "stem"
+    ],
+    "pc-2025-hl-q5-a-viii": [
+      "stem"
+    ],
+    "pc-2026-hl-q9-c-ii": [
+      "stem"
+    ],
+    "pc-2026-hl-q9-c-iii": [
+      "stem"
+    ],
+    "pc-2026-hl-q9-c-iv": [
+      "stem"
+    ],
+    "pc-2026-hl-q9-c-v": [
+      "stem"
+    ],
+    "pc-2026-hl-q11-d-iv": [
+      "stem"
+    ],
+    "pc-2026-hl-q11-d-v": [
+      "stem"
+    ]
+  },
+  "note": "Only text captions for the 13 pending picture proposals are updated; runtime metadata and all other card values remain unchanged."
+}

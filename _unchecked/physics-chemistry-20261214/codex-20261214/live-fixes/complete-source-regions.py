@@ -31,7 +31,9 @@ for cid in needed:
  d['planned'][cid]={'before':old,'proposed':new,'sourceReview':source};receipt[cid]=source
  d['sourceRegionsStillNeeded']=[]
 # The sibling naming task needs the same ester context, without the unrelated F conversion lead-in.
-d['planned']['pc-2026-hl-q11-d-iv']['proposed']['stem']=ester
+cid='pc-2026-hl-q11-d-iv';before=a[cid];proposed=copy.deepcopy(before);proposed['stem']=ester
+assert {k for k in set(before)|set(proposed) if before.get(k)!=proposed.get(k)}=={'stem'}
+d['planned'][cid]={'before':before,'proposed':proposed}
 d['planned']['pc-2026-hl-q11-d-iv']['sourceReview']={'source':receipt['pc-2026-hl-q11-d-v'],'decision':'Own ester context only; remove dangling reference to the earlier F reaction scheme.'}
 pth.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 (O/'five-context-source-regions.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')

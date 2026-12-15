@@ -459,6 +459,24 @@
     ]
   },
   {
+    "id": "pc-2010-ol-q11-i",
+    "question": "Sketch the structural formula of Ethanol",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "draws the molecular structure of ethanol"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q11-ii",
+    "question": "Sketch the structural formula of ethene.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "draws the molecular structure of ethene"
+    ]
+  },
+  {
     "id": "pc-2010-ol-q11-iv",
     "question": "Describe the physical appearance, at room temperature, of sodium.",
     "current": "c-chemical-equations",

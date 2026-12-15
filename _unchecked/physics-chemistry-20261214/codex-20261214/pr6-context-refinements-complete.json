@@ -1,0 +1,36 @@
+{
+  "changedFields": {
+    "pc-2013-hl-q10-e-2": [
+      "stem"
+    ],
+    "pc-2013-hl-q5-c-2": [
+      "stem"
+    ],
+    "pc-2013-hl-q8-b-5": [
+      "stem"
+    ],
+    "pc-2013-hl-q9-e": [
+      "rows"
+    ],
+    "pc-2013-ol-q5-a-ii-3": [
+      "stem"
+    ],
+    "pc-2013-ol-q8-b-5": [
+      "stem"
+    ],
+    "pc-2012-hl-q6-a-4": [
+      "stem"
+    ],
+    "pc-2012-hl-q6-b-5": [
+      "stem"
+    ],
+    "pc-2012-ol-q2-2": [
+      "stem"
+    ]
+  },
+  "other4200Cards": "exact",
+  "oneFigure": "physics-and-chemistry-2012-hl-q6-b-5-paper",
+  "printedCuts": "806 stacks exact; one reviewed obsolete decorative ice cut removed",
+  "subjectSuite": "all subject and structural checks pass; 37 reviewed other-subject sparse assets missing",
+  "review": "36 new captures awaiting personal inspection"
+}
