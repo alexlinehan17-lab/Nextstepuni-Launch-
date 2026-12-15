@@ -512,6 +512,21 @@
     },
     "refsHash": "449ac330c4d8fa64"
   },
+  "jc-irish": {
+    "cards": 42,
+    "contentHash": "82cfa102feb4cb22",
+    "coveragePct": 64.2,
+    "covered": 43,
+    "excluded": 0,
+    "leaves": 67,
+    "open": 24,
+    "orphans": 0,
+    "papers": {
+      "count": 2,
+      "hash": "007e29bbb6eac8bc"
+    },
+    "refsHash": "ce64cf215c39c29c"
+  },
   "jc-mathematics": {
     "cards": 67,
     "contentHash": "89c3347afbb5a564",

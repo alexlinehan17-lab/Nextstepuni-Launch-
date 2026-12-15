@@ -219,5 +219,9 @@
  "jc-mathematics": {
   "higher": 33,
   "ordinary": 34
+ },
+ "jc-irish": {
+  "higher": 18,
+  "ordinary": 24
  }
 }
