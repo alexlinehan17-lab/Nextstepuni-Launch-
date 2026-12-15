@@ -211,5 +211,9 @@
  "hebrew-studies": {
   "higher": 144,
   "ordinary": 144
+ },
+ "jc-mathematics": {
+  "higher": 36,
+  "ordinary": 34
  }
 }

@@ -434,7 +434,7 @@
  "jc-mathematics-2026-HL-scheme-q10-b-i": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q10-b-i.png",
   "md5": "ec250de1cf058db0d3fdbd6a2d63ccc5",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q10(b)(i), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). ",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q10(b)(i), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, some correct substitution into formula or lets 1/2 bh equal 4h High Partial Credit: Finds 1/2 k = 4",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -458,7 +458,7 @@
  "jc-mathematics-2026-HL-scheme-q11-a": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q11-a.png",
   "md5": "8f367e72cd41c9a4a7267ae52cc67c59",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q11(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Correct answer with no merit in calculations High Partial Credit: Incorrect answer with correct calculations High Partial Credit: Correct answer with work of merit in the calculations",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q11(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, converts lengths to same unit; finds 40/6 Low Partial Credit: Correct answer with no merit in calculations High Partial Credit: Incorrect answer with correct calculations High Partial Credit: Correct answer with work of merit in the calculations",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -554,7 +554,7 @@
  "jc-mathematics-2026-HL-scheme-q2-b": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q2-b.png",
   "md5": "ca27c536f0581717c620b3baefff1ac9",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q2(b), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 6, 10). Allow a tolerance of ±2° Low Partial Credit: One angle correctly drawn or calculated High Partial Credit: Angles correct and two angles correct in pie chart High Partial Credit: Fully correct pie chart with no workings Full Credit −1: Sectors not labelled and/or angles not indicated",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q2(b), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 6, 10). Allow a tolerance of ±2° Low Partial Credit: Work of merit, for example, 30/60 , 10/60 , 6/60 , or 14/60 ; uses 360 Low Partial Credit: One angle correctly drawn or calculated High Partial Credit: Angles correct and two angles correct in pie chart High Partial Credit: Fully correct pie chart with no workings Full Credit −1: Sectors not labelled and/or angles not indicated",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -794,7 +794,7 @@
  "jc-mathematics-2026-HL-scheme-q9-a": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q9-a.png",
   "md5": "f335cb883b9d04b2983dbe4a2139260a",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q9(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, some substitution into correct formula Low Partial Credit: Identifies a or b or c Low Partial Credit: One correct answer without supporting work High Partial Credit: Full correct substitution into formula High Partial Credit: Two correct answers without supporting work Full Credit −1: No rounding or incorrect rounding",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q9(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, some substitution into correct formula Low Partial Credit: Identifies a or b or c Low Partial Credit: One correct answer without supporting work High Partial Credit: Full correct substitution into formula High Partial Credit: Two correct answers without supporting work High Partial Credit: One error in filling in formula, but evaluates correctly Full Credit −1: No rounding or incorrect round",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -806,7 +806,7 @@
  "jc-mathematics-2026-HL-scheme-q9-b": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q9-b.png",
   "md5": "75a558beac77804289f161da9895d7f1",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q9(b), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, correct common denominator Low Partial Credit: ±[3(x)−4(x + 1)] and no denominator High Partial Credit: Shows correct common denominator in calculations but drops it subsequently High Partial Credit: 2 terms correct in numerator and finishes correctly, assuming that the first line in the solution is not shown",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q9(b), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, correct common denominator Low Partial Credit: ±[3(x)−4(x + 1)] and no denominator High Partial Credit: (3(x) − 4(x + 1))/(x (x + 1)) High Partial Credit: (3(x + 1) − 4(x))/(x (x + 1)) and finishes correctly High Partial Credit: Shows correct common denominator in calculations but drops it subsequently High Partial Credit: 2 terms correct in numerator and finishes correctly, assuming that th",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
@@ -1372,7 +1372,7 @@
  "jc-mathematics-2026-OL-scheme-q3-c": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-OL-scheme-q3-c.png",
   "md5": "0f80ce8c0e2ca0490b6f34cf8f6b7561",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 OL Q3(c)(i), Q3(c)(ii), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Allow a tolerance of ±3° Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: One part correct and work of merit in other part",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 OL Q3(c)(i), Q3(c)(ii), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Allow a tolerance of ±3° Low Partial Credit: Work of merit, for example, in (i), one correct angle; calculates angle for CC based on incorrect angle for BT (or vice versa); in (ii), mentions 360° or 90/360 Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: One part correct and work of merit in other part",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],

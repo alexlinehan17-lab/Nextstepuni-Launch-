@@ -422,26 +422,33 @@
    {
     "id": "jc-mathematics-2026-hl-q2-b-scheme-2",
     "kind": "point",
-    "verbatim": "Low Partial Credit — One angle correctly drawn or calculated",
+    "verbatim": "Low Partial Credit — Work of merit, for example, 30/60 , 10/60 , 6/60 , or 14/60 ; uses 360",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q2-b-scheme-3",
     "kind": "point",
-    "verbatim": "High Partial Credit — Angles correct and two angles correct in pie chart",
+    "verbatim": "Low Partial Credit — One angle correctly drawn or calculated",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q2-b-scheme-4",
     "kind": "point",
-    "verbatim": "High Partial Credit — Fully correct pie chart with no workings",
+    "verbatim": "High Partial Credit — Angles correct and two angles correct in pie chart",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q2-b-scheme-5",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Fully correct pie chart with no workings",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q2-b-scheme-6",
     "kind": "point",
     "verbatim": "Full Credit −1 — Sectors not labelled and/or angles not indicated",
     "marks": null,
@@ -2322,6 +2329,13 @@
    {
     "id": "jc-mathematics-2026-hl-q9-a-scheme-6",
     "kind": "point",
+    "verbatim": "High Partial Credit — One error in filling in formula, but evaluates correctly",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q9-a-scheme-7",
+    "kind": "point",
     "verbatim": "Full Credit −1 — No rounding or incorrect rounding",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
@@ -2404,12 +2418,26 @@
    {
     "id": "jc-mathematics-2026-hl-q9-b-scheme-3",
     "kind": "point",
-    "verbatim": "High Partial Credit — Shows correct common denominator in calculations but drops it subsequently",
+    "verbatim": "High Partial Credit — (3(x) − 4(x + 1))/(x (x + 1))",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q9-b-scheme-4",
+    "kind": "point",
+    "verbatim": "High Partial Credit — (3(x + 1) − 4(x))/(x (x + 1)) and finishes correctly",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q9-b-scheme-5",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Shows correct common denominator in calculations but drops it subsequently",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q9-b-scheme-6",
     "kind": "point",
     "verbatim": "High Partial Credit — 2 terms correct in numerator and finishes correctly, assuming that the first line in the solution is not shown",
     "marks": null,
@@ -2649,7 +2677,22 @@
    "kind": "questionTotal"
   },
   "totalMarks": 5,
-  "rows": [],
+  "rows": [
+   {
+    "id": "jc-mathematics-2026-hl-q10-b-i-scheme-1",
+    "kind": "point",
+    "verbatim": "Low Partial Credit — Work of merit, for example, some correct substitution into formula or lets 1/2 bh equal 4h",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q10-b-i-scheme-2",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Finds 1/2 k = 4",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   }
+  ],
   "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
   "questionFigureKey": "jc-mathematics-2026-HL-ask-q10-b-i",
   "figureKey": "jc-mathematics-2026-HL-scheme-q10-b-i",
@@ -2857,19 +2900,26 @@
    {
     "id": "jc-mathematics-2026-hl-q11-a-scheme-1",
     "kind": "point",
-    "verbatim": "Low Partial Credit — Correct answer with no merit in calculations",
+    "verbatim": "Low Partial Credit — Work of merit, for example, converts lengths to same unit; finds 40/6",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q11-a-scheme-2",
     "kind": "point",
-    "verbatim": "High Partial Credit — Incorrect answer with correct calculations",
+    "verbatim": "Low Partial Credit — Correct answer with no merit in calculations",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-hl-q11-a-scheme-3",
+    "kind": "point",
+    "verbatim": "High Partial Credit — Incorrect answer with correct calculations",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q11-a-scheme-4",
     "kind": "point",
     "verbatim": "High Partial Credit — Correct answer with work of merit in the calculations",
     "marks": null,
@@ -4021,19 +4071,26 @@
    {
     "id": "jc-mathematics-2026-ol-q3-c-scheme-2",
     "kind": "point",
-    "verbatim": "Mid Partial Credit — One part correct",
+    "verbatim": "Low Partial Credit — Work of merit, for example, in (i), one correct angle; calculates angle for CC based on incorrect angle for BT (or vice versa); in (ii), mentions 360° or 90/360",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-ol-q3-c-scheme-3",
     "kind": "point",
-    "verbatim": "Mid Partial Credit — Work of merit in both parts",
+    "verbatim": "Mid Partial Credit — One part correct",
     "marks": null,
     "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
     "id": "jc-mathematics-2026-ol-q3-c-scheme-4",
+    "kind": "point",
+    "verbatim": "Mid Partial Credit — Work of merit in both parts",
+    "marks": null,
+    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-ol-q3-c-scheme-5",
     "kind": "point",
     "verbatim": "High Partial Credit — One part correct and work of merit in other part",
     "marks": null,

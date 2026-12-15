@@ -169,7 +169,7 @@ def _notes(lines, bars=()):
     for b, t, crossed in items:
         t = re.sub(r'\s+', ' ', t).strip()
         if t:
-            out.append((b, t, not crossed and not M.unreadable(t) and '^(√' not in t))
+            out.append((b, t, not crossed and not M.unreadable(t) and '^' not in t and '_(' not in t))
     return out
 
 
@@ -199,7 +199,15 @@ class Scheme:
             page, pn = self.doc[i], i + 1
             hs, vs = _rules(page)
             lines = _lines(page, [x for x in vs if 40 < x < 570])
-            bars = _bars(page)
+            bars_all = _bars(page)
+            fix, _ = cambria.fix_table(page, _GLYPHS)
+            notes_x = max((x for x in vs if 40 < x < 570), default=300)
+            fracs = []
+            if any(b[0] > 300 for b in bars_all):
+                heads = [bb for bb, t in lines if t == 'Marking Notes']
+                cut = heads[0][0] - 3 if heads else 300
+                fracs = [f for f in M.fractions(page, cut=cut, fix=fix) if f[0] >= cut - 2]
+            bars_ok = []
             head = next(((bb, t) for bb, t in lines if HEADER.match(t) and bb[0] < 80), None)
             if head is None:
                 continue
@@ -226,6 +234,17 @@ class Scheme:
                 label = ' '.join(m.group(1).strip() for m in
                                  (re.match(r'^\s*((?:\([a-z]+\)\s*,?\s*)+)', ln) for ln in raw.split('\n')) if m)
                 notes = cell(c2, right)
+                # A stacked fraction in the notes ("lets 1/2 bh equal 4h", HL 2026 p22) is read back into its
+                # row by mathtext.fractions; the row replaces the flattened lines and is quoted like any other.
+                for fx0, top, bottom, ftext in fracs:
+                    if not (r0 - 1 <= top < r1 - 1):
+                        continue
+                    hit = [bt for bt in notes if top - 1 <= (bt[0][1] + bt[0][3]) / 2 <= bottom + 1 and bt[0][0] >= fx0 - 2]
+                    if hit:
+                        notes = [bt for bt in notes if bt not in hit]
+                        notes.append(((fx0, top, max(bt[0][2] for bt in hit), bottom), ftext.strip()))
+                        bars_ok.extend((top, bottom) for _ in [0])
+                notes.sort(key=lambda bt: (round(bt[0][1]), bt[0][0]))
                 scale_at = next((k for k, (bb, t) in enumerate(notes) if SCALE.match(t)), None)
                 region = (pn, fitz.Rect(left, r0, right, r1))
                 if scale_at is None:
@@ -234,7 +253,7 @@ class Scheme:
                         u = self.units[-1]
                         u.regions.append(region)
                         u.pages = sorted(set(u.pages + [pn]))
-                        u.notes += _notes(notes, bars)
+                        u.notes += _notes(notes, [b for b in bars_all if not any(t - 1 <= b[2] <= bt + 1 for t, bt in bars_ok)])
                     else:
                         self.problems.append(f'p{pn} Q{q}: a row with no scale and no unit above ({label!r})')
                     continue
@@ -253,7 +272,7 @@ class Scheme:
                          ladder=[int(v) for v in re.findall(r'\d+', m.group(3))],
                          pages=[pn], regions=[region], scale_line=notes[scale_at][1],
                          model_marks=model_marks)
-                u.notes = _notes(notes[:scale_at] + notes[scale_at + 1:], bars)
+                u.notes = _notes(notes[:scale_at] + notes[scale_at + 1:], [b for b in bars_all if not any(t - 1 <= b[2] <= bt + 1 for t, bt in bars_ok)])
                 self.units.append(u)
 
     def scale_table(self, page=6):
