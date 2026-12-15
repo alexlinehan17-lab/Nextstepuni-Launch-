@@ -64,8 +64,16 @@ def suffix(parts, paper):
 
 
 def joined_suffix(sfxs):
-    """'q8-a' + 'q8-b' + 'q8-c' -> 'q8-a-b-c'; 'q7-a-ii' + 'q7-b-i' -> 'q7-a-ii-b-i'."""
-    return sfxs[0] + ''.join('-' + x.split('-', 1)[1] for x in sfxs[1:])
+    """'q8-a' + 'q8-b' + 'q8-c' -> 'q8-a-b-c'; 'q7-a-ii' + 'q7-b-i' -> 'q7-a-ii-b-i';
+    'q7-a-i' + 'q7-a-ii' -> 'q7-a-i-ii' (a letter already named is not repeated)."""
+    out = sfxs[0]
+    for x in sfxs[1:]:
+        rest = x.split('-')[1:]
+        last = next((t for t in reversed(out.split('-')[1:]) if len(t) == 1 and t not in ('i', 'v')), None)
+        if rest and rest[0] == last:
+            rest = rest[1:]
+        out += ''.join('-' + t for t in rest)
+    return out
 
 
 def unit_label(sfx):
@@ -108,7 +116,8 @@ def build(year, lv, out_dir=FIG_DIR):
     decl = SITTINGS[(year, lv)]
     level = LEVEL_WORD[lv]
     P, S = Paper(year, lv), Scheme(year, lv)
-    L = Layout(P, keep_boxes=decl.get('keep_boxes', ()), contexts=decl.get('contexts', ()))
+    L = Layout(P, keep_boxes=decl.get('keep_boxes', ()), drop_lines=decl.get('drop_lines', ()),
+               contexts=decl.get('contexts', ()))
     asks = P.asks()
     problems = list(S.problems)
     covered = []
