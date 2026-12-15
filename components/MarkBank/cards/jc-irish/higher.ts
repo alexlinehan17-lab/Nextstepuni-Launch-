@@ -2968,4 +2968,970 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-mhead-iasc-ainmhi-planda-bhfuil-staidear",
+    section: "B", questionRef: "2023 HL Q4(a)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Cé mhéad iasc, ainmhí agus planda a bhfuil staidéar déanta orthu sna farraigí? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\n240,000\n2 mhilliún\n2,400",
+    questionChoices: ["240,000","2 mhilliún","2,400"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "240,000", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-tabhair-dha-phointe-eolais-gcineal-ceantair",
+    section: "B", questionRef: "2023 HL Q4(b)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Tabhair dhá phointe eolais faoin gcineál ceantair iad na farraigí. (Alt 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q4-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":2,"perOption":6,"options":["Tá siad domhain","tá siad dorcha","níl sé éasca iad a fhiosrú","Níl sé sábháilte iad a fhiosrú"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhfuil-ochtapas-ina-chonai-alt",
+    section: "B", questionRef: "2023 HL Q4(c)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Cá bhfuil an t-ochtapas ina chónaí? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q4-c-1", kind: "point", verbatim: "Tá an t-ochtapas ina chónaí sna farraigí ar fud an domhain.", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-scriobh-sios-dha-rud-chosa-ochtapais",
+    section: "B", questionRef: "2023 HL Q4(d)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Scríobh síos dhá rud faoi chosa an ochtapais. (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q4-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":2,"perOption":6,"options":["Ceithre phéire cos atá ar an ochtapas","tá sé ábalta smaoineamh lena chuid cos","tá dhá thrian dá chuid néarón sna cosa aige","is féidir leis na cosa a bheith ag obair go neamhspleách ar an inchinn","tá sé in ann cos nua a fhás"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-tabhair-dha-cheann-buanna-ochtapas-alt",
+    section: "B", questionRef: "2023 HL Q4(e)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Tabhair dhá cheann de na buanna atá ag an ochtapas. (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q4-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":2,"perOption":6,"options":["Is féidir leis é féin a bhrú trí pholl chomh beag le 2.5 cm trasna","tá gob géar crua air a úsáideann sé le portáin a bhriseadh agus a ithe","is féidir leis siúl ar na cosa deiridh ar thóin na farraige","is féidir leis blaosc chró cócó a iompar leis chun teach a dhéanamh de","tá sé ábalta dath a choirp a athrú go han tapa","is féidir leis dath buí, oráiste, dearg, donn nó dubh a chur air féin","is féidir leis dul i bhfolach ar éisc mhóra ar nós siorcanna agus eile","is féidir leis dúch gorm a scaoileadh le éisc eile chun iad a chur trína chéile"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-tabhair-dha-phointe-eolais-leirionn-gur",
+    section: "B", questionRef: "2023 HL Q4(f)",
+    stem: "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Tabhair dhá phointe eolais a léiríonn gur cleasaí cliste é an t-ochtapas. (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q4-f-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":2,"perOption":6,"options":["Rinneadh scannán faoi","bhí muinín agus cairdeas idir Foster agus an t-ochtapas","feicimid an t-ochtapas ag súgradh le Foster","é ina luí ar a ucht","ligeann sé do Foster féachaint air ag seilg agus ag ithe","feicimid an t-ochtapas ag iompar sliogán chun é féin a choinneáil slán","ghreamaigh an t-ochtapas é féin de dhroim an tsiorca sa chaoi is nach bhféadfadh an siorc greim a fháil air ná é a ithe"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Iontais na Mara",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1591,
+                            0.9442,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.surfertoday.com, www.nationalgeographic.com, www.newscientist.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q4-g", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-bhfuil-suim-agat-gcursai-farraige-mara",
+    section: "B", questionRef: "2023 HL Q4(g)",
+    questionText: "An bhfuil aon suim agat féin i gcúrsaí farraige nó mara? Tabhair fáth amháin le do fhreagra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-g-1", kind: "point", verbatim: "Tá / Níl ...", marks: 1 },
+    { id: "q4-g-2", kind: "point", verbatim: "Fáth ar bith ciallmhar", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.13 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q5-a", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-ursceal-drama-liosta-teacsanna-dualgais",
+    section: "B", questionRef: "2023 HL Q5(a)",
+    stem: "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Cad é príomhthéama an úrscéil/an dráma?",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an úrscéil/an dráma",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an úrscéil/an dráma: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "udar",
+                      "label": "Ainm an údair",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Ainm an údair: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "a",
+                      "label": "Príomhthéama",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [
+                            "Cad é príomhthéama an úrscéil/an dráma? = 4 mharc"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The title and the author earn a mark each; the main theme earns up to 4, and the scheme prints no bands for it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.13 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q5-b", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-ursceal-drama-liosta-teacsanna-dualgais-2023-hl-q5-b",
+    section: "B", questionRef: "2023 HL Q5(b)",
+    stem: "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Déan cur síos gairid ar eachtra mór amháin san úrscéal/sa dráma.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "N.B. Léirigh pointí agus eolas cruinn trí tic agus cuir ______ mar is cóir.)"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [10,11,12],
+                                  "guidance": [
+                                        "Luann an t-iarrthóir eachtra agus déanann sé cur síos ar eachtra sin.",
+                                        "Eachtra luaite / Plé maith ar an eachtra / Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don úrscéal / Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [7,8,9],
+                                  "guidance": [
+                                        "Eachtra luaite nó tagairt do eachtra / Achoimre ar eachtra",
+                                        "Gan mórán tagairtí don úrscéal / Iarracht smaointe a fhorbairt",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "Iarracht ar eachtra a lua / Iarracht ar achoimre ar eachtra",
+                                        "Iarracht ar achoimre ar an úrscéal / Eolas bearnach, míchruinn, lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole answer, then a mark inside it; its lowest band starts at 3. The title and author marks are on the card for (a)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.14 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q5-c", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-ursceal-drama-liosta-teacsanna-dualgais-2023-hl-q5-c",
+    section: "B", questionRef: "2023 HL Q5(c)",
+    stem: "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Déan cur síos gairid ar an gcarachtar is fearr leat féin san úrscéal/sa dráma.",
+    totalMarks: 14,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [11,12,13,14],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar charachtar.",
+                                        "Carachtar luaite + cur síos déanta",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don úrscéal/dráma",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [7,8,9,10],
+                                  "guidance": [
+                                        "Iarracht carachtar a lua + iarracht ar chur síos ar charachtar",
+                                        "Tuiscint reásúnta léirithe",
+                                        "Tagairtí loma don úrscéal /dráma",
+                                        "Smaointe laga",
+                                        "Gan mórán tagairtí don úrscéal/dráma",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "Iarracht ar achoimre ar an úrscéal/an dráma",
+                                        "Eolas bearnach nó míchruinn nó lochtach ar charachtar",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole answer, then a mark inside it; its lowest band starts at 3. The title and author marks are on the card for (a)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.14 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q5-d", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-ursceal-drama-liosta-teacsanna-dualgais-2023-hl-q5-d",
+    section: "B", questionRef: "2023 HL Q5(d)",
+    stem: "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Cé acu sásta nó míshásta atá tú le críoch an úrscéil/an dráma? Tabhair fáth amháin le do fhreagra.",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "freagra",
+                      "label": "Freagra",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Freagra = 2"
+                      ]
+                },
+                {
+                      "id": "fath",
+                      "label": "Fáth",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Fáth = 6"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Forbairt maith ar an gcúis",
+                                  "marks": [5,6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt réasúnta ar an gcúis",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt lag ar an gcúis",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "Your answer earns 2; your reason earns up to 6 by how well you develop it. The title and author marks are on the card for (a)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.15 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q6", topicId: "jc-irish-0-3", conceptId: "jc-irish-laethanta-saoire-tra-ceolchoirm-coisir-chairde",
+    section: "B", questionRef: "2023 HL Q6",
+    questionText: "(Ar laethanta saoire nó ag an trá) (Ag ceolchoirm nó ag cóisir le mo chairde)\nBhí tú i láthair ag ceann amháin díobh seo thuas. Scríobh alt i do dhialann faoi sin. San alt luaigh:\n• pointe amháin eolais faoin áit a raibh tú\n• pointe amháin faoi dhuine eile ann\n• rud amháin maith a tharla\n• an t-atmaisféar\n• rud amháin nár thaitin leat\n• pointe amháin eile.",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "alt",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 50,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],
+                      "guidance": [
+                            "N.B: (Taispeáin tic do gach pointe agus mar is cóir)",
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [44,45,46,47,48,49,50],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir alt i ndialann bunaithe ar na pointí atá luaite.",
+                                        "Fócas maith / Ábhar úrnua / smaointe cliste",
+                                        "5/6 phointe forbartha go maith",
+                                        "Tuiscint mhaith ar sainréim teanga áititheach",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe reasúnta",
+                                        "Forbairt theoranta ar 3/6 phointe",
+                                        "Teanga atá saghas ábhartha don tasc",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/6 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme prints three bands for this answer and its lowest band starts at 5: decide which band fits your whole diary entry, then give a mark inside its range."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 6",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.089,
+                            0.0855,
+                            0.919,
+                            0.3064
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 10: www.brittanyferries.com, www.freepik.com. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q7-a", topicId: "jc-irish-1-0", conceptId: "jc-irish-leigh-alt-dar-teideal-paul-conroy",
+    section: "B", questionRef: "2023 HL Q7(a)",
+    questionText: "Léigh an t-alt thíos dar teideal Paul Conroy, Ambasadóir Gaeilge CLG 2022, atá ar fáil ar www.gaa.ie. Feicfidh tú go bhfuil bearnaí sa téacs. Líon na bearnaí leis an bhfocal as an liosta thíos is dóigh leat atá ceart. Bí cúramach, tá dhá fhocal ann nach bhfuil le húsáid ar chor ar bith.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q7-a-1", kind: "point", verbatim: "mar", marks: 2, contextNote: "Gap 1, after \"Bhí Paul Conroy\"." },
+    { id: "q7-a-2", kind: "point", verbatim: "na", marks: 2, contextNote: "Gap 2, after \"i gcathair\"." },
+    { id: "q7-a-3", kind: "point", verbatim: "i", marks: 2, contextNote: "Gap 3, after \"Tá Paul sáite\"." },
+    { id: "q7-a-4", kind: "point", verbatim: "agus", marks: 2, contextNote: "Gap 4, after \"saol oibre\"." },
+    { id: "q7-a-5", kind: "point", verbatim: "labhairt", marks: 2, contextNote: "Gap 5, after \"Bíonn sé ag\"." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Paul Conroy, Ambasadóir Gaeilge CLG 2022",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.0806,
+                            0.1449,
+                            0.9543,
+                            0.6496
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 12: www.galwaygaa.ie. An íomhá ar leathanach 12: www.galwaygaa.ie. As printed in the SEC Junior Cycle Irish 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.17 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q8-a", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-gearrsceal-liosta-teacsanna-dualgais-ndearna",
+    section: "B", questionRef: "2023 HL Q8(a)",
+    stem: "Ainmnigh gearrscéal ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air. Ní mór teideal an ghearrscéil sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Déan cur síos gairid ar phlota an ghearrscéil nó ar shuíomh an ghearrscéil.",
+    totalMarks: 17,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an ghearrscéil",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an ghearrscéil: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "udar",
+                      "label": "Ainm an údair",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Ainm an údair: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "a",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "N.B. Léirigh pointí agus eolas cruinn trí tic agus cuir ______ mar is cóir.)"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [12,13,14,15],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar phlota nó ar shuíomh an ghearrscéil.",
+                                        "Plé maith ar phlota nó ar shuíomh an ghearrscéil",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don ghearrscéal",
+                                        "Smaointe forbartha go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [8,9,10,11],
+                                  "guidance": [
+                                        "Achoimre ar phlota nó ar shuíomh an ghearrscéil",
+                                        "Plé réasúnta ar phlota nó ar shuíomh an ghearrscéil",
+                                        "Insint lom ar an ngearrscéal",
+                                        "Beagán tuiscint le sonrú",
+                                        "Gan mórán tagairt don ghearrscéal",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Iarracht ar achoimre ar phlota nó ar shuíomh an ghearrscéil",
+                                        "Cur síos lag ar an ngearrscéal",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán réasúnta."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The title and the author earn a mark each; the answer goes in one band of the grid the scheme prints, whose lowest band starts at 4."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.17 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q8-b", topicId: "jc-irish-0-2", conceptId: "jc-irish-ainmnigh-gearrsceal-liosta-teacsanna-dualgais-ndearna-2023-hl-q8-b",
+    section: "B", questionRef: "2023 HL Q8(b)",
+    stem: "Ainmnigh gearrscéal ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air. Ní mór teideal an ghearrscéil sin agus ainm an údair a scríobh síos go cruinn.",
+    questionText: "Ar thaitin an gearrscéal seo leat féin? Tabhair cúis amháin le do fhreagra.",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "freagra",
+                      "label": "Freagra",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Freagra = 2"
+                      ]
+                },
+                {
+                      "id": "cuis",
+                      "label": "Cúis",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Cúis = 6"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Forbairt maith le fáth an mhairc",
+                                  "marks": [5,6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt réasúnta le fáth an mhairc",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt lag le fáth an mhairc",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "Your answer earns 2; your reason earns up to 6 by how well you develop it. The title and author marks are on the card for (a)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q9-a", topicId: "jc-irish-1-0", conceptId: "jc-irish-tri-fhocal-gclo-trom-ngach-ceann",
+    section: "B", questionRef: "2023 HL Q9(a)",
+    questionText: "Tá trí fhocal i gcló trom i ngach ceann de na habairtí thíos. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (1) déanta mar shampla duit.\n(1) Tá An Cailín Ciúin bunaithe ar an ngearrscéal Béarla / Bhéarla / mBéarla Foster.\n(2) Is í an t-aisteoir óig / óga / óg Catherine Clinch atá sa phríomhpháirt.\n(3) Taitnithe / Thaitin / Taitneamh An Cailín Ciúin le daoine sa bhaile agus i gcéin.\n(4) Tugadh ardmholadh do / don / den scannán, An Cailín Ciúin.\n(5) Bronnadh ocht ngradam / ghradam / gradaim IFTA ar An Cailín Ciúin.\n(6) Tá breis is €1 milliún déanta sna bpictiúrlanna / phictiúrlanna / pictiúrlanna ag An Cailín Ciúin.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q9-a-1", kind: "point", verbatim: "óg", marks: 1, contextNote: "(2) Is í an t-aisteoir óig / óga / óg Catherine Clinch atá sa phríomhpháirt." },
+    { id: "q9-a-2", kind: "point", verbatim: "Thaitin", marks: 1, contextNote: "(3) Taitnithe / Thaitin / Taitneamh An Cailín Ciúin le daoine sa bhaile agus i gcéin." },
+    { id: "q9-a-3", kind: "point", verbatim: "don", marks: 1, contextNote: "(4) Tugadh ardmholadh do / don / den scannán, An Cailín Ciúin." },
+    { id: "q9-a-4", kind: "point", verbatim: "ngradam", marks: 1, contextNote: "(5) Bronnadh ocht ngradam / ghradam / gradaim IFTA ar An Cailín Ciúin." },
+    { id: "q9-a-5", kind: "point", verbatim: "pictiúrlanna", marks: 1, contextNote: "(6) Tá breis is €1 milliún déanta sna bpictiúrlanna / phictiúrlanna / pictiúrlanna ag An Cailín Ciúin." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.18 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q9-b", topicId: "jc-irish-0-3", conceptId: "jc-irish-luaigh-scannan-gaeilge-bearla-fearr-tabhair",
+    section: "B", questionRef: "2023 HL Q9(b)",
+    questionText: "Luaigh an scannán Gaeilge nó Béarla is fearr leat féin. Tabhair fáth amháin le do rogha.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "scannan",
+                      "label": "Scannán",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Scannán = 2"
+                      ]
+                },
+                {
+                      "id": "fath",
+                      "label": "Fáth",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [
+                            "Fáth = 3"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Cur síos maith ar an bhfáth",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Cur síos réasúnta ar an bhfáth",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Cur síos lag ar an bhfáth",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The film you name earns 2; your reason earns 3, 2 or 1 by how well you describe it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.19 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q10-a", topicId: "jc-irish-0-2", conceptId: "jc-irish-roghnaigh-dan-amhran-liosta-teacsanna-dualgais",
+    section: "B", questionRef: "2023 HL Q10(a)",
+    stem: "Roghnaigh dán/amhrán ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air. Ní mór teideal an dáin/an amhráin sin agus ainm an duine a chum a scríobh síos go cruinn.",
+    questionText: "Déan cur síos gairid ar dhá íomhá sa dán/san amhrán a thaitníonn leat.",
+    totalMarks: 18,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an dáin/an amhráin",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an dáin/an amhráin: 1 marc"
+                      ]
+                },
+                {
+                      "id": "udar",
+                      "label": "Ainm an duine a chum",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Ainm an duine a chum: 1 marc"
+                      ]
+                },
+                {
+                      "id": "iomha-1",
+                      "label": "(1)",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "N.B. Léirigh pointí agus eolas cruinn trí tick agus cuir ______ mar is cóir.)"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar dhá íomhá.",
+                                        "2 íomhá luaite / cur síos maith ar an 2 íomhá / Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don dán/amhrán / Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "Íomhá luaite nó tagairt do íomhá / Achoimre ar íomhá",
+                                        "Gan mórán tagairtí don dán/amhrán / Iarracht smaointe a fhorbairt",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [2,3,4],
+                                  "guidance": [
+                                        "Iarracht ar íomhá a lua / Iarracht ar achoimre ar íomhá",
+                                        "Iarracht ar achoimre ar an dán/amhrán / Eolas bearnach, míchruinn, lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "iomha-2",
+                      "label": "(2)",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar dhá íomhá.",
+                                        "2 íomhá luaite / cur síos maith ar an 2 íomhá / Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don dán/amhrán / Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "Íomhá luaite nó tagairt do íomhá / Achoimre ar íomhá",
+                                        "Gan mórán tagairtí don dán/amhrán / Iarracht smaointe a fhorbairt",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [2,3,4],
+                                  "guidance": [
+                                        "Iarracht ar íomhá a lua / Iarracht ar achoimre ar íomhá",
+                                        "Iarracht ar achoimre ar an dán/amhrán / Eolas bearnach, míchruinn, lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The title and the poet earn a mark each; each image goes in one band of the grid on its own, 8 at most, and the scheme prints no mark below 2 for an image."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC001ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Higher Level, p.19 — © State Examinations Commission.",
+    id: "jc-irish-2023-hl-q10-b", topicId: "jc-irish-0-2", conceptId: "jc-irish-roghnaigh-dan-amhran-liosta-teacsanna-dualgais-2023-hl-q10-b",
+    section: "B", questionRef: "2023 HL Q10(b)",
+    stem: "Roghnaigh dán/amhrán ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air. Ní mór teideal an dáin/an amhráin sin agus ainm an duine a chum a scríobh síos go cruinn.",
+    questionText: "Déan cur síos gairid ar mhothúchán amháin a spreagann an dán/an t-amhrán ionat féin.",
+    totalMarks: 7,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "mothuchan",
+                      "label": "Mothúchán",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Mothúchán = 2"
+                      ]
+                },
+                {
+                      "id": "cursios",
+                      "label": "Cur síos",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "Cur síos = 5"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Forbairt maith ar an gcur síos",
+                                  "marks": [4,5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt réasúnta ar an gcur síos",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt lag ar an gcur síos",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The feeling you name earns 2; your description earns up to 5 by how well you develop it. The title and poet marks are on the card for (a)."
+          ]
+    },
+  } as SecCard,
 ];

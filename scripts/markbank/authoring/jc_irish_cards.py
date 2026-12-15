@@ -110,7 +110,7 @@ def descriptor_lines(cell):
 def band_rows(rows, page, part=None):
     """The Ard / Meán / Íseal rows of one extracted table. With part, a range cell that prints one range per
     named piece ("Mothúchán (1) | 8 - 7 | Mothúchán (2) | 8 - 7", 2025 HL Q10(a)) gives only the range under
-    that name."""
+    that name, or the range on the one line that ends with that name ("8 - 7 (1) | 8 - 7 (2)", 2023 HL Q10(a))."""
     bands = []
     for r in rows:
         vals = [c for c in r if c and c.strip()]
@@ -121,9 +121,13 @@ def band_rows(rows, page, part=None):
         cell = vals[2]
         if part:
             lines = [x.strip() for x in cell.split('\n') if x.strip()]
-            if part not in lines or lines.index(part) + 1 >= len(lines):
+            ending = [x for x in lines if x.endswith(' ' + part)]
+            if part in lines and lines.index(part) + 1 < len(lines):
+                cell = lines[lines.index(part) + 1]
+            elif len(ending) == 1:
+                cell = ending[0][:-len(part)].strip()
+            else:
                 return None, f'p{page}: no range under {part!r} in band {vals[0].strip()}'
-            cell = lines[lines.index(part) + 1]
         marks = printed_range(cell)
         if not marks:
             return None, f'p{page}: band range {cell!r} not read'

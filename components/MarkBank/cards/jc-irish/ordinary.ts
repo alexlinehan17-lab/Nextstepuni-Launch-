@@ -2914,4 +2914,977 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q4-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-cuir-iul-fior-breagach-habairti-leanas",
+    section: "B", questionRef: "2023 OL Q4(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.\n(i) Linn snámha amháin atá san ionad saoire.\n(ii) Is féidir fanacht in árasáin agus i dtithe ann.\n(iii) Tá an trá in aice leis an ionad saoire.\n(iv) Níl leaba agus bricfeasta ar fáil ann.\n(v) Tá lacáiste 15% ar fáil do theaghlach.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(i) Linn snámha amháin atá san ionad saoire." },
+    { id: "q4-a-2", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(ii) Is féidir fanacht in árasáin agus i dtithe ann." },
+    { id: "q4-a-3", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(iii) Tá an trá in aice leis an ionad saoire." },
+    { id: "q4-a-4", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(iv) Níl leaba agus bricfeasta ar fáil ann." },
+    { id: "q4-a-5", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(v) Tá lacáiste 15% ar fáil do theaghlach." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Saoire na Gréine",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1591,
+                            0.9139,
+                            0.5713
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.youtube.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q4-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-praghas-loistin-seacht-oiche-theaghlach",
+    section: "B", questionRef: "2023 OL Q4(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén praghas atá ar lóistín seacht n-oíche do theaghlach?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-b-1", kind: "point", verbatim: "€1500", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Saoire na Gréine",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1591,
+                            0.9139,
+                            0.5713
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.youtube.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q4-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-feidir-tuilleadh-eolais-fhail-ionad-saoire",
+    section: "B", questionRef: "2023 OL Q4(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Conas is féidir tuilleadh eolais a fháil faoi Ionad Saoire na Gréine?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-c-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":5,"options":["Fón 099 327862","ríomhphost: eolas@ionadsaoirenagreine.eu"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Saoire na Gréine",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1591,
+                            0.9139,
+                            0.5713
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.youtube.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level, p.12 — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q5", topicId: "jc-irish-0-3", conceptId: "jc-irish-leigh-fogra-scriobh-teachtaireacht-chuig-cara",
+    section: "B", questionRef: "2023 OL Q5",
+    questionText: "Léigh an fógra seo.\nScríobh teachtaireacht chuig cara leat agus tabhair cuireadh dó/di teacht leat go dtí an scannán.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teachtaireacht",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Is léir go bhfuil cuireadh á thabhairt ag an iarrthóir sa teachtaireacht atá bunaithe ar an bhfógra thuas",
+                                        "4 phointe luaite",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don bhFógra",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Scríbhneoireacht mheasartha: stór focal measartha",
+                                        "2-4 phointe luaite",
+                                        "Tuiscint reásúnta léirithe",
+                                        "Tagairtí loma don bhFógra",
+                                        "Smaointe laga",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9],
+                                  "guidance": [
+                                        "1-4 phointe luaite",
+                                        "Iarracht ar achoimre ar na pointí",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole message, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Fógra",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.089,
+                            0.1164,
+                            0.924,
+                            0.3658
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 7: www.donegalwoman.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-tseachtain-luaite-bhfogra",
+    section: "B", questionRef: "2023 OL Q6(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén tseachtain atá luaite ar an bhfógra thuas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-a-1", kind: "point", verbatim: "Seachtain na Gaeilge", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-data-raibh-mor-gaeilge-siul-gcolaiste",
+    section: "B", questionRef: "2023 OL Q6(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén dáta a raibh Lá Mór na Gaeilge ar siúl i gColáiste na Mara?\nCuir tic (✓) leis an bhfreagra ceart.\nAr an gcéad lá de mhí an Mhárta, 2023\nAr an tríú lá de mhí an Mhárta, 2023\nAr an tríú lá déag de mhí an Mhárta, 2023",
+    questionChoices: ["Ar an gcéad lá de mhí an Mhárta, 2023","Ar an tríú lá de mhí an Mhárta, 2023","Ar an tríú lá déag de mhí an Mhárta, 2023"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-b-1", kind: "point", verbatim: "Ar an tríú lá déag de mhí an Mhárta, 2023", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-praghas-bhi-mbricfeasta-blasta-cuir-tic",
+    section: "B", questionRef: "2023 OL Q6(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén praghas a bhí ar an mBricfeasta Blasta?\nCuir tic (✓) leis an bhfreagra ceart.\nBhí €1.00 ar an mbricfeasta.\nBhí €3.50 ar an mbricfeasta.\nBhí an bricfeasta saor in aisce.",
+    questionChoices: ["Bhí €1.00 ar an mbricfeasta.","Bhí €3.50 ar an mbricfeasta.","Bhí an bricfeasta saor in aisce."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-c-1", kind: "point", verbatim: "Bhí €3.50 ar an mbricfeasta.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-seomra-ina-raibh-comortas-instagram-siul",
+    section: "B", questionRef: "2023 OL Q6(d)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén seomra ina raibh an Comórtas Instagram ar siúl?\nCuir tic (✓) leis an bhfreagra ceart.\nI Halla na Scoile\nI Seomra an Cheoil\nI Seomra na Ríomhairí",
+    questionChoices: ["I Halla na Scoile","I Seomra an Cheoil","I Seomra na Ríomhairí"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-d-1", kind: "point", verbatim: "I Seomra na Ríomhairí", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-fhad-bhi-comortas-instagram-siul",
+    section: "B", questionRef: "2023 OL Q6(e)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá fhad a bhí an Comórtas Instagram ar siúl?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-e-1", kind: "point", verbatim: "Ar siúl an lá ar fad", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhi-siul-seomra-cheoil",
+    section: "B", questionRef: "2023 OL Q6(f)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bhí ar siúl i Seomra an Cheoil?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-f-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["Céilí Mór","ceol den scoth"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-duais-fuair-damhsoiri-fearr-gceili-mor",
+    section: "B", questionRef: "2023 OL Q6(g)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén duais a fuair na damhsóirí is fearr ag an gCéilí Mór?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-g-1", kind: "point", verbatim: "Dearbhán €20", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-mhead-duine-bhi-gach-foireann-trath",
+    section: "B", questionRef: "2023 OL Q6(h)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cé mhéad duine a bhí ar gach foireann ag Tráth na gCeist?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-h-1", kind: "point", verbatim: "Ceathrar/ 4", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q6-i", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-mhaith-freastal-imeacht-bhfogra-tabhair-fath",
+    section: "B", questionRef: "2023 OL Q6(i)",
+    questionText: "Ar mhaith leat féin freastal ar aon imeacht atá ar an bhfógra?\nTabhair fáth amháin le do fhreagra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q6-i-1", kind: "point", verbatim: "Ba mhaith / níor mhaith", marks: 3 },
+    { id: "q6-i-2", kind: "point", verbatim: "Fáth ar bith ciallmhar", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Seachtain na Gaeilge",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.12,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.evoke.ie, www.newsfeed.org, www.wikipedia.org, www.greystonesguide.ie. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-fath-bhfuil-dermot-kennedy-cailiuil-alt",
+    section: "B", questionRef: "2023 OL Q7(a)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén fáth a bhfuil Dermot Kennedy cáiliúil? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\nIs Éireannach é.\nIs ceoltóir agus amhránaí é.\nTá an-suim aige sa spórt.",
+    questionChoices: ["Is Éireannach é.","Is ceoltóir agus amhránaí é.","Tá an-suim aige sa spórt."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-a-1", kind: "point", verbatim: "Is ceoltóir agus amhránaí é.", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-bhuaigh-amhran-better-days-duais",
+    section: "B", questionRef: "2023 OL Q7(b)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a bhuaigh an t-amhrán Better Days duais RTÉ d'Amhrán Éireannach na Bliana? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\n1991\n2020\n2022",
+    questionChoices: ["1991","2020","2022"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-b-1", kind: "point", verbatim: "2022", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-ait-fhas-dermot-kennedy-anios-alt",
+    section: "B", questionRef: "2023 OL Q7(c)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén áit ar fhás Dermot Kennedy aníos? (Alt 2)\nCuir tic (✓) leis an bhfreagra ceart.\nI gCo. Chill Dara\nI gCo. Bhaile Átha Cliath\nSna Stáit Aontaithe",
+    questionChoices: ["I gCo. Chill Dara","I gCo. Bhaile Átha Cliath","Sna Stáit Aontaithe"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-c-1", kind: "point", verbatim: "I gCo. Bhaile Átha Cliath", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-abhar-ndearna-dermot-kennedy-staidear-air",
+    section: "B", questionRef: "2023 OL Q7(d)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén t-ábhar a ndearna Dermot Kennedy staidéar air ar an ollscoil? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-d-1", kind: "point", verbatim: "Ceol", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-aois-bhi-dermot-kennedy-nuair-thosaigh",
+    section: "B", questionRef: "2023 OL Q7(e)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén aois a bhí ag Dermot Kennedy nuair a thosaigh sé ag scríobh amhrán? (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-e-1", kind: "point", verbatim: "14 bliana d'aois / 14", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhiodh-dheanamh-dermot-minic-sraideanna-mbaile",
+    section: "B", questionRef: "2023 OL Q7(f)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bhíodh á dhéanamh ag Dermot go minic ar na sráideanna i mBaile Átha Cliath? (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-f-1", kind: "point", verbatim: "Buscáil", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-mbionn-lan-daoine-eisteacht-ceol-dermot",
+    section: "B", questionRef: "2023 OL Q7(g)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "An mbíonn a lán daoine ag éisteacht le ceol Dermot Kennedy? (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-g-1", kind: "point", verbatim: "Bíonn / Bíonn na milliúin duine ag éisteacht...", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-tir-ina-raibh-ceolchoirm-dermot",
+    section: "B", questionRef: "2023 OL Q7(h)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh tír amháin ina raibh ceolchoirm ag Dermot Kennedy? (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-h-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":9,"options":["Éirinn","Stáit Aontaithe","Astráil"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Dermot Kennedy - ceoltóir agus amhránaí cáiliúil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.9475,
+                            0.5914
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.wikipedia.org, www.dailyhive.com. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q7-i", topicId: "jc-irish-0-3", conceptId: "jc-irish-beidh-ceolchoirm-ceoltoir-cailiuil-luath-chun",
+    section: "B", questionRef: "2023 OL Q7(i)",
+    questionText: "Beidh ceolchoirm ag ceoltóir cáiliúil go luath chun airgead a bhailiú do dhaoine bochta.\nScríobh amach an fógra don cheolchoirm sin. San fhógra luaigh:\nan ceoltóir\nan áit\nan dáta\nam tosaithe\npraghas na dticéad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-i-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme gives 8 marks for four of these points, 6 for three, 4 for two and 2 for one.", group: {"claimMax":4,"perOption":2,"options":["an ceoltóir","an áit","an dáta","am tosaithe","praghas na dticéad"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q8-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-leigh-habairti-meaitseail-iad-pictiuir-scriobh",
+    section: "B", questionRef: "2023 OL Q8(a)",
+    questionText: "Léigh na habairtí seo (1-6). Meaitseáil iad leis na pictiúir thíos.\nScríobh an uimhir cheart faoi gach pictiúr. Tá an chéad cheann déanta mar shampla duit.\n(1) Itheann daoine bia anseo.\n(2) Bhí an gadaí a robáil an siopa á choimeád san áit seo.\n(3) Ceannaíonn mo thuismitheoirí bia don teaghlach san áit seo.\n(4) Téann daoine isteach san áit seo nuair a bhíonn siad tinn.\n(5) Bíonn daoine óga ag foghlaim san áit seo i rith na seachtaine.\n(6) Is maith le daoine dul anseo chun éisteacht le ceoltóirí ag seinm.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q8-a-1", kind: "point", verbatim: "Abairt: 3", marks: 3, contextNote: "Top row, middle picture." },
+    { id: "q8-a-2", kind: "point", verbatim: "Abairt: 6", marks: 3, contextNote: "Top row, right-hand picture." },
+    { id: "q8-a-3", kind: "point", verbatim: "Abairt: 1", marks: 3, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-a-4", kind: "point", verbatim: "Abairt: 5", marks: 3, contextNote: "Bottom row, middle picture." },
+    { id: "q8-a-5", kind: "point", verbatim: "Abairt: 2", marks: 3, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3373,
+                            0.919,
+                            0.804
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q8-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-scriobh-sios-ainm-haite-feiceail-ngach",
+    section: "B", questionRef: "2023 OL Q8(b)",
+    questionText: "Scríobh síos ainm na háite atá le feiceáil i ngach pictiúr thíos. Tá an chéad cheann déanta mar shampla duit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q8-b-1", kind: "point", verbatim: "Áit: Ollmhargadh/siopa", marks: 2, contextNote: "Top row, middle picture." },
+    { id: "q8-b-2", kind: "point", verbatim: "Áit: Halla/Amharclann", marks: 2, contextNote: "Top row, right-hand picture." },
+    { id: "q8-b-3", kind: "point", verbatim: "Áit: Bialann/Caifé", marks: 2, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-b-4", kind: "point", verbatim: "Áit: Rang/scoil", marks: 2, contextNote: "Bottom row, middle picture." },
+    { id: "q8-b-5", kind: "point", verbatim: "Áit: Stáisiún na nGardaí /príosún", marks: 2, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3373,
+                            0.919,
+                            0.804
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2023 Ordinary Level, p.18 — © State Examinations Commission.",
+    id: "jc-irish-2023-ol-q9", topicId: "jc-irish-0-3", conceptId: "jc-irish-tusa-duine-daoine-oga-feiceail-pictiuir",
+    section: "B", questionRef: "2023 OL Q9",
+    questionText: "Is tusa duine de na daoine óga atá le feiceáil sna pictiúir thíos. Bhí tú ag rothaíocht go dtí an scoil le do chara. Scríobh síos an scéal atá léirithe sa tsraith pictiúr. Is tusa atá ag insint an scéil.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "sceal",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 35,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [30,31,32,33,34,35],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir scéal bunaithe ar na híomhánna agus ar na pointí atá luaite.",
+                                        "Fócas maith / ábhar úrnua / smaointe cliste",
+                                        "5 phointe forbartha go maith",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [18,19,20,21,22,23,24,25,26,27,28,29],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe reasúnta",
+                                        "Forbairt theoranta ar 3/5 phointe",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/5 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this story on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Timpiste ar an mbealach go dtí an scoil",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0773,
+                            0.1283,
+                            0.9207,
+                            0.3492
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 13: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];
