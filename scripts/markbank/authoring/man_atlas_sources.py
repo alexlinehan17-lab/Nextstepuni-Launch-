@@ -22,7 +22,9 @@ def rows(d, which):
     out = []
     for number in range(1, d.pages(which) + 1):
         page = d.doc(which)[number - 1]
-        for row in man_text.page_rows(page, (d.year, d.level), number):
+        sitting = (d.year, d.level) if which == 'written' else None
+        for row in man_text.page_rows(page, sitting, number,
+                                      ignore_actualtext=which == 'scheme' and (d.year, d.level) == (2023, 'hl')):
             text = ' '.join(g[2] for g in row['groups'])
             if text and not FURNITURE.match(text):
                 out.append({**row, 'text': text, 'page': number})
@@ -41,7 +43,11 @@ def scheme_region(d, question):
         selected = printed[start:end]
     else:
         last_page = max(_grid(d)[1])
-        selected = [r for r in printed[start:] if r['page'] <= last_page]
+        # 2024 Ordinary starts listening below the writing grid on the same
+        # page. A page boundary alone would include unrelated answers.
+        end = next((i for i in range(start + 1, len(printed))
+                    if re.search(r'LISTENING\s+COMPREHENSION', printed[i]['text'], re.I)), len(printed))
+        selected = [r for r in printed[start:end] if r['page'] <= last_page]
     regions = []
     for number in sorted({r['page'] for r in selected}):
         page = d.doc('scheme')[number - 1]
@@ -87,7 +93,27 @@ def build(year, level, cards):
         regions = [r for c in parts for r in c['sourceMaterial']['regions']]
         final_page = max(r['p'] for r in regions)
         row = next(r for r in anchors['q'] if r['n'] == str(q))
+        if q == 5:
+            section = next((r for r in rows(d, 'written')
+                            if r['page'] == row['pP'] and re.match(r'^Section B\b', r['text'])), None)
+            if section:
+                height = d.doc('written')[row['pP'] - 1].rect.height
+                row['pY'][0] = min(row['pY'][0], round(max(0, section['y'] - 13) / height, 4))
         row.update(endP=final_page, endY=max(r['r'][3] for r in regions if r['p'] == final_page))
+        if level == 'ol' and q == 6:
+            # The last blank writing grid can start below the final prompt's
+            # text crop. The whole-question reader retains that response grid.
+            page = d.doc('written')[final_page - 1]
+            bottoms = [min(1, (t.bbox[3] + 4) / page.rect.height)
+                       for t in page.find_tables(strategy='lines').tables]
+            # Some blank character grids are filled thin rectangles, which
+            # find_tables does not recognise as lines (2023 Ordinary p13).
+            rules = [drawing['rect'] for drawing in page.get_drawings()
+                     if min(drawing['rect'].width, drawing['rect'].height) < 1
+                     and max(drawing['rect'].width, drawing['rect'].height) >= 10
+                     and drawing['rect'].y1 < page.rect.height * .92]
+            bottoms.extend((r.y1 + 4) / page.rect.height for r in rules)
+            row['endY'] = round(max([row['endY'], *bottoms]), 6)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(anchors, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
     legacy_path = ROOT / 'scripts/paper-trail/answers' / str(year) / (fileid + '.json')

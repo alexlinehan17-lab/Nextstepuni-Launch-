@@ -8,8 +8,17 @@
     "paperKey": "single",
     "q": [
       {
+        "n": "1",
+        "primary": "ancient-greek-4-0",
+        "secondary": "ancient-greek-4-1"
+      },
+      {
         "n": "3",
         "primary": "ancient-greek-4-3"
+      },
+      {
+        "n": "4",
+        "primary": "ancient-greek-4-5"
       }
     ]
   },
@@ -21,6 +30,16 @@
     "fileid": "LC007ALP000EV.pdf",
     "paperKey": "single",
     "q": [
+      {
+        "n": "1",
+        "primary": "ancient-greek-4-0",
+        "secondary": "ancient-greek-4-1"
+      },
+      {
+        "n": "3",
+        "primary": "ancient-greek-4-3",
+        "secondary": "ancient-greek-4-4"
+      },
       {
         "n": "4",
         "primary": "ancient-greek-4-5"

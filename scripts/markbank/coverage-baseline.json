@@ -500,15 +500,15 @@
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",
-    "coveragePct": 100.0,
+    "coveragePct": 27.0,
     "covered": 241,
     "excluded": 87,
-    "leaves": 328,
-    "open": 0,
+    "leaves": 1213,
+    "open": 885,
     "orphans": 0,
     "papers": {
-      "count": 8,
-      "hash": "eca81927b9c1e198"
+      "count": 30,
+      "hash": "a0c2528352166fcb"
     },
     "refsHash": "1068c61a33369766"
   },
@@ -573,19 +573,19 @@
     "refsHash": "50136c98e350eaee"
   },
   "mandarin-chinese": {
-    "cards": 245,
-    "contentHash": "80ebcb17f133fa69",
+    "cards": 299,
+    "contentHash": "ed2eeff4da23e5b5",
     "coveragePct": 100.0,
-    "covered": 274,
-    "excluded": 426,
-    "leaves": 700,
+    "covered": 340,
+    "excluded": 363,
+    "leaves": 703,
     "open": 0,
     "orphans": 0,
     "papers": {
       "count": 20,
       "hash": "a831dae7b231e378"
     },
-    "refsHash": "1fbd05c52ef52df3"
+    "refsHash": "5f767a1774419976"
   },
   "maths": {
     "cards": 5188,
@@ -618,19 +618,19 @@
     "refsHash": "c4e15feb87677895"
   },
   "music": {
-    "cards": 1708,
-    "contentHash": "b74dff2456a3b903",
-    "coveragePct": 95.4,
-    "covered": 1786,
+    "cards": 1795,
+    "contentHash": "a5f8a19292a7fb2f",
+    "coveragePct": 100.0,
+    "covered": 1873,
     "excluded": 0,
     "leaves": 1873,
-    "open": 87,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 90,
       "hash": "19ae47d97a6c3bd4"
     },
-    "refsHash": "b7b0eca0a10423ac"
+    "refsHash": "cc76b721d8d2bb74"
   },
   "physical-education": {
     "cards": 886,
@@ -663,19 +663,19 @@
     "refsHash": "c8412e48ab29b939"
   },
   "physics-and-chemistry": {
-    "cards": 3074,
-    "contentHash": "e376c9f5c50dc7ef",
-    "coveragePct": 73.0,
-    "covered": 2625,
+    "cards": 3647,
+    "contentHash": "c798a36b08670af0",
+    "coveragePct": 82.2,
+    "covered": 2979,
     "excluded": 0,
-    "leaves": 3596,
-    "open": 971,
+    "leaves": 3626,
+    "open": 647,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "ca91ccb9ea534750"
     },
-    "refsHash": "a7fc3c8cf616903f"
+    "refsHash": "eb20dac9e805b36b"
   },
   "polish": {
     "cards": 805,
