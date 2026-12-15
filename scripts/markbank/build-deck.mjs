@@ -1917,8 +1917,7 @@ for (const c of cards) {
     ${c.stem === undefined ? '' : `stem: ${q(c.stem)}, `}questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
     rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\n/g, '\n    ')},
-    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},
-    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},
+    ${c.sourceMaterial === undefined ? '' : `sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},\n    `}${c.additionalSourceMaterials === undefined ? '' : `additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},`}
   } as SecCard,` });
     continue;
   }
