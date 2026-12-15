@@ -176,10 +176,17 @@ def build(year):
                 if not found(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
+        given = [r['verbatim'].rsplit(SEP, 1)[1] for r in spec['rows'] if r['kind'] == 'point' and SEP in r['verbatim']]
+        if given and not spec.get('matching'):
+            refusals.append(f'{cid}: matching answers {given} have no scheme line to check them against')
         if spec.get('matching'):
-            printed = [int(n) for n in re.findall(r'(?<!\[)\b(\d+)\b(?!\])', spec['matching'])]
-            given = [int(r['verbatim'].rsplit(SEP, 1)[1]) for r in spec['rows'] if SEP in r['verbatim']]
-            if not found(spec['matching'], sforms) or printed != given:
+            if all(g.isdigit() for g in given):
+                printed = re.findall(r'(?<!\[)\b(\d+)\b(?!\])', spec['matching'])
+            else:
+                # Letters or words: the scheme's answers in the paper's printed order, parted by commas or
+                # bullets, the given example in square brackets.
+                printed = [t.strip() for t in re.split(r'[,•]', spec['matching']) if t.strip() and not t.strip().startswith('[')]
+            if not found(spec['matching'], sforms) or [norm(t) for t in printed] != [norm(g) for g in given]:
                 refusals.append(f'{cid}: answers {given} are not the scheme\'s {spec["matching"]}')
         total = sum(r['marks'] for r in rows if not r.get('alone') and (not r.get('route') or r.get('route') == 'a'))
         per_q[q] = per_q.get(q, 0) + total
