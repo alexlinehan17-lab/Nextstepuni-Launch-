@@ -1,0 +1,71 @@
+{
+ "scope": "Junior Cycle answer maps checked by eye against the rendered paper and scheme, paper by paper (answers lane). Storage delivery: upload each map before release.",
+ "papers": [
+  {
+   "subjectId": "jc-english",
+   "year": 2026,
+   "level": "higher",
+   "lang": "ev",
+   "fileid": "JC002ALP000EV.pdf",
+   "schemeFileid": "JC002ALP000EV.pdf",
+   "mapSha256": "19912d5a103a18f34d4370ce74cf36653388a54135d5c8d671a5856be309e72b",
+   "questionEntries": 9,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-english",
+   "year": 2026,
+   "level": "ordinary",
+   "lang": "ev",
+   "fileid": "JC002GLP000EV.pdf",
+   "schemeFileid": "JC002GLP000EV.pdf",
+   "mapSha256": "3cac69837ec73a1f61012edb514a3d776abb4c06c33c61111b8546e20de9dec6",
+   "questionEntries": 12,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-mathematics",
+   "year": 2026,
+   "level": "higher",
+   "lang": "ev",
+   "fileid": "JC003ALP000EV.pdf",
+   "schemeFileid": "JC003ALP000EV.pdf",
+   "mapSha256": "a503b20f67dd370fa63222e4d1ac39899e3c04f5707aeb65ac367d4ec281e4d1",
+   "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-mathematics",
+   "year": 2026,
+   "level": "higher",
+   "lang": "iv",
+   "fileid": "JC003ALP000IV.pdf",
+   "schemeFileid": "JC003ALP000IV.pdf",
+   "mapSha256": "e955c42a5cfa50b7a8c167899d2e6379b92bf4057119c7b00c9d2c7205b43972",
+   "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-mathematics",
+   "year": 2026,
+   "level": "ordinary",
+   "lang": "ev",
+   "fileid": "JC003GLP000EV.pdf",
+   "schemeFileid": "JC003GLP000EV.pdf",
+   "mapSha256": "5cf107f1e64ac01c91b05a4612a3a16bfdb1bb11ed4b11d70fcf544aadc8a05a",
+   "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-mathematics",
+   "year": 2026,
+   "level": "ordinary",
+   "lang": "iv",
+   "fileid": "JC003GLP000IV.pdf",
+   "schemeFileid": "JC003GLP000IV.pdf",
+   "mapSha256": "83902a26fc99e8c33a98f12474c492364288182e1bffd75c1970a223fdfb83f0",
+   "questionEntries": 13,
+   "delivery": "storage"
+  }
+ ]
+}
