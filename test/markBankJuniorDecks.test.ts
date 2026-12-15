@@ -13,10 +13,12 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import {
-  JUNIOR_RELEASED_SUBJECT_IDS, JUNIOR_SUBJECTS, SUBJECTS, builtDecks, deckSize, loadCards, markBankSubjectsForCycle,
+  JUNIOR_RELEASED_SUBJECT_IDS, JUNIOR_SUBJECTS, SUBJECTS, builtDecks, deckSize, loadCards, markBankSubjectsForCycle, releasedJuniorSubjects,
   type Level,
 } from '../components/MarkBank/deck';
 import { archiveCycle } from '../components/PaperTrail/atlasModel';
+import { JUNIOR_LISTENING_SUBJECT_IDS } from '../components/MarkBank/juniorRelease';
+import { LISTENING_SUBJECT_IDS } from '../components/ListeningStudio/model';
 import { juniorDeckRegistrySource } from '../scripts/markbank/juniorDecks.mjs';
 import { MARKING_FAMILY, isJuniorDeck, markingFamily } from '../utils/markBankSubjectFamily.mjs';
 import { CURRICULUM } from '../curriculum';
@@ -69,7 +71,7 @@ describe('Junior Cycle decks', () => {
 
   it('a junior subject is offered only once it is released, and released only when finished', () => {
     expect(markBankSubjectsForCycle('senior')).toBe(SUBJECTS);
-    expect(markBankSubjectsForCycle('junior').map(subject => subject.id)).toEqual(
+    expect(releasedJuniorSubjects().map(subject => subject.id)).toEqual(
       JUNIOR_SUBJECTS.map(subject => subject.id).filter(id => JUNIOR_RELEASED_SUBJECT_IDS.includes(id)));
     const ledger = baseline as Record<string, { open: number; orphans: number; excluded?: number; cards: number }>;
     for (const id of JUNIOR_RELEASED_SUBJECT_IDS) {
@@ -78,6 +80,13 @@ describe('Junior Cycle decks', () => {
       // Every printed part carded (reconcile.py <id> --baseline write records the ledger).
       expect(ledger[id], `${id} coverage baseline`).toBeDefined();
       expect([ledger[id].open, ledger[id].orphans, ledger[id].excluded ?? 0], id).toEqual([0, 0, 0]);
+    }
+  });
+
+  it('a junior subject with listening cards is listed for Listening Studio in both places', () => {
+    for (const id of JUNIOR_LISTENING_SUBJECT_IDS) {
+      expect((LISTENING_SUBJECT_IDS as readonly string[]).includes(id), id).toBe(true);
+      expect(JUNIOR_SUBJECTS.some(subject => subject.id === id), id).toBe(true);
     }
   });
 
