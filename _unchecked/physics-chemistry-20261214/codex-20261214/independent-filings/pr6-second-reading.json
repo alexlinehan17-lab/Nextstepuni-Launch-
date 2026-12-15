@@ -1,0 +1,2981 @@
+{
+  "pc-2012-hl-q1-a": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Defines displacement as directed distance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q1-d": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Explains lateral inversion of an image.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q1-h": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Identifies properties used to measure temperature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q1-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Interprets thermometric property values on the Celsius scale.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q1-i-paper.png",
+        "sha256": "dc7c9063456f9945fe96bda2e014088c2640ec56a6491afb4cffaa295d19c7d1",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q1-j": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States kinetic theory assumptions for gases.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-a": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Explains magnesium's reactivity and natural occurrence.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-b": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Compares metals' reactivities with water.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-c": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines oxidation by electron loss.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-c-2": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies the species reduced during magnesium extraction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q10-c-2-paper.png",
+        "sha256": "0f1bb42ba661e469b7be6e081630276296d23468debe0d51a5b0ab83989e17b4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q10-c-3": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines reduction by electron gain.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-c-4": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies the reducing agent.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q10-c-2-paper.png",
+        "sha256": "0f1bb42ba661e469b7be6e081630276296d23468debe0d51a5b0ab83989e17b4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q10-c-5": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Explains sacrificial protection using magnesium's greater reactivity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Defines electrolysis as electrically driven chemical change.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "States Faraday's first law of electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Writes the electrode reactions in magnesium chloride electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Mobile ions allow molten magnesium chloride to conduct.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates charge from current and time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q10-d-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Uses Faraday's law to calculate deposited magnesium.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Identifies an atomic orbital from its shape.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-a-paper.png",
+        "sha256": "9af08dad410961d619bae437efae222ef7c22cfb3ebd1b6316305f397d04a83f",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-a-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Writes phosphorus's electron configuration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-a-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Counts occupied atomic orbitals.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines an atomic energy level.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines an atomic orbital.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-b": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Distinguishes strong and weak proton donors.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-b-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies conjugate partners and a proton acceptor.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-b-2-paper.png",
+        "sha256": "1abc701dc00e7b008ab27c34ae54f5206ad4314d3c85cfa1b9d6c3928009fc13",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-b-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Defines a Brønsted-Lowry acid.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-b-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Defines a conjugate acid-base pair.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-c": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Defines the mole and amount of substance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-c-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Defines amphoteric behaviour as both acidic and basic.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-c-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts aluminium oxide mass into moles.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-i-paper.png",
+        "sha256": "9715ead706096e4fc2b3ac450ba3037819df77532990360e6bcb56fdc48b1103",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Uses reaction stoichiometry to find water moles.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-i-paper.png",
+        "sha256": "9715ead706096e4fc2b3ac450ba3037819df77532990360e6bcb56fdc48b1103",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-c-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates product mass using reaction stoichiometry.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-i-paper.png",
+        "sha256": "9715ead706096e4fc2b3ac450ba3037819df77532990360e6bcb56fdc48b1103",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-d": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Defines the molar heat of combustion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q12-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Combines reaction enthalpies using Hess's law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-d-2-paper.png",
+        "sha256": "78d494a099fae259ab639972728f58d8ff6df10fc97c96dcb519e9636f4490a5",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q12-d-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names the displayed aromatic hydrocarbon.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-d-3-paper.png",
+        "sha256": "8c364b7e970197e82135416d3ba42f21ef7db6d0d113f5802d4d13e774ecb897",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Defines kinetic energy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Defines power as the rate of doing work.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "States Newton's second law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-4": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Derives the newton from force, mass and acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-5": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Selects apparatus to investigate Newton's second law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-6": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Establishes the force-acceleration relationship at constant mass.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-7": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Identifies energy conversions during braking.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-iii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Calculates braking force using Newton's second law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q2-iv": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Calculates braking power from work and elapsed time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q2-iv-scheme.png",
+        "sha256": "ae226b082b211d80197543b58749ae8b921af5491b5214ed5c3eb3a8689d6256",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States the gas pressure-volume relationship at constant temperature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q4-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Describes an experiment verifying Boyle's gas law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q4-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Distinguishes real and ideal gas behaviour.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q4-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Explains conditions for ideal gas behaviour.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q4-5": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Interprets absolute zero using gas volume and temperature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-5-paper.png",
+        "sha256": "dd582a93460ff41df7d4d9384993e6d85160c1e1e67adf4c1237401bcc95695d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q4-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Applies the ideal gas equation to measured gas data.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-5-paper.png",
+        "sha256": "dd582a93460ff41df7d4d9384993e6d85160c1e1e67adf4c1237401bcc95695d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q4-ii": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Uses Boyle's gas law to deduce pressure.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-ii-paper.png",
+        "sha256": "dd582a93460ff41df7d4d9384993e6d85160c1e1e67adf4c1237401bcc95695d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q4-iii": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Identifies absolute zero on a temperature graph.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-ii-paper.png",
+        "sha256": "dd582a93460ff41df7d4d9384993e6d85160c1e1e67adf4c1237401bcc95695d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q6-a": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "States Newton's inverse-square law of gravitation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-scheme.png",
+        "sha256": "2c11829cf7fcbcacf04b383dd432a3a5d359c4edd6e75e3590f453dede35fa26",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q6-a-2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Measures gravitational acceleration experimentally.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-2-scheme.png",
+        "sha256": "72e77c0e0e0302545936c67f70dc204317a57749f4f062bcf3225aa1a50b72f9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q6-a-3": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Calculates gravitational attraction between two masses.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-3-scheme.png",
+        "sha256": "95e45d943bd49a157c558749490bb7c5d33e0c16be1da96489d093a05c7a91f7",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q6-a-4": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Explains why friction prevents motion under a small force.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Counts neutrons from mass and atomic numbers.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Counts electrons in a charged ion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines first ionisation energy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-c": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Relates diamond's hardness to its covalent network.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Interprets electronic energy levels and transition frequency.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-e": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts gas volume into moles and molecules.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-f": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Distinguishes heat release from heat absorption.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-g": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains ionic conduction through mobile ions.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-h": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Calculates the pH of a strong base.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes the balanced sodium-water reaction equation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-j": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Identifies uses of sulfur dioxide and hydrogen peroxide.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-k": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Balances atoms in the supplied chemical equation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates percentage composition from relative formula mass.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws a structural isomer of an alkane.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q7-m-scheme.png",
+        "sha256": "330358650218b0de37d6ce18be7f7cc88115a432fb63817ca2b738e42e38d446",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Writes the photochemical substitution reaction of methane with chlorine.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-hl-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the carbonyl functional group.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q7-o-scheme.png",
+        "sha256": "c951faec200a9b7d16da824641b1a96561f0a1a3b497e12475f7199530648e61",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-hl-q8-b-3": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies a characteristic property of transition metals.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-a": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Calculates weight from mass and gravitational acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-b": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Calculates mechanical work from force and displacement.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-c": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Converts Celsius temperature to kelvin.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Identifies a thermometric property.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Identifies total internal reflection inside a prism.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q1-e-paper.png",
+        "sha256": "f7323bb87b551f702bc24001c0d761036842655389521a45cd35c15f169848e4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q1-f": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Identifies a use of a concave mirror.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-g": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Completes the law of reflection.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-h": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Draws the electric field of a positive charge.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q1-h-paper.png",
+        "sha256": "79f7d37dcfd2dd477e4fe900bb25bbaad5cb5d4e2b22aa976c36ab750143568f",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q1-h-scheme.png",
+        "sha256": "4830559da3ab89afc5213ff31812f43d19df84e2db4bfc18a0cdcd0ba1d75695",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q1-i": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Identifies charge separation in Coulomb's law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q1-i-paper.png",
+        "sha256": "123d5cff7525bc09bfd1c6d8a01b2be6cdad08b7ef7c893e5de4094822bc04a2",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q1-j": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates the equivalent resistance of series resistors.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q1-j-paper.png",
+        "sha256": "7c883364e78e5327edc5bf4b7cfdbe579a512a981c5211b501cbd243dff89c53",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q1-k": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates electrical energy consumption in kilowatt-hours.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-l": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Explains reducing resistive losses during electricity transmission.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-m": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Identifies a device that uses a transformer.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Applies successive radioactive half-lives.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "States mass-energy equivalence.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q10-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies an acid-base titration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies the apparatus used for an acid-base titration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Describes correct pipette use in an acid-base titration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-iv": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Explains an indicator's role in detecting neutralisation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-v": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies safety precautions for an acid-base titration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-vi": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes the balanced neutralisation reaction equation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-vii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates solution concentration using titration stoichiometry.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-vii-scheme.png",
+        "sha256": "22694eb064f58457ccb9e47ee265ae4069c2c87966729be0485f9549dcd5e198",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q10-viii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Explains improving the accuracy of an acid-base titration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+        "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q11-ix": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Converts reaction enthalpy into molar heat of combustion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q11-vii": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Identifies an exothermic reaction from its enthalpy change.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q11-viii": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Defines the heat of combustion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q11-x": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Identifies chemical tests for carbon dioxide.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Defines the mole as an amount of substance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a-2": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Describes magnesium's physical appearance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a-3": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Describes bromine's physical appearance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a-4": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies a use of elemental magnesium.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts magnesium mass into moles.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-a-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates product mass using reaction stoichiometry.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-b-i": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Identifies the formula of hydrogen peroxide.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-b-ii": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Describes hydrogen peroxide's appearance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-b-iii": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies the catalyst in laboratory oxygen preparation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-b-iii-paper.png",
+        "sha256": "b0853a3ab17a31eecbd6f27cb3dce885ffbe674994cd7a347711f89c24814957",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q12-b-iv": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Explains the catalyst's role in preparing oxygen.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-b-iii-paper.png",
+        "sha256": "b0853a3ab17a31eecbd6f27cb3dce885ffbe674994cd7a347711f89c24814957",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q12-b-v": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Describes the identification test for oxygen.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-b-vi": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies a commercial use of oxygen.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-c": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Defines a nonbonding electron pair.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q12-c-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Shows water's bonding and lone electron pairs.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-c-2-scheme.png",
+        "sha256": "a47b50a2bc857479aaaa3ad5267abf86e0d6b805b701c2be451c920012026232",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q12-c-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Relates electron pairs to molecular shapes.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-c-3-paper.png",
+        "sha256": "33b557a7af2d7ca77d0d7b5127f33cadda048203e69b15b2dd16f71be7473caa",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-c-3-scheme.png",
+        "sha256": "0525db100609313291ad8e772152aa1512c38a7948441f6beb95e151298e758f",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Describes experimental measurement of gravitational acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q2-scheme.png",
+        "sha256": "a2318371fe57bf3dcc9cd51ffb1dc0ed79275cf5424bce6419f973e6e8ff206d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q2-2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Improves accuracy when measuring gravitational acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q2-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Applies Newton's first law to constant velocity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q2-i": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Defines acceleration as velocity change per unit time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q2-iii": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Calculates acceleration from velocity change and time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q2-iv": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Calculates net force from mass and acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-b": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies radiations in the electromagnetic spectrum.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-b-2": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Describes electrostatic charging by induction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-b-2-paper.png",
+        "sha256": "bb848d42939dc3e610a019665ae80dae9b5bfe7a78fd69e894729dac2025180d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q6-b-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies the photoelectric effect.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-b-2-paper.png",
+        "sha256": "bb848d42939dc3e610a019665ae80dae9b5bfe7a78fd69e894729dac2025180d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q6-b-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Explains electron emission under ultraviolet illumination.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-b-2-paper.png",
+        "sha256": "bb848d42939dc3e610a019665ae80dae9b5bfe7a78fd69e894729dac2025180d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q6-c": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Shows opposite charges on capacitor plates.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-c-paper.png",
+        "sha256": "f1ae38404ce2a721b57284b2676875af847c0ba80a979b3551fbf14ff2d0a327",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-c-scheme.png",
+        "sha256": "a507eacf1e895d826d6619656ac5da254e0f6ee7b6117e6a5dfdefecaa91ced9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q6-c-2": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Identifies factors determining capacitance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-c-3": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Identifies an application of capacitors.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-c-i": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Calculates effective series capacitance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q6-c-i-scheme.png",
+        "sha256": "e9803de5df413dc7a589603286b1ce6fde4b756b8eeb35aa040084c350a08fc8",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q6-c-ii": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Calculates effective parallel capacitance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "States properties of alpha radiation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Identifies beta and gamma nuclear radiation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Identifies applications of nuclear radiation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "States a proton's properties.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Calculates neutron number from isotope notation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q7-c-paper.png",
+        "sha256": "4bf2a3ad82c03bc093471c54b47d24c8194ec5b8510a9968891ea68216d7744a",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Identifies emission during an electronic energy transition.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-e": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Defines allotropy of an element.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-f": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates percentage composition from relative formula mass.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-h": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Describes electrolysis of acidified water.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes and balances the carbonate-acid reaction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-j": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Calculates the pH of nitric acid.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-k": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Orders metals by activity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-l": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Identifies an oxide with amphoteric properties.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-m": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts moles into molecule count using Avogadro's constant.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies a member of the alkene homologous series.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies benzene from its aromatic structure.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q7-o-paper.png",
+        "sha256": "c8fb138e03d6c1638f19084af2b88b54c3beedbaa0aee176cffe69f017823b71",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q8-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines an atomic orbital.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q8-a-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Writes sodium's electron configuration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q8-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Draws the shape of an s orbital.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q8-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Draws the shape of a p orbital.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q8-c": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies the greatest electronegativity in the periodic table.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q8-c-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains why nonbonding argon lacks an electronegativity value.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q9-b": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines oxidation and reduction by electron transfer.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q9-b-paper.png",
+        "sha256": "cce293dcedda8f30aa4d79dee4649f4cfb58ee7ab20c70c8395a3d033b04ada4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q9-b-2": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances magnesium's reaction with oxygen.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q9-b-2-scheme.png",
+        "sha256": "d283fd0f8df5ce0bd536289a9a5d9635c817dd86bafdeea220219d050b8601c1",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2012-ol-q9-b-3": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes the copper oxide-hydrogen reaction equation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q9-b-i": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies the oxidised substance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q9-b-ii": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies the reduced substance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2012-ol-q9-b-ii-2": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies the colour change when copper oxide is reduced.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q1-h": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States Boyle's gas law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q1-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Defines and exemplifies a thermometric property.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-a": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Orders metals by electrochemical reactivity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-a-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Connects low metal reactivity with occurrence free in nature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-b-2": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies transition metals.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-b-3": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "States characteristic properties of transition metals.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-c": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Explains oxide-layer protection against metal corrosion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-c-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Explains galvanising and sacrificial protection.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-d": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the sodium-water reaction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-e": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Describes observations from a zinc-copper electrochemical cell.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q10-e-paper.png",
+        "sha256": "db8785e0d9d17ba2543ecd2363adf3a360502a2da398e19bc40e117c5d29bcc4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q10-e-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Explains simple-cell observations using relative metal reactivity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q10-e-paper.png",
+        "sha256": "db8785e0d9d17ba2543ecd2363adf3a360502a2da398e19bc40e117c5d29bcc4",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q10-f": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies reducing agents in the displayed reactions.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q10-f-paper.png",
+        "sha256": "8e067d2b7cd46216198e7c1bd633917ad0f97b94073bf936a6d927b686202ba1",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q10-f-i": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines oxidation by electron loss.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q10-f-ii": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines reduction by electron gain.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q12-b": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Identifies the cathode in water electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q12-b-paper.png",
+        "sha256": "75988c209c7d4bb51a41cee2fdf159996264a082f8b52f66d85260728276e7f0",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q12-b-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Identifies the gas produced at the cathode.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q12-b-paper.png",
+        "sha256": "75988c209c7d4bb51a41cee2fdf159996264a082f8b52f66d85260728276e7f0",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q12-b-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Writes the cathodic half-reaction for water electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q12-b-3-scheme.png",
+        "sha256": "04603c6d3ff22206fad3967962e14ad61a33794426a83942d4777965a29b63a1",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q12-b-4": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Uses Faraday's law to calculate electrolytic gas yield.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q12-c": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Explains aluminium's reaction with sodium hydroxide during storage.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q12-c-i-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates reactant moles, product mass and molecule count stoichiometrically.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q12-c-i-iii-scheme.png",
+        "sha256": "5a3f0ef7e9a0249b3b21bd6eb166cdfc923958f0004dd279e98a43be117c2a44",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q12-d": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "States Hess's law of reaction enthalpy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q12-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Calculates reaction enthalpy from heats of formation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q12-d-2-paper.png",
+        "sha256": "831c260af5c1ecc1360d901805d2e3dc366f762ef53d7042fdd1416fbec452b2",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q12-d-3": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Compares harmful properties of gaseous oxides.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-a-ii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Defines potential energy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-b": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "States conservation of energy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-c-i": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Identifies energy conversions during falling.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-c-ii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Identifies energy conversions during impact.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-c-iii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Identifies energy conversions during upward motion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q2-e-iv": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Calculates maximum height under constant gravitational acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q2-e-iv-paper.png",
+        "sha256": "bd2f20e1a6c3fe1c4b260ba608cd9ff6131931398ca05b1ca1c09cbb9b127ea3",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q2-e-iv-scheme.png",
+        "sha256": "57c6ffa415216406a7a191afaa1722b1960d059c3b2b308b2037fe6f4c4107fb",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q3-a": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "States the laws of reflection.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q3-b": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Distinguishes real and virtual image formation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q3-c": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Constructs the ray diagram for a convex mirror.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q3-c-scheme.png",
+        "sha256": "450f43467d4ada06cb040758a14a409ad4011a7a3fd965dbae074d1ff16d3758",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q3-d-i-vi": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Measures convex-mirror focal length using image positions and parallax.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q3-d-i-vi-scheme.png",
+        "sha256": "02dbc8b1763c3738a1b3291b10397331622e15b28139b118830e2cf9b9cdfa2b",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q3-e": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Compares convex and plane mirrors for driving.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q3-f-i": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Calculates image distance using the mirror equation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q3-f-i-scheme.png",
+        "sha256": "22d4052d432d514a4f72876632852c9cecb888e8278a35d3678b08703b6e4ec0",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q3-f-ii": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Calculates mirror magnification.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q3-f-ii-scheme.png",
+        "sha256": "9328254d9a2b6afb96dd37b677eea8fe6fdc8900acc9227e81308830db0910e9",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q4-a": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States assumptions of the kinetic theory of gases.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-a-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Defines an ideal gas.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-a-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Compares real and ideal gas behaviour.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-a-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Demonstrates Brownian motion as evidence of molecular motion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Graphs the gas volume-temperature relationship in Charles's law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q4-b-scheme.png",
+        "sha256": "9640bf879a3ec1f3513428332ba8a496900c56409b0c5b786c78ae09702b1b9f",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q4-b-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Relates absolute zero to Charles's gas law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-c": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Uses Charles's law to calculate gas temperature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q4-c-scheme.png",
+        "sha256": "93cf28f7d4df38785674139cd39cb365b2a40cd9d6c8d861ae4749fb92fbb531",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q4-c-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Uses the ideal gas equation to calculate gas amount.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q4-c-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Calculates atmospheric pressure using the gas laws.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q4-c-3-scheme.png",
+        "sha256": "d79aede4f6f4431c649c9c592cdea60858883bd84d4026be579ab9505bce4d66",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q5-c": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates electrical current from power and voltage.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q6-a": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Defines weight as gravitational force.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q6-a-2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Calculates an apple's weight.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q6-a-3": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Measures gravitational acceleration experimentally.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q6-a-3-scheme.png",
+        "sha256": "abbb5e484dea0c281bf0d85bece2bb697ada043bfc2fb2e001fec349d4b6db7c",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q6-a-4": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "States Newton's universal law of gravitation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q6-a-4-scheme.png",
+        "sha256": "f71bcfe806caaea258b967dee5e72d96ac3aad93a5b1c082ff38d08ee177f0b5",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q6-a-5": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Calculates gravitational attraction between the earth and an apple.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q6-a-5-scheme.png",
+        "sha256": "362d0eb8853e2ea8ed6d6d9d02138dad3457213ac4a8c1b808c7b77dc0f9c791",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q7-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Identifies metal ions from characteristic atomic emission colours.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines relative atomic mass using isotopes or carbon-12.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Interprets electron quantum numbers.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Explains periodic ionisation-energy and atomic-radius trends.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-e": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains electrical conduction using metallic bonding.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-f": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies molecular dipole moments from bonding and shape.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-g": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates percentage composition from relative formula mass.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-h": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Defines valency in terms of bonding capacity.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-i-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies a conjugate acid by adding a proton.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q7-i-i-paper.png",
+        "sha256": "b64e264124ab576d4b10bcc22d26b5a3b557214c83da7088b8488f8760a35c62",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q7-i-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies a conjugate base by removing a proton.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q7-i-ii-scheme.png",
+        "sha256": "89f38d3933ec48652c8f9ee49b5617191406e4d38c3954eddc4ff7e25b10a22d",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q7-j": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Identifies basic and amphoteric oxides.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-k": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Defines the molar heat of solution.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-l": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Connects cooling water correctly to a distillation condenser.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q7-l-paper.png",
+        "sha256": "6d95ea866b0676d90895107e833c65d04d9f11efc7aa5d31a5a1747af13825ab",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Defines an organic functional group.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Explains photochemical initiation of methane chlorination.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the molecular structure of an ester.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q7-o-scheme.png",
+        "sha256": "a74649d7723952158d46a0ce2fa42ba114a709126bfdb295312f56d67e97f55b",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q8-a": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Shows electron transfer forming an ionic compound.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-hl-q8-a-scheme.png",
+        "sha256": "096f96ff23fbb1230f8902cf5fe8771f0ee748b5a6617e4e12e071ca6711a1f5",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-hl-q8-a-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Describes sodium chloride's ionic lattice.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-b": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Uses electronegativity difference to classify a bond.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-b-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Uses electron-pair repulsion to predict molecular shape.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-b-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "States the bond angle of water.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-b-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies intermolecular bonding in ice.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-b-5": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains hydrogen bonding between water molecules.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-c-i": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains ionic crystal solubility in polar water.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-c-ii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Explains ionic conduction by mobile dissolved ions.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-d": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Classifies diamond's covalent crystal structure.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-d-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies particles occupying diamond's lattice points.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-hl-q8-d-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Relates diamond's hardness to its covalent network.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-a": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Calculates distance from constant speed and time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-b": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Calculates force using Newton's second law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-c": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Identifies the universal gravitational constant.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-c-paper.png",
+        "sha256": "4716332f787bc9ff498981ae17d8b56f99094ef1b7bdf6c9932fb4418f140dba",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q1-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States Boyle's gas pressure-volume law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Draws refraction through a converging lens.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-e-paper.png",
+        "sha256": "0c43a6c544a5341f76d4f2421a93e204c4ae5b896b2de6dcf28d85bf24c5ec3a",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-e-scheme.png",
+        "sha256": "3525378358c69751b742f2a237a4107337192effc3d0f59515f965e0a9b742ce",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q1-f": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies dispersion into component colours.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-g": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies the photoelectric effect.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-h": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Identifies how to increase capacitance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-i": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Identifies apparatus for producing an electromagnet.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-j": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates current from electrical power and voltage.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-k": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Calculates electrical energy use in kilowatt-hours.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-l": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Explains the magnetic force on a current-carrying conductor.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-m": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Adds parallel capacitances.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-m-scheme.png",
+        "sha256": "6a0835a05e87c176d770a29f11aca7c689b735e289dc22c523e58ce1ba07cec6",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Identifies shielding for nuclear radiation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Describes nuclei combining in nuclear fusion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q11-c": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Defines the heat of combustion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q11-c-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Calculates heat release from molar combustion enthalpy.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q11-d": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Describes a chemical test for carbon dioxide.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-a": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Describes ethanol's physical appearance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-a-2": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Describes sodium's physical appearance.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-a-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts ethanol mass into moles.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-a-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates sodium mass using reaction stoichiometry.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-a-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates hydrogen yield from the reaction's mole ratio.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Completes properties of the three subatomic particles.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q12-b-paper.png",
+        "sha256": "4ddec6ba0444a3aee0a2f2b35c3564faa347674e6c4961d3e208baf297b0f8b1",
+        "kind": "original source crop actually viewed"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q12-b-scheme.png",
+        "sha256": "15665e6b74689b974c93759a11b89bfa8ff36f0041fa726f0e6fe5ff0c204961",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q12-b-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Counts protons and neutrons from atomic and mass numbers.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-b-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Writes fluorine's electron configuration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-c": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Defines the electrochemical series.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-c-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Compares metal reactivities with water.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q12-c-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Identifies a metal below copper in the activity series.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q2-a-2": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Defines acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q2-a-i": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Calculates acceleration from velocity change and time.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q2-a-iii": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Calculates travel time under constant acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q2-b-4": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Shows the forces balancing on a stationary person.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q2-b-i": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Calculates weight from mass and gravitational acceleration.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "States assumptions of the kinetic theory of gases.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-b-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Describes experimental demonstration of Brownian motion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-b-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Interprets Brownian motion as evidence for molecular motion.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-c": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Defines wavelength in a light-wave experiment.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-c-paper.png",
+        "sha256": "4763f34770c6022ddad0413c26b68a8685898a0e3379bb9971db25c0db41997b",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q6-c-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies a monochromatic light source.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-c-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Identifies measurements for determining wavelength by interference.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-c-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Shows wave superposition producing interference.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-c-4-scheme.png",
+        "sha256": "8dac42850ecf16c57f447883aee996d5f90e64ea708cb31efa0c3fa2bbf93de7",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Defines radioactivity and half-life.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-d-paper.png",
+        "sha256": "6e4759fa15affb3dee4af25bd74ac6b02198e5e35112894107dd70af355145df",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "States a property of alpha radiation.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Calculates the fraction remaining after two half-lives.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q6-d-4": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "States precautions for handling radioactive sources.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "States the maximum electron occupancy of an orbital.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Defines isotopes through proton and neutron numbers.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-c": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Compares elements' electronegativities.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-d": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Identifies a low-reactivity metal occurring free in nature.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-e": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies a molecule with a dipole moment.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-f": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Converts elemental mass into atoms using Avogadro's constant.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-g": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Calculates percentage composition from relative formula mass.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Calculates the pH of hydrochloric acid.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-j": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Defines an endothermic reaction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-k": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "States Hess's law.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes and balances the magnesium carbonate-acid reaction.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies uses of ethanoic acid.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "States benzene's molecular formula.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Shows electron shells in a chlorine atom.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q8-a-scheme.png",
+        "sha256": "b627a3e34be5eeae410984086e668901ae9f533d08e4bf0deeef5f92b0c66874",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q8-a-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Shows electron sharing in a chlorine molecule.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q8-a-3-scheme.png",
+        "sha256": "0c414c9108a68c922193ca790ab1d5a3b827bf2de48aa073c7c1a4de58852036",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q8-a-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "States the shape of a diatomic molecule.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-a-5": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Relates chlorine's gaseous state to weak intermolecular forces.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Explains ion formation by electron gain or loss.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-b-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies cations in an ionic crystal.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-b-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Explains ionic size using occupied electron shells.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-b-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies ionic bonding in sodium chloride.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q8-b-5": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "States characteristic properties of ionic substances.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q9-a": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Defines oxidation and reduction by electron transfer.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q9-a-paper.png",
+        "sha256": "5b5ee2c4837e012a448769dfd2d3cf2141a3357c3f4d30d1a1d0583a9cbba8d8",
+        "kind": "original source crop actually viewed"
+      }
+    ]
+  },
+  "pc-2013-ol-q9-a-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Selects suitable electrodes for water electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q9-a-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Identifies products of water electrolysis.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  },
+  "pc-2013-ol-q9-a-4": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Describes identification tests for hydrogen and oxygen.",
+    "reader": "existing Codex coordinator — independent second reader",
+    "evidence": []
+  }
+}

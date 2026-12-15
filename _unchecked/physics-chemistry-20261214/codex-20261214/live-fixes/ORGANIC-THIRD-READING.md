@@ -1,0 +1,3 @@
+# Physics and Chemistry: 23 third readings
+
+Read `organic-third-reading-input.json` and the local source figures it names. Apply CARD-STANDARD section 9 and standard-model/stage1/READING.md Pass C. The source owner and coordinator are ineligible because they supplied the first two readings. The packet supplies both readings, as Pass C permits; decide from the own ask and answer. Return `organic-third-reading.json` in the same directory using the packet schema. All 23 exact IDs, permitted headings and reasons of at most 12 words are required. No source/release edit, no SEC request, no new helper. This is a ready request, not an assignment or completed review.

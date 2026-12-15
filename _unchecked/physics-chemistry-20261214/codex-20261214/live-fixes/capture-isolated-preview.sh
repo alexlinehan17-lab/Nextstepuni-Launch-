@@ -5,10 +5,13 @@ test -f "$OUT/preview-generation/generation-complete.json"
 test -f "$OUT/preview-generation/review-commit.json"
 export PC_PREVIEW_CHUNK="${1:?Supply the zero-based capture group}"
 python3 - <<'PY'
-import json,hashlib,shutil,subprocess,os
+import json,hashlib,shutil,subprocess,os,re
 from pathlib import Path
 O=Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes');R=Path(json.loads((O/'isolated-preview.json').read_text())['root'])
 assert shutil.disk_usage(R).free>=8*1024**3
+battery=subprocess.check_output(['pmset','-g','batt'],text=True)
+charge=re.search(r'(\d+)%',battery)
+assert 'AC Power' in battery or (charge and int(charge.group(1))>=30),'Battery below30% while unplugged: preserve checkpoints and pause'
 receipt=json.loads((O/'preview-generation/generation-complete.json').read_text())
 for path,sha in receipt['sourceHashes'].items():assert hashlib.sha256((R/path).read_bytes()).hexdigest()==sha,path
 assert not subprocess.check_output(['git','diff','--name-only','HEAD'],cwd=R,text=True).strip()

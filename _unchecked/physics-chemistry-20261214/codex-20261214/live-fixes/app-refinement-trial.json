@@ -1,0 +1,150 @@
+{
+  "status": "Exact source lifts and canonical in-memory generation accepted; no release/app files changed",
+  "cards": 173,
+  "added": [],
+  "missing": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "contextChanges": 4,
+  "questionFigureBoundsChanges": 3,
+  "sourceLifts": {
+    "pc-2025-hl-q4-a-iv": [
+      {
+        "text": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
+        "score": 1.0,
+        "firstToken": 967,
+        "lastToken": 1046
+      }
+    ],
+    "pc-2025-hl-q4-a-v": [
+      {
+        "text": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
+        "score": 1.0,
+        "firstToken": 967,
+        "lastToken": 1046
+      }
+    ],
+    "pc-2025-hl-q5-a-v": [
+      {
+        "text": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
+        "score": 1.0,
+        "firstToken": 1152,
+        "lastToken": 1247
+      }
+    ],
+    "pc-2025-hl-q5-a-vi": [
+      {
+        "text": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
+        "score": 1.0,
+        "firstToken": 1152,
+        "lastToken": 1247
+      }
+    ]
+  },
+  "ledgerOverrides": {
+    "Q4(a)(iv)": {
+      "stem": [
+        "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas."
+      ],
+      "keepStem": true,
+      "glue": false
+    },
+    "Q4(a)(v)": {
+      "stem": [
+        "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas."
+      ],
+      "keepStem": true,
+      "glue": false
+    },
+    "Q5(a)(v)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V."
+      ],
+      "keepStem": true,
+      "glue": false
+    },
+    "Q5(a)(vi)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V."
+      ],
+      "keepStem": true,
+      "glue": false
+    },
+    "Q11(b)(i)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "A",
+            "the box after the hydration arrow",
+            true
+          ],
+          [
+            "B",
+            "the box after the oxidation arrow",
+            true
+          ],
+          [
+            "Z",
+            "the arrow from B to ethanoic acid",
+            false
+          ]
+        ]
+      }
+    },
+    "Q11(b)(ii)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "A",
+            "the box after the hydration arrow",
+            true
+          ],
+          [
+            "B",
+            "the box after the oxidation arrow",
+            true
+          ]
+        ]
+      }
+    },
+    "Q11(b)(iv)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "Z",
+            "the arrow from B to ethanoic acid",
+            true
+          ]
+        ]
+      }
+    }
+  },
+  "allOtherCardFields": "exact",
+  "coveredParts": 172
+}

@@ -1,0 +1,16 @@
+{
+  "status": "Personally inspected and source-accepted; canonical application and replacement app views still required",
+  "proposalSha256": "48132c1acb39f564f60f17acea29080f7235957ecc95bc42fc9e9d8b869361bf",
+  "cards": [
+    "pc-2025-hl-q6-b-i",
+    "pc-2025-hl-q6-b-iv"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "00dd713e30c02b742825a12d546eb9254f5d5b0d18ed364441b7d67f80a55d75"
+  },
+  "observations": [
+    "Both complete spectrum introductions retained.",
+    "All outer/inner spectrum borders, A/B positions and Gamma/X-rays/Ultraviolet/Infrared/Radio/Radar/TV/FM/AM labels visible.",
+    "Each exact own question is isolated in a tighter source region; no neighbouring task, section mark or cropped glyph."
+  ]
+}

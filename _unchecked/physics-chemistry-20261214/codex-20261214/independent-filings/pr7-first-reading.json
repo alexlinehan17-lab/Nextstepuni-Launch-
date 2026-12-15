@@ -1,0 +1,4230 @@
+{
+  "pc-2010-hl-q1-a": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c5e6260a3e3a05dd93f6acafc9f4cc8cbb2500e308495cf488c7234052a55e3f"
+  },
+  "pc-2010-hl-q1-b": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9510908c5ac30b6bdadc996496a067505c7c6761fd0435e7c860642ce6047c9a"
+  },
+  "pc-2010-hl-q1-c": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d4347b10fa4e14fbcdda60985aa26d42cc275d547bce4f47187007edd3ff31cd"
+  },
+  "pc-2010-hl-q1-d": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fdc827810e56ac4c76e5ff8de504ed46d66c7112476e5e0cc81a80d6f22d760c"
+  },
+  "pc-2010-hl-q1-e": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d0d18ad46fbb7b8672fa365232b199dde0ebdc2380218cb23101ab876428d1fa"
+  },
+  "pc-2010-hl-q1-f": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6709905ef1eac8b75b0cf2a066018f48e65b735f25900441bd3aa3a288150f1b"
+  },
+  "pc-2010-hl-q1-g": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "95da84aef81cc8b6535845969f66215c9b5ec4c4d12d516f2d59c3eb5bb6b58f"
+  },
+  "pc-2010-hl-q1-h": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "identifies Brownian motion",
+    "cardSha256": "146110101e9bfd9af0cbd1504565889d218e72d00b7edb8444607040f274b272"
+  },
+  "pc-2010-hl-q1-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "states assumptions of the kinetic theory of gases",
+    "cardSha256": "7117fa0d5b5bead74747abca145a1a50ff291834c6cbc8290543b28b63a5cf1c"
+  },
+  "pc-2010-hl-q1-j": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3069a26e1764910ac951c8cfbe49a9457a8bfcab2f730bbaf13be9eae474c53e"
+  },
+  "pc-2010-hl-q1-k": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "25e19aefd3bd010f29692e6e93317aa0ab776e693b6ac6da8b77a3ed8d80a023"
+  },
+  "pc-2010-hl-q1-l": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a5e7a7ecdeb85e5b61fa5ba7997ecf265b17c4406f00600dc664a1c7fc793cf0"
+  },
+  "pc-2010-hl-q1-m": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "draws alternating voltage against time",
+    "cardSha256": "1e11e9464eb577c5027f2165e9d07fdf9629c65a4db5f708faf1c47b3f0ac4c6"
+  },
+  "pc-2010-hl-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "223c51ae0f29eae9ed03fc4fe4a7e3da437634e16e2c5ddd4b2b1ffcc322243a"
+  },
+  "pc-2010-hl-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7c9d8d510b928a39f2894234148b656728656da173a210a402be30e81636e42d"
+  },
+  "pc-2010-hl-q10-a": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dcb33195c06fd8ec2ba341cc416cbf58fb30f1c47295e250f12995bb015d4354"
+  },
+  "pc-2010-hl-q10-a-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "explains why reactive metals are not used in everyday objects",
+    "cardSha256": "c853f825203cb6de452953c529a818ab6383725d8d6d03e07b4aba8137acc3e0"
+  },
+  "pc-2010-hl-q10-b-i": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "defines oxidation by electron transfer",
+    "cardSha256": "a45808ebdc4ab132a4f598a3c146e046f0e62ac7d37dcaa6debfcda0d0490122"
+  },
+  "pc-2010-hl-q10-b-ii": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "eb71bf7e067cf0cf37e09e0787a7a227e1c05b95e695143bb8d9b9afee8dadb8"
+  },
+  "pc-2010-hl-q10-b-iii": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "feecd86ce7663a36ab12219db0a94e12b470ffa5e2278d941daf972f936be7a1"
+  },
+  "pc-2010-hl-q10-b-iv": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "29b15da7a77fb553208686aa36eef4f24973951963396a50994855ef79b3f4e5"
+  },
+  "pc-2010-hl-q10-c": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a69040529045d4ad65b8944a4fe033dbb3030800d5a34c8280bcc6733052405b"
+  },
+  "pc-2010-hl-q10-c-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "observes sodium reactivity with water",
+    "cardSha256": "abb5e33168ff8f985be1c2774e3a80ef0cee0ab811119ae6b09005ea7d4f8917"
+  },
+  "pc-2010-hl-q10-c-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "observes silver reactivity with water",
+    "cardSha256": "ebc30e56b286c3b511529557f1b2f7cbd78edfe837c962676dd936618a3b5eb3"
+  },
+  "pc-2010-hl-q10-d": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2e1a696f660defa93be90c0b92293b9b01c3d524c42791f1ed0561d685368ce9"
+  },
+  "pc-2010-hl-q10-e": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0793a76ea055321da120041c9c75e906283e6d543a9752e5310cfcec07da8f54"
+  },
+  "pc-2010-hl-q10-e-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ce05f3eb61e9c6af1a55be04824c4f1547d65b921f6cd4f1136cbbf854d0d1dd"
+  },
+  "pc-2010-hl-q10-e-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "49911e5e77a0f70cfaf88ec2da852828764295f41f2086ecd7ff1301aa031107"
+  },
+  "pc-2010-hl-q10-e-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6a86281c979621b9c4eb75fdc4a6023fe9a6bcdc8e51bf9248e902bd882ab9e8"
+  },
+  "pc-2010-hl-q10-e-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "36e72ec3594b24e1b08ce1ed06b71edc0c943e4f1b53cc57c2cce784ccf5a07d"
+  },
+  "pc-2010-hl-q11": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4d7a3d8784e1133a5349a8dbc94c4bbd0c89cad18cb5b0e4a7beb587f52f5f3c"
+  },
+  "pc-2010-hl-q11-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0c2ae3ac6b422ba6dcb79ed62451c1bbd3e569068a5c967756cf4579784d2d8b"
+  },
+  "pc-2010-hl-q11-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d569b580db4cb9bf11c359c8a39c3e9fc5ac624eb1cdf4d173c34c28f44da31e"
+  },
+  "pc-2010-hl-q11-4": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "961c1dc8abbd06d8db0ed6451cf81151c0e9d1db155e95538e0497e89c300dfe"
+  },
+  "pc-2010-hl-q11-5": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d754aa7a8392a75b24e335ab51068bc9d5f9c3fc9f62986bf8d51c1036877cc4"
+  },
+  "pc-2010-hl-q11-6": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "79790e6601e10d11e759590ffbbe5a39ac3c77f42c649adf638dc7195d772eec"
+  },
+  "pc-2010-hl-q11-7": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8e3838911c0adec56c1043b71f975189db41ebea392a53f04008805f6ed40397"
+  },
+  "pc-2010-hl-q11-8": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "04b51425c918b90c71ec6a8deabfaadba3bc1ad4d37ab9c5f1a8d26164592936"
+  },
+  "pc-2010-hl-q11-9": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7fe2ff75400c8eff0f4a432fcbf82b089baf7919c5f2d54fd5dd5d519063fbc1"
+  },
+  "pc-2010-hl-q11-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8a62826ba42397a41202c188eccb5a8a51378c822cabbabd26ab974c23deb24c"
+  },
+  "pc-2010-hl-q11-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e236a265bab27d540f758b0b09985ef91960c0d852294ffc34704a88c3018367"
+  },
+  "pc-2010-hl-q12-a": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "defines electronegativity",
+    "cardSha256": "9856fe540e277d4ccf5bd8b0a52ff9139e2874c1dfe66eb3b9334a1ad8601555"
+  },
+  "pc-2010-hl-q12-a-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "explains the periodic trend in electronegativity",
+    "cardSha256": "8e98b78412c75bd2473fc86f729706d1d97d9b23b8473692b981532438a64bed"
+  },
+  "pc-2010-hl-q12-a-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a69ed3e84535251bc1f8b6cda0c08a5174dba9b27b95647edf6bf54956265b74"
+  },
+  "pc-2010-hl-q12-a-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "487a678d21ce21340902670dd1d85510dc574e8917da02c54ad4e97710b8a383"
+  },
+  "pc-2010-hl-q12-a-i": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "predicts bonding from electronegativity values",
+    "cardSha256": "c42dd23facb5af597fc97c16d53fe7f505e65edbd7fd3c98108c86cd0970aa29"
+  },
+  "pc-2010-hl-q12-a-ii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b745bdf3e8ba3d8c677a274c016b6ad8a5a778fa8a74ec4123af74d8ebed7c37"
+  },
+  "pc-2010-hl-q12-b": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "draws bonding in ammonia",
+    "cardSha256": "e9734607d1e0d35fde5ad3f8c982b06384b0946cd2aeb50098a75565f5e1a88a"
+  },
+  "pc-2010-hl-q12-b-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "explains molecular polarity",
+    "cardSha256": "ccd875784487fb75b47aecf10dd31cbcc3d21b8a77dbd8b2b87a7a4437fa51ee"
+  },
+  "pc-2010-hl-q12-b-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "compares molecular shapes",
+    "cardSha256": "7cce1686e0fb4e3fe3036c86939151ddf34a0c0939b95e76a80a06f2c85408c7"
+  },
+  "pc-2010-hl-q12-b-i-ii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "explains molecular shape and bond angle using electron pairs",
+    "cardSha256": "201289731474e074109833e4b345f1d0d19b433adbb3c15f179fb8799b02c24d"
+  },
+  "pc-2010-hl-q12-c-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates amount of reactant",
+    "cardSha256": "4f313593338f36f2fb872a8e246a03d2caa12db5b6b7c9480440051de5581c18"
+  },
+  "pc-2010-hl-q12-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates gas volume by stoichiometry",
+    "cardSha256": "647a8423d5d108b730fe4036154a84daf22ebca85172adf2e073796622b5f6e5"
+  },
+  "pc-2010-hl-q12-c-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates product mass by stoichiometry",
+    "cardSha256": "8f87009c469ade1872a215daab37693fab7eb01c54181791c54668c850e6b840"
+  },
+  "pc-2010-hl-q12-c-iv": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates molecule count by stoichiometry",
+    "cardSha256": "1a5f0e21f077a5243d7127d2640134ed477fbadba13a9f963e712d25b84922a8"
+  },
+  "pc-2010-hl-q12-d": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "states Hess law",
+    "cardSha256": "3eb6773973354d864f20d121404c8bf7c95f8dc91c56bca68b774d240017271e"
+  },
+  "pc-2010-hl-q12-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "calculates heat of reaction using Hess law",
+    "cardSha256": "4d666d89c7788a9e7d6418f5be1b9d3c4f9a03fcec532d790849e4847905df9c"
+  },
+  "pc-2010-hl-q12-d-3": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cbe8a2a94a65fb4b3aa4085c9b0b536bc84847602cc278541167b4cb866cf955"
+  },
+  "pc-2010-hl-q2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0dad3c09c7783680b10f5792e050973ebfc1c68424bd8c3593b473e10bcabad8"
+  },
+  "pc-2010-hl-q2-2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0e61d3fcb039012911d19c6d4f38020f591b0a2911bd729947e14cf6ae886242"
+  },
+  "pc-2010-hl-q2-3": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3ebd8b76fec9ce8079d537e9e94967ae257d4fba4b2aee2a894650be62c281af"
+  },
+  "pc-2010-hl-q2-4": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2a6eae3646eb5846f13a9e7fcca1ef01c1ea992d64bf64ca9e928be91f19928d"
+  },
+  "pc-2010-hl-q2-i": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b1f894a5c1765d08565148ec7129ac9c9988a6537a25a1ba7c895a32c395c7c4"
+  },
+  "pc-2010-hl-q2-ii": {
+    "headings": [
+      "p-pressure-moments-gravity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "24b754a940b6d611a3acd59875715add0f08f520a31c50df6e1d10bd316eee50"
+  },
+  "pc-2010-hl-q2-iii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "71c93b2a9931a7125a285da383fda504682c27346a935dc04cdd1c56dd896df3"
+  },
+  "pc-2010-hl-q2-iv": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ffd35e300b48c69937725098d5ea8d961fbc902c56e4c71724d122e6192873d0"
+  },
+  "pc-2010-hl-q2-v": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6ce288ddaa91ad2d42f5113a49bf83feae8058df530168ba73075d6ae1b548c5"
+  },
+  "pc-2010-hl-q2-vi": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "064d2a78a1239259df508e0428ffb7b5b1bc816c37fea1c6b2698b035a4a0296"
+  },
+  "pc-2010-hl-q2-vii": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "calculates projectile height under uniform gravitational acceleration",
+    "cardSha256": "aeaa22050dabc09355c0cc49870d51f78b2098523c4db11b04f546dfba5837b4"
+  },
+  "pc-2010-hl-q2-viii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "64a1f6ff8c1d437404330d42dd5cb4dd83eead2e118b162f39a41cf495ccdfd5"
+  },
+  "pc-2010-hl-q3-a-i": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b55c1fa5e95c88d36503c15ee37f5083eaf44687eb2323f145257b77630580a8"
+  },
+  "pc-2010-hl-q3-a-ii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d4ac6e5b7ce30511f5c49520de9ce82bd07682d3f07b5dcbfc81721468641c4b"
+  },
+  "pc-2010-hl-q3-b-i": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ae6fda2a3c94b3c2c89899c4d9cbb346d51c1832514a7e67812288bee6dac080"
+  },
+  "pc-2010-hl-q3-b-ii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5fa29259f157bb6897c5e5804516c28bd82764f99c9ee27ffc084ff8d25cce12"
+  },
+  "pc-2010-hl-q3-c": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "distinguishes real and virtual optical images",
+    "cardSha256": "f4303ac96b8db7370369bcaebd265cba241fd606f1087bb2ca661fbf6f9c05c6"
+  },
+  "pc-2010-hl-q3-d": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5fca4e06edf1a1a5bb06e063cbdb424afc7c918114780843ef3963f573aaa84b"
+  },
+  "pc-2010-hl-q3-e-i": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "916d21e0b7caff331182079c588bf236ff3a4f28d7b2c70b82a160c1e3e6712f"
+  },
+  "pc-2010-hl-q3-e-ii": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "calculates magnification by a concave mirror",
+    "cardSha256": "c469fcdbf4de9d31f4d308d764c92c81e9305e45cf9e329733fa8ddcf71e1eca"
+  },
+  "pc-2010-hl-q3-f": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2c080bf3bf369d8dc8ea09da01fa8a0cb8404d407db87b64d24c8488454b937d"
+  },
+  "pc-2010-hl-q4-a": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fb8c6063fbbac9216682c946beac054d19bc30eb12cb202b090aa09db8550d47"
+  },
+  "pc-2010-hl-q4-a-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "efa55906492a66fd14eb425b651f988ce019f2bfda2595fb7845d328c3c9034a"
+  },
+  "pc-2010-hl-q4-a-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9fb41a3d4f563c37256f81b4d02ed018cfb34696759dc74b2261887a04de114a"
+  },
+  "pc-2010-hl-q4-a-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "98c66ecf2300a205d8f1b8e12da22b8e5569fc93bc395cda0a599674d75a44fa"
+  },
+  "pc-2010-hl-q4-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "19690dbbaf3c2a6d21ebce65e2a833a344d50e9ae5d8fcfd0dfc4d11a97d2574"
+  },
+  "pc-2010-hl-q4-b-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cc593ad432a7eaecbaa41fc182132e01cad9cc92b3808ea16fdfc743de446874"
+  },
+  "pc-2010-hl-q4-b-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a32a4cf7688b60d6389ace0d0b12854b28ec3c426f7e8d7427d84a89740526b5"
+  },
+  "pc-2010-hl-q4-b-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "251d1ff9869792ca11eab71cf7fdc83d6916b0661207d8c5eac2d562cb3fc25c"
+  },
+  "pc-2010-hl-q4-b-5": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "889f5e68eac5ace02d88cb21b7f4db4a3b31f1cf0658cff3d241e7a886b6b4c8"
+  },
+  "pc-2010-hl-q5": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e4fc4cc166423e50f8bb5db99474279f66af74cc4bb3e3a9fe912789c7c96123"
+  },
+  "pc-2010-hl-q5-2": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a007298915e6c9fbba1ef7e8d00f3c62d01762a3e78f2657763deebf7e32bd37"
+  },
+  "pc-2010-hl-q5-3": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "24fc9656ab649a6543a1ff339bcf4973b32e7438127f6078caa3e960c5892dcc"
+  },
+  "pc-2010-hl-q5-4": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "02a5b31296c4f3c6919c415017d8fdbb2f6782ba100b37af84ac8948f61bcb8c"
+  },
+  "pc-2010-hl-q5-5": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c67875341cde9d3f10b1f0890472077e852ffd332d06acd2949cfbdc3de8bc81"
+  },
+  "pc-2010-hl-q5-6": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ec28992015c6ff9ff9abdfb3b3a07fa990645bb82e03f3911b8556a502af4d45"
+  },
+  "pc-2010-hl-q5-7": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dbb5b0ba8ec1de54f1e88280b690b7bcd77a3caf2738cd7ab506db41fdc3f61b"
+  },
+  "pc-2010-hl-q5-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7cba68cbdf2037f1c3f7a132cd5e458f72e4664b719835446512e45e648fe666"
+  },
+  "pc-2010-hl-q5-ii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "268171835153c59831ebc97030f72eca0682b3e66c8062c89b491962cc323555"
+  },
+  "pc-2010-hl-q5-iii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "64ab54552084379601c25c705ff8eb4fa606c6fec3a6f46da9beb5d88177ad44"
+  },
+  "pc-2010-hl-q6-a": {
+    "headings": [
+      "p-vectors-and-scalars"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1f1db9b4d02307324e19bb9e866a6069facded2714e52778cb43c0e6ddb43309"
+  },
+  "pc-2010-hl-q6-a-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "37357964ae85f40eb5912977fe4199fc05ecaa60bc157b14e75df25c512fe72a"
+  },
+  "pc-2010-hl-q6-a-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2b95a2797c1874b555ae3b4f1d2613f764aed1aced41c67e44440a9fe690072f"
+  },
+  "pc-2010-hl-q6-a-4": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5c2a422de99684935db4c0be6570f0b7556e7783fa25567e732efcb7d1f380f6"
+  },
+  "pc-2010-hl-q6-a-5": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "57a620b9791f2a5c13210b9b324f45a542678fc9b7be387f80b50331a569f0af"
+  },
+  "pc-2010-hl-q6-b": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c3a82f69904472a46522a0f0327fa232ea3e707f0ec62180a04880a6089b4d0e"
+  },
+  "pc-2010-hl-q6-b-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "27dce3d369878bfbe5a66015daa6699e12fcad169a25a82812853ac35d9074c6"
+  },
+  "pc-2010-hl-q6-b-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1efb817456d61f8ae5c53f05dfb0a113ca455ab6b4287acd5da5624490fa1061"
+  },
+  "pc-2010-hl-q6-b-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bf3874c703bd01f5561cdc4e6e8c2d063af8f377d9b0ae12db71bc4b9b87d088"
+  },
+  "pc-2010-hl-q6-b-5": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8194ed7459d14ded039ef311e980fb6a0b1cfab30fafe97cdaf0e3b31e9f728b"
+  },
+  "pc-2010-hl-q6-b-6": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cb2e3c94ee58ab6f5f47652194d3cea6871bb7d585578f57f6d149f3af9144b8"
+  },
+  "pc-2010-hl-q6-b-7": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "71cea115fbeed0e3e98b43adb6786a06ed536792257bb893b747c97629cd5084"
+  },
+  "pc-2010-hl-q6-b-8": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a5dd6fb50f994fff3cf68bed0a2bbc9b9c9a0db8c0aea7d8de52a9ea0d30d550"
+  },
+  "pc-2010-hl-q6-c": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "27cacc7c41dd1e98eedc0041bd3556b5c411e63ccb663db8129cb41b914fad43"
+  },
+  "pc-2010-hl-q6-c-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "adc85a2bb5f12722a34f460d126baf2f04edbdf5919d741aadbfb0a9a9dfcd34"
+  },
+  "pc-2010-hl-q6-c-3": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b9706796bfc7cc8a9880fe8cfda6e9bbd2b372f4762e58a3133390736a9a440e"
+  },
+  "pc-2010-hl-q6-c-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a1ef5bf1ba2b6761142cb7c9eb9c69f01a8ae46b8ed71720fc85f19b333f4834"
+  },
+  "pc-2010-hl-q6-c-i": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "74107070af6c0a5f215c097c1d548e0282e94777a9d976c7f087598223e6203b"
+  },
+  "pc-2010-hl-q6-c-ii": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ebb9fb6915b491621f17fb3d9bce40bed9f22b6645709c0260250cd6a0c97ef4"
+  },
+  "pc-2010-hl-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5ad52cb19bde94bf727a04dc2dc594bee0896fc4a29f7cbd5208aac8b35b94ad"
+  },
+  "pc-2010-hl-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d80ca6ed5a790d6209c4acb1fdadfed3148ef6fab4c2c0faefeed43f9845114c"
+  },
+  "pc-2010-hl-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e5a07ba3223bb259cffdab2999e6cce39c50627e454077ddfc492f81841ec0bc"
+  },
+  "pc-2010-hl-q6-d-4": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0175df39e9371917ad0679739667395b4c957daab08bf930461ddf97288809b8"
+  },
+  "pc-2010-hl-q6-d-5": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2d01730f5ff4c8057e806c1e9e1cb23787c636b51bbacca94cd5ee4336eb0601"
+  },
+  "pc-2010-hl-q7-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "25e9c97d43f9d03f14a4730a3334ce58994e824cb42603e587472bf0a0a9147d"
+  },
+  "pc-2010-hl-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "df329fdcb1ed9a067d06ee7820243316dfab969253ac4d8cc6a60369beaf8e46"
+  },
+  "pc-2010-hl-q7-c": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f3804244de13c2e0d816d595acf04c1b3fd0b2f1988d77ab52d3e164ed7dcbe0"
+  },
+  "pc-2010-hl-q7-d": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "20c2e34e42df110009ccddd034f935d818443fb506413f56f92147beb8601665"
+  },
+  "pc-2010-hl-q7-e": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ac9938ed77b77cf7bd07b997847b257e5f25599f54dc851b845bb58c3608a533"
+  },
+  "pc-2010-hl-q7-f": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "061c6b44528ae3d0a77c27ebb0e6a3512306fd8b82e86ef4a68034fbea064854"
+  },
+  "pc-2010-hl-q7-g": {
+    "headings": [
+      "c-chlorides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "db2c89b5294ac9f54fc69740bb72a35f6d3696fc4e45ae096360715e2f1132a3"
+  },
+  "pc-2010-hl-q7-h-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f554bd15bcbf2b2e7236054dd082074a9127914c936e535dcfd2e50671f66d79"
+  },
+  "pc-2010-hl-q7-h-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9e6e9688e8cfbaa686acd0e2df6f47756a88ff0584601a820238a4719f98fba2"
+  },
+  "pc-2010-hl-q7-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f23f9c0959145a3dc3d5255f8446c8a2994a20b50130c80c66cef719a2649d2f"
+  },
+  "pc-2010-hl-q7-j": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0284a7185df5cb9e78b805975afa5785957d63819672577db10292e19f808a93"
+  },
+  "pc-2010-hl-q7-k": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c803fc58e6fdb7843a3c31f40f023ea7ccf75f66adc7bb0e4af4015acc1c697d"
+  },
+  "pc-2010-hl-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5ab46869b68860aa117b3924cad948d26011b05254c218c08531303785fec084"
+  },
+  "pc-2010-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "writes the combustion reaction of ethyne",
+    "cardSha256": "304ad1f12f071f46abc2c124cc35cd73b51115e0bf2c6634814e617cf47aceb3"
+  },
+  "pc-2010-hl-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9526247da225ebf2edd2b06c6f979270e7dfbeaf7aed95a185937e8fbef71b53"
+  },
+  "pc-2010-hl-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "51a665cda1c304a938e19dc9d7da16db950d5437df30b99ee1e309735cc63c53"
+  },
+  "pc-2010-hl-q8-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "02bf74dbc4d09449e9de796ba7ee5ae41a9cdb305405a57ecd439ac5c7f480b6"
+  },
+  "pc-2010-hl-q8-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1788126358b93def167646f1711b68eefe30b6817043f078e59c3f9877913719"
+  },
+  "pc-2010-hl-q8-a-iii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c1c57cd4d9f7d58f23f1f1b0baed94534c801599953de4fb6d7604568c8b84e5"
+  },
+  "pc-2010-hl-q8-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6b4a07c111dc81982adaf02550bcf1bc69c82894b981a68fd50f19f261db59de"
+  },
+  "pc-2010-hl-q8-b-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "describes a flame test for an atomic emission colour",
+    "cardSha256": "9b18869fc5c424795341500640bc2482ab6fe80654c335c50685c6517e41938e"
+  },
+  "pc-2010-hl-q8-b-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5c19d3bab8af86303fcb4136212f6ffba86204f069acc767ce41660c8fafbbeb"
+  },
+  "pc-2010-hl-q8-b-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ac0c83c52c3e634194a6436db5e3930a98924fc4d6d50a9200d20a5f64077b8f"
+  },
+  "pc-2010-hl-q8-b-iii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b43b9bfc8c61effa01b9869e08576fc353f604916f421315836b7401e48f284e"
+  },
+  "pc-2010-hl-q8-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d5c42b66dd99c0d265c333eba7953a37f15aa4f6bfcc4d1e5e56eda6b30a1528"
+  },
+  "pc-2010-hl-q8-c-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c2015773d88fff714352906fd274700e4a3748298b44ba8b5a88c154101a649f"
+  },
+  "pc-2010-hl-q8-c-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cf6708a6a2a9c220634b70b75b7cfaf7aa881dd3b7de00efdf7b74bdafaeed47"
+  },
+  "pc-2010-hl-q8-c-4": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "compares transition-metal electron configurations",
+    "cardSha256": "22736c9ac84e6b969106ee85ae4e26e56e7d88ed305c2bf894580349ade96570"
+  },
+  "pc-2010-hl-q8-c-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a29a80552f7fd8a8e44a24ded1b84533851456b3a7e59b3e905148478690633e"
+  },
+  "pc-2010-hl-q8-c-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c7442a792f26a3b0cc13b78cf0e708700b562ff7acdd8e5042e8eb04592f9246"
+  },
+  "pc-2010-hl-q8-d-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5ef9a74be10920d36226d9e1182305e8b1f670e6cedeb8c3bb6b26780ab36ca1"
+  },
+  "pc-2010-hl-q8-d-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ce63d52ecac9e9e0b8206030498157cc8a75f20fc955270e13fb539d07729d4a"
+  },
+  "pc-2010-hl-q9-a": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "852e92f5b7348718dd57dd3f575ec097beadb1ac71c14549873e2d39d9bc240c"
+  },
+  "pc-2010-hl-q9-a-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fde04b4532c1b978620ce7b1e342c664fb54e2ecd789872bf5969b20605c0f5e"
+  },
+  "pc-2010-hl-q9-a-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "38e758a8dd3c12a3ae2f582c856e2db855bae5fc033179083eee2c303c637fed"
+  },
+  "pc-2010-hl-q9-a-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "716fb2c9d084e5adca467dc8594f0f35d54427c88e41b08d5939d1db5dc8d7ba"
+  },
+  "pc-2010-hl-q9-b": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "206682b095f720a032d81c80bd26a363311aa9e77666cf4ed2bc340e6f734217"
+  },
+  "pc-2010-hl-q9-b-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1f46b94a92e1d31c27eb24afc1ed71091f9bbed1bb02dfb59602fa579034a6f7"
+  },
+  "pc-2010-hl-q9-c-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a23523fde4c3d8e03fc7f7a84351bef392aaa2410c11ee2b6cacb941f0192710"
+  },
+  "pc-2010-hl-q9-c-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5da6fc7ee6388f629e3caf95dad8a1eea365fdd69d46c4b2628fad3f7f305293"
+  },
+  "pc-2010-hl-q9-c-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6b5143996f245db44b1bd8a9eadf8789ba79de4e7b8f4d637c488e038eb3203a"
+  },
+  "pc-2010-hl-q9-d": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "48c2b5525cd1a56fdf4b7e88c899a481551ee1ddb663c66c4fcce6c878686d07"
+  },
+  "pc-2010-hl-q9-d-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7c645b58152111ccc4f8e5f0722c8a40f252e6b4a922487bb7e921ed3119865d"
+  },
+  "pc-2010-hl-q9-d-3": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "164518576bdd4c8fb2d034817071ceac6e207d42cf36014ff25b49e3e25966f3"
+  },
+  "pc-2010-hl-q9-e-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "69406b32e08c50ff348c81293f7bbbe4a78d75af23bee7a9c1ea5f7cbb4275c5"
+  },
+  "pc-2010-hl-q9-e-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "32c0328ac226563d806230c8528e0e4741a70734edad5dd5e940acb8a064f2e5"
+  },
+  "pc-2010-ol-q1-a": {
+    "headings": [
+      "p-pressure-moments-gravity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d0ac65fc46927a2baa54e2a87d96c8f87455ee1966bca92ac79e353e84af6292"
+  },
+  "pc-2010-ol-q1-b": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "18e4643df0f6bceacb70cb483024a520216acf106a52771325847df85371ba06"
+  },
+  "pc-2010-ol-q1-c": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "46f2322828fd80b662d0bacddaab7be7d269b26c058962537c0194cf10effca1"
+  },
+  "pc-2010-ol-q1-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2a5047014e21cdc0c6bebc570aa1cf2a764e5495d63ee215f25fe0ff4bfa6876"
+  },
+  "pc-2010-ol-q1-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c6e62462cd2f0be909bfe169d930a4f3e4374902081888fb92c5eed7369fa764"
+  },
+  "pc-2010-ol-q1-f": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "75c313043ab465ece94c3ee248989678170d11abcd2012c3822ddd8b1e33f95f"
+  },
+  "pc-2010-ol-q1-g": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3443d528d88658d65dd3df006b3d4bdfe29cd3939d14b5dd2d7c2abb4bca2005"
+  },
+  "pc-2010-ol-q1-h": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1ad33de370391e2b49738c80bec7862c13ce7a9c42b4708807c85c78775883b1"
+  },
+  "pc-2010-ol-q1-i": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "21072dd3927b8fc3c1cc4b751a9744b7f6cbaf739fa2530e0b5b0bcef49d0da2"
+  },
+  "pc-2010-ol-q1-j": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4e901a16ba8211ab99346f0c9ffa7bc539f6fd40cbe68205d971b006341e8bef"
+  },
+  "pc-2010-ol-q1-k": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "294140effd3932787302f1a88ada0a8980a50ff39413b1bda903a8e2a371a66e"
+  },
+  "pc-2010-ol-q1-l": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3e0f1e3e4312c1e7870f6fbd99f374ce3f17f6b26acf31880b03ef465bb10566"
+  },
+  "pc-2010-ol-q1-m": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9edb3577b067d0e94ecc5a53f14d148211aff391156829a55d5fa6bdbbffe4a5"
+  },
+  "pc-2010-ol-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bf7484783b7d6db0f284662aecd821d335a228e1858e7257e341fb04d49bd2b4"
+  },
+  "pc-2010-ol-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cde92c3d06da9077e4483cbe79d668132b85a3abaab87524e0054f28b5e95d86"
+  },
+  "pc-2010-ol-q10": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e582175acbd8a1efde36d4761384d42c0ec64dc4a9caa595832a2f1b8b725ea7"
+  },
+  "pc-2010-ol-q10-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9ccd896b74b5d7f565293ed808e1aabfbf542d8778fc606ed2da7e1159110594"
+  },
+  "pc-2010-ol-q10-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "884f520fcda806076b04cc1ad38919590c2f8426d63ce8f6d86ec2366c299f36"
+  },
+  "pc-2010-ol-q10-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f3f57d2eda198465d0b2bf3d83c60431e118a4bc8b8ec6307226aea463e35603"
+  },
+  "pc-2010-ol-q10-iv": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a460a6395cac43b7ab660d2264ba628191648140e9aba13f7f22d6358d8ff795"
+  },
+  "pc-2010-ol-q10-v": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7d2d8fcc08a6293aeb26a0d98d04fef9f4ce8fa1dcf6257b333b544371b8fa8a"
+  },
+  "pc-2010-ol-q10-vi": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2e8bd89894f9c8932550ec4fda5a819c189b344ae4aaae6ca07eda99997707ae"
+  },
+  "pc-2010-ol-q11": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f1a2a04fcc4dffa913dd22b46e57c556e4571b8d55e1574cda0b67ce876e2c65"
+  },
+  "pc-2010-ol-q11-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "baffe982c85a16e80a05140e48dbdbf1aab6aa7ba1a5f92552e895a3f2e53c45"
+  },
+  "pc-2010-ol-q11-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fa28caef9870981f6f3bc328cfdbc610c8dde5e16d9c75cc35849d0e492e7059"
+  },
+  "pc-2010-ol-q11-4": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9aa4369a91227aefbf925413a1bdb448307deefb1ca5fdc8896c03d30ef0491b"
+  },
+  "pc-2010-ol-q11-5": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "describes the test for hydrogen",
+    "cardSha256": "d05ef2a1d0f8f7e33ad01220fff9f5767b4317b741a947a52dbdb448e690662e"
+  },
+  "pc-2010-ol-q11-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "draws the molecular structure of ethanol",
+    "cardSha256": "f21f2cba49bd2924c50306a33b27104f3acecad8b650add1630f22ec9816a939"
+  },
+  "pc-2010-ol-q11-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "draws the molecular structure of ethene",
+    "cardSha256": "27c4d978cba14e516de8acf1e7971724c800c37cb9ccdb48095ed7c51d8eff4b"
+  },
+  "pc-2010-ol-q11-iii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6f2724c7052bea7a99b88cd1d39201dca4e7f5c9ab0d10c1a058ba4a6aa13f01"
+  },
+  "pc-2010-ol-q11-iv": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "describes sodium at room temperature",
+    "cardSha256": "f5b1ddfb00347a6b7edb90bf3098335af1b017c1e53cb2aed57b98d7d7b82b4d"
+  },
+  "pc-2010-ol-q11-v": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "calculates reaction energy per mole",
+    "cardSha256": "873a69ce32d4bb102d2bccee91c0c029a5d0be1683ace6d8a1f374446bb0f5fe"
+  },
+  "pc-2010-ol-q11-vi": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates gas amount by reaction stoichiometry",
+    "cardSha256": "c862576a49a7af13cbacef239e4bb0290052ca411f0d9f7bd6a4fb1bf9cc72bb"
+  },
+  "pc-2010-ol-q12-a": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "defines the mole",
+    "cardSha256": "8f045402189b356ece416a540c68065c966435116fae7015c259d19e9e4adfa8"
+  },
+  "pc-2010-ol-q12-a-2": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "describes how to accelerate hydrogen peroxide decomposition",
+    "cardSha256": "445524322ad3b2ed5a03b20f148a1b642b97a36752ad173c7a5eb6971f288f07"
+  },
+  "pc-2010-ol-q12-a-3": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "describes the test for oxygen",
+    "cardSha256": "aa33d4812ed662722fa22976e6b151db41332b5c8edea2b9e895cb6b69270729"
+  },
+  "pc-2010-ol-q12-a-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates amount of reactant",
+    "cardSha256": "8b0ed2454852f7d2f9eb11634d3eb68ddc031ea48358f2a4c1a642fedf045d30"
+  },
+  "pc-2010-ol-q12-a-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates product mass",
+    "cardSha256": "03c25f9f89f650d00595375b7e44636544da320e4a27fe1985821b89f38c4389"
+  },
+  "pc-2010-ol-q12-b-i": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b2a935899218cb55d0de2ca09f454c0d5a061da18a6d40e6c69c455dae9d4d0b"
+  },
+  "pc-2010-ol-q12-b-ii": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "91036ce0715de2b0e8abca014c919db6b971ba604a97089260b4e57dfe06fd8e"
+  },
+  "pc-2010-ol-q12-b-iii": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "eacb33964af3ad02cfde36074a2b6d4ce2dc4f8efd29358b590fcf2d047299de"
+  },
+  "pc-2010-ol-q12-b-iv": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "84d811ddab3ed02d2f3fbe9449daf9afff1aff437e231795e6786a51bb6f624d"
+  },
+  "pc-2010-ol-q12-b-v": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "de16dd7030f600defacd64352a49791bef72841c27c0ef3be44cada75c77a5a7"
+  },
+  "pc-2010-ol-q12-c": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "defines oxidation and reduction by electron transfer",
+    "cardSha256": "3f47e3eddc5301bb6d91ee824b19c060bd59c62d4487e61af9b40257b4bf6302"
+  },
+  "pc-2010-ol-q12-c-2": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "identifies species oxidised and reduced",
+    "cardSha256": "59ddc4f2e64ea1cea41d6a643591aeb2db0716ce1e57c98c82ff92be1070beb2"
+  },
+  "pc-2010-ol-q12-c-3": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "describes the colour change in the redox reaction",
+    "cardSha256": "1b40261ecb9a36869d996d54426cbd04a1fd36cc2f7af511131408ad0c6ccafd"
+  },
+  "pc-2010-ol-q12-c-4": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "completes the chemical reaction",
+    "cardSha256": "9eddf73da53921207cd855b42fa64ec3fa0ae4e195583c911bdf8d8654605f52"
+  },
+  "pc-2010-ol-q2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3e07e81c8e7a25c74c33894e93a4b2e59a35768d72e36865bc73fb8dd116264b"
+  },
+  "pc-2010-ol-q2-2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3dab0998ecfee5e976cc8a15d083799324b69ae3416c177d430f9a3d008260f5"
+  },
+  "pc-2010-ol-q2-i": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "199fdb457846d864f9e53e0957979532be78c3cb2597e67eff76aec086b37821"
+  },
+  "pc-2010-ol-q2-ii": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a29d45adfcf3357ea0c752fe833c8336a3b287f1f97890d0ded15b421882e3d1"
+  },
+  "pc-2010-ol-q2-ii-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "746576f0e10d166e33067d21306f58bc1f5c7ec24d01923b0391e3e5889cc64b"
+  },
+  "pc-2010-ol-q2-iii": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "38a8d6db4f27e03b712beddffcc40b07b4fa19866af26a6fa3627e41ad980945"
+  },
+  "pc-2010-ol-q2-iv": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d4c102476ace5754cfbb913ac29c6322ce4c1bb912cac7bb8a42bf6284a1d1d4"
+  },
+  "pc-2010-ol-q2-v": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ab598960aa423c0506685fa5e924e388d3b7476e13d8ba0fff3841be4dabb346"
+  },
+  "pc-2010-ol-q2-vi": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bc9a955bd570b23da89d3159e809d8cc119e1727174f78aa510357c2b5655913"
+  },
+  "pc-2010-ol-q2-vii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9490be8745acc6b97f1a9165e8cd74e13c672a549f59174417b08f5d7737db60"
+  },
+  "pc-2010-ol-q3": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b3e359e0d708f3a597f458864591305e2cd480b9195d99a5005273e284c3d803"
+  },
+  "pc-2010-ol-q3-2": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bf0d065d5fbc1408ba45c1c147eb03c832c834e80b31ab3049714d95e87acc22"
+  },
+  "pc-2010-ol-q3-3": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cb0a75c0e105360c6143fbdb7567528ec3e6465457d2609a320e12f5ab01dc19"
+  },
+  "pc-2010-ol-q3-4": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c39a354e72de2640ad71a906fa7d703a636461abe786c96cd6b3f5d3be94c273"
+  },
+  "pc-2010-ol-q3-5": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a27d38466e7f2f8b29c36cea298187b3dc810c7306a3a59290bb0025b29b9198"
+  },
+  "pc-2010-ol-q3-6": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "75ff2eaabf50e2f7098e08ea850b259dcf58c4d0db748dc23fab63f4ef050994"
+  },
+  "pc-2010-ol-q3-7": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "64418697c46e64e1e01fde44efccb56b9d63afda834179b96ac608f2f978573d"
+  },
+  "pc-2010-ol-q3-8": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8db75923b6c1805f679de17537fee98f04f1947c29f93cd62975c2a7063b5ac5"
+  },
+  "pc-2010-ol-q4-a": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "312021e0b20e70d89783b4ecafc04b57312703e043a74805a590c66584981b8d"
+  },
+  "pc-2010-ol-q4-a-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3a96e83ffb0b464b2c42ccf46a67d23276a3063befbd57cf9c130c98e39a014e"
+  },
+  "pc-2010-ol-q4-a-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "42879f6d449c84485c65b97ee7bdcda893a602a0d29d82cba23a3bf5a38e50ce"
+  },
+  "pc-2010-ol-q4-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8cd393e2e4a517aef2dd98a2e00c046a0f4f582929e307b01cc5e54daf31d147"
+  },
+  "pc-2010-ol-q4-b-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a4fb83a09bde38fe3543103a986de1205755cbdc1c7d8f7862d30a44fe901351"
+  },
+  "pc-2010-ol-q4-b-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "039b957f577ad1f2498447a534e0bbe75b3c879d632e846e1fd5f97307d4cc58"
+  },
+  "pc-2010-ol-q4-b-ii": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8b2b21763d0266bdd430818fa1e5a5e65fa14ea6cca39736e56fd0cac5914dfa"
+  },
+  "pc-2010-ol-q4-b-iii": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c93176f3f258b5b13689d6b8e977054fde81c6b9b0e90602580aaf5be2e79c98"
+  },
+  "pc-2010-ol-q5": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5016601c14d22d9e6aeddb1e59e5250d5bad9ddcb395d5f7c89261d35ed454ef"
+  },
+  "pc-2010-ol-q5-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "36e11cdc85b4566d9669385803394841c84de6c74dc0e1630e6081ecc5ac009a"
+  },
+  "pc-2010-ol-q5-3": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7a18af7634dd5907e5bc79b9ec14cdeb50632d5f33257a7d59bac3d73229ce0f"
+  },
+  "pc-2010-ol-q5-4": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fe3b25201eede58cf28e6bc16ffb3761b2c5d60881c54df8b05b50eba13c120b"
+  },
+  "pc-2010-ol-q5-5": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5c464c33cd5a42c8a8f966a91c1de02322a86680a52d84318d758a326893f11f"
+  },
+  "pc-2010-ol-q5-6": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c6ceb535361ab72392f316f4b4cc66b0056ca854c5663c975efde3585df2da85"
+  },
+  "pc-2010-ol-q5-7": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3b7e053f4ba96215f42bef976a1ac38255e2d331b3495afa7a62b53c963b7cac"
+  },
+  "pc-2010-ol-q5-8": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2f1ee34707cc329232163cb60ae1d2d6cc4949dd29773c033ea1bfb490a7b074"
+  },
+  "pc-2010-ol-q6-a": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "21ce830b92a5fca4526b8e58b161aa16b79d895e3feb636ff685af3d8169d58b"
+  },
+  "pc-2010-ol-q6-a-2": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e2ba2d33227a7ff5ee2cf4350a45daa8bf9be2b8098bb106482f6366bb1c2b18"
+  },
+  "pc-2010-ol-q6-a-3": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4cda75066d58a9b7877a2e068c4e77e610e8e7a3b8d728f5842c8977912af42d"
+  },
+  "pc-2010-ol-q6-b": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fb04fcc16e25846c4c5b0d9984463990d3d728b8401c9ead8b1c82f9686387bb"
+  },
+  "pc-2010-ol-q6-b-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cfda8906a382219d1b3318689269f8adc809b76b5915827063757e7b2dc3e418"
+  },
+  "pc-2010-ol-q6-b-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6cfaef0b22935475095925e2f47c42c06bf75f011586e0bd29c0414a4094bb62"
+  },
+  "pc-2010-ol-q6-b-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fc1e2f1cd5d3914fad97569a835a46c2cee1dfa0ccbde9003fa76d03f54b44cc"
+  },
+  "pc-2010-ol-q6-b-5": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8e4bff1a57d199cecb0616b8847da67a968826b23ad0fe734477338e283f88d6"
+  },
+  "pc-2010-ol-q6-c": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2bb8b5aa6245886d2a0e7fffe62a3aa9ee96d866847a4495a539d9f8f394743b"
+  },
+  "pc-2010-ol-q6-c-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f12f78b41bcdd96652967bfc5000edf895a451e7b0a6dae3e114510c4bb3af5f"
+  },
+  "pc-2010-ol-q6-c-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b533c311adcefd954b323f3af1dbe50fb5a201188919c97fb50379dffe776252"
+  },
+  "pc-2010-ol-q6-c-ii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "da9b0c71abc3c54f2553dcf66423f67d0b6ed4f7e08bfec351ddc17e4bc6c018"
+  },
+  "pc-2010-ol-q6-c-iii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e2df76002d51079e18629bb089493c11a378a752d8936e13c89a9cd85103de8a"
+  },
+  "pc-2010-ol-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6d7e43bfb35cb44bb2754f20fac17a06aa4034479f31ad99365c5b0c0828aebd"
+  },
+  "pc-2010-ol-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "44d644062ca2162bddeb40249ee73d5ce0315f367e8d9616fc07e243fc931e68"
+  },
+  "pc-2010-ol-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e23212b7ed11f16ec2d988309dc8b545c6afebc2bb495fc0014cd4b5b096b8f1"
+  },
+  "pc-2010-ol-q6-d-4": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9871b64bae5255aed3afa785073da8ae6bffcb2ce2ba5d2d516bade7f35936eb"
+  },
+  "pc-2010-ol-q7-a": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "identifies bonding in an ionic crystal",
+    "cardSha256": "ef2d0a9e52579cd6943716bae374ed013a212d44c6ff833c08955cf9de4fa05b"
+  },
+  "pc-2010-ol-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d79b7637032d09a91134884039d2ef6d30a1bf819fa832f017fd27f303306057"
+  },
+  "pc-2010-ol-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "634faf5bedb7b81b6786238bdc7bc4380ab139f73d421e19be5c863b5c4fd9fa"
+  },
+  "pc-2010-ol-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "identifies frequency in the quantum energy equation",
+    "cardSha256": "afab3cabb44eeb98bcadd85b9b1ac9e31accdfe1a5c080dffeaec53de7d19caf"
+  },
+  "pc-2010-ol-q7-e": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "explains a high electronegativity value",
+    "cardSha256": "e1bf910c8aaaf4687be06bcbfc098536563036bd86a5706c1a8e4047577dd631"
+  },
+  "pc-2010-ol-q7-f": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates percentage composition",
+    "cardSha256": "027f4f39ed851761e1a4021b098676d0f74dece8ee4e512a7951214045637e2d"
+  },
+  "pc-2010-ol-q7-g": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2d7fb60f28972a2929f1266f7dafafcdb5f681ec4142ec14a486a92efd17c4d9"
+  },
+  "pc-2010-ol-q7-h": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5e8e8661607afcc5cf344a04e36932770448acd4bc80ef89bf2556e7df1d622e"
+  },
+  "pc-2010-ol-q7-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "453ddbbe46afcda6a80d164a843bebca294112dce8f08804b33b06e051d2d09f"
+  },
+  "pc-2010-ol-q7-j": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dd6c7ed04638a5b051a380d7d375d4224418717f9f72fe5931701d049ee017a9"
+  },
+  "pc-2010-ol-q7-k": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "orders metals by chemical activity",
+    "cardSha256": "41088995060956eb83e55123466bb9a21b15d4dc43cd43d4e1ce95640f40cb07"
+  },
+  "pc-2010-ol-q7-l": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "defines electrolyte",
+    "cardSha256": "e4fb8a7b85baba595f6d7edc471c1d5cb9b660c47a332ad3a7fe0e3c2823e6b9"
+  },
+  "pc-2010-ol-q7-m": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a71915ff0136ce9ccd92ef133f835c323c3bef0b7f0255ac04e33879c2386b46"
+  },
+  "pc-2010-ol-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "023cc47ba667302cf5028038413e823959c53777d1dbb8fa617509e3b8d4155c"
+  },
+  "pc-2010-ol-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3beb238b0be4d46c0cd8142dab2e2440cc78905424542bb3d59054116d9c809e"
+  },
+  "pc-2010-ol-q8": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e47783c370e5e05a906577f43f3ad728e6704421bfd7a6653373a1460e75da62"
+  },
+  "pc-2010-ol-q8-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d01f5552d80f74c1129206f906b58cec29dcd534ea09f99954df54ee0628040b"
+  },
+  "pc-2010-ol-q8-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b07a6ff0f8b63bea258436bb1dcc12b5eb0d8f5431a92dd6955287257970d615"
+  },
+  "pc-2010-ol-q8-4": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ab01a502e41105820a355dc17891a813d96be9a912b12fe9215acc1dede1a9ac"
+  },
+  "pc-2010-ol-q8-5": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c6052a7da5559151715565773c930f11302cb1eb6c30fc057ee54ec6ece1a3fa"
+  },
+  "pc-2010-ol-q8-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cd61711905ea2c23acadb23aa2b60e182482ad3bab6809713a35049361a44689"
+  },
+  "pc-2010-ol-q8-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "40a47243685214a832fecd81199f6a41e932fce00aa2f6f0a782e8605149d75b"
+  },
+  "pc-2010-ol-q9-a": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6c393fd85e7b27f7d7f83b8327ee80374c0fa721e6547483d73b6b78b89d9eb7"
+  },
+  "pc-2010-ol-q9-a-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "71ffaa400c794cd50e5ade1513983c9f8ef940ba1c01a765550d5404363e408a"
+  },
+  "pc-2010-ol-q9-a-3": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "94256becd0c657225602c431ed706776ae4f9232d8dcd7613d593d3135e3c8b2"
+  },
+  "pc-2010-ol-q9-a-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "efd279ac1376ca6972dbb697e9c7ff6cf6c69f1583aa97ad3ecaceed17daa33a"
+  },
+  "pc-2010-ol-q9-a-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e3a372d62051559199aa52397787b0fdaa926b5a744e68ffb07b5da63dbacca5"
+  },
+  "pc-2010-ol-q9-b": {
+    "headings": [
+      "c-hydrides"
+    ],
+    "reason": "identifies names and formulas of the hydrides of nitrogen, sulfur and chlorine",
+    "cardSha256": "2554a6bfb6f67e314d9613acfb193859bc07d96e08bf43c6dda9de5325489bd7"
+  },
+  "pc-2010-ol-q9-b-i": {
+    "headings": [
+      "c-hydrides"
+    ],
+    "reason": "identifies the acidic hydride among those products",
+    "cardSha256": "e4f3d1a8b049209f76523660f98da07562e039d955e166cf99f06e9acfbdd88d"
+  },
+  "pc-2010-ol-q9-b-ii": {
+    "headings": [
+      "c-hydrides"
+    ],
+    "reason": "identifies the basic hydride among those products",
+    "cardSha256": "05397a0d95121d208d75a10562cd168c4521ef121c5c9a1fb87c4c26553699c6"
+  },
+  "pc-2010-ol-q9-b-iii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "states molecular shape",
+    "cardSha256": "39ba4b5627559281daead59c39b446cbc1cf8e4252fc22449296fddfd3e0d82b"
+  },
+  "pc-2010-ol-q9-b-iv": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "draws molecular shape",
+    "cardSha256": "8be8ed889706eec3fc3e07cbd8c8211712fe2b79a7cd3ba8eae834a512fe457d"
+  },
+  "pc-2011-hl-q1-a": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "31ee38b6c5424b956fffc853c071dc472256ff5e059c057e0483154544ca8539"
+  },
+  "pc-2011-hl-q1-b": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1db4ef483ae8bc1cec43b93fccd1b08d473bc2d04a0c5590d714e1d4aef5d950"
+  },
+  "pc-2011-hl-q1-c": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "431bf36f964f4d47378086838f201b9d7131ca61212ae864510f87af13a4a6a6"
+  },
+  "pc-2011-hl-q1-d": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d58262902ede4723cff12e4680181689d691d798d509198eafe2fed59ce88025"
+  },
+  "pc-2011-hl-q1-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5356b91821367daeca0cdbc4bc4432b78329af2e4c799d2b6cef30bdbe1283eb"
+  },
+  "pc-2011-hl-q1-f": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "442f1dd261b15eb9387cf819bc8738f5f9b5fae08f4197e59c3f132c03b271e1"
+  },
+  "pc-2011-hl-q1-g": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b8dd72ef55c65eb47fb2b23a29170706101f2956e367126ff1c7db4f52f2a40c"
+  },
+  "pc-2011-hl-q1-h": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "40ab094b8a08ac3b36b5869eef05348c1fcb391f635321a004f15823a3061844"
+  },
+  "pc-2011-hl-q1-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d982c3e863ae429d496beec12bec9b4562952939e0902b7c6d3caed1a202c705"
+  },
+  "pc-2011-hl-q1-j": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "39a4861fb758be33ade9f2dde053fa0feec3dbe5558f5ee305549ecfbe55541a"
+  },
+  "pc-2011-hl-q1-k": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a9ab29c570e844245f8cb11265fa30caee6e68a3aaeec1bf62053a5d7f5e844e"
+  },
+  "pc-2011-hl-q1-l": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3ebdc8be565f9ad7eead3ed45a6d9835d4456e43e861b8e010cbf9b318b411a8"
+  },
+  "pc-2011-hl-q1-m": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4c055403c481160a38f191f5e33784e1d318a4f3b11d0114d0634a9051c3c6f3"
+  },
+  "pc-2011-hl-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1b4ba2a209b61a857b26938871ac090e1f776bab7befcef7311834d4d2516cdc"
+  },
+  "pc-2011-hl-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6fca9f4d403d89804d84641dbf1e372662d1820dd79b816115bfebe9f946dd27"
+  },
+  "pc-2011-hl-q10-a": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d051e508ab678937d8dd8731f92797a210036faf82dadf8ffdd324a656b2c058"
+  },
+  "pc-2011-hl-q10-a-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "00df92ae712daced3523754153d5fac364f97be437f34b334735a7a30bc4c647"
+  },
+  "pc-2011-hl-q10-a-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "695d4068f2e3850b8f6df49ebfd502d134cb5a9f8eeac1c49aec4fbb4b3743ab"
+  },
+  "pc-2011-hl-q10-a-4": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "observes aluminium displacing copper from solution",
+    "cardSha256": "b573ffe96fb8e881769b828fba66442847a0062df6ec958fd62303e4b498d9bf"
+  },
+  "pc-2011-hl-q10-a-5": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ca31ba36e9cc3d5e1f876c6fb83e4252c6dfb3acc52276dcaff70affd6da196f"
+  },
+  "pc-2011-hl-q10-a-6": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ce75f37de060f9a251af4da375f3e55d968d4ae611e46283607766da08bccb87"
+  },
+  "pc-2011-hl-q10-a-i": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7726a693913881fea4e7fc7b83e027f2736c67cfd5024e31ac610297c8596e88"
+  },
+  "pc-2011-hl-q10-a-ii": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "276a73718ac4e030bdf9127d4d4ec16edb61bce01b8e0f586b40e0d86659a114"
+  },
+  "pc-2011-hl-q10-b": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b5d9b4e49ec003c5c27b8bc4005908797051d3c405f2482cc247bef8e6e247ad"
+  },
+  "pc-2011-hl-q10-b-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "explains conduction in the molten electrolyte",
+    "cardSha256": "bd988acb807c4f74495ac0b64ee03e6780c781995f209d6ffe502e477195c9c4"
+  },
+  "pc-2011-hl-q10-b-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "08492faf81782001ba7a37456bda7103c4ad68e1198abd256bd6dc9ce3e3db14"
+  },
+  "pc-2011-hl-q10-b-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "00b69050da56fcb13c76c0cdbde996b4309a805a5cab0503ff7b200b7990ad95"
+  },
+  "pc-2011-hl-q10-b-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3641f41622abdc88154efd9af485a808aa0845b40dfca4c49f6a40b37f3f9b38"
+  },
+  "pc-2011-hl-q11-a": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6cf34ce8d5be9c8c99da6f209a13857c229f22ddd57bbba07f23241c08eea41e"
+  },
+  "pc-2011-hl-q11-b": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7f6791d6f98f58b3944d9cdf989450fa049b3d42adf281a9c2ee4ae0347b5d97"
+  },
+  "pc-2011-hl-q11-c": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "01581fa79f3ed971bba303812e2a57eab9b6f9175e301b16e2a65fd2df218f34"
+  },
+  "pc-2011-hl-q11-d": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ddfb7b56e7a5bdff35f063e8ea04fe2c6a492faa3f0d670224f65231f94e06dc"
+  },
+  "pc-2011-hl-q11-d-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "40785dd4a311c7d4fe3682e9bb77da03b2f4b86a72ad309061aed4686a762ca0"
+  },
+  "pc-2011-hl-q11-d-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b39b56e7a5234d45ce4b0cad902b4e2adaa99e0c1b9d972c4f152979e3c91095"
+  },
+  "pc-2011-hl-q11-e": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "identifies products of methane chlorination",
+    "cardSha256": "0718c932cd91a34fd447c9de68504113a1e62c9e77d3ab1d36d50a4052d06897"
+  },
+  "pc-2011-hl-q11-e-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "states the condition for methane chlorination",
+    "cardSha256": "4151677fb0c69e6fd06f9ae1a032dcb74d3ca2c266dd1a05c3cbcd0bac44a167"
+  },
+  "pc-2011-hl-q11-e-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a71051d17966027d343aee7c15525327daab531c438bfab9614a9c417470a24f"
+  },
+  "pc-2011-hl-q11-f": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4b543ad054515c0d8c788a476cfa3232a23f20c55047be60f6589c9d012dbe6a"
+  },
+  "pc-2011-hl-q12-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5871dbc6740bd8add50a2b1995ab46f53c60caea3d721582b175a8a1bde835df"
+  },
+  "pc-2011-hl-q12-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "93f647277f7cd747ef4178e29fa77874aaaacc1fce5a7bb8c09c1b32428d8e0b"
+  },
+  "pc-2011-hl-q12-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cab8bceca8f017afbdb34ad09ea440a9d72721fca12a05588706cc8190365b64"
+  },
+  "pc-2011-hl-q12-a-iii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "da7da5197dacd53094daaf42a31241ddb5d473b9224d2be400b94d02ad8f9fe6"
+  },
+  "pc-2011-hl-q12-a-iv": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cc12579181c2b217a5c8506c5cc83f82b87721b22884cf76bcb9cc7b3805f4f9"
+  },
+  "pc-2011-hl-q12-a-v": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0a49cdae61f284ea95e7be32e778516e582181bfc94dcdb9cc108fb7d0d54015"
+  },
+  "pc-2011-hl-q12-b": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ffbdbd573306a223503de4b17d7848be5bb99e6b2f2c02976bd122ef29ef5add"
+  },
+  "pc-2011-hl-q12-b-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6d192b6bea0b90cba5f25d716e393f347f178c98d928b9d6fa598254c32b3d58"
+  },
+  "pc-2011-hl-q12-b-3": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "34241d7d978640a99fdef4eeeaffa4aefe3fbc301b286a58e49af1d35fd76966"
+  },
+  "pc-2011-hl-q12-b-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d26f9e1ef064883517e616a8e267a46d97db948f6c28d281d8d555bf00c9cdf1"
+  },
+  "pc-2011-hl-q12-b-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3d83c62718ddd7cbd446af41fa4c286aa66a06b11cf50debd993babe2c792bc8"
+  },
+  "pc-2011-hl-q12-c-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "550607de83617935ff9350415ec5343ae5518ba5fb39ddff66d3b762f6123e5d"
+  },
+  "pc-2011-hl-q12-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "01beed60084b4e813c5ffb76f8aaa915e7e09ac195e39533ca35c90b2bf263b6"
+  },
+  "pc-2011-hl-q12-c-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates gas volume by reaction stoichiometry",
+    "cardSha256": "1028777ce948a8a6888ab5f9e7622b51a20ad31f694df3f4d666814998c63289"
+  },
+  "pc-2011-hl-q12-c-iv": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5bece15f1af04ef01d6a1fb4cb8c12eaae1557e661610d2ce543afcafdf915d7"
+  },
+  "pc-2011-hl-q12-c-v": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0d2edbf04b092f9636870e597ba820ed1a6823ee54b3ee207ad5fc6a83b9879a"
+  },
+  "pc-2011-hl-q12-d": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "de06e3c03c9c6b2d2f9cb532efc656b016e38e2f087e3390ed136d34b7b4fb5b"
+  },
+  "pc-2011-hl-q12-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c74a953fe8934704b2cfce08dee88693f0b5f47d1fc2cfa323e1172b2ed66f77"
+  },
+  "pc-2011-hl-q12-d-3": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e6202ff742f076d6f2b43f730934f664c2b16a7789ecc90cf27cf455c2fafc98"
+  },
+  "pc-2011-hl-q2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "547b63b77539fdbea943a2ada1894746ae2f21753b9827e2703881cb89c97430"
+  },
+  "pc-2011-hl-q2-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4b176893062e76327575d30aa0e237de5ac45a6d3a791bd69edba8003454145b"
+  },
+  "pc-2011-hl-q2-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ab55b5790553280f14dc05a8ffac9169227520551314673413f66f7804d00a90"
+  },
+  "pc-2011-hl-q2-4": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b439d65618f835a3969c96c009fdd715153aedd18edd657bae2ed02d47c6af90"
+  },
+  "pc-2011-hl-q2-5": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "89e04bd6ae39a2c5ef016a697c178923e0fc13ad54dec689113c52b925d1790d"
+  },
+  "pc-2011-hl-q2-6": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "249fd06188ffec6e5bd20e57a2f27f42c70b9f111ad9dcdb3a3965f2db4098fb"
+  },
+  "pc-2011-hl-q2-7": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4e32e69c8a342328e638dba7a3e68a3a0eb4846c96c419d5be8d5c4a161fa8fc"
+  },
+  "pc-2011-hl-q2-8": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3777af7fcf9ebaa00a50c5dfe5829dd79dc6e866477bf9462f8cee728a4965b5"
+  },
+  "pc-2011-hl-q2-9": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1aea5601271e72d59e7e86937c99a06b2cb7b3cf7c3e48af83b5a4f9e8dbf214"
+  },
+  "pc-2011-hl-q2-i": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "614799697a4d0371b43d5f340baef10b1a288de587bd753ce104aa37ecfd8a14"
+  },
+  "pc-2011-hl-q2-ii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "331c117b006c6435cb3b603b19508872be20e33196aede404e814d2280e5ae9a"
+  },
+  "pc-2011-hl-q3-a": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "45b72853ee70d6b58f98e8a513a0ad5e2548f5ff36e75f7f05a51d44a74d060d"
+  },
+  "pc-2011-hl-q3-a-2": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a53c39c7caddd9dcfc531a4987fed3881655b62345a847b033a9a0245b39c736"
+  },
+  "pc-2011-hl-q3-a-3": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dda22dfee9b3ccd13b7fe3bfe36531bc6641204264ca6525a5aafa946884167d"
+  },
+  "pc-2011-hl-q3-a-4": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8b2d3cff24df86d3fd4c1dee6e77efc53ad74722dfa9d21624fd169a7d42fda9"
+  },
+  "pc-2011-hl-q3-c-i-iii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "38018314f31e7c6ff81acd08b148dc23ebc1500ffaf508ecb98e59dd86f797f0"
+  },
+  "pc-2011-hl-q3-d": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "73ee9b50a400e30f27ad781b2e7ca67ecd085ca4bbbbf5b2158e845c49601284"
+  },
+  "pc-2011-hl-q3-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8fa6738e117adcba2221168ad0747f7e707ce31264dfe3de423db4e72592f529"
+  },
+  "pc-2011-hl-q4-a": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4325f355d689aba9ddf094c5a0d8cabc8137e087a7f8e0c08302b8de17d78023"
+  },
+  "pc-2011-hl-q4-a-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ff576145f48917682c64a0cad3d90cb53a72c1c57d5c5d6ec71877d9da239bd8"
+  },
+  "pc-2011-hl-q4-a-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "683688a3ffe820b343acc912d0e133e69ca980310b06f075e7cb1cbbf53c7a3f"
+  },
+  "pc-2011-hl-q4-a-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ec64f31f288e0adb884831db7521f0d7ae1f6b7147e34bf29074bd69e753d788"
+  },
+  "pc-2011-hl-q4-a-5": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fc207be4cd3b32422c381db2000b2226126264d860baaef0d2ccd2c4978daa43"
+  },
+  "pc-2011-hl-q4-a-6": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "41ee1c29ee6a9e48e792feb1b766fef2436d2c61f4b6cd79408d45f28e80eeb3"
+  },
+  "pc-2011-hl-q4-a-7": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e03cab80aa40a047e8adab86fa1e29ef3d174503eedcb1f865586554ddb765b6"
+  },
+  "pc-2011-hl-q4-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dba1e4e69023c9fbc9d8faddb5a317b082d1a03b7086a8e301ac81491351e486"
+  },
+  "pc-2011-hl-q4-b-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "48cd857553d80676c3bd8f0811714e34c290447249c29d74e91056a4f822d798"
+  },
+  "pc-2011-hl-q4-b-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1336f528e8a745d070fed9ce8a45f2c48581895a2f246d4484115c4c69e407f6"
+  },
+  "pc-2011-hl-q4-b-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4faea9e7eb6b3365d3ede66b3a563eab5b24b08de905d36ef65701e5416ab137"
+  },
+  "pc-2011-hl-q4-b-i": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fd93112958ceb12974a871d8c9c60032747a037e0318d5bc3f32ef4293c314c7"
+  },
+  "pc-2011-hl-q4-b-ii": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e78e51477b50330bcd7add3f0813e35dde99a5f60cc3eb7264937c959377bd42"
+  },
+  "pc-2011-hl-q5-a": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fdf04416421b70ecdfe7e7c78cce684a82a9438da9c9ac21bbc9d739513f6b67"
+  },
+  "pc-2011-hl-q5-a-2": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2cde10e0c283bc6e1257bfaff288262b60f0d36f2f48a88786b328a96947693d"
+  },
+  "pc-2011-hl-q5-a-3": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fc7e022b4b56e94bc72619e42bc47db9dc9edad1f36c6f3b0968f9934a121387"
+  },
+  "pc-2011-hl-q5-a-4": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "03ef459b87ed8821b6fbbbc96a4886d77e3dc468723f43827178a9c3e44ee093"
+  },
+  "pc-2011-hl-q5-a-5": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6e6f4b45c33d0f57244b6bc9876b21b414c424ee0d0abdbf77d7ab712683f74a"
+  },
+  "pc-2011-hl-q5-a-6": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9faafa7e26e9ec7d8f0fe940d872855da4efeaad01c76c517c080f2e34a3e263"
+  },
+  "pc-2011-hl-q5-b": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4e83d272de13a4af67cd9d9ffecff51dc350bd3a62c0b27ab96a235b02ef019c"
+  },
+  "pc-2011-hl-q5-b-2": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "74e1aeaa31e0b92c36cd0281e97a6071010ba23cebc98f4237afbca920d4583c"
+  },
+  "pc-2011-hl-q5-b-3": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b3db3d4596888f6981bb883bdcbea2522b970e43b90730a7e60bb2effa80fc73"
+  },
+  "pc-2011-hl-q5-b-4": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "93ad206912dcfeacb832d77ad9753a38fe3ba1f2d819199ed47d5f9758a6d8ed"
+  },
+  "pc-2011-hl-q5-b-i": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5e129bb892c0f3c29a5e9515eaa86f9bc949a7e5d687112065df30ef2acf68d3"
+  },
+  "pc-2011-hl-q5-b-ii": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "219e47c3cdea77787e2eedaf4c6c3165d9ba1d2813c3512273e453bd2456ed6b"
+  },
+  "pc-2011-hl-q5-b-iii": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d2d4fba465b0544f44c23ba0d20b4742e0b7f7e1a0a5d637d5b1f7ece954ea2a"
+  },
+  "pc-2011-hl-q6-a": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f7dabbb1ec3e9485df3a23235b110ad3ff64c4d736e3a71bf318145eea59dda7"
+  },
+  "pc-2011-hl-q6-a-2": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "be3c50b538d8e25ba1341a3262ba7713049349f518774936edd78363aa52c0d0"
+  },
+  "pc-2011-hl-q6-a-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "62e6da40fe7369f7e8a8eb66cc4ed49fc236aa6863e95255c11954bde0c0377b"
+  },
+  "pc-2011-hl-q6-a-i": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "834a86afa56691425c6bfa4f5e3766fc69c9aa4d171ef3433f08135543c1a564"
+  },
+  "pc-2011-hl-q6-a-ii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "79855ca0eb92aab0c4a528374161bb8186943eee1f375e54d861dca7db39e840"
+  },
+  "pc-2011-hl-q6-b": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b226d1e494816d907f350a2f889179a4d60b64d390a7b9849e45ae1c74959280"
+  },
+  "pc-2011-hl-q6-b-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c87d7b894ee1a6d2931081704175315a538f3528969d76d3511e8ee4ee8029bc"
+  },
+  "pc-2011-hl-q6-b-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0bd27c3718c1a83b8a984b9ac0095395dd059b992f1949c31fdf5e65e69c3d56"
+  },
+  "pc-2011-hl-q6-b-4": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a69b1467da33afe6f837e0cd671c34ef4fcb78913fe108a0a2c9e4fdfc1fb8fd"
+  },
+  "pc-2011-hl-q6-b-5": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "94c9b854741ff65f183d915aa9eb60661f52817f3c39d52e9d9f7d8dc3f91146"
+  },
+  "pc-2011-hl-q6-c": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "51d54b1cd7f3affba52c8bdfd37ace3350ab62812d91fb1d9253814e18d64992"
+  },
+  "pc-2011-hl-q6-c-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b7e9c38c6b98c651b016e07aaa5a4336fde1a557015de1b365d978082821b95a"
+  },
+  "pc-2011-hl-q6-c-3": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "46336b4e571227f923594e1a1f9a8bd7dd2a5afac285943c879c6512b3b167f2"
+  },
+  "pc-2011-hl-q6-c-4": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "46d70dc2e6c48b5fe638d500c577834bc5044db42efbcc98d3b1bdb1e9a3fb55"
+  },
+  "pc-2011-hl-q6-c-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6f70fb40a366f912bbaeba6815ec65c8cc02e2b161eb8f03cd447c937cdc9aea"
+  },
+  "pc-2011-hl-q6-c-ii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "36874b12048746d743aa63bdc8ca5b92a3a07e516a11cebca9e65b004db01572"
+  },
+  "pc-2011-hl-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9a85ebc1e583509a8569f6439e10c39231b65a2381d139386c57d796aee41ef6"
+  },
+  "pc-2011-hl-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "88aea1a8e54adb5f8b8c53c38a0345bbd67a6b72b87eb32fd0e4ba0ddb744602"
+  },
+  "pc-2011-hl-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "40135357f629caffcf97fe29de4393b08c80406506686080eaeb7c1c359c9b04"
+  },
+  "pc-2011-hl-q6-d-4": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3a741c6cd214c50980d50ea2efbbc1e374c9365d146801fc9e1898e15096c98d"
+  },
+  "pc-2011-hl-q6-d-5": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e93693ab075b98f6fc9fe502220a6e83a0523d75eab304b4141abcc3b6b13978"
+  },
+  "pc-2011-hl-q7-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "19884a25e1332d84ec8190a0dee176ee9b593dcaa38685a82d949f7570bb1040"
+  },
+  "pc-2011-hl-q7-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "246649fe19e347d8a14ffd8ba8b35345fae402c19b07a1b55a35847ec91d77a9"
+  },
+  "pc-2011-hl-q7-b": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "02b278d1a274cd9bab3d81e7af2d1c0f0f12ed5fba86e7275f74840f287feb8b"
+  },
+  "pc-2011-hl-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "06ebdcd163789fed724aba2037ff6e520dd9a275fd585765ba3c90ac478bf33e"
+  },
+  "pc-2011-hl-q7-d-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "flame-test emission colour of potassium",
+    "cardSha256": "8006a781c30abc14b8a77ff9c4f81832e10f4946f33189273fecf366dbf3e886"
+  },
+  "pc-2011-hl-q7-d-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "flame-test emission colour of sodium",
+    "cardSha256": "815e26a64d6900a4b6c773374503681f050d4985ba8b527c40b68e523b7216df"
+  },
+  "pc-2011-hl-q7-e": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "43bc54b5328b33564040dc40867b1b9b2c4820ac4711fccc83d6500f3836f1d2"
+  },
+  "pc-2011-hl-q7-f": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8ee83c6242e0431dfe6cb351342421ffc7a402bc31c792e61b2724958952cd2b"
+  },
+  "pc-2011-hl-q7-g-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "10ab16d2c853eb83706602832f40ac1a34e5a0fbb60a49865cfefdf2ca982bf3"
+  },
+  "pc-2011-hl-q7-g-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5fab16f6d31de29e42978c26e669d778730aff7fa99a66f6c358218521060cdb"
+  },
+  "pc-2011-hl-q7-h": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c646b90b55e87ee27fa293e16aad337d83cfa29472caefdb9ad598f3aab32d97"
+  },
+  "pc-2011-hl-q7-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "identifies products of the sodium and water reaction",
+    "cardSha256": "a5a6eae1f321c4051f6bc6c4f2885ec79c6436bfd15acd79ac2fad4208227254"
+  },
+  "pc-2011-hl-q7-j": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates percentage composition",
+    "cardSha256": "acaa8de10d09c513c8dfb3e2c1fd982df4ddbd8db7e5a2481ddfaf234cfea9a2"
+  },
+  "pc-2011-hl-q7-k": {
+    "headings": [
+      "c-hydrides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1e1fe2babde8f70322498e08aa838eafdce9e658a95534a479f635670369e1d4"
+  },
+  "pc-2011-hl-q7-l": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "de0fc62914ba320bc7529da06f3f5052e9304f3eb00d5214e8b699ec854e3cda"
+  },
+  "pc-2011-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6135157ee63713882229cdc75755bdd17007906d83c028be3ebabd89ed5d734a"
+  },
+  "pc-2011-hl-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "draws the structure of 1-bromopropane",
+    "cardSha256": "36166a2a599b3da73b33748dad622608d1748ee02bf4347c0b87096bb7bd3e58"
+  },
+  "pc-2011-hl-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8e40c08504f7ad770b432784ccf3cb2f5dad36516c24546d039b696e64048fce"
+  },
+  "pc-2011-hl-q8-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2034b7f05bc9f25756c77234ac32d58ed18168f775d32e06eece034fe98324b3"
+  },
+  "pc-2011-hl-q8-a-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d7e84c6adac628b24fdabb4233c265bc23289a0c779c6c1e5ee335d003af21f9"
+  },
+  "pc-2011-hl-q8-a-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "92b4e77658c32a117412cb0cdb6fd1f50728225a1d3004068f3a65d251b428fd"
+  },
+  "pc-2011-hl-q8-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4cad3426e0f22d92f28f16fef95bd6b9f62fae22c455b42bfe9b1764ba9393dc"
+  },
+  "pc-2011-hl-q8-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a8bdd44e5ef25c32fd59e537f2ceb52e179978558bb2d68987adc330b3e6d1f9"
+  },
+  "pc-2011-hl-q8-b": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "defines electronegativity",
+    "cardSha256": "0a816e3e57bb6f69132a74ec888276bc89f9e9cae4f7f398c19b3bb03b252184"
+  },
+  "pc-2011-hl-q8-b-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "identifies a compound with pure covalent bonding",
+    "cardSha256": "3b78298b991e6893cf677edcb45d4d8716f267c7f2930b06497bda3f9e2553ab"
+  },
+  "pc-2011-hl-q8-b-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "54c67258374e3310846a96396c95f0c2f34a77fb5ff6c44d8bdb34e0f215f765"
+  },
+  "pc-2011-hl-q8-b-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "fa40a49eba98cc350155a546ffef6f78fc64ab173f1afa959816040f40473e64"
+  },
+  "pc-2011-hl-q8-b-5": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5506b17689aa7dfe781f27b170c8ecee0fabad76f8d4b75c362aebe8e5fb51c6"
+  },
+  "pc-2011-hl-q8-b-6": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "77b017f7f7359e9fb9df7e757950f8793cd6fe7dedb1aeb69b9c6b759806bccb"
+  },
+  "pc-2011-hl-q8-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9f60f954a38f2a71012b165d2410e7852fe6766f7a2626d284c8a65370536e52"
+  },
+  "pc-2011-hl-q8-c-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "explains the periodic increase in first ionisation energy",
+    "cardSha256": "03a78bafbcbd254ad5a8b1a26694e4e09463b42b9f6587490aea091004d51f8a"
+  },
+  "pc-2011-hl-q8-c-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5a1f4850099fe5d6de30cd476126e503749fd309acfaf024be9cc03bd6fb9c5a"
+  },
+  "pc-2011-hl-q9-a": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "932bcc75ff021ad9bd06b38aa625fd9c99f3d75ff37e4445446b9acd17aa67a0"
+  },
+  "pc-2011-hl-q9-a-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ab6b19eed7d1c37cd885d57f5adb9e28bb451c60c4630ebe3f8dc755af6bb7e9"
+  },
+  "pc-2011-hl-q9-b-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1cd44644c0d127a79881972c26a20b2e2d30b402fd3bc1062a29ac3a4ac8a4cb"
+  },
+  "pc-2011-hl-q9-b-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9173b387557370f73f75fcc825f8a0f24bea536c00fbd860286e1aaac4f3350e"
+  },
+  "pc-2011-hl-q9-b-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d19a4770ba5964a61949c6cd10d4516003e66636bc054b6839fd70099c25a128"
+  },
+  "pc-2011-hl-q9-b-iv": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "070bb9ebd22c93f0a53c847fa1e6eb515947219f6d32170e104320548b161c59"
+  },
+  "pc-2011-hl-q9-b-v": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a08e87902b24fdaffedb57f2185b399d088ac168cfbc44d08b86d8f2c8edcb16"
+  },
+  "pc-2011-hl-q9-c": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e7f0c7424dc32d92e13b210654921b69e58c2cb675e5b9f5b80a6b0f27f9f3aa"
+  },
+  "pc-2011-hl-q9-c-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "267e40a8dd173209259d34f120832f9628e59d39772f8223bd194e2edd11110b"
+  },
+  "pc-2011-hl-q9-d": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8782f98b4acb43324134d2d033461d1a2e420e127c08f325e764abeff71b3f3f"
+  },
+  "pc-2011-hl-q9-e-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6fca228a4670a3aeecc40f2ef5c134850f294d312510e644ab04e16c4e13631c"
+  },
+  "pc-2011-hl-q9-e-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a389d9fcaa69bc7db84118d5e0c2dd70818f521e6f9c8e3b66befa9700bbd4f0"
+  },
+  "pc-2011-ol-q1-a": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "241a3417daec3eb97249d3c35039cd422ff70ff2cd474a14de64820f75211870"
+  },
+  "pc-2011-ol-q1-b": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3919901ca7a0969b543513e875d8030a8625153c592e7065b8d17defc7630b98"
+  },
+  "pc-2011-ol-q1-c": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "53cf06d01b16a876a48ee45235455340e9511515e4e509fb137d6a496b475701"
+  },
+  "pc-2011-ol-q1-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0cf2e60a503888f6c3aee18bdfea6128b3eeb2a2f139c3a705cf9d9da43d6865"
+  },
+  "pc-2011-ol-q1-e": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ce2c6dfc0957bc08b511923195cd43d421db77007548cfb7709f2d322c5bd825"
+  },
+  "pc-2011-ol-q1-f": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4b033352d6ae14bc23d68677ef5bdfad2076410e4ac2fc4ac8652fd4bc05360e"
+  },
+  "pc-2011-ol-q1-g": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7cb1879c2a21dd37d830be28210abff6822b680063a3bd66bf706dc25c526f0a"
+  },
+  "pc-2011-ol-q1-h": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0a1aefcfb5aedcd9f4fa323633417d106d96b4b05468c7e60d1105bc51feb6c3"
+  },
+  "pc-2011-ol-q1-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1549fe26d28d1dea42cd8358493c7dbcff657fcf154c1fa41e919a1597cd677a"
+  },
+  "pc-2011-ol-q1-j": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b8ef1904707289f6df42001b22ebf0de48115142d88c6b965ee76ba4576180f0"
+  },
+  "pc-2011-ol-q1-k": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9e5e7d37470dd7eaf5068c573ccc0e1e7b667dcbc0a50004c466d6b98664fdcc"
+  },
+  "pc-2011-ol-q1-l": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "726bc5d26b448847a4d80ff435697ca5a89e36502b3eecd9fb19f10517b4d67e"
+  },
+  "pc-2011-ol-q1-m": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "9583358563745479e69877e36dcec5a4120dead2f69e765066e9abc2151fbb3f"
+  },
+  "pc-2011-ol-q1-n": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f87494793421a1839c2f3aca3672e246f110554a2cded5ad1e54e2e6026ee5c1"
+  },
+  "pc-2011-ol-q1-o": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "76833a992357c9a6778a3c23c8eca1c15470443b607a6fa012b836e2b1b0b1e6"
+  },
+  "pc-2011-ol-q10": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f2bd129cc4bb57f21040ac0380da27484fd12dc5908ebe59dbd443ca83f8650f"
+  },
+  "pc-2011-ol-q10-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f12ca5dbc484f919ae9a474fc31c8d4f95453ba43b5f4569401732cab53c1a65"
+  },
+  "pc-2011-ol-q10-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1a0821598e90dd7e259d1eadaccef97d2912265394ba70d48fb359690680da9d"
+  },
+  "pc-2011-ol-q10-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "aa05757289c7defb397d00d53aa8d69558e899963662b437b5c0ca61116a13e0"
+  },
+  "pc-2011-ol-q10-iv": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "020b7d171b55185772b47a8f10c0f8f29d0b24c18c198f6a5a003b587c8a7073"
+  },
+  "pc-2011-ol-q10-v": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "977fcf20c9d7d86e217dfadf0a237da9cbba7330f95d5a358af9eeae8988939d"
+  },
+  "pc-2011-ol-q10-vi": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "736822ee9497763d2b6f941010825f66a1ad721d174b83efcea9d13a6cfdba54"
+  },
+  "pc-2011-ol-q10-vii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "81aa27bc7444c40ff5a587dd25d10fe04252b6f00c55e6556521aec93a88ed2d"
+  },
+  "pc-2011-ol-q10-viii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3b1b278680605bed01ae000e969fdf9627090c7315c8793fe415c2314dcb6b7b"
+  },
+  "pc-2011-ol-q11": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "20f12eb5e7d51d481b051e3f39e7ca1e7c091c42704cbb1e6efffd8210049a6e"
+  },
+  "pc-2011-ol-q11-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bba604160ef76eec3ad9dfbc64bb53b12979a797305497b05afae09f2e7bef64"
+  },
+  "pc-2011-ol-q11-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "draws the structural formula of ethyne",
+    "cardSha256": "70ad1e2633b2e2002af50c37e50be094ef51f1eb12e8f7897fcf909c8eaab00f"
+  },
+  "pc-2011-ol-q11-4": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f4e113f821706147144029af6afdb25303c46a6019eb6b85aaf86f2325222599"
+  },
+  "pc-2011-ol-q11-5": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "407d13868e3b64c5363326561ab6e1347b640c53c42020a09923aeb6558c847d"
+  },
+  "pc-2011-ol-q11-6": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c47a21271dbe5665c137251144e904771f4e5f9366699b8fa4e6671cf8b2a60d"
+  },
+  "pc-2011-ol-q11-7": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "57160dbf1ce35112021f9759f0c2ce302b74ddfec4cd95ffe5521f62f04605b6"
+  },
+  "pc-2011-ol-q11-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6b17cd7e40064ff7a670e79fb9c71a3d9e82545c84254ed2a108bb9bc064433a"
+  },
+  "pc-2011-ol-q11-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "aad85b6127c0efd02e04ffe687e7f4eb3f000da45ba89ee368ab7f39b1df6d68"
+  },
+  "pc-2011-ol-q12-a": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "12189943bdc09b76bdda53595d72976290bcb7223b3e694b79340dcdcd716f3e"
+  },
+  "pc-2011-ol-q12-a-2": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "925d43c402d0942887e047f229329aab5fa4de4819339ab686a4a7ad29207476"
+  },
+  "pc-2011-ol-q12-a-3": {
+    "headings": [
+      "c-chlorides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "35f1c5eaea869b0f886210b6f6cd20e0822576435b1169896697812e01aa0d66"
+  },
+  "pc-2011-ol-q12-a-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "eea26b7da9d03068ef733f67d74ecc444338a3cfd9fa2ee1767658d6aae4a923"
+  },
+  "pc-2011-ol-q12-a-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates product mass by stoichiometry",
+    "cardSha256": "2db120ca76966145bf6a2edc8ba661afa4d7e319497c48b81bf0c153eee9b294"
+  },
+  "pc-2011-ol-q12-b": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0d39cb0586efcb87ab6089c2f77bade44ed210a5485b9f57aa5b6817cb77efa5"
+  },
+  "pc-2011-ol-q12-b-2": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "872e77084a4fda88a1acf5b50e322c2bc2084de07f3abdc09d8686259d4709d7"
+  },
+  "pc-2011-ol-q12-b-3": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d3e52c2491a2ceb34033fa1354d50ec12089baefe591c6837429117a37a74110"
+  },
+  "pc-2011-ol-q12-b-4": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "daab92777fe05745e7787f67a6681447d6eea312f5c584240609fd0923669f68"
+  },
+  "pc-2011-ol-q12-b-5": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e834c92a649f406df505f7a16aeec72f8e8061094efea83cfff69c2ed713dd78"
+  },
+  "pc-2011-ol-q12-c": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ba34d8eb00bb86fca0f1f79c998960668f5132afde6c1774beeebd526bd5a9ee"
+  },
+  "pc-2011-ol-q12-c-2": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "064a40668afaeb7f77c7a5ee793e242a7fd0c833cb87ffd2223da88e921f9d74"
+  },
+  "pc-2011-ol-q12-c-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5b7846f7c55789e16c00736aa5efe29513d2fee8ec37ad043096162949a2b84f"
+  },
+  "pc-2011-ol-q12-c-4": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d08484b031cd0f9959dee9ab6ede81bf3788e4bd83a64119d78f3ecc8be797ae"
+  },
+  "pc-2011-ol-q12-c-5": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "665d15dc462f71f754f0b7e5d0a7cedcbcbd3302f2e70f040c5a35d4bb4962c6"
+  },
+  "pc-2011-ol-q12-c-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "785b73b434f93b93d9b7de3d04c8e6fdfb3de09202b8c1fa29fb83426c356336"
+  },
+  "pc-2011-ol-q12-c-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0786b0d603fe7ccf76320a31d2e59d8d958fbc11a335f3fe44d86010fb00e3b4"
+  },
+  "pc-2011-ol-q2": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2c1fac787413ec7554e125b3eb26f957a7a5cb6cae50dbd2eeecfdf96a77b58c"
+  },
+  "pc-2011-ol-q2-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5340f04a6ac73de77c6baf525d0b3b16bdeff63b0dfb58309d61032ac97b9abe"
+  },
+  "pc-2011-ol-q2-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d91e5188d63dffd31da4f8023b5880517fac657661ef1b4e81e456199b579324"
+  },
+  "pc-2011-ol-q2-i": {
+    "headings": [
+      "p-pressure-moments-gravity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4342e023c0fa0b9382883c46944de3833f1f94268a5e1f3f06a94e17a4434868"
+  },
+  "pc-2011-ol-q2-ii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "10c37df8184445b217ebea74c3f543fd94e7eca7d14ee5142299765483a3c4ba"
+  },
+  "pc-2011-ol-q2-ii-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c0b8707366265b2c10c1374b2a9035fdf1c7b7c8868d31f976f9764f2602c96e"
+  },
+  "pc-2011-ol-q2-iii": {
+    "headings": [
+      "p-pressure-moments-gravity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2ace419568581a84fb8cb00ef05582c90274f6f59cd08adc4b83e83bfcdfde55"
+  },
+  "pc-2011-ol-q2-iv": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "3723819dee3d48738a1a2f73cdfa395142f9e26b12bdefc86cfd827a743deec6"
+  },
+  "pc-2011-ol-q2-v": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c2796388e0e6658f7ffe92b931ed1fb930a5251d37b7c179f0731d732915765f"
+  },
+  "pc-2011-ol-q2-vi": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d42d32a1f321231f7d72adb43797ffe7c4b13b3a17d0d82a6f1f7257ec038455"
+  },
+  "pc-2011-ol-q2-vii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d4c7af7c67cfb9575fb84df7dfef8170afe59ec8f55ad650534b5f21a7f90370"
+  },
+  "pc-2011-ol-q3": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "78cffa498caf45ed122659d39e7748c5e51423bfdb3a59eb9a239214baa6aa64"
+  },
+  "pc-2011-ol-q3-2": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ecd5811891a11bc656512bf59879bca25e0208ad75587351bde4ec6c2ab996d1"
+  },
+  "pc-2011-ol-q3-3": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b0bff91eaa3c336266c40070371801eb95283c2c0bcb257e08ba23337a8ea1b9"
+  },
+  "pc-2011-ol-q3-4": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5a3ff5575297a77c7c637c6e6f09ee371f1fddbd7f49e48b6007f2d0d0c6d89c"
+  },
+  "pc-2011-ol-q3-5": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "eb1d42cd50378d2c12c9d626368c83de87ecce61e25127d857d0036d81ec0bee"
+  },
+  "pc-2011-ol-q3-6": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7ba0b20ae7eee04da9cac1dfba356953f78f02acc440e361e7a3fbc46d85a9ce"
+  },
+  "pc-2011-ol-q4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f84690761b5162ba3d7712123254d36ca9e7faa23c7df6e25b18b98625b83f9e"
+  },
+  "pc-2011-ol-q4-10": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "190941960c784bb100ff87af7c40d72e66f55506265c57f1da7079da78db296b"
+  },
+  "pc-2011-ol-q4-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "222ffd4166deab49d39c77225df660023ff8e7a05166ff21110112a4fe361246"
+  },
+  "pc-2011-ol-q4-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "96d69ad7904979504605141b8d1d5a33e7451c550fa4b288710a5b88a7b09f86"
+  },
+  "pc-2011-ol-q4-4": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0cd913994876a93e8879104d13337a057ccab74276f86bbcae0b0c2fdfd7255e"
+  },
+  "pc-2011-ol-q4-5": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ae2ee8a938048ea2f0cece9acd037e3a6e49d546aef23365e5633dd2942232ae"
+  },
+  "pc-2011-ol-q4-6": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a07f4c62e2b69ba70eb3e5b43f13a7d6a70ecdb7c864a945cb8a90becf56188b"
+  },
+  "pc-2011-ol-q4-7": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ac4039d2437aca8507886edcf6839cde39702909c384cbb43da863c96d59fe0b"
+  },
+  "pc-2011-ol-q4-8": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2792fa8b59ce6173eb0c5ca1c70653c383fd2be5c0ee845c737bf2344ccd3804"
+  },
+  "pc-2011-ol-q4-9": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "aaca4c7f0efe741fc7fa04f21ef9cda995a917e5c2e8b6722bbf69839aec5611"
+  },
+  "pc-2011-ol-q5-a": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "8f36aca793338dfcc7ca2b8cf661f7d454de433d39638dc506472e2f5906486b"
+  },
+  "pc-2011-ol-q5-a-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1a38b6fe649fcd74541c9b06f3c474faf9ca8be02968ad4bbbb6eb1e6817c891"
+  },
+  "pc-2011-ol-q5-a-i": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e5e007399297f912a9b74610cdd6605c5326c5a877ee5a1753ee678691e16174"
+  },
+  "pc-2011-ol-q5-a-ii": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1ae8ee18bbda736216e925590af6578b05acdee2417e9599b4292baad2cd429c"
+  },
+  "pc-2011-ol-q5-a-ii-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1eca2d64ba9a88314ed0cf1765bbfb6fa0b7b3005246a4c5559ec34f1f78d782"
+  },
+  "pc-2011-ol-q5-b": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "4dbfbb6197604f1b9a378b682fdf63927bfd1aa017895b25717eee52d43c7258"
+  },
+  "pc-2011-ol-q5-b-2": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "ce44cfc31d9ffdd7a6984408d6095a0c8e948c9ee129d43c3fb382abadaf6574"
+  },
+  "pc-2011-ol-q5-b-3": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6b22870b7bd2e0256d6458829763e86050f37acf8f58353394b7065105a8cc83"
+  },
+  "pc-2011-ol-q5-b-4": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "580765301d7059220ada6e0f14c60688d58d415211f5fa3f3ab77da66189cddf"
+  },
+  "pc-2011-ol-q5-b-5": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a2738ef61e949db623ead0f769b37aa8d21cc28ae8299f7f10b4ce89cbceb733"
+  },
+  "pc-2011-ol-q6-a": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "812f01cc705e73214c3b53a69c79a3cf79b4a015280a6d9e5587f15601b9e8b1"
+  },
+  "pc-2011-ol-q6-a-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6a1a68bb4e1da4e78def50c0e1ba73939d6f7cc779f0e4afe345b29237b9b176"
+  },
+  "pc-2011-ol-q6-a-i": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bcf44e51daaa85edf5b99efeb6638e89e3888c371957a2dc12ce4367e35fb0e3"
+  },
+  "pc-2011-ol-q6-a-ii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "831b0d46129a9f2ae0bedec236fb92718e555fc479846eb9de84b9d65477d556"
+  },
+  "pc-2011-ol-q6-b": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e82f6cfe6586927a609ad9ea2dca3d4b691f9e201b7209f78adc6b46226ee235"
+  },
+  "pc-2011-ol-q6-b-2": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "132510d05d221c26fd4742c810e93ea363cc6c614abb9bf0e9cd1c3f49784190"
+  },
+  "pc-2011-ol-q6-b-3": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "d25f82bc6add187aefdba0c21db319b4efef18b37805a196a31331abe5c95fc4"
+  },
+  "pc-2011-ol-q6-b-i": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "22a9e7a06945d0a74dd742bf40b12c02a557f05d0b43be38af6cb8729bfa1fae"
+  },
+  "pc-2011-ol-q6-b-ii": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "63f6ba00b97e1e7a805d013a9984e1bdcee1b205c3f665d62336bc8f15cb5c11"
+  },
+  "pc-2011-ol-q6-c": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "7232d820f0c2c353cde7bd4c51ac08eb9886a4d6a8f2419412dc143e03dd6734"
+  },
+  "pc-2011-ol-q6-c-2": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c0c84cb4d3f2b88f031fe67f7b544d75c76e72e72122cf7b18310deef982d759"
+  },
+  "pc-2011-ol-q6-c-3": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "2c713970b0df47aa87ef01c8b413ef16ca4a9e19f23d915d84f0bd8741cb13b5"
+  },
+  "pc-2011-ol-q6-c-4": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "51d11bf1bceef82d3b700361cb1f63c57fcaa85239e399859040fe06810bcda2"
+  },
+  "pc-2011-ol-q6-c-5": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "b8c89ba374884d4496b2e4da18fdbf3639c2f75bb92467dfbf6501f44deec609"
+  },
+  "pc-2011-ol-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "019d8193deced37a2319bc47e1549ce05774ea595ab483cae58a5d6a959e0dc0"
+  },
+  "pc-2011-ol-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "0fa2f5ddc719e5986ef7f5d2e9db92aeb02a7e4787a9d74e7bd29ea9d9364159"
+  },
+  "pc-2011-ol-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6e2cb34d1e7b562211324835ac3e7c2c39b328ef15e1fdd732bdac99a4766a6a"
+  },
+  "pc-2011-ol-q6-d-4": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bf7fecf6ccec90f0fc468874ca2fe9e867abeaca3ae08647290bd11c4a6b2a1a"
+  },
+  "pc-2011-ol-q7-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e2b253f55987510c559a2aa0dfeb81e7662603e46350848be8766cf744a64a6a"
+  },
+  "pc-2011-ol-q7-b-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "5fd9141aaa1c21aaf16b107df8aaa44e2d47e848ed7851d94855583215a70410"
+  },
+  "pc-2011-ol-q7-b-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "79404e63d6ad3d05fcbcb3a2de854e0b095d8029a6eb31eb11ea2f0e4d1fc0c6"
+  },
+  "pc-2011-ol-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a7fe17b575bce45d1b8cba60a8ed162b1a42e1d0f2d4cb94f20a58a3790d671d"
+  },
+  "pc-2011-ol-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "dd472f29c99793fa956e6b1a24ae921fdf1da33c47e6740949daddcf5d2119f5"
+  },
+  "pc-2011-ol-q7-e": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "c7fe0696c08e2f879c0ebf2217b599b80a118b6b729350b274c74f437240151a"
+  },
+  "pc-2011-ol-q7-f": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "bbc966a720a5f5aa7a75efd66e9d35e061d8ca9515db8239b82ba484afc46db8"
+  },
+  "pc-2011-ol-q7-g": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "calculates percentage composition",
+    "cardSha256": "44f8378cd6fac657bd1c13db0cdfd507cc52839bf99a669d27ead7b71b4023e2"
+  },
+  "pc-2011-ol-q7-h": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a4140bad7ecada5ef060e3e27bd28899c9ec890b1dc0277967ac0197d8b4b7a4"
+  },
+  "pc-2011-ol-q7-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "11f19a83da80cb47b191b0d1f4a7bf0fd5dfbe67a736767fafc589402b7a6965"
+  },
+  "pc-2011-ol-q7-j": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "32a8d93f40d0f975edf5ae0b89a3aa9f72f8f03b0ed79e7fa25cb3a867e3c142"
+  },
+  "pc-2011-ol-q7-k": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "6ad5223247afa2b641f73e78900b9929486c05ae5f0f09c57e34703782b184d2"
+  },
+  "pc-2011-ol-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "1c709256e75f0c2ad2bba2c203ca1d3b682c2b7b63645e525f2a8254b556170d"
+  },
+  "pc-2011-ol-q7-m": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "orders metals by chemical activity",
+    "cardSha256": "7f169becf335d4e2f72f875139d630c3e19a00ae004e76e5ef800723d2ea4a67"
+  },
+  "pc-2011-ol-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "cb31f113d408ca43f6bdeb43e3c625170cd93409c375a05a9baecc045ac7f058"
+  },
+  "pc-2011-ol-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "18f454afda291f07ebe6eebc46a610df4ba4d11805be0a59051e296dba6ccfa6"
+  },
+  "pc-2011-ol-q8": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e8d7a41bb8ffaa489f9d224d78655f2f23e90b8b163e1594a32a3f08cacbf4db"
+  },
+  "pc-2011-ol-q8-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "33c478f2d01565a587c6be31f9295dd97db13e0940bc6d3539cdc836a8a2f5a6"
+  },
+  "pc-2011-ol-q8-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e48afb284aa0eac0e0a0da395f8ef0acb1f6be2ae4164e0dc0c3827735f401b1"
+  },
+  "pc-2011-ol-q8-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "12d275d409ce01e2177aab50d26c40d159a69f9febc70e3473128a23eeb7bef4"
+  },
+  "pc-2011-ol-q8-5": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "30a8327afa14289f88a94f6a895280882d7d8d43c62d3cfa41bfe5b7cc98fd28"
+  },
+  "pc-2011-ol-q8-6": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "explains first ionisation energy, the underlined term",
+    "cardSha256": "0947acc37af78d3e5260793b09e42b28936c7c7a384768353724331a9e3b237e"
+  },
+  "pc-2011-ol-q8-7": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "503bea5361ad873e1e64bb615f1717ba18479771376dff336015f4a1a26054c1"
+  },
+  "pc-2011-ol-q8-8": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "explains the decrease in first ionisation energy down a group",
+    "cardSha256": "6173bc0d5d4ccc5ea8995740985a7b13d4443c66d86cf4cdcdbecee466f25958"
+  },
+  "pc-2011-ol-q8-i": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "80a372d26387fe8bc815cf8fb2b67c9dfb03ba248befe5d60b5739e56dd95066"
+  },
+  "pc-2011-ol-q8-ii": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "116d1e659ca9490ca3e29d9babd7b103597840dd325266a67be3745df5df1ed1"
+  },
+  "pc-2011-ol-q9-a": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "defines oxidation by electron transfer",
+    "cardSha256": "2c92546557cdaaf53d302dd4c23bda7b2c5609b050c5b7ee2d8ce74aed17e3ce"
+  },
+  "pc-2011-ol-q9-a-2": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f98238e17abb1f66cb31014bd7f41375e927ccb0947efe46e11c88344d102d3a"
+  },
+  "pc-2011-ol-q9-a-3": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a5164d00b5435ba1dcc3cd597174af5977dc431c67b15e11d8aa611e0186a4ab"
+  },
+  "pc-2011-ol-q9-a-4": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "observes the source redox reaction",
+    "cardSha256": "b54959121dab6ac5086d872242319ce522d0d3c254cddc4050f08678716fe7c4"
+  },
+  "pc-2011-ol-q9-a-5": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "a38901815c2dc4fc9d8d39d4d9c6804a637bef6e851deeac6b4b9f4402c70348"
+  },
+  "pc-2011-ol-q9-a-6": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "f97fe1ad556c98a2a496fcc4219c6be2d74c8b59740e318999956a9155b1fdf5"
+  },
+  "pc-2011-ol-q9-b": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+    "cardSha256": "e7f9a8e98986d890b6efb4a71024b010c6e7499e86549e25cffa3597e1eb0482"
+  },
+  "pc-2011-ol-q9-b-2": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "classifies acidic and basic oxides",
+    "cardSha256": "0e82932d06cb079a2be52e98900b409dd1f2ae74e5dba86ed9e437de5e7416b3"
+  },
+  "pc-2011-ol-q9-b-3": {
+    "headings": [
+      "c-oxides"
+    ],
+    "reason": "tests the acidic character of an oxide",
+    "cardSha256": "2dfe37c1d20de4232228a993b43b9af32a9b36a29940c87058a52e4a4b004c14"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "Canonical in-memory trial accepted; source figure and every other card field exact; active preview unchanged",
+  "cards": 173,
+  "coveredParts": 172,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverride": {
+    "Q6(b)(v)": {
+      "stem": [],
+      "glue": false
+    }
+  },
+  "changedCard": "pc-2025-hl-q6-b-v",
+  "changedField": "stem removal only",
+  "sourcePageSha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+}

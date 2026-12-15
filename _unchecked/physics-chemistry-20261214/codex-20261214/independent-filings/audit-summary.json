@@ -1,0 +1,32 @@
+{
+  "pr6": {
+    "cards": 562,
+    "settledByMatchingEvidence": 254,
+    "secondReadingRequired": 308,
+    "figures": 87,
+    "inputSha256": "e1a37e25bfe55a33522ba3fa9204821493338e6146d3d6536e1bd2803d9f5d23",
+    "status": "First reading recorded; no independent result found or claimed.",
+    "firstReadingSha256": "454533d95389a29007dee932491a5dafa6e2bf97c62ae518a7bf046f941bfe8a",
+    "evidenceAuditSha256": "6213a296da9933a25b3b02aa02bb10da95ec517e2104b6e21ccaf34b9cf9697e"
+  },
+  "pr7": {
+    "cards": 604,
+    "settledByMatchingEvidence": 276,
+    "secondReadingRequired": 328,
+    "figures": 123,
+    "inputSha256": "9ff0ec5f7f0d07afebf12a3980c21ddd7775fc095b31340740477d5b46542987",
+    "status": "First reading recorded; no independent result found or claimed.",
+    "firstReadingSha256": "ed45378abd0b424281e110c2b19163d7282fc08153ca562687eef6a6054229de",
+    "evidenceAuditSha256": "fe8754c0ee06c2a13119c9587ef23a0abbeb70e6b0a0f03ffe043af9ec9db573"
+  },
+  "deferred": {
+    "cards": 144,
+    "settledByMatchingEvidence": 0,
+    "secondReadingRequired": 144,
+    "figures": 33,
+    "inputSha256": "9d5c0653fe5b14fd5d3c66b9d80e65ad8f4aa523233b1d0f396d6efaa26f1eaa",
+    "status": "First reading recorded; no independent result found or claimed.",
+    "firstReadingSha256": "0f551f03890c69f429975724fe7d8c5b5a770f911c8f056398bca3fffe82ca47",
+    "evidenceAuditSha256": "5f0647bee58faa9e3415663ea45fb82a6213fb232dfa16a7a1285b2c1a062fe6"
+  }
+}

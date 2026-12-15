@@ -1,0 +1,1010 @@
+{
+  "pc-2022-hl-deferred-q1-a": {
+    "headings": [
+      "p-speed-displacement-velocity"
+    ],
+    "reason": "The ask distinguishes speed from velocity, rather than asking general vector examples.",
+    "cardSha256": "91e3a03996b38579dcdd6dc6d90765a33909f054ecfb957e15837416b9e84d8e"
+  },
+  "pc-2022-hl-deferred-q1-b": {
+    "headings": [
+      "p-gravitation"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-gravitation.",
+    "cardSha256": "d7e9732bada882d01bc4dcea17262b745dc1b33d4f2658c08984af889d8e43c8"
+  },
+  "pc-2022-hl-deferred-q1-c": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power.",
+    "cardSha256": "8718156533265a584ab380249cd8b6a50f2471babf67989b9459d7eae24d0580"
+  },
+  "pc-2022-hl-deferred-q1-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Gas-particle kinetic assumptions belong to heat, not conservation of momentum.",
+    "cardSha256": "cb2a80088fd56f8c7e80b773556ed068d2bef0e0c5f49a17ac8f7a3587277061"
+  },
+  "pc-2022-hl-deferred-q1-e": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "9d5ef534e6e7f61479de7fe483dbb0527143db665b591f359c74b75afabc4e0d"
+  },
+  "pc-2022-hl-deferred-q1-f": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-reflection-and-mirrors.",
+    "cardSha256": "d94c29b954f35f4b62a11ed1166e8b0f5803e5e3c2c59b44633b514849bfff22"
+  },
+  "pc-2022-hl-deferred-q1-g": {
+    "headings": [
+      "p-reflection-and-mirrors"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-reflection-and-mirrors.",
+    "cardSha256": "e9457443c922c313c4f93c94f776280d0d4e6705d9e85e6c7ac2bf16c9670e12"
+  },
+  "pc-2022-hl-deferred-q1-h": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Sound wave nature uses the existing combined-subject waves heading; no sound heading exists.",
+    "cardSha256": "64599e884ae5720a26a45dad9318b10da7c3f8f66de5f2a693ca19df31fd157d"
+  },
+  "pc-2022-hl-deferred-q1-i": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "da0ec9e438e00cc851c3c433fc7d4760b4bd4ea3607d9e2cdffd340ee19b5ce5"
+  },
+  "pc-2022-hl-deferred-q1-j": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "7ed4a5a7bd141d5226347bc3ed697a596df90f1243c0c1d9bca996f1c3c8f8f8"
+  },
+  "pc-2022-hl-deferred-q1-k": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "085dc8868d9721347cfa8f09a8e3021a9b4e85af1a0ab5a543ba3caa1b5f3684"
+  },
+  "pc-2022-hl-deferred-q1-l": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "The conductor is electrically charged; the word conductor does not mean heat conduction here.",
+    "cardSha256": "7b264ceb68bf4bd90382d84b4d52fa833514f2efc0484e30aa974b7bdcbc77a0"
+  },
+  "pc-2022-hl-deferred-q1-m": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "3dca41661e3718f4f74372dcef7d9b50a91adb7fb5abc9c00d782f86a674a376"
+  },
+  "pc-2022-hl-deferred-q1-n": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-electromagnetic-induction-ac-dc-transformers.",
+    "cardSha256": "5852ae26a1ec530d264213eea561a8ee209284452431b6f73cb758160ff4f6c8"
+  },
+  "pc-2022-hl-deferred-q1-o": {
+    "headings": [
+      "p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-electromagnetic-induction-ac-dc-transformers.",
+    "cardSha256": "4cf54ab458c46714a509cd9b09e497a2e7be258afd8417f11990184fafb9434f"
+  },
+  "pc-2022-hl-deferred-q1-p": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "07f63926c771e0f44544d79bb011d67dde1fc79c4689735ce7864cc6c37e77f8"
+  },
+  "pc-2022-hl-deferred-q1-q": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "818f295fdf37ad2a0cbb5b5950ef7ffdd92b454cf549f6daeb3718e1190ae635"
+  },
+  "pc-2022-hl-deferred-q1-r": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "8b035681bbfcae7be328b5b6c5ff1a23e2ec158451a0c453629c79ace430d1c5"
+  },
+  "pc-2022-hl-deferred-q10-a": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "390ae5374da48a21530d924a64848dc70ac016ca50de9752f4dbe96c888fb9c8"
+  },
+  "pc-2022-hl-deferred-q10-a-2": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "d293ccf3a19be8ab6ebb0eeaea85f4f10553a3b3ff460e33d2458287479a3b4a"
+  },
+  "pc-2022-hl-deferred-q10-a-3": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "05841c7060095c863457a02c5fe64d61e213dc6bed7d87307466c76d15756319"
+  },
+  "pc-2022-hl-deferred-q10-b": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "e7ebc57b344bb54fcbd0e8c25762cc953589533586d1df89c8949e59ac14559c"
+  },
+  "pc-2022-hl-deferred-q10-b-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "46ff4d595ee7bf91a3dcd80b27fc9f262c865060760a7119f236305af82b3c19"
+  },
+  "pc-2022-hl-deferred-q10-b-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "f51b648f9d9192ff41aac1e78dad2f4f7c93bf6a2e620f47062312df1f063fcd"
+  },
+  "pc-2022-hl-deferred-q10-c-i": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "ed1f948fbb60b8679c3a0ccc63b0f68d87e88adcd36c5ae4ac55cffe2213506b"
+  },
+  "pc-2022-hl-deferred-q10-c-ii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "57c7bc0da7caee931cb9af44504d9891dad1e611f8a750adc124b9d0d0d59a43"
+  },
+  "pc-2022-hl-deferred-q10-c-iii": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "The neutralisation equation belongs with this acid-base titration.",
+    "cardSha256": "cef9c813d5fe79fa6641da8d2bc0a34f1c11816ff519626b87a4822696a3f950"
+  },
+  "pc-2022-hl-deferred-q10-c-iv": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "f11dfbf747814259838c43ac47e384e6ff4e4e358f2a5b357ae4020a9cc8db12"
+  },
+  "pc-2022-hl-deferred-q11-a": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "e6ec125d7b6f5df0db4a9b4e6d3d99503e4950591c10d0d6469f9262bf9477f2"
+  },
+  "pc-2022-hl-deferred-q11-a-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "60e5c3d398c47ebca834f430ced2aaa9fdc8bedb46a9e63a03511e05b36b3acb"
+  },
+  "pc-2022-hl-deferred-q11-a-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "e64f009b99db2154316f14e7869992922dd99606d50a65c962664a1b43201fd4"
+  },
+  "pc-2022-hl-deferred-q11-b": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "f8195708e0ad8cdcfb3746bc7bc60bfa52be1f6ce26049a237779c4949c23318"
+  },
+  "pc-2022-hl-deferred-q11-b-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "720327d63d995b8215f53d58c82f289cbb6bac62199347a850ad331424bbec47"
+  },
+  "pc-2022-hl-deferred-q11-b-3": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "84652c03be0109a34247a384541713810a483676537dbc3cf2cf3e41471906df"
+  },
+  "pc-2022-hl-deferred-q11-b-4": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "56d9fc4e909cdb92b6eda7a53e327ac3df2f258bb3177b0ccbdc78d0f67524c3"
+  },
+  "pc-2022-hl-deferred-q11-c": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "d414a9e39043d9d343d9fec3c01845df992e84f256cc9d336d5c84d06ced3c47"
+  },
+  "pc-2022-hl-deferred-q11-c-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Balances hydrogen addition to the identified organic compound ethyne.",
+    "cardSha256": "7850c867d20daef7ea9da538cdad5d8e46a259c95e0be8023a59de45c132577f"
+  },
+  "pc-2022-hl-deferred-q11-d-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Oxidation reagents and colour changes are for an organic alcohol conversion.",
+    "cardSha256": "435c1663f0a0bab870436782b57aaed9743114e0686b493ff7ee0bd081b3842b"
+  },
+  "pc-2022-hl-deferred-q11-d-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names and draws the organic oxidation product.",
+    "cardSha256": "61ee7ea30d6c0277c033c7fadd21b5dbc9ddf931b7eb6cabdd675828eae834be"
+  },
+  "pc-2022-hl-deferred-q12-a": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory.",
+    "cardSha256": "311f7451fba15a3ba05ade8d749b466f7bfbfc177b1ed32e546c8f63a9aaf4c8"
+  },
+  "pc-2022-hl-deferred-q12-a-2": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory.",
+    "cardSha256": "8d5b93405f1de89d9ea2ef3e9c6f275268be0e1d80651d818e0c3a094ba4d13b"
+  },
+  "pc-2022-hl-deferred-q12-a-3": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory.",
+    "cardSha256": "500c2d1176f6ed5977151c843acb8edde7ec1c29c4bee3a6df17b736aa07bbc8"
+  },
+  "pc-2022-hl-deferred-q12-a-4": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory.",
+    "cardSha256": "9e8a94b231228b1bce0aff0a7d12a5c6cfb930eba12233a4cc3cc80331d1564d"
+  },
+  "pc-2022-hl-deferred-q12-b": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "The published first-three-at-six/next-four-at-one tariff requires one linked card. Its compound classification, ionic crystal structure and molecular polarity sit together under bonding; no artificial split or new tariff.",
+    "cardSha256": "7fed9f5424d140787138690b48f66fe7f0601972ee9811799d23b15631936e05"
+  },
+  "pc-2022-hl-deferred-q12-c-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "f6309bb39da5f5b56ede2ec9d91007dd82e89704cda7073c6ca2a4d8093b0c3a"
+  },
+  "pc-2022-hl-deferred-q12-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "4ccd88f09dc981f623861de0b083cb5081f6e0d8f4238c69b4442532eb5e337b"
+  },
+  "pc-2022-hl-deferred-q12-c-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "db598c01d77299884c4b58530ec56be3491ddba27d11fd7ac0f96bb6cfc35767"
+  },
+  "pc-2022-hl-deferred-q12-c-iv": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "c85f39c27b59204359cdeacb46a75d4cb63e0baf8ed8894c1a9e9f0ffc78248f"
+  },
+  "pc-2022-hl-deferred-q12-d": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry.",
+    "cardSha256": "9eb6b9da69f1a87351ac926dc65dceb1be6f37145b570864c9fcdd7689297574"
+  },
+  "pc-2022-hl-deferred-q12-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "The own ask is a heat-of-combustion calculation from formation enthalpies.",
+    "cardSha256": "0b026f370e4e1667417fbaa86fcb4d456c02178dae85e99a479490ca8b651a80"
+  },
+  "pc-2022-hl-deferred-q12-d-3": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry.",
+    "cardSha256": "707433e5b1ef120b7a2e6efe52024d1a3972544f2085740347017eae76fca0ee"
+  },
+  "pc-2022-hl-deferred-q2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "9d626d8f49d3814a8e57bf01e52a730f2dc804a12b1ac5fd83a56c7e282a7dc5"
+  },
+  "pc-2022-hl-deferred-q2-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "The laboratory task verifies the force-acceleration proportionality of Newton second law; use Force, Mass, Momentum.",
+    "cardSha256": "5e3cc3fa9f2b5f52046418801edbdf48c5d459d2c1509869959b3b5a8ddedffd"
+  },
+  "pc-2022-hl-deferred-q2-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "b57afd362e3830aaf9e9297355a43ca414f92ed8ce609923e3aedf6b89ebab0d"
+  },
+  "pc-2022-hl-deferred-q2-i": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "2da1b17bc6eb27aee63c0f2b663f776fa0d3258fe951513f37d19b7afda96ee0"
+  },
+  "pc-2022-hl-deferred-q2-ii": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power.",
+    "cardSha256": "364d01e6f45985496c631468445509ae3e2759650de84b9e4accfa9678cfb01a"
+  },
+  "pc-2022-hl-deferred-q2-iii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Weight and resultant force are Newtonian force calculations, not a vector/scalar definition.",
+    "cardSha256": "9bdef5ef9d97f4f9c4bab0d5144f0d3776bad636ef127b20eb793a8128b89393"
+  },
+  "pc-2022-hl-deferred-q2-iv": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-acceleration.",
+    "cardSha256": "4d9ed94160d0ed6905dbf8c5d42c4b79b5ad38cdd898e2275af779a337466efa"
+  },
+  "pc-2022-hl-deferred-q2-v": {
+    "headings": [
+      "p-acceleration"
+    ],
+    "reason": "The elapsed-time calculation uses uniform acceleration from rest.",
+    "cardSha256": "1026553725769bdae9164e4b062d09035098f9a0a3d3744dbab48fda7871443e"
+  },
+  "pc-2022-hl-deferred-q2-vi": {
+    "headings": [
+      "p-work-energy-power"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power.",
+    "cardSha256": "c0f2555a44b7302115e9239deb82f6719d43bf7cc8571c6c779d7d96c380cea8"
+  },
+  "pc-2022-hl-deferred-q3-i": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "ada32b11d2148040ac56e5ca25d07b52f4d348accef31743124b39ba88aae6ae"
+  },
+  "pc-2022-hl-deferred-q3-ii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "2d672ef5ee238b428b2bf7c182e24650ec316e4be772508ebbd44277d9e2f3ce"
+  },
+  "pc-2022-hl-deferred-q3-iii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "8e1759b076a39066ad5e46aab9b7eafbfc5c0eba769e405ea063e32e99ad887c"
+  },
+  "pc-2022-hl-deferred-q3-iv": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "8f59bfbf1e908220b992d9394770f4176b1fc185dabdd980f3532a0ea1354e8c"
+  },
+  "pc-2022-hl-deferred-q3-v": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "46625a63c57ae3eb4dc18ce29e9cbdd3a56ef7e6752660548f4608fa3b43708e"
+  },
+  "pc-2022-hl-deferred-q3-vi": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "af47799a6cf5dfc78b4654e314cc803c3cb04e04d56188a586c4604da6111140"
+  },
+  "pc-2022-hl-deferred-q3-vii": {
+    "headings": [
+      "p-refraction-and-lenses"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses.",
+    "cardSha256": "7bd8427a52c333b8d840de704f8d29601a8e1367db1c655c6d0b6b76fecb8f20"
+  },
+  "pc-2022-hl-deferred-q4-a": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "5d0cb792835f7b16e2ee428d777df7baee95bedeb304ef98b80355a2bb4412b5"
+  },
+  "pc-2022-hl-deferred-q4-a-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "0d58430120708ae174e1a6ef3dfeb1bdf0a3b0eece63041f13f606c334932b4d"
+  },
+  "pc-2022-hl-deferred-q4-a-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "ecb2bfda8eda64dfbb922f9491a3192dd5dc8b9e2cbcabd8365988509def1b0a"
+  },
+  "pc-2022-hl-deferred-q4-b": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "165b7269b74eb3d3ea24bb5318f79f29559d9c9fb5741d80cf9b86cca75c387a"
+  },
+  "pc-2022-hl-deferred-q4-c": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "3a6bbd59723b0a8f2e007bcb389a96b0614f9fd8c8d6c682068172ce50fb7319"
+  },
+  "pc-2022-hl-deferred-q4-c-2": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "fd90f63d2cbe97a061003c4eccc006731a1f142b3e22cfc89d70273a845dbd0a"
+  },
+  "pc-2022-hl-deferred-q4-c-3": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "7dbb3577f85a4711ff8a68ef75d68f8726348cc8d07717f13f6a32643041badc"
+  },
+  "pc-2022-hl-deferred-q4-d": {
+    "headings": [
+      "p-heat"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat.",
+    "cardSha256": "e09df7649433b478444126428c00de4c5e7b4c13a20b383d5bbfee7ce93e959f"
+  },
+  "pc-2022-hl-deferred-q5-a": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "627d8a0e97b7a7607214d2ebabba1687d2f435fc3e77c6358cd1af916b154800"
+  },
+  "pc-2022-hl-deferred-q5-a-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Ohm law belongs to current electricity despite the old potential-difference topic crosswalk.",
+    "cardSha256": "3cb0336a77f83388b4d84eadc765eecd5d73c1d3fe6dd10b38829d69e7d8a6e3"
+  },
+  "pc-2022-hl-deferred-q5-a-3": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "The metallic-conductor experiment verifies current-voltage proportionality.",
+    "cardSha256": "ed40808f02c6b8746f06c51a36aeec6acf89af4cacac8a5fafd44e8f5e944a45"
+  },
+  "pc-2022-hl-deferred-q5-b": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "086463c48e201895b072564982d8747c1ea7dfdaf837b26a69e4bc8c46586c63"
+  },
+  "pc-2022-hl-deferred-q5-b-2": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "41282772d79036e5b6e7bf9d4c52e13ca73a44ee8984058234d1c5e6799243bc"
+  },
+  "pc-2022-hl-deferred-q5-b-3": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "c7639e06b15345e5f29aac3e20f39d91dbf14f2fffbe33771791368b29054e49"
+  },
+  "pc-2022-hl-deferred-q5-b-4": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "8273a4125aad7245369a6697b27319a6168a1622d0472f1035a47c9c7f279ec8"
+  },
+  "pc-2022-hl-deferred-q5-c": {
+    "headings": [
+      "p-current-electricity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity.",
+    "cardSha256": "3ba73c0c844da2a8dfc95a1180080a81398455752e19755d601256b0dc72a015"
+  },
+  "pc-2022-hl-deferred-q6-a": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "c75158e75b4206cbd87418c02741054a31b756c1a82b57d5c71a33ba97bd1a89"
+  },
+  "pc-2022-hl-deferred-q6-a-i": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "f1e437e19429487a0212eb94c9340be070e5a3e222b9f799cbf82a9e17fd5f40"
+  },
+  "pc-2022-hl-deferred-q6-a-ii": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "108ba11a7e3353c22e2d1e372853765be5950c0d5dabfeb16f98cb6c5cebb6d0"
+  },
+  "pc-2022-hl-deferred-q6-a-iii": {
+    "headings": [
+      "p-light-waves-and-particles"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles.",
+    "cardSha256": "8c68a9965415b40a0919ae2a7fa0df59a7bf89fed15ecee22d49a4e35ef4ae2b"
+  },
+  "pc-2022-hl-deferred-q6-b": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance.",
+    "cardSha256": "3edf0490d8ccdb1940b08876b05f83ebd9a27ac1804522ffbef7cb362b14471b"
+  },
+  "pc-2022-hl-deferred-q6-b-2": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance.",
+    "cardSha256": "658c92dc5145fd20bf7edabb19595509b53161f4f15c7f253d16ac496c60d2c2"
+  },
+  "pc-2022-hl-deferred-q6-b-3": {
+    "headings": [
+      "p-conductors-insulators-and-electric-fields"
+    ],
+    "reason": "The own ask is the electric-field pattern; the capacitor is its physical setting.",
+    "cardSha256": "7408335594c171dd0b8f081bf9de311280cef7da7d1ea704dafe5de1f283b8cc"
+  },
+  "pc-2022-hl-deferred-q6-b-4": {
+    "headings": [
+      "p-capacitor-and-capacitance"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance.",
+    "cardSha256": "42c11b03d74faff43f3ccc96b54105b1661d915df440e62a81631e61deb12457"
+  },
+  "pc-2022-hl-deferred-q6-c": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "42dde6e1391184f882e9d8c05d1b7b89030439906d40aa6fd37508f963c80c8b"
+  },
+  "pc-2022-hl-deferred-q6-c-2": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "0dc43d548b4bee3c38fd9a17ccf8e30824697754e4f66688696b9a29fbceba3f"
+  },
+  "pc-2022-hl-deferred-q6-c-3": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "6ef0eb939c35d3bcfb0e42f04584997089ca2bbe5cdbb48f5ffb4dc4a55dffe5"
+  },
+  "pc-2022-hl-deferred-q6-c-i": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Velocity is found from the supplied momentum; retain the momentum heading.",
+    "cardSha256": "9063002e6e98816a239028cceb439b69252ab5713ed57b2fd36c8b21720866d3"
+  },
+  "pc-2022-hl-deferred-q6-c-ii": {
+    "headings": [
+      "p-force-mass-momentum"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum.",
+    "cardSha256": "bbcddf5e6fa6c19c7144b2087fa34e42821679a1a10ed79d33f319905307eb8f"
+  },
+  "pc-2022-hl-deferred-q6-d": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "24c633f28d79df111b2bb2b3c41ffcbba8d82b5b4c6cf4a63305c940b05e6d8e"
+  },
+  "pc-2022-hl-deferred-q6-d-2": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "60eea4a79031bc64f8af674cb8ac1bff1281c6fcce5a34199c3afed60c118309"
+  },
+  "pc-2022-hl-deferred-q6-d-3": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "ac48c190df5b8ae6b49ee7ffed0fa5044993efcaf06e1d51712c0b5d8d985a2d"
+  },
+  "pc-2022-hl-deferred-q6-d-i": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "310f720edb9e0ba12041e7fbbcce89cdd1abe0758f10ac2bc77792842efb83ae"
+  },
+  "pc-2022-hl-deferred-q6-d-ii": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "4994017fc7de492bcf9e9669dd3298bb4897d02269530a2caae966815e743cd4"
+  },
+  "pc-2022-hl-deferred-q6-d-iii": {
+    "headings": [
+      "p-radioactivity"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity.",
+    "cardSha256": "fd6bd43d2f4745717c04a4f3ea98b1e2aeea456fbc3e3c6105140399c87f1b6d"
+  },
+  "pc-2022-hl-deferred-q7-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "a020caa9e363c6a3a7c3969e5ecc6c3eb0217bf3eb79868566a28e489afe4b72"
+  },
+  "pc-2022-hl-deferred-q7-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "72d8d3ad79cc49ac6e7232a385787dc330d20d2e95385c22ecdb696f45989f88"
+  },
+  "pc-2022-hl-deferred-q7-c": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "9f66bc4151235328c4d685881f5e48bb02aa00324d8c0ae2eacf33169a1de0ea"
+  },
+  "pc-2022-hl-deferred-q7-d": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "448ab556a3c52fc071b1251531fa8292e7930d50ee951b5eb73c8e4665c1f478"
+  },
+  "pc-2022-hl-deferred-q7-e": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "Identifies a group of metallic elements with valency two.",
+    "cardSha256": "99c276900bb9b38e73242c1aa5e7d12b1cbaa7b2d7fb8e7b1bcbe9793c8c3ab0"
+  },
+  "pc-2022-hl-deferred-q7-f": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory.",
+    "cardSha256": "79cbdf019f4e1d06c1e69618573a2475cfbceede3a7972ddd2833c797b04aaac"
+  },
+  "pc-2022-hl-deferred-q7-g": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Electronegativity is defined through attraction for shared bonding electrons.",
+    "cardSha256": "0c326f00740298a767de0da066c5ff969bbace2b8ba1ac1cd6c697d3a9fe9b8e"
+  },
+  "pc-2022-hl-deferred-q7-h": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "The mole definition belongs with quantitative chemical equations in the existing heading set.",
+    "cardSha256": "2f5301695d55a0d9c765d989c876deb84224005007a4031dd47c474b69253f1d"
+  },
+  "pc-2022-hl-deferred-q7-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "72a6eb7ba5406557a9ec1102279fb36d6fe92e5f9a2d7a169d4608232d4b7db2"
+  },
+  "pc-2022-hl-deferred-q7-j": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "776b9a394b070af3450c27adf0b747fc55e7ac34a428a1e12007c37074eeeefd"
+  },
+  "pc-2022-hl-deferred-q7-k": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "c4d5b933076445ef22a18cc7e78efd4ebdfe3b1a9e913eab8789a7af6e657642"
+  },
+  "pc-2022-hl-deferred-q7-l": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases.",
+    "cardSha256": "ade5f4ba1689744e4acef799193468fcb24333c41268d7087729a0ece1c3b80b"
+  },
+  "pc-2022-hl-deferred-q7-m": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "3eb157c9df171521b3f484c3b0004945fc28cccd73d61c2d726cfe7fd88a08eb"
+  },
+  "pc-2022-hl-deferred-q7-n": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations.",
+    "cardSha256": "4bcd6a0fb6cd062a053a0ed13f8734a8850a21d832a9e7d002d42f363ad82cda"
+  },
+  "pc-2022-hl-deferred-q7-o": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry.",
+    "cardSha256": "4776d617e6ba27577b16b7619ecc7eff3a382d6e261b6d58c8a3ad5e538e9d67"
+  },
+  "pc-2022-hl-deferred-q7-p": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "The distinguishing aldehyde/ketone test is organic chemistry.",
+    "cardSha256": "3015e051c64567acbab6e541707ed28dbc6d335899e141dfa42c2b7f19cab19b"
+  },
+  "pc-2022-hl-deferred-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry.",
+    "cardSha256": "3daba26c11d46236b3b339b426670c5b2c92b1350e12866a8af8de335b576afc"
+  },
+  "pc-2022-hl-deferred-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names the branched alkane shown in Figure11: methylpropane/isobutane.",
+    "cardSha256": "24b44d2e9a3bfaaaf232012b32119646a1caee947fa1843e3b0616d7c7efe50c"
+  },
+  "pc-2022-hl-deferred-q8-a": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "cec98f3d0cd406ca5c19d8075bd54af563c6c31f85e0b9a3db7fa757d4dac64f"
+  },
+  "pc-2022-hl-deferred-q8-a-2": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "b57401e2e3f911ab7b790cbfa0b1a96a5804b88467fb9234bfda6e64c13ba704"
+  },
+  "pc-2022-hl-deferred-q8-a-3": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "83085c6b06fc076e9cafd170590b8c25c3db28201759a3b07d0d6ca1f2ee82b6"
+  },
+  "pc-2022-hl-deferred-q8-a-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "3c2aacb099f871bef2f4bf7c0a97136e3b7542a1ce01253775e4966b3323466d"
+  },
+  "pc-2022-hl-deferred-q8-a-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "b45bf1fff027a37d7f99c43cb9877f48609fe02077acbde3c04581c72f4a4355"
+  },
+  "pc-2022-hl-deferred-q8-a-iii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "9534b7441e6bd62d93fc840ac7c09631ddc1b3e518a982964fc3fcdd95856697"
+  },
+  "pc-2022-hl-deferred-q8-a-iv": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "3638d062a2c789a535ec90c633b79188b71923e1d8c046e56db6ec2249ff8c6d"
+  },
+  "pc-2022-hl-deferred-q8-b": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "9d8911f95df1d76bf8230f051cfb182c517b2124ce544168f0df4b7510a1ad45"
+  },
+  "pc-2022-hl-deferred-q8-b-i": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Explains shrinking atomic radius across the period through increasing nuclear charge.",
+    "cardSha256": "454bf9089254f774103a4b3a3ab2cd15736592399e431b2dd165f83778cc6097"
+  },
+  "pc-2022-hl-deferred-q8-b-ii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Explains the neon-to-sodium ionisation-energy decrease through shell size and screening.",
+    "cardSha256": "d3f566b1d4d183977e28188a4559c0472dac4b70d480c97a9de98e6f8ef04979"
+  },
+  "pc-2022-hl-deferred-q8-b-iii": {
+    "headings": [
+      "c-atomic-theory"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory.",
+    "cardSha256": "6f9eff546d53d7a0363fd18c3b5c75c7729f014599bc5c2915ed07122191486e"
+  },
+  "pc-2022-hl-deferred-q9-a": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-oxidation-and-reduction.",
+    "cardSha256": "194db96fe36298781771d08fc2bcdc86cd945dd716363987c4fc4d7faa50bda6"
+  },
+  "pc-2022-hl-deferred-q9-a-2": {
+    "headings": [
+      "c-the-elements"
+    ],
+    "reason": "The own ask is properties of transition elements.",
+    "cardSha256": "813754f9e60e42557c57ae27182d0d1af20ab4796db9f0d4b2fde54c82e1d262"
+  },
+  "pc-2022-hl-deferred-q9-a-3": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "9e88e20399436a3a30c77c38d47d986ad30a9ac48c349d2a88550a36626d4f4e"
+  },
+  "pc-2022-hl-deferred-q9-a-4": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "74c31df15680a67761c82d7c180b4d716279056af15a76fea53d577999d770ef"
+  },
+  "pc-2022-hl-deferred-q9-a-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "8d36604c8ecf0248ca5f073df022cf51c508f34754a48846e7bc213e2e8afc29"
+  },
+  "pc-2022-hl-deferred-q9-a-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Sanding prepares metals for the activity-series displacement experiment.",
+    "cardSha256": "133198f4f1eb25ebec00305c466bda1730596a175ceebb0b9696d44f70ef38e7"
+  },
+  "pc-2022-hl-deferred-q9-a-iii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "The balanced equation describes the activity-series displacement experiment.",
+    "cardSha256": "e69f6c5e3ae6f58eeeaa4f7a0c6f83efa47a1b0cd3f4d96c017dcf6d95636abb"
+  },
+  "pc-2022-hl-deferred-q9-a-iv": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "The own ask identifies the oxidised substance, so use oxidation and reduction.",
+    "cardSha256": "cfdccc161c41651693197e75bad2d415393abf3bde34162c5b91605cbbcbc727"
+  },
+  "pc-2022-hl-deferred-q9-b": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "639c67073598578d83f72f7f54c00d3545bee64e6c54ecd94c9c03c8f831cadb"
+  },
+  "pc-2022-hl-deferred-q9-b-i": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "79e8242d921a377b5ccaa6ac32cc6f6c951cdd4d164c8f2addcdc7a7a400ee8c"
+  },
+  "pc-2022-hl-deferred-q9-b-ii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series.",
+    "cardSha256": "2faa7b2e831982798835a12ab02cf504b103a4e01f8890c9560efd4398400b3d"
+  },
+  "pc-2022-hl-deferred-q9-b-iii": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Writes the lead-ion reduction half-equation at an electrolysis electrode.",
+    "cardSha256": "f8a0e1546014698c63dcad7e573d84bcdd1ab7f3d92bbc77e5b46d8825ffef21"
+  },
+  "pc-2022-hl-deferred-q9-b-iv": {
+    "headings": [
+      "c-electrochemistry-and-the-activity-series"
+    ],
+    "reason": "Calculates lead deposited from current and time by Faraday electrolysis quantities.",
+    "cardSha256": "7956d0a7a27df85a6246151e2361bca6aa6f835e8db1f97a4f832ada9f05fbb0"
+  }
+}

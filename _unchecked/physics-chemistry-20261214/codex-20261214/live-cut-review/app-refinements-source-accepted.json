@@ -227,5 +227,57 @@
       ]
     ],
     "why": "Preserve complete reviewed circuit, source setup and R/V table. Add the exact preceding Plot R versus V instruction as necessary reference for your graph/use the graph, then the own scored ask. Marks and published rows unchanged."
+  },
+  "pc-2025-hl-q6-b-i": {
+    "regions": [
+      [
+        7,
+        0.0924,
+        0.3753,
+        0.8299,
+        0.4133
+      ],
+      [
+        7,
+        0.131,
+        0.4228,
+        0.8955,
+        0.5249
+      ],
+      [
+        7,
+        0.1394,
+        0.5428,
+        0.5527,
+        0.5629
+      ]
+    ],
+    "why": "Retain the complete printed spectrum introduction and whole bordered spectrum, including A/B and radio labels. Fit the exact own ask as a separate narrow source region for phone readability; exclude unrelated neighbouring tasks and section marks."
+  },
+  "pc-2025-hl-q6-b-iv": {
+    "regions": [
+      [
+        7,
+        0.0924,
+        0.3753,
+        0.8299,
+        0.4133
+      ],
+      [
+        7,
+        0.131,
+        0.4228,
+        0.8955,
+        0.5249
+      ],
+      [
+        7,
+        0.1394,
+        0.6164,
+        0.6787,
+        0.6366
+      ]
+    ],
+    "why": "Retain the complete printed spectrum introduction and whole bordered spectrum, including A/B and radio labels. Fit the exact own ask as a separate narrow source region for phone readability; exclude unrelated neighbouring tasks and section marks."
   }
 }

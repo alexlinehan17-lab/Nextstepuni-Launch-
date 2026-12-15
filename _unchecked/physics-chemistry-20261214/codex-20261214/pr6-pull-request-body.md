@@ -9,4 +9,4 @@ Validation:
 - App/test TypeScript and lint passed. Both shipped-reader reproduction runs (hash seeds 0 and 1) reported zero differences.
 - Atlas: no unlinked cards, 48 questions awaiting the remaining years; no excluded parts or orphaned cards.
 
-Release is held for the coordinator’s reserved queue. Current-main integration, latest-head CI, protected merge and deployment confirmation remain outstanding. Deferred cards and live-card repairs are separate follow-on work.
+Release is held for independent filing review and the coordinator’s reserved queue. The owner read all 562 asks; 254 have matching unique crosswalk/Atlas evidence, and 308 require independent second readings, with a third reader settling any differences. The second-reading packet is claimed by the coordinator; no independent approval is yet claimed. Current-main integration, latest-head CI, protected merge and deployment confirmation remain outstanding. Deferred cards and live-card repairs are separate follow-on work.

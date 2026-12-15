@@ -1,0 +1,28 @@
+{
+  "pc-2025-hl-q6-c-v": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.0662,
+        0.9106,
+        0.2387
+      ],
+      [
+        8,
+        0.1394,
+        0.3741,
+        0.4956,
+        0.3931
+      ],
+      [
+        8,
+        0.4953,
+        0.3741,
+        0.9039,
+        0.3931
+      ]
+    ],
+    "why": "Keep accepted full coil/galvanometer context and diagram unchanged. Split the exact own printed ask after the word the into two readable source segments; no added or omitted words, neighbouring task, or section mark."
+  }
+}

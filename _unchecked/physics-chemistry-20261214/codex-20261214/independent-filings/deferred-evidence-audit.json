@@ -1,0 +1,1346 @@
+{
+  "pc-2022-hl-deferred-q1-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-speed-displacement-velocity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-gravitation",
+      "physics-and-chemistry-common-p-pressure-moments-gravity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-work-energy-power"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-d": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-e": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-f": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-reflection-and-mirrors"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-g": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-reflection-and-mirrors"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-h": {
+    "crosswalk": [],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-j": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-k": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-l": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-conductors-insulators-and-electric-fields"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-m": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-n": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-o": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-electromagnetic-induction-ac-dc-transformers"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-p": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-q": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q1-r": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-b-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-b-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-c-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-c-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-c-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q10-c-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-a-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-a-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-b-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-b-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-b-4": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-c-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-d-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q11-d-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-a-4": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-c-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-c-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-c-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-c-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-d": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-d-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q12-d-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-work-energy-power"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-v": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-acceleration",
+      "physics-and-chemistry-common-p-speed-displacement-velocity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q2-vi": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-work-energy-power"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-v": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-vi": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q3-vii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-refraction-and-lenses"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-c-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-c-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q4-d": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-heat"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-b-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-b-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-b-4": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q5-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-current-electricity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-a-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-a-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-a-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-light-waves-and-particles"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-capacitor-and-capacitance"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-b-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-capacitor-and-capacitance"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-b-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-conductors-insulators-and-electric-fields"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-b-4": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-capacitor-and-capacitance"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-c-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-c-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-c-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-c-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-force-mass-momentum"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q6-d-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-p-radioactivity"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-c": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-d": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-e": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-f": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-g": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-bonding-and-molecular-theory",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-h": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-j": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-k": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-l": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-acids-and-bases",
+      "physics-and-chemistry-common-c-chemical-equations"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-m": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-n": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-o": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-p": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-q": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q7-r": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-organic-chemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-a-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-b-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-b-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q8-b-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-atomic-theory",
+      "physics-and-chemistry-common-c-the-elements"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-2": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-chlorides",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-hydrides",
+      "physics-and-chemistry-common-c-oxides",
+      "physics-and-chemistry-common-c-the-elements",
+      "physics-and-chemistry-common-c-thermochemistry"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-3": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-4": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-a-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-b": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-b-i": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-b-ii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-b-iii": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  },
+  "pc-2022-hl-deferred-q9-b-iv": {
+    "crosswalk": [
+      "physics-and-chemistry-common-c-chemical-equations",
+      "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series",
+      "physics-and-chemistry-common-c-oxidation-and-reduction",
+      "physics-and-chemistry-common-c-oxides"
+    ],
+    "atlasQuestion": [],
+    "intersection": [],
+    "settledByAgreement": false
+  }
+}
