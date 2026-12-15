@@ -247,6 +247,30 @@ describe('Paper Trail answer flag ↔ sidecar consistency', () => {
  */
 const JC_CHIP_EXCEPTIONS: Record<string, string> = {};
 
+/**
+ * Scheme pages that answer no question: a blank page, the "Appendix 1 /
+ * Aguisín 1" page of reasonable accommodations that covers every question, or
+ * the scheme for the classroom Assessment Task. Each was inside a chip until the
+ * eye check of 15 Dec 2026 (answers lane, batch 3) took it out. No chip may show
+ * one again, and the scheme between two chips counts them as covered. Found from
+ * the scheme's text (the corpus is not in CI), so the list only grows.
+ */
+const JC_NO_ANSWER_PAGES: Record<string, Record<number, string>> = {
+  '2019/JC057CLP000EV.pdf.json': { 17: 'Assessment Task scheme', 18: 'blank' },
+  '2019/JC057CLP000IV.pdf.json': { 17: 'Tasc Measúnachta scheme' },
+  '2022/JC001ALP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2022/JC001GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2022/JC057CLP000EV.pdf.json': { 14: 'BLANK PAGE', 15: 'BLANK PAGE', 16: 'blank' },
+  '2022/JC057CLP000IV.pdf.json': { 14: 'LEATHANACH BÁN' },
+  '2023/JC001ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2023/JC001GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2024/JC001ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2024/JC001GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2024/JC003GLP000EV.pdf.json': { 12: 'blank', 17: 'blank' },
+  '2025/JC001ALP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2025/JC001GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+};
+
 function printedNumber(q: PaperAnswerMap['q'][number]): number {
   const labelled = /\bQ\s*(\d+)$/.exec(q.label ?? '');
   return Number(labelled ? labelled[1] : q.n);
@@ -279,10 +303,12 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
     it(`${source}/${key}: no chip repeats a page, runs into the next question or leaves scheme uncovered`, () => {
       if (JC_CHIP_EXCEPTIONS[key]) return;
       const faults: string[] = [];
+      const noAnswer = JC_NO_ANSWER_PAGES[key] ?? {};
       const inOrder = [...map.q].sort((a, b) => printedNumber(a) - printedNumber(b));
       inOrder.forEach((q, i) => {
         const pages = q.region.map(seg => seg.p);
         if (pages.some((p, k) => k > 0 && p <= pages[k - 1])) faults.push(`${q.n} shows pages ${pages}`);
+        for (const p of pages) if (noAnswer[p]) faults.push(`${q.n} shows page ${p} (${noAnswer[p]})`);
         const next = inOrder[i + 1]?.region[0];
         if (!next?.r) return;
         if (q.region.some(seg => seg.p > next.p || (seg.p === next.p && (seg.r?.[3] ?? 1) > next.r![1] + 0.04))) {
@@ -290,7 +316,8 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
         }
         // A quarter page of scheme between two chips is an answer nobody can open.
         const last = q.region[pages.length - 1];
-        if (next.p - last.p + next.r[1] - (last.r?.[3] ?? 1) > 0.25) {
+        const skipped = Object.keys(noAnswer).map(Number).filter(p => p > last.p && p < next.p).length;
+        if (next.p - last.p - skipped + next.r[1] - (last.r?.[3] ?? 1) > 0.25) {
           faults.push(`scheme between ${q.n} and ${inOrder[i + 1].n} is on no chip`);
         }
       });
