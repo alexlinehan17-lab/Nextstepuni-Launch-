@@ -1,0 +1,995 @@
+[
+  {
+    "id": "pc-2026-hl-q11-b-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Classify this reaction as addition or substitution.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q11-b-iii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify the catalyst involved in this reaction.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q11-c-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
+    "questionText": "Write a balanced chemical equation for the preparation of C₂H₂.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q11-d-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Compound A can be converted to compound B via the following scheme.",
+    "questionText": "Identify a suitable catalyst for the synthesis of compound F from C₂H₂.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2026-hl-q11-d-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Compound A can be converted to compound B via the following scheme.",
+    "questionText": "Identify compound F.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2026-hl-q11-d-iii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Compound A can be converted to compound B via the following scheme.",
+    "questionText": "Classify the type of reaction occurring in the synthesis of C₂H₅OH from compound F.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2026-hl-q7-j-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify, in methane (CH₄), the type of: intramolecular bonding present,",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q7-j-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify, in methane (CH₄), the type of: intermolecular forces present.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q7-p",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-hl-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Draw the structures of the two compounds that have the molecular formula C₄H₁₀, showing all atoms and all bonds.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-ol-q7-p",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2026-ol-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Copy the structural formula for phenol and circle the hydroxyl group.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2026-ol-q7-r",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "State one use for ethanoic acid.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2025-hl-q11-a-vi",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
+    "questionText": "Write a balanced chemical equation for the combustion of ethene.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2025-hl-q11-c-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Write a balanced chemical equation for the reaction of ethanoic acid with sodium hydroxide.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2025-hl-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Write a balanced chemical equation for the monochlorination of methane in the presence of uv light.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2025-ol-q11-a-iii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Natural gas consists of a mixture of component hydrocarbon gases including methane, ethane, propane and butane which are all alkanes.",
+    "questionText": "Draw the structural formula of the component named in (ii).",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2025-ol-q7-k",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Draw the structural formula of C₃H₆ (propene).",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2025-ol-q7-r",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2024-hl-q11-a-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Write a molecular formula for compound B.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2024-hl-q11-b-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "The diagram shows an apparatus used to prepare ethyne gas by dropping water onto a solid Q.",
+    "questionText": "Write a balanced equation for the reaction occurring.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2024 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2024-hl-q7-r",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Draw the structural formula of 3-methyl-but-1-ene.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2024-ol-q11-a-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Figure 21 shows an outdoor barbeque grill which uses butane (C₄H₁₀) as a fuel to cook various foods. Butane is an aliphatic compound.",
+    "questionText": "Sketch the structural formula of a molecule of butane.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2024-ol-q7-p",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2024-ol-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "State the name of the molecule represented by the structural formula in Figure 18.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2023-hl-q11-a-iii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Study the reaction scheme shown in Figure 16 below and answer the questions that follow.",
+    "questionText": "Write a balanced equation for reaction 1.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        10
+      ],
+      "attribution": "SEC Physics and Chemistry 2023 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2023-hl-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Figure 11 shows the structure of a toluene molecule. What is the molecular formula of toluene?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2023-hl-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "What colour change would you expect to observe if a little of Fehling’s reagent were heated gently in the presence of a few drops of an aldehyde?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2023-hl-q7-r",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Draw the two possible structures of a molecule with formula C₄H₁₀.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2023-ol-q7-l",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Copy, complete and balance the following equation for the complete combustion of ethyne in oxygen: C₂H₂ + O₂ → ____ + ____",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2023-ol-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Select two compounds which contain the hydroxyl group from the following list: butane ethanol ethene methane phenol",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2023 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2023-ol-q7-r",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Give an example of a chemical classified as a ketone.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2022-hl-q11-b-iv",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Some unsaturated hydrocarbons take part in addition reactions.",
+    "questionText": "Write a balanced equation for the dehydration reaction of ethanol used to produce the unsaturated hydrocarbon ethene.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2022-hl-q11-c-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "When methane is mixed with excess chlorine in the presence of ultraviolet light, methane’s hydrogen atoms are replaced, one by one, to give a series of four chloroalkanes, the first two of which are chloromethane and dichloromethane.",
+    "questionText": "Write a balanced equation for the first reaction in which chloromethane is formed.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2022-hl-q7-p",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Give the systematic IUPAC name for an alcohol that has the same molecular formula as diethyl ether (C₂H₅OC₂H₅).",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2022-ol-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "How many atoms, of which element, are lost when a molecule of ethanol (C₂H₅OH) is oxidised to a molecule of ethanal (CH₃CHO)?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2021-hl-q7-q",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Show that propanal and propanone are structural isomers, i.e. they have the same molecular formula (C₃H₆O) but different structural formulae.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2021-ol-q11-c-2",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Sketch the structural formula of propene.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2021-ol-q11-d-2",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Hydrogen adds to propene according to the following balanced equation: C₃H₆ + H₂ → C₃H₈ ΔH = –124.7 kJ mol⁻¹",
+    "questionText": "Calculate the overall quantity of energy involved when 5 moles of C₃H₆ react fully.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2021 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2019-hl-q7-l",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Write a balanced equation for the complete combustion of C₂H₂ in oxygen, the reaction that produces an oxyacetylene welding flame.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2019-ol-q11-7",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "When separate samples of methane and ethene are burned in excess oxygen the same two products are formed.",
+    "questionText": "Give the chemical formulae for both products.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2019-ol-q12-c-i-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "The shape of a molecule can be predicted from the number of bond pairs of electrons and the number of lone pairs of electrons around the central atom.",
+    "questionText": "State the size of the bond angle found in (i) BF₃, (ii) CH₄.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q11-c-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow.",
+    "questionText": "Draw the structural formula for A.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q11-d-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow.",
+    "questionText": "Write a balanced equation for the combustion of B in oxygen.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q11-d-ii-2",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Study the reaction scheme in Figure 17 and answer the questions that follow. Write a balanced equation for the combustion of B in oxygen.",
+    "questionText": "Give a common application of this reaction.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q7-m",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q7-n-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Copy Figure 12 of the structure of alanine, an amino acid used by living organisms to synthesise protein.",
+    "questionText": "Circle the methyl group in your structure.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q7-n-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Copy Figure 12 of the structure of alanine, an amino acid used by living organisms to synthesise protein.",
+    "questionText": "What is the group inside the box called?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-hl-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Name a compound that has the molecular formula C₄H₈ and draw its structure.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-ol-q11",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Figure 17 shows examples of common household products containing organic compounds.",
+    "questionText": "Give the formula of butane, a propellant used in hair spray.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-ol-q11-2",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Sketch a structural formula for a butane molecule.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-ol-q11-7",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "The equation for the heat of formation of the ketone found in nail polish remover is: 3C + ½O₂ + 3H₂ → CH₃COCH₃ ΔH = –249 kJ mol⁻¹ CH₃COCH₃ + ___ → CO₂ + H₂O",
+    "questionText": "Copy, complete and balance the equation for the combustion of the ketone.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2018-ol-q11-8",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "The equation for the heat of formation of the ketone found in nail polish remover is: 3C + ½O₂ + 3H₂ → CH₃COCH₃ ΔH = –249 kJ mol⁻¹",
+    "questionText": "Name the ketone found in nail polish remover.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2017-hl-q7-n-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Copy Figure 12, the structure of vanillin which is the main ingredient in the flavouring vanilla, into your answer book.",
+    "questionText": "Circle the carbonyl group in your structure.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2017-hl-q7-n-ii",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": "Copy Figure 12, the structure of vanillin which is the main ingredient in the flavouring vanilla, into your answer book.",
+    "questionText": "What is the molecular formula of vanillin?",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2017-hl-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Write a balanced equation for the complete combustion of benzene (C₆H₆) in oxygen.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2017-ol-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Figure 16 shows the structural formula of ethanol. Copy the structure and draw a circle around the functional group.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2016-hl-q11-b-i",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Draw the structures of an ethanol molecule and of an ethanoic acid molecule.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2016-hl-q7-m",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Identify the reagent required and the necessary condition for the conversion of CH₄ to CH₃Cl.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2016-hl-q7-n",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "The molecular formula for methylbenzene, shown on the left in Figure 16, is C₇H₈. What is the molecular formula for aspirin shown on the right?",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2016 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2016-ol-q7-o",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Figure 16 shows the structural formula of methanoic acid which is found in ant stings. Copy the structure and draw a circle around the acidic hydrogen.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2015-hl-q11-a-v-2",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Draw the structural formula and give the IUPAC name for the second member of any two of the families you name.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2015-hl-q7-n",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Name two products formed when sunlight falls on an equimolar mixture of methane and chlorine.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2015-ol-q7-n",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "stem": null,
+    "questionText": "Sketch the structural formula of ethanol (C₂H₅OH).",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2014-hl-q11-e",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": "Ethene is a small hydrocarbon molecule and is the first member of the alkene homologous series.",
+    "questionText": "Ethene burns in air with a luminous flame. Write a balanced equation for the complete combustion of ethene.",
+    "sourceMaterial": null
+  },
+  {
+    "id": "pc-2014-ol-q11-5",
+    "topicId": "physics-and-chemistry-8-4",
+    "filing": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "stem": null,
+    "questionText": "Draw the structural formula for ethene (C₂H₄).",
+    "sourceMaterial": null
+  }
+]

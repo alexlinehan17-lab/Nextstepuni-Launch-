@@ -1,0 +1,1161 @@
+{
+  "status": "UNREVIEWED preview; do not apply wholesale",
+  "base": "f4a270f9626c8659ee8a078ae00c354482f2878d",
+  "checks": [
+    {
+      "year": 2026,
+      "level": "hl",
+      "cards": 172,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2026,
+      "level": "ol",
+      "cards": 148,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2025,
+      "level": "hl",
+      "cards": 173,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2025,
+      "level": "ol",
+      "cards": 147,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "changes": [
+    {
+      "id": "pc-2025-hl-q11-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄. The ethene collected is passed through a solution of acidified KMnO₄."
+      },
+      "after": {
+        "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q11-a-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown."
+      },
+      "after": {
+        "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q11-b-ii",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            13
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2025-hl-q12-c-i",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "before": {
+        "questionText": "PCl₃ + 3H₂O → H₃PO₃ + 3X Identify compound X?",
+        "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation:"
+      },
+      "after": {
+        "questionText": "Identify compound X?",
+        "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q2-b-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹."
+      },
+      "after": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹. The effects of the external forces, gravity and friction, are minimised in this experiment."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q2-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹."
+      },
+      "after": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹. The effects of the external forces, gravity and friction, are minimised in this experiment."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q2-b-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹."
+      },
+      "after": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹. The effects of the external forces, gravity and friction, are minimised in this experiment."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q2-b-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹."
+      },
+      "after": {
+        "stem": "An experiment was carried out to verify the principle of conservation of momentum. Body A of mass 310 g travelled 41 cm in 0.5 s before colliding with body B of mass 230 g, which was at rest. After collision the two masses moved on together with a common constant velocity of 0.471 m s⁻¹. The effects of the external forces, gravity and friction, are minimised in this experiment."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q3-a-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "Diamonds are cut so as to ‘sparkle’. This is due to the phenomenon of total internal reflection within the gemstone. The critical angle for diamond is 24.4°."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q3-a-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "Diamonds are cut so as to ‘sparkle’. This is due to the phenomenon of total internal reflection within the gemstone. The critical angle for diamond is 24.4°."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q4-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q4-a-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained."
+      },
+      "after": {
+        "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q5-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+      },
+      "after": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. Z is a variable resistor. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q5-a-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R."
+      },
+      "after": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. Z is a variable resistor. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q5-a-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R."
+      },
+      "after": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. Z is a variable resistor. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q5-a-vii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points."
+      },
+      "after": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. Z is a variable resistor. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q5-a-viii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points."
+      },
+      "after": {
+        "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. Z is a variable resistor. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission."
+      },
+      "after": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. A sample of Tm—170 initially contains 1.6 × 10²⁰ radioactive atoms."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-a-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      },
+      "after": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. A sample of Tm—170 initially contains 1.6 × 10²⁰ radioactive atoms. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-a-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      },
+      "after": {
+        "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. A sample of Tm—170 initially contains 1.6 × 10²⁰ radioactive atoms. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-b-v",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            7
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-b-vii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength."
+      },
+      "after": {
+        "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-b-viii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength."
+      },
+      "after": {
+        "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal."
+      }
+    },
+    {
+      "id": "pc-2025-hl-q9-c-iv",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "before": {
+        "questionText": "MHCO₃ + HCl → MCl + H₂O + CO₂ Identify the element M.",
+        "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation:"
+      },
+      "after": {
+        "questionText": "Identify the element M.",
+        "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q10-b-iv",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl)."
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q10-b-v",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl)."
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q10-c-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution. The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution."
+      },
+      "after": {
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q10-c-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³"
+      },
+      "after": {
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q2-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Define Kinetic energy (K.E.) can be calculated using the equation below: K.E."
+      },
+      "after": {
+        "stem": "Kinetic energy (K.E.) can be calculated using the equation below: K.E. = 1 2 mv²"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q5-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The image shows a pair of point charges."
+      },
+      "after": {
+        "stem": "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q5-b-i",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The following terms are used in stating Ohm's law:"
+      },
+      "after": {
+        "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q5-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The following terms are used in stating Ohm's law:"
+      },
+      "after": {
+        "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q6-a-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "After the cans collide they continue to move in the same direction."
+      },
+      "after": {
+        "stem": "Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m s⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision is 0.45 m s⁻¹. After the cans collide they continue to move in the same direction."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q6-b-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods."
+      },
+      "after": {
+        "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q6-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods."
+      },
+      "after": {
+        "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q6-d-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "The image shows the path of positively charged alpha‐particles, emitted by a radioactive substance, as they pass through a pair of oppositely charged plates."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q6-d-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "It is observed that gamma radiation passes through the oppositely charged plates undeflected."
+      },
+      "after": {
+        "stem": "The image shows the path of positively charged alpha‐particles, emitted by a radioactive substance, as they pass through a pair of oppositely charged plates. It is observed that gamma radiation passes through the oppositely charged plates undeflected."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q9-b-ii",
+      "fields": [
+        "questionText"
+      ],
+      "before": {
+        "questionText": "Suggest a suitable material for use as the inert ‐ + electrodes."
+      },
+      "after": {
+        "questionText": "Suggest a suitable material for use as the inert electrodes."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q9-b-iii",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water."
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes."
+      }
+    },
+    {
+      "id": "pc-2025-ol-q9-b-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water."
+      },
+      "after": {
+        "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q10-b-vii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. It was observed during electrolysis that the blue colour of the copper(II) sulfate solution remained."
+      },
+      "after": {
+        "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. Blister copper' can contain impurities such as silver (Ag) and gold (Au). It was observed during electrolysis that the blue colour of the copper(II) sulfate solution remained."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q11-d-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Compound A can be converted to compound B via the following scheme."
+      },
+      "after": {
+        "stem": "Compound A can be converted to compound B via the following scheme. Compounds B and C react together in the presence of sulfuric acid to form the ester G."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q12-b-i",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2026-hl-q12-d-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "C₍ₛ₎ + O₂₍g₎ → CO₂₍g₎ ΔH = –393.5 kJ mol⁻¹ 1 H₂₍g₎ + ₂ O²⁽g⁾ → H²O⁽l⁾ ΔH = –285.8 kJ mol⁻¹ 8H₂₍g₎ + 7C₍ₛ₎ → C₇H₁₆₍ₗ₎ ΔH = –223.9 kJ mol⁻¹"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q2-a-i",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            4
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2026-hl-q4-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer."
+      },
+      "after": {
+        "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q4-b-v",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer."
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-b-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+      },
+      "after": {
+        "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21 The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-b-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-b-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-b-vii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-c-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": null
+      },
+      "after": {
+        "stem": "A 12 V battery is connected to four capacitors arranged as shown."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-c-v",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "A 12 V battery is connected to four capacitors arranged as shown."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-d-i",
+      "fields": [
+        "topicId"
+      ],
+      "before": {
+        "topicId": "physics-and-chemistry-3-0"
+      },
+      "after": {
+        "topicId": "physics-and-chemistry-5-5"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-d-v",
+      "fields": [
+        "sourceMaterial",
+        "stem",
+        "topicId"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": null,
+        "topicId": "physics-and-chemistry-3-0"
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+        "topicId": "physics-and-chemistry-5-5"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q6-d-vi",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below."
+      }
+    },
+    {
+      "id": "pc-2026-hl-q7-m",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2026-hl-q9-c-ii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:"
+      },
+      "after": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q9-c-iii",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:"
+      },
+      "after": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q9-c-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:"
+      },
+      "after": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q9-c-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:"
+      },
+      "after": {
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q11-a-vi",
+      "fields": [
+        "sourceMaterial",
+        "stem"
+      ],
+      "before": {
+        "sourceMaterial": null,
+        "stem": "Ethanol (C₂H₅OH) is the second member of its homologous series."
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            13
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        },
+        "stem": "Ethanol (C₂H₅OH) is the second member of its homologous series. The diagram below shows the apparatus used to convert ethanol to an unsaturated hydrocarbon containing two carbon atoms."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q12-c-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides."
+      },
+      "after": {
+        "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides. Water (H₂O) is the only oxide found naturally on earth in the three states of matter."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q12-c-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides."
+      },
+      "after": {
+        "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides. Water (H₂O) is the only oxide found naturally on earth in the three states of matter."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q5-a-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode. For the remainder of each day (21 hours) the television is in standby mode."
+      },
+      "after": {
+        "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q5-b-i",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:"
+      },
+      "after": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q5-b-iii",
+      "fields": [
+        "stem",
+        "topicId"
+      ],
+      "before": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+        "topicId": "physics-and-chemistry-6-8"
+      },
+      "after": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two The diagram shows the plates of a charged parallel-plate capacitor.",
+        "topicId": "physics-and-chemistry-6-7"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q5-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:"
+      },
+      "after": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two The diagram shows the plates of a charged parallel-plate capacitor."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q6-b-v",
+      "fields": [
+        "stem",
+        "topicId"
+      ],
+      "before": {
+        "stem": "An electrical transformer is based on the principle of electromagnetic induction and is used with a.c. voltage sources.",
+        "topicId": "physics-and-chemistry-6-6"
+      },
+      "after": {
+        "stem": "An electrical transformer is based on the principle of electromagnetic induction and is used with a.c. voltage sources. A transformer with 4900 turns on its primary coil is connected to a 1000 V a.c. source.",
+        "topicId": "physics-and-chemistry-6-18"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q6-d-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years."
+      },
+      "after": {
+        "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years. During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q6-d-vi",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years."
+      },
+      "after": {
+        "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years. During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q7-c",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2026-ol-q7-l",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "before": {
+        "sourceMaterial": null
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2026-ol-q8-b-iv",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains."
+      },
+      "after": {
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains. The arrangement of ions in a crystal of lithium chloride is shown."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q8-b-v",
+      "fields": [
+        "stem"
+      ],
+      "before": {
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains."
+      },
+      "after": {
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains. The arrangement of ions in a crystal of lithium chloride is shown."
+      }
+    },
+    {
+      "id": "pc-2026-ol-q9-a-iii",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "before": {
+        "questionText": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation Identify substance X.",
+        "stem": "A stream of hydrogen gas (H₂) passed over a heated sample of copper oxide (CuO) will cause the hydrogen gas to be oxidised."
+      },
+      "after": {
+        "questionText": "Identify substance X.",
+        "stem": "A stream of hydrogen gas (H₂) passed over a heated sample of copper oxide (CuO) will cause the hydrogen gas to be oxidised. Steam (H₂O) reacts with magnesium (Mg) according to the following equation"
+      }
+    }
+  ]
+}
