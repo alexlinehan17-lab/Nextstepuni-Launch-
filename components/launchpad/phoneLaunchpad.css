@@ -1,0 +1,54 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The phone's Launchpad (PhoneLaunchpad.tsx), as agreed on 15 Dec 2026 at 390 x 844: boxes two across under three
+ * headings, Mark Bank at full width, and the full-screen search. Phones only (usePhone), so no width rule here.
+ */
+
+/* The system's one page margin: the shell's 16px plus 8. The list starts at the bar's own line
+   (over launchpad.css's 18px, which is !important too). */
+.lpp { padding: 0 var(--space-2); }
+main.launchpad-approved:has(> * > .lpp) { padding-top: 0 !important; }
+.lpp-opening { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-3); padding: 10px 0 var(--space-2); }
+.lpp-opening .t-title { margin: 0; }
+.lpp-opening .ui-link { font-size: 16px; line-height: 24px; }
+
+/* The dealer stands 98px tall. Its picture is a square with room round the drawing: the box shows the drawing
+   with 4px to spare, for the fine pale edge it carries in dark. */
+.lpp-dealer { position: relative; flex: none; width: 76px; height: 106px; margin: -4px 4px -2px 0; overflow: hidden; }
+.lpp-dealer > img { position: absolute; top: -14px; left: -29px; width: 135px; max-width: none; height: 135px; }
+
+.lpp-section { padding: 15px 0 28px; border-top: 1px solid var(--hairline); }
+.lpp-section > .t-heading { margin: 0 0 var(--space-3); }
+.lpp-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.lpp-item { display: flex; min-width: 0; }
+.lpp-item--lead { grid-column: 1 / -1; }
+
+/* The drawing, the name and its words read top to bottom in a tile, and words first in the lead box. */
+.lpp-tile.ui-press { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 116px; padding: 13px 13px 12px; }
+.lpp-tile .lpp-art { display: flex; flex: none; align-items: center; height: 46px; }
+.lpp-words { display: block; min-width: 0; }
+.lpp-words > * { display: block; }
+.lpp-tile .lpp-name { color: var(--ink-primary); font-family: var(--font-ui); font-size: 15px; font-weight: 400; line-height: 20px; letter-spacing: -0.025em; }
+.lpp-tile .lpp-line { margin-top: 2px; }
+.lpp-line.t-meta { color: var(--ink-secondary); }
+.lpp-recommended.t-meta { margin-top: 2px; color: var(--ink-primary); }
+.lpp-lock { display: inline; margin: -2px var(--space-1) 0 0; vertical-align: middle; }
+
+.lpp-lead.ui-press { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: var(--space-3); min-height: 148px; padding: 12px 14px 12px var(--space-4); }
+/* 115px across at 390; on the narrowest phones it gives way to the words. */
+.lpp-lead .lpp-art { flex: 0 1 37%; }
+.lpp-lead .lpp-art > .lp-artwork { max-width: 100%; height: auto !important; }
+.lpp-lead .lpp-words { flex: 1; }
+.lpp-lead .lpp-line { margin-top: 6px; letter-spacing: -0.01em; }
+.lpp-lead .lpp-recommended { margin-top: 6px; }
+
+/* ── Find a tool ─────────────────────────────────────────────────────────── */
+.lpp-results { --frame-pad-bottom: var(--space-4); flex: 1; min-height: 0; padding-inline: var(--space-6); overflow-y: auto; overscroll-behavior: contain; }
+.lpp-row.ui-row { min-height: 60px; gap: 14px; }
+.lpp-row .ui-row-art { display: flex; align-items: center; justify-content: center; width: 44px; height: 38px; }
+.lpp-row .ui-row-art > .lp-artwork { flex: none; }
+.lpp-row .ui-row-title { font-size: 17px; line-height: 22px; }
+.lpp-row > .lpp-line { flex: none; }
+.lpp-none { margin: 20px 0; color: var(--ink-secondary); }

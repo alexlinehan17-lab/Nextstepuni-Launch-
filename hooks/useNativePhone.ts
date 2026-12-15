@@ -4,6 +4,7 @@
  */
 import { useSyncExternalStore } from 'react';
 import { Capacitor } from '@capacitor/core';
+import { useMobileAppDesign } from './useMobileAppDesign';
 
 /** The phone's width: below the 768px where the side menu and every laptop layout begin. */
 const PHONE_MAX_WIDTH = 767;
@@ -37,4 +38,17 @@ const subscribe = (update: () => void) => {
 
 export function useNativePhone(): boolean {
   return useSyncExternalStore(subscribe, isNativePhone, () => false);
+}
+
+const isPhoneSized = () => !isTabletDevice() && window.innerWidth <= PHONE_MAX_WIDTH;
+
+/**
+ * A phone, in the app or in its web browser: the phone design (useMobileAppDesign), but not an iPad or another
+ * tablet, which has the same design at a size where a phone's layout stretches. The Launchpad's list of tools asks
+ * this (Alex, 15 Dec 2026).
+ */
+export function usePhone(): boolean {
+  const phoneDesign = useMobileAppDesign();
+  const phoneSized = useSyncExternalStore(subscribe, isPhoneSized, () => false);
+  return phoneDesign && phoneSized;
 }
