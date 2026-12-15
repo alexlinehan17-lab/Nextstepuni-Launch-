@@ -23,6 +23,7 @@ const SITTINGS = {
   2026: { higher: 18, ordinary: 24, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
   2025: { higher: 19, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
   2024: { higher: 19, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
+  2023: { higher: 19, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
 } as const;
 
 describe('Junior Cycle Irish', () => {
@@ -31,7 +32,7 @@ describe('Junior Cycle Irish', () => {
       expect(sitting(HIGHER as Card[], Number(year)), year).toHaveLength(want.higher);
       expect(sitting(ORDINARY as Card[], Number(year)), year).toHaveLength(want.ordinary);
     }
-    expect([...new Set(all.map(card => card.year))].sort()).toEqual([2024, 2025, 2026]);
+    expect([...new Set(all.map(card => card.year))].sort()).toEqual([2023, 2024, 2025, 2026]);
     for (const card of all) {
       expect(card.section, card.id).toBe('B');
       expect(question(card), card.id).toBeGreaterThanOrEqual(4);
@@ -70,6 +71,9 @@ describe('Junior Cycle Irish', () => {
     // so the four parts stay on their own cards, each carrying the stem.
     expect(all.filter(card => /^jc-irish-2024-hl-q5-/.test(card.id)).map(card => card.id).sort())
       .toEqual(['a', 'b', 'c', 'd'].map(p => `jc-irish-2024-hl-q5-${p}`));
+    // 2023: (b) to (d) ask about the novel or play the stem names, not about the answer to (a): four cards.
+    expect(all.filter(card => /^jc-irish-2023-hl-q5-/.test(card.id)).map(card => card.id).sort())
+      .toEqual(['a', 'b', 'c', 'd'].map(p => `jc-irish-2023-hl-q5-${p}`));
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
@@ -115,7 +119,24 @@ describe('Junior Cycle Irish', () => {
       'jc-irish-2024-hl-q9-b fath': 1,
       'jc-irish-2024-hl-q10-a a': 4,
       'jc-irish-2024-hl-q10-b cursios': 1,
+      'jc-irish-2023-hl-q5-b b': 3,
+      'jc-irish-2023-hl-q5-c c': 3,
+      'jc-irish-2023-hl-q5-d fath': 1,
+      'jc-irish-2023-hl-q6 alt': 5,
+      'jc-irish-2023-hl-q8-a a': 4,
+      'jc-irish-2023-hl-q8-b cuis': 1,
+      'jc-irish-2023-hl-q9-b fath': 1,
+      'jc-irish-2023-hl-q10-a iomha-1': 2,
+      'jc-irish-2023-hl-q10-a iomha-2': 2,
+      'jc-irish-2023-hl-q10-b cursios': 1,
     });
+    // 2023 Q10(a): one grid prints a range for each image on the same line ("8 - 7 (1)", "8 - 7 (2)").
+    const images = (all.find(c => c.id === 'jc-irish-2023-hl-q10-a')!.rubric as { criteria: Criterion[] }).criteria;
+    expect(images.map(c => [c.id, c.label, c.maxMarks])).toEqual([
+      ['teideal', 'Teideal an dáin/an amhráin', 1], ['udar', 'Ainm an duine a chum', 1], ['iomha-1', '(1)', 8], ['iomha-2', '(2)', 8]]);
+    for (const c of images.slice(2)) {
+      expect(c.bands!.map(b => [b.label, b.marks[0], b.marks[b.marks.length - 1]]), c.id).toEqual([['Ard', 7, 8], ['Meán', 5, 6], ['Íseal', 2, 4]]);
+    }
     // 2025 Q5(c): the grid runs on to the next scheme page; it is read as one grid.
     const runOn = (all.find(c => c.id === 'jc-irish-2025-hl-q5-c')!.rubric as { criteria: Criterion[] }).criteria[0];
     expect(runOn.bands!.map(b => [b.label, b.marks[0], b.marks[b.marks.length - 1]])).toEqual([['Ard', 11, 12], ['Meán', 8, 10], ['Íseal', 3, 7]]);
@@ -141,6 +162,13 @@ describe('Junior Cycle Irish', () => {
     expect(all.find(card => card.id === 'jc-irish-2024-hl-q4-a')!.questionChoices).toEqual(['10 mbliana', '36 bliain', 'Os cionn 100 bliain']);
     expect(all.find(card => card.id === 'jc-irish-2024-ol-q7-a')!.questionChoices)
       .toEqual(["12 bhliain d'aois", "13 bliana d'aois", "14 bliana d'aois"]);
+    const gaps2023 = all.find(card => card.id === 'jc-irish-2023-hl-q7-a')!;
+    expect((gaps2023.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['mar', 'na', 'i', 'agus', 'labhairt']);
+    const circled2023 = all.find(card => card.id === 'jc-irish-2023-hl-q9-a')!;
+    expect((circled2023.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['óg', 'Thaitin', 'don', 'ngradam', 'pictiúrlanna']);
+    expect(all.find(card => card.id === 'jc-irish-2023-hl-q4-a')!.questionChoices).toEqual(['240,000', '2 mhilliún', '2,400']);
+    expect(all.find(card => card.id === 'jc-irish-2023-ol-q7-c')!.questionChoices)
+      .toEqual(['I gCo. Chill Dara', 'I gCo. Bhaile Átha Cliath', 'Sna Stáit Aontaithe']);
   });
 
   it('gives a shortened answer the smaller mark the scheme prints for it', () => {
@@ -151,7 +179,7 @@ describe('Junior Cycle Irish', () => {
 
   it('draws on the card the pictures a question asks about', () => {
     expect(Object.keys(PICTURES.cards).sort())
-      .toEqual(['2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)));
+      .toEqual(['2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)));
   });
 
   it('files every card under a Junior Cycle Irish topic', () => {
