@@ -64,6 +64,7 @@ import { archiveHealth } from './archiveHealth';
 import { hostedAnchorsUrl, preferredAnswersUrl } from './vaultResolve';
 import { isPinned, listPins, listRecentOpens, recordRecentOpen, syncPins, togglePin, type PaperRef } from './recentsStore';
 import { recordVisit } from '../lastVisited';
+import { toolClosedForCycle } from '../MarkBank/juniorRelease';
 import {
   FORMULAE_BOOKLET_LIVE,
   FORMULAE_BOOKLET_PATH,
@@ -265,6 +266,8 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   const journeyView = useOptionalProgress()?.journeyView ?? null;
   const profileExamYear = examinationYearFromDate(onboardingExamDate);
   const junior = studentCycle === 'junior-cycle';
+  // The Examiner's Chair marks Leaving Cert scripts: a junior student is not sent there.
+  const chairClosed = toolClosedForCycle('examiners-chair', junior ? 'junior' : 'senior');
 
   const [view, setView] = useState<View>(() => {
     const launch = peekTopicPractice(uid);
@@ -762,6 +765,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         onDrill={openCrossYear}
         onBack={() => setView({ v: 'home' })}
         onStart={() => setView({ v: 'home' })}
+        chairClosed={chairClosed}
         onRoute={route => {
           if (route === 'timed') setView({ v: 'mock' });
           else if (route === 'drill') setView({ v: 'revise' });
@@ -899,7 +903,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   const review = deckStats(uid, Date.now());
   // The Coach — tonight's session, composed across every tool's signals.
-  const coachPlan = composeCoach(uid, Date.now());
+  const coachPlan = composeCoach(uid, Date.now()).filter(item => !(chairClosed && item.route === 'chair'));
   // The Sunday Debrief — weekly recap, shown Sun/Mon until dismissed (F11).
   const debriefDay = [0, 1].includes(new Date().getUTCDay());
   const debrief = debriefDay && !debriefSeen(uid, Date.now()) ? composeDebrief(uid, Date.now()) : null;

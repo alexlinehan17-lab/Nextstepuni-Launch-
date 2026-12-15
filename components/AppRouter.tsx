@@ -719,8 +719,8 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           northStar={northStar}
           onBack={handleBack}
           onEditNorthStar={() => setNorthStarEditOpen(true)}
-          onOpenFutureFinder={() => nav.navigateToInnovationZone('future-finder-revamped')}
-          onOpenPointsPassport={() => nav.navigateToInnovationZone('points-passport')}
+          onOpenFutureFinder={toolClosedForCycle('future-finder-revamped', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('future-finder-revamped')}
+          onOpenPointsPassport={toolClosedForCycle('points-passport', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('points-passport')}
         />
       </Suspense>
     );

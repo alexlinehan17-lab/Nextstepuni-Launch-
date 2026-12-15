@@ -30,16 +30,20 @@ vi.mock('@/contexts/NavigationContext', async importOriginal => {
     useBackStep: () => {},
   };
 });
-vi.mock('@/contexts/AuthContext', () => ({ useAuth: () => ({ user: { uid: 'doors-test' }, authResolved: true }) }));
+const auth = vi.hoisted(() => ({ user: { uid: 'doors-test' } as { uid: string; curriculumLevel?: string } }));
+vi.mock('@/contexts/AuthContext', () => ({ useAuth: () => ({ user: auth.user, authResolved: true }) }));
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => false } }));
 vi.mock('@/components/NotificationBell', () => ({ default: () => null }));
 vi.mock('@/components/ShortcutsOverlay', () => ({ openShortcutsOverlay: vi.fn() }));
 vi.mock('@/hooks/useTopicMastery', () => ({ useTopicMastery: () => ({ mastery: {} }) }));
 vi.mock('@/components/gc/gcNotifications', () => ({ getNotifications: () => Promise.resolve([]) }));
 
-import { toolClosedForCycle } from '@/components/MarkBank/juniorRelease';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { SENIOR_ONLY_TOOL_IDS, toolClosedForCycle } from '@/components/MarkBank/juniorRelease';
 import { bandMarksLabel } from '@/components/MarkBank/bandMarks';
 import InnovationZone from '@/components/InnovationZone';
+import { ToolJumpCard } from '@/components/ModuleShared';
 import NextStepUniSidebar from '@/components/navigation/NextStepUniSidebar';
 import SiteGuide from '@/components/SiteGuide';
 import { createDevStudentProfile, createDevStudentSession } from '@/data/devStudent';
@@ -62,6 +66,22 @@ describe('which tools are shut', () => {
   it('shuts the three practice tools to a junior student while nothing is released', () => {
     for (const tool of GATED) expect(toolClosedForCycle(tool, 'junior', [], [])).toBe(true);
     for (const tool of ['paper-trail', 'planner', 'command-word-reflex', null]) expect(toolClosedForCycle(tool, 'junior', [], [])).toBe(false);
+  });
+  it('shuts every Leaving Cert tool to a junior student, whatever is released, and to nobody else', () => {
+    for (const tool of SENIOR_ONLY_TOOL_IDS) {
+      expect(toolClosedForCycle(tool, 'junior', ['jc-english'], ['jc-english']), tool).toBe(true);
+      expect(toolClosedForCycle(tool, 'senior', [], []), tool).toBe(false);
+      expect(toolClosedForCycle(tool, undefined, [], []), tool).toBe(false);
+    }
+  });
+  it('the shut list is the Launchpad\u2019s own senior tag, and the old names that lead to one of those tools', () => {
+    const source = readFileSync(resolve(process.cwd(), 'components/InnovationZone.tsx'), 'utf8');
+    const tools = source.slice(source.indexOf('const tools = ['));
+    const tagged = tools.split(/\n {12}id: '/).slice(1)
+      .filter(block => /\n {12}curriculum: 'senior' as const,/.test(block))
+      .map(block => block.slice(0, block.indexOf("'")));
+    expect(tagged.length).toBeGreaterThan(10);
+    expect([...SENIOR_ONLY_TOOL_IDS].filter(id => id !== 'career-paths').sort()).toEqual([...new Set(tagged)].sort());
   });
   it('opens Mark Bank and Topic Atlas with a released subject, Listening Studio only with a released listening subject', () => {
     expect(toolClosedForCycle('mark-bank', 'junior', ['jc-english'], [])).toBe(false);
@@ -107,7 +127,7 @@ const zone = (curriculumLevel: 'junior' | 'senior') => render(
 );
 
 describe('any other way in', () => {
-  it.each(GATED)('an address or remembered tool %s lands a junior student on the Launchpad, in place of the entry', tool => {
+  it.each([...GATED, ...SENIOR_ONLY_TOOL_IDS])('an address or remembered tool %s lands a junior student on the Launchpad, in place of the entry', tool => {
     nav.state = { viewState: 'innovation-zone', activeTool: tool };
     zone('junior');
     expect(screen.getByRole('searchbox', { name: 'Find a tool or task' })).toBeInTheDocument();
@@ -121,6 +141,27 @@ describe('any other way in', () => {
   });
 });
 
+describe('hand-offs from other screens', () => {
+  const card = (curriculumLevel?: string) => {
+    auth.user = { uid: 'doors-test', curriculumLevel };
+    render(<ToolJumpCard toolId="points-passport" title="See your points" description="Open the planner." />);
+    const shown = screen.queryByText('See your points') !== null;
+    cleanup();
+    auth.user = { uid: 'doors-test' };
+    return shown;
+  };
+  it('a module shows no card for a Leaving Cert tool to a junior student', () => {
+    expect(card('junior')).toBe(false);
+    expect(card('senior')).toBe(true);
+    expect(card(undefined)).toBe(true);
+  });
+  it('Paper Trail\u2019s progress page has no button to the Examiner\u2019s Chair when it is shut', () => {
+    const source = readFileSync(resolve(process.cwd(), 'components/PaperTrail/index.tsx'), 'utf8');
+    expect(source).toContain("toolClosedForCycle('examiners-chair', junior ? 'junior' : 'senior')");
+    expect(source).toContain('chairClosed={chairClosed}');
+  });
+});
+
 describe('the site guide', () => {
   const pages = (curriculumLevel?: string) => {
     render(<SiteGuide open onClose={() => {}} onGo={() => {}} curriculumLevel={curriculumLevel} />);
@@ -128,8 +169,8 @@ describe('the site guide', () => {
     cleanup();
     return Number(/of (\d+)/.exec(count)?.[1]);
   };
-  it('leaves out the Mark Bank page for a junior student, and only that page', () => {
-    expect(pages('junior')).toBe(pages('senior') - 1);
+  it('leaves out the Mark Bank and Points Passport pages for a junior student, and only those', () => {
+    expect(pages('junior')).toBe(pages('senior') - 2);
     expect(pages(undefined)).toBe(pages('senior'));
   });
 });
