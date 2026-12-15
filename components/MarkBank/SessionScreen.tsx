@@ -59,6 +59,7 @@ import {
   MARK_BANK_LEVEL_SHORT_LABELS,
   groupMarks,
   isNoSchemeCard,
+  isNoAwardCard,
   isConfidenceReviewCard,
   isNoticeRow,
   isPointCard,
@@ -412,6 +413,7 @@ function claimedMarks(g: NonNullable<MarkRow['group']>, n: number): number {
  * who answered a full route perfectly that they left half the marks behind.
  */
 export function claimableTotal(card: SecCard): number {
+  if (isNoAwardCard(card)) return 0;
   if (isRubricCard(card)) return card.totalMarks;
   if (card.mathematicsScale) return card.totalMarks;
   if (card.tariffModel.kind === 'orderedSplit') return card.totalMarks;
@@ -531,6 +533,7 @@ export function marksClaimed(
   claims: Record<string, RowClaim>,
   picks: Record<string, number[]> = {},
 ): number {
+  if (isNoAwardCard(card)) return 0;
   if (!isPointCard(card)) return 0;
   if (!showsRowMarks(card)) return 0;
   const route = committedRoute(card, claims, picks);
@@ -2699,6 +2702,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   // A paper that prices only the question's section (CARD-STANDARD 10i): a
   // self-check with the section's printed total, never scored.
   const unpricedSection = assessmentCard && isUnpricedSectionCard(assessmentCard) ? assessmentCard.unpricedSection : null;
+  const noAward = assessmentCard && isNoAwardCard(assessmentCard) ? assessmentCard.noAward : null;
   const mathematicsCard = assessmentCard && isPointCard(assessmentCard) && assessmentCard.mathematicsScale
     ? assessmentCard as MathematicsScaleCard : undefined;
   useEffect(() => {
@@ -3387,7 +3391,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         >
           {paperLayout && <div className="mb-p-cite">
             <span className="ui-readout">{assessmentCard.questionRef}</span>
-            <span className="ui-readout mb-p-ink3">{confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks} ${marksWord(assessmentCard.totalMarks)}`}</span>
+            <span className="ui-readout mb-p-ink3">{noAward ? 'No marks awarded' : confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks} ${marksWord(assessmentCard.totalMarks)}`}</span>
           </div>}
           <div style={{ padding: '16px 18px 18px' }}>
             {!paperLayout && <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 10 }}>
@@ -3404,7 +3408,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 font: `700 11.5px/1 ${MONO}`, background: INK, color: 'var(--mb-paper)',
                 borderRadius: 6, padding: '5px 8px', fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap',
               }}>
-                {confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks}m`}
+                {noAward ? 'No marks awarded' : confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks}m`}
               </span>
             </div>}
 
@@ -3849,7 +3853,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           ({assessmentCard.tariffModel.notation}) — so what these are worth depends on how many you got.
                         </p>
                       )}
-                      {unpricedSection ? (
+                      {noAward ? (
+                        <section aria-label="Published no-award instruction" data-testid="mark-bank-no-award">
+                          <p className="mb-scheme-sub">{noAward.sourceText}</p>
+                          <p className="mb-scheme-sub">
+                            The scheme awards no marks for this question. You can practise it and compare
+                            your answer with the published answer above. It is excluded from mark totals and accuracy.
+                          </p>
+                        </section>
+                      ) : unpricedSection ? (
                         /* The paper prices the section, not this question
                            (CARD-STANDARD 10i): the fixed line, filled from the
                            card, and nothing scored. */
@@ -4061,7 +4073,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               {(
                 <MotionDiv key="grades" className="mb-grade-motion" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.18 }}>
                   <p id="mark-bank-grade-guidance" style={{ margin: '0 0 9px', font: `400 12px/1.45 ${SANS}`, color: INK_2 }}>
-                    {isNoSchemeCard(assessmentCard) || unpricedSection
+                    {isNoSchemeCard(assessmentCard) || unpricedSection || noAward
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
                       : referenceAnswer
                       ? <>Compare your complete response with the published guidance, then choose how securely you answered. Marks are not calculated for this task.</>

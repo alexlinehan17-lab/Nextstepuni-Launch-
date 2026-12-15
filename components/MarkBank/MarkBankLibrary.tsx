@@ -46,7 +46,7 @@ import { SUBJECTS, LEVEL_LABEL, levelsFor, type Level } from './deck';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
 import type { DeckState } from './store';
-import { isConfidenceReviewCard, isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
+import { isNoAwardCard, isConfidenceReviewCard, isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
 import './mark-bank-library.css';
 
 const serial = (n: number) => String(n).padStart(2, '0');
@@ -96,7 +96,9 @@ function whenWords(ts: number, now: number) {
   return new Date(ts).toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
 }
 
-const marksValue = (card: SecCard) => isConfidenceReviewCard(card)
+const marksValue = (card: SecCard) => isNoAwardCard(card)
+  ? <span>No marks awarded</span>
+  : isConfidenceReviewCard(card)
   ? <span>Confidence review</span>
   : isUnpricedSectionCard(card)
     ? <span>{unpricedSectionChip(card.unpricedSection)}</span>
