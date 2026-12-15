@@ -73,6 +73,13 @@ describe('the mark row of a marking grid', () => {
     expect(screen.queryByText(`${sentence} mark`)).not.toBeInTheDocument();
   });
 
+  it.each(['Mark', 'Mark by impression Ex 10', 'Mark by impression Ex 10 x 3'])('never doubles the word: "%s" reads "Your mark"', label => {
+    render(<FrenchRubricPanel card={grid([criterion(label, 10)])} scores={{}} onScore={() => undefined} />);
+    expect(screen.getByText('Your mark')).toBeInTheDocument();
+    expect(screen.queryByText(`${label} mark`)).not.toBeInTheDocument();
+    expect(screen.getByRole('group', { name: label })).toBeInTheDocument();
+  });
+
   it('reads "Your mark" on both scene grids of the joined 2026 Ordinary Q2 card', () => {
     const card = JC_ENGLISH_ORDINARY.find(c => c.id === 'jc-english-2026-ol-q2')! as Grid;
     expect(card.totalMarks).toBe(20);
