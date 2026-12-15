@@ -11,6 +11,7 @@ import React,{ useContext,useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { useNavigation } from '../contexts/NavigationContext';
 import { isLeavingTool } from './launchpad/leavingTools';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 import { type ModuleTheme } from '../types';
 import { MotionDiv } from './Motion';
 import { BrandBook } from './learning/BrandBook';
@@ -94,9 +95,12 @@ interface ToolJumpCardProps {
 
 export const ToolJumpCard: React.FC<ToolJumpCardProps> = ({ toolId, title, description, ctaLabel }) => {
   const nav = useNavigation();
+  const { user } = useAuth();
   // A tool that has left the app for now shows no card: its door goes, the module's words
   // stay in the code (whether they are cut is the owner's call, through the cut-content record).
   if (isLeavingTool(toolId)) return null;
+  // Nor does a tool that is shut to this student's cycle (a Leaving Cert tool, for a junior student).
+  if (toolClosedForCycle(toolId, user?.curriculumLevel)) return null;
   // A box you press (area 5b): a line, no shadow, no orange disc; its label in small capitals, the arrow in ink.
   return (
     <MotionDiv

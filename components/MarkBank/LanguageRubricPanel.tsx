@@ -3,6 +3,7 @@ import type { LanguageWritingRubric, LanguageWritingCriterion, LanguagePointsRub
 import { ClaimRow, MarkStrip } from './ClaimRows';
 import { languageMarks, languagePointsAllocation, languageScoreId, languageLengthId, languageFlagId, languageGroupId, languageRowId, languageCriterionPlacement, languageCriterionValue, languageAlternativeConflicts, languageAllocationMaximum, languageCategoryCompensation, languageOtherLanguageId, languageCreditAriaLabel, languageCreditCondition, type LanguageScoreId, type LanguageScores, type LanguageScoringContext } from './languageScoring';
 import './language-rubric.css';
+import { bandMarksLabel } from './bandMarks';
 
 export default function LanguageRubricPanel({ card, scores, onScore }: {
   card: SecRubricCard & { rubric: LanguageWritingRubric | LanguagePointsRubric };
@@ -58,7 +59,7 @@ export default function LanguageRubricPanel({ card, scores, onScore }: {
         {visibleScales.map(scale => <React.Fragment key={scale.id}>
           {scale.label && <p><strong>{scale.label}</strong></p>}
           {scale.bands.map(band => <div className="mb-language-band" key={band.label}>
-            <strong>{band.marks[0]}–{band.marks.at(-1)} marks · {band.label}</strong>
+            <strong>{bandMarksLabel(band.marks)} · {band.label}</strong>
             <ul>{band.guidance.map((text, index) => <li key={index}>{text}</li>)}</ul>
           </div>)}
         </React.Fragment>)}

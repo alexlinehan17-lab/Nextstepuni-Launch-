@@ -1,0 +1,356 @@
+"""Where a marked unit's question sits on the paper, what of it is shown, and its printed words.
+
+A unit's question is cut as horizontal bands of the page, stacked into one picture:
+
+    stem      the question's own lead-in (below the "Question N" row, above "(a)")
+    context   a line set at the stem's margin between two letters ("A family of 5 are
+              travelling together.", OL 2026 Q7), which governs every letter after it
+    lead-in   a letter's text above its first roman, when the unit prices romans
+    part      each priced part, from its marker to the next marker
+
+Inside each band the blank working space is taken out: an answer box (a black-ruled frame
+holding the grey grid, or an empty frame) is dropped, except what is printed in it (a
+template such as "x² − 7x + 12 = (x − 3)(   )", the answer slots "a = ... b = ...",
+tick boxes) and any large drawing in it (the circle of a pie chart). A sitting override can
+keep a whole box the student must draw on ("On the grid below, draw ...").
+"""
+from __future__ import annotations
+
+import os
+import re
+import sys
+
+import fitz
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from jcm_paper import Paper, Line  # noqa: E402
+import mathtext as M  # noqa: E402
+
+STEM_X = 66            # lines starting left of this sit at the stem / letter-marker margin
+LABEL_ONLY = re.compile(r'^(Reason|Calculations|Workings?)\s*:?\s*$')
+HEADER = re.compile(r'^(Question\s+\d+|\(Suggested maximum time)')
+CLIP_X = (48, 550)
+
+
+def _inside(rect, line):
+    return rect.contains(fitz.Rect(line.x0 + 0.5, line.y0 + 0.5, line.x1 - 0.5, line.y1 - 0.5))
+
+
+class Layout:
+    def __init__(self, paper: Paper, keep_boxes=(), drop_lines=(), contexts=()):
+        """keep_boxes: [(page, y)] boxes kept whole (y anywhere inside the box).
+        drop_lines: [(page, text prefix)] printed lines that are not part of the question.
+        contexts: [(q, letter, roman, text prefix)] a lead-in printed inside a part's span (roman None:
+                  a letter with no romans, whose answer box the reader does not see), after
+        its work space, that the later romans of the same letter need ("This triangle forms the ends of
+        a triangular-based prism ...", HL 2026 p19, after Q10(b)(i)'s box): it is cut from that roman
+        and shown with every later roman of the letter."""
+        self.P = paper
+        self.keep_boxes = list(keep_boxes)
+        self.drop_lines = list(drop_lines)
+        self.contexts = list(contexts)
+        self._pieces = {}
+        self._frac = {}
+        self._groups = {}
+        for q in paper.questions():
+            self._pieces[q] = self._question_pieces(q)
+
+    # ---------------------------------------------------------------- pieces
+    def _question_pieces(self, q):
+        P = self.P
+        qm = P.marker('Q', q)
+        end = P.question_end(q)
+        ms = [mk for mk in P.markers if mk.q == q]
+        out = {'stem': [], 'lead': {}, 'part': {}, 'context': []}   # context: [(after_letter, segs)]
+        first = next((mk for mk in ms if mk.kind != 'Q'), None)
+        out['stem'] = P.span(qm, first or end)
+        for mk in ms:
+            if mk.kind == 'Q':
+                continue
+            nxt = P.next_marker(mk)
+            if nxt is not None and nxt.q != q:
+                nxt = end
+            if mk.kind == 'L':
+                romans = P.romans_of(q, mk.letter)
+                segs = P.span(mk, nxt)
+                if romans:
+                    out['lead'][mk.letter] = segs
+                else:
+                    out['part'][(mk.letter, None)] = segs
+            else:
+                out['part'][(mk.letter, mk.roman)] = P.span(mk, nxt)
+        # stem-margin lines after a part's last answer box open a context for the letters after it
+        letters = P.letters_of(q)
+        for key, segs in list(out['part'].items()):
+            cut = self._context_cut(segs)
+            if cut is None:
+                continue
+            k, y = cut
+            keep = segs[:k] + ([(segs[k][0], segs[k][1], y - 3)] if y - 3 > segs[k][1] + 1 else [])
+            ctx = [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]
+            out['part'][key] = keep
+            out['context'].append((key[0], ctx))
+        out['rcontext'] = []                                   # [((letter, roman), segs)], declared per sitting
+        for cq, a, r, prefix in self.contexts:
+            if cq != q:
+                continue
+            segs = out['part'][(a, r)]
+            hit = next(((k, l.y0) for k, (p, y0, y1) in enumerate(segs) for l in P.lines[p]
+                        if y0 <= l.y0 and l.y1 <= y1 + 1 and l.text.strip().startswith(prefix)), None)
+            if hit is None:
+                raise SystemExit(f'declared context {prefix!r} not printed in Q{q}({a})({r})')
+            k, y = hit
+            out['part'][(a, r)] = segs[:k] + ([(segs[k][0], segs[k][1], y - 3)] if y - 3 > segs[k][1] + 1 else [])
+            ctx = [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]
+            if r is None:   # after a letter with no romans: a context for the letters after it (HL 2025 Q6(a))
+                out['context'].append((a, ctx))
+            else:
+                out['rcontext'].append(((a, r), ctx))
+        out['letters'] = letters
+        return out
+
+    def _context_cut(self, segs):
+        """Where a part's span stops being that part: the first line at the stem margin after
+        the part's first answer box, on its page or a later one ("A family of 5 are travelling
+        together." opens OL 2026 p15, after Q7(a)(ii)'s box on p14)."""
+        seen_box = False
+        for k, (p, y0, y1) in enumerate(segs):
+            boxes = [b for b in self.P.boxes.get(p, []) if b.rect.y0 >= y0 - 2 and b.rect.y1 <= y1 + 2]
+            after = min(b.rect.y0 for b in boxes) if boxes else (y0 if seen_box else None)
+            seen_box = seen_box or bool(boxes)
+            if after is None:
+                continue
+            stray = [l for l in self.P.lines[p] if l.y0 > after and y0 <= l.y0 and l.y1 <= y1 + 1
+                     and l.x0 < STEM_X and not re.match(r'^\(', l.text)
+                     and not any(_inside(b.rect, l) for b in boxes)]
+            if stray:
+                return k, min(l.y0 for l in stray)
+        return None
+
+    def pieces(self, parts):
+        """[(role, label, segs)] for a unit covering `parts` [(q, letter, roman)], in print order."""
+        q = parts[0][0]
+        Q = self._pieces[q]
+        out = []
+        if Q['stem']:
+            out.append(('stem', f'Q{q}', Q['stem']))
+        letters = []
+        for _, a, r in parts:
+            if a and a not in letters:
+                letters.append(a)
+        for a in letters:
+            for after, ctx in Q['context']:
+                if Q['letters'].index(after) < Q['letters'].index(a):
+                    if not any(o[2] is ctx for o in out):
+                        out.append(('context', f'after ({after})', ctx))
+            if a in Q['lead']:
+                out.append(('lead', f'({a})', Q['lead'][a]))
+            for _, aa, r in parts:
+                if aa == a:
+                    for (ca, cr), ctx in Q['rcontext']:
+                        romans = self.P.romans_of(q, a)
+                        if ca == a and r in romans and romans.index(cr) < romans.index(r) \
+                                and not any(o[2] is ctx for o in out):
+                            out.append(('context', f'after ({ca})({cr})', ctx))
+                    out.append(('part', f'({a})' + (f'({r})' if r else ''), Q['part'][(a, r)]))
+        if not letters:                                  # a question printed with no parts
+            out = [('part', f'Q{q}', Q['stem'])]
+        return out
+
+    # ---------------------------------------------------------------- what is shown
+    def _kept_whole(self, box):
+        if any(box.page == p and box.rect.y0 - 2 <= y <= box.rect.y1 + 2 for p, y in self.keep_boxes):
+            return True
+        return any(it.height >= 30 for it in box.items)
+
+    def _dropped(self, line):
+        return (HEADER.match(line.text)
+                or any(line.page == p and line.text.startswith(t) for p, t in self.drop_lines))
+
+    def elements(self, p, y0, y1):
+        """Printed things shown in a band: [(fitz.Rect, Line|None)]."""
+        P = self.P
+        boxes = P.boxes.get(p, [])
+        out = []
+        for b in boxes:
+            if b.rect.y1 < y0 or b.rect.y0 > y1:
+                continue
+            if self._kept_whole(b):
+                out.append((fitz.Rect(b.rect), None))
+            else:
+                for l in b.texts:
+                    if not LABEL_ONLY.match(l.text) and not self._dropped(l):
+                        out.append((fitz.Rect(l.x0, l.y0, l.x1, l.y1), l))
+                for it in b.items:
+                    out.append((fitz.Rect(it), None))
+        for l in P.lines[p]:
+            if l.y1 < y0 or l.y0 > y1 or self._dropped(l):
+                continue
+            if any(_inside(b.rect, l) for b in boxes):
+                continue
+            out.append((fitz.Rect(l.x0, l.y0, l.x1, l.y1), l))
+        for f in P.figures.get(p, []):
+            if f.y1 < y0 or f.y0 > y1 or f.y0 >= 772:
+                continue
+            out.append((fitz.Rect(f), None))
+        return [(r & fitz.Rect(0, y0, 600, y1), l) for r, l in out if (r & fitz.Rect(0, y0, 600, y1)).height >= 0]
+
+    def bands(self, segs, gap=14):
+        """The shown sub-bands [(page, y0, y1, None)] of a list of segments, plus, for a figure that
+        starts in a segment and runs past its end (OL 2026 Q11's candle sits beside both the stem and
+        (a)(i)), the rest of that figure alone: (page, y0, y1, (x0, x1))."""
+        out = []
+        for p, y0, y1 in segs:
+            els = sorted(self.elements(p, y0, y1), key=lambda e: e[0].y0)
+            cur = None
+            for r, _ in els:
+                if cur and r.y0 <= cur[1] + gap:
+                    cur[1] = max(cur[1], r.y1)
+                else:
+                    if cur:
+                        out.append((p, max(y0, cur[0] - 4), min(y1, cur[1] + 4), None))
+                    cur = [r.y0, r.y1]
+            if cur:
+                out.append((p, max(y0, cur[0] - 4), min(y1, cur[1] + 4), None))
+            straddle = [f for f in self.P.figures.get(p, []) if y0 <= f.y0 < y1 - 4 and f.y1 > y1 + 4]
+            if straddle:
+                x0, x1 = min(f.x0 for f in straddle), max(f.x1 for f in straddle)
+                end = max(f.y1 for f in straddle)
+                # the figure's own labels just under it ("4 cm" below the candle)
+                labels = [l for l in self.P.lines[p] if l.x0 >= x0 - 6 and l.x1 <= x1 + 6 and end - 2 <= l.y0 <= end + 16]
+                end = max([end] + [l.y1 for l in labels])
+                out.append((p, y1 - 3, end + 4, (x0 - 6, x1 + 6)))
+        return [b for b in out if b[2] - b[1] > 4]
+
+    def unit_bands(self, parts):
+        """Every band of a unit, in print order; a figure's continuation is dropped where a full
+        band of the same unit already shows that stretch of the page."""
+        bands = [b for _, _, segs in self.pieces(parts) for b in self.bands(segs)]
+        full = [b for b in bands if b[3] is None]
+        return [b for b in bands if b[3] is None or not any(
+            f[0] == b[0] and f[1] <= b[1] + 4 and f[2] >= b[2] - 4 for f in full)]
+
+    # ---------------------------------------------------------------- printed words
+    def _with_fractions(self, p):
+        """The page's lines with each stacked fraction read back into its row (mathtext.fractions):
+        "3/(x + 1) − 4/x", not "3 / x + 1 − 4 / x"."""
+        if p not in self._frac:
+            rows = M.fractions(self.P.doc[p - 1], cut=600, fix=self.P.fix[p])
+            lines = list(self.P.lines[p])
+            for x0, top, bottom, text in rows:
+                if re.search(r'/[:;]', text):
+                    continue    # a prose line read over a ratio's colons is no fraction (HL 2025 Q7(c), p15)
+                lines = [l for l in lines if not (top - 1 <= (l.y0 + l.y1) / 2 <= bottom + 1 and l.x0 >= x0 - 2)]
+                lines.append(Line(p, x0, top, x0 + 5 * len(text), bottom, text.strip()))
+            lines.sort(key=lambda l: (round(l.y0), l.x0))
+            self._frac[p] = lines
+        return self._frac[p]
+
+    def _figure_groups(self, p, reach=12):
+        """Figures and tables on page p as merged rectangles, widened by `reach` for their titles."""
+        if p not in self._groups:
+            rects = [fitz.Rect(f) for f in self.P.figures.get(p, []) if f.width > 2 or f.height > 2]
+            rects += [fitz.Rect(b.rect) for b in self.P.boxes.get(p, []) if self._kept_whole(b)]
+            merged = True
+            while merged:
+                merged = False
+                for i in range(len(rects)):
+                    for j in range(i + 1, len(rects)):
+                        a, b = rects[i], rects[j]
+                        if fitz.Rect(a.x0 - 6, a.y0 - 6, a.x1 + 6, a.y1 + 6).intersects(b):
+                            rects[i] = a | b
+                            del rects[j]
+                            merged = True
+                            break
+                    if merged:
+                        break
+            self._groups[p] = [fitz.Rect(r.x0 - reach, r.y0 - reach, r.x1 + reach, r.y1 + reach)
+                               for r in rects if r.height >= 20 and r.width >= 20]
+        return self._groups[p]
+
+    def prose(self, segs):
+        """The question's words in a set of segments, lifted from the text layer.
+
+        Kept: lines at the stem, letter or roman text margins and bullets, and display lines
+        (an equation set on its own row). Left out: words inside a figure or table, and
+        everything printed inside an answer box."""
+        P = self.P
+        words = []
+        margins = (57, 85, 113, 142)
+        for p, y0, y1 in segs:
+            groups = self._figure_groups(p)
+            boxes = P.boxes.get(p, [])
+            cand = []
+            for l in self._with_fractions(p):
+                if not y0 <= (l.y0 + l.y1) / 2 <= y1 or self._dropped(l):
+                    continue
+                if any(_inside(b.rect, l) for b in boxes):
+                    continue
+                if re.match(r'^\(([a-h]|i{1,3}|iv|vi{0,3})\)\s*$', l.text):
+                    continue                                    # a marker alone on its row
+                cand.append(l)
+            tight = self._figure_groups(p, reach=0)
+            wide = self._figure_groups(p, reach=20)
+            centre = lambda l: fitz.Point((l.x0 + l.x1) / 2, (l.y0 + l.y1) / 2)
+            # a figure's or table's own words (labels, cells, axis titles) stay in the picture;
+            # a long line of prose that happens to sit beside a drawing is still the question
+            cand = [l for l in cand if l.x1 - l.x0 > 200 or not any(
+                g.contains(centre(l)) for g in (wide if min(abs(l.x0 - m) for m in margins) > 4 else tight))]
+            at_margin = [l for l in cand if min(abs(l.x0 - m) for m in margins) <= 4]
+            keep = []
+            for l in cand:
+                if l in at_margin or any(abs(l.y0 - m.y0) < 3 for m in at_margin):
+                    keep.append(l)                              # on a margin, or on its row (a tick row's options)
+                elif l.x1 - l.x0 >= 30:
+                    keep.append(l)                              # a display line: an equation on its own row
+            keep.sort(key=lambda l: (round(l.y0 / 3), l.x0))
+            for l in keep:
+                words.append(re.sub(r'^\(([a-h]|i{1,3}|iv|vi{0,3})\)\s+', '', l.text))
+        text = ' '.join(words)
+        return re.sub(r'\s+', ' ', text).strip()
+
+
+def merge_bands(bands):
+    """Join bands that touch on the same page (a stem running straight into its first part),
+    so the picture shows no false cut; a figure's continuation is kept apart (it is clipped)."""
+    out = []
+    for b in bands:
+        if out and b[3] is None and out[-1][3] is None and b[0] == out[-1][0] and b[1] <= out[-1][2] + 6:
+            out[-1] = (b[0], out[-1][1], max(out[-1][2], b[2]), None)
+        elif out and b[3] is not None and out[-1][3] is None and b[0] == out[-1][0] and b[2] <= out[-1][2] + 1:
+            continue                        # the figure's rest is already inside the band before it
+        else:
+            out.append(b)
+    return out
+
+
+def render(doc, bands, out_png, zoom=2.0, gap_px=18):
+    """Stack bands of `doc` into one PNG; a cut between non-touching bands leaves a white gap.
+    A band with an x-range shows only that range (the rest stays white), at its own place."""
+    bands = merge_bands(bands)
+    pix = []
+    for p, y0, y1, xr in bands:
+        page = doc[p - 1]
+        clip = fitz.Rect(CLIP_X[0], y0, CLIP_X[1], y1)
+        pm = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
+        if xr is not None:
+            ox, oy = pm.x, pm.y                 # a clipped pixmap keeps the page's coordinates
+            k0, k1 = ox + int((xr[0] - CLIP_X[0]) * zoom), ox + int((xr[1] - CLIP_X[0]) * zoom)
+            for strip in (fitz.IRect(ox, oy, k0, oy + pm.height), fitz.IRect(k1, oy, ox + pm.width, oy + pm.height)):
+                if strip.width > 0:
+                    pm.set_rect(strip, (255, 255, 255))
+        pix.append((pm, xr is not None))
+    width = max(px.width for px, _ in pix)
+    height = sum(px.height for px, _ in pix) + gap_px * (len(pix) - 1)
+    canvas = fitz.Pixmap(fitz.csRGB, fitz.IRect(0, 0, width, height), False)
+    canvas.set_rect(canvas.irect, (255, 255, 255))
+    y = 0
+    for i, (px, cont) in enumerate(pix):
+        if cont and i:
+            y -= gap_px                     # a figure's continuation joins the band above without a gap
+        px.set_origin(0, y)
+        canvas.copy(px, px.irect)
+        y += px.height + gap_px
+    canvas.save(out_png)
+    return width, height

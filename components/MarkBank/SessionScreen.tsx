@@ -383,6 +383,18 @@ export const originalPaperHref = (card: Pick<SecCard, 'subjectId' | 'questionRef
 
 /* ------------------------------------------------------------- mark logic ---- */
 
+/** The question as printed, without the tick-box options printed under it: the
+ *  trailing lines that are the card's own `questionChoices`. A Junior Cycle
+ *  English question can run over several lines before its options (2026 OL
+ *  Q7(a) quotes two lines of the poem), so the first line alone is not enough. */
+export function textBeforeChoices(text: string, choices: string[]): string {
+  const options = new Set(choices.map(choice => choice.trim()));
+  const lines = text.split('\n');
+  let end = lines.length;
+  while (end > 1 && options.has(lines[end - 1].trim())) end -= 1;
+  return lines.slice(0, end).join('\n');
+}
+
 /** The total a result may report. Where the scheme leaves per-row values
  *  undefined no marks are scored, so no total is reported either: otherwise a
  *  close screen reads "0 of 20 marks" for an answer that may have been perfect. */
@@ -3479,8 +3491,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 {sourceReaders}
                 <ListeningQuestionSet cards={listeningCards} />
               </>
-            ) : assessmentCard.subjectId === 'french' && assessmentCard.questionChoices ? <>
-              <QuestionText text={assessmentCard.questionText.split('\n')[0]} />
+            ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId === 'jc-english') && assessmentCard.questionChoices ? <>
+              <QuestionText text={assessmentCard.subjectId === 'french' ? assessmentCard.questionText.split('\n')[0]
+                : textBeforeChoices(assessmentCard.questionText, assessmentCard.questionChoices)} />
               <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
             </> : <QuestionText text={assessmentCard.questionText} />)}
 

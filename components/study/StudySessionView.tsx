@@ -31,6 +31,7 @@ import { MIN_STUDY_SESSION_MINUTES } from '../../hooks/useStudySession';
 import { StudySessionProvider, useSteadyStudySession, useStudySessionScope } from '../../contexts/StudySessionContext';
 import StudyTimeUp, { sessionTodosFor } from './StudyTimeUp';
 import { useStudyTransitionSound } from '../../hooks/useStudyTransitionSound';
+import { studyQuizOpenForCycle } from '../MarkBank/juniorRelease';
 import StudySessionCompletion from './StudySessionCompletion';
 import StrategyPickerStep from './StrategyPickerStep';
 import { QUICK_DEBRIEF_POINTS, FULL_REFLECTION_POINTS } from '../ReflectionModal';
@@ -145,7 +146,8 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
   // the settings provider to exist at all (the switch writes there); rendered
   // without one, as tests do, the room behaves as it did before the quiz.
   const settingsContext = useSettingsContext();
-  const quizEnabled = Boolean(settingsContext) && settingsContext?.settings.studyQuiz !== false;
+  const quizOffered = studyQuizOpenForCycle(user.curriculumLevel);
+  const quizEnabled = quizOffered && Boolean(settingsContext) && settingsContext?.settings.studyQuiz !== false;
   const { rawProgressDoc, updateDemoProgress } = useProgress();
   const isDemo = user.uid === DEMO_STUDENT_UID;
 
@@ -483,7 +485,7 @@ const StudySessionView: React.FC<StudySessionViewProps> = ({
           colourfulTimer={timerAppearance === 'layers'}
           onColourfulTimerChange={value => setTimerAppearance(value ? 'layers' : 'ink')}
           quizAtEnd={quizEnabled}
-          onQuizAtEndChange={settingsContext ? value => settingsContext.updateSetting('studyQuiz', value) : undefined}
+          onQuizAtEndChange={settingsContext && quizOffered ? value => settingsContext.updateSetting('studyQuiz', value) : undefined}
           subjects={subjects}
           selectedSubject={selectedSubject}
           examDate={studentProfile?.examStartDate}

@@ -211,5 +211,13 @@
  "hebrew-studies": {
   "higher": 144,
   "ordinary": 144
+ },
+ "jc-english": {
+  "higher": 27,
+  "ordinary": 55
+ },
+ "jc-mathematics": {
+  "higher": 64,
+  "ordinary": 69
  }
 }

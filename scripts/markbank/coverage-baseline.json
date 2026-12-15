@@ -497,6 +497,36 @@
     },
     "refsHash": "999ffad1ef9e4b50"
   },
+  "jc-english": {
+    "cards": 82,
+    "contentHash": "132fe6da85c8a17f",
+    "coveragePct": 100.0,
+    "covered": 92,
+    "excluded": 0,
+    "leaves": 92,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 4,
+      "hash": "140fb1b1b8b87340"
+    },
+    "refsHash": "a8138aaee3f4a24e"
+  },
+  "jc-mathematics": {
+    "cards": 133,
+    "contentHash": "ddcfdf555d7ff9f6",
+    "coveragePct": 100.0,
+    "covered": 207,
+    "excluded": 0,
+    "leaves": 207,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 4,
+      "hash": "05a28d9e23f4d205"
+    },
+    "refsHash": "210e0d76697e314b"
+  },
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",

@@ -42,7 +42,7 @@ import { useBackStep } from '../../contexts/NavigationContext';
 import { useToolBar } from '../launchpad/toolBar';
 import { getSubjectStarCrew } from '../../data/subjectStarCrew';
 import { markBankCurriculumMenu, menuTopicIds } from './curriculumMenu';
-import { SUBJECTS, LEVEL_LABEL, levelsFor, type Level } from './deck';
+import { SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
 import type { DeckState } from './store';
@@ -118,13 +118,15 @@ interface Props {
  mySubjectIds?:string[];
  /** This deck's saved questions (the practice card's bookmark), most recently saved first. */
  savedIds?:string[];
+ /** The subjects this student is offered (MarkBank.tsx, by cycle). Default: the Leaving Certificate list. */
+ subjects?:readonly MarkBankSubject[];
 }
 
 /** The starting-point check's door on the subject home (off: the approved boards have none). */
 const SHOW_STARTING_POINT_DOOR = false;
 
-export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds}:Props){
-  const base = SUBJECTS.find(item => item.id === subjectId) ?? SUBJECTS[0];
+export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds,subjects=SUBJECTS}:Props){
+  const base = subjects.find(item => item.id === subjectId) ?? subjects[0];
   const wide = useWide();
   const menu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, cards), [subjectId, level, examDate, cards]);
   const strands = menu.strands;
@@ -252,7 +254,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   const failed = error && !loading;
   const settled = !loading && !failed;
   const levelOptions = levelsFor(subjectId).map(value => ({ value, label: LEVEL_LABEL[value] }));
-  const pickerSubjects = SUBJECTS.filter(item => canSelectSubject(item.title)
+  const pickerSubjects = subjects.filter(item => canSelectSubject(item.title)
     && (!mySubjectIds?.length || mySubjectIds.includes(item.id) || item.id === subjectId));
 
   /* The student's own subjects, every one on the page (Alex, 9 Dec 2026: the board showed one subject and nothing

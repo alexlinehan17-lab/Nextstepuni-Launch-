@@ -48,6 +48,8 @@ import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from
 import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
 import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
 import { noAwardFault } from '../../utils/markBankNoAward.mjs';
+import { markingFamily, isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
+import { writeJuniorDeckRegistry } from './juniorDecks.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -163,6 +165,25 @@ const SUBJECTS = {
     specVersion: 'lc-physics-and-chemistry-syllabus',
     specNote: 'Cards are tagged to the units of the Leaving Certificate Physics and Chemistry syllabus.\n * One booklet per sitting: Section I Physics (Questions 1-6) and Section II Chemistry (Questions 7-12).',
     figureDir: 'public/exam-figures/physics-and-chemistry',
+    blocked: new Set(),
+  },
+  /* Junior Cycle decks (jc/JC-LANE.md, 15 Dec 2026). The subject id is the
+   * Paper Trail and curriculum id; the papers are JC<code><A|G|C>LP000EV.
+   * Built like any other deck; a Junior Cycle deck is also written into
+   * cards/juniorDecks.ts (below) and stays hidden from students until its
+   * subject is on JUNIOR_RELEASED_SUBJECT_IDS (components/MarkBank/deck.ts). */
+  'jc-mathematics': {
+    title: 'Junior Cycle Mathematics',
+    specVersion: 'jc-mathematics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Mathematics specification.\n * Higher and Ordinary each sit one paper; its scheme prices parts on the lettered scales.',
+    figureDir: 'public/exam-figures/jc-mathematics',
+    blocked: new Set(),
+  },
+  'jc-english': {
+    title: 'Junior Cycle English',
+    specVersion: 'jc-english-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle English specification.\n * Higher and Ordinary each sit one paper.',
+    figureDir: 'public/exam-figures/jc-english',
     blocked: new Set(),
   },
   chemistry: {
@@ -846,7 +867,10 @@ function historyEssayFault(c, scheme) {
 // Section B tasks are marked on a Communication and Language grid of three
 // printed bands ("14 to 20 marks High level of achievement"), 20 + 20 for a
 // Higher task and 3 + 3 for an Ordinary Question 6 question.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese']);
+// Junior Cycle English joins for the parts its scheme marks by level of
+// answering (bands of marks against printed descriptors); its tick-box and
+// point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -867,7 +891,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies or Mandarin Chinese marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese or Junior Cycle English marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -897,6 +921,19 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       if (k.bands) {
         const marks = k.bands.flatMap(b => b.marks).sort((a, b) => a - b);
         if (marks.length !== ladder.length || marks.some((m, i) => m !== ladder[i])) return `${k.label}'s bands do not cover 0 to ${k.maxMarks} once`;
+      }
+      continue;
+    }
+    // Junior Cycle English marks some short answers "in line with the table below", a table of single printed
+    // marks ("Good attempt 5 | Reasonable attempt 3 | Poor attempt 2 | Attempt of no merit 0"): there is no 4
+    // or 1 to place an answer on. Such a criterion is placed on exactly its printed marks, 0 and the top
+    // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
+    if (SUBJECT_ID === 'jc-english' && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
+      const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
+      const placed = [...allowed].sort((a, b) => a - b);
+      if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
+        || placed.length !== printed.length || placed.some((m, i) => m !== printed[i])) {
+        return `${k.label} is not placed on exactly its printed marks, 0 to ${k.maxMarks}`;
       }
       continue;
     }
@@ -2037,7 +2074,7 @@ for (const c of cards) {
     year: ${c.year}, level: ${q(c.level)},
     paperFileid: ${fileid ? q(fileid) : 'null'},
     schemeCitation: ${q(`Marking grid quoted from the SEC marking scheme, ${SUBJECT.title} ${c.year} ${LEVEL_WORD[c.level] ?? 'Higher'} Level${deferredCard(SUBJECT_ID, c) ? ', deferred examination' : ''}, ${pages} — © State Examinations Commission.`)},
-    id: ${q(c.id)}, topicId: ${q(c.topicId)}, conceptId: ${q(c.conceptId)},
+    id: ${q(c.id)}, topicId: ${q(c.topicId)},${isJuniorDeck(SUBJECT_ID) && c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
@@ -2227,7 +2264,7 @@ for (const c of cards) {
   // key: X means point X, and A means the plotted complex number A.  Their
   // official question crop is sufficient.  Treating the broad phrase
   // "labelled X" as an anatomy-style label dropped two complete Maths cards.
-  const selfNamingMathsPoints = SUBJECT_ID === 'maths'
+  const selfNamingMathsPoints = markingFamily(SUBJECT_ID) === 'maths'
     && /\b(?:points?|complex numbers?),?\s+(?:which are\s+)?labelled\s+[A-Z]\b/i.test(c.questionText);
   // Engineering labels a picture's parts with their own NAMES -- "roll cage",
   // "seat", "wheel rim" round the 2022 Ordinary dune buggy -- and asks for "a
@@ -2253,7 +2290,7 @@ for (const c of cards) {
    * with a questionFigure — so this was the odd one out, in the same way the
    * INVITES_DRAWING exemption above had drifted. Measured across every
    * authored deck in the repo: exactly ONE card changes verdict. */
-  const hasReviewedMathematicsSource = SUBJECT_ID === 'maths' && c.mathematicsScale
+  const hasReviewedMathematicsSource = markingFamily(SUBJECT_ID) === 'maths' && c.mathematicsScale
     && c.sourceMaterial?.kind === 'source-question' && c.sourceMaterial.pages?.length;
   if (namesLetters && !hasReviewedMathematicsSource && !((c.figureKey || c.questionFigureKey)
       && Array.isArray(c.labelKey) && c.labelKey.length)) {
@@ -2666,6 +2703,12 @@ for (const level of LEVELS) {
 const MANIFEST_OUT = resolve(ROOT, 'components/MarkBank/cards/sizes.json');
 const existing = existsSync(MANIFEST_OUT) ? JSON.parse(readFileSync(MANIFEST_OUT, 'utf8')) : {};
 writeFileSync(MANIFEST_OUT, `${JSON.stringify({ ...existing, [SUBJECT_ID]: sizes }, null, 1)}\n`);
+
+// A Junior Cycle deck is loaded through the generated register beside the
+// level modules (scripts/markbank/juniorDecks.mjs), so writing one registers it.
+if (isJuniorDeck(SUBJECT_ID) && writeJuniorDeckRegistry(ROOT)) {
+  process.stderr.write('  registered in components/MarkBank/cards/juniorDecks.ts\n');
+}
 
 
 // Mathematics reconciles the just-written modules against the full Paper Trail

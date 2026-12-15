@@ -130,6 +130,13 @@ import { CARDS as PE_HIGHER } from '../components/MarkBank/cards/physical-educat
 import { CARDS as PE_ORDINARY } from '../components/MarkBank/cards/physical-education/ordinary';
 import { CARDS as ACCOUNTING_HIGHER } from '../components/MarkBank/cards/accounting/higher';
 import { CARDS as ACCOUNTING_ORDINARY } from '../components/MarkBank/cards/accounting/ordinary';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+
+/* Junior Cycle decks (jc/JC-LANE.md) are registered by their build
+ * (cards/juniorDecks.ts), so each one joins every check below as soon as it is
+ * built, with no line here to forget. None is built yet. */
+const JUNIOR_CARDS = (await Promise.all(Object.values(JUNIOR_DECKS)
+  .flatMap(levels => Object.values(levels).flatMap(load => (load ? [load()] : []))))).flatMap(module => module.CARDS);
 
 /** Every deck at once. The app loads one at a time; the guards check them all,
  *  so a new subject inherits the whole net the day its first cards land.
@@ -174,6 +181,7 @@ const SAMPLE_CARDS = [
   ...UKRAINIAN_HIGHER,
   ...DCG_HIGHER, ...DCG_ORDINARY,
   ...PE_HIGHER, ...PE_ORDINARY,
+  ...JUNIOR_CARDS,
 ];
 import {
   isDiagramCard, isContentFreeRow, isPointCard, looksLikeSectionLabel, tariffReconciles,

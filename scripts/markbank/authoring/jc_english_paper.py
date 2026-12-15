@@ -1,0 +1,461 @@
+#!/usr/bin/env python3
+"""
+Junior Cycle English: read a question paper into the asks it prints (the census).
+
+    python3 scripts/markbank/authoring/jc_english_paper.py 2026 higher [--json]
+
+The denominator is the paper. Every printed ask is a leaf:
+  - a lettered part, (a) to (h), under a numbered question; or
+  - the numbered question itself when it prints no lettered part (Higher 2026
+    Q2, Q3, Q4 ...). Counting "(a)" labels alone misses these, which is why the
+    census walks QUESTIONS first and letters second.
+Unlettered bullets inside a question ("Give your film a name." / "Describe two
+scenes ...") stay inside their leaf here; the card builder splits a leaf only
+where the scheme gives separate marks to things answered separately
+(CARD-STANDARD section 5), and it records that split against this census.
+
+What the reader takes from the page (2022 onward layout; 2017-2019 print a
+different header and must be checked before they are read with this):
+  - "Question N" bold at the left margin with "(M marks)" on the same line;
+  - the grey section banner "Section A  <title>  35 marks";
+  - a part label "(a)" in bold at the left margin, its words indented after it;
+  - tick-box options: a line with a drawn square to its right on the same line
+    ("True"/"False" pairs print two squares on one line);
+  - answer areas: drawn boxes, label strips and ruled lines. Text inside them
+    ("Optional Rough Work", "Title of film:") is answer furniture, not the ask;
+  - printed source material (review, extract, poem, poster, drama extract):
+    everything between a section banner and the section's first question, and
+    any text left above a question's header on a following page.
+
+Wingdings: the paper prints its tick as Wingdings 0xFC ("putting a tick (✓)").
+The text layer carries it as U+F0FC; it is read as U+2713, which is what the
+rendered page shows. Any OTHER Wingdings glyph stops the reader, so a later
+paper cannot slip a symbol through unread.
+"""
+import json
+import os
+import re
+import sys
+
+import fitz
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+CORPUS = os.path.expanduser('~/Documents/Nextstepuni-Launch-/paper-trail-corpus')
+LEVEL_CODE = {'higher': 'A', 'ordinary': 'G'}
+LEVEL_TOKEN = {'higher': 'hl', 'ordinary': 'ol'}
+
+WINGDINGS = {0xF0FC: '✓'}
+
+QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run
+MARKS = re.compile(r'^\((\d+)\s*[Mm]arks?\)$')  # 2025 HL Q8 prints "(15 Marks)"
+LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')
+SECTION = re.compile(r'^Section\s+([A-H])\b\s*(.*?)\s*(\d+)\s*marks\s*$')
+FURNITURE = re.compile(
+    r'^(Junior Cycle Final Examination \d{4}|English\s+[–-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'
+    r'Additional writing space\..*|Optional Rough Work|Suggested time for Section [A-H]: \d+ minutes|'
+    r'Answering space for this question continues on page \d+\.|Do not write on this page|'
+    r'This question continues on the next page\.?)$')
+
+
+def paper_path(year, level, kind='exampapers'):
+    return os.path.join(CORPUS, kind, str(year), f'JC002{LEVEL_CODE[level]}LP000EV.pdf')
+
+
+def fileid(year, level):
+    return f'JC002{LEVEL_CODE[level]}LP000EV'
+
+
+ANSWER_SPACE = re.compile(r'\s*Answering space for this question continues on page \d+\.')
+CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon) [A-Z0-9]$')
+
+
+def clean(text):
+    """Booklet furniture printed inside a question's own line is not the ask
+    ("Answering space for this question continues on page 12." in 2026 OL Q5)."""
+    return re.sub(r'\s+', ' ', ANSWER_SPACE.sub('', text)).strip()
+
+
+def span_text(span):
+    out = []
+    for ch in span['chars']:
+        code = ord(ch['c'])
+        if 'Wingdings' in span['font']:
+            if code not in WINGDINGS:
+                raise SystemExit(f'unread Wingdings glyph U+{code:04X} at {[round(v) for v in ch["bbox"]]}')
+            out.append(WINGDINGS[code])
+        else:
+            out.append(ch['c'])
+    return ''.join(out)
+
+
+class Line:
+    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold', 'lead_bold')
+
+    def __init__(self, page, bbox, text, bold, lead_bold=None):
+        self.page = page
+        self.x0, self.y0, self.x1, self.y1 = bbox
+        self.text = text
+        self.bold = bold
+        # the first printed run is bold: a scheme prints "(b)" bold before a regular-weight quotation
+        self.lead_bold = bold if lead_bold is None else lead_bold
+
+    def __repr__(self):
+        return f'<p{self.page} y{round(self.y0)} x{round(self.x0)} {self.text[:40]!r}>'
+
+
+_RAW = {}
+
+
+def rawdict(page):
+    """One extraction per page per run: repeated rawdict extraction of the same
+    document crashed PyMuPDF (segmentation fault) on 15 Dec 2026."""
+    key = (page.parent.name, page.number)
+    if key not in _RAW:
+        _RAW[key] = page.get_text('rawdict')
+    return _RAW[key]
+
+
+def page_lines(page, pno):
+    """Text lines of one page, top to bottom. A visual line split into two
+    blocks (label "(a)" and its words) stays as two Lines: the label test needs it."""
+    out = []
+    for block in rawdict(page)['blocks']:
+        if block['type'] != 0:
+            continue
+        for line in block['lines']:
+            text = ''.join(span_text(s) for s in line['spans'])
+            text = clean(text)
+            if not text or re.fullmatch(r'[:;.,]', text):
+                continue
+            runs = [s for s in line['spans'] if span_text(s).strip()]
+            bold = all('Bold' in s['font'] for s in runs)
+            # The line starts where its first printed character does: 2025 OL Q2 sets each option after a run of
+            # blank characters from the margin ("                     Maybe" begins at x 57, prints at x 113).
+            first = next(ch for s in runs for ch in s['chars'] if ch['c'].strip())
+            bbox = (max(line['bbox'][0], first['bbox'][0]),) + tuple(line['bbox'][1:])
+            out.append(Line(pno, bbox, text, bold, 'Bold' in runs[0]['font']))
+    out.sort(key=lambda l: (round(l.y0), l.x0))
+    # 2025 HL Q9 prints a bullet "•" as its own run, its words 28 pt to the right on the same line.
+    merged = []
+    for l in out:
+        prev = merged[-1] if merged else None
+        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 3 and 0 < l.x0 - prev.x1 < 40:
+            merged[-1] = Line(pno, (prev.x0, min(prev.y0, l.y0), l.x1, max(prev.y1, l.y1)), '• ' + l.text, l.bold, prev.lead_bold)
+            continue
+        merged.append(l)
+    return merged
+
+
+def page_shapes(page):
+    """Squares (tick boxes), answer boxes, ruled answer lines, label strips, the banner, and pictures."""
+    squares, boxes, rules, banners = [], [], [], []
+    for d in page.get_drawings():
+        r = d['rect']
+        if 6 < r.width < 20 and 6 < r.height < 20:
+            squares.append(r)
+        elif r.width > 400 and 15 < r.height < 40 and d.get('fill') and d['fill'] != (1.0, 1.0, 1.0):
+            banners.append(r)
+        elif r.width > 200 and r.height >= 30:
+            # An answer area. A printed table's rows (the 2026 Ordinary drama
+            # extract is set as a table, one speech per row) are under 30 high
+            # and hold the source's words, so they are never answer areas.
+            boxes.append(r)
+        elif r.width > 200 and r.height < 2.5:
+            rules.append(r)
+    images, strips = [], []
+    for info in page.get_image_info():
+        r = fitz.Rect(info['bbox'])
+        if r.width > 400 and r.height < 25:
+            strips.append(r)   # a printed answer-label field ("Name of film:")
+        elif r.width > 20 and r.height > 20:
+            images.append(r)
+    return {'squares': squares, 'boxes': boxes, 'rules': rules, 'banners': banners, 'images': images, 'strips': strips}
+
+
+def is_label(line):
+    """A part label "(a)": bold at the left (its words may follow in regular weight in the same run, 2025 OL
+    Q1(b)); 2025 OL Q2 indents its labels to x 85-88, its options start at x 113."""
+    return bool(LABEL.match(line.text)) and line.lead_bold and line.x0 < 95
+
+
+def inside(line, rects, pad=1.5):
+    for r in rects:
+        if line.x0 >= r.x0 - pad and line.x1 <= r.x1 + pad and line.y0 >= r.y0 - pad and line.y1 <= r.y1 + pad:
+            return True
+    return False
+
+
+def has_square_right(line, squares):
+    cy = (line.y0 + line.y1) / 2
+    return [s for s in squares if s.x0 > line.x0 and abs((s.y0 + s.y1) / 2 - cy) < 7]
+
+
+_OPEN = {}  # documents stay open for the run: PyMuPDF crashes when one is collected while its pages are still in use
+
+
+def open_pdf(path):
+    if path not in _OPEN:
+        _OPEN[path] = fitz.open(path)
+    return _OPEN[path]
+
+
+def read(year, level):
+    doc = open_pdf(paper_path(year, level))
+    pages = []
+    for pno in range(1, doc.page_count + 1):
+        page = doc[pno - 1]
+        shapes = page_shapes(page)
+        lines = []
+        for line in page_lines(page, pno):
+            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question'))):
+                continue
+            if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
+                if is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
+                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box.
+                    lines.append(line)
+                continue
+            if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')
+                    and any(0 <= b.y0 - line.y1 < 16 and b.x0 - 5 <= line.x0 <= b.x1 for b in shapes['boxes'])
+                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)):
+                continue  # an answer area's printed label just above it ("Scene 1", "Title of film:")
+            lines.append(line)
+        pages.append({'no': pno, 'w': page.rect.width, 'h': page.rect.height, 'lines': lines, **shapes})
+    return doc, pages
+
+
+def census(year, level):
+    """The printed asks of one paper, with everything a card needs to lift."""
+    doc, pages = read(year, level)
+    sections, questions, events = [], [], []
+    section = None
+    for pg in pages:
+        for line in pg['lines']:
+            if inside(line, pg['banners']):
+                # The banner prints "Section A", its title and its marks as separate text runs.
+                row = ' '.join(l.text for l in pg['lines'] if inside(l, pg['banners']) and abs(l.y0 - line.y0) < 6)
+                m = SECTION.match(row)
+                if m and (not sections or sections[-1]['id'] != m.group(1)):
+                    section = {'id': m.group(1), 'title': m.group(2).strip(), 'marks': int(m.group(3)), 'page': pg['no'], 'y': line.y0}
+                    sections.append(section)
+                    events.append(('section', pg, line, section))
+                continue
+            if line.text == 'Acknowledgements':
+                events.append(('end', pg, line, None))
+                section = None
+                continue
+            q = QUESTION.match(line.text)
+            if q and line.bold and line.x0 < 75:
+                marks = int(q.group(2)) if q.group(2) else next((int(MARKS.match(l.text).group(1)) for l in pg['lines']
+                                                             if MARKS.match(l.text) and abs(l.y0 - line.y0) < 6), None)
+                if marks is None:
+                    # "(20 marks)" may sit on the next line when the header wraps (2026 OL Q7 scheme).
+                    nxt = [l for l in pg['lines'] if l.y0 > line.y0 and MARKS.match(l.text)]
+                    marks = int(MARKS.match(nxt[0].text).group(1)) if nxt and nxt[0].y0 - line.y0 < 30 else None
+                questions.append({'n': int(q.group(1)), 'marks': marks, 'section': section['id'] if section else None,
+                                  'page': pg['no'], 'y': line.y0, 'stem': [], 'parts': [], 'bullets': []})
+                events.append(('question', pg, line, questions[-1]))
+                continue
+            if MARKS.match(line.text):
+                continue
+            lab = LABEL.match(line.text)
+            if lab and is_label(line) and questions:
+                part = {'label': lab.group(1), 'page': pg['no'], 'y0': line.y0, 'y1': line.y1, 'text': [], 'options': [],
+                        'figures': []}
+                if lab.group(2):
+                    part['text'].append(lab.group(2))
+                questions[-1]['parts'].append(part)
+                events.append(('part', pg, line, part))
+                continue
+            events.append(('line', pg, line, None))
+
+    # Second pass: give each line to its owner. Lines after a section banner and
+    # before the section's first question are source material; lines above a
+    # question's header on a page that question starts are too.
+    owner = None
+    sources = []
+    current_source = None
+    pending = []  # lines printed under a part's answer area: the lead-in of the part after it
+
+    def flush():
+        # no part followed: the lines were the part's own after all
+        if pending and owner is not None and 'label' in owner:
+            owner['text'].extend(l.text for l in pending)
+            owner['y1'] = max(owner['y1'], *[l.y1 for l in pending])
+        pending.clear()
+
+    for kind, pg, line, obj in events:
+        if kind in ('section', 'end', 'question'):
+            flush()
+        if kind == 'section':
+            owner = None
+            current_source = {'section': obj['id'], 'pages': {}, 'lines': []}
+            sources.append(current_source)
+            continue
+        if kind == 'end':
+            owner, current_source = None, None
+            continue
+        if kind == 'question':
+            owner = obj
+            current_source = None
+            continue
+        if kind == 'part':
+            if pending:
+                # 2025 OL Q12: "You have been asked to write a book review ..." under (a)'s name box, above "(b) Heading"
+                obj['text'][:0] = [l.text for l in pending]
+                obj['y0'] = min(obj['y0'], pending[0].y0)
+                obj['lead'] = len(pending)
+                pending.clear()
+            owner = obj
+            continue
+        # A plain line.
+        if CAPTION.match(line.text):
+            continue  # a picture's printed label; the crop carries it
+        if owner is None:
+            if current_source is None:
+                continue  # cover page, instructions page
+            current_source['lines'].append(line)
+            continue
+        if 'n' in owner:
+            # Stem of the question (lines before its first letter), or the
+            # whole ask when it has no letters. Its words are on its header's
+            # page; a line on a later page before the next header is not it.
+            if pg['no'] != owner['page']:
+                owner.setdefault('overflow', []).append(line)
+                continue
+            if line.text.startswith('•'):
+                owner['bullets'].append(line.text)
+            owner['stem'].append(line)
+            continue
+        part = owner
+        squares = has_square_right(line, pg['squares'])
+        if squares and line.x0 > 95:
+            part['options'].append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
+                                    'boxes': [[round(s.x0, 1), round(s.y0, 1), round(s.x1, 1), round(s.y1, 1)] for s in squares]})
+            part['y1'] = max(part['y1'], line.y1, *[s.y1 for s in squares])
+        elif part['page'] == pg['no'] and part['text'] and (pending or any(
+                b.y0 >= part['y1'] - 1 and b.y1 <= line.y0 + 1 and b.height > 15 and b.width > 200 for b in pg['boxes'])):
+            pending.append(line)
+        elif part['page'] == pg['no'] or not part['text']:
+            part['text'].append(line.text)
+            part['y1'] = max(part['y1'], line.y1)
+        else:
+            # A line on a later page than its part: source text the next
+            # question reads (a poem printed above Question 7).
+            part.setdefault('overflow', []).append(line)
+
+    # Question pages and stems: a stem line on a later page than the header
+    # belongs to material printed before a following question (rare); keep
+    # only the header page and the pages directly continuing it.
+    for q in questions:
+        q['stemLines'] = [l for l in q['stem']]
+        q['stem'] = [l.text for l in q['stem']]
+        q['y1'] = max([l.y1 for l in q['stemLines']] or [q['y']])
+
+    # Pictures printed inside an ask: Higher 2026 Q9's two posters, the
+    # production stills under each Q5 quotation. A picture inside an answer
+    # area is that area's background (the rough-work panel), unless the area is
+    # only the picture's own frame. Stacked slices of one picture are joined.
+    asks = []
+    for q in questions:
+        asks.append((q['page'], q['y'], q))
+        for part in q['parts']:
+            asks.append((part['page'], part['y0'], part))
+    for pg in pages:
+        pics = []
+        for img in pg['images']:
+            framed = [b for b in pg['boxes'] if (b + (-2, -2, 2, 2)).contains(img) and not (abs(b.x0 - img.x0) < 4 and abs(b.y0 - img.y0) < 4
+                                                                         and abs(b.x1 - img.x1) < 4 and abs(b.y1 - img.y1) < 4)]
+            if framed:
+                continue
+            if pics and abs(pics[-1].x0 - img.x0) < 2 and abs(pics[-1].x1 - img.x1) < 2 and abs(pics[-1].y1 - img.y0) < 2:
+                pics[-1] = pics[-1] | img
+            else:
+                pics.append(fitz.Rect(img))
+        for pic in pics:
+            above = [a for a in asks if a[0] == pg['no'] and a[1] < pic.y0]
+            if not above:
+                continue
+            owner_ask = max(above, key=lambda a: a[1])[2]
+            if 'n' in owner_ask and owner_ask['parts']:
+                continue  # between a header and its first letter: not this census's to place
+            owner_ask.setdefault('figures', []).append([round(pic.x0, 1), round(pic.y0, 1), round(pic.x1, 1), round(pic.y1, 1)])
+    # Words printed inside a question's own picture are the picture's (2025 HL Q10's speech bubbles and captions):
+    # the crop carries them, the question's words stop at its edge.
+    for q in questions:
+        figs = [fitz.Rect(f) for f in q.get('figures', [])]
+        if figs:
+            keep = [l for l in q['stemLines'] if not any((f + (-2, -2, 2, 2)).contains(fitz.Rect(l.x0, l.y0, l.x1, l.y1)) for f in figs)]
+            if len(keep) != len(q['stemLines']):
+                q['stemLines'] = keep
+                q['stem'] = [l.text for l in keep]
+    return doc, pages, sections, questions, sources
+
+
+def source_regions(doc, pages, sources, questions):
+    """Each section's printed source: pages and a region per page cut at the
+    first question's header, so no question text rides along."""
+    out = []
+    for src in sources:
+        if not src['lines']:
+            continue
+        by_page = {}
+        for l in src['lines']:
+            by_page.setdefault(l.page, []).append(l)
+        regions = []
+        for pno, ls in sorted(by_page.items()):
+            pg = pages[pno - 1]
+            y0 = min(l.y0 for l in ls)
+            y1 = max(l.y1 for l in ls)
+            # pictures that belong to the source on this page
+            for img in pg['images']:
+                qs_here = [q['y'] for q in questions if q['page'] == pno]
+                limit = min(qs_here) if qs_here else 760
+                if img.y1 <= limit + 1:
+                    y0, y1 = min(y0, img.y0), max(y1, img.y1)
+            regions.append({'p': pno, 'y0': round(y0, 1), 'y1': round(y1, 1), 'w': pg['w'], 'h': pg['h']})
+        first = [l.text for l in src['lines'][:6]]
+        out.append({'section': src['section'], 'pages': [r['p'] for r in regions], 'regions': regions, 'opening': first})
+    return out
+
+
+def summary(year, level):
+    doc, pages, sections, questions, sources = census(year, level)
+    leaves = []
+    for q in questions:
+        if q['parts']:
+            for p in q['parts']:
+                leaves.append({'q': q['n'], 'label': p['label'], 'section': q['section'], 'page': p['page'],
+                               'text': ' '.join(p['text']), 'options': [o['text'] for o in p['options']],
+                               'figures': p.get('figures', [])})
+        else:
+            leaves.append({'q': q['n'], 'label': None, 'section': q['section'], 'page': q['page'],
+                           'text': ' '.join(q['stem']), 'options': [], 'bullets': q['bullets'],
+                           'figures': q.get('figures', [])})
+    return {
+        'year': year, 'level': level, 'fileid': fileid(year, level), 'pages': doc.page_count,
+        'sections': sections,
+        'questions': [{'n': q['n'], 'marks': q['marks'], 'section': q['section'], 'page': q['page'],
+                       'parts': [p['label'] for p in q['parts']], 'stem': ' '.join(q['stem']) if q['parts'] else None}
+                      for q in questions],
+        'leaves': leaves,
+        'sources': source_regions(doc, pages, sources, questions),
+    }
+
+
+def main():
+    year, level = int(sys.argv[1]), sys.argv[2]
+    s = summary(year, level)
+    if '--json' in sys.argv:
+        print(json.dumps(s, ensure_ascii=False, indent=1))
+        return
+    marks = sum(q['marks'] or 0 for q in s['questions'])
+    print(f"{year} {level} {s['fileid']}: {len(s['questions'])} questions, {len(s['leaves'])} printed asks, "
+          f"{marks} marks; sections " + ', '.join(f"{x['id']} {x['marks']}" for x in s['sections']))
+    for q in s['questions']:
+        print(f"  Q{q['n']} ({q['marks']}) sec {q['section']} p{q['page']} parts {''.join(q['parts']) or '-'}")
+    for src in s['sources']:
+        print(f"  source {src['section']} pages {src['pages']}: {src['opening'][0][:60]!r}")
+
+
+if __name__ == '__main__':
+    main()

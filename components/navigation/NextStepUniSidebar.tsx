@@ -12,6 +12,7 @@ import {
 import { NavigationIcon, type NavigationIconName } from './NavigationIcon';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { sidebarItemFor, type SidebarItemId } from '../../utils/places';
+import { toolClosedForCycle } from '../MarkBank/juniorRelease';
 import type { SessionUser } from '../../utils/authUtils';
 import type { UserSettings } from '../../types';
 import Avatar from '../Avatar';
@@ -99,13 +100,15 @@ export default function NextStepUniSidebar(props: Props) {
       { id: 'progress', label: 'My Progress', icon: 'progress', go: () => nav.navigateToDashboard() },
       { id: 'island', label: 'My Island', icon: 'island', go: nav.navigateToJourney },
     ] },
-    { title: 'Workspace', items: [
+    { title: 'Workspace', items: ([
       { id: 'launchpad', label: 'Launchpad', icon: 'compass', go: () => nav.navigateToInnovationZone(), coach: 'launchpad' },
       { id: 'mark-bank', label: 'Mark Bank', icon: 'marks', go: () => nav.navigateToInnovationZone('mark-bank') },
       { id: 'planner', label: 'Planner', icon: 'planner', go: () => nav.navigateToInnovationZone('planner') },
       { id: 'topic-atlas', label: 'Topic Atlas', icon: 'atlas', go: () => nav.navigateToInnovationZone('topic-atlas') },
       { id: 'paper-trail', label: 'Paper Trail', icon: 'papers', go: () => nav.navigateToInnovationZone('paper-trail') },
-    ] },
+    // A junior student has no Mark Bank or Topic Atlas row until a Junior Cycle subject is released
+    // (MarkBank/juniorRelease.ts): behind them is the Leaving Cert's deck.
+    ] satisfies Item[]).filter(item => !toolClosedForCycle(item.id, props.user.curriculumLevel)) },
   ];
 
   const highlight = (event: PointerEvent<HTMLDivElement>) => {

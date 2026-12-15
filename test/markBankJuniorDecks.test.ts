@@ -1,0 +1,103 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle decks in Mark Bank (jc/JC-LANE.md, 15 Dec 2026).
+ *
+ * "Mathematics" and "English" name a subject in both cycles, so a Junior Cycle
+ * deck must never be reachable as a Leaving Certificate one or the reverse, and
+ * none is shown to a student until its subject is on the one released list.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import {
+  JUNIOR_RELEASED_SUBJECT_IDS, JUNIOR_SUBJECTS, SUBJECTS, builtDecks, deckSize, loadCards, markBankSubjectsForCycle, releasedJuniorSubjects,
+  type Level,
+} from '../components/MarkBank/deck';
+import { archiveCycle } from '../components/PaperTrail/atlasModel';
+import { JUNIOR_LISTENING_SUBJECT_IDS } from '../components/MarkBank/juniorRelease';
+import { LISTENING_SUBJECT_IDS } from '../components/ListeningStudio/model';
+import { juniorDeckRegistrySource } from '../scripts/markbank/juniorDecks.mjs';
+import { MARKING_FAMILY, isJuniorDeck, markingFamily } from '../utils/markBankSubjectFamily.mjs';
+import { CURRICULUM } from '../curriculum';
+import { PAPER_TRAIL_INDEX } from '../paperTrailData';
+import baseline from '../scripts/markbank/coverage-baseline.json';
+
+const ROOT = resolve(__dirname, '..');
+const LEVEL_TOKEN: Record<string, string> = { higher: 'hl', ordinary: 'ol', common: 'cl' };
+const registered = Object.entries(JUNIOR_DECKS)
+  .flatMap(([subjectId, levels]) => Object.keys(levels).map(level => ({ subjectId, level: level as Level })));
+
+describe('Junior Cycle decks', () => {
+  it('the committed register is exactly what the deck build writes from the deck folders', () => {
+    expect(readFileSync(resolve(ROOT, 'components/MarkBank/cards/juniorDecks.ts'), 'utf8'))
+      .toBe(juniorDeckRegistrySource(ROOT));
+  });
+
+  it('junior subjects are their own list, named by their Paper Trail and curriculum ids', () => {
+    const senior = new Set<string>(SUBJECTS.map(subject => subject.id));
+    for (const subject of JUNIOR_SUBJECTS) {
+      expect(senior.has(subject.id), subject.id).toBe(false);
+      expect(isJuniorDeck(subject.id), subject.id).toBe(true);
+      expect(CURRICULUM.some(entry => entry.id === subject.id), `${subject.id} in curriculum.ts`).toBe(true);
+      expect(PAPER_TRAIL_INDEX[subject.id]?.length, `${subject.id} in Paper Trail`).toBeGreaterThan(0);
+      expect(subject.strands.flatMap(strand => strand.topics).every(topic => topic.id.startsWith(`${subject.id}-`))).toBe(true);
+    }
+    expect(SUBJECTS.some(subject => isJuniorDeck(subject.id))).toBe(false);
+    for (const { subjectId } of registered) expect(JUNIOR_SUBJECTS.some(subject => subject.id === subjectId), subjectId).toBe(true);
+  });
+
+  it('every registered junior deck loads, is counted, and holds only its own subject and level', async () => {
+    for (const { subjectId, level } of registered) {
+      const cards = await loadCards(subjectId, level);
+      expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
+      const id = new RegExp(`^${subjectId}-\\d{4}-${LEVEL_TOKEN[level]}-`);
+      const bad = cards.filter(card => card.subjectId !== subjectId || card.level !== level || !id.test(card.id)
+        || !card.topicId.startsWith(`${subjectId}-`)).map(card => card.id);
+      expect(bad, `${subjectId}/${level}`).toEqual([]);
+    }
+  });
+
+  it('a junior deck is listed by builtDecks under a Junior Cycle label, never a Leaving Certificate one', () => {
+    for (const deck of builtDecks().filter(entry => isJuniorDeck(entry.subjectId))) {
+      expect(deck.label.startsWith('Junior Cycle '), deck.label).toBe(true);
+    }
+    for (const deck of builtDecks().filter(entry => !isJuniorDeck(entry.subjectId))) {
+      expect(deck.label.startsWith('Junior Cycle '), deck.label).toBe(false);
+    }
+  });
+
+  it('a junior subject is offered only once it is released, and released only when finished', () => {
+    expect(markBankSubjectsForCycle('senior')).toBe(SUBJECTS);
+    expect(releasedJuniorSubjects().map(subject => subject.id)).toEqual(
+      JUNIOR_SUBJECTS.map(subject => subject.id).filter(id => JUNIOR_RELEASED_SUBJECT_IDS.includes(id)));
+    const ledger = baseline as Record<string, { open: number; orphans: number; excluded?: number; cards: number }>;
+    for (const id of JUNIOR_RELEASED_SUBJECT_IDS) {
+      expect(JUNIOR_SUBJECTS.some(subject => subject.id === id), id).toBe(true);
+      expect(registered.some(deck => deck.subjectId === id), `${id} has a deck`).toBe(true);
+      // Every printed part carded (reconcile.py <id> --baseline write records the ledger).
+      expect(ledger[id], `${id} coverage baseline`).toBeDefined();
+      expect([ledger[id].open, ledger[id].orphans, ledger[id].excluded ?? 0], id).toEqual([0, 0, 0]);
+    }
+  });
+
+  it('a junior subject with listening cards is listed for Listening Studio in both places', () => {
+    for (const id of JUNIOR_LISTENING_SUBJECT_IDS) {
+      expect((LISTENING_SUBJECT_IDS as readonly string[]).includes(id), id).toBe(true);
+      expect(JUNIOR_SUBJECTS.some(subject => subject.id === id), id).toBe(true);
+    }
+  });
+
+  it('a junior deck reads and marks through its Leaving Certificate family, and no Leaving Certificate deck moves', () => {
+    expect(MARKING_FAMILY).toEqual({ 'jc-mathematics': 'maths', 'jc-english': 'english' });
+    expect(markingFamily('jc-mathematics')).toBe('maths');
+    expect(markingFamily('jc-english')).toBe('english');
+    for (const subject of SUBJECTS) {
+      expect(markingFamily(subject.id)).toBe(subject.id);
+      expect(archiveCycle(subject.id)).toBe('lc');
+    }
+    for (const subject of JUNIOR_SUBJECTS) expect(archiveCycle(subject.id)).toBe('jc');
+  });
+});

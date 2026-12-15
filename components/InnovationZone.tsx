@@ -52,6 +52,7 @@ const OralExamTrainer = lazy(() => import('./OralExamTrainer'));
 const ExaminersChair = lazy(() => import('./ExaminersChair'));
 import { InnovationDataProvider } from '../contexts/InnovationDataContext';
 import { loadMarkBank } from './viewLoaders';
+import { JUNIOR_RELEASED_SUBJECT_IDS, juniorToolOpen, toolClosedForCycle } from './MarkBank/juniorRelease';
 import { getNotifications } from './gc/gcNotifications';
 // ReflectionModal import removed — "Already Studied" flow gives 2 pts, no reflection
 import StudyJournalModal from './StudyJournalModal';
@@ -249,8 +250,16 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const updateDemoProgress = progress?.updateDemoProgress ?? NOOP_DEMO_UPDATE;
     const isDemo = user?.uid === DEMO_STUDENT_UID;
     const nav = useNavigation();
-    const activeTool = nav.state.activeTool;
+    // A tool shut to this student (toolClosedForCycle: Mark Bank, Topic Atlas or Listening Studio for a
+    // junior student until a Junior Cycle subject is released) never shows, however it was reached (an old
+    // address, a remembered tool, a link or a hand-off): the Launchpad's front page shows in its place and
+    // takes over its history entry, so Back does not return to it.
+    const requestedTool = nav.state.activeTool;
+    const activeTool = toolClosedForCycle(requestedTool, user?.curriculumLevel) ? null : requestedTool;
     const setActiveTool = nav.setActiveTool;
+    useEffect(() => {
+        if (requestedTool && !activeTool) setActiveTool(null, { replace: true });
+    }, [requestedTool, activeTool, setActiveTool]);
     const navigateToModule = nav.navigateToModule;
     const handleJourneySelectModule = useCallback((moduleId: string) => {
         // This is the one route that should expose “Back to Journey Results”.
@@ -571,6 +580,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     // titles (e.g. Future Finder → "Subject Explorer" for JC users) and by
     // the filter further down. Declared here so the tools array can read it.
     const curriculumLevel = user?.curriculumLevel ?? 'senior';
+    // Mark Bank, Listening Studio and Topic Atlas read the student's cycle: a junior student is offered the
+    // released Junior Cycle subjects only, and while none is released both tools are exactly as before.
+    const markBankCycle = curriculumLevel === 'junior' ? 'junior' as const : 'senior' as const;
+    const juniorAtlasSubjectIds = curriculumLevel === 'junior' && juniorToolOpen('topic-atlas') ? JUNIOR_RELEASED_SUBJECT_IDS : undefined;
 
     const tools = [
         {
@@ -697,22 +710,24 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         },
         {
             id: 'mark-bank', title: 'Mark Bank', description: 'Flashcards from real exam questions, marked point by point, brought back before you forget.', icon: ListChecks, needsProfile: false,
-            curriculum: 'senior' as const,
+            // Junior students too once a Junior Cycle subject is released (MarkBank/juniorRelease.ts); they are
+            // then offered those subjects only.
+            curriculum: juniorToolOpen('mark-bank') ? 'both' as const : 'senior' as const,
             tag: 'Spaced repetition', accentHex: '#123B2B', gridClass: 'md:col-span-2',
             iconBg: 'bg-emerald-100 dark:bg-emerald-900/30', iconColor: 'text-emerald-900 dark:text-emerald-300',
             accentBarColor: 'bg-emerald-800', tagBg: 'bg-emerald-100 dark:bg-emerald-900/30', tagText: 'text-emerald-900 dark:text-emerald-400',
             hoverBorder: 'hover:border-emerald-400/50 dark:hover:border-emerald-500/40',
-            component: <MarkBank examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
+            component: <MarkBank cycle={markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
         },
         {
             // Mark Bank's cards that carry a recording, sat as listenings (components/ListeningStudio).
             id: 'listening-studio', title: 'Listening Studio', description: 'Sit a listening with the recording beside the questions, then mark each part against the real scheme.', icon: Headphones, needsProfile: false,
-            curriculum: 'senior' as const,
+            curriculum: juniorToolOpen('listening-studio') ? 'both' as const : 'senior' as const,
             tag: 'Listening', accentHex: '#1A1A1A', gridClass: 'md:col-span-2',
             iconBg: 'bg-zinc-100 dark:bg-surface-soft', iconColor: 'text-zinc-900 dark:text-zinc-200',
             accentBarColor: 'bg-zinc-800', tagBg: 'bg-zinc-100 dark:bg-surface-soft', tagText: 'text-zinc-900 dark:text-zinc-300',
             hoverBorder: 'hover:border-zinc-400/50 dark:hover:border-zinc-500/40',
-            component: <MarkBank studio examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onLeaveStudio={() => nav.navigateToInnovationZone()} />,
+            component: <MarkBank studio cycle={markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onLeaveStudio={() => nav.navigateToInnovationZone()} />,
         },
         {
             id: 'paper-trail', title: 'Paper Trail', description: 'Every SEC past paper and marking scheme, three taps away.', icon: FileSearch, needsProfile: false,
@@ -726,12 +741,12 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         },
         {
             id: 'topic-atlas', title: 'Topic Atlas', description: 'Every question ever asked, mapped by topic. Drill any topic across every year.', icon: Compass, needsProfile: false,
-            curriculum: 'senior' as const,
+            curriculum: juniorToolOpen('topic-atlas') ? 'both' as const : 'senior' as const,
             tag: 'Topic map', accentHex: '#B4530A', gridClass: 'md:col-span-2',
             iconBg: 'bg-orange-100 dark:bg-orange-900/30', iconColor: 'text-orange-800 dark:text-orange-300',
             accentBarColor: 'bg-orange-700', tagBg: 'bg-orange-100 dark:bg-orange-900/30', tagText: 'text-orange-800 dark:text-accent-text',
             hoverBorder: 'hover:border-accent/50 dark:hover:border-accent/40',
-            component: <PaperTrail uid={user?.uid} studentSubjects={subjectProfile?.subjects.map(s => s.subjectName)} studentLevels={subjectProfile?.subjects.map(s => ({ name: s.subjectName, level: s.level }))} studentCycle={curriculumLevel === 'junior' ? 'junior-cycle' : 'leaving-cert'} isLca={isLcaYear(user?.yearGroup)} onboardingExamDate={subjectProfile?.examStartDate} onOpenTool={setActiveTool} initialView="revise" />,
+            component: <PaperTrail uid={user?.uid} studentSubjects={subjectProfile?.subjects.map(s => s.subjectName)} studentLevels={subjectProfile?.subjects.map(s => ({ name: s.subjectName, level: s.level }))} studentCycle={curriculumLevel === 'junior' ? 'junior-cycle' : 'leaving-cert'} isLca={isLcaYear(user?.yearGroup)} onboardingExamDate={subjectProfile?.examStartDate} onOpenTool={setActiveTool} initialView="revise" atlasSubjectIds={juniorAtlasSubjectIds} />,
         },
         {
             id: 'diagram-vault', title: 'Diagram Vault', description: 'Every diagram, graph, map and chart that has come up in the exams — decoded.', icon: Images, needsProfile: false,
@@ -934,6 +949,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const activeToolRef = useRef(activeTool);
     activeToolRef.current = activeTool;
     const openInPlace = useCallback((href: string) => {
+      // A link to a tool shut to this student does nothing; the student stays where they are.
+      let linked: string | null = null;
+      try { linked = new URL(href, 'https://app.invalid').searchParams.get('tool'); } catch { /* Not a tool link. */ }
+      if (toolClosedForCycle(linked, user?.curriculumLevel)) return;
       const tool = holdLinkInPlace(href);
       if (!tool) return;
       setMarkBankRuns(runs => {
@@ -944,7 +963,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         return tool === 'mark-bank' && runs.some(run => run.parked) ? [...runs, { key: `mark-bank-${runs.length + 1}`, parked: false }] : runs;
       });
       setActiveTool(tool);
-    }, [setActiveTool]);
+    }, [setActiveTool, user?.curriculumLevel]);
     useEffect(() => {
       setMarkBankRuns(runs => {
         if (!runs.length) return runs;

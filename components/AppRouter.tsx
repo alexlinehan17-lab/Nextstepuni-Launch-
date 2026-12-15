@@ -1,5 +1,6 @@
 import { getBlockId } from './subjectData';
 import { queueTopicStudy, queueTopicPractice } from '../utils/topicLaunch';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 import { askToRecordExam } from '../utils/recordExamAsk';
 /**
  * @license
@@ -553,7 +554,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
         <DashboardView
           uid={user.uid}
           onStudyTopic={selection => { queueTopicStudy(user.uid, selection); handleGoToStudy(); }}
-          onPracticeTopic={(subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
+          onPracticeTopic={toolClosedForCycle('topic-atlas', user.curriculumLevel) ? undefined : (subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
           userProgress={userProgress}
           allCourses={studentCourses}
           categoryTitles={categoryTitles}
@@ -718,8 +719,8 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           northStar={northStar}
           onBack={handleBack}
           onEditNorthStar={() => setNorthStarEditOpen(true)}
-          onOpenFutureFinder={() => nav.navigateToInnovationZone('future-finder-revamped')}
-          onOpenPointsPassport={() => nav.navigateToInnovationZone('points-passport')}
+          onOpenFutureFinder={toolClosedForCycle('future-finder-revamped', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('future-finder-revamped')}
+          onOpenPointsPassport={toolClosedForCycle('points-passport', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('points-passport')}
         />
       </Suspense>
     );

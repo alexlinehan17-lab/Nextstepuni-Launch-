@@ -13,6 +13,7 @@
  */
 
 import DECK_SIZES from '../MarkBank/cards/sizes.json';
+import { shownDeckSizes } from '../MarkBank/juniorRelease';
 
 export interface SubjectRow { id: string; label: string; markBankCards: number; paperTrail: boolean; /** Years with papers in the Paper Trail, e.g. '2010–2026'. */ paperYears: string }
 export interface SubjectGroup { id: string; label: string; subjects: SubjectRow[] }
@@ -62,7 +63,8 @@ const SUBJECT_ROWS: SubjectGroup[] = [
 
 // Read the shipped deck manifest rather than retaining the launch-day counts.
 const CARD_KEYS: Record<string, string> = { 'applied-mathematics': 'applied-maths', 'design-and-communication-graphics': 'dcg' };
-const sizes = DECK_SIZES as Record<string, Record<string, number>>;
+// Only decks students are shown: a Junior Cycle deck counts once its subject is released.
+const sizes = shownDeckSizes(DECK_SIZES as Record<string, Record<string, number>>);
 export const MARK_BANK_CARD_COUNT = Object.values(sizes).reduce((sum, levels) => sum + Object.values(levels).reduce((n, count) => n + count, 0), 0);
 export const MARK_BANK_SUBJECT_COUNT = Object.values(sizes).filter(levels => Object.values(levels).some(count => count > 0)).length;
 export const SUBJECT_GROUPS: SubjectGroup[] = SUBJECT_ROWS.map(group => ({

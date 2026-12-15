@@ -9,7 +9,8 @@
  * and the Topic Atlas both read (components/PaperTrail/atlasModel.ts). It is also what the automatic check re-runs,
  * so the committed record can never drift from the deck, the filing or the Atlas.
  */
-import { SUBJECTS, loadCards, levelsFor } from '../../components/MarkBank/deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, loadCards, levelsFor } from '../../components/MarkBank/deck';
+import { JUNIOR_DECKS } from '../../components/MarkBank/cards/juniorDecks';
 import { topicsForPaper } from '../../components/PaperTrail/topics';
 import { physicalEducationTask } from '../../components/PaperTrail/physicalEducationTasks';
 import { examTopicDefinition } from '../../data/examTopics/registry';
@@ -64,7 +65,11 @@ export const MODEL_SUBJECTS: readonly string[] = ['biology', 'chemistry', 'agric
   'english', 'irish', 'french', 'german', 'spanish', 'italian', 'latin', 'ancient-greek', 'arabic', 'hebrew-studies', 'bulgarian',
   'croatian', 'czech', 'danish', 'dutch', 'estonian', 'finnish', 'hungarian', 'latvian', 'lithuanian', 'maltese',
   'mandarin-chinese', 'modern-greek', 'polish', 'portuguese', 'romanian', 'slovakian', 'slovenian', 'swedish', 'ukrainian',
-  'physics-and-chemistry'];
+  'physics-and-chemistry',
+  // A Junior Cycle subject joins once its lane has committed both its deck (registered in cards/juniorDecks.ts by
+  // build-deck.mjs) and its filing (filings/<jc id>.json): from then on build-ask-topics writes its record and the
+  // headings manifest lists it, and both Atlas checks gate it like any other subject (jc/groundwork/REQUESTS.md 7).
+  ...JUNIOR_SUBJECTS.map(subject => subject.id).filter(id => id in JUNIOR_DECKS && FILED_SUBJECTS.includes(id))];
 export const filingFor = (subject: string): SubjectFiling | null => Object.values(FILINGS).find(f => f.subject === subject) ?? null;
 
 const curriculumLabel = new Map(CURRICULUM.flatMap(c => c.strands.flatMap(s => s.subtopics.map(t => [t.id, t.name] as const))));
