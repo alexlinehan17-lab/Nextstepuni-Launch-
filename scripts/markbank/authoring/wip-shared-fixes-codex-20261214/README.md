@@ -29,3 +29,10 @@ The integration patch applied cleanly in --check against main containing #584 an
 ## Local continuation
 
 Read ~/Documents/NextStepUni-MarkBank-Lanes-20261104/shared-fixes/RESUME-CODEX-20261214.md and the original codex-handoff-2026-12-14/shared-fixes.md. Worktree: ~/nsu-design-work/shared-fixes. Never stage its three measurement scratch files. Never start Latin or Ancient Greek card authoring. Stay off examinations.ie.
+
+
+## Prepared artifact checks, 15 December 2026
+
+The reader generated `english-printed-census.json` from all 80 pinned source papers: 3,160 printed parts. The two independent-census/live-card assertions passed against that artifact and current English cards. Focused TypeScript and lint passed after correcting the JSON tuple assertion (`as unknown as`); no production behaviour changed. The three Python integration/failure scenarios had already passed against the isolated draft integration. Full in-branch integration and tests still follow PR #594 deployment.
+
+This remains a recovery snapshot, never a release branch. The app still has its original English reconciliation and 3,105/3,105 baseline. Do not merge this branch.

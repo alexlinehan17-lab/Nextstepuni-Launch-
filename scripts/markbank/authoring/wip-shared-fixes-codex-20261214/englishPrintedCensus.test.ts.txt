@@ -15,7 +15,7 @@ interface PrintedPaper {
   sha256: string;
   parts: Array<[string, string, number]>;
 }
-const printed = printedJson as { paperCount: number; partCount: number; papers: PrintedPaper[] };
+const printed = printedJson as unknown as { paperCount: number; partCount: number; papers: PrintedPaper[] };
 const duplicates: Record<string, { canonical: string }> = duplicatesJson.duplicates;
 const cards = new Map([...HIGHER, ...ORDINARY].map(card => [card.id, card]));
 const parts = new Map(printed.papers.flatMap(paper => paper.parts.map(part => [part[0], part] as const)));
