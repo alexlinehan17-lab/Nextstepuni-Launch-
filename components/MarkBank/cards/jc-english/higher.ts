@@ -1279,4 +1279,912 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.5-6 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q1", topicId: "jc-english-1-3", conceptId: "jc-english-poem-speaker-reflecting-life-wishing-she",
+    section: "A", questionRef: "2025 HL Q1",
+    questionText: "In this poem, the speaker is reflecting on her life and wishing she lived in a simpler time. Which part of her reflection do you find most interesting? Explain your choice.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to focus on a particular, reflective aspect of her life the poet has articulated in the poem. Expect candidates to describe how the reflective aspect they have chosen from the poem reflects the poet’s desire to live in a simpler time. Reward focused, clear, developed and well-expressed writing.",
+                            "Indicative material:",
+                            "Candidates may decide to discuss the poet’s wish to:",
+                            "• have lived in a different time",
+                            "• learn from nature",
+                            "• have lived in a different place (Japan)",
+                            "• have a new name",
+                            "• spend the end of her life happy and content in the decisions she made",
+                            "• have a better understanding of the universe and her place in it",
+                            "• have only simple worries in her life",
+                            "• etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly identifies a reflective aspect of the poet’s life expressed in the poem and insightfully explains why they found this aspect interesting",
+                                        "• Develops the idea in detail, using supporting evidence",
+                                        "• Clear and proficient expression",
+                                        "• Writing structured and coherent",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Candidate identifies a reflective aspect conveyed by the poet in the poem. Selected aspect may lack some insight. Why this insight was interesting may not be fully articulated.",
+                                        "• Provides some development of the idea and some supporting evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – with lapses in structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Candidate may identify a reflective aspect in the poem but struggles to articulate what the poet was reflecting on in their chosen aspect. Why they found it interesting may not have been discussed by the candidate.",
+                                        "• Points/ideas lack development with little or no support",
+                                        "• Expression is poor with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Snow Story",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.8675
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q2", topicId: "jc-english-1-3", conceptId: "jc-english-identify-three-terms-they-used-poem",
+    section: "A", questionRef: "2025 HL Q2",
+    questionText: "Identify the following three terms as they are used in the poem. Explain how the use of each impacted your understanding of the poem.\n- Tone - Enjambment / run-on lines - Symbolism",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "term-1",
+                      "label": "Tone",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "Expect candidates to select an aspect of the poem for each of the three terms. Candidates should clearly outline how each term had an impact on their understanding of the poem. Reward candidates who address all three aspects of the question. These may be treated individually or collectively but all three aspects must be identified and given approximately equal discussion.",
+                            "Mark by impression Ex 5 marks per term.",
+                            "Indicative material:",
+                            "• Reflective tone – Candidates may point to specific stanzas to highlight examples of reflection",
+                            "• Determined tone – Candidates may point to the poet’s desire to teach as an example of their determination to change",
+                            "• Etc."
+                      ]
+                },
+                {
+                      "id": "term-2",
+                      "label": "Enjambment / Run-on lines",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "Indicative material:",
+                            "• Between second and third stanzas – Effective in linking small objects (cups of tea) to large objects (the universe)",
+                            "• Between sixth and seventh stanzas – Effective in linking the poet’s desire to teach and her desire to keep travelling",
+                            "• Etc."
+                      ]
+                },
+                {
+                      "id": "term-3",
+                      "label": "Symbolism",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "Indicative material:",
+                            "• ‘take to the road’ – Reflecting the need for a journey or change",
+                            "• ‘tree stands for itself’ – Reflecting the poet’s desire for growth and stability",
+                            "• ‘tears in my knapsack’ – Reflecting how life may still cause minor problems along the way",
+                            "• Etc."
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each term by impression, out of 5, and prints no grid of bands: give each term its own mark. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Snow Story",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.8675
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.7-8 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q3", topicId: "jc-english-1-3", conceptId: "jc-english-select-any-two-poems-studied-part",
+    section: "A", questionRef: "2025 HL Q3",
+    questionText: "Select any two poems you have studied as part of your course. Outline how each poem gave you a broader understanding of the world. You may not use the poem on page 3.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20 marks.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Name of poem 1:",
+                            "Name of poet:",
+                            "Name of poem 2:",
+                            "Name of poet:",
+                            "Expect candidates to clearly identify the name of each poet and poem before beginning. Candidates should discuss the two poems they have selected, though not necessarily equally. Reward candidates who focus on the ‘broader understanding of the world’ that they gained from their chosen poems. Candidates may use the same ‘broader understanding’ for both poems or have gained a different understanding from each poem.",
+                            "Indicative material:",
+                            "Candidates may wish to discuss how poetry gave them a broader understanding of:",
+                            "• the importance or friends",
+                            "• the inevitability of death",
+                            "• the impact of war",
+                            "• the beauty of nature",
+                            "• the power of determination",
+                            "• etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Clearly identifies a broader understanding of the world that each poem helped them achieve. Candidates primarily focus on developing how the poets expressed their insight and avoid summary.",
+                                        "• Develops the idea in detail for both poems, though not necessarily equally, using supporting evidence",
+                                        "• Clear and proficient expression",
+                                        "• Writing is structured and coherent",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Addresses the broader understanding aspect to some extent for each poem. Summary detail is evident in places.",
+                                        "• Provides some development of the idea and some supporting evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                                  "guidance": [
+                                        "• May select a broad understanding for each poem but struggles to develop how the poet achieved this beyond summary detail",
+                                        "• Provides little or no development of ideas with little or no support for ideas",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Snow Story",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.8675
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q4", topicId: "jc-english-1-2", conceptId: "jc-english-plays-often-most-enjoyable-because-moments",
+    section: "B", questionRef: "2025 HL Q4",
+    questionText: "Plays are often most enjoyable because of their moments of suspense. Select a specific moment of suspense from the Shakespearean play you have studied from the prescribed list. Describe this moment and explain why this moment has a sense of suspense.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to use details from a prescribed Shakespearean play they have studied. Reward candidates that choose a specific moment of suspense rather than selecting a number moments of suspense from across the play. Candidates should describe this moment and focus on why this moment had a sense of suspense. Candidates should avoid merely giving a summary. Candidates may refer to what happened before and after this moment and how this contributed to the sense of suspense. Candidates may make reference to a production or film version of the play they have seen to explain why this moment has a sense of suspense.",
+                            "Indicative material:",
+                            "• How dialogue delivered by characters in their chosen moment creates suspense, recognising how the dialogue reflects or contradicts earlier statements in the play",
+                            "• How Shakespeare introduced an unexpected action into the plot from a character or characters in the play",
+                            "• How what happened before and after this moment contributed to the sense of suspense",
+                            "• How a production/film version of the play the candidate has seen demonstrated why this moment has a sense of suspense",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [13,14,15],
+                                  "guidance": [
+                                        "• Candidate describes the moment and explains why it was a moment of suspense",
+                                        "• Ideas well-developed",
+                                        "• Ideas well-supported",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [8,9,10,11,12],
+                                  "guidance": [
+                                        "• Describes moment and explains why this moment created suspense. Candidate may focus too much on what is happening rather than how the suspense was achieved.",
+                                        "• Some development of thought",
+                                        "• Some supportive evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• May struggle to understand the idea of suspense",
+                                        "• Candidate only summarises events",
+                                        "• Few if any insights",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "Shakespeare’s plays broadly follow the same five-act structure",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.166,
+                            0.9257,
+                            0.816
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q5", topicId: "jc-english-1-2", conceptId: "jc-english-based-same-play-reflect-resolution-play",
+    section: "B", questionRef: "2025 HL Q5",
+    questionText: "Question 4\nPlays are often most enjoyable because of their moments of suspense. Select a specific moment of suspense from the Shakespearean play you have studied from the prescribed list. Describe this moment and explain why this moment has a sense of suspense.\n\nQuestion 5\nBased on the same play, reflect on the resolution of the play (see page 10). What is the moral or lesson an audience might learn from the resolution? Support your answer with reference to the text.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 25 marks.",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "Expect candidates to explore a clear moral or lesson an audience member may learn from the play. Discussion should primarily focus on the resolution of the play and how these events leave an audience with something to reflect on/learn from. In discussing the events of the resolution, candidates may also refer to events from earlier parts in the play to support the importance of actions in the resolution.",
+                            "In questions 4 and/or 5, where a candidate misinterprets the direction that they must refer to ‘the Shakespearean play you have studied from the prescribed list,’ and uses a text that is not on the prescribed list of Shakespearean plays, refer the issue to your Advising Examiner.",
+                            "Indicative material:",
+                            "• The power of hatred and the impact it can have on shaping the lives of people (The Merchant of Venice), etc.",
+                            "• How roles in society are not defined and limited but rather undefined and changeable (Twelfth Night), etc.",
+                            "• The importance of our family and parents. How much should we allow them to influence our lives? (As You Like It) , etc.",
+                            "• How can we best support the society we live in? (Julius Caesar), etc.",
+                            "• Is deceit always a bad thing or is it sometimes a necessary evil? (Much Ado About Nothing), etc.",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [23,24,25],
+                                  "guidance": [
+                                        "• Candidate has a very clear sense of the moral or message an audience may find in the resolution of their Shakespearean text",
+                                        "• Specific references to the resolution and perhaps other parts of the play are used to support their view",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [14,15,16,17,18,19,20,21,22],
+                                  "guidance": [
+                                        "• A lesson an audience may learn from the play has been provided but is not fully supported with reference to events in the resolution",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                                  "guidance": [
+                                        "• Struggles to articulate a lesson the audience may have learned from the play",
+                                        "• May misunderstand ‘resolution’",
+                                        "• Summary of resolution provided",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "Shakespeare’s plays broadly follow the same five-act structure",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.166,
+                            0.9257,
+                            0.816
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.12-13 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q6", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-choosing-central-character-either-film-novel",
+    section: "C", questionRef: "2025 HL Q6",
+    questionText: "Choosing a central character from either a film or novel you studied from the prescribed list, write a short essay on how your perspective (opinion) of this character developed as you studied the text. Your essay may use whatever points you feel relevant but may include reference to:\n• key decisions this character makes\n• dialogue from this character\n• how this character interacts with other characters.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 25 marks.",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "Film/Novel:",
+                            "Central character:",
+                            "Expect candidates to focus on how their opinion of a central character developed over the course of studying the text. In this response there should be a clear linking from their initial views to how they developed and their final opinion of the central character. Candidates are free to focus on one or more of the prompts or use their own insights. If using their own insights, candidates must clearly discuss how their perspective of the character developed over the course of the text.",
+                            "Accept discussion of any character the candidate chooses from the prescribed film or novel.",
+                            "Where a candidate misinterprets the direction that they must refer to ‘either a film or novel you studied from the prescribed list’, and uses a text that is not on the prescribed list of prescribed novels or films, refer to your Advising Examiner.",
+                            "Indicative material:",
+                            "• Central character seemed initially reserved but because of their actions the reader develops their opinion of them as a leader within the group (Film/Novel)",
+                            "• Camera angles and musical score for a central character change throughout the film to help develop our opinion of the character (Film)",
+                            "• Central character seemed initially uncaring and, through their dialogue across the course of the text, the reader develops the opinion that this was indeed the case (Film/Novel)",
+                            "• Central character seemed initially selfish, but because of their interactions with other characters, the reader develops the opinion that they are indeed empathetic (Film/Novel)",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [23,24,25],
+                                  "guidance": [
+                                        "• Candidate clearly traces how their opinion of their chosen character developed over the course of studying the text",
+                                        "• Ideas well-developed",
+                                        "• Ideas supported",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [14,15,16,17,18,19,20,21,22],
+                                  "guidance": [
+                                        "• Some engagement with how their opinion of a character developed. Some character analysis may be present.",
+                                        "• Some development of thought",
+                                        "• Some supportive evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                                  "guidance": [
+                                        "• Little if any reference to how their opinion of a character developed",
+                                        "• Relies on text summary",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q7", topicId: "jc-english-1-1", conceptId: "jc-english-using-short-story-studied-outline-setting",
+    section: "C", questionRef: "2025 HL Q7",
+    questionText: "Using a short story that you have studied, outline how the setting has a vital influence on a character’s actions.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks-See Appendix 3.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to describe how the setting of their short story has a vital influence on their chosen character’s actions. Reward candidates who show awareness of how some actions by their chosen character are influenced by the setting of the short story.",
+                            "Indicative material:",
+                            "Influence of:",
+                            "• actions or absence of government in that setting",
+                            "• parents and/or family",
+                            "• magical, supernatural or science fiction forces",
+                            "• the time the short story is set e.g. futuristic/dystopian, time of war, etc.",
+                            "• physical location, time of day, time of year, etc.",
+                            "• etc.",
+                            "Appendix 3: Note on Question 7",
+                            "Arising from a mismatch between question 7 (short story) and the widely held expectation of teachers that a question of this sort would not be asked, many candidates felt that they were not in a position to respond fully to the question asked.",
+                            "Accordingly, the following arrangement is being put in place to account for this mismatch:",
+                            "For question 7, mark candidates according to the indicators of quality in the marking scheme, then apply the following:",
+                            "For candidates awarded — Award",
+                            "NR or 0 marks — 10 marks",
+                            "1 or 2 marks — 11 marks",
+                            "3 or 4 marks — 12 marks",
+                            "5 or 6 marks — 13 marks",
+                            "7 or 8 marks — 14 marks",
+                            "9 to 15 marks — 15 marks",
+                            "The above arrangement is in place for this year only."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [13,14,15],
+                                  "guidance": [
+                                        "• Candidate identifies a setting from a short story that has a clear influence on the actions of their chosen character. Candidate shows a clear understanding of how pivotal the setting was to influencing the actions of their chosen character.",
+                                        "• Ideas well-developed",
+                                        "• Ideas well-supported",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [8,9,10,11,12],
+                                  "guidance": [
+                                        "• Describes the setting with some limited reference to the setting’s influence on the character’s actions",
+                                        "• Some development of thought",
+                                        "• Some supportive evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• Struggles to understand the idea of setting as an influence. The answer may be more a summary of events.",
+                                        "• Few if any insights",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist. For this question the scheme then applies its Appendix 3: its lines are at the end of the guidance."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.15-16 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q8", topicId: "jc-english-1-0", conceptId: "jc-english-based-interview-point-question-could-leon",
+    section: "D", questionRef: "2025 HL Q8",
+    questionText: "Based on the interview to this point, what question could Leon ask next? Write the question and explain your choice.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Reward candidates for a well-chosen question. The question they chose should be grounded in the interview. Candidates should explain their choice of question.",
+                            "Indicative material:",
+                            "Questions asked may be based around:",
+                            "• What do you do when you do get fazed?",
+                            "• How has your identity shaped your experience in the entertainment industry?",
+                            "• Why did you emphasise ‘training’ as being so important?",
+                            "• Who are some ‘good people’ you have worked with in the industry?",
+                            "• Do you feel you have been ‘ignored’ at any point in your career so far?",
+                            "• Etc.",
+                            "Explanation for question chosen:",
+                            "• Candidates may point out the question builds on the responses so far.",
+                            "• Candidates could point to factors such as increasing listenership of those interested in questions about writing, directing and acting.",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [13,14,15],
+                                  "guidance": [
+                                        "• Candidate selects a question that is clearly based on the interview to this point. Candidate also articulates a clear rationale for Leon asking this question.",
+                                        "• Candidate frames the question from Leon’s perspective as the interviewer",
+                                        "• Develops the explanation in detail, using supporting evidence from the text",
+                                        "• Clear and proficient expression",
+                                        "• Writing structured coherently with good awareness of the structure of an interview",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [8,9,10,11,12],
+                                  "guidance": [
+                                        "• Question may be less clearly linked to the interview to this point",
+                                        "• Provides some explanation for choosing this question",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – loses some structure, but has some awareness of the structure of an interview",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• Question suggested is not clearly linked to this interview to this point",
+                                        "• Provides little or poor rationale for choosing this question",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence, no awareness of the structure of an interview",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section D",
+          "title": "The Black & Irish Podcast",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7885
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.16-17 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q9", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-been-asked-media-department-write-short",
+    section: "D", questionRef: "2025 HL Q9",
+    questionText: "You have been asked by the RTÉ media department to write a short and creative social media post, advertising this podcast. The post will be accompanied by a link to the episode and the picture of Derek Ugochukwu (below). The social media post should aim to:\n• attract people to listen to the podcast\n• get reposts from other social media users.\nWrite the text of the post below.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to address both aspects of the question, but not necessarily equally. Reward candidates that show awareness of the genre/medium they are writing in. Reward creative approaches by candidates to both attract listeners and achieve reposts. Reward candidates who refer to aspects of the interview segment. Social media post may be brief and concise.",
+                            "Indicative material:",
+                            "• Appealing to listeners interested in film and acting",
+                            "• Reference to diversity in the entertainment industry",
+                            "• Makes use of the fact that a picture of Derek Ugochukwu will accompany the social media post",
+                            "• Asks people to both listen to and repost the link provided",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [13,14,15],
+                                  "guidance": [
+                                        "• Candidate has shown a creative approach to meeting the requirements of the brief given to them",
+                                        "• Candidates should show a clear understanding of the audience they are writing for and the format they are writing in",
+                                        "• Creative approach to the genre",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [8,9,10,11,12],
+                                  "guidance": [
+                                        "• Candidates have generally met the requirements of the brief given to them",
+                                        "• Some awareness of the audience and format they are writing in",
+                                        "• Some development of thought",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – some loss of structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• Struggles to understand the brief they have been given",
+                                        "• Mechanically written with little sense of how to achieve the task set",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture",
+          "title": "Derek Ugochukwu",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.0739,
+                            0.2391,
+                            0.9257,
+                            0.3956
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Higher Level, pp.17-18 — © State Examinations Commission.",
+    id: "jc-english-2025-hl-q10", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-extract-comes-graphic-novel-global-eoin",
+    section: "D", questionRef: "2025 HL Q10",
+    questionText: "The extract below comes from the graphic novel Global by Eoin Colfer, Andrew Donkin and Giovanni Rigano. Inspired by the visual and written information supplied in the graphic novel extract, write a diary entry from this character’s perspective just after this moment.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 25 marks.",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "Expect candidates to write clearly from the perspective of the character in the visual. Reward candidates who use both written and visual elements of the extract to inspire their own piece. The piece should be written in the genre of a diary entry. Absence of date and formal diary entry structure should not be overly penalised. The diary entry should be written in a personal/private tone throughout.",
+                            "References may be made to:",
+                            "• the quality of her relationship with her mother",
+                            "• the physically cold conditions where she lives",
+                            "• her relationship with her dog",
+                            "• her love of photography",
+                            "• her love of the natural world",
+                            "• anticipation of/preparation for a forthcoming event/exam/course/scheme",
+                            "• etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [23,24,25],
+                                  "guidance": [
+                                        "• Candidate shows clear awareness of the genre they are writing in",
+                                        "• Ideas from source material utilised very effectively",
+                                        "• Entry retains a private/personal tone throughout",
+                                        "• Clear and proficient expression",
+                                        "• Writing well-organised",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [14,15,16,17,18,19,20,21,22],
+                                  "guidance": [
+                                        "• Awareness of the required genre",
+                                        "• Does not fully take advantage of the details from the extract",
+                                        "• Some supportive evidence from extract",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – some loss of structure",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                                  "guidance": [
+                                        "• Struggles to understand the requirements of the genre",
+                                        "• Inefficient use of the details from the graphic novel.",
+                                        "• Few if any insights based on the source material",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Graphic novel extract",
+          "title": "Global",
+          "pages": [
+                26
+          ],
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0.0739,
+                            0.1597,
+                            0.9257,
+                            0.8211
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];

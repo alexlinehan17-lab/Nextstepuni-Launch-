@@ -46,8 +46,8 @@ LEVEL_TOKEN = {'higher': 'hl', 'ordinary': 'ol'}
 
 WINGDINGS = {0xF0FC: '✓'}
 
-QUESTION = re.compile(r'^Question\s+(\d+)$')
-MARKS = re.compile(r'^\((\d+)\s*marks?\)$')
+QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run
+MARKS = re.compile(r'^\((\d+)\s*[Mm]arks?\)$')  # 2025 HL Q8 prints "(15 Marks)"
 LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')
 SECTION = re.compile(r'^Section\s+([A-H])\b\s*(.*?)\s*(\d+)\s*marks\s*$')
 FURNITURE = re.compile(
@@ -129,9 +129,21 @@ def page_lines(page, pno):
                 continue
             runs = [s for s in line['spans'] if span_text(s).strip()]
             bold = all('Bold' in s['font'] for s in runs)
-            out.append(Line(pno, line['bbox'], text, bold, 'Bold' in runs[0]['font']))
+            # The line starts where its first printed character does: 2025 OL Q2 sets each option after a run of
+            # blank characters from the margin ("                     Maybe" begins at x 57, prints at x 113).
+            first = next(ch for s in runs for ch in s['chars'] if ch['c'].strip())
+            bbox = (max(line['bbox'][0], first['bbox'][0]),) + tuple(line['bbox'][1:])
+            out.append(Line(pno, bbox, text, bold, 'Bold' in runs[0]['font']))
     out.sort(key=lambda l: (round(l.y0), l.x0))
-    return out
+    # 2025 HL Q9 prints a bullet "•" as its own run, its words 28 pt to the right on the same line.
+    merged = []
+    for l in out:
+        prev = merged[-1] if merged else None
+        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 3 and 0 < l.x0 - prev.x1 < 40:
+            merged[-1] = Line(pno, (prev.x0, min(prev.y0, l.y0), l.x1, max(prev.y1, l.y1)), '• ' + l.text, l.bold, prev.lead_bold)
+            continue
+        merged.append(l)
+    return merged
 
 
 def page_shapes(page):
@@ -158,6 +170,12 @@ def page_shapes(page):
         elif r.width > 20 and r.height > 20:
             images.append(r)
     return {'squares': squares, 'boxes': boxes, 'rules': rules, 'banners': banners, 'images': images, 'strips': strips}
+
+
+def is_label(line):
+    """A part label "(a)": bold at the left (its words may follow in regular weight in the same run, 2025 OL
+    Q1(b)); 2025 OL Q2 indents its labels to x 85-88, its options start at x 113."""
+    return bool(LABEL.match(line.text)) and line.lead_bold and line.x0 < 95
 
 
 def inside(line, rects, pad=1.5):
@@ -192,10 +210,13 @@ def read(year, level):
             if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question'))):
                 continue
             if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
+                if is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
+                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box.
+                    lines.append(line)
                 continue
             if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')
                     and any(0 <= b.y0 - line.y1 < 16 and b.x0 - 5 <= line.x0 <= b.x1 for b in shapes['boxes'])
-                    and not LABEL.match(line.text) and not QUESTION.match(line.text)):
+                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)):
                 continue  # an answer area's printed label just above it ("Scene 1", "Title of film:")
             lines.append(line)
         pages.append({'no': pno, 'w': page.rect.width, 'h': page.rect.height, 'lines': lines, **shapes})
@@ -224,8 +245,8 @@ def census(year, level):
                 continue
             q = QUESTION.match(line.text)
             if q and line.bold and line.x0 < 75:
-                marks = next((int(MARKS.match(l.text).group(1)) for l in pg['lines']
-                              if MARKS.match(l.text) and abs(l.y0 - line.y0) < 6), None)
+                marks = int(q.group(2)) if q.group(2) else next((int(MARKS.match(l.text).group(1)) for l in pg['lines']
+                                                             if MARKS.match(l.text) and abs(l.y0 - line.y0) < 6), None)
                 if marks is None:
                     # "(20 marks)" may sit on the next line when the header wraps (2026 OL Q7 scheme).
                     nxt = [l for l in pg['lines'] if l.y0 > line.y0 and MARKS.match(l.text)]
@@ -237,7 +258,7 @@ def census(year, level):
             if MARKS.match(line.text):
                 continue
             lab = LABEL.match(line.text)
-            if lab and line.bold and line.x0 < 75 and questions:
+            if lab and is_label(line) and questions:
                 part = {'label': lab.group(1), 'page': pg['no'], 'y0': line.y0, 'y1': line.y1, 'text': [], 'options': [],
                         'figures': []}
                 if lab.group(2):
@@ -253,7 +274,18 @@ def census(year, level):
     owner = None
     sources = []
     current_source = None
+    pending = []  # lines printed under a part's answer area: the lead-in of the part after it
+
+    def flush():
+        # no part followed: the lines were the part's own after all
+        if pending and owner is not None and 'label' in owner:
+            owner['text'].extend(l.text for l in pending)
+            owner['y1'] = max(owner['y1'], *[l.y1 for l in pending])
+        pending.clear()
+
     for kind, pg, line, obj in events:
+        if kind in ('section', 'end', 'question'):
+            flush()
         if kind == 'section':
             owner = None
             current_source = {'section': obj['id'], 'pages': {}, 'lines': []}
@@ -267,6 +299,12 @@ def census(year, level):
             current_source = None
             continue
         if kind == 'part':
+            if pending:
+                # 2025 OL Q12: "You have been asked to write a book review ..." under (a)'s name box, above "(b) Heading"
+                obj['text'][:0] = [l.text for l in pending]
+                obj['y0'] = min(obj['y0'], pending[0].y0)
+                obj['lead'] = len(pending)
+                pending.clear()
             owner = obj
             continue
         # A plain line.
@@ -294,6 +332,9 @@ def census(year, level):
             part['options'].append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
                                     'boxes': [[round(s.x0, 1), round(s.y0, 1), round(s.x1, 1), round(s.y1, 1)] for s in squares]})
             part['y1'] = max(part['y1'], line.y1, *[s.y1 for s in squares])
+        elif part['page'] == pg['no'] and part['text'] and (pending or any(
+                b.y0 >= part['y1'] - 1 and b.y1 <= line.y0 + 1 and b.height > 15 and b.width > 200 for b in pg['boxes'])):
+            pending.append(line)
         elif part['page'] == pg['no'] or not part['text']:
             part['text'].append(line.text)
             part['y1'] = max(part['y1'], line.y1)
@@ -338,6 +379,15 @@ def census(year, level):
             if 'n' in owner_ask and owner_ask['parts']:
                 continue  # between a header and its first letter: not this census's to place
             owner_ask.setdefault('figures', []).append([round(pic.x0, 1), round(pic.y0, 1), round(pic.x1, 1), round(pic.y1, 1)])
+    # Words printed inside a question's own picture are the picture's (2025 HL Q10's speech bubbles and captions):
+    # the crop carries them, the question's words stop at its edge.
+    for q in questions:
+        figs = [fitz.Rect(f) for f in q.get('figures', [])]
+        if figs:
+            keep = [l for l in q['stemLines'] if not any((f + (-2, -2, 2, 2)).contains(fitz.Rect(l.x0, l.y0, l.x1, l.y1)) for f in figs)]
+            if len(keep) != len(q['stemLines']):
+                q['stemLines'] = keep
+                q['stem'] = [l.text for l in keep]
     return doc, pages, sections, questions, sources
 
 
