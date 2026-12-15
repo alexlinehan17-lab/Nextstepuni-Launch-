@@ -23,6 +23,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 37, questions: [33, 48, 51, 45, 36, 57, 54, 36] },
   2026: { cards: 37, questions: [51, 45, 39, 36, 42, 63, 42, 42] },
 };
 
@@ -46,11 +47,12 @@ describe('Junior Cycle History deck', () => {
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026): the
   // sentence that points at it is left out, and the other printed sentences are kept as printed.
-  const SOURCE = '(?:account|cartoon|sources?|extracts?|photographs?|posters?|maps?|documents?|pictures?|images?|illustrations?|timeline|letters?|speech|diary|table|text|diagram)';
+  const SOURCE = '(?:account|cartoon|sources?|extracts?|photographs?|posters?|maps?|documents?|pictures?|images?|illustrations?|timeline|letters?|speech|diary|table|text|diagram|drawings?|paintings?|graphs?|comics?|charts?)';
   const POINTS_AT = new RegExp(`\\bfollowing ${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
   it('a card with no source attached has no sentence in its introduction that points at one', () => {
     expect(POINTS_AT.test('Read the following account and answer the questions which follow.')).toBe(true);
     expect(POINTS_AT.test('Look at the sources below and answer the questions.')).toBe(true);
+    expect(POINTS_AT.test('The drawing below contrasts life in France with life in England.')).toBe(true);
     const pointing = authored
       .filter(card => !card.sourceMaterial && card.stem)
       .filter(card => card.stem!.split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))

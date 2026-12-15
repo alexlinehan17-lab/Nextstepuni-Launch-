@@ -1,10 +1,10 @@
 {
  "attached": {
   "missing": {},
-  "sources": 53744
+  "sources": 53776
  },
  "cuts": {
-  "checked": 5663,
+  "checked": 5661,
   "reference_not_read": 139
  },
  "files": {
@@ -30,7 +30,7 @@
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "jc-english": "1fc33a6ff40d5c6b",
-  "jc-history": "0b6039a9ee55fcde",
+  "jc-history": "3360b48a06fee09d",
   "latin": "6e4193c71d104f9b",
   "lcvp": "2dbb22451f89d34f",
   "lithuanian": "2e4806653efecf05",
