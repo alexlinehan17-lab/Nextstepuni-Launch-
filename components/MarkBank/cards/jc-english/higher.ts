@@ -2187,4 +2187,1073 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q1-a", topicId: "jc-english-1-0", conceptId: "jc-english-ventidius-prison",
+    section: "A", questionRef: "2024 HL Q1(a)",
+    stem: "Based on your reading of the above extract, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Why is Ventidius in prison?\nVentidius married a rich man’s daughter.\nVentidius owes a debt he cannot pay.\nVentidius stole money.",
+    questionChoices: ["Ventidius married a rich man’s daughter.","Ventidius owes a debt he cannot pay.","Ventidius stole money."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-a-1", kind: "point", verbatim: "Ventidius owes a debt he cannot pay.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q1-b", topicId: "jc-english-1-0", conceptId: "jc-english-reasons-timon-give-helping-ventidius",
+    section: "A", questionRef: "2024 HL Q1(b)",
+    stem: "Based on your reading of the above extract, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Which one of the following reasons does Timon give for helping Ventidius?\nVentidius is a noble man.\nVentidius knows a lot of important people.\nVentidius is his loyal servant.",
+    questionChoices: ["Ventidius is a noble man.","Ventidius knows a lot of important people.","Ventidius is his loyal servant."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-b-1", kind: "point", verbatim: "Ventidius is a noble man.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q1-c", topicId: "jc-english-1-0", conceptId: "jc-english-old-athenian-ask-timon",
+    section: "A", questionRef: "2024 HL Q1(c)",
+    stem: "Based on your reading of the above extract, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "What does the Old Athenian ask Timon to do?\nThe Old Athenian asks Timon to lend him some money to pay for his daughter’s wedding.\nThe Old Athenian asks Timon to tell Lucilius to stop seeing his daughter.\nThe Old Athenian asks Timon to marry his daughter.",
+    questionChoices: ["The Old Athenian asks Timon to lend him some money to pay for his daughter’s wedding.","The Old Athenian asks Timon to tell Lucilius to stop seeing his daughter.","The Old Athenian asks Timon to marry his daughter."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-c-1", kind: "point", verbatim: "The Old Athenian asks Timon to tell Lucilius to stop seeing his daughter.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q1-d", topicId: "jc-english-1-0", conceptId: "jc-english-best-explanation-lines-spoken-old-athenian",
+    section: "A", questionRef: "2024 HL Q1(d)",
+    stem: "Based on your reading of the above extract, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Which is the best explanation of the following lines spoken by the Old Athenian:\nHis honesty rewards him in itself; It must not bear my daughter (L 27-28)?\nHonesty is a virtue the Old Athenian wishes his daughter possessed.\nHonesty is its own reward, it doesn’t mean Lucilius deserves to marry the Old Athenian’s daughter.\nThe Old Athenian hopes that his daughter will choose an honest husband.",
+    questionChoices: ["Honesty is a virtue the Old Athenian wishes his daughter possessed.","Honesty is its own reward, it doesn’t mean Lucilius deserves to marry the Old Athenian’s daughter.","The Old Athenian hopes that his daughter will choose an honest husband."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-d-1", kind: "point", verbatim: "Honesty is its own reward, it doesn’t mean Lucilius deserves to marry the Old Athenian’s daughter.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q1-e", topicId: "jc-english-1-0", conceptId: "jc-english-end-scene-timon-decide-satisfy-old",
+    section: "A", questionRef: "2024 HL Q1(e)",
+    stem: "Based on your reading of the above extract, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "At the end of this scene what does Timon decide to do to satisfy the Old Athenian?\nTimon orders Lucilius not to see the Old Athenian’s daughter again.\nTimon suggests that Ventidius would be a better match for the Old Athenian’s daughter.\nTimon proposes to give Lucilius enough money to match the wealth the Old Athenian intends to give to his daughter.",
+    questionChoices: ["Timon orders Lucilius not to see the Old Athenian’s daughter again.","Timon suggests that Ventidius would be a better match for the Old Athenian’s daughter.","Timon proposes to give Lucilius enough money to match the wealth the Old Athenian intends to give to his daughter."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-e-1", kind: "point", verbatim: "Timon proposes to give Lucilius enough money to match the wealth the Old Athenian intends to give to his daughter.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.7-8 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q2", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-1-0"], conceptId: "jc-english-imagine-presenting-timon-person-year-award",
+    section: "A", questionRef: "2024 HL Q2",
+    questionText: "Imagine you are presenting Timon with a Person of the Year Award. Based on what you have read in the above extract write the presentation speech you would deliver to highlight his qualities.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to write a speech, highlighting the qualities of Timon observable in the extract. Reward a sense of appropriate register for a speech. Reward clarity of expression, focus and development.",
+                            "Indicative material:",
+                            "• His loyalty and friendship",
+                            "• Fact that he will come to your aid if in trouble",
+                            "• He will help you beyond the crisis itself",
+                            "• He is collected when faced with a belligerent/problem",
+                            "• Clever in coming up with a solution",
+                            "• Fair",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate writes presentation speech, highlighting Timon’s qualities as identified in the extract",
+                                        "• Develops ideas",
+                                        "• Supports with evidence from the passage",
+                                        "• Convincing register for a speech / engaging",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Suggests some qualities not entirely convincing – loses focus",
+                                        "• Some development",
+                                        "• Limited support",
+                                        "• Some sense of appropriate register",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Candidate does not clearly identify qualities – lapses into summary, misunderstands the task",
+                                        "• Little relevant development",
+                                        "• No support",
+                                        "• Poor sense of register",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Timon of Athens",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8834
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.6657
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Timon of Athens. London, Sygnet Classic, 1965. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q3-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-were-directing-shakespearean-play-use-traditional",
+    section: "A", questionRef: "2024 HL Q3(a)",
+    stem: "Study the pictures below showing scenes from two different stage productions of Timon of Athens and answer the questions that follow.",
+    questionText: "If you were directing a Shakespearean play would you use traditional clothes (as in Picture A) or modern clothes (as in Picture B) for the actors’ costumes? Give two reasons for your answer.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Candidates are free to choose either option but must justify their choice by giving two reasons. Candidates may refer to the Shakespearean play they have studied but they are not required to and could answer in general with reference to Shakespearean drama. Allow for responses in the negative. Allow for the possibility that both types of costume could be used in a production, reward according to the explanation offered. Reward focus, development and clarity of expression.",
+                            "Indicative material:",
+                            "• Traditional – for a more authentic experience of Shakespeare",
+                            "• Modern – Traditional clothes look ridiculous to a modern audience",
+                            "• Traditional – modern clothes look dull",
+                            "• Modern – traditional clothes are confusing",
+                            "• Modern clothes make drama more accessible",
+                            "• Mixture – to distinguish between characters",
+                            "• Power and status may be more recognisable in modern clothing for a modern audience",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate gives two clear reasons why they would opt for the type of costume they nominate",
+                                        "• Justifies their choice clearly",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Offers reasons – not entirely convincing",
+                                        "• Justification lacks clarity",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task and give clear reasons",
+                                        "• Unclear",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A and Picture B",
+          "title": "Picture A and Picture B",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1495,
+                            0.9257,
+                            0.7881
+                      ]
+                }
+          ],
+          "attribution": "Geraint-Lewis photoshelter.com. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q3-b", topicId: "jc-english-1-2", conceptId: "jc-english-name-character-shakespearean-play-studied-make",
+    section: "A", questionRef: "2024 HL Q3(b)",
+    stem: "Study the pictures below showing scenes from two different stage productions of Timon of Athens and answer the questions that follow.",
+    questionText: "Name a character from a Shakespearean play you have studied. Make one suggestion for this character’s costume that you think would reflect something important about this character to the audience. Explain your suggestion.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to identify a character from a prescribed Shakespearean play and to make a costume suggestion for this character. Reward candidates who link the costume to an aspect of the chosen character’s personality or behaviour in the play. Allow a liberal interpretation of ‘Important’. Reward candidates who give a clear explanation for their suggestion based on the play. Allow for candidates who only suggest one item of clothing. Mark each piece of work on its own merits.",
+                            "Indicative material:",
+                            "• Style of clothing could reflect personality",
+                            "• Colours / Clothing could link with emotion",
+                            "• Clothing could link with character’s behaviour",
+                            "• Costume could link to character’s actions at a key moment",
+                            "• Costume could draw audience’s attention",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate makes a suggestion about",
+                                        "• a character’s costume and offers a clear explanation that is linked to an important aspect of the character",
+                                        "• Justifies their choice clearly – linking with aspects of the play",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Offers suggestion – not entirely convincing",
+                                        "• Justification lacks clarity",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Unclear",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A and Picture B",
+          "title": "Picture A and Picture B",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1495,
+                            0.9257,
+                            0.7881
+                      ]
+                }
+          ],
+          "attribution": "Geraint-Lewis photoshelter.com. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.10-12 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q4", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-1"], conceptId: "jc-english-using-play-novel-studied-describe-key",
+    section: "A", questionRef: "2024 HL Q4(a)–(b)",
+    questionText: "(a) Using a play or a novel you have studied, describe one key moment when a strong relationship is apparent between two characters.\n(b) Do you think both of the characters benefitted equally from this relationship? Explain your answer using your chosen text as support.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(a) Using a novel or a play you have studied, describe one key moment when a strong relationship is apparent between two characters.",
+                            "Expect candidates to describe one key moment when a strong relationship is apparent between two characters in their chosen text. Reward a clear, well-expressed description of the moment. Allow for a liberal interpretation of key moment."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly describes one key moment when a strong relationship is apparent between two characters",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Offers description – not entirely convincing",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Unclear",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by Impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "(b) Do you think both of the characters benefitted equally from this relationship? Explain your answer using your chosen text as support.",
+                            "Candidates may argue that it is a mutually beneficial relationship or not. They may argue for something in between – at times yes and at other times no. Reward candidates who develop their response with reference to their chosen text. Reward well-focused and clearly expressed writing."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate clearly engages with the focus of whether or not the relationship was mutually beneficial",
+                                        "• Develops ideas",
+                                        "• Supports with evidence from the passage",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing – loses focus",
+                                        "• Some development",
+                                        "• Limited support",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Little relevant development",
+                                        "• No support",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q5", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-agree-derek-landy-makes-effective-use",
+    section: "B", questionRef: "2024 HL Q5",
+    questionText: "Do you agree that Derek Landy makes effective use of dialogue in this passage? Support your answer with reference to the passage.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Candidates are free to agree or disagree with the notion that the use of dialogue is effective. Allow for candidates who do/do not find aspects effective. Reward candidates who engage with how dialogue is used by the writer. Reward candidates with knowledge of technical aspects of language. Reward focused, developed and clear writing. Reward candidates who use the passage well.",
+                            "Indicative material:",
+                            "• Overall the dialogue sounds realistic",
+                            "• It keeps the reader interested",
+                            "• Good distinction between the different characters created by dialogue",
+                            "• Good sense on teenage voice",
+                            "• Clever use of short snappy phrases – gives pace",
+                            "• Not effective – boring",
+                            "• Doesn’t hold my interest",
+                            "• Teenager wouldn’t speak to a garda in this way",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate clearly engages with the writer’s use of dialogue",
+                                        "• Develops ideas",
+                                        "• Supports with evidence from the passage",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing – loses focus",
+                                        "• Some development",
+                                        "• Limited support",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Little relevant development",
+                                        "• No support",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "The World’s Greatest Teen Detective",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.8612
+                      ]
+                }
+          ],
+          "attribution": "Landy, Derek. The World’s Greatest Teen Detective, Colfer, Eoin, (compiler). Once Upon a Place, Dublin, Little Island Books, 2015. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, p.14 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q6", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-0"], conceptId: "jc-english-imagine-writer-wanted-continue-passage-adding",
+    section: "B", questionRef: "2024 HL Q6",
+    questionText: "Imagine the writer wanted to continue this passage by adding another descriptive paragraph, giving the reader a more detailed impression of Detective Inspector Dempsey. Based on your reading of the passage, write a paragraph describing Dempsey, that would be in keeping with the style of this passage. You may include dialogue in your text.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 25",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "Expect candidates to continue the passage giving additional description of the character of Dempsey. Reward candidates who write descriptively and creatively. Reward candidates who are convincing in modelling their response on the style of the passage. Reward candidates who use dialogue effectively – modelled on the passage. In particular, reward quality writing."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [23,24,25],
+                                  "guidance": [
+                                        "• Candidate writes a very effective descriptive paragraph modelled on the passage.",
+                                        "• Clear expression – fluent - lively",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [13,14,15,16,17,18,19,20,21,22],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing – loses focus",
+                                        "• Lapses in expression – control over writing – not entirely convincing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "The World’s Greatest Teen Detective",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.8612
+                      ]
+                }
+          ],
+          "attribution": "Landy, Derek. The World’s Greatest Teen Detective, Colfer, Eoin, (compiler). Once Upon a Place, Dublin, Little Island Books, 2015. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, p.15 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q7", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-dickens-use-language-make-man-threatening",
+    section: "C", questionRef: "2024 HL Q7",
+    questionText: "How does Dickens use language to make the man a threatening character in this passage? Support your answer with reference to at least two examples from the text.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression ex 20.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Reward candidates who explicitly discuss the language choices made in the passage and link them to the creation of a threatening character.",
+                            "Indicative material:",
+                            "• Use of dialogue to add authentic threat",
+                            "• Use of verbs to indicate the quick movement of the character",
+                            "• Use of listing to emphasise the details of his demeanour",
+                            "• Repetition of ‘a man’ to capture Pip’s terror",
+                            "• Use of adjectives to describe his clothing",
+                            "• Use of violent verbs (smothered, lamed, cut, stung, torn, limped, shivered, etc.)",
+                            "• Use of alliteration (glared and growled)",
+                            "• etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate clearly engages with the writer’s use of language to create a threatening character",
+                                        "• Develops ideas",
+                                        "• Supports with evidence from the passage",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing – loses focus",
+                                        "• Some development",
+                                        "• Limited support",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Little relevant development",
+                                        "• No support",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Great Expectations",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.0739,
+                            0.1589,
+                            0.9257,
+                            0.42
+                      ]
+                }
+          ],
+          "attribution": "Dickens, Charles. Great Expectations, London, Penguin Popular Classics, 1994. As printed in the SEC Junior Cycle English 2024 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.16-17 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q8", topicId: "jc-english-1-3", conceptId: "jc-english-describe-interesting-interaction-poet-captures-chosen",
+    section: "C", questionRef: "2024 HL Q8(a)–(b)",
+    stem: "‘Interesting interactions create interesting poems.’\nChoose a poem you have studied where the poet captures an interesting interaction between people, or, between people and the world around them.",
+    questionText: "(a) Describe the interesting interaction that the poet captures in your chosen poem. Support your response with reference to the poem.\n(b) Discuss one poetic technique used by the poet to make it an interesting interaction. Refer to the poem to support your response.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(a) Describe the interesting interaction that the poet captures in your chosen poem. Support your response with reference to the poem.",
+                            "Expect candidates to describe an interaction that takes place in their nominated poem. The interaction may be between people but could also be between people and other animals, nature, inanimate objects. Reward clarity and well-expressed ideas. Responses will vary depending on the material chosen. Candidates may address ‘interesting’ implicitly but there should be a sense that what is being described is interesting."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly describes an interesting interaction from a chosen poem",
+                                        "• Uses the poem effectively for support",
+                                        "• Clear expression – fluent - lively",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing",
+                                        "• Some use of the poem for support",
+                                        "• Lapses in expression – control over writing – not entirely convincing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Little supporting evidence",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(b) Discuss one poetic technique used by the poet to make it an interesting interaction. Refer to the poem to support your response.",
+                            "Expect candidates to discuss how one poetic technique used by the poet helps to make the interaction interesting. Allow for a range of techniques. Reward candidates who demonstrate an appreciation of the link between language use and meaning. Reward candidates who are convincing that the use of the technique creates interest around the interaction. Reward focus, development and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate identifies poetic technique and explores how it makes the interaction interesting",
+                                        "• Uses the poem effectively for support",
+                                        "• Clear expression – fluent - lively",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some engagement with the task - not entirely convincing",
+                                        "• Some use of the poem for support",
+                                        "• Lapses in expression – control over writing – not entirely convincing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate lapses into summary, misunderstands the task",
+                                        "• Little supporting evidence",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Higher Level, pp.17-18 — © State Examinations Commission.",
+    id: "jc-english-2024-hl-q9", topicId: "jc-english-1-4", conceptId: "jc-english-describe-scene-film-studied-powerful-atmosphere",
+    section: "C", questionRef: "2024 HL Q9",
+    questionText: "Describe a scene in the film that you studied that has a powerful atmosphere and outline the ways in which the film makers created that atmosphere.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to describe a scene in the film that has a powerful atmosphere. Allow for a liberal interpretation of ‘powerful atmosphere’. Expect candidates to outline at least two ways the film makers created that atmosphere. Reward clear engagement with the task.",
+                            "Indicative material:",
+                            "• Use of lighting to create atmosphere",
+                            "• Use of soundtrack/soundscape to create tension",
+                            "• Repetition of key motifs",
+                            "• Use of camera angles or shots to build tension or empathy with a character",
+                            "• Directorial decisions regarding placement of characters, use of tone, movement, etc.",
+                            "• Editing decisions regarding splicing of shots, voiceovers, merging of scenes, etc.",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate writes a clear description of the scene with a sustained discussion of techniques used.",
+                                        "• Good knowledge of film makers’ work evident",
+                                        "• Convincing register - interesting",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Suggests some techniques not entirely convincing – loses focus on task",
+                                        "• Some sense of appropriate register",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor sense of register",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
 ];

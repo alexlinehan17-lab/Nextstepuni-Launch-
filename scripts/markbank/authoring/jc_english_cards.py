@@ -105,7 +105,7 @@ def ack_for(paper_text_pages, key, kind='text'):
     only a web address gives that address, which the card leaves out."""
     under = False
     page = key.split('.', 1)[1].strip()
-    for line in paper_text_pages:
+    for i, line in enumerate(paper_text_pages):
         if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
             under = line.strip() in ACK_HEADS[kind]
             continue
@@ -115,12 +115,36 @@ def ack_for(paper_text_pages, key, kind='text'):
                      r'\s*[,.]?\s*(.+)$', line.strip())
         if m:
             return re.split(r'\s+-\s+https?://|,\s*https?://|\s+https?://', m.group(1))[0].strip().rstrip(',')
+        m = re.match(r'^Page ' + re.escape(page) + r':\s*(.+)$', line.strip())
+        if m:
+            # 2024 prints "Page 15: Landy, Derek. ... Dublin, Little" and runs on to the next line ("Island Books, 2015.")
+            text = m.group(1)
+            for nxt in paper_text_pages[i + 1:]:
+                if re.match(r'^(Page \d+:|Material may|Texts$|Images$)', nxt.strip()):
+                    break
+                text += ' ' + nxt.strip()
+            # the web addresses go, as in every year; the names stay as printed ("Interview with Bear Grylls,
+            # www.worldwide 2016, Laura Daniels, Editor"). A credit that is only addresses ("pinterest.com;
+            # plan-interntional.org; tri247.com") names no one, and the card leaves it out.
+            bits = re.split(r'(\s*[,;]\s*)', text.strip())
+            kept = ''
+            for j in range(0, len(bits), 2):
+                piece = bits[j].strip()
+                if not piece or re.match(r'^(https?://|www\.)', piece) or re.fullmatch(r'[\w-]+(\.[\w-]+)+(/\S*)?', piece):
+                    continue
+                kept += (bits[j - 1] if kept else '') + piece
+            return kept
+    if '&' in page:
+        # one source on two pages ("p.3&4"), each page credited on its own line (2024 OL Text A and Text B)
+        each = [ack_for(paper_text_pages, f'p.{x}', kind) for x in page.split('&')]
+        if all(x is not None for x in each):
+            return '; '.join(x for x in each if x)
     return None
 
 
 def credit(ack):
     """The name an acknowledgement gives, or '' when it prints a web address only."""
-    return '' if ack is None or re.match(r'^(https?://|www\.)', ack) else ack.rstrip('.') + '. '
+    return '' if not ack or re.match(r'^(https?://|www\.)', ack) else ack.rstrip('.') + '. '
 
 
 def build(year, crops_dir=None):
@@ -146,9 +170,15 @@ def build(year, crops_dir=None):
                 refusals.append(f'{label}: not found on the {where}: {text[:90]!r}')
             return text
 
+        def own_page(pno):
+            # every printed line and picture on the page, above its footer
+            pg = pages[pno - 1]
+            ys = [(l.y0, l.y1) for l in pg['lines'] if l.y0 < 760] + [(r.y0, r.y1) for r in pg['images']]
+            return {'p': pno, 'y0': min(a for a, _ in ys), 'y1': max(b for _, b in ys), 'w': pg['w'], 'h': pg['h']}
+
         def source_material(sec, address):
             spec = cfg['sources'][sec]
-            src = src_regions[sec]
+            src = {'regions': [own_page(p) for p in spec['pages']]} if 'pages' in spec else src_regions[sec]
             lifted(spec['title'], 'paper', f'{address} source title')
             ack = ack_for(ack_lines, spec['ack'])
             if ack is None:
@@ -165,6 +195,7 @@ def build(year, crops_dir=None):
         own_text = {}
         scheme_doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
         marks_by_q = {}
+        unpriced = {}
         for q in questions:
             letters = q['parts'] or [None]
             for part in letters:
@@ -237,9 +268,12 @@ def build(year, crops_dir=None):
                 if pic:
                     figs = (part or q).get('figures') or []
                     pg = pages[(part or q)['page'] - 1]
-                    lifted(pic['title'].split(' and ')[0], 'paper', f'{cid} picture label')
+                    if not figs and part:
+                        figs = header_pictures(q, pages)
+                        pg = pages[q['page'] - 1]
+                    lifted(re.split(r',\s*| and ', pic['title'])[0], 'paper', f'{cid} picture label')  # "Picture A, Picture B and Picture C": the first label
                     caption_top = min(f[1] for f in figs) - pic.get('above', 22)  # the printed "Poster A" labels sit just above; a picture with no label above it (2025 HL Q9, Q10) is cut to itself; HL Q9 prints its words 3pt above the picture, so its cut starts inside the margin
-                    box = (50, caption_top, 545, max(f[3] for f in figs))
+                    box = (50, caption_top, 545, max(f[3] for f in figs) + pic.get('below', 0))  # 2024 OL Q6 prints "Picture A" under its picture
                     base['sourceMaterial'] = {
                         'kind': 'source-illustration', 'label': pic['label'], 'title': pic['title'],
                         'pages': [pg['no']], 'regions': [{'p': pg['no'], 'r': region(box, pg['w'], pg['h'])}],
@@ -252,10 +286,22 @@ def build(year, crops_dir=None):
                       'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT}
                 if kind == 'tick':
                     each = a['awardEach']
+                    if a.get('awardEachRow'):
+                        # 2024 HL prints each part's 2 marks only in its Appendix 4 table ("1a 2")
+                        lifted(a['awardEachRow'], 'scheme', f'{cid} appendix price')
+                    if each is None:
+                        # 2024 OL Q1, Q8: the scheme prints "(10 marks)" for the question and no mark for a part.
+                        # The parts go on one card of the question's marks (join_ticks); no mark is made up.
+                        if a.get('schemeQuestionMarks') != q['marks']:
+                            refusals.append(f'{cid}: no mark for the part, and the scheme prints {a.get("schemeQuestionMarks")} for the question')
+                        unpriced[q['n']] = q['marks']
+                        TICK_LEADS[cid] = flat(' '.join(a.get('echo') or []))
                     opts = [o['text'] for o in part['options']]
                     for o in opts:
                         lifted(o, 'paper', f'{cid} option')
-                    lifted(a['tick'], 'scheme', f'{cid} ticked option')
+                    # the scheme sets its tick mid-way down a two-line option (2024 HL Q1(d), (e)): read past it
+                    if flat(a['tick']) not in flat(scheme_flat.replace('\u2713', ' ')):
+                        refusals.append(f'{cid} ticked option: not found on the scheme: {a["tick"][:90]!r}')
                     # The session screen shows printed options only on French cards, so the options also stand
                     # in the question's words, one to a line, as the paper prints them under the ask.
                     base['questionText'] = base['questionText'] + '\n' + '\n'.join(opts)
@@ -263,7 +309,9 @@ def build(year, crops_dir=None):
                                 tariffModel={'kind': 'fixed'},
                                 rows=[{'id': f'{address}-1', 'kind': 'point', 'verbatim': a['tick'], 'marks': each}],
                                 qa=dict(qa, gates=qa['gates'] + ['tick-read-from-page']))
-                    total = each
+                    if each is None:
+                        card['schemePages'] = pages_used
+                    total = each or 0
                 elif kind == 'named':
                     rows = []
                     for i, r in enumerate(a['nameRows'], 1):
@@ -376,6 +424,21 @@ def build(year, crops_dir=None):
                                     for i in range(1, count + 1)]
                         own = (f'The scheme marks each {thing} by impression on the grid it prints: the first grid is your '
                                f'{thing} 1, the second your {thing} 2. Place each in one band.')
+                    focus = cfg.get('foci', {}).get(address)
+                    times = (a['impression'] or {}).get('times')
+                    if times:
+                        # 2024 OL Q11(c) "Mark by impression Ex 10 x 3" over the paper's "Image 1:" to "Image 3:"
+                        # answer spaces: one grid per image, each placed on its own
+                        thing = (focus or [None])[0]
+                        if not thing:
+                            refusals.append(f'{cid}: "x {times}" and no focus word for what is marked {times} times')
+                        else:
+                            for i in range(1, times + 1):
+                                lifted(f'{thing.capitalize()} {i}', 'paper', f'{cid} answer space')
+                            criteria = [dict(criteria[0], id=f'{thing}-{i}', guidance=lines if i == 1 else [])
+                                        for i in range(1, times + 1)]
+                            own = (f'The scheme marks each {thing} by impression on the grid it prints, {times} times: '
+                                   f'the first grid is your {thing} 1, the next your {thing} 2, and so on. Place each in one band.')
                     total = sum(c['maxMarks'] for c in criteria)
                     rubric_card = dict(base, kind='rubric', totalMarks=total,
                                        rubric={'system': 'french', 'taskRequirements': [], 'criteria': criteria,
@@ -388,11 +451,12 @@ def build(year, crops_dir=None):
                         for i, r in enumerate(a['nameRows'], 1):
                             lifted(r['line'], 'scheme', f'{cid} row')
                             rows.append({'id': f'{address}-1-{i}', 'kind': 'criterion', 'verbatim': r['verbatim'], 'marks': r['marks']})
-                        named = dict(base, id=f'{cid}-1', questionRef=f'{ref} \u2014 name', kind='question',
+                        first_focus, grid_focus = focus if focus else ('name', f'{thing}s')
+                        named = dict(base, id=f'{cid}-1', questionRef=f'{ref} \u2014 {first_focus}', kind='question',
                                      totalMarks=sum(r['marks'] for r in rows), tariffModel={'kind': 'fixed'}, rows=rows,
-                                     conceptId=base['conceptId'] + '-name')
-                        rubric_card = dict(rubric_card, id=f'{cid}-2', questionRef=f'{ref} \u2014 {thing}s',
-                                           conceptId=base['conceptId'] + f'-{thing}s')
+                                     conceptId=base['conceptId'] + f'-{first_focus}')
+                        rubric_card = dict(rubric_card, id=f'{cid}-2', questionRef=f'{ref} \u2014 {grid_focus}',
+                                           conceptId=base['conceptId'] + f'-{grid_focus}')
                         extra = [named]
                         total += named['totalMarks']
                     else:
@@ -415,6 +479,10 @@ def build(year, crops_dir=None):
                                        'choices': card.get('questionChoices'), 'source': base.get('sourceMaterial'),
                                        'crop': crop_box(part, q, pages)})
                 question_tags.setdefault((level, q['n']), []).append(filing)
+        for n, m in unpriced.items():
+            lifted(f'Question {n}', 'scheme', f'{year} {level} Q{n} head')
+            join_ticks(cards, leaves_out, n, year, tok, m)
+            marks_by_q[n] = marks_by_q.get(n, 0) + m
         for n in cfg.get('joined', []):
             # Lane rule, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
             # without an earlier part goes on that part's card. Each part keeps its own marks and lines.
@@ -438,6 +506,15 @@ def build(year, crops_dir=None):
 
 JOIN_NOTE = ('One card for the whole question: {later} {verb} about what you name in (a). Mark each part on its own: '
              'the names in (a) earn their own marks, and {grids} {go} in one band of {its} own grid.')
+
+
+def listed(items):
+    """'(b) and (c)', '(b), (c) and (d)'."""
+    return ', '.join(items[:-1]) + ' and ' + items[-1] if len(items) > 1 else ''.join(items)
+
+
+JOIN_GRIDS_NOTE = ('One card for the whole question: {later} {verb} on your answer to (a). Mark each part on its own: '
+                   '{grids} {go} in one band of {its} own grid.')
 
 
 WHOLE_NOTE = ('One card for the whole question, as the paper prints it. Mark each line on its own: the {first} earns '
@@ -491,6 +568,68 @@ def appendix_lines(doc, n):
 
 
 LEADS = {}  # card id -> (the lead-in printed above the part's label, the part's own words)
+TICK_LEADS = {}  # unpriced tick part's card id -> the part as the scheme reprints it above its ticked option
+
+
+def header_pictures(q, pages):
+    """The pictures printed between a lettered question's header and its first letter (2024 HL Q3's Pictures A and
+    B, OL Q5's poster): the census leaves them unplaced, and a sittings picture entry puts them on the parts. Stacked
+    slices of one picture are joined; the rough-work panel is not a picture."""
+    pg = pages[q['page'] - 1]
+    first = q['parts'][0]
+    limit = first['y0'] if first['page'] == q['page'] else 800
+    rough = [l for l in pg['lines'] if l.text.lower().startswith('optional rough work')]
+    pics = []
+    for img in sorted(pg['images'], key=lambda r: r.y0):
+        if img.y0 < q['y'] or img.y0 >= limit or any(img.contains(fitz.Rect(l.x0, l.y0, l.x1, l.y1)) for l in rough):
+            continue
+        if pics and abs(pics[-1].x0 - img.x0) < 2 and abs(pics[-1].x1 - img.x1) < 2 and abs(pics[-1].y1 - img.y0) < 2:
+            pics[-1] = pics[-1] | img
+        else:
+            pics.append(fitz.Rect(img))
+    return [[p.x0, p.y0, p.x1, p.y1] for p in pics]
+
+
+TICK_NOTE = ('One card for the whole question: the scheme prints {marks} marks for Question {n} and no mark for each '
+             'part. Check your answers against the ticked answers, then give the question one mark out of {marks}.')
+
+
+def join_ticks(cards, leaves_out, n, year, tok, marks):
+    """Put the tick-box parts of question n (this level) on one card of the question's printed marks, when the
+    scheme prints no mark for a part (2024 OL Q1, Q8: "(10 marks)" for the question only). The parts keep their
+    order, their printed options and their ticked answers; two marks a part would be a number of our own."""
+    prefix = f'{SUBJECT}-{year}-{tok}-q{n}-'
+    parts = [c for c in cards if c['id'].startswith(prefix)]
+    labels = [c['id'][len(prefix):] for c in parts]
+    first = parts[0]
+    topics = list(dict.fromkeys([c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]))
+    joined = {k: v for k, v in first.items() if k not in ('rows', 'tariffModel', 'questionChoices', 'additionalTopicIds')}
+    joined.update({
+        'id': prefix[:-1],
+        'questionRef': f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
+        'questionText': '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
+        # each part keeps its own printed options to tick (types/markBank.ts, partChoices)
+        'partChoices': [{'part': l, 'options': c['questionChoices']} for l, c in zip(labels, parts)],
+        'kind': 'rubric', 'totalMarks': marks,
+        'rubric': {'system': 'french', 'taskRequirements': [], 'markingGuideNote': '',
+                   'criteria': [{'id': 'question', 'label': f'Question {n}', 'maxMarks': marks,
+                                 'permittedMarks': list(range(marks + 1)),
+                                 # each part as the scheme reprints it, then the option it ticks: both scheme lines
+                                 'guidance': [x for l, c in zip(labels, parts) for x in
+                                              ([f"({l}) {TICK_LEADS[c['id']]}"] if TICK_LEADS.get(c['id']) else [])
+                                              + [c['rows'][0]['verbatim']]]}],
+                   'practiceNotes': [TICK_NOTE.format(marks=marks, n=n)]},
+        'schemePages': sorted({p for c in parts for p in c.get('schemePages', [])}), 'topicId': topics[0],
+        'qa': dict(first['qa'], gates=first['qa']['gates'] + ['parts-joined']),
+    })
+    if topics[1:]:
+        joined['additionalTopicIds'] = topics[1:]
+    at = cards.index(first)
+    cards[:] = [c for c in cards if c not in parts]
+    cards.insert(at, joined)
+    for leaf in leaves_out:
+        if leaf['card'] in {c['id'] for c in parts}:
+            leaf['card'] = joined['id']
 
 
 def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
@@ -524,7 +663,9 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         # scheme does not reprint (2025 OL Q6(a), Q12(a): only "Name of poem", "Name of poet") opens with its rows.
         heading = [] if whole else [f"({label}) {LEADS.get(c['id'], (None, c['questionText']))[1]}"]
         if heading and flat(heading[0]).rstrip('.?') not in scheme_flat:
-            heading = []
+            # the scheme reprints the part in words of its own (2024 HL Q4(a) "Using a novel or a play ..."): its line
+            reprint = flat(c.get('_echoDiff', '').replace(' / ', ' '))
+            heading = [f'({label}) {reprint}'] if reprint and flat(f'({label}) {reprint}') in scheme_flat else []
         if c['kind'] == 'question':
             for i, r in enumerate(c['rows'], 1):
                 criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
@@ -538,18 +679,26 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
             pages += [x for x in c.get('schemePages', []) if x not in pages]
     if len({tuple(v) for v in own_notes.values()}) > 1:
         # the graded parts are marked differently (2025 OL Q6: (b) has no grid, (c) has one): each note names its parts
-        notes = [' and '.join(f'({l})' for l, v in own_notes.items() if x in v) + ': ' + x for x in notes]
+        notes = [listed([f'({l})' for l, v in own_notes.items() if x in v]) + ': ' + x for x in notes]
     graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric' and any(k.get('bands') for k in c['rubric']['criteria'])]
     ungraded = [(l, c['totalMarks']) for l, c in zip(labels, parts) if c['kind'] == 'rubric' and l not in graded]
-    later = ' and '.join(f'({l})' for l in labels[1:])
+    later = listed([f'({l})' for l in labels[1:]])
     note = JOIN_NOTE.format(later=later, verb='ask' if len(labels) > 2 else 'asks',
-                            grids=' and '.join(f'({l})' for l in graded),
+                            grids=listed([f'({l})' for l in graded]),
                             go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
+    if parts[0]['kind'] != 'question':
+        # (a) names nothing on a line of its own (2024 HL Q4, Q8): every part is a grid, and the later ones build on it
+        note = JOIN_GRIDS_NOTE.format(later=later, verb='build' if len(labels) > 2 else 'builds',
+                                      grids=listed([f'({l})' for l in graded]),
+                                      go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
     if ungraded:
         # a part the scheme marks by impression with no grid (2025 OL Q6(b), "Ex 3 marks")
         note = note.replace(', and ', ', ' + ', '.join(f'({l}) gets one mark out of {m}' for l, m in ungraded) + ', and ', 1)
     if whole:
-        note = WHOLE_NOTE.format(first=labels[0], rest=' and '.join(labels[1:]))
+        note = WHOLE_NOTE.format(first=labels[0], rest=listed(labels[1:]))
+        if len(labels) == 2 and not labels[1].endswith('s'):
+            # one grid for one thing (2024 OL Q6, "the article")
+            note = note.replace(' each go in one band of their own grid', ' goes in one band of its own grid')
     topics = [c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]
     topics = list(dict.fromkeys(topics))
     first = parts[0]

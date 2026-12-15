@@ -3616,4 +3616,1288 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q1", topicId: "jc-english-1-0", conceptId: "jc-english-when-did-sister-gave-him-nickname",
+    section: "A", questionRef: "2024 OL Q1(a)–(e)",
+    stem: "Base your answers on Text A on page 3. Place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "(a) When did his sister gave him the nickname Bear?\nWhen he was one day old\nWhen he was one month old\nWhen he was one week old\nWhen he was one\n(b) During his service in the army, Bear,\nfell off a mountain\nbroke his back in three places\nfell into the ice\ngot lost in a jungle\n(c) What does the word hazardous mean?\nExciting\nDifficult\nDangerous\nLonely\n(d) Bear Grylls was almost killed on Mount Everest when ice cracked at\nnine hundred feet\nnineteen thousand feet\nnine thousand feet\nninety thousand feet\n(e) When did Bear Grylls climb Mount Everest?\nNineteen ninety-eight\nNineteen eighty-three\nNineteen twenty-three\nNineteen ninety",
+    partChoices: [{"part":"a","options":["When he was one day old","When he was one month old","When he was one week old","When he was one"]},{"part":"b","options":["fell off a mountain","broke his back in three places","fell into the ice","got lost in a jungle"]},{"part":"c","options":["Exciting","Difficult","Dangerous","Lonely"]},{"part":"d","options":["nine hundred feet","nineteen thousand feet","nine thousand feet","ninety thousand feet"]},{"part":"e","options":["Nineteen ninety-eight","Nineteen eighty-three","Nineteen twenty-three","Nineteen ninety"]}],
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+                {
+                      "id": "question",
+                      "label": "Question 1",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(a) When did his sister gave him the nickname Bear?",
+                            "When he was one week old",
+                            "(b) During his service in the army, Bear,",
+                            "broke his back in three places",
+                            "(c) What does the word hazardous mean?",
+                            "Dangerous",
+                            "(d) Bear Grylls was almost killed on Mount Everest when ice cracked at:",
+                            "nineteen thousand feet",
+                            "(e) When did Bear Grylls climb Mount Everest?",
+                            "Nineteen ninety-eight"
+                      ]
+                }
+          ],
+          "practiceNotes": [
+                "One card for the whole question: the scheme prints 10 marks for Question 1 and no mark for each part. Check your answers against the ticked answers, then give the question one mark out of 10."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Bear Grylls",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8273
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0688,
+                            0.9257,
+                            0.8346
+                      ]
+                }
+          ],
+          "attribution": "24 Facts: Bear Grylls; Interview with Bear Grylls, Laura Daniels, Editor. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q2", topicId: "jc-english-1-0", conceptId: "jc-english-based-read-both-texts-pages-think",
+    section: "A", questionRef: "2024 OL Q2",
+    questionText: "Based on what you have read in both of the texts on pages 3 and 4, what do you think got Bear Grylls ‘hooked on adventure’?",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to engage with what gave Bear Grylls a thirst for excitement and adventure. Allow for a variety of responses. Responses should be based on material contained in the text provided. Reward focus development and clear expression.",
+                            "Indicative material:",
+                            "• His childhood adventures with his father",
+                            "• Joining the scouts",
+                            "• Early acceptance into the army",
+                            "• Love of the outdoors",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly outlines why they think he was hooked on adventure",
+                                        "• Justifies their ideas clearly",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Offers suggestions – not entirely convincing",
+                                        "• Justification lacks clarity",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task and give clear reasons",
+                                        "• Unclear",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Bear Grylls",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8273
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0688,
+                            0.9257,
+                            0.8346
+                      ]
+                }
+          ],
+          "attribution": "24 Facts: Bear Grylls; Interview with Bear Grylls, Laura Daniels, Editor. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.8 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q3", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-0"], conceptId: "jc-english-imagine-bear-grylls-based-learned-about",
+    section: "A", questionRef: "2024 OL Q3",
+    questionText: "Imagine you are Bear Grylls. Based on what you have learned about him in the texts on pages 3 and 4, write a short diary entry in which you show his love of adventure.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to write in the first person using a diary format. The response should reflect thoughts and feelings suggestive of a person with a love of adventure. Allow for a range of responses. Candidates may use the texts or imagine new adventures. Award appropriate register and expression and a focus on the task."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate successfully creates a text in diary format reflecting a person with a thirst for adventure",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Appropriate register for diary",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Diary entry - not entirely convincing",
+                                        "• Material lacking originality",
+                                        "• Lapses in expression",
+                                        "• Poor sense of register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor material",
+                                        "• Poor expression",
+                                        "• Poor sense of register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Bear Grylls",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8273
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0688,
+                            0.9257,
+                            0.8346
+                      ]
+                }
+          ],
+          "attribution": "24 Facts: Bear Grylls; Interview with Bear Grylls, Laura Daniels, Editor. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q4", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-1-0"], conceptId: "jc-english-imagine-film-being-made-about-tom",
+    section: "A", questionRef: "2024 OL Q4",
+    questionText: "Imagine a film is being made about Tom Crean’s life. Write the text for a voice-over that would accompany a trailer for the film using the information in Text C on page 8. You may include descriptions of visual and sound effects for the trailer.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to write a voice-over for a film trailer. Allow for a variety of approaches to the task. Expect an appropriate register – an attempt to persuade people to go to see the film. Tone and register is important here as candidates should demonstrate awareness of both genre and audience. Candidates should utilise the material in the Fast Facts text. Sound/visual effects may be referred to in the text. Reward Appropriate expression and creativity."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate creates a voice-over for film trailer, drawing on Text C – that would encourage others to see the film",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Appropriate register for voice-over",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Voice-over - not entirely convincing",
+                                        "• Material lacking originality",
+                                        "• Lapses in expression",
+                                        "• Poor sense of register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor material",
+                                        "• Poor expression",
+                                        "• Poor sense of register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Tom Crean Explorer",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.0862,
+                            0.9257,
+                            0.8199
+                      ]
+                }
+          ],
+          "attribution": "Charlie Bird on the trail of Tom Crean, RTÉ. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.10 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q5-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-based-can-see-poster-complete-prompt",
+    section: "A", questionRef: "2024 OL Q5(a)",
+    stem: "Study the information on the poster What to wear in Antarctica: Then and Now, and answer the questions on page 11.",
+    questionText: "Based on what you can see in the poster, complete the following prompt: It would have been difficult to survive in Antarctica THEN because…",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Based on what can be seen on the left- hand side of the graphic candidates should highlight the difficulties evident for surviving in the Antarctic.",
+                            "Reward focus and clear expression. Candidates are free to refer to all parts of the image.",
+                            "Indicative material:",
+                            "• Clothing looks uncomfortable",
+                            "• Clothing made from wool – wet",
+                            "• Clothing looks homemade",
+                            "• Equipment looks basic",
+                            "• Etc"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Poster",
+          "title": "What to wear in Antarctica: Then and Now",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1013,
+                            0.9257,
+                            0.879
+                      ]
+                }
+          ],
+          "attribution": "Charlie Bird on the trail of Tom Crean, RTÉ. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.10 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q5-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-based-can-see-poster-complete-prompt-q5-b",
+    section: "A", questionRef: "2024 OL Q5(b)",
+    stem: "Study the information on the poster What to wear in Antarctica: Then and Now, and answer the questions on page 11.",
+    questionText: "Based on what you can see in the poster, complete the following prompt: It would be easier to survive in Antarctica NOW because…",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Based on what can be seen in the graphic candidates should highlight the reasons why it would be easier to survive in the Antarctic now.",
+                            "Reward focus and clear expression. Candidates are free to refer to all parts of the image.",
+                            "Indicative material:",
+                            "• Better equipment",
+                            "• Warmer clothing",
+                            "• Light weight clothing",
+                            "• Much better materials",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Poster",
+          "title": "What to wear in Antarctica: Then and Now",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1013,
+                            0.9257,
+                            0.879
+                      ]
+                }
+          ],
+          "attribution": "Charlie Bird on the trail of Tom Crean, RTÉ. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.11 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q6", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-inspired-pictures-write-short-article-school-title",
+    section: "B", questionRef: "2024 OL Q6",
+    questionText: "Inspired by one of the pictures below, write a short article for your school website to persuade young people that: “If you have the will and the determination, you can make things happen.” Give your article a title. You may not use the line given above.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "title-1",
+                      "label": "Award 2 marks for any reasonable title.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "article-impression",
+                      "label": "Mark by impression Ex 18",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": [
+                            "Expect candidates to write an article about achievement – through determination inspired by one of the pictures provided. Allow for a variety of approaches. Allow for a variety of styles for the article. Use of language may be either formal or informal or a mixture of both. Candidates should link their article to their chosen image but are free to only use this image as their starting point. Equally they may explore this image as the focus of their article. Tone should be clearly identifiable as persuasive, positive, inspiring, encouraging etc. Reward clear expression, focused ideas and an appropriate register. Candidates should give their article a suitable title."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [17,18],
+                                  "guidance": [
+                                        "• Candidate writes an article on the theme of how determination can lead to achievement",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "• Article not entirely convincing",
+                                        "• Material lacking originality",
+                                        "• Lapses in expression",
+                                        "• Poor sense of register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor material",
+                                        "• Poor expression",
+                                        "• Poor sense of register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question, as the paper prints it. Mark each line on its own: the title earns its own marks, and the article goes in one band of its own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A, Picture B and Picture C",
+          "title": "Picture A, Picture B and Picture C",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0739,
+                            0.2789,
+                            0.9257,
+                            0.4879
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, pp.12-14 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q7", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-choose-novel-studied-name-important-character",
+    section: "B", questionRef: "2024 OL Q7(a)–(d)",
+    stem: "Read parts (a), (b), (c) and (d) before starting your answer.",
+    questionText: "(a) Choose a novel that you have studied and name an important character in the novel.\n(b) What did you think of your chosen character at the opening of the novel?\n(c) Describe how an important event in the novel affected your chosen character.\n(d) Write a short email to your chosen character telling them what you think about a decision this character made in the course of the novel.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of novel",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Choose a novel that you have studied and name an important character in the novel."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "a-3",
+                      "label": "Name of character",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 7",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "(b) What did you think of your chosen character at the opening of the novel?",
+                            "Expect candidates to outline their first impressions of a chosen character. Expect these impressions to be based on behaviour/action/thoughts revealed from their initial encounter with this character. Reward focused, coherent and well-expressed ideas."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "• Candidate gives a clear first impression of the character",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [3,4,5],
+                                  "guidance": [
+                                        "• Loses some focus on the task",
+                                        "• Reasonable ideas",
+                                        "• Lapses in expression",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task - summarises",
+                                        "• Poor ideas",
+                                        "• Poor expression",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Describe how an important event in the novel affected your chosen character.",
+                            "Expect candidates to choose a significant event from the novel and to describe how it affected their chosen character. Allow for a liberal interpretation of ‘significant event’. Reward focused, coherent and well-expressed writing. Expect more than just a summary of the event – candidate should explore its impact on the character."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly describes the impact of an event on their character",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Loses some focus on the task",
+                                        "• Reasonable ideas",
+                                        "• Lapses in expression",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task - summarises",
+                                        "• Poor ideas",
+                                        "• Poor expression",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(d) Write a short email to your chosen character telling them what you think about a decision he or she made in the course of the novel.",
+                            "Expect candidates to outline their views on a decision made by chosen character in an email format. Expect some explanation of the decision being focused on. Expect candidates to develop their views. Reward focused, well expressed writing."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate outlines their views on a decision made by chosen character in an email format",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Loses some focus on the task",
+                                        "• Reasonable ideas",
+                                        "• Lapses in expression",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task - summarises",
+                                        "• Poor ideas",
+                                        "• Poor expression",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c) and (d) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b), (c) and (d) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, pp.14-15 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q8", topicId: "jc-english-1-3", conceptId: "jc-english-phrase-sun-lazily-mean",
+    section: "C", questionRef: "2024 OL Q8(a)–(e)",
+    stem: "From your understanding of the poem, place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "(a) What does the phrase, to sun lazily mean?\nTo run along the beach\nTo walk beside the pool\nTo take a brisk walk\nTo relax and sunbathe\n(b) What does the phrase glacier packed mountain tops mean?\nMountains in summer sunshine\nMountains that are covered in ice\nMountains with lots of forests\nVery cold valleys\n(c) What does the word instant mean as used in this poem?\nHourly\nEmergency\nImmediately\nSlowly\n(d) What does the poet describe in this poem?\nPlaces in the world the poet has worked\nImages that the poet has viewed on a computer\nPlaces the poet would hate to visit\nPlaces that don’t exist\n(e) What does the phrase exotic faraway landscapes mean?\nDull and isolated places\nBusy cities\nThe countryside\nExciting and distant lands",
+    partChoices: [{"part":"a","options":["To run along the beach","To walk beside the pool","To take a brisk walk","To relax and sunbathe"]},{"part":"b","options":["Mountains in summer sunshine","Mountains that are covered in ice","Mountains with lots of forests","Very cold valleys"]},{"part":"c","options":["Hourly","Emergency","Immediately","Slowly"]},{"part":"d","options":["Places in the world the poet has worked","Images that the poet has viewed on a computer","Places the poet would hate to visit","Places that don’t exist"]},{"part":"e","options":["Dull and isolated places","Busy cities","The countryside","Exciting and distant lands"]}],
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+                {
+                      "id": "question",
+                      "label": "Question 8",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(a) What does the phrase, to sun lazily mean?",
+                            "To relax and sunbathe",
+                            "(b) What does the phrase glacier packed mountain tops mean?",
+                            "Mountains that are covered in ice",
+                            "(c) What does the word instant mean as it is used in this poem?",
+                            "Immediately",
+                            "(d) What does the poet describe in this poem?",
+                            "Images that the poet has viewed on a computer",
+                            "(e) What does the phrase Exotic faraway landscapes mean?",
+                            "Exciting and distant lands"
+                      ]
+                }
+          ],
+          "practiceNotes": [
+                "One card for the whole question: the scheme prints 10 marks for Question 8 and no mark for each part. Check your answers against the ticked answers, then give the question one mark out of 10."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Travel",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7545
+                      ]
+                }
+          ],
+          "attribution": "Carolyn Brunelle, Travel. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, pp.15-16 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q9-a", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-3"], conceptId: "jc-english-stroll-white-sand-beaches-tropic-islands",
+    section: "C", questionRef: "2024 OL Q9(a)",
+    stem: "The editor of a travel magazine has decided to use each of the following lines from the poem as captions for photographs in the magazine. Write a short description of the photograph that you think should accompany each caption.",
+    questionText: "Stroll white sand beaches on tropic islands",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "In each case, expect candidates to write a description of what they visualise from the line. Allow for a variety of approaches to the task.",
+                            "Expect photograph description to include beach, white sand, tropical features; Expect photograph description to feature countryside images and floral images/features Some better candidates might move imaginatively beyond what is given in the line. Allow for a creative response. Reward focus, coherence and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Travel",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7545
+                      ]
+                }
+          ],
+          "attribution": "Carolyn Brunelle, Travel. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, pp.15-16 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q9-b", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-3"], conceptId: "jc-english-green-country-sides-floral-valleys",
+    section: "C", questionRef: "2024 OL Q9(b)",
+    stem: "The editor of a travel magazine has decided to use each of the following lines from the poem as captions for photographs in the magazine. Write a short description of the photograph that you think should accompany each caption.",
+    questionText: "Green country sides and floral valleys",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "In each case, expect candidates to write a description of what they visualise from the line. Allow for a variety of approaches to the task.",
+                            "Expect photograph description to include beach, white sand, tropical features; Expect photograph description to feature countryside images and floral images/features Some better candidates might move imaginatively beyond what is given in the line. Allow for a creative response. Reward focus, coherence and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Travel",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7545
+                      ]
+                }
+          ],
+          "attribution": "Carolyn Brunelle, Travel. As printed in the SEC Junior Cycle English 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, p.16 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q10", topicId: "jc-english-2-1", conceptId: "jc-english-entering-competition-win-trip-destination-dreams",
+    section: "C", questionRef: "2024 OL Q10",
+    questionText: "You are entering a competition to win a trip to the destination of your dreams. To enter, you are required to write a short paragraph explaining why the place you name is the destination of your dreams. Write the text of your paragraph below.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to write a reflective piece on why they would like to visit their nominated destination. Allow for a variety of approaches. Reward reflective and persuasive approach. Accept all destinations, real or imaginary. Reward clear and engaging expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate writes strong persuasive and reflective piece on their chosen destination",
+                                        "• Clear and engaging expression",
+                                        "• Good sense of persuasiveness",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Loses some focus on the task",
+                                        "• Lapses in expression",
+                                        "• Some sense of persuasiveness",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor expression",
+                                        "• Little sense of persuasiveness",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2024 Ordinary Level, pp.17-18 — © State Examinations Commission.",
+    id: "jc-english-2024-ol-q11", topicId: "jc-english-1-3", conceptId: "jc-english-name-poem-poet",
+    section: "C", questionRef: "2024 OL Q11(a)–(c)",
+    stem: "Read all parts of this question before starting your answer. Choose a poem that you have studied and answer questions (a), (b), and (c) in the spaces below. You may not use the poem printed on this paper for your answer.",
+    questionText: "(a) Name the poem and poet.\n(b) What were your first thoughts when you read your chosen poem?\n(c) Imagine you are making a short film version of your chosen poem. What three images would you include in the film to show viewers what you think is most important in the poem? Give a reason for each image.",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of poem",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name the poem and the poet"
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of poet",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 8",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "(b) What were your first thoughts when you read your chosen poem?",
+                            "Expect candidates to outline briefly their initial thoughts in relation to their chosen poem. Allow for a variety of responses. Reward focus, engagement with the poem and clarity of expression.",
+                            "Indicative material:",
+                            "• Likes/disliked",
+                            "• Didn’t understand",
+                            "• Found it interesting",
+                            "• Shared experience",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate gives a clear outline of first thoughts on reading poem",
+                                        "• Clever ideas/material",
+                                        "• Clear expression",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "• Loses some focus on the task",
+                                        "• Reasonable ideas",
+                                        "• Lapses in expression",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task - summarises",
+                                        "• Poor ideas",
+                                        "• Poor expression",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-image-1",
+                      "label": "Mark by impression Ex 10 x 3",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Imagine you are making a short film version of your chosen poem. What three images would you include in the film to show viewers what you think is most important in the poem? Give a reason for each image.",
+                            "Expect candidates to nominate three images and to explain why they think these images show what is most important in the poem. Allow for a liberal interpretation of ‘Images’. Candidates could choose imagery from the poem or interpret the term more generally and offer relevant pictures - not taken directly from the poem. Reward well-focused writing, engagement with and knowledge of their chosen poem and well-structured responses."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate nominates three images and explains why they show what is most important",
+                                        "• Good knowledge of poem shown",
+                                        "• Clear expression",
+                                        "• Good sense of audience/register",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Nominates images – not entirely convincing",
+                                        "• Some engagement with the poem",
+                                        "• Lapses in expression",
+                                        "• Good sense of audience/register",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor expression",
+                                        "• Little sense of audience/register",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-image-2",
+                      "label": "Mark by impression Ex 10 x 3",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Imagine you are making a short film version of your chosen poem. What three images would you include in the film to show viewers what you think is most important in the poem? Give a reason for each image."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate nominates three images and explains why they show what is most important",
+                                        "• Good knowledge of poem shown",
+                                        "• Clear expression",
+                                        "• Good sense of audience/register",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Nominates images – not entirely convincing",
+                                        "• Some engagement with the poem",
+                                        "• Lapses in expression",
+                                        "• Good sense of audience/register",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor expression",
+                                        "• Little sense of audience/register",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-image-3",
+                      "label": "Mark by impression Ex 10 x 3",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Imagine you are making a short film version of your chosen poem. What three images would you include in the film to show viewers what you think is most important in the poem? Give a reason for each image."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate nominates three images and explains why they show what is most important",
+                                        "• Good knowledge of poem shown",
+                                        "• Clear expression",
+                                        "• Good sense of audience/register",
+                                        "• Writing well organised and supported",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Nominates images – not entirely convincing",
+                                        "• Some engagement with the poem",
+                                        "• Lapses in expression",
+                                        "• Good sense of audience/register",
+                                        "• Some loss of coherence",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Candidate does not clearly understand the task",
+                                        "• Poor expression",
+                                        "• Little sense of audience/register",
+                                        "• Poorly organised writing",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) and (c) each go in one band of their own grid.",
+                "(b): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist.",
+                "(c): The scheme marks each image by impression on the grid it prints, 3 times: the first grid is your image 1, the next your image 2, and so on. Place each in one band."
+          ]
+    },
+  } as SecCard,
 ];

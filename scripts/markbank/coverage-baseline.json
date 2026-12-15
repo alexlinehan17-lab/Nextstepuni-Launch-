@@ -498,19 +498,19 @@
     "refsHash": "999ffad1ef9e4b50"
   },
   "jc-english": {
-    "cards": 82,
-    "contentHash": "132fe6da85c8a17f",
+    "cards": 109,
+    "contentHash": "984000ac16e594a1",
     "coveragePct": 100.0,
-    "covered": 92,
+    "covered": 134,
     "excluded": 0,
-    "leaves": 92,
+    "leaves": 134,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 4,
-      "hash": "140fb1b1b8b87340"
+      "count": 6,
+      "hash": "02d01b12fc2fa50c"
     },
-    "refsHash": "a8138aaee3f4a24e"
+    "refsHash": "91de3c0d48e1e3ff"
   },
   "jc-mathematics": {
     "cards": 133,

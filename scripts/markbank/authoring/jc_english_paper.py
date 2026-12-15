@@ -66,13 +66,14 @@ def fileid(year, level):
 
 
 ANSWER_SPACE = re.compile(r'\s*Answering space for this question continues on page \d+\.')
-CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon) [A-Z0-9]$')
+CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon)(?: [A-Z0-9]|: [A-Z].*)$')  # 2024 OL Q5 "Poster: What to wear in Antarctica: Then and Now"
 
 
 def clean(text):
     """Booklet furniture printed inside a question's own line is not the ask
     ("Answering space for this question continues on page 12." in 2026 OL Q5)."""
-    return re.sub(r'\s+', ' ', ANSWER_SPACE.sub('', text)).strip()
+    # 2024 schemes set each bullet as the Symbol font's private-use glyph U+F0B7: read as "•"
+    return re.sub(r'\s+', ' ', ANSWER_SPACE.sub('', text.replace('\uf0b7', '•'))).strip()
 
 
 def span_text(span):
@@ -139,7 +140,8 @@ def page_lines(page, pno):
     merged = []
     for l in out:
         prev = merged[-1] if merged else None
-        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 3 and 0 < l.x0 - prev.x1 < 40:
+        # 2024 schemes print the bullet 3 pt above its words' line top (Q2's grid: y 552 against 555).
+        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 4 and 0 < l.x0 - prev.x1 < 40:
             merged[-1] = Line(pno, (prev.x0, min(prev.y0, l.y0), l.x1, max(prev.y1, l.y1)), '• ' + l.text, l.bold, prev.lead_bold)
             continue
         merged.append(l)
@@ -165,8 +167,8 @@ def page_shapes(page):
     images, strips = [], []
     for info in page.get_image_info():
         r = fitz.Rect(info['bbox'])
-        if r.width > 400 and r.height < 25:
-            strips.append(r)   # a printed answer-label field ("Name of film:")
+        if r.width > 400 and r.height < 25 or r.width > 100 and r.height < 20:
+            strips.append(r)   # a printed answer-label field ("Name of film:"; 2024 OL Q6 "Chosen picture:" is 132 wide)
         elif r.width > 20 and r.height > 20:
             images.append(r)
     return {'squares': squares, 'boxes': boxes, 'rules': rules, 'banners': banners, 'images': images, 'strips': strips}
@@ -329,6 +331,14 @@ def census(year, level):
         part = owner
         squares = has_square_right(line, pg['squares'])
         if squares and line.x0 > 95:
+            first = part.get('_plain')
+            if (first is not None and first.page == pg['no'] and abs(first.x0 - line.x0) < 2
+                    and 0 <= line.y0 - first.y1 < 6 and part['text'] and part['text'][-1] == first.text):
+                # 2024 HL Q1(c)-(e) print an option over two lines with its box beside the second ("The Old
+                # Athenian asks Timon to lend him some money to pay / for his daughter's wedding."): the plain
+                # line at the option's indent just above is its first line.
+                part['text'].pop()
+                line = Line(first.page, (first.x0, first.y0, max(first.x1, line.x1), line.y1), first.text + ' ' + line.text, line.bold)
             part['options'].append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
                                     'boxes': [[round(s.x0, 1), round(s.y0, 1), round(s.x1, 1), round(s.y1, 1)] for s in squares]})
             part['y1'] = max(part['y1'], line.y1, *[s.y1 for s in squares])
@@ -338,6 +348,7 @@ def census(year, level):
         elif part['page'] == pg['no'] or not part['text']:
             part['text'].append(line.text)
             part['y1'] = max(part['y1'], line.y1)
+            part['_plain'] = line
         else:
             # A line on a later page than its part: source text the next
             # question reads (a poem printed above Question 7).
