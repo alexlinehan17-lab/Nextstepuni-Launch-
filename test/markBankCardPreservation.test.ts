@@ -1304,8 +1304,8 @@ const decks = [
   ['estonian:higher', ESTONIAN_HIGHER, 107, '541f9881661d7f5781026ae6c11d4682b7379c54c6d6927c37322ef49605b583'],
   ['finnish:higher', FINNISH_HIGHER, 90, '584277d25fa47d8b6ca5872bb6f5fc5180efd09f7d6dbf4e78550429c360b8e9'],
   ['hungarian:higher', HUNGARIAN_HIGHER, 168, '2086ae49469f6825d08c15fa521a2c896efb84000ce304d4a6c997bd729e9a9f'],
-  ['mandarin-chinese:higher', MANDARIN_CHINESE_HIGHER, 129, 'cc0984871abb2e799cc5744dc9af172362a4810fb5450c1d66d321e82b290b38'],
-  ['mandarin-chinese:ordinary', MANDARIN_CHINESE_ORDINARY, 116, 'd5a5d38a891ade3fb949021fbb868b0a4a067482623640e27e1d8904406f5fb0'],
+  ['mandarin-chinese:higher', MANDARIN_CHINESE_HIGHER, 145, '85f671e6c2952124eea1619e30a21b40fb079ce11ef1d5a093a8fca20672d83e'],
+  ['mandarin-chinese:ordinary', MANDARIN_CHINESE_ORDINARY, 154, 'b61dc32eea4da8d89228a9b5974b035379aac292b4529c783dd7b17f30aaec6b'],
   ['slovakian:higher', SLOVAKIAN_HIGHER, 140, 'e8baef98d00f5b37334847c1720b92b70fc65117eee42ead02625a180f996ebd'],
   ['slovenian:higher', SLOVENIAN_HIGHER, 23, '5a91c38d5a570c77dcec2866a705c302bc67a7b0d33bcdeea95cd249beb149f0'],
   ['swedish:higher', SWEDISH_HIGHER, 121, 'ff499eff76dc0efe1a00cf9f20f85a3f2f508c9afd5de4ec01f2f1f8da966b56'],
@@ -3780,7 +3780,9 @@ describe('Mark Bank card preservation', () => {
 
   it('pins every card the music lane adds, sitting by sitting', () => {
     // [sitting, cards, sha256 of the sorted ids]. One row per sitting, added
-    // in the commit that cards it; a row never changes once added.
+    // in the commit that cards it. The deferred rows gain their 87 held listening
+    // cards on 14 December 2026 after the recordings were verified and hosted;
+    // every previously shipped id remains unchanged.
     const MUSIC_LANE_SITTINGS: Array<[string, number, string]> = [
       ['2025 higher', 3, 'eba1c9deac3a34ae8b9e609a168791b0d6112c4ba1db6eddda4d57516dcc0c2c'],
       ['2026 higher', 56, '7456dcb567921ed8a24c698bb99a461e7ced4159f874a83abef3f3d0df302fe2'],
@@ -3815,8 +3817,8 @@ describe('Mark Bank card preservation', () => {
       ['2010 ordinary', 52, '38d03c3c3eab8c66b8a23e9225cff58b2ef69df208a8a7c12f470d8cad0b31ad'],
       ['2012 higher', 55, '0a0e4c44992f3397cfaa06b522616b04181327d1366cddea39ff5b0023bbd3f2'],
       ['2012 ordinary', 53, '90cc73fbdf587827dbbc894324f3ee9a0d8d2e7ae8f0c1fd90114344c1e8d96d'],
-      ['2023 higher deferred', 11, '75d010f65ce07730f15d1759058a02eb92a891561773b13f27c6bc05773712ee'],
-      ['2022 higher deferred', 11, '48007df9138409a6b4d6ab6cbc9eec98328e49abea766734aba54aef0d1cc5ea'],
+      ['2023 higher deferred', 50, 'a01c094fb6c60b325c218dd16733b8f5c8224da94b964e71deb3dcd918e415f0'],
+      ['2022 higher deferred', 59, '0381744d982a818bdf05a88fb83b159db1d841d19fe54140869dc25248d5876b'],
     ];
     const lane = new Map<string, string[]>();
     for (const card of [...MUSIC_HIGHER, ...MUSIC_ORDINARY]) {
@@ -3975,8 +3977,8 @@ describe('Mark Bank card preservation', () => {
       + appliedMathsDeferredTotal + peDeferredTotal + 170
       // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
       + 288
-      // Mandarin Chinese (2026-12-14): 44 writing/reading additions for 2026 and 2025.
-      + 44);
+      // Mandarin Chinese (2026-12-14): 98 reviewed additions beyond the 201 original reading cards.
+        + 98);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
         + russianAdditionIds.size + 170 + classicalReviewedAdditionIds.size
@@ -4009,8 +4011,8 @@ describe('Mark Bank card preservation', () => {
         + [...smallLanguageAddedIds].filter(id => !id.startsWith('mlt-')).length
         // Hebrew Studies (2026-12-08): a new subject, 144 Higher + 144 Ordinary, every card new.
         + 288
-        // Mandarin Chinese (2026-12-14): 44 writing/reading additions for 2026 and 2025.
-        + 44);
+        // Mandarin Chinese (2026-12-14): 98 reviewed additions beyond the 201 original reading cards.
+        + 98);
     // Maths adds 21 net cards; Engineering adds five and withdraws one invalid card.
     // Physical Education completion adds 652 cards to the previous 19,328.
     // Russian 199, Japanese 600, Classical Studies 516 and Latin 227.

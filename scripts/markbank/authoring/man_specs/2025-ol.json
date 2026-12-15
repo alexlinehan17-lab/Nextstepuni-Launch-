@@ -791,7 +791,8 @@
      "answer": "Top-bottom structure",
      "marks": 4
     }
-   ]
+   ],
+   "topicId": "mandarin-chinese-3-0"
   },
   {
    "unit": "reading",
@@ -806,7 +807,67 @@
    "question": "Write down the radicals of the following characters and the meaning of the radicals.",
    "shape": "grid",
    "gridHead": "Radical of the character (Answer in Chinese)",
-   "marks": 6
+   "marks": 6,
+   "topicId": "mandarin-chinese-3-0"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 3,
+   "question": "Match the following words and pictures by filling in the grid below.",
+   "shape": "points",
+   "marks": 8,
+   "rows": [
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "苹果"
+    },
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "杯子"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "下雨"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "下雪"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "唱歌"
+    },
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "学校"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "猫"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "狗"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-filling-grid-match",
+   "topicId": "mandarin-chinese-3-4"
   }
  ]
 }

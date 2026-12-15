@@ -175,8 +175,8 @@
   "higher": 60
  },
  "mandarin-chinese": {
-  "higher": 129,
-  "ordinary": 116
+  "higher": 145,
+  "ordinary": 154
  },
  "ukrainian": {
   "higher": 26
@@ -201,7 +201,7 @@
   "ordinary": 644
  },
  "music": {
-  "higher": 904,
+  "higher": 991,
   "ordinary": 804
  },
  "physics-and-chemistry": {
