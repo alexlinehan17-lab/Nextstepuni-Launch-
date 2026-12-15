@@ -49,6 +49,12 @@ export interface PhoneAtlasProps {
 const plural = (count: number, word: string) => `${count.toLocaleString()} ${word}${count === 1 ? '' : 's'}`;
 const asked = (topics: SubjectTopic[]) => topics.reduce((sum, topic) => sum + topic.count, 0);
 
+/** Dragging the topics puts the keyboard away, as iPhone lists do: it covers the page without making it shorter, so the
+ *  last topics could not be scrolled out from behind it. */
+function putKeyboardAway() {
+  if (document.activeElement instanceof HTMLInputElement) document.activeElement.blur();
+}
+
 export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, headingRef, strands, level, order, onChoose, stats, yearSets, totalYears, masteryMap, query, onQuery, searchable, onOpenTopic }: PhoneAtlasProps) {
   const [choosing, setChoosing] = useState(false);
   const [searching, setSearching] = useState(Boolean(query));
@@ -70,7 +76,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
       </div>
       {searching ? <SearchField autoFocus className="pat-field" label="Search topics" placeholder="Search topics" value={query} onChange={event => onQuery(event.target.value)} /> : null}
 
-      {strands.length ? <>
+      {strands.length ? <div onTouchMove={putKeyboardAway}>
         <div className="pat-head">
           <p className="t-sub">{plural(level ? strands.reduce((sum, { ordered }) => sum + asked(ordered), 0) : stats.questions, 'question')}, {ORDER_WORD[order]}</p>
           {years.length ? (
@@ -114,7 +120,7 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
           </section>
         ))}
         <p className="t-meta pat-foot">Each mark is a year, inked when the topic came up. It describes past papers, not what will appear next.</p>
-      </> : query.trim() ? (
+      </div> : query.trim() ? (
         <p className="t-sub pat-none">No {level ? `${LEVEL_WORD[level]} ` : ''}topics match “{query.trim()}”. <TextButton onClick={() => onQuery('')}>Clear</TextButton></p>
       ) : null}
 

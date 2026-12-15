@@ -186,6 +186,9 @@ describe('Topic Atlas on a phone', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Search topics' }));
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'cost' } });
     expect(screen.getAllByRole('listitem')).toHaveLength(2);
+    fireEvent.touchMove(screen.getAllByRole('listitem')[0]);
+    expect(screen.getByRole('searchbox')).not.toHaveFocus();
+    expect(screen.getByRole('searchbox')).toHaveValue('cost');
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'zzz' } });
     expect(screen.getByText(/No Higher topics match “zzz”/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Choose topics: Accounting, Higher' })).toBeInTheDocument();
