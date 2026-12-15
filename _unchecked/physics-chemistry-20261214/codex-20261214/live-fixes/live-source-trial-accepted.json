@@ -1,0 +1,45 @@
+{
+  "status": "Source/ledger trial accepted; patches unapplied, full generation/canonical reproduction/tests/app views/release owed",
+  "cards": 640,
+  "plannedRepairs": 101,
+  "otherCardsUnchanged": 539,
+  "sourceLifted": 101,
+  "differenceCount": 0,
+  "readerPatch": "reader-live-repairs.patch",
+  "ledgerPatch": "live-repair-ledgers.patch",
+  "files": {
+    "scripts/markbank/authoring/pc_2025_hl.py": {
+      "beforeSha256": "9dbc5b6188e759269bcd590ac95a36b181bf1547b2b690d65ac4a99c285c47f9",
+      "afterSha256": "38fac98e526dccc13922d9a62d3986d41e7ab300702d3d4a1aa16f91d59fe8be",
+      "parts": 25
+    },
+    "scripts/markbank/authoring/pc_2025_ol.py": {
+      "beforeSha256": "1b7928d270fd8fc6cc46d4afe195a675cea337789f7d7b88c255c86bd5c2f294",
+      "afterSha256": "f61ba013461e3ef73cbf3a897f89500e31421c19f9fdd1e18304487185317f66",
+      "parts": 24
+    },
+    "scripts/markbank/authoring/pc_2026_hl.py": {
+      "beforeSha256": "14c7880f9c2a8521972628624c755d0827408d938babf4d6021fb909140e5028",
+      "afterSha256": "73c9f2f741bcfa7d60e9253afbaa2fcfb846681c26308077203175b90fda696a",
+      "parts": 27
+    },
+    "scripts/markbank/authoring/pc_2026_ol.py": {
+      "beforeSha256": "2d4cb3e1505e8928231654fb2a086b4eea79afc4f680fb839d07f656e906e6e1",
+      "afterSha256": "35deddbec6f31fb19adc21d2cca464fd2769e112631bae70f63f0b8606250ee9",
+      "parts": 25
+    },
+    "scripts/markbank/authoring/pc_all.py": {
+      "beforeSha256": "f7e4d763ba863322017315b445151ccc5a23f2d7686f5f99ec16dfe6837943b6",
+      "afterSha256": "cfe1c773a1837306b8f6f790c89fb18c6bfa7197a2e4d18e121726cd9b5ce4d1"
+    }
+  },
+  "trialSha256": "9d13c06d2c94a3539ba054f8b649509e6fee0141dbe78cfd738bc71bbcd4a8fa",
+  "liftsSha256": "046c9d404a426529383bb3f2a30af3a835b8902fe4403b44b23a75e1e61224d4",
+  "sourceGeometryAcceptanceSha256": "a04edcd347ade28186c48336f8612ef10d582de2290442cbf570efba38491259",
+  "newFigures": [
+    "pc-2025-ol-q2-a-iv",
+    "pc-2026-hl-q12-d-iii"
+  ],
+  "bookletStudentAccessPending": true,
+  "independentOrganicReadingPending": true
+}

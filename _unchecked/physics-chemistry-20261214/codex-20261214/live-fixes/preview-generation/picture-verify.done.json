@@ -1,0 +1,7 @@
+{
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "scripts/markbank/pictures/verify.py"
+  ],
+  "logSha256": "5e595941078711d93d4eeba2941e322fa37de4f79b403255f1de62a9070ff254"
+}

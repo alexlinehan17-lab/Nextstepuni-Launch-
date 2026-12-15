@@ -1,0 +1,23 @@
+{
+  "commit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "branch": "wip/pc-live-preview-20261215",
+  "purpose": "Immutable local app-review input; never merge this preview branch",
+  "files": [
+    "components/MarkBank/cards/physics-and-chemistry/higher.ts",
+    "components/MarkBank/cards/physics-and-chemistry/ordinary.ts",
+    "components/MarkBank/cards/pictures/physics-and-chemistry.json",
+    "components/MarkBank/figures-physics-and-chemistry.json",
+    "public/exam-figures/markbank-sheets/physics-and-chemistry/2025-LC023GLP000EV-p3.webp",
+    "scripts/markbank/authored/physics-and-chemistry.json",
+    "scripts/markbank/authoring/pc_2025_hl.py",
+    "scripts/markbank/authoring/pc_2025_ol.py",
+    "scripts/markbank/authoring/pc_2026_hl.py",
+    "scripts/markbank/authoring/pc_2026_ol.py",
+    "scripts/markbank/authoring/pc_all.py",
+    "scripts/markbank/pictures/page-choices.json",
+    "scripts/markbank/pictures/verify-receipt.json",
+    "public/exam-figures/markbank-sheets/physics-and-chemistry/2025-LC023GLP000EV-p12.webp",
+    "public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q2-a-iv-paper.png",
+    "public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q12-d-iii-paper.png"
+  ]
+}

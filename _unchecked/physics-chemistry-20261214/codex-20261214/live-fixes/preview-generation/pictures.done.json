@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "scripts/markbank/pictures/build.py",
+    "--subject",
+    "physics-and-chemistry",
+    "--jobs",
+    "1",
+    "--report",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/preview-generation/picture-report.json"
+  ],
+  "logSha256": "96f66a3f45aec10c116c49e009f0a69d56f0f1389af5ebda92a1322fbfcfac93"
+}

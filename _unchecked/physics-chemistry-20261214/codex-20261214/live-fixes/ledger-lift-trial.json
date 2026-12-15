@@ -1284,7 +1284,8 @@
           "alt": "The paper's sentence before Q6(b)(v), with the word \"photons\" underlined."
         },
         "topic": "physics-and-chemistry-7-2",
-        "picture": true
+        "picture": true,
+        "picturePage": 7
       },
       "Q6(b)(vii)": {
         "rows": [
@@ -1360,7 +1361,9 @@
         ],
         "question": "Identify the element M.",
         "picture": true,
-        "topic": "physics-and-chemistry-8-2"
+        "topic": "physics-and-chemistry-8-2",
+        "glue": false,
+        "keepStem": true
       },
       "Q11(a)(iv)": {
         "rows": [
@@ -1428,7 +1431,8 @@
           ]
         },
         "picture": true,
-        "topic": "physics-and-chemistry-8-4"
+        "topic": "physics-and-chemistry-8-4",
+        "picturePage": 13
       },
       "Q12(c)(i)": {
         "stem": [
@@ -1436,7 +1440,9 @@
         ],
         "question": "Identify compound X?",
         "picture": true,
-        "topic": "physics-and-chemistry-8-5"
+        "topic": "physics-and-chemistry-8-5",
+        "glue": false,
+        "keepStem": true
       },
       "Q6(c)(vi)": {
         "topic": "physics-and-chemistry-6-16",
@@ -1665,7 +1671,8 @@
           "constant conductor current"
         ],
         "picture": true,
-        "topic": "physics-and-chemistry-6-11"
+        "topic": "physics-and-chemistry-6-11",
+        "keepStem": true
       },
       "Q5(b)(iv)": {
         "stem": [],
@@ -2072,7 +2079,8 @@
           "C₆H₆"
         ],
         "picture": true,
-        "topic": "physics-and-chemistry-8-4"
+        "topic": "physics-and-chemistry-8-4",
+        "keepStem": true
       },
       "Q11(d)(iv)": {
         "stem": [
@@ -2081,7 +2089,8 @@
           "C₆H₆"
         ],
         "picture": true,
-        "topic": "physics-and-chemistry-8-4"
+        "topic": "physics-and-chemistry-8-4",
+        "keepStem": true
       },
       "Q10(b)(v)": {
         "rows": [
@@ -2207,7 +2216,8 @@
           "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
         ],
         "picture": false,
-        "topic": "physics-and-chemistry-6-8"
+        "topic": "physics-and-chemistry-6-8",
+        "keepStem": true
       },
       "Q5(b)(iii)": {
         "stem": [
@@ -2273,7 +2283,9 @@
           "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X"
         ],
         "question": "Identify substance X.",
-        "topic": "physics-and-chemistry-8-3"
+        "topic": "physics-and-chemistry-8-3",
+        "glue": false,
+        "keepStem": true
       },
       "Q5(b)(ii)": {
         "stem": [

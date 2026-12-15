@@ -1523,7 +1523,7 @@
         "conceptId": "2025-ol-q5-b-i",
         "section": "I",
         "questionRef": "2025 OL Q5(b)(i)",
-        "stem": "The following terms are used in stating Ohm's law: potential difference (voltage)  constant  conductor  current",
+        "stem": "The following terms are used in stating Ohm's law: potential difference (voltage) constant conductor current",
         "questionText": "Copy and complete the following statement of Ohm's law in your answerbook: \"The............ in a............. is directly proportional to the............. between its ends at a............. temperature.\"",
         "tariffModel": {
           "kind": "fixed"

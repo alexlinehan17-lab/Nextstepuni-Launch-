@@ -1,0 +1,44 @@
+{
+  "pc-2025-ol-q2-a-iv": {
+    "source": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+    "sourceSha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+    "figure": {
+      "page": 3,
+      "rect": [
+        83,
+        97,
+        406,
+        151
+      ],
+      "alt": "The examination paper states that kinetic energy can be calculated using the equation below and prints K.E. = one half m v squared, with a proper stacked one-half fraction."
+    },
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/formula-figure-review/pc-2025-ol-q2-a-iv.png",
+    "imageSha256": "3d98e4b5946204c41b06c75d4f364185f71e4a40bc69dba582607492eddaa990",
+    "status": "Original source and this exact rendered image personally inspected and accepted. Source-figure acceptance only; production and actual app acceptance owed."
+  },
+  "pc-2026-hl-q12-d-iii": {
+    "source": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sourceSha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "figure": {
+      "page": 15,
+      "rect": [
+        111,
+        80,
+        532,
+        221
+      ],
+      "holes": [
+        [
+          111,
+          161,
+          287.3,
+          178
+        ]
+      ],
+      "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted."
+    },
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/formula-figure-review/pc-2026-hl-q12-d-iii.png",
+    "imageSha256": "1ca210a78f58159107cf16744a1dba6197ceca4b386f8235767afbfae792c41e",
+    "status": "Original source and this exact rendered image personally inspected and accepted. Source-figure acceptance only; production and actual app acceptance owed."
+  }
+}

@@ -2352,7 +2352,7 @@
       "label": "OFFICIAL QUESTION PAGE",
       "title": "Official question page",
       "pages": [
-        12
+        7
       ],
       "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
       "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -4201,8 +4201,8 @@
     "conceptId": "2025-hl-q9-c-iv",
     "section": "II",
     "questionRef": "2025 HL Q9(c)(iv)",
-    "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation:",
-    "questionText": "MHCO₃ + HCl → MCl + H₂O + CO₂ Identify the element M.",
+    "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂",
+    "questionText": "Identify the element M.",
     "tariffModel": {
       "kind": "fixed"
     },
@@ -5002,7 +5002,17 @@
         "meaning": "the box after the oxidation arrow",
         "askedInThisQuestion": true
       }
-    ]
+    ],
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
   },
   {
     "id": "pc-2025-hl-q11-b-iii",
@@ -5467,8 +5477,8 @@
     "conceptId": "2025-hl-q12-c-i",
     "section": "II",
     "questionRef": "2025 HL Q12(c)(i)",
-    "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation:",
-    "questionText": "PCl₃ + 3H₂O → H₃PO₃ + 3X Identify compound X?",
+    "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X",
+    "questionText": "Identify compound X?",
     "tariffModel": {
       "kind": "fixed"
     },
@@ -7187,7 +7197,7 @@
     "conceptId": "2025-ol-q5-b-i",
     "section": "I",
     "questionRef": "2025 OL Q5(b)(i)",
-    "stem": "The following terms are used in stating Ohm's law: potential difference (voltage)",
+    "stem": "The following terms are used in stating Ohm's law: potential difference (voltage) constant conductor current",
     "questionText": "Copy and complete the following statement of Ohm's law in your answerbook: \"The............ in a............. is directly proportional to the............. between its ends at a............. temperature.\"",
     "tariffModel": {
       "kind": "fixed"
@@ -15525,7 +15535,7 @@
     "conceptId": "2026-hl-q11-d-iv",
     "section": "II",
     "questionRef": "2026 HL Q11(d)(iv)",
-    "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D",
+    "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
     "questionText": "State the IUPAC name of ester G.",
     "tariffModel": {
       "kind": "fixed"
@@ -15559,7 +15569,7 @@
     "conceptId": "2026-hl-q11-d-v",
     "section": "II",
     "questionRef": "2026 HL Q11(d)(v)",
-    "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D",
+    "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
     "questionText": "Draw the structure of ester G, showing all atoms and all bonds.",
     "tariffModel": {
       "kind": "fixed"
@@ -17597,7 +17607,7 @@
     "conceptId": "2026-ol-q5-b-i",
     "section": "I",
     "questionRef": "2026 OL Q5(b)(i)",
-    "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+    "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two",
     "questionText": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
     "tariffModel": {
       "kind": "fixed"
@@ -19313,7 +19323,8 @@
     "conceptId": "2026-ol-q9-a-iii",
     "section": "II",
     "questionRef": "2026 OL Q9(a)(iii)",
-    "questionText": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X Identify substance X.",
+    "stem": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X",
+    "questionText": "Identify substance X.",
     "tariffModel": {
       "kind": "fixed"
     },

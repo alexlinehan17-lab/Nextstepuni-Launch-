@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "scripts/markbank/authoring/pc_all.py",
+    "2025",
+    "ol",
+    "--write"
+  ],
+  "logSha256": "c1420647e89e17f7d0b88db7cd69f40cc84d7788dbc3d54a2e7b3f61936aee5f"
+}

@@ -1,0 +1,16 @@
+{
+  "purpose": "Local app review only; never merge preview branch",
+  "cards": 4209,
+  "sourceRepairs": 101,
+  "otherCardsUnchanged": 4108,
+  "sourceHashes": {
+    "scripts/markbank/authored/physics-and-chemistry.json": "6fbba2e579f66996cce7dbc6d96f83a666deb28b0b8178ab7a77843a1d4a540d",
+    "components/MarkBank/cards/physics-and-chemistry/higher.ts": "05e8993b1ce5b7f655276492fb83390efd34810fc4e2e672c8c97959b3aa9f48",
+    "components/MarkBank/cards/physics-and-chemistry/ordinary.ts": "2e08c2961e78166410ba03736b84180bf16b2108d647858fbc59e3f64be05806",
+    "components/MarkBank/cards/pictures/physics-and-chemistry.json": "340d3a585a3be5f2a73d975d9764eddf8e1e1ab8faf25dc70dda2eb414bf54c7",
+    "components/MarkBank/figures-physics-and-chemistry.json": "8c845370dbea3ec7d62b2315bf100a58d105fdc88accbb069e22ed2210728dba"
+  },
+  "unexpectedCutChanges": [],
+  "bookletAccessPending": true,
+  "independentFilingPending": true
+}

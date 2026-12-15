@@ -1,0 +1,8 @@
+{
+  "root": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215",
+  "base": "103c86a7d0501249499d13c1cc920c8292aba39e",
+  "branch": "wip/pc-live-preview-20261215",
+  "purpose": "Local app review only. Never merge this preview branch; future live repair release follows ordinary current-main gates.",
+  "dependenciesShared": true,
+  "corpusShared": true
+}

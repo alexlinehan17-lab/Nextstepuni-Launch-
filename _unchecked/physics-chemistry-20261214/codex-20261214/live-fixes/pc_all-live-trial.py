@@ -657,7 +657,9 @@ class Sitting:
                             if _dangling(tl[-1].strip()):
                                 stems[i] = ' '.join(tl[:-1]).strip()
                         stems = [x for x in stems if x]
-            elif ask and stems and re.match(r'^[A-Z]', ask):
+            elif ask and stems and re.match(r'^[A-Z]', ask) and not spec.get('keepStem'):
+                # Explicitly reviewed live word banks/equations can end without
+                # punctuation; keepStem preserves those source-lifted fragments.
                 # ... and a dangling lead-in phrase ("Define", "Define, according to Brønsted-Lowry theory,")
                 # belongs to those parts only, never to a full question, in whichever stem it ends (2023 HL Q12(d)(vi):
                 # the letter's "Define, according to ..." above the lead-in of (vi)).
@@ -779,6 +781,12 @@ class Sitting:
                 if spec.get(which):
                     self._figure(card, spec, which)
             page = self._page_of(u)
+            if 'picturePage' in spec:
+                # Repeated generic questions can resolve to an earlier page.
+                # A reviewed ledger may bind its source illustration explicitly.
+                page = spec['picturePage']
+                if type(page) is not int or not 1 <= page <= self.draft.paper.doc.page_count:
+                    raise ValueError(f'{u.label}: picturePage must identify an original paper page')
             if page is None and joint:
                 # A jointly priced letter with no words of its own: the page its first part is printed on.
                 first = next((x for x in d.units if x.key == joint['units'][0]), None)

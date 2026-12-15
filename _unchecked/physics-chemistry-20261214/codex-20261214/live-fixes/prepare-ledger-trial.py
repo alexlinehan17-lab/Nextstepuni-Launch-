@@ -60,6 +60,13 @@ for cid,v in plan.items():
  # Preserve this reviewed card's explicit picture/topic decision, regardless of contextual auto-detection.
  spec['picture']=bool(c.get('sourceMaterial'));spec['topic']=c['topicId']
  if v.get('ledgerFigure'):spec['qfigure']=copy.deepcopy(v['ledgerFigure'])
+ if cid in ['pc-2025-hl-q12-c-i','pc-2025-hl-q9-c-iv','pc-2026-ol-q9-a-iii']:
+  spec['glue']=False;spec['keepStem']=True
+ if cid in ['pc-2025-ol-q5-b-i','pc-2026-ol-q5-b-i','pc-2026-hl-q11-d-iv','pc-2026-hl-q11-d-v']:
+  spec['keepStem']=True
+ if cid in ['pc-2025-hl-q11-b-ii','pc-2025-hl-q6-b-v']:
+  assert len(c['sourceMaterial']['pages'])==1
+  spec['picturePage']=c['sourceMaterial']['pages'][0]
  specs.setdefault(f'{year}-{level}',{})[label]=spec;lifts[cid]=proof
 (O/'ledger-lift-trial.json').write_text(json.dumps({'status':'Source lift diagnostic; no release file written','misses':misses,'lifts':lifts,'overrides':specs},indent=2,ensure_ascii=False)+'\n')
 print('Lifted',len(lifts),'of',len(plan),'card proposals;',len(misses),'require exact source resolution',flush=True)

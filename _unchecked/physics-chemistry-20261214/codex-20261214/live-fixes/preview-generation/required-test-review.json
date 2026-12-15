@@ -1,0 +1,10 @@
+{
+  "passed": 266,
+  "knownOtherSubjectSparseAssetFailures": 2,
+  "reportedMissingReferencesPerFailure": 774,
+  "shown25ReferencesMatchAcceptedPR6": true,
+  "allPhysicsChemistryFigureHashesVerified": 807,
+  "physicsChemistryFailures": 0,
+  "status": "Local preview checks classified; full latest-head CI remains required for release",
+  "reportSha256": "a9c96446b79bb21e723de2da8aee7d09b2608a4de588ed07994efd710fc063d9"
+}

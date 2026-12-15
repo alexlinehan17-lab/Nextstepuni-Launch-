@@ -1,0 +1,8 @@
+{
+  "command": [
+    "node",
+    "scripts/markbank/build-deck.mjs",
+    "scripts/markbank/authored/physics-and-chemistry.json"
+  ],
+  "logSha256": "3a9544b991c9c69222ff7470bd39e898ad980457e4e5acf25dbca9bc1c9b2247"
+}
