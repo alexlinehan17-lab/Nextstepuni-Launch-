@@ -131,6 +131,12 @@ export default function PhoneLaunchpad({ tools, guide, dealer, onOpen }: PhoneLa
   );
 }
 
+/** Dragging the list puts the keyboard away, as iPhone lists do. The keyboard covers the list without making
+ *  it shorter, so the last tools could not be scrolled out from behind it. */
+function putKeyboardAway() {
+  if (document.activeElement instanceof HTMLInputElement) document.activeElement.blur();
+}
+
 /** Find a tool, over the whole screen: Close, the field, and every tool until something is typed. */
 export function LaunchpadToolSearch({ tools, onOpen, onClose }: { tools: PhoneLaunchpadTool[]; onOpen: (id: string) => void; onClose: () => void }) {
   const [query, setQuery] = useState('');
@@ -141,7 +147,7 @@ export function LaunchpadToolSearch({ tools, onOpen, onClose }: { tools: PhoneLa
       <TopBar leave={{ kind: 'close', onPress: onClose }}
         field={<SearchField label="Find a tool or task" placeholder="Find a tool or task" autoFocus autoComplete="off" autoCorrect="off"
           value={query} onChange={event => setQuery(event.target.value)} />} />
-      <div className="lpp-results frame-foot">
+      <div className="lpp-results frame-foot" onTouchMove={putKeyboardAway}>
         <p className={found.length ? 'sr-only' : 't-body lpp-none'} role="status">
           {found.length ? `${found.length} ${found.length === 1 ? 'tool' : 'tools'}` : 'No matching tools.'}
         </p>

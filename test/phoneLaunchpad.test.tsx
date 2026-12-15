@@ -126,6 +126,17 @@ describe('finding a tool', () => {
     await waitFor(() => expect(screen.queryByRole('dialog', { name: 'Find a tool' })).toBeNull());
   });
 
+  test('dragging the list puts the keyboard away, and what was typed stays', () => {
+    render(<LaunchpadToolSearch tools={[tool('paper-trail', 'Paper Trail')]} onOpen={vi.fn()} onClose={vi.fn()} />);
+    const field = screen.getByRole('searchbox');
+    field.focus();
+    fireEvent.change(field, { target: { value: 'paper' } });
+    expect(field).toHaveFocus();
+    fireEvent.touchMove(screen.getByRole('button', { name: 'Open Paper Trail' }));
+    expect(field).not.toHaveFocus();
+    expect(field).toHaveValue('paper');
+  });
+
   test('nothing found says so, and Close leaves', () => {
     const close = vi.fn();
     render(<LaunchpadToolSearch tools={[tool('paper-trail', 'Paper Trail')]} onOpen={vi.fn()} onClose={close} />);
