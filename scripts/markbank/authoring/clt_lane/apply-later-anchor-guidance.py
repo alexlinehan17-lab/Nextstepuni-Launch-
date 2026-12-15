@@ -44,20 +44,23 @@ for card in cards:
     tag = f"{card['year']}-{'hl' if card['level'] == 'higher' else 'ol'}"
     eligible = (tag in ['2017-hl', '2014-hl'] and card['totalMarks'] == 50) or (tag == '2016-hl' and card['totalMarks'] >= 30)
     applied = []
+    app_notes = []
     for criterion in card['rubric']['criteria']:
         anchors = tables.get(tag, {}).get(criterion['maxMarks']) if eligible else None
         if not anchors:
             continue
         entry = anchor_evidence[tag]
-        criterion['guidance'] += [f'Printed anchors — marking scheme, Appendix 1, page {entry["page"]}.']
+        app_notes.append(f'Printed anchors — marking scheme, Appendix 1, page {entry["page"]}.')
         criterion['guidance'] += [f'{label}: {value}' for label, value in anchors]
         if any(not value for _, value in anchors):
-            criterion['guidance'].append('The source prints no value in the D cell for this scale.')
-        criterion['guidance'].append('These are the printed anchor values; the full range of marks remains available.')
+            app_notes.append('The source prints no value in the D cell for the six-mark scale.')
+        app_notes.append('These are the printed anchor values; the full range of marks remains available.')
         applied.append({'criterionId': criterion['id'], 'maximum': criterion['maxMarks'], 'anchors': anchors,
                         'source': {'file': entry['file'], 'sha256': entry['sha256'], 'physicalPage': entry['page'],
                                    'rectangle': entry['printedAnchorTable']['box']}})
     card['rubric']['markingGuideNote'] += ' ' + full_range[tag]
+    if app_notes:
+        card['rubric']['markingGuideNote'] += ' ' + ' '.join(dict.fromkeys(app_notes))
     if tag == '2018-hl':
         card['rubric']['markingGuideNote'] += ' The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima.'
     card['notes'] = card['notes'].replace('appendix anchors and source-gate acceptance remain pending.',

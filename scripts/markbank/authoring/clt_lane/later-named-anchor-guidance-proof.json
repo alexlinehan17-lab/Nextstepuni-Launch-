@@ -2,7 +2,7 @@
   "coordinatorDecisionSha256": "5b42ac205a881d6aa264b4229ef5bd7ac54d228bfe42f4fb084cb1e2e9200aea",
   "sourceEvidenceSha256": "e2055a94c71d5669167226e2c01a27580f9bcf39c9d362149f72ed7762c3de31",
   "beforeSha256": "3fbd0b5c441af11994aab01904ce2402181df39e1df466cfb83b0ef210d7c5d6",
-  "outputSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+  "outputSha256": "a5d46f06ea6172658212580a32b18705a4e1e7b852080f1aed293b088878ac66",
   "candidates": 82,
   "criteriaWithAnchors": 84,
   "numericScoringUnchanged": true,
@@ -3641,5 +3641,18 @@
   "sourceGateAccepted": false,
   "authoredWritten": false,
   "visualAccepted": false,
-  "releaseReady": false
+  "releaseReady": false,
+  "beforeNoteCorrectionSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+  "notePlacementCorrection": {
+    "reviewSha256": "e979a4214c6f6088a8ed3bd151699ce891d80383c6eda7ffbdd0b240440c5ecd",
+    "beforeSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+    "outputSha256": "a5d46f06ea6172658212580a32b18705a4e1e7b852080f1aed293b088878ac66",
+    "criteriaCorrected": 84,
+    "cardsCorrected": 28,
+    "numericQuestionGuidanceMetadataUnchanged": true,
+    "originalAnchorPairsUnchanged": true,
+    "authoredWritten": false,
+    "sourceGateAccepted": false,
+    "releaseReady": false
+  }
 }

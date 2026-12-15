@@ -1,0 +1,686 @@
+{
+  "at": "2026-12-15 00:48 UTC",
+  "candidates": 82,
+  "verifiedAnchorTables": 84,
+  "numericQuestionGuidanceMetadataUnchanged": true,
+  "sourceScopeAndValuesMatch": true,
+  "inputSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+  "faults": [],
+  "requiredCorrection": "Move app-authored explanatory/header sentences out of source-only criterion guidance into markingGuideNote or practiceNotes under CARD-STANDARD7. Keep original label/value pairs in guidance; retain blank D and explain it in the app note. Source-page link and runtime/gate/visual/release acceptance remain pending.",
+  "affectedCriteria": [
+    {
+      "id": "clas-2016-hl-t1iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t1iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t1iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2i",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2i",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2i",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t2iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3ii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3ii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3ii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3iiia",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3iiia",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t3iiia",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "The source prints no value in the D cell for this scale.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t4iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t4iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t4iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5i",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5i",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5i",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5ii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5ii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5ii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t5iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t6iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t6iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t6iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iiib",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iiib",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iiib",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "The source prints no value in the D cell for this scale.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2016-hl-t7iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 31.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t2iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t2iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t2iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t4ii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t4ii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t4ii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t5i",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t5i",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t5i",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t6iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t6iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t6iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t7ii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t7ii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2014-hl-t7ii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 29.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t1i",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t1i",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t1i",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t2iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t2iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t2iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t4iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t4iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t4iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t5iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t5iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t5iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6i",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6i",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6i",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6ii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6ii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6ii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t6iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iii",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iii",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iii",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t7iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t9iv",
+      "criterion": "engagement",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t9iv",
+      "criterion": "development",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    },
+    {
+      "id": "clas-2017-hl-t9iv",
+      "criterion": "overall-evaluation",
+      "moveToAppNote": [
+        "Printed anchors — marking scheme, Appendix 1, page 34.",
+        "These are the printed anchor values; the full range of marks remains available."
+      ]
+    }
+  ]
+}
